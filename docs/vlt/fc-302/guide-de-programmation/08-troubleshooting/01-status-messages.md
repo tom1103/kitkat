@@ -46,362 +46,412 @@ NOTE: If more selections are marked as default, it indicates that the warning ch
 
 **Table 93: Alarm/Warning Code List**
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling selecte**<br>Emergency M<br>**Critical alarm**|**mode alarm**<br>**d in param**<br>ode Alarm<br>**s cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|1|10V low|X|–|–|Parameter<br>14-90.0 Fault<br>Level|Ignored|Ignored|Warning|–|
-|2|Live zero error|(X)|(X)|–|Parameter<br>6-01 Live<br>Zero Timeout<br>Function,<br>Parameter6-02<br>Emergency<br>Mode Live<br>Zero Timeout<br>Function|Ignored|Ignored|(Warning/<br>Trip)|–|
-|3|No motor|(X)|–|–|Parameter<br>1-80 Function<br>at Stopand<br>parameter4-58<br>Missing Motor<br>Phasewhen<br>set to[5] Motor<br>check.|Ignored|Ignored|(Warning/<br>Trip)|–|
-|4|Mains ph. loss|(X)|(X)|(X)|Parameter<br>14-12 Response<br>to Mains<br>Imbalance|Ignored|Ignored|(Warning/<br>Trip)|X|
-|5|DC voltage<br>high|X|–|–|–|Ignored|Ignored|Warning|–|
-|6|DC voltage<br>low|X|–|–|–|Ignored|Ignored|Warning|–|
-|7|DC overvolt|X|X|–|–|Trip+ Reset|Trip|Warning/<br>Trip|–|
-|8|DC undervolt|X|X|–|–|Trip+ Reset|Trip|Warning/<br>Trip|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>1</td><td>10V low</td><td>X</td><td>–</td><td>–</td><td>Parameter 14-90.0 Fault Level</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>2</td><td>Live zero error</td><td>(X)</td><td>(X)</td><td>–</td><td>Parameter 6-01 Live<br>Zero Timeout Function, Parameter 6-02 Emergency Mode Live Zero Timeout Function</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+<tr><td>3</td><td>No motor</td><td>(X)</td><td>–</td><td>–</td><td>Parameter 1-80 Function at Stop and parameter 4-58 Missing Motor Phase when set to [5] Motor check.</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+<tr><td>4</td><td>Mains ph. loss</td><td>(X)</td><td>(X)</td><td>(X)</td><td>Parameter 14-12 Response to Mains Imbalance</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>X</td></tr>
+<tr><td>5</td><td>DC voltage high</td><td>X</td><td>–</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>6</td><td>DC voltage low</td><td>X</td><td>–</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>7</td><td>DC overvolt</td><td>X</td><td>X</td><td>–</td><td>–</td><td>Trip+ Reset</td><td>Trip</td><td>Warning/Trip</td><td>–</td></tr>
+<tr><td>8</td><td>DC undervolt</td><td>X</td><td>X</td><td>–</td><td>–</td><td>Trip+ Reset</td><td>Trip</td><td>Warning/Trip</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-808"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling select**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ed in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|9|Inverter<br>overld.|X|X|–|Alternatively,<br>parameter<br>14-61 Function<br>at Inverter<br>Overloadcan<br>be set to[0] De-<br>rate|Ignored|Ignored|Warning/<br>Trip|X|
-|||X|–|–|Alternatively,<br>parameter<br>14-90 Fault<br>Settingscan be<br>set to[0] Off|||||
-|10|Motor ETR<br>over|(X)|(X)|–|Parameter1-90<br>Motor Thermal<br>Protection|Ignored|Ignored|(Warning/<br>Trip)|–|
-|11|Motor th over|(X)|(X)|–|Parameter1-90<br>Motor Thermal<br>Protection|Ignored|Ignored|(Warning/<br>Trip)|–|
-|12|Torque limit|X|X|–|Parameter<br>14-90.6 Fault<br>leveland<br>parameter<br>14-25 Trip<br>Delay at<br>Torque Limit|Ignored|Ignored|Warning/<br>Trip|–|
-|13|Overcurrent|X|X|X|–|Trip+Reset|Trip|Trip lock|–|
-|14|Ground fault|–|X|X|Parameter<br>14-90.4 Fault<br>Level|Trip+Reset|Trip|Trip|–|
-|15|Incomp. HW|–|X|X|–|Ignored|Ignored|Trip/Trip<br>lock|–|
-|16|Short circuit|–|X|X|Parameter<br>14-90.8 Fault<br>Leveldefault is<br>Trip Lock|Trip+Reset|Trip|Trip lock|–|
-|17|Ctrl. word TO|(X)|(X)|–|Parameter<br>8-04 Control<br>Word Timeout<br>Function,<br>default[0] Off|Ignored|Ignored|(Warning/<br>Trip)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td rowspan="2">9</td><td rowspan="2">Inverter overld.</td><td>X</td><td>X</td><td>–</td><td>Alternatively, parameter 14-61 Function at Inverter Overload can be set to [0] De-rate</td><td rowspan="2">Ignored</td><td rowspan="2">Ignored</td><td rowspan="2">Warning/Trip</td><td rowspan="2">X</td></tr>
+<tr><td>X</td><td>–</td><td>–</td><td>Alternatively, parameter 14-90 Fault Settings can be set to [0] Off</td></tr>
+<tr><td>10</td><td>Motor ETR over</td><td>(X)</td><td>(X)</td><td>–</td><td>Parameter 1-90 Motor Thermal Protection</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+<tr><td>11</td><td>Motor th over</td><td>(X)</td><td>(X)</td><td>–</td><td>Parameter 1-90 Motor Thermal Protection</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+<tr><td>12</td><td>Torque limit</td><td>X</td><td>X</td><td>–</td><td>Parameter 14-90.6 Fault level and parameter 14-25 Trip Delay at Torque Limit</td><td>Ignored</td><td>Ignored</td><td>Warning/Trip</td><td>–</td></tr>
+<tr><td>13</td><td>Overcurrent</td><td>X</td><td>X</td><td>X</td><td>–</td><td>Trip+Reset</td><td>Trip</td><td>Trip lock</td><td>–</td></tr>
+<tr><td>14</td><td>Ground fault</td><td>–</td><td>X</td><td>X</td><td>Parameter 14-90.4 Fault Level</td><td>Trip+Reset</td><td>Trip</td><td>Trip</td><td>–</td></tr>
+<tr><td>15</td><td>Incomp. HW</td><td>–</td><td>X</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip/Trip lock</td><td>–</td></tr>
+<tr><td>16</td><td>Short circuit</td><td>–</td><td>X</td><td>X</td><td>Parameter 14-90.8 Fault Level default is Trip Lock</td><td>Trip+Reset</td><td>Trip</td><td>Trip lock</td><td>–</td></tr>
+<tr><td>17</td><td>Ctrl. word TO</td><td>(X)</td><td>(X)</td><td>–</td><td>Parameter 8-04 Control Word Timeout Function, default [0] Off</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-809"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling selec**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ted in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|20|Temp. input<br>error|–|X|–|–|–|–|–|–|
-|21|Param error|–|–|X|–|–|–|–|–|
-|22|Hoist mech.<br>brake|(X)|(X)|–|Parameter<br>group2-2*<br>Mechanical<br>Brake|||||
-|23|Internal fans|X|–|–|Parameter<br>14-53 Fan<br>Monitor|Ignored|Ignored|(Warning/<br>Trip)|–|
-|24|External fans|X|–|–|Parameter<br>14-53 Fan<br>Monitor|Ignored|Ignored|(Warning/<br>Trip)|–|
-|25|Brake resistor|X|–|–|–|Ignored|Ignored||–|
-|26|Brake over-<br>load|(X)|(X)|–|Parameter2-13<br>Brake Power<br>Monitoring,<br>default[0] Off|Ignored|Ignored|(Warning/<br>Trip)|–|
-|27|Brake IGBT|X|X|–|–|Ignored|Ignored|Warning/<br>Trip|–|
-|28|Brake check|(X)|(X)|–|Parameter2-15<br>Brake Check|Ignored|Ignored|(Warning/<br>Trip lock)|–|
-|29|Power mod-<br>ule temp|–|X|X|Parameter<br>14-90.9 Fault<br>Level|Ignored|Ignored|Trip lock|X|
-|30|U phase loss|(X)|(X)|(X)|Alternatively,<br>parameter4-58<br>Missing Motor<br>Phase Function<br>can be set to<br>[0] Disable.|Ignored|Ignored|Trip lock|–|
-|||–|–|X|Parameter<br>14-90.16 Fault<br>Level|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>20</td><td>Temp. input error</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>21</td><td>Param error</td><td>–</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>22</td><td>Hoist mech. brake</td><td>(X)</td><td>(X)</td><td>–</td><td>Parameter group 2-2* Mechanical Brake</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>23</td><td>Internal fans</td><td>X</td><td>–</td><td>–</td><td>Parameter 14-53 Fan Monitor</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+<tr><td>24</td><td>External fans</td><td>X</td><td>–</td><td>–</td><td>Parameter 14-53 Fan Monitor</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+<tr><td>25</td><td>Brake resistor</td><td>X</td><td>–</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td></td><td>–</td></tr>
+<tr><td>26</td><td>Brake over-load</td><td>(X)</td><td>(X)</td><td>–</td><td>Parameter 2-13 Brake Power Monitoring, default [0] Off</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+<tr><td>27</td><td>Brake IGBT</td><td>X</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning/Trip</td><td>–</td></tr>
+<tr><td>28</td><td>Brake check</td><td>(X)</td><td>(X)</td><td>–</td><td>Parameter 2-15 Brake Check</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip lock)</td><td>–</td></tr>
+<tr><td>29</td><td>Power mod-ule temp</td><td>–</td><td>X</td><td>X</td><td>Parameter 14-90.9 Fault Level</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>X</td></tr>
+<tr><td rowspan="2">30</td><td rowspan="2">U phase loss</td><td>(X)</td><td>(X)</td><td>(X)</td><td>Alternatively, parameter 4-58 Missing Motor Phase Function can be set to [0] Disable.</td><td rowspan="2">Ignored</td><td rowspan="2">Ignored</td><td rowspan="2">Trip lock</td><td rowspan="2">–</td></tr>
+<tr><td>–</td><td>–</td><td>X</td><td>Parameter 14-90.16 Fault Level</td></tr>
+</table>
+</div>
 
 <span id="page-810"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling select**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ed in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|31|V phase loss|(X)|(X)|(X)|Alternatively,<br>parameter4-58<br>Missing Motor<br>Phase Function<br>can be set to<br>[0] Disable.|Ignored|Ignored|Trip lock|–|
-|||–|–|X|Parameter<br>14-90.16 Fault<br>Level|||||
-|32|W phase loss|(X)|(X)|(X)|Alternatively,<br>parameter4-58<br>Missing Motor<br>Phase Function<br>can be set to<br>[0] Disable.|Ignored|Ignored|Trip lock|–|
-|||–|–|X|Parameter<br>14-90.16 Fault<br>Level|||||
-|33|Inrush fault|–|X|X|–|Ignored|Ignored|Trip lock|X|
-|34|Fieldbus fault|X|–|–|Parameter<br>14-90.27 Fault<br>Level|Ignored|Ignored|Warning/<br>Trip|–|
-|35|Option fault|–|–|X|–|Ignored|Ignored|Warning|–|
-|36|Mains failure|X|X|–|Parameter<br>14-10 Mains<br>Failure, default<br>[0] Off|Ignored|Ignored|(Warning/<br>Trip)|–|
-|37|Phase imbal-<br>ance|–|X|–||||||
-|38|Internal fault|–|X|X|–|Ignored|Ignored|Trip/Trip<br>lock|X|
-|39|Heat sink sen-<br>sor|–|X|X|Parameter<br>14-90 Fault<br>Settings|Ignored|Ignored|Trip lock|X|
-|40|Overload T27|(X)|–|–|Parameter<br>5-00 Digital<br>I/O Mode,<br>parameter5-01<br>Terminal 27<br>Mode|Ignored|Ignored|(Warning)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td rowspan="2">31</td><td rowspan="2">V phase loss</td><td>(X)</td><td>(X)</td><td>(X)</td><td>Alternatively, parameter 4-58 Missing Motor Phase Function can be set to [0] Disable.</td><td rowspan="2">Ignored</td><td rowspan="2">Ignored</td><td rowspan="2">Trip lock</td><td rowspan="2">–</td></tr>
+<tr><td>–</td><td>–</td><td>X</td><td>Parameter 14-90.16 Fault Level</td></tr>
+<tr><td rowspan="2">32</td><td rowspan="2">W phase loss</td><td>(X)</td><td>(X)</td><td>(X)</td><td>Alternatively, parameter 4-58 Missing Motor Phase Function can be set to [0] Disable.</td><td rowspan="2">Ignored</td><td rowspan="2">Ignored</td><td rowspan="2">Trip lock</td><td rowspan="2">–</td></tr>
+<tr><td>–</td><td>–</td><td>X</td><td>Parameter 14-90.16 Fault Level</td></tr>
+<tr><td>33</td><td>Inrush fault</td><td>–</td><td>X</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>X</td></tr>
+<tr><td>34</td><td>Fieldbus fault</td><td>X</td><td>–</td><td>–</td><td>Parameter 14-90.27 Fault Level</td><td>Ignored</td><td>Ignored</td><td>Warning/Trip</td><td>–</td></tr>
+<tr><td>35</td><td>Option fault</td><td>–</td><td>–</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>36</td><td>Mains failure</td><td>X</td><td>X</td><td>–</td><td>Parameter 14-10 Mains Failure, default [0] Off</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+<tr><td>37</td><td>Phase imbal-ance</td><td>–</td><td>X</td><td>–</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>38</td><td>Internal fault</td><td>–</td><td>X</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip/Trip lock</td><td>X</td></tr>
+<tr><td>39</td><td>Heat sink sen-sor</td><td>–</td><td>X</td><td>X</td><td>Parameter 14-90 Fault Settings</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>X</td></tr>
+<tr><td>40</td><td>Overload T27</td><td>(X)</td><td>–</td><td>–</td><td>Parameter 5-00 Digital I/O Mode, parameter 5-01 Terminal 27 Mode</td><td>Ignored</td><td>Ignored</td><td>(Warning)</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-811"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling selec**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ted in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|41|Overload T29|(X)|–|–|Parameter<br>5-00 Digital<br>I/O Mode,<br>parameter5-02<br>Terminal 29<br>Mode|Ignored|Ignored|(Warning)|–|
-|42|Ovrld X30/6-7|(X)|–|–|–|–|–|–|–|
-|43|Ext. supply<br>(option)|X|–|–|–|–|–|–|–|
-|45|Ground fault 2|–|X<sup>(1)(1)</sup>|X|Parameter<br>14-90.5 Fault<br>Level|Ignored|Ignored|Trip|–|
-|46|Pwr. card sup-<br>ply|–|X|X|–|Ignored|Ignored|Trip/Trip<br>lock|–|
-|47|24 V supply<br>low|X|X|X|Parameter<br>_14-90 Fault Set-_<br>_tings_|Ignored|Ignored|Trip lock|–|
-|48|1.2 V supply<br>low|–|X|X|Parameter<br>14-90 Fault<br>Settings|Ignored|Ignored|Trip lock|–|
-|49|Speed limit|–|X|–|Parameter1-86<br>Trip Low Speed<br>[RPM]|Ignored|Ignored|Warning/<br>(Trip)|–|
-|50|AMA calibra-<br>tion|–|X|–|–|Ignored|Ignored|Trip|–|
-|51|AMA<br>Unom,Inom|–|X|–|–|Ignored|Ignored|Trip|–|
-|52|AMA low Inom|–|X|–|–|Ignored|Ignored|Trip|–|
-|53|AMA big mo-<br>tor|–|X|–|–|Ignored|Ignored|Trip|–|
-|54|AMA small<br>mot|–|X|–|–|Ignored|Ignored|Trip|–|
-|55|AMA par.<br>range|–|X|–|–|Ignored|Ignored|Trip|–|
-|56|AMA interrupt|–|X|–|–|Ignored|Ignored|Trip|–|
-|57|AMA timeout|–|X|–|–|Ignored|Ignored|Trip|–|
-|58|AMA internal|X|X|–|–|Ignored|Ignored|Trip|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>41</td><td>Overload T29</td><td>(X)</td><td>–</td><td>–</td><td>Parameter 5-00 Digital I/O Mode, parameter 5-02 Terminal 29 Mode</td><td>Ignored</td><td>Ignored</td><td>(Warning)</td><td>–</td></tr>
+<tr><td>42</td><td>Ovrld X30/6-7</td><td>(X)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>43</td><td>Ext. supply (option)</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>45</td><td>Ground fault 2</td><td>–</td><td>X<sup>(1)(1)</sup></td><td>X</td><td>Parameter 14-90.5 Fault Level</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+<tr><td>46</td><td>Pwr. card sup-ply</td><td>–</td><td>X</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip/Trip lock</td><td>–</td></tr>
+<tr><td>47</td><td>24 V supply low</td><td>X</td><td>X</td><td>X</td><td>Parameter 14-90 Fault Set-tings</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>–</td></tr>
+<tr><td>48</td><td>1.2 V supply low</td><td>–</td><td>X</td><td>X</td><td>Parameter 14-90 Fault Settings</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>–</td></tr>
+<tr><td>49</td><td>Speed limit</td><td>–</td><td>X</td><td>–</td><td>Parameter 1-86 Trip Low Speed [RPM]</td><td>Ignored</td><td>Ignored</td><td>Warning/(Trip)</td><td>–</td></tr>
+<tr><td>50</td><td>AMA calibra-tion</td><td>–</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+<tr><td>51</td><td>AMA Unom,Inom</td><td>–</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+<tr><td>52</td><td>AMA low Inom</td><td>–</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+<tr><td>53</td><td>AMA big mo-tor</td><td>–</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+<tr><td>54</td><td>AMA small mot</td><td>–</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+<tr><td>55</td><td>AMA par. range</td><td>–</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+<tr><td>56</td><td>AMA interrupt</td><td>–</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+<tr><td>57</td><td>AMA timeout</td><td>–</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+<tr><td>58</td><td>AMA internal</td><td>X</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-812"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling select**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ed in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|59|Current limit|X|X|–|Parameter<br>14-90 Fault<br>Settings|Ignored|Ignored|Warning|–|
-|60|External inter-<br>lock|X|X|–|–|Ignored|Ignored|Warning|–|
-|61|Feedback er-<br>ror|(X)|(X)|–|–|–|–|–|––|
-|62|Output freq.<br>lim.|X|X|–|–|Ignored|Ignored|Warning|–|
-|63|Mech. brake<br>low|–|(X)|–|–|–|–|–|–|
-|64|Voltage limit|X|–|–|Parameter<br>14-90 Fault<br>Settings|Ignored|Ignored|Warning|–|
-|65|Ctrl. card<br>temp|–|X|X|Parameter<br>14-90.11 Fault<br>Level|Ignored|Ignored|Trip lock|X|
-|66|Low temp.|X|–|–|–|Ignored|Ignored|Warning|–|
-|67|Option<br>change|–|X|–|–|Ignored|Ignored|Trip|–|
-|68|Safe stop|(X)|(X)<sup>(1)</sup>|–|Parameter5-19<br>Terminal 37<br>Safe Stop|Trip|Trip|Trip|–|
-|69|Pwr. card<br>temp|–|X|X|Parameter<br>14-90 Fault<br>Settings|Ignored|Ignored|Trip lock|X|
-|70|Illegal FC con-<br>fig|–|–|X|–|Ignored|Ignored|Trip lock|–|
-|71|PTC 1 safe<br>stop|X|X<sup>(1)</sup>|–|–|Ignored|Ignored|Warning/<br>Trip|–|
-|72|Dangerous<br>failure|–|–|X<sup>(1)</sup>|–|Ignored|Ignored|Trip lock|–|
-|73|Safe stop auto<br>restart|(X)|(X)|–|Parameter5-19<br>Terminal 37<br>Safe Stop|Ignored|Ignored|(Warning/<br>Trip)|–|
-|74|PTC thermis-<br>tor|||||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>59</td><td>Current limit</td><td>X</td><td>X</td><td>–</td><td>Parameter 14-90 Fault Settings</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>60</td><td>External inter-lock</td><td>X</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>61</td><td>Feedback er-ror</td><td>(X)</td><td>(X)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>––</td></tr>
+<tr><td>62</td><td>Output freq. lim.</td><td>X</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>63</td><td>Mech. brake low</td><td>–</td><td>(X)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>64</td><td>Voltage limit</td><td>X</td><td>–</td><td>–</td><td>Parameter 14-90 Fault Settings</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>65</td><td>Ctrl. card temp</td><td>–</td><td>X</td><td>X</td><td>Parameter 14-90.11 Fault Level</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>X</td></tr>
+<tr><td>66</td><td>Low temp.</td><td>X</td><td>–</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>67</td><td>Option change</td><td>–</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+<tr><td>68</td><td>Safe stop</td><td>(X)</td><td>(X)<sup>(1)</sup></td><td>–</td><td>Parameter 5-19 Terminal 37 Safe Stop</td><td>Trip</td><td>Trip</td><td>Trip</td><td>–</td></tr>
+<tr><td>69</td><td>Pwr. card temp</td><td>–</td><td>X</td><td>X</td><td>Parameter 14-90 Fault Settings</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>X</td></tr>
+<tr><td>70</td><td>Illegal FC con-fig</td><td>–</td><td>–</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>–</td></tr>
+<tr><td>71</td><td>PTC 1 safe stop</td><td>X</td><td>X<sup>(1)</sup></td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning/Trip</td><td>–</td></tr>
+<tr><td>72</td><td>Dangerous failure</td><td>–</td><td>–</td><td>X<sup>(1)</sup></td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>–</td></tr>
+<tr><td>73</td><td>Safe stop auto restart</td><td>(X)</td><td>(X)</td><td>–</td><td>Parameter 5-19 Terminal 37 Safe Stop</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+<tr><td>74</td><td>PTC thermis-tor</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-813"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling selec**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ted in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|75|Illegal profile<br>sel.|||||||||
-|76|Power unit<br>setup|X|–|–|–|Ignored|Ignored|Warning|–|
-|77|Reduced<br>power mode|X|–|–|Parameter<br>14-59 Actual<br>Number of<br>Inverter Units|–|–|–|–|
-|78|Tracking error|(X)|(X)|–|Parameter4-34<br>Tracking Error<br>Function|||||
-|79|Illegal PS con-<br>fig|–|X|X|–|Ignored|Ignored|Trip/Trip<br>lock|–|
-|80|Drive initial-<br>ized|–|X|–|–|Ignored|Ignored|Trip|–|
-|81|CSIV corrupt|–|X|–|–|–|–|–|–|
-|82|CSIV parame-<br>ter error|–|X|–|–|–|–|–|–|
-|83|Illegal option<br>combi.|–|–|X|–|||||
-|84|Safety opt. re-<br>placed|||||||||
-|85|Dang fail PB|||||||||
-|86|Dang fail DI|||||||||
-|88|Option detec-<br>tion|–|–|X|–|||||
-|89|Mechanical<br>brake sliding|X|–|–|–|||||
-|90|Feedback<br>mon.|(X)|(X)|–|Parameter<br>17-61 Feedback<br>Signal<br>Monitoring|–|–|–|–|
-|91|AI54 set<br>wrong|–|–|X|S202|Ignored|Ignored|Trip lock|–|
-|98|Clock fault|(X)|(X)|(X)|–|Ignored|Ignored|Warning|–|
-|99|Locked rotor|–|X|X|Parameter<br>14-90 Fault<br>Settings|Ignored|Ignored|Trip/Trip<br>lock|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>75</td><td>Illegal profile sel.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>76</td><td>Power unit setup</td><td>X</td><td>–</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>77</td><td>Reduced power mode</td><td>X</td><td>–</td><td>–</td><td>Parameter 14-59 Actual Number of Inverter Units</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>78</td><td>Tracking error</td><td>(X)</td><td>(X)</td><td>–</td><td>Parameter 4-34 Tracking Error Function</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>79</td><td>Illegal PS con-fig</td><td>–</td><td>X</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip/Trip lock</td><td>–</td></tr>
+<tr><td>80</td><td>Drive initial-ized</td><td>–</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip</td><td>–</td></tr>
+<tr><td>81</td><td>CSIV corrupt</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>82</td><td>CSIV parame-ter error</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>83</td><td>Illegal option combi.</td><td>–</td><td>–</td><td>X</td><td>–</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>84</td><td>Safety opt. re-placed</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>85</td><td>Dang fail PB</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>86</td><td>Dang fail DI</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>88</td><td>Option detec-tion</td><td>–</td><td>–</td><td>X</td><td>–</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>89</td><td>Mechanical brake sliding</td><td>X</td><td>–</td><td>–</td><td>–</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>90</td><td>Feedback mon.</td><td>(X)</td><td>(X)</td><td>–</td><td>Parameter 17-61 Feedback Signal Monitoring</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>91</td><td>AI54 set wrong</td><td>–</td><td>–</td><td>X</td><td>S202</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>–</td></tr>
+<tr><td>98</td><td>Clock fault</td><td>(X)</td><td>(X)</td><td>(X)</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>99</td><td>Locked rotor</td><td>–</td><td>X</td><td>X</td><td>Parameter 14-90 Fault Settings</td><td>Ignored</td><td>Ignored</td><td>Trip/Trip lock</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-814"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling selec**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ted in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|101|Speed moni-<br>tor|X|X|–|–|Ignored|Ignored|–||
-|102|Too many<br>CAN objects|||||||||
-|103|Illegal axis<br>num.|||||||||
-|104|Mixing fans|X|X|–|Parameter<br>14-53 Fan<br>Monitor|Ignored|Ignored|(Warning/<br>Trip)|–|
-|105|Error not reset||||–|||||
-|106|HOME not<br>done|||||||||
-|107|Home vel zero|||||||||
-|108|Position error|||||||||
-|109|Index not<br>found|||||||||
-|110|Unknown<br>cmd.|||||||||
-|111|SW end limit|||||||||
-|112|Unknown par.|||||||||
-|113|FC not en-<br>abled|||||||||
-|114|Too many<br>loops|||||||||
-|115|Par. save<br>failed|||||||||
-|116|Par. memory|||||||||
-|117|Progr. mem-<br>ory|||||||||
-|118|Reset by CPU|||||||||
-|119|User aborg|||||||||
-|121|No more SDO<br>channels|||||||||
-|122|Mot. rotat. un-<br>exp.|–|X|–|–|||||
-|123|Check motor<br>model|–|X|–|–|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>101</td><td>Speed moni-tor</td><td>X</td><td>X</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>–</td><td></td></tr>
+<tr><td>102</td><td>Too many CAN objects</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>103</td><td>Illegal axis num.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>104</td><td>Mixing fans</td><td>X</td><td>X</td><td>–</td><td>Parameter 14-53 Fan Monitor</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+<tr><td>105</td><td>Error not reset</td><td></td><td></td><td></td><td>–</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>106</td><td>HOME not done</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>107</td><td>Home vel zero</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>108</td><td>Position error</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>109</td><td>Index not found</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>110</td><td>Unknown cmd.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>111</td><td>SW end limit</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>112</td><td>Unknown par.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>113</td><td>FC not en-abled</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>114</td><td>Too many loops</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>115</td><td>Par. save failed</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>116</td><td>Par. memory</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>117</td><td>Progr. mem-ory</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>118</td><td>Reset by CPU</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>119</td><td>User aborg</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>121</td><td>No more SDO channels</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>122</td><td>Mot. rotat. un-exp.</td><td>–</td><td>X</td><td>–</td><td>–</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>123</td><td>Check motor model</td><td>–</td><td>X</td><td>–</td><td>–</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-815"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**|**Alarm/**|**Parameter ref-**|**Emergency**|**mode alarm**|**han-**|**Warranty-**|
-|---|---|---|---|---|---|---|---|---|---|
-||||**trip**|**trip lock**|**erence**|**dling selec**<br>Emergency<br>**Critical alar**|**ted in param**<br>Mode Alarm<br>**ms cause a t**|**eter**24-09<br>Handling**.**<br>**rip**|**affecting**<br>**alarms in**<br>**emergency**<br>|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|124|User alert|(X)|(X)|(X)|Parameter<br>group13-9*<br>User Defined<br>Alerts|Ignored|Ignored|(Warning/<br>Trip)|–|
-|125|HW end limit|||||||||
-|128|Enc. inc/abs<br>res.|||||||||
-|129|I2C comm.<br>failure|X|–|–|–|–|–|–|–|
-|144|Inrush supply|–|–|–|–|–|–|–|–|
-|145|Ext. SCR dis-<br>able|–|X|–|–|–|–|–|–|
-|146|Mains voltage|X|X|–|–|–|–|–|–|
-|147|Mains fre-<br>quency|X|X|–|–|–|–|–|–|
-|148|System temp|X|X|–|–|–|–|–|–|
-|149|Too many in-<br>ter.|||||||||
-|150|No ext. 24V|||||||||
-|151|GOSUB>limit|||||||||
-|152|Return @ limit|||||||||
-|154|D.out over-<br>load|||||||||
-|155|LINK failed|||||||||
-|156|Illegal double<br>arg.|||||||||
-|157|Power limit<br>mot.|–|X|–|Parameter<br>4-80 Power<br>Limit Func.<br>Motor Mode,<br>parameter4-82<br>Power Limit<br>Motor Mode|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>124</td><td>User alert</td><td>(X)</td><td>(X)</td><td>(X)</td><td>Parameter group 13-9* User Defined Alerts</td><td>Ignored</td><td>Ignored</td><td>(Warning/Trip)</td><td>–</td></tr>
+<tr><td>125</td><td>HW end limit</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>128</td><td>Enc. inc/abs res.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>129</td><td>I2C comm. failure</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>144</td><td>Inrush supply</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>145</td><td>Ext. SCR dis-able</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>146</td><td>Mains voltage</td><td>X</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>147</td><td>Mains fre-quency</td><td>X</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>148</td><td>System temp</td><td>X</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>149</td><td>Too many in-ter.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>150</td><td>No ext. 24V</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>151</td><td>GOSUB&gt;limit</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>152</td><td>Return @ limit</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>154</td><td>D.out over-load</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>155</td><td>LINK failed</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>156</td><td>Illegal double arg.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>157</td><td>Power limit mot.</td><td>–</td><td>X</td><td>–</td><td>Parameter 4-80 Power Limit Func. Motor Mode, parameter 4-82 Power Limit Motor Mode</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-816"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling select**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ed in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|158|Power limit<br>gen.|–|X|–|Parameter<br>4-81 Power<br>Limit Func.<br>Generator<br>Mode,<br>parameter<br>4-83 Power<br>Limit Generator<br>Mode|||||
-|160|Internal Intr.<br>error|||||||||
-|161|Feedback not<br>ready|X|–|–|–|–|–|–|–|
-|162|Memory error|–|–|–|–|–|–|–|–|
-|163|ATEX ETR<br>cur.lim.warnin<br>g|X|–|–|–|–|–|–|–|
-|164|ATEX ETR<br>cur.lim.alarm|–|X|–|–|–|–|–|–|
-|165|ATEX ETR<br>freq.lim.warni<br>ng|X|–|–|–|–|–|–|–|
-|166|ATEX ETR<br>freq.lim.alarm|–|X|–|–|–|–|–|–|
-|170|Array size<br>(DIM)|||||||||
-|171|Array too<br>small|||||||||
-|175|Out of array<br>mem.|||||||||
-|176|Wrong array<br>size|||||||||
-|179|WAITNDX TO.|||||||||
-|180|API error|||||||||
-|181|OEM error|||||||||
-|182|WD error [No]|||||||||
-|184|ONTIME ><br>limit|||||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>158</td><td>Power limit gen.</td><td>–</td><td>X</td><td>–</td><td>Parameter 4-81 Power Limit Func. Generator Mode, parameter 4-83 Power Limit Generator Mode</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>160</td><td>Internal Intr. error</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>161</td><td>Feedback not ready</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>162</td><td>Memory error</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>163</td><td>ATEX ETR cur.lim.warnin g</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>164</td><td>ATEX ETR cur.lim.alarm</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>165</td><td>ATEX ETR freq.lim.warni ng</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>166</td><td>ATEX ETR freq.lim.alarm</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>170</td><td>Array size (DIM)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>171</td><td>Array too small</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>175</td><td>Out of array mem.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>176</td><td>Wrong array size</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>179</td><td>WAITNDX TO.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>180</td><td>API error</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>181</td><td>OEM error</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>182</td><td>WD error [No]</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>184</td><td>ONTIME &gt; limit</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0816-03.png){width=701px}
 
 <span id="page-817"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling select**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ed in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|187|Out of mem-<br>ory|||||||||
-|188|CAN guarding<br>error|||||||||
-|189|CAN send-re-<br>ceive error|||||||||
-|190|Memory<br>locked|||||||||
-|191|Ill. cam array|||||||||
-|192|Encoder error|||||||||
-|193|Stack over-<br>flow|||||||||
-|194|Out of dyn.<br>mem|||||||||
-|195|Too many test<br>indices|||||||||
-|196|Code too old|||||||||
-|198|Limit sw. vio-<br>lation|||||||||
-|199|MCO app. er-<br>ror|||||||||
-|200|Emergency<br>mode|X|–|–|–|Ignored|Ignored|Warning|–|
-|201|Emerg. m was<br>active|X|–|–|–|Ignored|Ignored|Warning|–|
-|202|Emerg. m lim-<br>its exceeded|X|–|X|–|Ignored|Ignored|Warning|–|
-|209|Standby en-<br>coder failed|||||||||
-|210|Position track-<br>ing|X|X|–|Parameter<br>4-70 Position<br>Error Function,<br>parameter<br>4-71 Maximum<br>Position Error,<br>parameter4-72<br>Position Error<br>Timeout|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>187</td><td>Out of mem-ory</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>188</td><td>CAN guarding error</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>189</td><td>CAN send-re-ceive error</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>190</td><td>Memory locked</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>191</td><td>Ill. cam array</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>192</td><td>Encoder error</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>193</td><td>Stack over-flow</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>194</td><td>Out of dyn. mem</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>195</td><td>Too many test indices</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>196</td><td>Code too old</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>198</td><td>Limit sw. vio-lation</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>199</td><td>MCO app. er-ror</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>200</td><td>Emergency mode</td><td>X</td><td>–</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>201</td><td>Emerg. m was active</td><td>X</td><td>–</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>202</td><td>Emerg. m lim-its exceeded</td><td>X</td><td>–</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>209</td><td>Standby en-coder failed</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>210</td><td>Position track-ing</td><td>X</td><td>X</td><td>–</td><td>Parameter 4-70 Position Error Function, parameter 4-71 Maximum Position Error, parameter 4-72 Position Error Timeout</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-818"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling select**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ed in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|211|Position limit|X|X|–|Parameter<br>3-06 Minimum<br>Position,<br>parameter<br>3-07 Maximum<br>Position,<br>parameter4-73<br>Position Limit<br>Function|||||
-|212|Homing not<br>done|–|X|–|Parameter<br>17-80 Homing<br>Function|||||
-|213|Homing time-<br>out|–|X|–|Parameter<br>17-85 Homing<br>Timeout|||||
-|214|No sensor in-<br>put|–|X|–|–|||||
-|215|Start fwd/rev|X|X|–|Parameter4-74<br>Start Fwd/Rev<br>Function|||||
-|216|Touch time-<br>out|–|X|–|Parameter4-75<br>Touch Timeout|||||
-|217|Protection<br>mode|X|–|–|Parameter<br>14-90 Fault<br>Settings|Ignored|Ignored|Warning|–|
-|218|Stall limit|X|–|–|–|Ignored|Ignored|Warning|–|
-|220|Overload trip|X|–|–|–|–|–|–|–|
-|221|Bypass inter-<br>lock|–|X|–|–|–|–|–|–|
-|222|M2 open<br>failed|–|–|X|–|–|–|–|–|
-|223|M2 close<br>failed|–|–|X|–|–|–|–|–|
-|224|M3 open<br>failed|–|–|X|–|–|–|–|–|
-|225|Overload<br>X59/3-6|X|–|–|–|–|–|–|–|
-|226|M3 close<br>failed|–|–|X|–|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>211</td><td>Position limit</td><td>X</td><td>X</td><td>–</td><td>Parameter 3-06 Minimum Position, parameter 3-07 Maximum Position, parameter 4-73 Position Limit Function</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>212</td><td>Homing not done</td><td>–</td><td>X</td><td>–</td><td>Parameter 17-80 Homing Function</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>213</td><td>Homing time-out</td><td>–</td><td>X</td><td>–</td><td>Parameter 17-85 Homing Timeout</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>214</td><td>No sensor in-put</td><td>–</td><td>X</td><td>–</td><td>–</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>215</td><td>Start fwd/rev</td><td>X</td><td>X</td><td>–</td><td>Parameter 4-74 Start Fwd/Rev Function</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>216</td><td>Touch time-out</td><td>–</td><td>X</td><td>–</td><td>Parameter 4-75 Touch Timeout</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>217</td><td>Protection mode</td><td>X</td><td>–</td><td>–</td><td>Parameter 14-90 Fault Settings</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>218</td><td>Stall limit</td><td>X</td><td>–</td><td>–</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Warning</td><td>–</td></tr>
+<tr><td>220</td><td>Overload trip</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>221</td><td>Bypass inter-lock</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>222</td><td>M2 open failed</td><td>–</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>223</td><td>M2 close failed</td><td>–</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>224</td><td>M3 open failed</td><td>–</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>225</td><td>Overload X59/3-6</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>226</td><td>M3 close failed</td><td>–</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0818-03.png){width=701px}
 
 <span id="page-819"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling selec**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ted in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|227|Bypass com<br>error||||–|–|–|–|–|
-|228|APU low volt-<br>age|X|–|–|–|–|–|–|–|
-|229|Motor dis-<br>conn.|X|–|–|–|–|–|–|–|
-|230|Read failed|–|X|–|–|–|–|–|–|
-|231|Read com-<br>plete|–|X|–|–|–|–|–|–|
-|232|Reading...|–|X|–|–|–|–|–|–|
-|239|SAS file in-<br>valid|–|X|–|–|–|–|–|–|
-|240|Write failed|–|X|–|–|–|–|–|–|
-|241|Write com-<br>plete|–|X|–|–|–|–|–|–|
-|242|Writeing...|–|X|–|–|–|–|–|–|
-|243|Brake IGBT|(X)|(X)|(X)|Parameter2-13<br>Brake Power<br>Monitoring,<br>default[0] Off|Ignored|Ignored|Warning/<br>Trip|–|
-|244|Heat sink<br>temp|–|–|X|Parameter<br>14-90 Fault<br>Settings|Ignored|Ignored|Trip lock|X|
-|245|Heat sink sen-<br>sor|–|–|X|Parameter<br>14-90 Fault<br>Settings|Ignored|Ignored|Trip lock|X|
-|246|Pwr. card sup-<br>ply|–|–|X|–|Ignored|Ignored|Trip/Trip<br>lock|–|
-|247|Pwr. card<br>temp|–|–|X|Parameter<br>14-90 Fault<br>Settings|Ignored|Ignored|Trip lock|X|
-|248|Illegal PS con-<br>fig|–|–|X|–|Ignored|Ignored|Trip/Trip<br>lock|–|
-|249|Rect. low<br>temp.|X|–|–|–|–|–|–|––|
-|250|New spare<br>part|–|–|X|–|Ignored|Ignored|Trip lock|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>227</td><td>Bypass com error</td><td></td><td></td><td></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>228</td><td>APU low volt-age</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>229</td><td>Motor dis-conn.</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>230</td><td>Read failed</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>231</td><td>Read com-plete</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>232</td><td>Reading...</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>239</td><td>SAS file in-valid</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>240</td><td>Write failed</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>241</td><td>Write com-plete</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>242</td><td>Writeing...</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>243</td><td>Brake IGBT</td><td>(X)</td><td>(X)</td><td>(X)</td><td>Parameter 2-13 Brake Power Monitoring, default [0] Off</td><td>Ignored</td><td>Ignored</td><td>Warning/Trip</td><td>–</td></tr>
+<tr><td>244</td><td>Heat sink temp</td><td>–</td><td>–</td><td>X</td><td>Parameter 14-90 Fault Settings</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>X</td></tr>
+<tr><td>245</td><td>Heat sink sen-sor</td><td>–</td><td>–</td><td>X</td><td>Parameter 14-90 Fault Settings</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>X</td></tr>
+<tr><td>246</td><td>Pwr. card sup-ply</td><td>–</td><td>–</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip/Trip lock</td><td>–</td></tr>
+<tr><td>247</td><td>Pwr. card temp</td><td>–</td><td>–</td><td>X</td><td>Parameter 14-90 Fault Settings</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>X</td></tr>
+<tr><td>248</td><td>Illegal PS con-fig</td><td>–</td><td>–</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip/Trip lock</td><td>–</td></tr>
+<tr><td>249</td><td>Rect. low temp.</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>––</td></tr>
+<tr><td>250</td><td>New spare part</td><td>–</td><td>–</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0819-03.png){width=720px}
 
 <span id="page-820"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling selec**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ted in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|251|New type<br>code|–|X|X|–|Ignored|Ignored|Trip/Trip<br>lock|–|
-|252|Safe option<br>failure|–|–|–|–|–|–|–|–|
-|253|X49/9 over-<br>load|–|–|–|–|–|–|–|–|
-|254|X49/11 over-<br>load|–|–|–|–|–|–|–|–|
-|255|X49/7 over-<br>load|||||||||
-|260|AMA com-<br>plete|–|X|–|Parameter1-29<br>AMAconfig-<br>ured via field-<br>bus and started<br>via fieldbus<br>control word.|Ignored|Ignored|–|–|
-|273|BTM error|–|–|–|–|–|–|–|–|
-|280|Emcy m ser-<br>vice warning|X|–|–|–|–|–|–|–|
-|281|Emcy OPR un-<br>expected|X|–|–|–|–|–|–|–|
-|290|Connection to<br>one master is<br>lost|X|–|–|–|–|–|–|–|
-|300|Mains cont.<br>fault|–|–|X|Parameter<br>14-90 Fault<br>Settings|Ignored|Ignored|Trip lock|–|
-|301|SC cont. fault|–|–|–|–|–|–|–|–|
-|329|Torque<br>threshold|||||||||
-|421|FPC temp|–|X|–|–|–|–|–|–|
-|423|FPC updating|–|X|–|–|–|–|–|–|
-|424|FPC update<br>success|–|X|–|–|–|–|–|–|
-|425|FPC update<br>failure|–|–|X|–|–|–|–|–|
-|426|FPC config|–|–|X|–|–|–|–|–|
-|427|FPC supply|–|X|–|–|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>251</td><td>New type code</td><td>–</td><td>X</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip/Trip lock</td><td>–</td></tr>
+<tr><td>252</td><td>Safe option failure</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>253</td><td>X49/9 over-load</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>254</td><td>X49/11 over-load</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>255</td><td>X49/7 over-load</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>260</td><td>AMA com-plete</td><td>–</td><td>X</td><td>–</td><td>Parameter 1-29 AMA config-ured via field-bus and started via fieldbus control word.</td><td>Ignored</td><td>Ignored</td><td>–</td><td>–</td></tr>
+<tr><td>273</td><td>BTM error</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>280</td><td>Emcy m ser-vice warning</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>281</td><td>Emcy OPR un-expected</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>290</td><td>Connection to one master is lost</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>300</td><td>Mains cont. fault</td><td>–</td><td>–</td><td>X</td><td>Parameter 14-90 Fault Settings</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>–</td></tr>
+<tr><td>301</td><td>SC cont. fault</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>329</td><td>Torque threshold</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>421</td><td>FPC temp</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>423</td><td>FPC updating</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>424</td><td>FPC update success</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>425</td><td>FPC update failure</td><td>–</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>426</td><td>FPC config</td><td>–</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>427</td><td>FPC supply</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-821"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling selec**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ted in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|432|Inrush mode<br>error|–|X|–|–|–|–|–|–|
-|500<sup>(2), (3)</sup>|Stator S2|(X)|(X)|–|Parame-<br>ter45-00.0<br>Function|Ignored|Ignored|Ignored|–|
-|501|Load S2|(X)|(X)|–|Parame-<br>ter45-00.1<br>Function|Ignored|Ignored|Ignored|–|
-|502|Sensor 1 S2|(X)|(X)|–|Parame-<br>ter45-00.2<br>Function|Ignored|Ignored|Ignored|–|
-|503|Sensor 2 S2|(X)|(X)|–|Parame-<br>ter45-00.3<br>Function|Ignored|Ignored|Ignored|–|
-|504|Sensor 3 S2|(X)|(X)|–|Parame-<br>ter45-00.4<br>Function|Ignored|Ignored|Ignored|–|
-|505|Sensor 4 S2|(X)|(X)|–|Parame-<br>ter45-00.5<br>Function|Ignored|Ignored|Ignored|–|
-|506|Load low S2|(X)|(X)|–|Parame-<br>ter45-00.1<br>Function|Ignored|Ignored|Ignored|–|
-|507|Cavitation|(X)|–|–|Parame-<br>ter45-00.6<br>Function|Ignored|Ignored|Ignored|–|
-|510|Stator|(X)|(X)|–|Parame-<br>ter45-00.0<br>Function|Ignored|Ignored|Ignored|–|
-|511|Load|(X)|(X)|–|Parame-<br>ter45-00.1<br>Function|Ignored|Ignored|Ignored|–|
-|512|Sensor 1|(X)|(X)|–|Parame-<br>ter45-00.2<br>Function|Ignored|Ignored|Ignored|–|
-|513|Sensor 2|(X)|(X)|–|Parame-<br>ter45-00.3<br>Function|Ignored|Ignored|Ignored|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>432</td><td>Inrush mode error</td><td>–</td><td>X</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>500<sup>(2), (3)</sup></td><td>Stator S2</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.0 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>501</td><td>Load S2</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.1 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>502</td><td>Sensor 1 S2</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.2 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>503</td><td>Sensor 2 S2</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.3 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>504</td><td>Sensor 3 S2</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.4 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>505</td><td>Sensor 4 S2</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.5 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>506</td><td>Load low S2</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.1 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>507</td><td>Cavitation</td><td>(X)</td><td>–</td><td>–</td><td>Parame-<br>ter 45-00.6 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>510</td><td>Stator</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.0 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>511</td><td>Load</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.1 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>512</td><td>Sensor 1</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.2 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>513</td><td>Sensor 2</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.3 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-822"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling select**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ed in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**<br>|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|514|Sensor 3|(X)|(X)|–|Parame-<br>ter45-00.4<br>Function|Ignored|Ignored|Ignored|–|
-|515|Sensor 4|(X)|(X)|–|Parame-<br>ter45-00.5<br>Function|Ignored|Ignored|Ignored|–|
-|516|Load low|(X)|(X)|–|Parame-<br>ter45-00.1<br>Function|Ignored|Ignored|Ignored|–|
-|517|Cavitation|–|X|–|Parame-<br>ter45-00.6<br>Function|Ignored|Ignored|Ignored|–|
-|520|Stator thld at<br>max/min|(X)|–|–|–|–|–|–|–|
-|521|Load thld at<br>max/min|(X)|–|–|–|–|–|–|–|
-|522|Sensor 1 thld<br>at max/min|(X)|–|–|–|–|–|–|–|
-|523|Sensor 2 thld<br>at max/min|(X)|–|–|–|–|–|–|–|
-|524|Sensor 3 thld<br>at max/min|(X)|–|–|–|–|–|–|–|
-|525|Sensor 4 thld<br>at max/min|(X)|–|–|–|–|–|–|–|
-|527|Cavitation<br>thld at max/<br>min|(X)|–|–|Parame-<br>ter45-00.6<br>Function|–|–|–|–|
-|531|SineWave-<br>Filter S2|(X)|–|–|Parame-<br>ter49-00<br>Autonomous<br>Function|Ignored|Ignored|Ignored|–|
-|541|SineWave-<br>Filter|–|(X)|–|Parame-<br>ter49-00<br>Autonomous<br>Function|Ignored|Ignored|Ignored|–|
-|549|SWF out-<br>ofrange mea-<br>surement|(X)|–|–|Parame-<br>ter49-00<br>Autonomous<br>Function|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>514</td><td>Sensor 3</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.4 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>515</td><td>Sensor 4</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.5 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>516</td><td>Load low</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.1 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>517</td><td>Cavitation</td><td>–</td><td>X</td><td>–</td><td>Parame-<br>ter 45-00.6 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>520</td><td>Stator thld at max/min</td><td>(X)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>521</td><td>Load thld at max/min</td><td>(X)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>522</td><td>Sensor 1 thld at max/min</td><td>(X)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>523</td><td>Sensor 2 thld at max/min</td><td>(X)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>524</td><td>Sensor 3 thld at max/min</td><td>(X)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>525</td><td>Sensor 4 thld at max/min</td><td>(X)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>527</td><td>Cavitation thld at max/min</td><td>(X)</td><td>–</td><td>–</td><td>Parame-<br>ter 45-00.6 Function</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>531</td><td>SineWave-Filter S2</td><td>(X)</td><td>–</td><td>–</td><td>Parame-<br>ter 49-00 Autonomous Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>541</td><td>SineWave-Filter</td><td>–</td><td>(X)</td><td>–</td><td>Parame-<br>ter 49-00 Autonomous Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>549</td><td>SWF out-ofrange mea-surement</td><td>(X)</td><td>–</td><td>–</td><td>Parame-<br>ter 49-00 Autonomous Function</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-823"></span>
 
-|**#**|**Description**|**Warning**|**Alarm/**<br>**trip**|**Alarm/**<br>**trip lock**|**Parameter ref-**<br>**erence**|**Emergency**<br>**dling select**<br>Emergency<br>**Critical alar**|**mode alarm**<br>**ed in param**<br>Mode Alarm<br>**ms cause a t**|**han-**<br>**eter**24-09<br>Handling**.**<br>**rip**|**Warranty-**<br>**affecting**<br>**alarms in**<br>**emergency**|
-|---|---|---|---|---|---|---|---|---|---|
-|||||||**[0] Trip +**<br>**Reset**|**[1] Trip**|**[2] Test**|**mode**|
-|550|Sensor 1 low|(X)|(X)|–|Parame-<br>ter45-00.2<br>Function|Ignored|Ignored|Ignored|–|
-|551|Sensor 2 low|(X)|(X)|–|Parame-<br>ter45-00.3<br>Function|Ignored|Ignored|Ignored|–|
-|552|Sensor 3 low|(X)|(X)|–|Parame-<br>ter45-00.4<br>Function|Ignored|Ignored|Ignored|–|
-|553|Sensor 4 low|(X)|(X)|–|Parame-<br>ter45-00.5<br>Function|Ignored|Ignored|Ignored|–|
-|600|Thread timing|–|–|–|–|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>#</strong></th><th rowspan="2"><strong>Description</strong></th><th rowspan="2"><strong>Warning</strong></th><th rowspan="2"><strong>Alarm/trip</strong></th><th rowspan="2"><strong>Alarm/trip lock</strong></th><th rowspan="2"><strong>Parameter ref-erence</strong></th><th colspan="3"><strong>Emergency mode alarm han-</strong><br><strong>dling selected in parameter</strong> 24-09 Emergency Mode Alarm Handling<strong>. Critical alarms cause a trip</strong></th><th rowspan="2"><strong>Warranty-affecting alarms in emergency mode</strong></th></tr>
+<tr><td><strong>[0] Trip + Reset</strong></td><td><strong>[1] Trip</strong></td><td><strong>[2] Test</strong></td></tr>
+<tr><td>550</td><td>Sensor 1 low</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.2 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>551</td><td>Sensor 2 low</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.3 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>552</td><td>Sensor 3 low</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.4 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>553</td><td>Sensor 4 low</td><td>(X)</td><td>(X)</td><td>–</td><td>Parame-<br>ter 45-00.5 Function</td><td>Ignored</td><td>Ignored</td><td>Ignored</td><td>–</td></tr>
+<tr><td>600</td><td>Thread timing</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 _1) Cannot be auto reset via parameter_ 14-20 Reset Mode _._
 
@@ -417,21 +467,27 @@ A trip lock is an action when an alarm occurs, which could damage the drive or c
 
 **Table 94: Indicator Light**
 
-|Warning|Yellow|
-|---|---|
-|Alarm|Flashing red|
-|Trip locked|Yellow and red|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Warning</td><td>Yellow</td></tr>
+<tr><td>Alarm</td><td>Flashing red</td></tr>
+<tr><td>Trip locked</td><td>Yellow and red</td></tr>
+</table>
+</div>
 
 ## 8.1.4 Alarm Word, Warning Word, and Extended Status Word
 
 **Table 95: Description of Alarm Word**
 
-|**Bit**|**Hex**|**Dec**|**Alarm word**|**Alarm word 2**|**Alarm word 3**|
-|---|---|---|---|---|---|
-||||**Parameter**16-90 Alarm<br>Word|**Parameter**16-91 Alarm<br>Word 2|**Parameter**16-97 Alarm<br>Word 3|
-|0|00000001|1|Brake check (A28)|Servicetrip, read/ write|Temp. input error|
-|1|00000002|2|Pwr.card temp (A69)|Servicetrip, (reserved)|Memory module fault|
-|2|00000004|4|Ground fault (A14)|Servicetrip, typecode/<br>spare part|Internal fan error|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th rowspan="2"><strong>Hex</strong></th><th rowspan="2"><strong>Dec</strong></th><th><strong>Alarm word</strong></th><th><strong>Alarm word 2</strong></th><th><strong>Alarm word 3</strong></th></tr>
+<tr><td><strong>Parameter</strong> 16-90 Alarm Word</td><td><strong>Parameter</strong> 16-91 Alarm Word 2</td><td><strong>Parameter</strong> 16-97 Alarm Word 3</td></tr>
+<tr><td>0</td><td>00000001</td><td>1</td><td>Brake check (A28)</td><td>Servicetrip, read/ write</td><td>Temp. input error</td></tr>
+<tr><td>1</td><td>00000002</td><td>2</td><td>Pwr.card temp (A69)</td><td>Servicetrip, (reserved)</td><td>Memory module fault</td></tr>
+<tr><td>2</td><td>00000004</td><td>4</td><td>Ground fault (A14)</td><td>Servicetrip, typecode/spare part</td><td>Internal fan error</td></tr>
+</table>
+</div>
 
 ![](../_img/p0823-14.png){width=720px}
 
@@ -439,76 +495,82 @@ A trip lock is an action when an alarm occurs, which could damage the drive or c
 
 **Table 95: Description of Alarm Word -** (continued)
 
-|**Bit**|**Hex**|**Dec**|**Alarm word**|**Alarm word 2**|**Alarm word 3**|
-|---|---|---|---|---|---|
-||||**Parameter**16-90 Alarm<br>Word|**Parameter**16-91 Alarm<br>Word 2|**Parameter**16-97 Alarm<br>Word 3|
-|3|00000008|8|Ctrl.card temp (A65)|Servicetrip, (reserved)|Sync. fault|
-|4|00000010|16|Ctrl. word TO (A17)|Servicetrip, (reserved)|OPM fault|
-|5|00000020|32|Overcurrent (A13)|Reserved|–|
-|6|00000040|64|Torque limit (A12)|Reserved|Profibus converter in-<br>valid|
-|7|00000080|128|Motor th over (A11)|Reserved|–|
-|8|00000100|256|Motor ETR over (A10)|Reserved|–|
-|9|00000200|512|Inverter overld. (A9)|Discharge high|–|
-|10|00000400|1024|DC undervolt (A8)|Start failed|–|
-|11|00000800|2048|DC overvolt (A7)|Speed limit|–|
-|12|00001000|4096|Short circuit (A16)|External interlock|–|
-|13|00002000|8192|Inrush fault (A33)|Illegal option combi.|–|
-|14|00004000|16384|Mains ph. loss (A4)|No safety option|–|
-|15|00008000|32768|AMA not OK|Reserved|–|
-|16|00010000|65536|Live zero error (A2)|Reserved|–|
-|17|00020000|131072|Internal fault (A38)|KTY error|–|
-|18|00040000|262144|Brake overload (A26)|Fans error|–|
-|19|00080000|524288|U phase loss (A30)|ECB error|–|
-|20|00100000|1048576|V phase loss (A31)|Hoist mechanical brake<br>(A22)|–|
-|21|00200000|2097152|W phase loss (A32)|Reserved|–|
-|22|00400000|4194304|Fieldbus fault (A34)|Reserved|–|
-|23|00800000|8388608|24 V supply low (A47)|Reserved|–|
-|24|01000000|16777216|Mains failure (A36)|Reserved|–|
-|25|02000000|33554432|1.8 V supply low (A48)|Current limit (A59)|Emergency mode|
-|26|04000000|67108864|Brake resistor (A25)|Motor rotating unex-<br>pectedly (A122)|Sensor 4|
-|27|08000000|134217728|Brake IGBT (A27)|Reserved|Sensor 3|
-|28|10000000|268435456|Option change (A67)|Reserved|Sensor 2|
-|29|20000000|536870912|Drive initialized (A80)|Encoder loss (A90)|Sensor 1|
-|30|40000000|1073741824|Safe stop (A68)|PTC thermistor (A74)|Load|
-|31|80000000|2147483648|Mech. brake low (A63)|Dangerous failure (A72)|Stator|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th rowspan="2"><strong>Hex</strong></th><th rowspan="2"><strong>Dec</strong></th><th><strong>Alarm word</strong></th><th><strong>Alarm word 2</strong></th><th><strong>Alarm word 3</strong></th></tr>
+<tr><td><strong>Parameter</strong> 16-90 Alarm Word</td><td><strong>Parameter</strong> 16-91 Alarm Word 2</td><td><strong>Parameter</strong> 16-97 Alarm Word 3</td></tr>
+<tr><td>3</td><td>00000008</td><td>8</td><td>Ctrl.card temp (A65)</td><td>Servicetrip, (reserved)</td><td>Sync. fault</td></tr>
+<tr><td>4</td><td>00000010</td><td>16</td><td>Ctrl. word TO (A17)</td><td>Servicetrip, (reserved)</td><td>OPM fault</td></tr>
+<tr><td>5</td><td>00000020</td><td>32</td><td>Overcurrent (A13)</td><td>Reserved</td><td>–</td></tr>
+<tr><td>6</td><td>00000040</td><td>64</td><td>Torque limit (A12)</td><td>Reserved</td><td>Profibus converter in-valid</td></tr>
+<tr><td>7</td><td>00000080</td><td>128</td><td>Motor th over (A11)</td><td>Reserved</td><td>–</td></tr>
+<tr><td>8</td><td>00000100</td><td>256</td><td>Motor ETR over (A10)</td><td>Reserved</td><td>–</td></tr>
+<tr><td>9</td><td>00000200</td><td>512</td><td>Inverter overld. (A9)</td><td>Discharge high</td><td>–</td></tr>
+<tr><td>10</td><td>00000400</td><td>1024</td><td>DC undervolt (A8)</td><td>Start failed</td><td>–</td></tr>
+<tr><td>11</td><td>00000800</td><td>2048</td><td>DC overvolt (A7)</td><td>Speed limit</td><td>–</td></tr>
+<tr><td>12</td><td>00001000</td><td>4096</td><td>Short circuit (A16)</td><td>External interlock</td><td>–</td></tr>
+<tr><td>13</td><td>00002000</td><td>8192</td><td>Inrush fault (A33)</td><td>Illegal option combi.</td><td>–</td></tr>
+<tr><td>14</td><td>00004000</td><td>16384</td><td>Mains ph. loss (A4)</td><td>No safety option</td><td>–</td></tr>
+<tr><td>15</td><td>00008000</td><td>32768</td><td>AMA not OK</td><td>Reserved</td><td>–</td></tr>
+<tr><td>16</td><td>00010000</td><td>65536</td><td>Live zero error (A2)</td><td>Reserved</td><td>–</td></tr>
+<tr><td>17</td><td>00020000</td><td>131072</td><td>Internal fault (A38)</td><td>KTY error</td><td>–</td></tr>
+<tr><td>18</td><td>00040000</td><td>262144</td><td>Brake overload (A26)</td><td>Fans error</td><td>–</td></tr>
+<tr><td>19</td><td>00080000</td><td>524288</td><td>U phase loss (A30)</td><td>ECB error</td><td>–</td></tr>
+<tr><td>20</td><td>00100000</td><td>1048576</td><td>V phase loss (A31)</td><td>Hoist mechanical brake (A22)</td><td>–</td></tr>
+<tr><td>21</td><td>00200000</td><td>2097152</td><td>W phase loss (A32)</td><td>Reserved</td><td>–</td></tr>
+<tr><td>22</td><td>00400000</td><td>4194304</td><td>Fieldbus fault (A34)</td><td>Reserved</td><td>–</td></tr>
+<tr><td>23</td><td>00800000</td><td>8388608</td><td>24 V supply low (A47)</td><td>Reserved</td><td>–</td></tr>
+<tr><td>24</td><td>01000000</td><td>16777216</td><td>Mains failure (A36)</td><td>Reserved</td><td>–</td></tr>
+<tr><td>25</td><td>02000000</td><td>33554432</td><td>1.8 V supply low (A48)</td><td>Current limit (A59)</td><td>Emergency mode</td></tr>
+<tr><td>26</td><td>04000000</td><td>67108864</td><td>Brake resistor (A25)</td><td>Motor rotating unex-pectedly (A122)</td><td>Sensor 4</td></tr>
+<tr><td>27</td><td>08000000</td><td>134217728</td><td>Brake IGBT (A27)</td><td>Reserved</td><td>Sensor 3</td></tr>
+<tr><td>28</td><td>10000000</td><td>268435456</td><td>Option change (A67)</td><td>Reserved</td><td>Sensor 2</td></tr>
+<tr><td>29</td><td>20000000</td><td>536870912</td><td>Drive initialized (A80)</td><td>Encoder loss (A90)</td><td>Sensor 1</td></tr>
+<tr><td>30</td><td>40000000</td><td>1073741824</td><td>Safe stop (A68)</td><td>PTC thermistor (A74)</td><td>Load</td></tr>
+<tr><td>31</td><td>80000000</td><td>2147483648</td><td>Mech. brake low (A63)</td><td>Dangerous failure (A72)</td><td>Stator</td></tr>
+</table>
+</div>
 
 <span id="page-825"></span>
 
 **Table 96: Description of Warning Word**
 
-|**Bit**|**Hex**|**Dec**|**Warning word**|**Warning word 2**|**Warning word 3**|
-|---|---|---|---|---|---|
-||||**Parameter**16-92<br>Warning Word|**Parameter**16-93<br>Warning Word 2|**Parameter**16-98<br>Warning Word 3|
-|0|00000001|1|Brake check (W28)|Start delayed|Temp. input error|
-|1|00000002|2|Pwr.card temp (A69)|Stop delayed|–|
-|2|00000004|4|Earth fault (W14)|Reserved|Internal fan warning|
-|3|00000008|8|Ctrl.card temp (W65)|Reserved|–|
-|4|00000010|16|Ctrl. word TO (W17)|–|–|
-|5|00000020|32|Overcurrent (W13)|Reserved|Test MOC function|
-|6|00000040|64|Torque limit (W12)|Reserved|Profibus converter time<br>warning|
-|7|00000080|128|Motor th over (W11)|Reserved|EmcymodeActive|
-|8|00000100|256|Motor ETR over (W10)|Reserved|EmcymodeHasBeenAc-<br>tive|
-|9|00000200|512|Inverter Overld (W9)|Discharge high|EmcymodeLimits active|
-|10|00000400|1024|DC under volt (W8)|Multi-motor underload|EmcymodeSer-<br>viceRequest due to limits|
-|11|00000800|2048|DC over volt (W7)|Multi-motor overload|EmcymodeNotRedyTo-<br>Operate|
-|12|00001000|4096|DC voltage low (W6)|Compressor interlock|CBM Reserved|
-|13|00002000|8192|DC voltage high (W5)|Mechanical brake sliding|CBM Reserved|
-|14|00004000|16384|Mains ph. loss (W4)|Safe option warning|CBM Reserved|
-|15|00008000|32768|No motor (W3)|Auto DC braking|CBM Reserved|
-|16|00010000|65536|Live zero error (W2)|–|CBM Reserved|
-|17|00020000|131072|10 V low (W1)|KTY warn|CBM Reserved|
-|18|00040000|262144|Brake overload (W26)|Fans warn|Load low S2|
-|19|00080000|524288|Brake resistor (W25)|ECB warn|Load low|
-|20|00100000|1048576|Brake IGBT (W27)|Hoist mechanical brake<br>(W22)|Sensor 4 S2|
-|21|00200000|2097152|Speed limit (W49)|Reserved|Sensor 4|
-|22|00400000|4194304|Fieldbus fault (W34)|Reserved|Sensor 3 S2|
-|23|00800000|8388608|24 V supply low (W47)|Reserved|Sensor 3|
-|24|01000000|16777216|Mains failure (W36)|Reserved|Sensor 2 S2|
-|25|02000000|33554432|Current limit (W59)|Power Limit Motor|Sensor 2|
-|26|04000000|67108864|Low temp (W66)|Power Limit Generator|Sensor 1 S2|
-|27|08000000|134217728|Voltage limit (W64)|Reserved|Sensor 1|
-|28|10000000|268435456|Encoder loss (W90)|Reserved|Load S2|
-|29|20000000|536870912|Output freq. lim. (W62)|BackEMF too high|Load|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th rowspan="2"><strong>Hex</strong></th><th rowspan="2"><strong>Dec</strong></th><th><strong>Warning word</strong></th><th><strong>Warning word 2</strong></th><th><strong>Warning word 3</strong></th></tr>
+<tr><td><strong>Parameter</strong> 16-92 Warning Word</td><td><strong>Parameter</strong> 16-93 Warning Word 2</td><td><strong>Parameter</strong> 16-98 Warning Word 3</td></tr>
+<tr><td>0</td><td>00000001</td><td>1</td><td>Brake check (W28)</td><td>Start delayed</td><td>Temp. input error</td></tr>
+<tr><td>1</td><td>00000002</td><td>2</td><td>Pwr.card temp (A69)</td><td>Stop delayed</td><td>–</td></tr>
+<tr><td>2</td><td>00000004</td><td>4</td><td>Earth fault (W14)</td><td>Reserved</td><td>Internal fan warning</td></tr>
+<tr><td>3</td><td>00000008</td><td>8</td><td>Ctrl.card temp (W65)</td><td>Reserved</td><td>–</td></tr>
+<tr><td>4</td><td>00000010</td><td>16</td><td>Ctrl. word TO (W17)</td><td>–</td><td>–</td></tr>
+<tr><td>5</td><td>00000020</td><td>32</td><td>Overcurrent (W13)</td><td>Reserved</td><td>Test MOC function</td></tr>
+<tr><td>6</td><td>00000040</td><td>64</td><td>Torque limit (W12)</td><td>Reserved</td><td>Profibus converter time warning</td></tr>
+<tr><td>7</td><td>00000080</td><td>128</td><td>Motor th over (W11)</td><td>Reserved</td><td>EmcymodeActive</td></tr>
+<tr><td>8</td><td>00000100</td><td>256</td><td>Motor ETR over (W10)</td><td>Reserved</td><td>EmcymodeHasBeenAc-tive</td></tr>
+<tr><td>9</td><td>00000200</td><td>512</td><td>Inverter Overld (W9)</td><td>Discharge high</td><td>EmcymodeLimits active</td></tr>
+<tr><td>10</td><td>00000400</td><td>1024</td><td>DC under volt (W8)</td><td>Multi-motor underload</td><td>EmcymodeSer-viceRequest due to limits</td></tr>
+<tr><td>11</td><td>00000800</td><td>2048</td><td>DC over volt (W7)</td><td>Multi-motor overload</td><td>EmcymodeNotRedyTo-Operate</td></tr>
+<tr><td>12</td><td>00001000</td><td>4096</td><td>DC voltage low (W6)</td><td>Compressor interlock</td><td>CBM Reserved</td></tr>
+<tr><td>13</td><td>00002000</td><td>8192</td><td>DC voltage high (W5)</td><td>Mechanical brake sliding</td><td>CBM Reserved</td></tr>
+<tr><td>14</td><td>00004000</td><td>16384</td><td>Mains ph. loss (W4)</td><td>Safe option warning</td><td>CBM Reserved</td></tr>
+<tr><td>15</td><td>00008000</td><td>32768</td><td>No motor (W3)</td><td>Auto DC braking</td><td>CBM Reserved</td></tr>
+<tr><td>16</td><td>00010000</td><td>65536</td><td>Live zero error (W2)</td><td>–</td><td>CBM Reserved</td></tr>
+<tr><td>17</td><td>00020000</td><td>131072</td><td>10 V low (W1)</td><td>KTY warn</td><td>CBM Reserved</td></tr>
+<tr><td>18</td><td>00040000</td><td>262144</td><td>Brake overload (W26)</td><td>Fans warn</td><td>Load low S2</td></tr>
+<tr><td>19</td><td>00080000</td><td>524288</td><td>Brake resistor (W25)</td><td>ECB warn</td><td>Load low</td></tr>
+<tr><td>20</td><td>00100000</td><td>1048576</td><td>Brake IGBT (W27)</td><td>Hoist mechanical brake (W22)</td><td>Sensor 4 S2</td></tr>
+<tr><td>21</td><td>00200000</td><td>2097152</td><td>Speed limit (W49)</td><td>Reserved</td><td>Sensor 4</td></tr>
+<tr><td>22</td><td>00400000</td><td>4194304</td><td>Fieldbus fault (W34)</td><td>Reserved</td><td>Sensor 3 S2</td></tr>
+<tr><td>23</td><td>00800000</td><td>8388608</td><td>24 V supply low (W47)</td><td>Reserved</td><td>Sensor 3</td></tr>
+<tr><td>24</td><td>01000000</td><td>16777216</td><td>Mains failure (W36)</td><td>Reserved</td><td>Sensor 2 S2</td></tr>
+<tr><td>25</td><td>02000000</td><td>33554432</td><td>Current limit (W59)</td><td>Power Limit Motor</td><td>Sensor 2</td></tr>
+<tr><td>26</td><td>04000000</td><td>67108864</td><td>Low temp (W66)</td><td>Power Limit Generator</td><td>Sensor 1 S2</td></tr>
+<tr><td>27</td><td>08000000</td><td>134217728</td><td>Voltage limit (W64)</td><td>Reserved</td><td>Sensor 1</td></tr>
+<tr><td>28</td><td>10000000</td><td>268435456</td><td>Encoder loss (W90)</td><td>Reserved</td><td>Load S2</td></tr>
+<tr><td>29</td><td>20000000</td><td>536870912</td><td>Output freq. lim. (W62)</td><td>BackEMF too high</td><td>Load</td></tr>
+</table>
+</div>
 
 ![](../_img/p0825-03.png){width=720px}
 
@@ -516,65 +578,77 @@ A trip lock is an action when an alarm occurs, which could damage the drive or c
 
 **Table 96: Description of Warning Word -** (continued)
 
-|**Bit**|**Hex**|**Dec**|**Warning word**|**Warning word 2**|**Warning word 3**|
-|---|---|---|---|---|---|
-||||**Parameter**16-92|**Parameter**16-93|**Parameter**16-98|
-||||Warning Word|Warning Word 2|Warning Word 3|
-|30|40000000|1073741824|Safe stop (W68)|PTC thermistor (W74)|Stator S2|
-|31|80000000|2147483648|Extended status word|–|Stator|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th rowspan="2"><strong>Hex</strong></th><th rowspan="2"><strong>Dec</strong></th><th><strong>Warning word</strong></th><th><strong>Warning word 2</strong></th><th><strong>Warning word 3</strong></th></tr>
+<tr><td><strong>Parameter</strong> 16-92 Warning Word</td><td><strong>Parameter</strong> 16-93 Warning Word 2</td><td><strong>Parameter</strong> 16-98 Warning Word 3</td></tr>
+<tr><td>30</td><td>40000000</td><td>1073741824</td><td>Safe stop (W68)</td><td>PTC thermistor (W74)</td><td>Stator S2</td></tr>
+<tr><td>31</td><td>80000000</td><td>2147483648</td><td>Extended status word</td><td>–</td><td>Stator</td></tr>
+</table>
+</div>
 
 **Table 97: Description of Extended Status Word**
 
-|**Bit**|**Hex**|**Dec**|**Ext. status word**<br>**Parameter**16-94 Ext.<br>Status Word|**Ext. status word 2**<br>**Parameter**16-95 Ext.<br>Status Word 2|**Ext. status word 3**<br>**Parameter**16-99 Ext.<br>Status Word 3|
-|---|---|---|---|---|---|
-|**Extended Status Word**||||||
-|0|00000001|1|Ramping|Off|High pressure stop|
-|1|00000002|2|AMA running|Hand/auto|Low pressure stop|
-|2|00000004|4|Start CW/CCW<br>start_possible is active,<br>when the DI selections<br>[12] OR [13] are active<br>and the requested direc-<br>tion matches the refer-<br>ence sign|PROFIBUS OFF1 active|Defrost|
-|3|00000008|8|Slow down<br>slow down command ac-<br>tive, for example via CTW<br>bit 11 or DI|PROFIBUS OFF2 active|Pre/post lube|
-|4|00000010|16|Catch up<br>catch up command ac-<br>tive, for example via CTW<br>bit 12 or DI|PROFIBUS OFF3 active|User-defined alerts|
-|5|00000020|32|Feedback high<br>feedback >parameter<br>4-57 Warning Feedback<br>High|Relay 123 active|–|
-|6|00000040|64|Feedback<br>low feedback <para-<br>meter4-56 Warning<br>Feedback Low|Start prevented|–|
-|7|00000080|128|Output current high<br>current >parameter4-51<br>Warning Current High|Control ready|–|
-|8|00000100|256|Output current low<br>current <parameter4-50<br>Warning Current Low|Drive ready|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th rowspan="2"><strong>Hex</strong></th><th rowspan="2"><strong>Dec</strong></th><th><strong>Ext. status word</strong></th><th><strong>Ext. status word 2</strong></th><th><strong>Ext. status word 3</strong></th></tr>
+<tr><td><strong>Parameter</strong> 16-94 Ext. Status Word</td><td><strong>Parameter</strong> 16-95 Ext. Status Word 2</td><td><strong>Parameter</strong> 16-99 Ext. Status Word 3</td></tr>
+<tr><td colspan="6"><strong>Extended Status Word</strong></td></tr>
+<tr><td>0</td><td>00000001</td><td>1</td><td>Ramping</td><td>Off</td><td>High pressure stop</td></tr>
+<tr><td>1</td><td>00000002</td><td>2</td><td>AMA running</td><td>Hand/auto</td><td>Low pressure stop</td></tr>
+<tr><td>2</td><td>00000004</td><td>4</td><td>Start CW/CCW start_possible is active, when the DI selections [12] OR [13] are active and the requested direc-tion matches the refer-ence sign</td><td>PROFIBUS OFF1 active</td><td>Defrost</td></tr>
+<tr><td>3</td><td>00000008</td><td>8</td><td>Slow down<br>slow down command ac-tive, for example via CTW bit 11 or DI</td><td>PROFIBUS OFF2 active</td><td>Pre/post lube</td></tr>
+<tr><td>4</td><td>00000010</td><td>16</td><td>Catch up<br>catch up command ac-tive, for example via CTW bit 12 or DI</td><td>PROFIBUS OFF3 active</td><td>User-defined alerts</td></tr>
+<tr><td>5</td><td>00000020</td><td>32</td><td>Feedback high<br>feedback &gt;parameter 4-57 Warning Feedback High</td><td>Relay 123 active</td><td>–</td></tr>
+<tr><td>6</td><td>00000040</td><td>64</td><td>Feedback<br>low feedback &lt;para-meter 4-56 Warning Feedback Low</td><td>Start prevented</td><td>–</td></tr>
+<tr><td>7</td><td>00000080</td><td>128</td><td>Output current high current &gt;parameter 4-51 Warning Current High</td><td>Control ready</td><td>–</td></tr>
+<tr><td>8</td><td>00000100</td><td>256</td><td>Output current low current &lt;parameter 4-50 Warning Current Low</td><td>Drive ready</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-827"></span>
 
 **Table 97: Description of Extended Status Word -** (continued)
 
-|**Bit**|**Hex**|**Dec**|**Ext. status word**|**Ext. status word 2**|**Ext. status word 3**|
-|---|---|---|---|---|---|
-||||**Parameter**16-94 Ext.<br>Status Word|**Parameter**16-95 Ext.<br>Status Word 2|**Parameter**16-99 Ext.<br>Status Word 3|
-|9|00000200|512|Output freq high<br>speed >parameter4-53<br>Warning Speed High|Quick stop|–|
-|10|00000400|1024|Output freq low<br>speed <parameter4-52<br>Warning Speed Low|DC brake|–|
-|11|00000800|2048|Brake check OK<br>Brake test NOT OK|Stop|–|
-|12|00001000|4096|Braking max.<br>BrakePower > parameter<br>2-12 Brake Power Limit<br>[kW]|Standby|–|
-|13|00002000|8192|Braking|Freeze output request|–|
-|14|00004000|16384|Out of speed range|Freeze output|–|
-|15|00008000|32768|OVC active|Jog request|–|
-|16|00010000|65536|AC brake|Jog|–|
-|17|00020000|131072|Password timelock<br>number of allowed pass-<br>word trials exceeded -<br>timelock active|Start request|–|
-|18|00040000|262144|Password protection<br>0-61 = ALL_NO_ACCESS<br>OR<br>BUS_NO_ACCESS OR<br>BUS_READONLY|Start|–|
-|19|00080000|524288|Reference high<br>reference >parameter<br>4-55 Warning Reference<br>High|Start applied|–|
-|20|00100000|1048576|Reference low<br>Reference <parameter<br>4-54 Warning Reference<br>Low|Start delay|–|
-|21|00200000|2097152|Local reference<br>Reference site = REMOTE<br>-> auto on pressed & ac-<br>tive|Sleep|–|
-|22|00400000|4194304|Protection mode|Sleep boost|–|
-|23|00800000|8388608|Unused|Running/pipe filling|–|
-|24|01000000|16777216|Unused|Drive bypass|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th rowspan="2"><strong>Hex</strong></th><th rowspan="2"><strong>Dec</strong></th><th><strong>Ext. status word</strong></th><th><strong>Ext. status word 2</strong></th><th><strong>Ext. status word 3</strong></th></tr>
+<tr><td><strong>Parameter</strong> 16-94 Ext. Status Word</td><td><strong>Parameter</strong> 16-95 Ext. Status Word 2</td><td><strong>Parameter</strong> 16-99 Ext. Status Word 3</td></tr>
+<tr><td>9</td><td>00000200</td><td>512</td><td>Output freq high<br>speed &gt;parameter 4-53 Warning Speed High</td><td>Quick stop</td><td>–</td></tr>
+<tr><td>10</td><td>00000400</td><td>1024</td><td>Output freq low<br>speed &lt;parameter 4-52 Warning Speed Low</td><td>DC brake</td><td>–</td></tr>
+<tr><td>11</td><td>00000800</td><td>2048</td><td>Brake check OK<br>Brake test NOT OK</td><td>Stop</td><td>–</td></tr>
+<tr><td>12</td><td>00001000</td><td>4096</td><td>Braking max. BrakePower &gt; parameter 2-12 Brake Power Limit [kW]</td><td>Standby</td><td>–</td></tr>
+<tr><td>13</td><td>00002000</td><td>8192</td><td>Braking</td><td>Freeze output request</td><td>–</td></tr>
+<tr><td>14</td><td>00004000</td><td>16384</td><td>Out of speed range</td><td>Freeze output</td><td>–</td></tr>
+<tr><td>15</td><td>00008000</td><td>32768</td><td>OVC active</td><td>Jog request</td><td>–</td></tr>
+<tr><td>16</td><td>00010000</td><td>65536</td><td>AC brake</td><td>Jog</td><td>–</td></tr>
+<tr><td>17</td><td>00020000</td><td>131072</td><td>Password timelock number of allowed pass-word trials exceeded -timelock active</td><td>Start request</td><td>–</td></tr>
+<tr><td>18</td><td>00040000</td><td>262144</td><td>Password protection 0-61 = ALL_NO_ACCESS OR<br>BUS_NO_ACCESS OR BUS_READONLY</td><td>Start</td><td>–</td></tr>
+<tr><td>19</td><td>00080000</td><td>524288</td><td>Reference high reference &gt;parameter 4-55 Warning Reference High</td><td>Start applied</td><td>–</td></tr>
+<tr><td>20</td><td>00100000</td><td>1048576</td><td>Reference low<br>Reference &lt;parameter 4-54 Warning Reference Low</td><td>Start delay</td><td>–</td></tr>
+<tr><td>21</td><td>00200000</td><td>2097152</td><td>Local reference Reference site = REMOTE -&gt; auto on pressed &amp; ac-tive</td><td>Sleep</td><td>–</td></tr>
+<tr><td>22</td><td>00400000</td><td>4194304</td><td>Protection mode</td><td>Sleep boost</td><td>–</td></tr>
+<tr><td>23</td><td>00800000</td><td>8388608</td><td>Unused</td><td>Running/pipe filling</td><td>–</td></tr>
+<tr><td>24</td><td>01000000</td><td>16777216</td><td>Unused</td><td>Drive bypass</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-828"></span>
 
 **Table 97: Description of Extended Status Word -** (continued)
 
-|**Bit**|**Hex**|**Dec**|**Ext. status word**|**Ext. status word 2**|**Ext. status word 3**|
-|---|---|---|---|---|---|
-||||**Parameter**16-94 Ext.<br>Status Word|**Parameter**16-95 Ext.<br>Status Word 2|**Parameter**16-99 Ext.<br>Status Word 3|
-|25|02000000|33554432|Unused|Emergency mode|–|
-|26|04000000|67108864|Unused|Extended interlock|–|
-|27|08000000|134217728|Unused|Emergency m limit ex-<br>ceeded|–|
-|28|10000000|268435456|Unused|FlyStart active|–|
-|29|20000000|536870912|Unused|–|–|
-|30|40000000|1073741824|Unused|–|–|
-|31|80000000|2147483648|Protection mode|No function|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th rowspan="2"><strong>Hex</strong></th><th rowspan="2"><strong>Dec</strong></th><th><strong>Ext. status word</strong></th><th><strong>Ext. status word 2</strong></th><th><strong>Ext. status word 3</strong></th></tr>
+<tr><td><strong>Parameter</strong> 16-94 Ext. Status Word</td><td><strong>Parameter</strong> 16-95 Ext. Status Word 2</td><td><strong>Parameter</strong> 16-99 Ext. Status Word 3</td></tr>
+<tr><td>25</td><td>02000000</td><td>33554432</td><td>Unused</td><td>Emergency mode</td><td>–</td></tr>
+<tr><td>26</td><td>04000000</td><td>67108864</td><td>Unused</td><td>Extended interlock</td><td>–</td></tr>
+<tr><td>27</td><td>08000000</td><td>134217728</td><td>Unused</td><td>Emergency m limit ex-ceeded</td><td>–</td></tr>
+<tr><td>28</td><td>10000000</td><td>268435456</td><td>Unused</td><td>FlyStart active</td><td>–</td></tr>
+<tr><td>29</td><td>20000000</td><td>536870912</td><td>Unused</td><td>–</td><td>–</td></tr>
+<tr><td>30</td><td>40000000</td><td>1073741824</td><td>Unused</td><td>–</td><td>–</td></tr>
+<tr><td>31</td><td>80000000</td><td>2147483648</td><td>Protection mode</td><td>No function</td><td>–</td></tr>
+</table>
+</div>
 
 The alarm words, warning words and extended status words can be read out via a serial bus or optional fieldbus for diagnostics. See also parameter 16-94 Ext. Status Word.

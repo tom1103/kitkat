@@ -2,26 +2,35 @@
 
 ### 1-70 Start Mode
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the start-up mode. This is done to initialize the VVC+ control core for previously free-running motor. Both selections estimate the speed and angle. Active for PM and SynRM motors in VVC+ only.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Rotor detection|Estimates the electrical angle of the rotor and uses this as a<br>starting point. Standard selection for automation applications.|
-|[1]|Parking|The parking function applies DC current across the stator winding<br>and rotates the rotor to electrical 0 position (typically selected for<br>HVAC applications). Parking current and time are configured in<br>parameter2-06 Parking Currentand parameter2-07 Parking Time.|
-|[2]|Rotor det. w/parking|Combining rotor detection with the parking function.|
-|[4]|Rotor detection II|Estimates the electrical angle of the rotor by sending out test<br>pulses. If the motor is restarted in less than 1.0 s, this function<br>does a 2nd measurement. If movement is detected, the start will<br>be delayed for maximum 10 s.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Rotor detection</td><td>Estimates the electrical angle of the rotor and uses this as a starting point. Standard selection for automation applications.</td></tr>
+<tr><td>[1]</td><td>Parking</td><td>The parking function applies DC current across the stator winding and rotates the rotor to electrical 0 position (typically selected for HVAC applications). Parking current and time are configured in parameter 2-06 Parking Current and parameter 2-07 Parking Time.</td></tr>
+<tr><td>[2]</td><td>Rotor det. w/parking</td><td>Combining rotor detection with the parking function.</td></tr>
+<tr><td>[4]</td><td>Rotor detection II</td><td>Estimates the electrical angle of the rotor by sending out test pulses. If the motor is restarted in less than 1.0 s, this function does a 2nd measurement. If movement is detected, the start will be delayed for maximum 10 s.</td></tr>
+</table>
+</div>
 
 ### 1-71 Start Delay
 
-|**Default value:**|00 s|**Parameter type:**|Range, 0 - 300 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>00 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 300 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the time delay between the start command and the time when the drive supplies the power to the motor. This parameter refers to the start function selected in parameter 1-72 Start Function. Enter the time delay required before commencing acceleration.
 
@@ -47,17 +56,20 @@ Enter the time delay between the start command and the time when the drive suppl
 
 This function makes it possible to catch a freely spinning motor, for example, coasted because of mains dropout. When parameter 1-73 Flying Start is enabled, parameter 1-71 Start Delay has no function. Search direction for flying start is linked to the setting in parameter 4-10 Motor Speed Direction. [0] Clockwise: Flying start searches in clockwise direction. If not successful, a DC brake is carried out. [2] Both Directions: The flying start first searches in the direction determined by the last reference (direction). If the speed is not found, flying start searches in the other direction. If not successful, a DC brake activates in the time set in parameter 2-02 DC Braking Time. Start then takes place from 0 Hz.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Disabled|No function.|
-|[1]|Enabled|Enable after coast.|
-|[2]|Enabled always|Enable at every start.|
-|[3]|Enabled ref. dir.|Enable after coast, search in reference direction only.|
-|[4]|Enab. always ref. dir.|Enable at every start, search in reference direction only.|
-|[11]|v2 Enabled|Enable flying start version 2, after coast.|
-|[12]|v2 Enabled Always|Enable flying start version 2, at every start.|
-|[13]|v2 Enabled Ref. Dir.|Enable flying start version 2, after coast, search in reference<br>direction only.|
-|[14]|v2 Enab. Alw. Ref. Dir.|Enable flying start version 2, OK at every start, search in reference<br>direction only.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td>No function.</td></tr>
+<tr><td>[1]</td><td>Enabled</td><td>Enable after coast.</td></tr>
+<tr><td>[2]</td><td>Enabled always</td><td>Enable at every start.</td></tr>
+<tr><td>[3]</td><td>Enabled ref. dir.</td><td>Enable after coast, search in reference direction only.</td></tr>
+<tr><td>[4]</td><td>Enab. always ref. dir.</td><td>Enable at every start, search in reference direction only.</td></tr>
+<tr><td>[11]</td><td>v2 Enabled</td><td>Enable flying start version 2, after coast.</td></tr>
+<tr><td>[12]</td><td>v2 Enabled Always</td><td>Enable flying start version 2, at every start.</td></tr>
+<tr><td>[13]</td><td>v2 Enabled Ref. Dir.</td><td>Enable flying start version 2, after coast, search in reference direction only.</td></tr>
+<tr><td>[14]</td><td>v2 Enab. Alw. Ref. Dir.</td><td>Enable flying start version 2, OK at every start, search in reference direction only.</td></tr>
+</table>
+</div>
 
 <span id="page-105"></span>
 
@@ -83,11 +95,13 @@ Current limitations of the flying-start principle used for PM motors:
 
 ### 1-77 Compressor Start Max Speed [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-13 Motor|
-|---|---|---|---|
-||||Speed High Limit [RPM]|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint 16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-13 Motor Speed High Limit [RPM]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint 16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 - **NOTE:** Parameter 1-77 Compressor Start Max Speed [RPM] has no effect when parameter 1-10 Motor Construction = [1] PM, non-salient SPM.
 
@@ -95,11 +109,13 @@ The parameter enables high starting torque. This is a function where the current
 
 ### 1-78 Compressor Start Max Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-14 Motor|
-|---|---|---|---|
-||||Speed High Limit [Hz]|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-14 Motor Speed High Limit [Hz]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-106"></span>
 
@@ -109,10 +125,13 @@ The parameter enables high starting torque. This is a function where the current
 
 ### 1-79 Compressor Start Max Time to Trip
 
-|**Default value:**|0 s|**Parameter type:**|Range, 0 - 3600.0 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 3600.0 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 - **NOTE:** Parameter 1-79 Compressor Start Max Time to Trip has no effect when parameter 1-10 Motor Construction = [1] PM, non-salient SPM.
 

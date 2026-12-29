@@ -128,11 +128,14 @@ When the bypass is operational, DC-link capacitors that have not been reformed c
 
 **Table 27: Bypass Storage Duration and Reforming Recommendations**
 
-|**Storage duration**|**Reforming guideline**|
-|---|---|
-|Under 2 years|No reforming required. Connect to mains voltage.|
-|2–3 years|Connect to mains voltage and wait a minimum of 30 minutes before loading the bypass.|
-|Over 3 years|Using a DC supply connected directly to the DC-link terminals of the bypass, ramp up the voltage 0–<br>100% of DC-bus voltage in increments of 25%, 50%, 75%, and 100% rated voltage under no load for<br>30 minutes at each increment. See Figure<br>12<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Storage duration</strong></th><th><strong>Reforming guideline</strong></th></tr>
+<tr><td>Under 2 years</td><td>No reforming required. Connect to mains voltage.</td></tr>
+<tr><td>2–3 years</td><td>Connect to mains voltage and wait a minimum of 30 minutes before loading the bypass.</td></tr>
+<tr><td>Over 3 years</td><td>Using a DC supply connected directly to the DC-link terminals of the bypass, ramp up the voltage 0– 100% of DC-bus voltage in increments of 25%, 50%, 75%, and 100% rated voltage under no load for 30 minutes at each increment. See Figure 12.</td></tr>
+</table>
+</div>
 
 <span id="page-46"></span>
 
@@ -140,14 +143,20 @@ When the bypass is operational, DC-link capacitors that have not been reformed c
 
 **Figure 12: Reforming Procedure for DC Capacitors**
 
-|A<br>Reforming voltage (percentage of rated voltage)<br>B<br>Hours|
-|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Reforming voltage (percentage of rated voltage)</td><td>B</td><td>Hours</td></tr>
+</table>
+</div>
 
 **Table 28: DC Bus Voltage Ramp-up Value**
 
-|**AC input voltage**|**Voltage across the DC link**|
-|---|---|
-|380–480 V AC|680 V DC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>AC input voltage</strong></th><th><strong>Voltage across the DC link</strong></th></tr>
+<tr><td>380–480 V AC</td><td>680 V DC</td></tr>
+</table>
+</div>
 
 ### 10.2.2 Safe Transportation and Storage
 
@@ -201,23 +210,27 @@ Make sure that the bypass is installed within the specified installation conditi
 
 **Table 29: Operating Environment Specifications**
 
-|**Environment**|**Specifications**|
-|---|---|
-|Temperature|The iC7-HVACR Bypass must be installed in a location where the operational temperature range is<br>compliant to the specifications of the unit. Consider both temperature at operation and temperature<br>at storage (unpowered bypass). If the nominal temperature rating is exceeded, derating must be ap-<br>plied.<br>For more information about derating, seeDerating for Operating Conditions<br> and10.4.1.1<br>Derating<br>for Ambient Temperature<br>.|
-|Altitude|Ensure that the iC7-HVACR Bypass is installed at the allowed altitude for proper cooling and compli-<br>ance with isolation spacing. At altitudes above 1000 m (3300 ft), derating of bypass performance ap-<br>plies. Derating is to be applied to the maximum output current or maximum operational tempera-<br>ture. Ensure that the bypass is rated for the actual application. Maximum altitude depends on power<br>grid configuration and grid voltage.<br>Limitations are stated in8.2.7.4<br>Ambient Conditions during Operation<br>. For more information, see<br>Ambient Conditions<br>and10.4.2<br>Derating for Altitude<br>.|
-|Vibration and shock|Ensure that the drive is installed in a location where it is not exposed to vibration and shock levels<br>exceeding its specifications. If exposed to higher levels of vibration and shock, using dampers for in-<br>stallation is recommended. Special requirements are fulfilled when the drive is ordered with marine<br>approval.<br>For more information, see Ambient Conditions<br>.|
-|Humidity|The drive must be installed in a location where the humidity level is compliant to the specifications<br>of the drive. If the installation area does not fulfill the required conditions, alternative measures can<br>be taken by selecting other protective cabinets for installation, built-in heating elements, or a dehu-<br>midifier.<br>For more information, see Ambient Conditions<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Environment</strong></th><th><strong>Specifications</strong></th></tr>
+<tr><td>Temperature</td><td>The iC7-HVACR Bypass must be installed in a location where the operational temperature range is compliant to the specifications of the unit. Consider both temperature at operation and temperature at storage (unpowered bypass). If the nominal temperature rating is exceeded, derating must be ap-plied.<br>For more information about derating, see Derating for Operating Conditions and 10.4.1.1 Derating for Ambient Temperature.</td></tr>
+<tr><td>Altitude</td><td>Ensure that the iC7-HVACR Bypass is installed at the allowed altitude for proper cooling and compli-ance with isolation spacing. At altitudes above 1000 m (3300 ft), derating of bypass performance ap-plies. Derating is to be applied to the maximum output current or maximum operational tempera-ture. Ensure that the bypass is rated for the actual application. Maximum altitude depends on power grid configuration and grid voltage.<br>Limitations are stated in 8.2.7.4 Ambient Conditions during Operation. For more information, see Ambient Conditions and 10.4.2 Derating for Altitude.</td></tr>
+<tr><td>Vibration and shock</td><td>Ensure that the drive is installed in a location where it is not exposed to vibration and shock levels exceeding its specifications. If exposed to higher levels of vibration and shock, using dampers for in-stallation is recommended. Special requirements are fulfilled when the drive is ordered with marine approval.<br>For more information, see Ambient Conditions.</td></tr>
+<tr><td>Humidity</td><td>The drive must be installed in a location where the humidity level is compliant to the specifications of the drive. If the installation area does not fulfill the required conditions, alternative measures can be taken by selecting other protective cabinets for installation, built-in heating elements, or a dehu-midifier.<br>For more information, see Ambient Conditions.</td></tr>
+</table>
+</div>
 
 <span id="page-48"></span>
 
 **Table 29: Operating Environment Specifications -** (continued)
 
-|**Environment**|**Specifications**|
-|---|---|
-|Dust, fiber, and airborne parti-<br>cles|Depending on the protection rating class, the allowed exposure to dust, fibers, and other airborne<br>particles varies:<br>l<br>IP20, IP21, UL Open Type, and UL Type 1 enclosures are not protected against dust, fibers, and<br>other airborne particles, and should be installed in locations where these are not present, or in a<br>dedicated enclosure.|
-||l<br>IP54/55 and UL Type 12 are protected against dust, fibers, and other airborne particles.<br>Make sure that airborne particles are not clogging the heat sink and fan, because clogging limits the<br>cooling of the drive. The drive detects clogging and reduces performance, or stops operation. Do not<br>install the drive in a location where it is exposed to conductive particles.<br>For more information, see Ambient Conditions<br>.<br>For more information on heat sink and fan maintenance, see 10.5.4<br>Heat Sink and Fan Maintenance<br>and Service<br>.|
-|Gases|When installing the drive, exposure to gases must be observed. The drive is not intended to be in-<br>stalled in a location where it is exposed to explosive gases. If exposed to corrosive gases, relevant<br>precautions must be taken. These precautions include selecting a drive with a higher protection rat-<br>ing, adding protective coating as an optional selection to the drive, or by installing the drive in a pro-<br>tective cabinet.|
-||For more information, see Ambient Conditions<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Environment</strong></th><th><strong>Specifications</strong></th></tr>
+<tr><td>Dust, fiber, and airborne parti-cles</td><td>Depending on the protection rating class, the allowed exposure to dust, fibers, and other airborne particles varies:<br>• IP20, IP21, UL Open Type, and UL Type 1 enclosures are not protected against dust, fibers, and other airborne particles, and should be installed in locations where these are not present, or in a dedicated enclosure.<br>• IP54/55 and UL Type 12 are protected against dust, fibers, and other airborne particles.<br>Make sure that airborne particles are not clogging the heat sink and fan, because clogging limits the cooling of the drive. The drive detects clogging and reduces performance, or stops operation. Do not install the drive in a location where it is exposed to conductive particles.<br>For more information, see Ambient Conditions.<br>For more information on heat sink and fan maintenance, see 10.5.4 Heat Sink and Fan Maintenance and Service.</td></tr>
+<tr><td>Gases</td><td>When installing the drive, exposure to gases must be observed. The drive is not intended to be in-stalled in a location where it is exposed to explosive gases. If exposed to corrosive gases, relevant precautions must be taken. These precautions include selecting a drive with a higher protection rat-ing, adding protective coating as an optional selection to the drive, or by installing the drive in a pro-tective cabinet.<br>For more information, see Ambient Conditions.</td></tr>
+</table>
+</div>
 
 ## 10.4 Derating
 
@@ -337,13 +350,16 @@ Example: DrivePro® Preventive Maintenance schedule for >22 kW in normal operati
 
 **Table 30: Example of Normal Operating Conditions for the iC7-HVACR Bypass**
 
-|**Operating condition**|**Data**|
-|---|---|
-|Temperature|<30°C|
-|Ambient|Standard<sup>(1)</sup>|
-|Current load profile|<50%|
-|Daily hours usage|<10 h|
-|Relative humidity|<80%|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Operating condition</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Temperature</td><td>&lt;30°C</td></tr>
+<tr><td>Ambient</td><td>Standard<sup>(1)</sup></td></tr>
+<tr><td>Current load profile</td><td>&lt;50%</td></tr>
+<tr><td>Daily hours usage</td><td>&lt;10 h</td></tr>
+<tr><td>Relative humidity</td><td>&lt;80%</td></tr>
+</table>
+</div>
 
 _1) Standard ambient condition indicates that the bypass and fan have no signs of dust or on surrounding equipment within the same location._
 
@@ -363,13 +379,16 @@ Example: DrivePro® Preventive Maintenance schedule for >22 kW in extreme operat
 
 **Table 31: Example of Extreme Operating Conditions fortheiC7-HVACR Bypass**
 
-|**Operating condition**|**Data**|
-|---|---|
-|Temperature|>45 °C|
-|Ambient|Extreme<sup>(1)</sup>|
-|Current load profile|90–100%|
-|Daily hours usage|20–24 h|
-|Relative humidity|>90%|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Operating condition</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Temperature</td><td>&gt;45 °C</td></tr>
+<tr><td>Ambient</td><td>Extreme<sup>(1)</sup></td></tr>
+<tr><td>Current load profile</td><td>90–100%</td></tr>
+<tr><td>Daily hours usage</td><td>20–24 h</td></tr>
+<tr><td>Relative humidity</td><td>&gt;90%</td></tr>
+</table>
+</div>
 
 _1) Extreme ambient condition indicated by heavier dirt, particles, vapors caused by force air drafts or corrosive contaminates._
 
@@ -519,11 +538,14 @@ The general recommendations include:
 
 **Table 32: Clearances for Service Access**
 
-|**Frame**||**Recommended space for access**||
-|---|---|---|---|
-||**A**|**B**|**C**|
-|PK11|400 mm (15.7 in)|200 mm (7.9 in)|200 mm (7.9 in)|
-|PK12|400 mm (15.7 in)|200 mm (7.9 in)|200 mm (7.9 in)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Frame</strong></th><th colspan="3"><strong>Recommended space for access</strong></th></tr>
+<tr><td><strong>A</strong></td><td><strong>B</strong></td><td><strong>C</strong></td></tr>
+<tr><td>PK11</td><td>400 mm (15.7 in)</td><td>200 mm (7.9 in)</td><td>200 mm (7.9 in)</td></tr>
+<tr><td>PK12</td><td>400 mm (15.7 in)</td><td>200 mm (7.9 in)</td><td>200 mm (7.9 in)</td></tr>
+</table>
+</div>
 
 ## 10.7 Disposal
 

@@ -4,50 +4,61 @@
 
 #### 12-00 Attribution adresse IP
 
-|Valeur par défaut :|–|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Changement pendant l’exploitation : Vrai|||
-|Uint8||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>–</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données : Uint8</td><td>Changement pendant l’exploitation : Vrai</td><td></td><td></td></tr>
+</table>
+</div>
 
 Sélectionner la méthode d’attribution de l’adresse IP.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Manuel|Régler l’adresse IP auparamètre 12-01 Adresse IP.|
-|[1]|DHCP|Attribuer l’adresse IP via le serveur DHCP.|
-|[2]|BOOTP|Attribuer l’adresse IP via le serveur BOOTP.|
-|[3]|Désactiver||
-|[10]|DCP|Attribuer l’adresse IP via le serveur DCP.|
-|[20]|From node ID||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Manuel</td><td>Régler l’adresse IP au paramètre 12-01 Adresse IP.</td></tr>
+<tr><td>[1]</td><td>DHCP</td><td>Attribuer l’adresse IP via le serveur DHCP.</td></tr>
+<tr><td>[2]</td><td>BOOTP</td><td>Attribuer l’adresse IP via le serveur BOOTP.</td></tr>
+<tr><td>[3]</td><td>Désactiver</td><td></td></tr>
+<tr><td>[10]</td><td>DCP</td><td>Attribuer l’adresse IP via le serveur DCP.</td></tr>
+<tr><td>[20]</td><td>From node ID</td><td></td></tr>
+</table>
+</div>
 
 #### 12-01 Adresse IP
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 4294967295|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|OctStr[4]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 4294967295</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>OctStr[4]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Configurer l’adresse IP de l’option. Lecture seule si le paramètre 12-00 Attribution adresse IP est réglé sur [1] DHCP, [2] BOOTP ou via les commutateurs DIP.
 
 #### 12-02 Masque sous-réseau
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 4294967295|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|OctStr[4]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 4294967295</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>OctStr[4]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Configurer le masque sous-réseau IP de l’option. Lecture seule si le paramètre 12-00 Attribution adresse IP est réglé sur [1] DHCP ou [2] BOOTP.
 
 #### 12-03 Passerelle par défaut
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 4294967295|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|OctStr[4]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 4294967295</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>OctStr[4]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-275"></span>
 
@@ -55,11 +66,13 @@ Configure la passerelle IP par défaut de l’option. Lecture seule si le param�
 
 #### 12-04 Serveur DHCP
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 2147483647|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|OctStr[4]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>OctStr[4]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -69,38 +82,49 @@ Ce paramètre est en lecture seule. Il affiche l’adresse IP du serveur DHCP ou
 
 #### 12-05 Bail expire
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, dépend de la taille|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|TimeDifferenceWithDateIndication|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, dépend de la taille</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>TimeDifferenceWithDateIndication</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Il affiche le temps de bail pour l’adresse IP actuelle attribuée par DHCP.
 
 #### 12-06 Serveurs nom
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 4294967295, tableau<br>[2]|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|OctStr[4]|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 4294967295, tableau [2]</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>OctStr[4]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Adresses IP des serveurs de noms de domaine. Peut être automatiquement attribué si DHCP est utilisé.
 
 #### 12-07 Nom de domaine
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 48|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|VisStr[48]|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 48</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[48]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Nom de domaine du réseau rattaché. Peut être automatiquement attribué si le réseau DHCP est utilisé.
 
 #### 12-08 Nom d’hôte
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 48|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|VisStr[48]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 48</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[48]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 ![](../_img/p0275-18.png){width=720px}
 
@@ -114,11 +138,13 @@ Nom (donné) logique de l’option.
 
 #### 12-09 Adresse physique
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 17|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|VisStr[17]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 17</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[17]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Il affiche l’adresse physique (MAC) de l’option.
 
@@ -126,96 +152,127 @@ Ce paramètre est en lecture seule. Il affiche l’adresse physique (MAC) de l�
 
 #### 12-10 État lien
 
-|Valeur par défaut :|[0] Pas de lien|Type de paramètre :|Option, tableau [2]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Pas de lien</td><td>Type de paramètre :</td><td>Option, tableau [2]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Il affiche l’état du lien des ports Ethernet. L’indice [0] est utilisé pour le port 1, et l’indice [1] est utilisé pour le port 2. Pour EtherCAT, l’indice [0] correspond au port d’entrée et l’indice [1] au port de sortie.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Pas de lien||
-|[1]|Lien||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Pas de lien</td><td></td></tr>
+<tr><td>[1]</td><td>Lien</td><td></td></tr>
+</table>
+</div>
 
 #### 12-11 Durée lien
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 0, tableau [2]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|TimeDifferenceWithDateIndication|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 0, tableau [2]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>TimeDifferenceWithDateIndication</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Affiche la durée du lien actuel sur chaque port en jj:hh:mm:ss.
 
 #### 12-12 Négociation auto
 
-|Valeur par défaut :|[1] Actif|Type de paramètre :|Option, tableau [2]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Actif</td><td>Type de paramètre :</td><td>Option, tableau [2]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Configure la négociation auto des paramètres de la liaison Ethernet pour chaque port : actif ou inactif. La vitesse de lien et le lien duplex peuvent être configurés au paramètre 12-13 Vitesse lien et au paramètre 12-14 Lien duplex.
 
 <span id="page-277"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Inactif||
-|[1]*|Actif||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Inactif</td><td></td></tr>
+<tr><td>[1]*</td><td>Actif</td><td></td></tr>
+</table>
+</div>
 
 #### 12-13 Vitesse lien
 
-|Valeur par défaut :|[0] Aucun|Type de paramètre :|Option, tableau [2]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Aucun</td><td>Type de paramètre :</td><td>Option, tableau [2]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Force la vitesse de lien pour chaque port sur 10 ou 100 Mbps. Si le paramètre 12-12 Négociation auto est réglé sur [0] On, ce paramètre est en lecture seule et affiche la vitesse de lien réelle. Si aucun lien n’est présent, Aucun s’affiche.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Aucun||
-|[1]|10 Mbps||
-|[2]|100 Mbps||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Aucun</td><td></td></tr>
+<tr><td>[1]</td><td>10 Mbps</td><td></td></tr>
+<tr><td>[2]</td><td>100 Mbps</td><td></td></tr>
+</table>
+</div>
 
 #### 12-14 Lien duplex
 
-|Valeur par défaut :|[1] Duplex intégral|Type de paramètre :|Option, tableau [2]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Duplex intégral</td><td>Type de paramètre :</td><td>Option, tableau [2]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Force le duplex pour chaque port sur Duplex intégral/semi-duplex. Si le paramètre 12-12 Négociation auto est réglé sur [1] Actif, ce paramètre est en lecture seule.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Semi-duplex||
-|[1]*|Duplex intégral||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Semi-duplex</td><td></td></tr>
+<tr><td>[1]*</td><td>Duplex intégral</td><td></td></tr>
+</table>
+</div>
 
 #### 12-18 Supervisor MAC
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 2147483647, tableau<br>[2]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|OctStr[6]|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647, tableau [2]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>OctStr[6]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Adresses MAC des superviseurs actuellement actifs.
 
 #### 12-19 Supervisor IP Addr.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 2147483647, tableau<br>[2]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647, tableau [2]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+</table>
+</div>
 
 <span id="page-278"></span>
 
-|Type de données :|OctStr[4]|Changement pendant|Vrai|
-|---|---|---|---|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>OctStr[4]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Adresses IP des superviseurs actuellement actifs.
 
@@ -223,10 +280,13 @@ Adresses IP des superviseurs actuellement actifs.
 
 #### 12-20 Instance de ctrl
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 255|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 255</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Il indique la liaison avec le maître.
 
@@ -236,210 +296,244 @@ Ce paramètre est en lecture seule. Il indique la liaison avec le maître.
 
 #### 12-21 Proc./Ecrit.config.données
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Option, tableau [20]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Option, tableau [20]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Aucun||
-|[302]|Référence minimale||
-|[303]|Référence maximale||
-|[311]|Fréq.Jog. [Hz]||
-|[319]|Fréq.Jog. [tr/min]||
-|[341]|Temps d’accél. rampe 1||
-|[342]|Temps décél. rampe 1||
-|[351]|Temps d’accél. rampe 2||
-|[352]|Temps décél. rampe 2||
-|[380]|Jog/homing ramp time jog ramp time||
-|[381]|Temps rampe arrêt rapide||
-|[411]|Vit. mot., limite infér. [tr/min]||
-|[412]|Vitesse moteur limite basse [Hz]||
-|[413]|Vit.mot., limite supér. [tr/min]||
-|[414]|Vitesse moteur limite haute [Hz]||
-|[416]|Mode moteur limite couple||
-|[417]|Mode générateur limite couple||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Aucun</td><td></td></tr>
+<tr><td>[302]</td><td>Référence minimale</td><td></td></tr>
+<tr><td>[303]</td><td>Référence maximale</td><td></td></tr>
+<tr><td>[311]</td><td>Fréq.Jog. [Hz]</td><td></td></tr>
+<tr><td>[319]</td><td>Fréq.Jog. [tr/min]</td><td></td></tr>
+<tr><td>[341]</td><td>Temps d’accél. rampe 1</td><td></td></tr>
+<tr><td>[342]</td><td>Temps décél. rampe 1</td><td></td></tr>
+<tr><td>[351]</td><td>Temps d’accél. rampe 2</td><td></td></tr>
+<tr><td>[352]</td><td>Temps décél. rampe 2</td><td></td></tr>
+<tr><td>[380]</td><td>Jog/homing ramp time jog ramp time</td><td></td></tr>
+<tr><td>[381]</td><td>Temps rampe arrêt rapide</td><td></td></tr>
+<tr><td>[411]</td><td>Vit. mot., limite infér. [tr/min]</td><td></td></tr>
+<tr><td>[412]</td><td>Vitesse moteur limite basse [Hz]</td><td></td></tr>
+<tr><td>[413]</td><td>Vit.mot., limite supér. [tr/min]</td><td></td></tr>
+<tr><td>[414]</td><td>Vitesse moteur limite haute [Hz]</td><td></td></tr>
+<tr><td>[416]</td><td>Mode moteur limite couple</td><td></td></tr>
+<tr><td>[417]</td><td>Mode générateur limite couple</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0278-12.png){width=701px}
 
 <span id="page-279"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[553]|Val.ret./Réf.haut.born.29||
-|[558]|Val.ret./Réf.haut.born.33||
-|[590]|Ctrl bus sortie dig.&relais||
-|[593]|Ctrl par bus sortie impulsions 27||
-|[595]|Ctrl par bus sortie impulsions 29||
-|[597]|Ctrl bus sortie impuls.X30/6||
-|[615]|Val.ret./Réf.haut.born.53||
-|[625]|Val.ret./Réf.haut.born.54||
-|[653]|Ctrl bus sortie born. 42||
-|[663]|Ctrl par bus sortie borne X30/8||
-|[673]|Ctrl par bus sortie borne X45/1||
-|[683]|Ctrl par bus sortie borne X45/3||
-|[890]|Vitesse Bus Jog 1||
-|[891]|Vitesse Bus Jog 2||
-|[894]|Retour du bus 1||
-|[895]|Retour du bus 2||
-|[896]|Retour bus 3||
-|[1680]|Mot ctrl.1 bus||
-|[1682]|Fieldbus REF 1||
-|[1685]|Mot ctrl.1 port FC||
-|[1686]|Réf.1 port FC||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[553]</td><td>Val.ret./Réf.haut.born.29</td><td></td></tr>
+<tr><td>[558]</td><td>Val.ret./Réf.haut.born.33</td><td></td></tr>
+<tr><td>[590]</td><td>Ctrl bus sortie dig.&amp;relais</td><td></td></tr>
+<tr><td>[593]</td><td>Ctrl par bus sortie impulsions 27</td><td></td></tr>
+<tr><td>[595]</td><td>Ctrl par bus sortie impulsions 29</td><td></td></tr>
+<tr><td>[597]</td><td>Ctrl bus sortie impuls.X30/6</td><td></td></tr>
+<tr><td>[615]</td><td>Val.ret./Réf.haut.born.53</td><td></td></tr>
+<tr><td>[625]</td><td>Val.ret./Réf.haut.born.54</td><td></td></tr>
+<tr><td>[653]</td><td>Ctrl bus sortie born. 42</td><td></td></tr>
+<tr><td>[663]</td><td>Ctrl par bus sortie borne X30/8</td><td></td></tr>
+<tr><td>[673]</td><td>Ctrl par bus sortie borne X45/1</td><td></td></tr>
+<tr><td>[683]</td><td>Ctrl par bus sortie borne X45/3</td><td></td></tr>
+<tr><td>[890]</td><td>Vitesse Bus Jog 1</td><td></td></tr>
+<tr><td>[891]</td><td>Vitesse Bus Jog 2</td><td></td></tr>
+<tr><td>[894]</td><td>Retour du bus 1</td><td></td></tr>
+<tr><td>[895]</td><td>Retour du bus 2</td><td></td></tr>
+<tr><td>[896]</td><td>Retour bus 3</td><td></td></tr>
+<tr><td>[1680]</td><td>Mot ctrl.1 bus</td><td></td></tr>
+<tr><td>[1682]</td><td>Fieldbus REF 1</td><td></td></tr>
+<tr><td>[1685]</td><td>Mot ctrl.1 port FC</td><td></td></tr>
+<tr><td>[1686]</td><td>Réf.1 port FC</td><td></td></tr>
+</table>
+</div>
 
 #### 12-22 Proc./Lect.config.données
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Option, tableau [20]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
-|**Option**|**Nom**|**Description**||
-|[0]|Aucun|||
-|[15]|Readout: actual setup|||
-|[894]|Retour du bus 1|||
-|[895]|Retour du bus 2|||
-|[896]|Retour bus 3|||
-|[1397]|Alert alarm word|||
-|[1398]|Alert warning word|||
-|[1399]|Alert status word|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Option, tableau [20]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Aucun</td><td></td></tr>
+<tr><td>[15]</td><td>Readout: actual setup</td><td></td></tr>
+<tr><td>[894]</td><td>Retour du bus 1</td><td></td></tr>
+<tr><td>[895]</td><td>Retour du bus 2</td><td></td></tr>
+<tr><td>[896]</td><td>Retour bus 3</td><td></td></tr>
+<tr><td>[1397]</td><td>Alert alarm word</td><td></td></tr>
+<tr><td>[1398]</td><td>Alert warning word</td><td></td></tr>
+<tr><td>[1399]</td><td>Alert status word</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0279-04.png){width=720px}
 
 <span id="page-280"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1500]|Heures mises ss tension||
-|[1501]|Heures fonction.||
-|[1502]|Compteur kWh||
-|[1600]|Mot de contrôle||
-|[1601]|Réf. [unité]||
-|[1602]|Référence %||
-|[1603]|Mot d’état||
-|[1605]|Valeur réelle princ. [%]||
-|[1609]|Lect.paramétr.||
-|[1610]|Puissance moteur [kW]||
-|[1611]|Puissance moteur[CV]||
-|[1612]|Tension du moteur||
-|[1613]|Fréquence||
-|[1614]|Courant du moteur||
-|[1615]|Fréquence [%]||
-|[1616]|Couple [Nm]||
-|[1617]|Vitesse moteur [tr/min]||
-|[1618]|Thermique moteur||
-|[1619]|Température du capteur KTY||
-|[1620]|Angle moteur||
-|[1622]|Couple [%]||
-|[1623]|Motor Shaft Power [kW]||
-|[1624]|Calibrated stator resistance||
-|[1626]|Puissance filtrée[kW]||
-|[1627]|Puissance filtrée[CV]||
-|[1630]|Tension DC bus||
-|[1632]|Puis.Frein. /s||
-|[1633]|Puis.Frein. /2 min||
-|[1634]|Temp. radiateur||
-|[1635]|Thermique onduleur||
-|[1638]|Etat ctrl log avancé||
-|[1639]|Temp. carte ctrl.||
-|[1642]|Service log counter||
-|[1644]|Speed error [RPM]||
-|[1645]|Motor phase U current||
-|[1646]|Motor phase V current||
-|[1647]|Motor phase W current||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1500]</td><td>Heures mises ss tension</td><td></td></tr>
+<tr><td>[1501]</td><td>Heures fonction.</td><td></td></tr>
+<tr><td>[1502]</td><td>Compteur kWh</td><td></td></tr>
+<tr><td>[1600]</td><td>Mot de contrôle</td><td></td></tr>
+<tr><td>[1601]</td><td>Réf. [unité]</td><td></td></tr>
+<tr><td>[1602]</td><td>Référence %</td><td></td></tr>
+<tr><td>[1603]</td><td>Mot d’état</td><td></td></tr>
+<tr><td>[1605]</td><td>Valeur réelle princ. [%]</td><td></td></tr>
+<tr><td>[1609]</td><td>Lect.paramétr.</td><td></td></tr>
+<tr><td>[1610]</td><td>Puissance moteur [kW]</td><td></td></tr>
+<tr><td>[1611]</td><td>Puissance moteur[CV]</td><td></td></tr>
+<tr><td>[1612]</td><td>Tension du moteur</td><td></td></tr>
+<tr><td>[1613]</td><td>Fréquence</td><td></td></tr>
+<tr><td>[1614]</td><td>Courant du moteur</td><td></td></tr>
+<tr><td>[1615]</td><td>Fréquence [%]</td><td></td></tr>
+<tr><td>[1616]</td><td>Couple [Nm]</td><td></td></tr>
+<tr><td>[1617]</td><td>Vitesse moteur [tr/min]</td><td></td></tr>
+<tr><td>[1618]</td><td>Thermique moteur</td><td></td></tr>
+<tr><td>[1619]</td><td>Température du capteur KTY</td><td></td></tr>
+<tr><td>[1620]</td><td>Angle moteur</td><td></td></tr>
+<tr><td>[1622]</td><td>Couple [%]</td><td></td></tr>
+<tr><td>[1623]</td><td>Motor Shaft Power [kW]</td><td></td></tr>
+<tr><td>[1624]</td><td>Calibrated stator resistance</td><td></td></tr>
+<tr><td>[1626]</td><td>Puissance filtrée[kW]</td><td></td></tr>
+<tr><td>[1627]</td><td>Puissance filtrée[CV]</td><td></td></tr>
+<tr><td>[1630]</td><td>Tension DC bus</td><td></td></tr>
+<tr><td>[1632]</td><td>Puis.Frein. /s</td><td></td></tr>
+<tr><td>[1633]</td><td>Puis.Frein. /2 min</td><td></td></tr>
+<tr><td>[1634]</td><td>Temp. radiateur</td><td></td></tr>
+<tr><td>[1635]</td><td>Thermique onduleur</td><td></td></tr>
+<tr><td>[1638]</td><td>Etat ctrl log avancé</td><td></td></tr>
+<tr><td>[1639]</td><td>Temp. carte ctrl.</td><td></td></tr>
+<tr><td>[1642]</td><td>Service log counter</td><td></td></tr>
+<tr><td>[1644]</td><td>Speed error [RPM]</td><td></td></tr>
+<tr><td>[1645]</td><td>Motor phase U current</td><td></td></tr>
+<tr><td>[1646]</td><td>Motor phase V current</td><td></td></tr>
+<tr><td>[1647]</td><td>Motor phase W current</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-281"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1648]|Speed ref. after ramp [RPM]||
-|[1650]|Réf.externe||
-|[1652]|Signal de retour [Unité]||
-|[1653]|Référence pot. dig.||
-|[1654]|Retour 1 [Unité]||
-|[1655]|Retour 2 [Unité]||
-|[1656]|Retour 3 [Unité]||
-|[1660]|Entrée dig.||
-|[1661]|Régl.commut.born.53||
-|[1662]|Entrée ANA 53||
-|[1663]|Régl.commut.born.54||
-|[1664]|Entrée ANA 54||
-|[1665]|Sortie ANA 42 [mA]||
-|[1666]|Sortie digitale [bin]||
-|[1667]|Freq. input #29 [Hz]||
-|[1668]|Freq. input #33 [Hz]||
-|[1669]|Sortie impulsions 27 [Hz]||
-|[1670]|Sortie impulsions 29 [Hz]||
-|[1671]|Sortie relais [bin]||
-|[1672]|Compteur A||
-|[1673]|Compteur B||
-|[1675]|Entrée ANA X30/11||
-|[1676]|Entrée ANA X30/12||
-|[1677]|Sortie ANA X30/8 [mA]||
-|[1678]|Sortie ANA X45/1 [mA]||
-|[1679]|Sortie ANA X45/3 [mA]||
-|[1684]|Impulsion démarrage||
-|[1685]|Mot ctrl.1 port FC||
-|[1687]|Bus readout alarm/warning||
-|[1690]|Mot d’alarme||
-|[1691]|Mot d’alarme 2||
-|[1692]|Mot d’alarme||
-|[1693]|Mot d’alarme 2||
-|[1694]|Mot état élargi||
-|[1695]|Mot état élargi 2||
-|[1696]|Mot maintenance||
-|[1697]|Mot d’alarme 3||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1648]</td><td>Speed ref. after ramp [RPM]</td><td></td></tr>
+<tr><td>[1650]</td><td>Réf.externe</td><td></td></tr>
+<tr><td>[1652]</td><td>Signal de retour [Unité]</td><td></td></tr>
+<tr><td>[1653]</td><td>Référence pot. dig.</td><td></td></tr>
+<tr><td>[1654]</td><td>Retour 1 [Unité]</td><td></td></tr>
+<tr><td>[1655]</td><td>Retour 2 [Unité]</td><td></td></tr>
+<tr><td>[1656]</td><td>Retour 3 [Unité]</td><td></td></tr>
+<tr><td>[1660]</td><td>Entrée dig.</td><td></td></tr>
+<tr><td>[1661]</td><td>Régl.commut.born.53</td><td></td></tr>
+<tr><td>[1662]</td><td>Entrée ANA 53</td><td></td></tr>
+<tr><td>[1663]</td><td>Régl.commut.born.54</td><td></td></tr>
+<tr><td>[1664]</td><td>Entrée ANA 54</td><td></td></tr>
+<tr><td>[1665]</td><td>Sortie ANA 42 [mA]</td><td></td></tr>
+<tr><td>[1666]</td><td>Sortie digitale [bin]</td><td></td></tr>
+<tr><td>[1667]</td><td>Freq. input #29 [Hz]</td><td></td></tr>
+<tr><td>[1668]</td><td>Freq. input #33 [Hz]</td><td></td></tr>
+<tr><td>[1669]</td><td>Sortie impulsions 27 [Hz]</td><td></td></tr>
+<tr><td>[1670]</td><td>Sortie impulsions 29 [Hz]</td><td></td></tr>
+<tr><td>[1671]</td><td>Sortie relais [bin]</td><td></td></tr>
+<tr><td>[1672]</td><td>Compteur A</td><td></td></tr>
+<tr><td>[1673]</td><td>Compteur B</td><td></td></tr>
+<tr><td>[1675]</td><td>Entrée ANA X30/11</td><td></td></tr>
+<tr><td>[1676]</td><td>Entrée ANA X30/12</td><td></td></tr>
+<tr><td>[1677]</td><td>Sortie ANA X30/8 [mA]</td><td></td></tr>
+<tr><td>[1678]</td><td>Sortie ANA X45/1 [mA]</td><td></td></tr>
+<tr><td>[1679]</td><td>Sortie ANA X45/3 [mA]</td><td></td></tr>
+<tr><td>[1684]</td><td>Impulsion démarrage</td><td></td></tr>
+<tr><td>[1685]</td><td>Mot ctrl.1 port FC</td><td></td></tr>
+<tr><td>[1687]</td><td>Bus readout alarm/warning</td><td></td></tr>
+<tr><td>[1690]</td><td>Mot d’alarme</td><td></td></tr>
+<tr><td>[1691]</td><td>Mot d’alarme 2</td><td></td></tr>
+<tr><td>[1692]</td><td>Mot d’alarme</td><td></td></tr>
+<tr><td>[1693]</td><td>Mot d’alarme 2</td><td></td></tr>
+<tr><td>[1694]</td><td>Mot état élargi</td><td></td></tr>
+<tr><td>[1695]</td><td>Mot état élargi 2</td><td></td></tr>
+<tr><td>[1696]</td><td>Mot maintenance</td><td></td></tr>
+<tr><td>[1697]</td><td>Mot d’alarme 3</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-282"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1698]|Warning word 3||
-|[1830]|Entrée ANA X42/1||
-|[1831]|Entrée ANA X42/3||
-|[1832]|Entrée ANA X42/5||
-|[1833]|Sortie ANA X42/7 [V]||
-|[1834]|Sortie ANA X42/9 [V]||
-|[1835]|Sortie ANA X42/11 [V]||
-|[1836]|Entrée ANA X48/2 [mA]||
-|[1837]|Entrée temp.X48/4||
-|[1838]|Entrée temp.X48/7||
-|[1839]|Entrée t° X48/10||
-|[1840]|Entrée ANA X49/1||
-|[1841]|Entrée ANA X49/3||
-|[1842]|Entrée ANA X49/5||
-|[1843]|Sortie ANA X49/7||
-|[1844]|Sortie ANA X49/9||
-|[1845]|Sortie ANA X49/11||
-|[1846]|Sortie digit. X49 [bin]||
-|[1847]|Last warning||
-|[1848]|Last warning count||
-|[1850]|Affichage ss capt. [unité]||
-|[1860]|Digital input 2||
-|[1867]|Alarm word 4||
-|[1868]|Warning word 4||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1698]</td><td>Warning word 3</td><td></td></tr>
+<tr><td>[1830]</td><td>Entrée ANA X42/1</td><td></td></tr>
+<tr><td>[1831]</td><td>Entrée ANA X42/3</td><td></td></tr>
+<tr><td>[1832]</td><td>Entrée ANA X42/5</td><td></td></tr>
+<tr><td>[1833]</td><td>Sortie ANA X42/7 [V]</td><td></td></tr>
+<tr><td>[1834]</td><td>Sortie ANA X42/9 [V]</td><td></td></tr>
+<tr><td>[1835]</td><td>Sortie ANA X42/11 [V]</td><td></td></tr>
+<tr><td>[1836]</td><td>Entrée ANA X48/2 [mA]</td><td></td></tr>
+<tr><td>[1837]</td><td>Entrée temp.X48/4</td><td></td></tr>
+<tr><td>[1838]</td><td>Entrée temp.X48/7</td><td></td></tr>
+<tr><td>[1839]</td><td>Entrée t° X48/10</td><td></td></tr>
+<tr><td>[1840]</td><td>Entrée ANA X49/1</td><td></td></tr>
+<tr><td>[1841]</td><td>Entrée ANA X49/3</td><td></td></tr>
+<tr><td>[1842]</td><td>Entrée ANA X49/5</td><td></td></tr>
+<tr><td>[1843]</td><td>Sortie ANA X49/7</td><td></td></tr>
+<tr><td>[1844]</td><td>Sortie ANA X49/9</td><td></td></tr>
+<tr><td>[1845]</td><td>Sortie ANA X49/11</td><td></td></tr>
+<tr><td>[1846]</td><td>Sortie digit. X49 [bin]</td><td></td></tr>
+<tr><td>[1847]</td><td>Last warning</td><td></td></tr>
+<tr><td>[1848]</td><td>Last warning count</td><td></td></tr>
+<tr><td>[1850]</td><td>Affichage ss capt. [unité]</td><td></td></tr>
+<tr><td>[1860]</td><td>Digital input 2</td><td></td></tr>
+<tr><td>[1867]</td><td>Alarm word 4</td><td></td></tr>
+<tr><td>[1868]</td><td>Warning word 4</td><td></td></tr>
+</table>
+</div>
 
 #### 12-27 Maître principal
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 4294967295, tableau<br>[2]|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|OctStr[4]|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 4294967295, tableau [2]</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>OctStr[4]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Contient les adresses IP valides pour les maîtres autorisés à contrôler cet esclave. Si les deux indices sont réglés sur 0.0.0.0, tous les maîtres ont accès.
 
 #### 12-28 Stock.val.données
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-283"></span>
 
-|Type de données :<br>Uint8|Changement pendant|Vrai|
-|---|---|---|
-||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre active une fonction qui enregistre toutes les valeurs de paramètre dans la mémoire non volatile (EEPROM) pour conserver les valeurs de paramètre à la mise hors tension. Le paramètre revient à [0] Inactif.
 
@@ -450,95 +544,121 @@ Ce paramètre active une fonction qui enregistre toutes les valeurs de paramètr
 |[2]|Stock.tous les proc.||
 |12-29 Toujours stocker|||
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Active une fonction qui enregistre toujours les données de paramètre reçues dans la mémoire non volatile (EEPROM).
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif||
-|[1]|Actif||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td></td></tr>
+<tr><td>[1]</td><td>Actif</td><td></td></tr>
+</table>
+</div>
 
 ## 6.14.4 12-3* EtherNet/IP
 
 12-30 Avertis.par.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 2147483647|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données|Uint32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Il affiche le mot d’état à 16 bits spécifique EtherNet/IP.
 
 **Tableau 38: Mot d’état 16 bits, EtherNet/IP**
 
-|**Bit**|**Description**|
-|---|---|
-|0|Possédé|
-|1|Inutilisé|
-|2|Configuré|
-|3|Inutilisé|
-|4|Inutilisé|
-|5|Inutilisé|
-|6|Inutilisé|
-|7|Inutilisé|
-|8|Panne réparable mineure|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Possédé</td></tr>
+<tr><td>1</td><td>Inutilisé</td></tr>
+<tr><td>2</td><td>Configuré</td></tr>
+<tr><td>3</td><td>Inutilisé</td></tr>
+<tr><td>4</td><td>Inutilisé</td></tr>
+<tr><td>5</td><td>Inutilisé</td></tr>
+<tr><td>6</td><td>Inutilisé</td></tr>
+<tr><td>7</td><td>Inutilisé</td></tr>
+<tr><td>8</td><td>Panne réparable mineure</td></tr>
+</table>
+</div>
 
 <span id="page-284"></span>
 
 **Tableau 38: Mot d’état 16 bits, EtherNet/IP -** (suite)
 
-|**Bit**|**Description**|
-|---|---|
-|9|Panne irrémédiable mineure|
-|10|Panne réparable majeure|
-|11|Panne irrémédiable majeure|
-|12|Inutilisé|
-|13|Inutilisé|
-|14|Inutilisé|
-|15|Inutilisé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>9</td><td>Panne irrémédiable mineure</td></tr>
+<tr><td>10</td><td>Panne réparable majeure</td></tr>
+<tr><td>11</td><td>Panne irrémédiable majeure</td></tr>
+<tr><td>12</td><td>Inutilisé</td></tr>
+<tr><td>13</td><td>Inutilisé</td></tr>
+<tr><td>14</td><td>Inutilisé</td></tr>
+<tr><td>15</td><td>Inutilisé</td></tr>
+</table>
+</div>
 
 #### 12-31 Réf.NET
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Indique la source de référence dans l’instance 21/71.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif||
-|[1]|Actif||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td></td></tr>
+<tr><td>[1]</td><td>Actif</td><td></td></tr>
+</table>
+</div>
 
 #### 12-32 Ctrl.NET
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uin8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uin8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Indique la source de contrôle dans l’instance 21/71.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif||
-|[1]|Actif||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td></td></tr>
+<tr><td>[1]</td><td>Actif</td><td></td></tr>
+</table>
+</div>
 
 #### 12-33 Révision CIP
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 65535, tableau [2]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 65535, tableau [2]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Il affiche la version CIP de l’option logicielle.
 
@@ -546,38 +666,49 @@ Ce paramètre est en lecture seule. Il affiche la version CIP de l’option logi
 
 #### 12-34 Code produit CIP
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Affiche le code produit CIP.
 
 #### 12-35 Paramètre EDS
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 0, tableau [1000]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 0, tableau [1000]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est utilisé pour configurer le variateur via DeviceNet et construire le fichier EDS.
 
 #### 12-37 Retard inhibition COS
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Retard inhibition COS en lecture seule. Si l’option est définie pour fct COS, régler retard inhibit° dans télégramme Forward Open pour éviter que les changements continus des données PCD ne génèrent un trafic réseau important. Retard d’inhibit° en ms, 0=désactivé.
 
 #### 12-38 Filtre COS
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535, tableau [10]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535, tableau [10]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Filtres PCD de changement d’état. Crée un masque filtre pour chaque mot de données de traitement en fct en mode COS. Les bits seuls dans les PCD sont filtrés en entrée/sortie.
 
@@ -585,10 +716,13 @@ Filtres PCD de changement d’état. Crée un masque filtre pour chaque mot de d
 
 #### 12-40 Paramètre d’état
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 0|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 0</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Il affiche le mot d’état à 16 bits spécifique du Modbus TCP.
 
@@ -596,40 +730,49 @@ Ce paramètre est en lecture seule. Il affiche le mot d’état à 16 bits spéc
 
 **Tableau 39: Mot d’état 16 bits, Modbus TCP**
 
-|**Bit**|**Description**|**Bit = [0]**|**Bit = [1]**|
-|---|---|---|---|
-|0|État lien port 1|Déconnecté|Connecté|
-|1|État lien port 2|Déconnecté|Connecté|
-|2|Vitesse de connexion|0/10 Mbps|100 Mbps|
-|3|Lien duplex|Semi|Intégral|
-|4|Communication port 502|Non|Oui|
-|5|INUTILISÉ|–|–|
-|6|Adresse IP valide|Non|Oui|
-|7|Tempo Modbus (30 s)|Non|Oui|
-|8|IP double|Non|Oui|
-|9|Erreur registre 7|Non|Oui|
-|10|Serveur FTP|Désactivé|Activé|
-|11|Serveur HTTP|Désactivé|Activé|
-|12|Serveur SMTP|Désactivé|Activé|
-|13|Diagnostic du câble|Désactivé|Activé|
-|14|Croisement auto|Désactivé|Activé|
-|15|IPMG|Désactivé|Activé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Description</strong></th><th><strong>Bit = [0]</strong></th><th><strong>Bit = [1]</strong></th></tr>
+<tr><td>0</td><td>État lien port 1</td><td>Déconnecté</td><td>Connecté</td></tr>
+<tr><td>1</td><td>État lien port 2</td><td>Déconnecté</td><td>Connecté</td></tr>
+<tr><td>2</td><td>Vitesse de connexion</td><td>0/10 Mbps</td><td>100 Mbps</td></tr>
+<tr><td>3</td><td>Lien duplex</td><td>Semi</td><td>Intégral</td></tr>
+<tr><td>4</td><td>Communication port 502</td><td>Non</td><td>Oui</td></tr>
+<tr><td>5</td><td>INUTILISÉ</td><td>–</td><td>–</td></tr>
+<tr><td>6</td><td>Adresse IP valide</td><td>Non</td><td>Oui</td></tr>
+<tr><td>7</td><td>Tempo Modbus (30 s)</td><td>Non</td><td>Oui</td></tr>
+<tr><td>8</td><td>IP double</td><td>Non</td><td>Oui</td></tr>
+<tr><td>9</td><td>Erreur registre 7</td><td>Non</td><td>Oui</td></tr>
+<tr><td>10</td><td>Serveur FTP</td><td>Désactivé</td><td>Activé</td></tr>
+<tr><td>11</td><td>Serveur HTTP</td><td>Désactivé</td><td>Activé</td></tr>
+<tr><td>12</td><td>Serveur SMTP</td><td>Désactivé</td><td>Activé</td></tr>
+<tr><td>13</td><td>Diagnostic du câble</td><td>Désactivé</td><td>Activé</td></tr>
+<tr><td>14</td><td>Croisement auto</td><td>Désactivé</td><td>Activé</td></tr>
+<tr><td>15</td><td>IPMG</td><td>Désactivé</td><td>Activé</td></tr>
+</table>
+</div>
 
 #### 12-41 Compt.message esclave
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 0|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 0</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Il affiche le nombre de messages Modbus reçus et traités par le variateur suiveur.
 
 #### 12-42 Comptage message exception esclave
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 0|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 0</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Indique le nombre de messages Modbus pour lesquels le suiveur a envoyé une réponse d’exception.
 
@@ -637,17 +780,22 @@ Ce paramètre est en lecture seule. Indique le nombre de messages Modbus pour le
 
 #### 12-49 Ethernet Extended Status
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 0xFFFFFFFF, tableau<br>[8]|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 0xFFFFFFFF, tableau [8]</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+</table>
+</div>
 
 ![](../_img/p0286-12.png){width=701px}
 
 <span id="page-287"></span>
 
-|Type de données :|Uint32|Changement pendant|Vrai|
-|---|---|---|---|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre fournit des informations supplémentaires à partir de la communication Ethernet.
 
@@ -655,98 +803,128 @@ Ce paramètre fournit des informations supplémentaires à partir de la communic
 
 #### 12-80 Serveur FTP
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Active/désactive le serveur FTP intégré.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé|Désactiver le serveur FTP intégré.|
-|[1]|Activé|Activer le serveur FTP intégré.|
-|[2]|Enabled with TLS||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td>Désactiver le serveur FTP intégré.</td></tr>
+<tr><td>[1]</td><td>Activé</td><td>Activer le serveur FTP intégré.</td></tr>
+<tr><td>[2]</td><td>Enabled with TLS</td><td></td></tr>
+</table>
+</div>
 
 #### 12-81 Serveur HTTP
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 ##### Active/désactive le serveur (Web) HTTP intégré.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé|Désactiver le serveur (Web) HTTP intégré.|
-|[1]|Activé|Activer le serveur (Web) HTTP intégré.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td>Désactiver le serveur (Web) HTTP intégré.</td></tr>
+<tr><td>[1]</td><td>Activé</td><td>Activer le serveur (Web) HTTP intégré.</td></tr>
+</table>
+</div>
 
 #### 12-82 Service SMTP
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Active/désactive le service (e-mail) SMTP intégré de l’option.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé|Désactiver le service (e-mail) SMTP de l’option.|
-|[1]|Activé|Activer le service (e-mail) SMTP de l’option.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td>Désactiver le service (e-mail) SMTP de l’option.</td></tr>
+<tr><td>[1]</td><td>Activé</td><td>Activer le service (e-mail) SMTP de l’option.</td></tr>
+</table>
+</div>
 
 <span id="page-288"></span>
 
 #### 12-83 SNMP Agent
 
-|Valeur par défaut :|[1] Activé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Activé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre pour activer ou désactiver l’agent SNMP.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Désactivé|Désactiver l’agent SNMP.|
-|[1]*|Activé|Activer l’agent SNMP.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Désactivé</td><td>Désactiver l’agent SNMP.</td></tr>
+<tr><td>[1]*</td><td>Activé</td><td>Activer l’agent SNMP.</td></tr>
+</table>
+</div>
 
 #### 12-84 Address Conflict Detection
 
-|Valeur par défaut :|[1] Activé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Activé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre pour détecter et résoudre les conflits d’adresse IP.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Désactivé||
-|[1]*|Activé||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]*</td><td>Activé</td><td></td></tr>
+</table>
+</div>
 
 #### 12-85 ACD Last Conflict
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 2147483647|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|OctStr[35]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 2147483647</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>OctStr[35]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Nom de l’adresse IP à l’origine du conflit d’adresse le plus récent.
 
 #### 12-89 Port canal fiche transparent
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Configure le n° de port TCP pour le canal fiche transitoire. Permet d’envoyer des télégrammes FC de façon transitoire sur Ethernet via TCP. La valeur par défaut de 4000,0 indique désactivé.
 
@@ -756,11 +934,13 @@ Configure le n° de port TCP pour le canal fiche transitoire. Permet d’envoyer
 
 #### 12-90 Diagnostic câble
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Active/désactive la fonction de diagnostic de câble avancée. Si activée, la distance jusqu’aux erreurs de câble peut être consultée au paramètre 12-93 Longueur erreur câble. Le paramètre revient au réglage par défaut [0] Désactivé une fois le diagnostic fini.
 
@@ -768,120 +948,153 @@ Active/désactive la fonction de diagnostic de câble avancée. Si activée, la 
 
 La fonction de diagnostic câble est uniquement émise sur les ports sans lien (voir le paramètre 12-10 État lien).
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé||
-|[1]|Activé||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]</td><td>Activé</td><td></td></tr>
+</table>
+</div>
 
 #### 12-91 Croisement auto
 
-|Valeur par défaut :|[1] Activé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Activé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
 La désactivation de cette fonction de croisement automatique exige des câbles Ethernet croisés pour connecter en série les options.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Désactivé||
-|[1]*|Activé||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]</td><td>Activé</td><td></td></tr>
+</table>
+</div>
 
 #### 12-92 Surveillance IGMP
 
-|Valeur par défaut :|[1] Activé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Activé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 L’activation de la fonction de surveillance IGMP évite l’inondation de la pile de protocoles Ethernet. Les paquets multidiffusion sont uniquement transférés aux ports qui sont membres du groupe multidiffusion.
 
 <span id="page-290"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Désactivé|La fonction de surveillance IGMP est|
-|||désactivée.|
-|[1]*|Activé|La fonction de surveillance IGMP est|
-|||activée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Désactivé</td><td>La fonction de surveillance IGMP est désactivée.</td></tr>
+<tr><td>[1]*</td><td>Activé</td><td>La fonction de surveillance IGMP est activée.</td></tr>
+</table>
+</div>
 
 #### 12-93 Longueur erreur câble
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535, tableau [2]|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535, tableau [2]</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Si le diagnostic des câbles est activé au paramètre 12-90 Diagnostic câble, une commutation intégrée est possible par réflectométrie avec indication temporelle (TDR). Il s’agit d’une technique de mesure qui détecte des problèmes de câblage courants (ex. : circuits ouverts, court-circuits, impédance incorrecte ou rupture des câbles de transmission). La distance de l’option à l’erreur s’affiche en mètres avec une précision de ±2 m (6,6 pi). 0 = aucune erreur n’est détectée.
 
 #### 12-94 Protection tempête de diffusion
 
-|Valeur par défaut :|-1|Type de paramètre :|Plage, -1 à 20 %|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|Int8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>-1</td><td>Type de paramètre :</td><td>Plage, -1 à 20 %</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Le commutateur intégré permet d’éviter que le système ne reçoive trop de paquets de diffusion qui peuvent épuiser les ressources réseau La valeur indique un pourcentage de la largeur de bande totale qui est autorisée pour les messages de diffusion. Exemple : Inactif signifie que le filtre a été désactivé ; tous les messages de diffusion sont transmis. La valeur 0 % signifie qu’aucun message de diffusion n’est transmis. Une valeur de 10 % signifie que 10 % de la largeur de bande totale est autorisée pour les messages de diffusion. Si la quantité de messages de diffusion dépasse le seuil de 10 %, ces messages sont bloqués.
 
 #### 12-95 Filtre tempête de diffusion
 
-|Valeur par défaut :|120|Type de paramètre :|Plage, 0 à 3600|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>120</td><td>Type de paramètre :</td><td>Plage, 0 à 3600</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 S’applique au paramètre 12-94 Protection tempête de diffusion si la protection contre les tempêtes de diffusion inclut également les télégrammes multidiffusion.
 
 #### 12-96 Config. port
 
-|Valeur par défaut :|–|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>–</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Activer ou désactiver la fonction de duplication de port. La fonction est utilisée pour le dépannage avec outil d’analyse de réseau.
 
 <span id="page-291"></span>
 
-|**Option**|**Nom**|**Description**||
-|---|---|---|---|
-|[0]|Normal|||
-|[1]|Dupliquer port 1 > 2|||
-|[2]|Dupliquer port 2 > 1|||
-|[10]|Port 1 désactivé|||
-|[11]|Port 2 désactivé|||
-|[254]|Dupliquer port int. > 1|||
-|[255]|Dupliquer port int. > 2|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Normal</td><td></td></tr>
+<tr><td>[1]</td><td>Dupliquer port 1 &gt; 2</td><td></td></tr>
+<tr><td>[2]</td><td>Dupliquer port 2 &gt; 1</td><td></td></tr>
+<tr><td>[10]</td><td>Port 1 désactivé</td><td></td></tr>
+<tr><td>[11]</td><td>Port 2 désactivé</td><td></td></tr>
+<tr><td>[254]</td><td>Dupliquer port int. &gt; 1</td><td></td></tr>
+<tr><td>[255]</td><td>Dupliquer port int. &gt; 2</td><td></td></tr>
+</table>
+</div>
 
 #### 12-97 QoS Priority
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 63, tableau [7]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|0|
-|Type de données :|Int8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 63, tableau [7]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Chaque indice définit la valeur DSCP de différents types de messages prioritaires QoS.
 
 #### 12-98 Compteurs interface
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 4294967296, tableau<br>[11]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 4294967296, tableau [11]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Les compteurs interface avancés provenant du commutateur intégré peuvent servir au dépannage de 1<sup>er</sup> niveau. Le paramètre montre une somme port 1 + port 2.
 
 #### 12-99 Compteurs médias
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 4294967296, tableau<br>[10]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 4294967296, tableau [10]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre est en lecture seule. Les compteurs interface avancés provenant du commutateur intégré peuvent servir au dépannage de 1<sup>er</sup> niveau. Le paramètre montre une somme port 1 + port 2.

@@ -6,15 +6,18 @@ The Drive file manager provides the functionality to download files containing c
 
 **Table 14: Available Features**
 
-||**View**<br>**drive**<br>**flash file**<br>**system**|**Down-**<br>**load CSIV**<br>**files**|**Delete**<br>**CSIV files**|**Down-**<br>**load lan-**<br>**guage**<br>**files**|**Delete**<br>**language**<br>**files**|**Download application wizard**<br>**files**|**Delete**<br>**applica-**<br>**tion wiz-**<br>**ard files**|**Splash**<br>**screen**|
-|---|---|---|---|---|---|---|---|---|
-|VLT® Micro<br>Drive FC<br>51|–|–|–|–|–|–|–|–|
-|VLT® HVAC<br>Basic<br>Drive FC<br>101|–|–|–|–|–|–|–|–|
-|VLT® HVAC<br>Drive FC<br>102|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|
-|VLT®<br>AQUA<br>Drive FC<br>202|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|
-|VLT® Au-<br>tomation-<br>Drive FC<br>302|Yes|Yes|Yes|Yes|Yes|Yes<sup>(1)(1)</sup>|Yes|Yes|
-|Derived<br>versions<br>of the FC<br>Series|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|
-|VLT® Ad-<br>vanced<br>Filter AAF<br>006|Yes|Yes|Yes|Yes|Yes|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>View drive flash file system</strong></th><th><strong>Down-load CSIV files</strong></th><th><strong>Delete CSIV files</strong></th><th><strong>Down-load lan-guage files</strong></th><th><strong>Delete language files</strong></th><th><strong>Download application wizard files</strong></th><th><strong>Delete applica-tion wiz-ard files</strong></th><th><strong>Splash screen</strong></th></tr>
+<tr><td>VLT® Micro Drive FC 51</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>VLT® HVAC Basic Drive FC 101</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>VLT® HVAC Drive FC 102</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>VLT® AQUA Drive FC 202</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>VLT® Au-tomation-Drive FC 302</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes <sup>(1)(1)</sup></td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Derived versions of the FC Series</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>VLT® Ad-vanced Filter AAF 006</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 _1) Only FC 302 from firmware version 6.6x._
 

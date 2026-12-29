@@ -12,55 +12,73 @@ This parameter group contains parameters for configuring the motor, motor contro
 
 Shows the actual motor current.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9000|**Unit:**|A|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9000</td><td><strong>Unit:</strong></td><td>A</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.2 Relative Motor Current
 
 Shows the actual motor current in % of the nominal motor current.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 200)|
-|---|---|---|---|
-|**Parameter Number:**|9001|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 200)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9001</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.3 U-phase RMS Current
 
 Shows the U-phase RMS current.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9020|**Unit:**|A|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9020</td><td><strong>Unit:</strong></td><td>A</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.4 V-phase RMS Current
 
 Shows the V-phase RMS current.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9021|**Unit:**|A|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9021</td><td><strong>Unit:</strong></td><td>A</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.5 W-phase RMS Current
 
 Shows the W-phase RMS current.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9022|**Unit:**|A|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9022</td><td><strong>Unit:</strong></td><td>A</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.6 Motor Voltage
 
 Shows the actual motor voltage.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9005|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9005</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.7 Relative Motor Voltage
 
@@ -68,64 +86,85 @@ Shows the actual motor voltage in % of the nominal motor voltage.
 
 <span id="page-122"></span>
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 200)|
-|---|---|---|---|
-|**Parameter Number:**|9006|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 200)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9006</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.11 Motor Torque
 
 Shows the actual motor torque.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-10000000 — 10000000)|
-|---|---|---|---|
-|**Parameter Number:**|9009|**Unit:**|Nm|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-10000000 — 10000000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9009</td><td><strong>Unit:</strong></td><td>Nm</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.12 Relative Motor Torque
 
 Shows the motor torque in % of the nominal motor torque.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|1708|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1708</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.13 Motor Shaft Power
 
 Shows the actual power at the motor shaft.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9008|**Unit:**|kW|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9008</td><td><strong>Unit:</strong></td><td>kW</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.14 Relative Motor Shaft Power
 
 Shows the actual motor shaft power in % of the nominal motor shaft power.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-300 — 300)|
-|---|---|---|---|
-|**Parameter Number:**|1707|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-300 — 300)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1707</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.15 Motor Electrical Power
 
 Shows the actual motor power.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9043|**Unit:**|kW|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9043</td><td><strong>Unit:</strong></td><td>kW</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.16 Motor Thermal Load (ETR)
 
 Shows the estimated thermal load of the motor calculated by the ETR function.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|2951|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2951</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ![](../_img/p0122-20.png){width=701px}
 
@@ -135,55 +174,73 @@ Shows the estimated thermal load of the motor calculated by the ETR function.
 
 Select an output for the motor current signal. The scale of the signal is 0–100% of the nominal current.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2302|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2302</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.1.18 Motor Voltage Output
 
 Select an output for the motor voltage signal. The scale of the signal is 0–100% of the nominal voltage.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2303|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2303</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.1.19 Absolute Motor Torque Output
 
 Select an output for the motor torque signal. The scale of the signal is 0–100% of the absolute value of the nominal torque.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2306|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2306</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.1.20 Extended Motor Torque Output
 
 Select an output for the motor torque signal. The scale of the signal is -200...200% of the nominal torque.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>2310|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2310</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.1.21 Absolute Motor Speed Output
 
 Select an output for the motor speed signal. The scale of the signal is 0–100% of the absolute value of the nominal speed.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>2301|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2310</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.1.22 Extended Motor Speed Output
 
 Select an output for the motor speed signal. The scale of the signal is -200...200% of the nominal speed.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2309|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2309</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.1.23 Motor Power Output
 
@@ -193,36 +250,48 @@ Select an output for the motor power signal. The scale of the signal is 0–100%
 
 <span id="page-124"></span>
 
-|**Parameter Number:**|2305|**Unit:**|–|
-|---|---|---|---|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>2305</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.1.24 AMA in progress
 
 Shows the progress of the Automatic Motor Adaptation (AMA).
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|429|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>429</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.25 Motor Shaft Power Filtered
 
 Shows the filtered power at the motor shaft with a filter time of 1 second.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9042|**Unit:**|kW|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9042</td><td><strong>Unit:</strong></td><td>kW</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 #### P 4.1.26 Motor Temperature
 
 Shows the actual temperature of the motor.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-300 — 300)|
-|---|---|---|---|
-|**Parameter Number:**|1630|**Unit:**|°C|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-300 — 300)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1630</td><td><strong>Unit:</strong></td><td>°C</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## Group 4.2 Motor Data
 
@@ -232,31 +301,43 @@ Shows the actual temperature of the motor.
 
 Select the motor type.
 
-|**Default Value:**|0 (Induction Motor)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|407|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Induction Motor)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>407</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Induction Motor|Asynchronous Induction Motor.|
-|1|Permanent Magnet Motor|Permanent Magnet Synchronous Motor.|
-|2|Sync. Reluctance Motor|Synchronous reluctance motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Induction Motor</td><td>Asynchronous Induction Motor.</td></tr>
+<tr><td>1</td><td>Permanent Magnet Motor</td><td>Permanent Magnet Synchronous Motor.</td></tr>
+<tr><td>2</td><td>Sync. Reluctance Motor</td><td>Synchronous reluctance motor.</td></tr>
+</table>
+</div>
 
 #### P 4.2.1.2 Number of Pole Pairs
 
 Set the number of pole pairs. For example, a 4-pole motor is set as 2 pole pairs.
 
-|**Default Value:**<br>2|**Parameter Type:**|Range (0 — 65535)|
-|---|---|---|
-|**Parameter Number:**<br>406|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>2</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>406</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-125"></span>
 
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The synchronous speed of a motor can be calculated when the supply frequency and number of pole pairs are known. The formula to calculate the synchronous speed of the motor (ns) with supply frequency (f) and number of pole pairs (p) is as follows:
 
@@ -268,19 +349,25 @@ While the frequency is determined by the grid or the drive, the number of poles 
 
 **Table 34: Number of Pole Pairs (p) and Nominal Speed (~nn) for Motors @ 50 Hz and 60 Hz**
 
-|**Number of pole pairs (p)**|**~nn @ 50 Hz**|**~nn @ 60 Hz**|
-|---|---|---|
-|1|2700–2880|3250–3460|
-|2|1350–1450|1625–1730|
-|3|700–960|840–1153|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number of pole pairs (p)</strong></th><th><strong>~nn @ 50 Hz</strong></th><th><strong>~nn @ 60 Hz</strong></th></tr>
+<tr><td>1</td><td>2700–2880</td><td>3250–3460</td></tr>
+<tr><td>2</td><td>1350–1450</td><td>1625–1730</td></tr>
+<tr><td>3</td><td>700–960</td><td>840–1153</td></tr>
+</table>
+</div>
 
 **Table 35: Pole Pairs (p) or Pole Number and Synchronous Motor Speed**
 
-|**Number of pole pairs (p)**|**1**|**2**|**3**|**4**|**6**|
-|---|---|---|---|---|---|
-|Number of poles|2|4|6|8|12|
-|50 Hz supply|3000|1500|1000|750|500|
-|60 Hz supply|3600|1800|1200|900|600|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number of pole pairs (p)</strong></th><th><strong>1</strong></th><th><strong>2</strong></th><th><strong>3</strong></th><th><strong>4</strong></th><th><strong>6</strong></th></tr>
+<tr><td>Number of poles</td><td>2</td><td>4</td><td>6</td><td>8</td><td>12</td></tr>
+<tr><td>50 Hz supply</td><td>3000</td><td>1500</td><td>1000</td><td>750</td><td>500</td></tr>
+<tr><td>60 Hz supply</td><td>3600</td><td>1800</td><td>1200</td><td>900</td><td>600</td></tr>
+</table>
+</div>
 
 The dependency of the motor’s synchronous speed ns in RPM of the frequency f of the power supply in Hz (parameter 1.1.1 Grid Frequency) and the number of pole pairs in parameter 4.2.1.2 Number of Pole Pairs is provided by the earlier formula.
 
@@ -292,22 +379,26 @@ ns=<sup>60×</sup><sup>_f_</sup> [RPM] = 1500 RPM _p_
 
 Select the Automatic Motor Adaptation (AMA) mode. If motor type was set to induction motor, the results of the measurement can be seen under the menu Induction Motor. If motor type was set to either permanent magnet motor or synchronous reluctance motor, the result can be seen under the menu Synchronous Motor.
 
-|**Default Value:**|0 (Off)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|420|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Off)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>420</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 ![](../_img/p0125-16.png){width=720px}
 
 <span id="page-126"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Off|AMA is disabled for normal operation.|
-|3|Motor Data|The next start command initiates measurement of the motor data.|
-|4|Reduced Motor Data (Rs)|The next start command initiates a measurement of the motor|
-|||stator resistance - Rs. This method also works if a sine-wave filter is|
-|||connected between the motor and drive.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Off</td><td>AMA is disabled for normal operation.</td></tr>
+<tr><td>3</td><td>Motor Data</td><td>The next start command initiates measurement of the motor data.</td></tr>
+<tr><td>4</td><td>Reduced Motor Data (Rs)</td><td>The next start command initiates a measurement of the motor stator resistance - Rs. This method also works if a sine-wave filter is connected between the motor and drive.</td></tr>
+</table>
+</div>
 
 Automatic Motor Adaptation (AMA) is an automated test procedure providing an optimization of the motor parameters for improved shaft performance. The measurement is performed based on the motor product label data in parameter group 4.2.2 Motor Nameplate Data. The motor-type-specific parameters in parameter group 4.2.3 Induction Motor or parameter group 4.2.4 Synchronous Motor are recalculated and used to fine-tune the motor control algorithm. Running the AMA procedure also maximizes the automatic energy optimization (AEO) feature of the drive. AMA also allows the automatic detection of the motor type based on the product label data.
 
@@ -331,10 +422,13 @@ NOTE: The parameter automatically switches back to Off after the AMA has been pe
 
 Set the motor cable length.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|425|**Unit:**|m|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>425</td><td><strong>Unit:</strong></td><td>m</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 In some products, depending on the EMC configuration, this parameter can adjust the allowable switching frequency automatically to achieve optimum performance of the drive system.
 
@@ -344,33 +438,45 @@ Depending on whether metric or imperial units are in use, give the value for the
 
 Set the output phase sequence. This function virtually swaps the output phases, which can be used to change the direction of motor rotation without having to physically rewire motor cables.
 
-|**Default Value:**|0 (UVW)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|431|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (UVW)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>431</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 <span id="page-127"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|UVW|Select the normal phase sequence.|
-|1|WVU|Select the reverse phase sequence.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>UVW</td><td>Select the normal phase sequence.</td></tr>
+<tr><td>1</td><td>WVU</td><td>Select the reverse phase sequence.</td></tr>
+</table>
+</div>
 
 #### P 4.2.1.7 Motor Rotation Check
 
 Set this parameter to initiate a visual inspection process of the rotation direction of the motor. The process is guided. It will rotate the motor at 5 Hz.
 
-|**Default Value:**|0 (Off)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7050|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Off)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7050</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Off|The feature is disabled.|
-|1|On||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Off</td><td>The feature is disabled.</td></tr>
+<tr><td>1</td><td>On</td><td></td></tr>
+</table>
+</div>
 
 ### Group 4.2.2 Motor Nameplate Data
 
@@ -394,19 +500,25 @@ To calculate nominal power of the motor, first set nominal speed and then nomina
 
 Set the nominal motor shaft power.
 
-|**Default Value:**|5.50|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|405|**Unit:**|kW|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5.50</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>405</td><td><strong>Unit:</strong></td><td>kW</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 4.2.2.2 Nominal Current
 
 Set the nominal motor current.
 
-|**Default Value:**|11.5|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|400|**Unit:**|A|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>11.5</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>400</td><td><strong>Unit:</strong></td><td>A</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 <span id="page-128"></span>
 
@@ -414,37 +526,49 @@ Set the nominal motor current.
 
 Set the nominal motor shaft speed.
 
-|**Default Value:**|1450|**Parameter Type:**|Range (0 — 100000)|
-|---|---|---|---|
-|**Parameter Number:**|402|**Unit:**|rpm|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1450</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>402</td><td><strong>Unit:</strong></td><td>rpm</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 4.2.2.4 Nominal Frequency
 
 Set the nominal motor frequency.
 
-|**Default Value:**|50|**Parameter Type:**|Range (0 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|403|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>50</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>403</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 4.2.2.5 Nominal Voltage
 
 Set the nominal motor voltage.
 
-|**Default Value:**|400|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|401|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>400</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>401</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 4.2.2.6 Nominal Torque
 
 Set the nominal torque from the nameplate of the motor.
 
-|**Default Value:**|52521.13|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9951|**Unit:**|NomTorqueSI|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>52521.13</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9951</td><td><strong>Unit:</strong></td><td>NomTorqueSI</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 ### Group 4.2.3 Induction Motor
 
@@ -452,19 +576,25 @@ Set the nominal torque from the nameplate of the motor.
 
 Set the motor stator resistance. Overwritten by AMA.
 
-|**Default Value:**|1.21|**Parameter Type:**|Range (0 — 1000000)|
-|---|---|---|---|
-|**Parameter Number:**|408|**Unit:**|Ω|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1.21</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>408</td><td><strong>Unit:</strong></td><td>Ω</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 4.2.3.2 Rotor Resistance Rr
 
 Set the motor rotor resistance. Overwritten by AMA.
 
-|**Default Value:**|0.79|**Parameter Type:**|Range (0 — 1000000)|
-|---|---|---|---|
-|**Parameter Number:**|409|**Unit:**|Ω|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.79</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>409</td><td><strong>Unit:</strong></td><td>Ω</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 Use any of the following methods for setting Rr:
 
@@ -480,10 +610,13 @@ Use any of the following methods for setting Rr:
 
 Set the motor iron-loss equivalent resistance.
 
-|**Default Value:**|874|**Parameter Type:**|Range (0 — 11000000000)|
-|---|---|---|---|
-|**Parameter Number:**|413|**Unit:**|Ω|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>874</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 11000000000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>413</td><td><strong>Unit:</strong></td><td>Ω</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The RFe value cannot be found by performing an AMA. The RFe value is especially important in torque control applications. If RFe is unknown, make sure to keep the default setting of the parameter.
 
@@ -491,10 +624,13 @@ The RFe value cannot be found by performing an AMA. The RFe value is especially 
 
 Set the motor stator leakage reactance. Overwritten by AMA.
 
-|**Default Value:**|0.03|**Parameter Type:**|Range (0.00 — 62.83)|
-|---|---|---|---|
-|**Parameter Number:**|440|**Unit:**|Ω|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.03</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 62.83)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>440</td><td><strong>Unit:</strong></td><td>Ω</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 Use any of the following methods for setting Xls:
 
@@ -508,10 +644,13 @@ Use any of the following methods for setting Xls:
 
 Set the motor rotor leakage reactance. Overwritten by AMA.
 
-|**Default Value:**|0.03|**Parameter Type:**|Range (0.00 — 62.83)|
-|---|---|---|---|
-|**Parameter Number:**|441|**Unit:**|Ω|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.03</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 62.83)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>441</td><td><strong>Unit:</strong></td><td>Ω</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 Use any of the following methods to set Xlr:
 
@@ -525,10 +664,13 @@ Use any of the following methods to set Xlr:
 
 Set the motor magnetizing reactance. Overwritten by AMA.
 
-|**Default Value:**|0.94|**Parameter Type:**|Range (0.00 — 62.83)|
-|---|---|---|---|
-|**Parameter Number:**|442|**Unit:**|Ω|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.94</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 62.83)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>442</td><td><strong>Unit:</strong></td><td>Ω</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 ### Group 4.2.4 Synchronous Motor
 
@@ -536,68 +678,92 @@ Set the motor magnetizing reactance. Overwritten by AMA.
 
 Set the stator nominal induced voltage (back-EMF voltage) when running at 1000 RPM (line-to-line RMS). Overwritten by AMA.
 
-|**Default Value:**<br>190|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>190</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+</table>
+</div>
 
 <span id="page-130"></span>
 
-|**Parameter Number:**|415|**Unit:**|V|
-|---|---|---|---|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>415</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 4.2.4.2 Stator Resistance Rs
 
 Set the motor stator resistance. Overwritten by AMA.
 
-|**Default Value:**|1.21|**Parameter Type:**|Range (0 — 1000000)|
-|---|---|---|---|
-|**Parameter Number:**|408|**Unit:**|Ω|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1.21</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>408</td><td><strong>Unit:</strong></td><td>Ω</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 4.2.4.3 d-axis Inductance Ld
 
 Set the motor non-saturated d-axis inductance. Overwritten by AMA.
 
-|**Default Value:**|23.00|**Parameter Type:**|Range (0.00 — 1000.00)|
-|---|---|---|---|
-|**Parameter Number:**|417|**Unit:**|mH|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>23.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 1000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>417</td><td><strong>Unit:</strong></td><td>mH</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 4.2.4.4 d-axis Inductance Ld-Sat
 
 Set the motor saturated d-axis inductance. Overwritten by AMA.
 
-|**Default Value:**|23.00|**Parameter Type:**|Range (0.00 — 1000.00)|
-|---|---|---|---|
-|**Parameter Number:**|418|**Unit:**|mH|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>23.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 1000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>418</td><td><strong>Unit:</strong></td><td>mH</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 4.2.4.5 Ld Saturation Point
 
 Set the point (in % of nominal motor current) at which the Ld inductance saturates (average of non-saturated and saturated). Overwritten by AMA.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 300)|
-|---|---|---|---|
-|**Parameter Number:**|426|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 300)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>426</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 4.2.4.6 q-axis Inductance Lq
 
 Set the motor non-saturated q-axis inductance. Overwritten by AMA.
 
-|**Default Value:**|85.00|**Parameter Type:**|Range (0.00 — 1000.00)|
-|---|---|---|---|
-|**Parameter Number:**|427|**Unit:**|mH|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>85.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 1000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>427</td><td><strong>Unit:</strong></td><td>mH</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 #### P 4.2.4.7 q-axis Inductance Lq-Sat
 
 Set the motor saturated q-axis inductance. Overwritten by AMA.
 
-|**Default Value:**|85.00|**Parameter Type:**|Range (0.00 — 1000.00)|
-|---|---|---|---|
-|**Parameter Number:**|422|**Unit:**|mH|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>85.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 1000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>422</td><td><strong>Unit:</strong></td><td>mH</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 ![](../_img/p0130-19.png){width=701px}
 
@@ -607,10 +773,13 @@ Set the motor saturated q-axis inductance. Overwritten by AMA.
 
 Set the point (in % of nominal motor current) at which the Lq inductance saturates (average of non-saturated and saturated). Overwritten by AMA.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 300)|
-|---|---|---|---|
-|**Parameter Number:**|424|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 300)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>424</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 ## Group 4.3 Motor Control
 
@@ -620,43 +789,58 @@ Set the point (in % of nominal motor current) at which the Lq inductance saturat
 
 Select the motor control principle.
 
-|**Default Value:**|1 (VVC+ Control)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2503|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (VVC+ Control)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2503</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|U/f Control|Selects U/f control as motor control.|
-|1|VVC+ Control|Selects Voltage Vector Control (VVC+) as motor control.|
-|2|FVC+ Control|Selects Flux Vector Control (FVC+) as motor control.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>U/f Control</td><td>Selects U/f control as motor control.</td></tr>
+<tr><td>1</td><td>VVC+ Control</td><td>Selects Voltage Vector Control (VVC+) as motor control.</td></tr>
+<tr><td>2</td><td>FVC+ Control</td><td>Selects Flux Vector Control (FVC+) as motor control.</td></tr>
+</table>
+</div>
 
 #### P 4.3.1.2 Breakaway Current Boost
 
 Enables the breakaway current boost, which temporarily allows a higher starting current.
 
-|**Default Value:**|False|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2930|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>False</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2930</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 #### P 4.3.1.9 Maximum Motor Voltage
 
 Set the maximum output voltage applied to the motor. This can be used to avoid a field-weakening operation when running at speeds above the nominal motor speed, when the drive is supplied with a voltage higher than the nominal motor voltage.
 
-|**Default Value:**|400|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|5433|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>400</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5433</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-132"></span>
 
@@ -664,17 +848,23 @@ Set the maximum output voltage applied to the motor. This can be used to avoid a
 
 Motor voltage limitation mode selection. The limitation is performed based on the DC-link voltage.
 
-|**Default Value:**|0 (Average DC-link voltage)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4620|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Average DC-link voltage)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4620</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|Average DC-link voltage|Motor voltage is limited based on the average DC-link voltage.||
-|1|Minimum DC-link voltage|Motor voltage is limited based on the minimum DC-link voltage.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Average DC-link voltage</td><td>Motor voltage is limited based on the average DC-link voltage.</td></tr>
+<tr><td>1</td><td>Minimum DC-link voltage</td><td>Motor voltage is limited based on the minimum DC-link voltage.</td></tr>
+</table>
+</div>
 
 ### Group 4.3.2 U/f Settings
 
@@ -688,86 +878,116 @@ The parameters are used to set the U/f motor control curve manually. Make sure t
 
 Set the U/f curve voltage point 0.
 
-|**Default Value:**|8|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2600|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>8</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2600</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.2.2 Voltage Point 1
 
 Set the U/f curve voltage point 1.
 
-|**Default Value:**|80|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2601|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>80</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2601</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.2.3 Voltage Point 2
 
 Set the U/f curve voltage point 2.
 
-|**Default Value:**<br>160|**Parameter Type:**<br>Range (0 — \*)|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>160</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+</table>
+</div>
 
 <span id="page-133"></span>
 
-|**Parameter Number:**|2602|**Unit:**|V|
-|---|---|---|---|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>2602</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.2.4 Voltage Point 3
 
 Set the U/f curve voltage point 3.
 
-|**Default Value:**|240|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2603|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>240</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2603</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.2.5 Voltage Point 4
 
 Set the U/f curve voltage point 4.
 
-|**Default Value:**|320|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2604|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>240</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2603</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.2.6 Voltage Point 5
 
 Set the U/f curve voltage point 5.
 
-|**Default Value:**|400|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2605|**Unit:**|V|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>400</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2605</td><td><strong>Unit:</strong></td><td>V</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.2.7 Frequency Point 0
 
 Set the U/f curve frequency point 0.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|2610|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2610</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.2.8 Frequency Point 1
 
 Set the U/f curve frequency point 1.
 
-|**Default Value:**|10|**Parameter Type:**|Range (0 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|2611|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2611</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.2.9 Frequency Point 2
 
 Set the U/f curve frequency point 2.
 
-|**Default Value:**|20|**Parameter Type:**|Range (0 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|2612|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>20</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2612</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 P 4.3.2.10 Frequency Point 3
 
@@ -775,28 +995,37 @@ P 4.3.2.10 Frequency Point 3
 
 Set the U/f curve frequency point 3.
 
-|**Default Value:**|30|**Parameter Type:**|Range (0 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|2613|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>30</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2613</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.2.11 Frequency Point 4
 
 Set the U/f curve frequency point 4.
 
-|**Default Value:**|40|**Parameter Type:**|Range (0 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|2614|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>40</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2614</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.2.12 Frequency Point 5
 
 Set the U/f curve frequency point 5.
 
-|**Default Value:**|50|**Parameter Type:**|Range (0 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|2615|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>50</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2615</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### Group 4.3.4 VVC+ & U/f Settings
 
@@ -804,28 +1033,37 @@ Set the U/f curve frequency point 5.
 
 Set the slip compensation in % of nominal motor slip.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|2804|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2804</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.2 Slip Compensation Tc
 
 Set the slip compensation time constant.
 
-|**Default Value:**|50.00|**Parameter Type:**|Range (0.00 — 100000.00)|
-|---|---|---|---|
-|**Parameter Number:**|2805|**Unit:**|ms|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>50.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 100000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2805</td><td><strong>Unit:</strong></td><td>ms</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.3 High-speed Load Comp.
 
 Set the high-speed load compensation in % of the motor voltage drop.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|2803|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2803</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The parameters 4.3.4.3 High-speed Load Comp. and 4.3.4.4 Low Speed Load Comp. are used to set the % value to compensate voltage in relation to load when the motor is running at high/low speed, and obtain the optimum U/f characteristics. The motor size determines the frequency range within which the parameters are active, as shown in the illustration.
 
@@ -839,104 +1077,140 @@ The parameters 4.3.4.3 High-speed Load Comp. and 4.3.4.4 Low Speed Load Comp. ar
 
 Set the low-speed load compensation in % of the motor voltage drop.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|2802|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2802</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.5 Res. Damp. Gain
 
 Set the resonance damping gain in % of nominal slip for induction motors, and 0.1 times the nominal frequency for permanent magnet motors.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 50000)|
-|---|---|---|---|
-|**Parameter Number:**|2806|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 50000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2806</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.6 Res. Damp. High Pass Tc
 
 Set the resonance damping high-pass time constant.
 
-|**Default Value:**|50.00|**Parameter Type:**|Range (0.00 — 100000.00)|
-|---|---|---|---|
-|**Parameter Number:**|2807|**Unit:**|ms|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>50.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 100000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2807</td><td><strong>Unit:</strong></td><td>ms</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.7 Res. Damp Low Pass Tc
 
 Set the resonance damping low-pass time constant.
 
-|**Default Value:**|1.00|**Parameter Type:**|Range (0.00 — 100000.00)|
-|---|---|---|---|
-|**Parameter Number:**|2808|**Unit:**|ms|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 100000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2808</td><td><strong>Unit:</strong></td><td>ms</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.9 Res. Damp. High Pass Tc (SM)
 
 Set time constant of resonance damping for VVC+ control of synchronous motors (SM).
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 1)|
-|---|---|---|
-|**Parameter Number:**<br>2819|**Unit:**|s|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2819</td><td><strong>Unit:</strong></td><td>s</td></tr>
+</table>
+</div>
 
 <span id="page-136"></span>
 
-|**Data Type:**<br>REAL<br>**Access Type:**|Read/Write|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.10 Motor Model Tc (SM)
 
 Set the time constant of the internal model used for VVC+ control of synchronous motors (SM). A lower value improves the dynamic control performance. A higher value improves the noise reduction.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 1)|
-|---|---|---|---|
-|**Parameter Number:**|2820|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2820</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.11 Low Speed Minimum Current
 
 Set the low-speed minimum current reference in % of nominal motor current.
 
-|**Default Value:**|20|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|2837|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>20</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2837</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.12 Nominal Magnetization Speed
 
 Set the minimum speed for nominal motor magnetization. Used by constant torque (CT).
 
-|**Default Value:**|0.5|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|2844|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2844</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.13 Zero Speed Magnetization
 
 Set the % of motor magnetization at 0 speed used by constant torque (CT). The selection of a low value reduces energy loss in the motor, but also reduces load capacity.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|2845|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2845</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.14 Current Limiter Kp
 
 Set the proportional gain of the current limit controller.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 500)|
-|---|---|---|---|
-|**Parameter Number:**|3193|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 500)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3193</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.3.4.15 Current Limiter Ti
 
 Set the integration time of the current limit controller. The value is scaled to % of the nominal setting.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 500)|
-|---|---|---|---|
-|**Parameter Number:**|3194|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 500)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3194</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-137"></span>
 
@@ -946,55 +1220,73 @@ Set the integration time of the current limit controller. The value is scaled to
 
 Select the response to motor overtemperature indicated by the electronic thermal relay (ETR).
 
-|**Default Value:**|10 (Fault)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2825|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10 (Fault)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2825</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No response|The event is ignored.|
-|1|Info|The event is logged in the event log.|
-|3|Warning|The drive issues a warning.|
-|9|Fault, ramp to coast|Issues a fault, ramps down, and coast.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No response</td><td>The event is ignored.</td></tr>
+<tr><td>1</td><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>9</td><td>Fault, ramp to coast</td><td>Issues a fault, ramps down, and coast.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 #### P 4.5.5 Motor Thermistor Input
 
 Select an input for the motor thermistor feedback.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2839|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2839</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.5.6 Motor Thermistor Response
 
 Select the response to a motor thermistor event.
 
-|**Default Value:**|9 (Fault, ramp to coast)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2846|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>9 (Fault, ramp to coast)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2846</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|3|Warning|The drive issues a warning.|
-|9|Fault, ramp to coast|Issues a fault, ramps down, and coast.|
-|10|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>9</td><td>Fault, ramp to coast</td><td>Issues a fault, ramps down, and coast.</td></tr>
+<tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 #### P 4.5.7 Motor Temperature Input
 
 Select the input for the motor temperature sensor.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2847|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2847</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ![](../_img/p0137-18.png){width=720px}
 
@@ -1004,36 +1296,48 @@ Select the input for the motor temperature sensor.
 
 Set the temperature level for issuing a warning.
 
-|**Default Value:**|120|**Parameter Type:**|Range (-300 — 300)|
-|---|---|---|---|
-|**Parameter Number:**|2848|**Unit:**|°C|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>120</td><td><strong>Parameter Type:</strong></td><td>Range (-300 — 300)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2848</td><td><strong>Unit:</strong></td><td>°C</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.5.9 Motor Temperature Fault Level
 
 Set the temperature level for issuing a fault. The response is ramp down and coast.
 
-|**Default Value:**|150|**Parameter Type:**|Range (-300 — 300)|
-|---|---|---|---|
-|**Parameter Number:**|2919|**Unit:**|°C|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>150</td><td><strong>Parameter Type:</strong></td><td>Range (-300 — 300)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2919</td><td><strong>Unit:</strong></td><td>°C</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.5.10 Motor Sync Loss
 
 Select the drive response if the synchronization between motor and drive is lost. This is only relevant when using a permanent magnet or synchronous reluctance motor.
 
-|**Default Value:**|3 (Warning)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2922|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>3 (Warning)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2922</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disable|Synchronization loss detection is disabled.|
-|1|Fault|The drive issues a fault if this event happens.|
-|3|Warning|The drive will issue a warning if this event happens.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disable</td><td>Synchronization loss detection is disabled.</td></tr>
+<tr><td>1</td><td>Fault</td><td>The drive issues a fault if this event happens.</td></tr>
+<tr><td>3</td><td>Warning</td><td>The drive will issue a warning if this event happens.</td></tr>
+</table>
+</div>
 
 #### P 4.5.12 Demagnetization Protection
 
@@ -1041,10 +1345,13 @@ Set the maximum allowed motor current. At this level the drive will disable the 
 
 protect PM motors from demagnetization caused by too high peak currents. The value is given in percentage of motor nominal current. If set to 0, the function is disabled.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2368|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2368</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## Group 4.6 Connection Monitors
 
@@ -1054,56 +1361,77 @@ protect PM motors from demagnetization caused by too high peak currents. The val
 
 Specific monitor to check for disconnections when a start command is received. The associated responses be configured in the following parameters.
 
-|**Default Value:**<br>0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+</table>
+</div>
 
 <span id="page-139"></span>
 
-|**Parameter Number:**|6070|**Unit:**|–|
-|---|---|---|---|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>6070</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|Disabled|Disables the function.||
-|1|Enabled|Enables the function.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 #### P 4.6.1.2 Missing Motor Phase Response
 
 Select the response to a missing motor phase.
 
-|**Default Value:**|1 (Fault)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2348|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Fault)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2348</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No response|The event is ignored.|
-|2|Warning|The drive issues a warning.|
-|1|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No response</td><td>The event is ignored.</td></tr>
+<tr><td>2</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>1</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 #### P 4.6.1.3 Disconnected Motor Response
 
 Select the response to a disconnected motor.
 
-|**Default Value:**|0 (No response)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2349|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (No response)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2349</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No response|The event is ignored.|
-|2|Warning|The drive issues a warning.|
-|1|Fault|The drive issues a fault and coasts the motor.|
-|3|Connection Check|Drive will coast, and monitor if the connection is re-established<br>and if so the drive will ramp towards reference. The interval can be<br>programmed separately. Useful if the disconnection is expected,<br>e.g. via door switch.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No response</td><td>The event is ignored.</td></tr>
+<tr><td>2</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>1</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+<tr><td>3</td><td>Connection Check</td><td>Drive will coast, and monitor if the connection is re-established and if so the drive will ramp towards reference. The interval can be programmed separately. Useful if the disconnection is expected, e.g. via door switch.</td></tr>
+</table>
+</div>
 
 #### P 4.6.1.4 Connection Check Retry Time
 
@@ -1115,9 +1443,12 @@ Set the time for the motor check retry. Used in combination with Motor Check as 
 
 <span id="page-140"></span>
 
-|**Parameter Number:**|2350|**Unit:**|s|
-|---|---|---|---|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>2350</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### Group 4.6.2 While Stopped
 
@@ -1125,39 +1456,54 @@ Set the time for the motor check retry. Used in combination with Motor Check as 
 
 Enables Motor Check while stopped. Motor Check will happen when the drive state is Drive Ready.
 
-|**Default Value:**|false|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|9597|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>false</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9597</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 #### P 4.6.2.2 Motor Check Interval
 
 Set time interval between each Motor Check.
 
-|**Default Value:**|5|**Parameter Type:**|Range (0 — 60000)|
-|---|---|---|---|
-|**Parameter Number:**|9599|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 60000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9599</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 #### P 4.6.2.3 Motor Check Response
 
 Response in case the motor is disconnected.
 
-|**Default Value:**|2 (Warning)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|9598|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>2 (Warning)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9598</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Warning|The drive issues a warning.|
-|1|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>1</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>

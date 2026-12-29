@@ -48,21 +48,25 @@ Pour supprimer la demande de maintenance, la notification doit être acquittée 
 
 Indique l’état actuel des services de maintenance préventive. Le bit 0 représente l’élément 1, le bit 1 représente l’élément 2, etc.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 65535)|
-|---|---|---|---|
-|**Numéro de**|7042|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 65535)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>7042</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ### P 6.8.1.2 Mot d’acquittement de la maintenance préventive
 
 Acquitter une demande de service de maintenance préventive. Pour acquitter la demande 1, définir le bit 0, pour la demande 2, définir le bit 1, etc. Les bits sont automatiquement réinitialisés.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0 à 65535)|
-|---|---|---|---|
-|**Numéro de**|7043|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 65535)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>7043</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## 6.7.7.3 Notification de demande de maintenance et accusé de réception par bus de terrain
 
@@ -72,56 +76,68 @@ Les déclencheurs de maintenance préventive et les paramètres d’intervalle d
 
 **Tableau 26: Paramètres de déclenchement du bus de terrain**
 
-|**Nom du paramètre**|**Numéro de paramètre**|
-|---|---|
-|Maintenance préventive - Déclencheur 1|7002|
-|Maintenance préventive - Déclencheur 2|7026|
-|Maintenance préventive - Déclencheur 3|7013|
-|Maintenance préventive - Déclencheur 4|7014|
-|Maintenance préventive - Déclencheur 5|7029|
-|Maintenance préventive - Déclencheur 6|7031|
-|Maintenance préventive - Déclencheur 7|7032|
-|Maintenance préventive - Déclencheur 8|7033|
-|Maintenance préventive - Déclencheur 9|7034|
-|Maintenance préventive - Déclencheur 10|7035|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>Maintenance préventive - Déclencheur 1</td><td>7002</td></tr>
+<tr><td>Maintenance préventive - Déclencheur 2</td><td>7026</td></tr>
+<tr><td>Maintenance préventive - Déclencheur 3</td><td>7013</td></tr>
+<tr><td>Maintenance préventive - Déclencheur 4</td><td>7014</td></tr>
+<tr><td>Maintenance préventive - Déclencheur 5</td><td>7029</td></tr>
+<tr><td>Maintenance préventive - Déclencheur 6</td><td>7031</td></tr>
+<tr><td>Maintenance préventive - Déclencheur 7</td><td>7032</td></tr>
+<tr><td>Maintenance préventive - Déclencheur 8</td><td>7033</td></tr>
+<tr><td>Maintenance préventive - Déclencheur 9</td><td>7034</td></tr>
+<tr><td>Maintenance préventive - Déclencheur 10</td><td>7035</td></tr>
+</table>
+</div>
 
 **Tableau 27: Paramètres d’intervalle de maintenance du bus de terrain**
 
-|**Nom du paramètre**|**Numéro de paramètre**|
-|---|---|
-|Maintenance préventive - Intervalle 1|7003|
-|Maintenance préventive - Intervalle 2|7025|
-|Maintenance préventive - Intervalle 3|7017|
-|Maintenance préventive - Intervalle 4|7018|
-|Maintenance préventive - Intervalle 5|7019|
-|Maintenance préventive - Intervalle 6|7037|
-|Maintenance préventive - Intervalle 7|7038|
-|Maintenance préventive - Intervalle 8|7039|
-|Maintenance préventive - Intervalle 9|7040|
-|Maintenance préventive - Intervalle 10|7041|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>Maintenance préventive - Intervalle 1</td><td>7003</td></tr>
+<tr><td>Maintenance préventive - Intervalle 2</td><td>7025</td></tr>
+<tr><td>Maintenance préventive - Intervalle 3</td><td>7017</td></tr>
+<tr><td>Maintenance préventive - Intervalle 4</td><td>7018</td></tr>
+<tr><td>Maintenance préventive - Intervalle 5</td><td>7019</td></tr>
+<tr><td>Maintenance préventive - Intervalle 6</td><td>7037</td></tr>
+<tr><td>Maintenance préventive - Intervalle 7</td><td>7038</td></tr>
+<tr><td>Maintenance préventive - Intervalle 8</td><td>7039</td></tr>
+<tr><td>Maintenance préventive - Intervalle 9</td><td>7040</td></tr>
+<tr><td>Maintenance préventive - Intervalle 10</td><td>7041</td></tr>
+</table>
+</div>
 
 La demande de maintenance peut également être lue via le bus de terrain à l’aide du paramètre Mot d’état de maintenance préventive (N ° 7042). Les bits du mot représentent chacun des 10 éléments de maintenance.
 
 **Tableau 28: Paramètre Mot d’état de maintenance préventive**
 
-|**Bit**|**Description**|
-|---|---|
-|0|Demande de service - Élément 1|
-|1|Demande de service - Élément 2|
-|2|Demande de service - Élément 3|
-|3|Demande de service - Élément 4|
-|4|Demande de service - Élément 5|
-|5|Demande de service - Élément 6|
-|6|Demande de service - Élément 7|
-|7|Demande de service - Élément 8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Demande de service - Élément 1</td></tr>
+<tr><td>1</td><td>Demande de service - Élément 2</td></tr>
+<tr><td>2</td><td>Demande de service - Élément 3</td></tr>
+<tr><td>3</td><td>Demande de service - Élément 4</td></tr>
+<tr><td>4</td><td>Demande de service - Élément 5</td></tr>
+<tr><td>5</td><td>Demande de service - Élément 6</td></tr>
+<tr><td>6</td><td>Demande de service - Élément 7</td></tr>
+<tr><td>7</td><td>Demande de service - Élément 8</td></tr>
+</table>
+</div>
 
 <span id="page-282"></span>
 
 **Tableau 28: Paramètre Mot d’état de maintenance préventive - (suite)**
 
-|**Bit**|**Description**|
-|---|---|
-|8|Demande de service - Élément 9|
-|9|Demande de service - Élément 10|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>8</td><td>Demande de service - Élément 9</td></tr>
+<tr><td>9</td><td>Demande de service - Élément 10</td></tr>
+</table>
+</div>
 
 Les requêtes peuvent être acquittées via le bus de terrain avec le paramètre Preventive Maintenance Acknowledge Word (N° 7043). Les bits du mot dans le paramètre représentent chacun des 10 éléments de maintenance de la même manière.

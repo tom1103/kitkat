@@ -508,27 +508,33 @@ When an internal fault occurs, a code number is shown.
 
 **Table 95: Internal Fault List**
 
-|**Fault number**|**Cause**|**Solution**|
-|---|---|---|
-|140–142|Power board EEPROM data error|Upgrade the software in the drive to the latest version.|
-|176|The firmware in the drive does not match the<br>drive.|Upgrade the software in the drive to the latest version.|
-|256|Flash ROM check-sum error.|Upgrade the software in the drive to the latest version.|
-|2304|Firmware mismatch between the control card<br>and the power card.|Upgrade the software in the drive to the latest version.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fault number</strong></th><th><strong>Cause</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td>140–142</td><td>Power board EEPROM data error</td><td>Upgrade the software in the drive to the latest version.</td></tr>
+<tr><td>176</td><td>The firmware in the drive does not match the drive.</td><td>Upgrade the software in the drive to the latest version.</td></tr>
+<tr><td>256</td><td>Flash ROM check-sum error.</td><td>Upgrade the software in the drive to the latest version.</td></tr>
+<tr><td>2304</td><td>Firmware mismatch between the control card and the power card.</td><td>Upgrade the software in the drive to the latest version.</td></tr>
+</table>
+</div>
 
 <span id="page-737"></span>
 
 **Table 95: Internal Fault List - (continued)**
 
-|**Fault number**|**Cause**|**Solution**|
-|---|---|---|
-|2560|Communication error between the control card<br>and the power card.|Upgrade the software in the drive to the latest version. If the alarm<br>occurs again, check the connection between the control card and<br>the power card.|
-|3840|Serial flash version error.|Upgrade the software in the drive to the latest version.|
-|4608|Drive power size error.|Upgrade the software in the drive to the latest version. If the alarm<br>occurs again, contact a Danfoss supplier.|
-|5632|Option hardware version error.|The hardware version of the option or the fieldbus variant is not<br>compatible with the drive software.|
-|5888|Option software version error.|The software version of the option or the fieldbus variant is not<br>compatible with the drive software. Change either the fieldbus<br>software or the drive software.|
-|6144|The option is not supported.|Check if the product supports this option.|
-|6400|Option combination error.|Remove the option.|
-|Other|Other internal faults.|Power cycle the drive. If the alarm occurs again, contact a Danfoss<br>supplier.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fault number</strong></th><th><strong>Cause</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td>2560</td><td>Communication error between the control card and the power card.</td><td>Upgrade the software in the drive to the latest version. If the alarm occurs again, check the connection between the control card and the power card.</td></tr>
+<tr><td>3840</td><td>Serial flash version error.</td><td>Upgrade the software in the drive to the latest version.</td></tr>
+<tr><td>4608</td><td>Drive power size error.</td><td>Upgrade the software in the drive to the latest version. If the alarm occurs again, contact a Danfoss supplier.</td></tr>
+<tr><td>5632</td><td>Option hardware version error.</td><td>The hardware version of the option or the fieldbus variant is not compatible with the drive software.</td></tr>
+<tr><td>5888</td><td>Option software version error.</td><td>The software version of the option or the fieldbus variant is not compatible with the drive software. Change either the fieldbus software or the drive software.</td></tr>
+<tr><td>6144</td><td>The option is not supported.</td><td>Check if the product supports this option.</td></tr>
+<tr><td>6400</td><td>Option combination error.</td><td>Remove the option.</td></tr>
+<tr><td>Other</td><td>Other internal faults.</td><td>Power cycle the drive. If the alarm occurs again, contact a Danfoss supplier.</td></tr>
+</table>
+</div>
 
 #### Troubleshooting
 

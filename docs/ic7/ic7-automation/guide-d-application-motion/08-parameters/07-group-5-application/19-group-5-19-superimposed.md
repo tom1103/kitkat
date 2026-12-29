@@ -6,29 +6,38 @@
 
 Shows the status of the superimposed movements.
 
-|**Default Value:**|NA|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|833|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>833</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Idle||
-|1|Active||
-|2|Done|FeatureStatusDoneText.|
-|3|Error|FeatureStatusErrorText.|
-|4|Aborted|FeatureStatusAbortedText.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Idle</td><td></td></tr>
+<tr><td>1</td><td>Active</td><td></td></tr>
+<tr><td>2</td><td>Done</td><td>FeatureStatusDoneText.</td></tr>
+<tr><td>3</td><td>Error</td><td>FeatureStatusErrorText.</td></tr>
+<tr><td>4</td><td>Aborted</td><td>FeatureStatusAbortedText.</td></tr>
+</table>
+</div>
 
 ### P 5.19.1.2 Superimposed Active Output
 
 Select a digital output to signal that a superimposed movement is on going.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>828|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>828</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -36,10 +45,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select a digital output to signal that the superimposed movement is completed.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>829|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>829</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -47,10 +59,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select a digital output to signal that the superimposed movement is incomplete due to an error.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|830|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>830</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0310-19.png){width=701px}
 
@@ -60,10 +75,13 @@ Select a digital output to signal that the superimposed movement is incomplete d
 
 Select a digital output to signal that the superimposed movement was aborted.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|831|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>831</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -71,20 +89,25 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Shows the actual covered distance of an active superimposed movement. The value is reset a every start of a superimposed movement.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-2147483648 —|
-|---|---|---|---|
-||||2147483647)|
-|**Parameter Number:**|9013|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-2147483648 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9013</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.19.1.7 Superimposed Actual Distance Output
 
 Select an analog output to represent the actual covered distance of an active superimposed movement. The signal is scaled between Min. Position Limit and Max. Position Limit.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>9014|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9014</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -92,19 +115,25 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Shows the set speed reference for superimposed movement in position units per second.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|832|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>832</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.19.1.9 Superimposed Acceleration
 
 Shows the set acceleration for superimposed movement in position units per second².
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|820|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>820</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 <span id="page-312"></span>
 
@@ -112,20 +141,25 @@ Shows the set acceleration for superimposed movement in position units per secon
 
 Shows the set deceleration for superimposed movement in position units per second².
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|821|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>821</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.19.1.11 Superimposed Accumulated Distance
 
 Shows the accumulated distance of the superimposed movement.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-2147483648 —|
-|---|---|---|---|
-||||2147483647)|
-|**Parameter Number:**|9019|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-2147483648 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9019</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## 8.7.19.2 Group 5.19.2 Configuration
 
@@ -133,10 +167,13 @@ Shows the accumulated distance of the superimposed movement.
 
 Select a digital input for starting the configured superimposed movement.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|827|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>827</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -144,18 +181,24 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the starting point for the superimposed distance.
 
-|**Default Value:**|1 (Additive to Covered Distance)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|825|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Additive to Covered Distance)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>825</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|Additive to Previous Target|Distance is added to the previous superimposed target even if the<br>target is not yet reached.||
-|1|Additive to Covered Distance|Distance is added to the actual position, meaning that the target<br>of an ongoing superimposed movement is replaced by the new<br>target.||
-|2|Absolute|Distance is used as the absolute target, relative to the starting<br>point of the first superimposed movement since the underlying<br>movement was started.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Additive to Previous Target</td><td>Distance is added to the previous superimposed target even if the target is not yet reached.</td></tr>
+<tr><td>1</td><td>Additive to Covered Distance</td><td>Distance is added to the actual position, meaning that the target of an ongoing superimposed movement is replaced by the new target.</td></tr>
+<tr><td>2</td><td>Absolute</td><td>Distance is used as the absolute target, relative to the starting point of the first superimposed movement since the underlying movement was started.</td></tr>
+</table>
+</div>
 
 P 5.19.2.4 Superimposed Speed Difference
 
@@ -163,37 +206,48 @@ P 5.19.2.4 Superimposed Speed Difference
 
 Set the speed reference for the superimposed motion which is added to the actual speed of the underlying motion.
 
-|**Default Value:**|10|**Parameter Type:**|Range (0.000000001 —|
-|---|---|---|---|
-||||16777216)|
-|**Parameter Number:**|823|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10</td><td><strong>Parameter Type:</strong></td><td>Range (0.000000001 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>823</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.19.2.5 Superimposed Distance
 
 Set the distance for the superimposed movement in position units.
 
-|**Default Value:**|50|**Parameter Type:**|Range (-16777216 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|824|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>50</td><td><strong>Parameter Type:</strong></td><td>Range (-16777216 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>824</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.19.2.6 Superimposed Ramp Selection
 
 Select the set of ramp type and ramp times for the superimposed movement.
 
-|**Default Value:**|0 (Ramp 1)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|796|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Ramp 1)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>796</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|4|Bit Selection|Use digital inputs to select ramp.|
-|0|Ramp 1|Use ramp 1.|
-|1|Ramp 2|Use ramp 2.|
-|2|Ramp 3|Use ramp 3.|
-|3|Ramp 4|Use ramp 4.|
-|5|Variable Ramp.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>4</td><td>Bit Selection</td><td>Use digital inputs to select ramp.</td></tr>
+<tr><td>0</td><td>Ramp 1</td><td>Use ramp 1.</td></tr>
+<tr><td>1</td><td>Ramp 2</td><td>Use ramp 2.</td></tr>
+<tr><td>2</td><td>Ramp 3</td><td>Use ramp 3.</td></tr>
+<tr><td>3</td><td>Ramp 4</td><td>Use ramp 4.</td></tr>
+<tr><td>5</td><td>Variable Ramp.</td><td></td></tr>
+</table>
+</div>

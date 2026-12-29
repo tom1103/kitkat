@@ -142,72 +142,84 @@ When the follower rejects a request from the master, the RC word in the PPO read
 
 **Table 6: RC Content of a Request**
 
-|**Request**|**Function**|
-|---|---|
-|0|No request.|
-|1|Request parameter value.|
-|2|Change parameter value (word).|
-|3|Change parameter value (long word).|
-|4|Request description element.|
-|5|Change description element.|
-|6|Request parameter value (array).|
-|7|Change parameter value (array word).|
-|8|Change parameter value (array long word).|
-|9|Request number of array elements.|
-|10–15|Not used.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Request</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>No request.</td></tr>
+<tr><td>1</td><td>Request parameter value.</td></tr>
+<tr><td>2</td><td>Change parameter value (word).</td></tr>
+<tr><td>3</td><td>Change parameter value (long word).</td></tr>
+<tr><td>4</td><td>Request description element.</td></tr>
+<tr><td>5</td><td>Change description element.</td></tr>
+<tr><td>6</td><td>Request parameter value (array).</td></tr>
+<tr><td>7</td><td>Change parameter value (array word).</td></tr>
+<tr><td>8</td><td>Change parameter value (array long word).</td></tr>
+<tr><td>9</td><td>Request number of array elements.</td></tr>
+<tr><td>10–15</td><td>Not used.</td></tr>
+</table>
+</div>
 
 **Table 7: RC Content of a Response**
 
-|**Response**|**Function**|
-|---|---|
-|0|No response.|
-|1|Transfer parameter value (word).|
-|2|Transfer parameter value (long word).|
-|3|Transfer description element.|
-|4|Transfer parameter value (array word).|
-|5|Transfer parameter value (long array word).|
-|6|Transfer number of array elements.|
-|7|Request rejected (including fault number, see Table<br>8<br>).|
-|8|Not serviceable by PCV interface.|
-|9|Not used.|
-|10|Not used.|
-|11|Not used.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Response</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>No response.</td></tr>
+<tr><td>1</td><td>Transfer parameter value (word).</td></tr>
+<tr><td>2</td><td>Transfer parameter value (long word).</td></tr>
+<tr><td>3</td><td>Transfer description element.</td></tr>
+<tr><td>4</td><td>Transfer parameter value (array word).</td></tr>
+<tr><td>5</td><td>Transfer parameter value (long array word).</td></tr>
+<tr><td>6</td><td>Transfer number of array elements.</td></tr>
+<tr><td>7</td><td>Request rejected (including fault number, see Table 8).</td></tr>
+<tr><td>8</td><td>Not serviceable by PCV interface.</td></tr>
+<tr><td>9</td><td>Not used.</td></tr>
+<tr><td>10</td><td>Not used.</td></tr>
+<tr><td>11</td><td>Not used.</td></tr>
+</table>
+</div>
 
 <span id="page-23"></span>
 
 **Table 7: RC Content of a Response -** (continued)
 
-|**Response**|**Function**|
-|---|---|
-|12|Not used.|
-|13–15|Not used.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Response</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>12</td><td>Not used.</td></tr>
+<tr><td>13–15</td><td>Not used.</td></tr>
+</table>
+</div>
 
 **Table 8: Fault Numbers**
 
-|**Fault number**|**Description**|
-|---|---|
-|0|Illegal PNU.|
-|1|Parameter value cannot be changed.|
-|2|Upper or lower limit exceeded.|
-|3|Sub-index corrupted.|
-|4|No array.|
-|5|Data type false.|
-|6|Cannot be set by user (reset only).|
-|7|Description element cannot be changed.|
-|8|IR required PPO write not available.|
-|9|Description data not available.|
-|10|Access group.|
-|11|No parameter write access.|
-|12|Key word is missing.|
-|13|Text in cyclic transmission not readable.|
-|14|Name in cyclic transmission not readable.|
-|15|Text array not available.|
-|16|PPO write missing.|
-|17|Request temporarily rejected.|
-|18|Other fault.|
-|19|Data in cyclic transmission not readable.|
-|130|There is no bus access to the parameter called.|
-|131|Data change is not possible because the factory setup is selected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fault number</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Illegal PNU.</td></tr>
+<tr><td>1</td><td>Parameter value cannot be changed.</td></tr>
+<tr><td>2</td><td>Upper or lower limit exceeded.</td></tr>
+<tr><td>3</td><td>Sub-index corrupted.</td></tr>
+<tr><td>4</td><td>No array.</td></tr>
+<tr><td>5</td><td>Data type false.</td></tr>
+<tr><td>6</td><td>Cannot be set by user (reset only).</td></tr>
+<tr><td>7</td><td>Description element cannot be changed.</td></tr>
+<tr><td>8</td><td>IR required PPO write not available.</td></tr>
+<tr><td>9</td><td>Description data not available.</td></tr>
+<tr><td>10</td><td>Access group.</td></tr>
+<tr><td>11</td><td>No parameter write access.</td></tr>
+<tr><td>12</td><td>Key word is missing.</td></tr>
+<tr><td>13</td><td>Text in cyclic transmission not readable.</td></tr>
+<tr><td>14</td><td>Name in cyclic transmission not readable.</td></tr>
+<tr><td>15</td><td>Text array not available.</td></tr>
+<tr><td>16</td><td>PPO write missing.</td></tr>
+<tr><td>17</td><td>Request temporarily rejected.</td></tr>
+<tr><td>18</td><td>Other fault.</td></tr>
+<tr><td>19</td><td>Data in cyclic transmission not readable.</td></tr>
+<tr><td>130</td><td>There is no bus access to the parameter called.</td></tr>
+<tr><td>131</td><td>Data change is not possible because the factory setup is selected.</td></tr>
+</table>
+</div>
 
 ## 4.7 Example
 
@@ -277,20 +289,23 @@ MRV is the speed reference with data format _standardized value_ . 0 hex = 0% an
 
 **Table 9: Request Example: PCV and PCD Values in Hex**
 
-|||**Byte**|**Value**|
-|---|---|---|---|
-|PCV|PCA|1|31|
-||PCA|2|55|
-||IND|3|00|
-||IND|4|00|
-||PVA|5|00|
-||PVA|6|00|
-||PVA|7|03|
-||PVA|8|E8|
-|PCD|CTW|9|04|
-||CTW|10|7F|
-||STW|11|20|
-||STW|12|00|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th></th><th><strong>Byte</strong></th><th><strong>Value</strong></th></tr>
+<tr><td rowspan="8">PCV</td><td>PCA</td><td>1</td><td>31</td></tr>
+<tr><td>PCA</td><td>2</td><td>55</td></tr>
+<tr><td>IND</td><td>3</td><td>00</td></tr>
+<tr><td>IND</td><td>4</td><td>00</td></tr>
+<tr><td>PVA</td><td>5</td><td>00</td></tr>
+<tr><td>PVA</td><td>6</td><td>00</td></tr>
+<tr><td>PVA</td><td>7</td><td>03</td></tr>
+<tr><td>PVA</td><td>8</td><td>E8</td></tr>
+<tr><td rowspan="4">PCD</td><td>CTW</td><td>9</td><td>04</td></tr>
+<tr><td>CTW</td><td>10</td><td>7F</td></tr>
+<tr><td>STW</td><td>11</td><td>20</td></tr>
+<tr><td>STW</td><td>12</td><td>00</td></tr>
+</table>
+</div>
 
 The process data within the PCD part acts immediately on the drive and can be updated from the master as quickly as possible. The PCV part is a handshake procedure, which means that the drive has to acknowledge the command before a new command can be written.
 
@@ -298,20 +313,23 @@ In <u>Table 10, see a positive response to the request example from Table 9.</u>
 
 **Table 10: Response Example: Positive Response**
 
-|||**Byte**|**Value**|
-|---|---|---|---|
-|PCV|PCA|1|21|
-||PCA|2|55|
-||IND|3|00|
-||IND|4|00|
-||PVA|5|00|
-||PVA|6|00|
-||PVA|7|03|
-||PVA|8|E8|
-|PCD|STW|9|0F|
-||STW|10|07|
-||MAV|11|20|
-||MAR|12|00|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th></th><th><strong>Byte</strong></th><th><strong>Value</strong></th></tr>
+<tr><td rowspan="8">PCV</td><td>PCA</td><td>1</td><td>21</td></tr>
+<tr><td>PCA</td><td>2</td><td>55</td></tr>
+<tr><td>IND</td><td>3</td><td>00</td></tr>
+<tr><td>IND</td><td>4</td><td>00</td></tr>
+<tr><td>PVA</td><td>5</td><td>00</td></tr>
+<tr><td>PVA</td><td>6</td><td>00</td></tr>
+<tr><td>PVA</td><td>7</td><td>03</td></tr>
+<tr><td>PVA</td><td>8</td><td>E8</td></tr>
+<tr><td rowspan="4">PCD</td><td>STW</td><td>9</td><td>0F</td></tr>
+<tr><td>STW</td><td>10</td><td>07</td></tr>
+<tr><td>MAV</td><td>11</td><td>20</td></tr>
+<tr><td>MAR</td><td>12</td><td>00</td></tr>
+</table>
+</div>
 
 The PCD part responds according to the state and parameterization of the drive.
 
@@ -331,20 +349,23 @@ In <u>Table 11, see a negative response to the request example from Table 9.</u>
 
 **Table 11: Responses Example: Negative Response**
 
-|||**Byte**|**Value**|
-|---|---|---|---|
-||PCA|1|70|
-||PCA|2|00|
-||IND|3|00|
-||IND|4|00|
-||PVA|5|00|
-||PVA|6|00|
-||PVA|7|00|
-||PVA|8|02|
-|PCD|STW|9|0F|
-||STW|10|07|
-||MAV|11|20|
-||MAR|12|00|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th></th><th><strong>Byte</strong></th><th><strong>Value</strong></th></tr>
+<tr><td rowspan="8"></td><td>PCA</td><td>1</td><td>70</td></tr>
+<tr><td>PCA</td><td>2</td><td>00</td></tr>
+<tr><td>IND</td><td>3</td><td>00</td></tr>
+<tr><td>IND</td><td>4</td><td>00</td></tr>
+<tr><td>PVA</td><td>5</td><td>00</td></tr>
+<tr><td>PVA</td><td>6</td><td>00</td></tr>
+<tr><td>PVA</td><td>7</td><td>00</td></tr>
+<tr><td>PVA</td><td>8</td><td>02</td></tr>
+<tr><td rowspan="4">PCD</td><td>STW</td><td>9</td><td>0F</td></tr>
+<tr><td>STW</td><td>10</td><td>07</td></tr>
+<tr><td>MAV</td><td>11</td><td>20</td></tr>
+<tr><td>MAR</td><td>12</td><td>00</td></tr>
+</table>
+</div>
 
 RC is 7 hex, which means that the request has been rejected, and the fault number can be found in the PVA part. In this case, the fault number is 2, which means that the upper or lower limit of the parameter is exceeded.
 
@@ -356,11 +377,14 @@ Process control data (PCD) is the process data sent from the PLC to the drive.
 
 **Table 12: Process Control Data**
 
-|**Master/follower**|||||
-|---|---|---|---|---|
-|1|2|3|…...|10|
-|CTW|MRV|PCD|…...|PCD|
-|||PCD write|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Master/follower</strong></th><th></th><th></th><th></th></tr>
+<tr><td>1</td><td>2</td><td>3</td><td>…...</td><td>10</td></tr>
+<tr><td>CTW</td><td>MRV</td><td>PCD</td><td>…...</td><td>PCD</td></tr>
+<tr><td></td><td></td><td colspan="3">PCD write</td></tr>
+</table>
+</div>
 
 PCD 1 contains a 16-bit control word, and each bit controls a specific function of the drive. See 4.9 <u>Control Profile.</u>
 
@@ -374,11 +398,14 @@ Process status data is the process data sent from the drive and contains informa
 
 **Table 13: Process Status Data**
 
-|**Follower/master**|||||
-|---|---|---|---|---|
-|1|2|3|…...|10|
-|STW|MAV|PCD|…...|PCD|
-|||PCD read|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Follower/master</strong></th><th></th><th></th><th></th></tr>
+<tr><td>1</td><td>2</td><td>3</td><td>…...</td><td>10</td></tr>
+<tr><td>STW</td><td>MAV</td><td>PCD</td><td>…...</td><td>PCD</td></tr>
+<tr><td></td><td></td><td colspan="3">PCD read</td></tr>
+</table>
+</div>
 
 <span id="page-27"></span>
 
@@ -414,24 +441,30 @@ The reference (MRV) and the feedback (MAV) formats are listed in Table 14.
 
 **Table 14: Reference/Feedback Format**
 
-|**MRV/MAV**|**Integer in hex**|**Integer in decimal**|
-|---|---|---|
-|100%|4000|16384|
-|75%|3000|12288|
-|50%|2000|8192|
-|25%|1000|4096|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>MRV/MAV</strong></th><th><strong>Integer in hex</strong></th><th><strong>Integer in decimal</strong></th></tr>
+<tr><td>100%</td><td>4000</td><td>16384</td></tr>
+<tr><td>75%</td><td>3000</td><td>12288</td></tr>
+<tr><td>50%</td><td>2000</td><td>8192</td></tr>
+<tr><td>25%</td><td>1000</td><td>4096</td></tr>
+</table>
+</div>
 
 <span id="page-28"></span>
 
 **Table 14: Reference/Feedback Format -** (continued)
 
-|**MRV/MAV**|**Integer in hex**|**Integer in decimal**|
-|---|---|---|
-|0%|0|0|
-|-25%|F000|-4096|
-|-50%|E000|-8192|
-|-75%|D000|-12288|
-|-100%|C000|-16384|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>MRV/MAV</strong></th><th><strong>Integer in hex</strong></th><th><strong>Integer in decimal</strong></th></tr>
+<tr><td>0%</td><td>0</td><td>0</td></tr>
+<tr><td>-25%</td><td>F000</td><td>-4096</td></tr>
+<tr><td>-50%</td><td>E000</td><td>-8192</td></tr>
+<tr><td>-75%</td><td>D000</td><td>-12288</td></tr>
+<tr><td>-100%</td><td>C000</td><td>-16384</td></tr>
+</table>
+</div>
 
 NOTE: Negative numbers are formed as a complement of 2.
 
@@ -451,13 +484,16 @@ The following settings determine the speed as shown in <u>Table 15:</u>
 
 **Table 15: Actual Speed for MRV/MAV**
 
-|**MRV/MAV**||**Actual speed [Hz]**|
-|---|---|---|
-|0%|0 hex|0|
-|25%|1000 hex|12.5|
-|50%|2000 hex|25|
-|75%|3000 hex|37.5|
-|100%|4000 hex|50|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>MRV/MAV</strong></th><th><strong>Actual speed [Hz]</strong></th></tr>
+<tr><td>0%</td><td>0 hex</td><td>0</td></tr>
+<tr><td>25%</td><td>1000 hex</td><td>12.5</td></tr>
+<tr><td>50%</td><td>2000 hex</td><td>25</td></tr>
+<tr><td>75%</td><td>3000 hex</td><td>37.5</td></tr>
+<tr><td>100%</td><td>4000 hex</td><td>50</td></tr>
+</table>
+</div>
 
 ### 4.8.4 Process Control Operation
 
@@ -533,31 +569,37 @@ The control word is used to send commands from a master, for example, a PC, to a
 
 **Table 16: Control Word Bits**
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|00|OFF 1|ON 1|
-|01|OFF 2|ON 2|
-|02|OFF 3|ON 3|
-|03|Coasting|No coasting|
-|04|Quick stop|Ramp|
-|05|Hold frequency output|Use ramp|
-|06|Ramp stop|Start|
-|07|No function|Reset|
-|08|Jog 1 OFF|Jog 1 ON|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>00</td><td>OFF 1</td><td>ON 1</td></tr>
+<tr><td>01</td><td>OFF 2</td><td>ON 2</td></tr>
+<tr><td>02</td><td>OFF 3</td><td>ON 3</td></tr>
+<tr><td>03</td><td>Coasting</td><td>No coasting</td></tr>
+<tr><td>04</td><td>Quick stop</td><td>Ramp</td></tr>
+<tr><td>05</td><td>Hold frequency output</td><td>Use ramp</td></tr>
+<tr><td>06</td><td>Ramp stop</td><td>Start</td></tr>
+<tr><td>07</td><td>No function</td><td>Reset</td></tr>
+<tr><td>08</td><td>Jog 1 OFF</td><td>Jog 1 ON</td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 
 **Table 16: Control Word Bits -** (continued)
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|09|Jog 2 OFF|Jog 2 ON|
-|10|Data invalid|Data valid|
-|11|No function|Slow down|
-|12|No function|Catch up|
-|13|Parameter setup|Selection lsb|
-|14|Parameter setup|Selection msb|
-|15|No function|Reverse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>09</td><td>Jog 2 OFF</td><td>Jog 2 ON</td></tr>
+<tr><td>10</td><td>Data invalid</td><td>Data valid</td></tr>
+<tr><td>11</td><td>No function</td><td>Slow down</td></tr>
+<tr><td>12</td><td>No function</td><td>Catch up</td></tr>
+<tr><td>13</td><td>Parameter setup</td><td>Selection lsb</td></tr>
+<tr><td>14</td><td>Parameter setup</td><td>Selection msb</td></tr>
+<tr><td>15</td><td>No function</td><td>Reverse</td></tr>
+</table>
+</div>
 
 ### 4.10.2 Explanation of the Control Word Bits
 
@@ -671,12 +713,15 @@ Bits 13 and 14 are used for selecting between the 4 parameter setups according t
 
 **Table 17: Parameter Setups**
 
-|**Setup**|**Bit 13**|**Bit 13**|
-|---|---|---|
-|1|0|0|
-|2|1|0|
-|3|0|1|
-|4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Setup</strong></th><th><strong>Bit 13</strong></th><th><strong>Bit 13</strong></th></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>1</td><td>0</td></tr>
+<tr><td>3</td><td>0</td><td>1</td></tr>
+<tr><td>4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 Bit 15, No Function/Reverse
 
@@ -694,31 +739,37 @@ The status word is used to notify a master, for example, a PC, about the status 
 
 **Table 18: Status Word Bits**
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|00|Control not ready|Control ready|
-|01|Drive not ready|Drive ready|
-|02|Coasting|Enable|
-|03|No error|Trip|
-|04|OFF 2|ON 2|
-|05|OFF 3|ON 3|
-|06|Start possible|Start not possible|
-|07|No warning|Warning|
-|08|Speed ≠ reference|Speed = reference|
-|09|Local operation|Bus control|
-|10|Out of frequency limit|Frequency limit OK|
-|11|No operation|In operation|
-|12|Drive OK|Stopped, autostart|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>00</td><td>Control not ready</td><td>Control ready</td></tr>
+<tr><td>01</td><td>Drive not ready</td><td>Drive ready</td></tr>
+<tr><td>02</td><td>Coasting</td><td>Enable</td></tr>
+<tr><td>03</td><td>No error</td><td>Trip</td></tr>
+<tr><td>04</td><td>OFF 2</td><td>ON 2</td></tr>
+<tr><td>05</td><td>OFF 3</td><td>ON 3</td></tr>
+<tr><td>06</td><td>Start possible</td><td>Start not possible</td></tr>
+<tr><td>07</td><td>No warning</td><td>Warning</td></tr>
+<tr><td>08</td><td>Speed ≠ reference</td><td>Speed = reference</td></tr>
+<tr><td>09</td><td>Local operation</td><td>Bus control</td></tr>
+<tr><td>10</td><td>Out of frequency limit</td><td>Frequency limit OK</td></tr>
+<tr><td>11</td><td>No operation</td><td>In operation</td></tr>
+<tr><td>12</td><td>Drive OK</td><td>Stopped, autostart</td></tr>
+</table>
+</div>
 
 <span id="page-34"></span>
 
 **Table 18: Status Word Bits -** (continued)
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|13|Voltage OK|Voltage exceeded|
-|14|Torque OK|Torque exceeded|
-|15|Timer OK|Timer exceeded|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>13</td><td>Voltage OK</td><td>Voltage exceeded</td></tr>
+<tr><td>14</td><td>Torque OK</td><td>Torque exceeded</td></tr>
+<tr><td>15</td><td>Timer OK</td><td>Timer exceeded</td></tr>
+</table>
+</div>
 
 ### 4.10.4 Explanation of the Status Word Bits
 
@@ -838,31 +889,37 @@ Refer to Figure 7 to see the basic state/transition diagram where control bits 0
 
 **Table 19: Control Word Bits**
 
-|**Bit**|**Bit value=0**|**Bit value=1**|
-|---|---|---|
-|00|Reference value|External selection lsb|
-|01|Reference value|External selection msb|
-|02|DC brake|Ramp|
-|03|Coasting|No coasting|
-|04|Quick stop|Ramp|
-|05|Hold output frequency|Use ramp|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value=0</strong></th><th><strong>Bit value=1</strong></th></tr>
+<tr><td>00</td><td>Reference value</td><td>External selection lsb</td></tr>
+<tr><td>01</td><td>Reference value</td><td>External selection msb</td></tr>
+<tr><td>02</td><td>DC brake</td><td>Ramp</td></tr>
+<tr><td>03</td><td>Coasting</td><td>No coasting</td></tr>
+<tr><td>04</td><td>Quick stop</td><td>Ramp</td></tr>
+<tr><td>05</td><td>Hold output frequency</td><td>Use ramp</td></tr>
+</table>
+</div>
 
 <span id="page-37"></span>
 
 **Table 19: Control Word Bits -** (continued)
 
-|**Bit**|**Bit value=0**|**Bit value=1**|
-|---|---|---|
-|06|Ramp stop|Start|
-|07|No function|Reset|
-|08|No function|Jog|
-|09|Ramp 1|Ramp 2|
-|10|Data invalid|Data valid|
-|11|No function|Relay 01 active|
-|12|No function|Relay 04 active|
-|13|Parameter setup|Selection lsb|
-|14|Parameter setup|Selection msb|
-|15|No function|Reverse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value=0</strong></th><th><strong>Bit value=1</strong></th></tr>
+<tr><td>06</td><td>Ramp stop</td><td>Start</td></tr>
+<tr><td>07</td><td>No function</td><td>Reset</td></tr>
+<tr><td>08</td><td>No function</td><td>Jog</td></tr>
+<tr><td>09</td><td>Ramp 1</td><td>Ramp 2</td></tr>
+<tr><td>10</td><td>Data invalid</td><td>Data valid</td></tr>
+<tr><td>11</td><td>No function</td><td>Relay 01 active</td></tr>
+<tr><td>12</td><td>No function</td><td>Relay 04 active</td></tr>
+<tr><td>13</td><td>Parameter setup</td><td>Selection lsb</td></tr>
+<tr><td>14</td><td>Parameter setup</td><td>Selection msb</td></tr>
+<tr><td>15</td><td>No function</td><td>Reverse</td></tr>
+</table>
+</div>
 
 ### 4.11.2 Explanation of the Control Word Bits
 
@@ -872,12 +929,15 @@ Bits 00 and 01 are used for selecting between the 4 reference values, which are 
 
 **Table 20: Reference Values**
 
-|**Programmed reference value**|**Parameter number**|**Bit 01**|**Bit 02**|
-|---|---|---|---|
-|1|3-10 [0]|0|0|
-|2|3-10 [1]|0|1|
-|3|3-10 [2]|1|0|
-|4|3-10 [3]|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Programmed reference value</strong></th><th><strong>Parameter number</strong></th><th><strong>Bit 01</strong></th><th><strong>Bit 02</strong></th></tr>
+<tr><td>1</td><td>3-10 [0]</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>3-10 [1]</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>3-10 [2]</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>3-10 [3]</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 NOTE: In parameter 8-56 Preset Reference Select, select to define how bits 00/01 are linked with the corresponding function on the digital inputs.
 
@@ -973,12 +1033,15 @@ Bits 13 and 14 are used for selecting between the 4 parameter setups according t
 
 **Table 21: Parameter Setups**
 
-|**Setup**|**Bit 13**|**Bit 13**|
-|---|---|---|
-|1|0|0|
-|2|1|0|
-|3|0|1|
-|4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Setup</strong></th><th><strong>Bit 13</strong></th><th><strong>Bit 13</strong></th></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>1</td><td>0</td></tr>
+<tr><td>3</td><td>0</td><td>1</td></tr>
+<tr><td>4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 Bit 15, No Function/Reverse
 
@@ -996,31 +1059,37 @@ The status word is used to notify a master, for example, a PC, about the status 
 
 **Table 22: Status Word Bits**
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|00|Control not ready|Control ready|
-|01|Drive not ready|Drive ready|
-|02|Coasting|Enable|
-|03|No error|Trip|
-|04|No error|Error (no trip)|
-|05|Reserved|–|
-|06|No error|Trip lock|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>00</td><td>Control not ready</td><td>Control ready</td></tr>
+<tr><td>01</td><td>Drive not ready</td><td>Drive ready</td></tr>
+<tr><td>02</td><td>Coasting</td><td>Enable</td></tr>
+<tr><td>03</td><td>No error</td><td>Trip</td></tr>
+<tr><td>04</td><td>No error</td><td>Error (no trip)</td></tr>
+<tr><td>05</td><td>Reserved</td><td>–</td></tr>
+<tr><td>06</td><td>No error</td><td>Trip lock</td></tr>
+</table>
+</div>
 
 <span id="page-40"></span>
 
 **Table 22: Status Word Bits -** (continued)
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|07|No warning|Warning|
-|08|Speed ≠ reference|Speed = reference|
-|09|Local operation|Bus control|
-|10|Out of frequency limit|Frequency limit OK|
-|11|No operation|In operation|
-|12|Drive OK|Stopped, autostart|
-|13|Voltage OK|Voltage exceeded|
-|14|Torque OK|Torque exceeded|
-|15|Thermal OK|Timer exceeded|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>07</td><td>No warning</td><td>Warning</td></tr>
+<tr><td>08</td><td>Speed ≠ reference</td><td>Speed = reference</td></tr>
+<tr><td>09</td><td>Local operation</td><td>Bus control</td></tr>
+<tr><td>10</td><td>Out of frequency limit</td><td>Frequency limit OK</td></tr>
+<tr><td>11</td><td>No operation</td><td>In operation</td></tr>
+<tr><td>12</td><td>Drive OK</td><td>Stopped, autostart</td></tr>
+<tr><td>13</td><td>Voltage OK</td><td>Voltage exceeded</td></tr>
+<tr><td>14</td><td>Torque OK</td><td>Torque exceeded</td></tr>
+<tr><td>15</td><td>Thermal OK</td><td>Timer exceeded</td></tr>
+</table>
+</div>
 
 ### 4.11.4 Explanation of the Status Word Bits
 

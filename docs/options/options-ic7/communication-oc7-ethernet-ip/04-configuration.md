@@ -24,17 +24,21 @@ IMPORTANT: To ensure that outgoing IP packets are routed correctly, configure th
 
 **Table 16: IPv4 Settings**
 
-|**Function**|**Value**|**Description**|
-|---|---|---|
-|Interface X1/X2 MAC<br>address|00:1B:08: xx:xx:xx|The MAC address of interface X1/X2. The value is read-only.|
-|IPv4 addressing|Disable|Only link-local IP address in the 169.254.xxx.xxx range is active.|
-|method|Static IP|A static IP address is entered manually.|
-||Automatic|IP address is assigned via a DHCP or BOOTP server.|
-|Requested IPv4 ad-<br>dress|xxx.xxx.xxx.xxx|IfAutomaticis selected as the IPv4 addressing method and no DHCP/<br>BOOTP server is present, the X1/X2 interface automatically configures<br>an IP address and subnet mask in the 169.254.xxx.xxx range.|
-|Requested IPv4 sub-<br>net mask|xxx.xxx.xxx.xxx|The requested IPv4 subnet mask for the interface.|
-|Requested IPv4 gate-<br>way address|xxx.xxx.xxx.xxx|Requested IPv4 gateway address for the interface.|
-|Enable ACD|Enable<br>Disable (default)|Request to enable or disable Address Conflict Detection for the inter-<br>face.<br>The change does not take effect before a power cycle is performed. If<br>no conflicts are detected, ACD activity shows 0. If an address conflict oc-<br>curs, the ACD activity shows 1, and the IPv4 interface reverts to an auto-<br>matically assigned IP address in the 169.254.xxx.xxx range.|
-|DNS server 1, 2|xxx.xxx.xxx.xxx|The user-requested Domain Name Server 1 for the interface (for manual<br>IP addressing mode only).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Interface X1/X2 MAC address</td><td>00:1B:08: xx:xx:xx</td><td>The MAC address of interface X1/X2. The value is read-only.</td></tr>
+<tr><td rowspan="3">IPv4 addressing method</td><td>Disable</td><td>Only link-local IP address in the 169.254.xxx.xxx range is active.</td></tr>
+<tr><td>Static IP</td><td>A static IP address is entered manually.</td></tr>
+<tr><td>Automatic</td><td>IP address is assigned via a DHCP or BOOTP server.</td></tr>
+<tr><td>Requested IPv4 ad-dress</td><td>xxx.xxx.xxx.xxx</td><td>If Automatic is selected as the IPv4 addressing method and no DHCP/BOOTP server is present, the X1/X2 interface automatically configures an IP address and subnet mask in the 169.254.xxx.xxx range.</td></tr>
+<tr><td>Requested IPv4 sub-net mask</td><td>xxx.xxx.xxx.xxx</td><td>The requested IPv4 subnet mask for the interface.</td></tr>
+<tr><td>Requested IPv4 gate-way address</td><td>xxx.xxx.xxx.xxx</td><td>Requested IPv4 gateway address for the interface.</td></tr>
+<tr><td rowspan="2">Enable ACD</td><td>Enable</td><td rowspan="2">Request to enable or disable Address Conflict Detection for the inter-face.<br>The change does not take effect before a power cycle is performed. If no conflicts are detected, ACD activity shows 0. If an address conflict oc-curs, the ACD activity shows 1, and the IPv4 interface reverts to an auto-matically assigned IP address in the 169.254.xxx.xxx range.</td></tr>
+<tr><td>Disable (default)</td></tr>
+<tr><td>DNS server 1, 2</td><td>xxx.xxx.xxx.xxx</td><td>The user-requested Domain Name Server 1 for the interface (for manual IP addressing mode only).</td></tr>
+</table>
+</div>
 
 <span id="page-29"></span>
 
@@ -72,15 +76,17 @@ IMPORTANT: To ensure that outgoing IP packets are routed correctly, configure th
 
 **Table 19: Event Descriptions for the Industry Application**
 
-|**Value**|**Description**|
-|---|---|
-|Info|The event is logged in the event log.|
-|Warning|The drive issues a warning. The motor can still be controlled, but with limited perfor-<br>mance.|
-|Warning - Change Control|The drive issues a warning, and the control place changes to the selected alternative while|
-|Place|the timeout warning is active. The control place changes back to the original one when<br>the fieldbus process data returns.|
-|Warning - Change Control<br>Place - Persistent|The drive issues a warning, and the control place changes to the selected alternative while<br>the timeout warning is active. The control place requires a reset command to change back<br>to the original one after the fieldbus process data returns.|
-|Fault, ramp to coast|The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.|
-|Fault|The drive issues a fault and coasts the motor. Motor control is no longer possible.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>Warning</td><td>The drive issues a warning. The motor can still be controlled, but with limited perfor-mance.</td></tr>
+<tr><td>Warning - Change Control Place</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place changes back to the original one when the fieldbus process data returns.</td></tr>
+<tr><td>Warning - Change Control Place - Persistent</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place requires a reset command to change back to the original one after the fieldbus process data returns.</td></tr>
+<tr><td>Fault, ramp to coast</td><td>The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.</td></tr>
+<tr><td>Fault</td><td>The drive issues a fault and coasts the motor. Motor control is no longer possible.</td></tr>
+</table>
+</div>
 
 ## 4.4 Configuring Fieldbus Protection Settings for the Motion Application
 
@@ -102,23 +108,27 @@ IMPORTANT: To ensure that outgoing IP packets are routed correctly, configure th
 
 **Table 21: Event Descriptions for the Motion Application**
 
-|**Value**|**Description**|
-|---|---|
-|Info|The event is logged in the event log.|
-|Warning|The drive issues a warning. The motor can still be controlled, but with limited perfor-<br>mance.|
-|Warning - Change Control|The drive issues a warning, and the control place changes to the selected alternative while|
-|Place|the timeout warning is active. The control place changes back to the original one when<br>the fieldbus process data returns.|
-|Warning - Change Control|The drive issues a warning, and the control place changes to the selected alternative while|
-|Place - Persistent|the timeout warning is active. The control place requires a reset command to change back<br>to the original one after the fieldbus process data returns.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>Warning</td><td>The drive issues a warning. The motor can still be controlled, but with limited perfor-mance.</td></tr>
+<tr><td>Warning - Change Control Place</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place changes back to the original one when the fieldbus process data returns.</td></tr>
+<tr><td>Warning - Change Control Place - Persistent</td><td>The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place requires a reset command to change back to the original one after the fieldbus process data returns.</td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
 **Table 21: Event Descriptions for the Motion Application -** (continued)
 
-|**Value**|**Description**|
-|---|---|
-|Fault, ramp to coast|The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.|
-|Fault|The drive issues a fault and coasts the motor. Motor control is no longer possible.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Fault, ramp to coast</td><td>The drive issues a fault, ramps down, and coasts. Motor control is no longer possible.</td></tr>
+<tr><td>Fault</td><td>The drive issues a fault and coasts the motor. Motor control is no longer possible.</td></tr>
+</table>
+</div>
 
 ## 4.5 Configuring Fieldbus Protection Settings for the Active Front End Application
 
@@ -140,21 +150,27 @@ When using the iC7 series Active Front End application, the fieldbus profile is 
 
 **Table 22: Fieldbus Protection Setting Parameters for the Active Front End Application -** (continued)
 
-|**Parameter**|**Parameter**<br>**number**|**Value**|**Description**|
-|---|---|---|---|
-|Fieldbus Watchdog<br>Response|5244|l<br>No response<br>l<br>Info<br>l<br>Warning (default)<br>l<br>Fault<br>l<br>Fault, open MCB<br>SeeTable<br>23<br>for descriptions of the<br>events.|Select the converter response for the<br>fieldbus watchdog event.|
-|Fieldbus Watchdog Delay|5245|0.0–3000.0 s<br>(Default value: 5.00 s)|Set a delay for activating the fieldbus<br>watchdog event.|
-|Fieldbus Watchdog Start<br>Delay|5246|0.0–3000.0 s<br>(Default value: 30.00 s)|Set a startup delay time for activat-<br>ing the fieldbus watchdog event. The<br>counter starts when the converter<br>wakes up.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Parameter number</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Fieldbus Watchdog Response</td><td>5244</td><td>• No response<br>• Info<br>• Warning (default)<br>• Fault<br>• Fault, open MCB<br>See Table 23 for descriptions of the events.</td><td>Select the converter response for the fieldbus watchdog event.</td></tr>
+<tr><td>Fieldbus Watchdog Delay</td><td>5245</td><td>0.0–3000.0 s<br>(Default value: 5.00 s)</td><td>Set a delay for activating the fieldbus watchdog event.</td></tr>
+<tr><td>Fieldbus Watchdog Start Delay</td><td>5246</td><td>0.0–3000.0 s<br>(Default value: 30.00 s)</td><td>Set a startup delay time for activat-ing the fieldbus watchdog event. The counter starts when the converter wakes up.</td></tr>
+</table>
+</div>
 
 **Table 23: Event Descriptions**
 
-|**Value**|**Description**|
-|---|---|
-|No response|–|
-|Info|The event is logged in the event log.|
-|Warning|The drive or power converter issues a warning.|
-|Fault|The drive or power converter issues a fault and stops modulation.|
-|Fault, open MCB|The drive or power converter issues a fault, stops modulation, and opens the main circuit<br>breaker.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>No response</td><td>–</td></tr>
+<tr><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>Warning</td><td>The drive or power converter issues a warning.</td></tr>
+<tr><td>Fault</td><td>The drive or power converter issues a fault and stops modulation.</td></tr>
+<tr><td>Fault, open MCB</td><td>The drive or power converter issues a fault, stops modulation, and opens the main circuit breaker.</td></tr>
+</table>
+</div>
 
 ## 4.6 Configuring EtherNet/IP Scanner
 
@@ -199,15 +215,18 @@ _1) Available only in the Active Front End application._
 
 **Table 25: Supported Connections**
 
-|**Connection point**|**Type**|**Description**|
-|---|---|---|
-|EO 100/150|Exclusive Owner|The device is controlled by 1 scanner in this assembly.|
-|EO 110/160<sup>(1)</sup>|||
-|EO 130/180|||
-|IO 100|Input Only|The scanner receives input data from the device. The data is|
-|IO 130||not sent to the device.|
-|LO 150|Listen Only|A Listen Only connection can be attached to an existing Ex-|
-|LO 180||clusive Owner or Input Only connection.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Connection point</strong></th><th><strong>Type</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>EO 100/150</td><td rowspan="3">Exclusive Owner</td><td rowspan="3">The device is controlled by 1 scanner in this assembly.</td></tr>
+<tr><td>EO 110/160<sup>(1)</sup></td></tr>
+<tr><td>EO 130/180</td></tr>
+<tr><td>IO 100</td><td rowspan="2">Input Only</td><td rowspan="2">The scanner receives input data from the device. The data is not sent to the device.</td></tr>
+<tr><td>IO 130</td></tr>
+<tr><td>LO 150</td><td rowspan="2">Listen Only</td><td rowspan="2">A Listen Only connection can be attached to an existing Ex-clusive Owner or Input Only connection.</td></tr>
+<tr><td>LO 180</td></tr>
+</table>
+</div>
 
 _1) Available only in the Active Front End application._
 
@@ -229,14 +248,17 @@ Class-3 Connection is a cyclic connection using UDP transport. The EtherNet/IP i
 
 **Table 27: Class-3 Connection Parameters**
 
-|**Connection name**|**Message parameters**|
-|---|---|
-|Given name for the connection|Service code|
-||Class|
-||Instance|
-||Attribute|
-||Member|
-||Request data|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Connection name</strong></th><th><strong>Message parameters</strong></th></tr>
+<tr><td rowspan="6">Given name for the connection</td><td>Service code</td></tr>
+<tr><td>Class</td></tr>
+<tr><td>Instance</td></tr>
+<tr><td>Attribute</td></tr>
+<tr><td>Member</td></tr>
+<tr><td>Request data</td></tr>
+</table>
+</div>
 
 4. Configure UCMM settings.
 
@@ -244,14 +266,17 @@ The Unconnected Messages, UCMM is an acyclic connection using TCP transport. Thi
 
 **Table 28: UCMM Connection Parameters**
 
-|**Connection name**|**Message parameters**|
-|---|---|
-|Unconnected messages, UCMM|Service code|
-||Class|
-||Instance|
-||Attribute|
-||Member|
-||Request data|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Connection name</strong></th><th><strong>Message parameters</strong></th></tr>
+<tr><td rowspan="6">Unconnected messages, UCMM</td><td>Service code</td></tr>
+<tr><td>Class</td></tr>
+<tr><td>Instance</td></tr>
+<tr><td>Attribute</td></tr>
+<tr><td>Member</td></tr>
+<tr><td>Request data</td></tr>
+</table>
+</div>
 
 For information on accessing CIP objects explicitly, see <u>6.1.1 Overview.</u>
 
@@ -269,11 +294,14 @@ The speed reference is scaled as a normalized relative value in percent (N2). Th
 
 **Table 29: Reference Handling Parameters**
 
-|**Parameter**|**Parameter number**|**Unit**|**Range**|
-|---|---|---|---|
-|Nominal Speed|402|[RPM]|0–100000|
-|Positive Speed Limit|1729|[RPM]|0–35400|
-|Negative Speed Limit|1728|[RPM]|-35400–0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Parameter number</strong></th><th><strong>Unit</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>Nominal Speed</td><td>402</td><td>[RPM]</td><td>0–100000</td></tr>
+<tr><td>Positive Speed Limit</td><td>1729</td><td>[RPM]</td><td>0–35400</td></tr>
+<tr><td>Negative Speed Limit</td><td>1728</td><td>[RPM]</td><td>-35400–0</td></tr>
+</table>
+</div>
 
 <span id="page-36"></span>
 

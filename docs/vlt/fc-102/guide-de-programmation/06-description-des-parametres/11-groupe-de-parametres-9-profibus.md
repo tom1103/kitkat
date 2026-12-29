@@ -2,366 +2,408 @@
 
 #### 9-00 Pt de cons.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre reçoit une référence cyclique d’un maître de classe 2. Si la priorité de contrôle est réglée sur maître de classe 2, la réf. pour le variateur est extraite de ce paramètre et la réf. cyclique est ignorée.
 
 #### 9-07 Valeur réelle
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre fournit la valeur réelle principale (MAV) du maître de classe 2. Il est valide si la priorité de contrôle est réglée sur maître de classe 2.
 
 #### 9-15 Config. écriture PCD
 
-|Valeur par défaut :|–|Type de paramètre :|Option, tableau [200]|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>–</td><td>Type de paramètre :</td><td>Option, tableau [200]</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner les paramètres à attribuer aux PCD 3-10 des télégrammes. Le nombre de PCD disponibles dépend du type de télégramme. Les valeurs des PCD 3 à 10 sont écrites sur les paramètres sélectionnés sous forme de données. Pour les télégrammes PROFIBUS standard, voir le paramètre 9-22 Sélection Télégramme.
 
 <span id="page-246"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Aucun||
-|[302]|Référence minimale||
-|[303]|Référence maximale||
-|[311]|Fréq.Jog. [Hz]||
-|[319]|Fréq.Jog. [tr/min]||
-|[341]|Temps d’accél. rampe 1||
-|[342]|Temps décél. rampe 1||
-|[351]|Temps d’accél. rampe 2||
-|[352]|Temps décél. rampe 2||
-|[380]|Tps rampe Jog.||
-|[381]|Temps rampe arrêt rapide||
-|[411]|Vit. mot., limite infér. [tr/min]||
-|[412]|Vitesse moteur limite basse [Hz]||
-|[413]|Vit.mot., limite supér. [tr/min]||
-|[414]|Vitesse moteur limite haute [Hz]||
-|[416]|Mode moteur limite couple||
-|[417]|Mode générateur limite couple||
-|[553]|Val.ret./Réf.haut.born.29||
-|[558]|Val.ret./Réf.haut.born.33||
-|[590]|Ctrl bus sortie dig.&relais||
-|[593]|Ctrl par bus sortie impulsions 27||
-|[595]|Ctrl par bus sortie impulsions 29||
-|[597]|Ctrl bus sortie impuls.X30/6||
-|[615]|Val.ret./Réf.haut.born.53||
-|[625]|Val.ret./Réf.haut.born.54||
-|[653]|Ctrl bus sortie born. 42||
-|[663]|Ctrl par bus sortie borne X30/8||
-|[673]|Ctrl par bus sortie borne X45/1||
-|[683]|Ctrl par bus sortie borne X45/3||
-|[890]|Vitesse Bus Jog 1||
-|[891]|Vitesse Bus Jog 2||
-|[894]|Retour du bus 1||
-|[895]|Retour du bus 2||
-|[896]|Retour bus 3||
-|[1680]|Mot ctrl.1 bus||
-|[1682]|Fieldbus REF 1||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Aucun</td><td></td></tr>
+<tr><td>[302]</td><td>Référence minimale</td><td></td></tr>
+<tr><td>[303]</td><td>Référence maximale</td><td></td></tr>
+<tr><td>[311]</td><td>Fréq.Jog. [Hz]</td><td></td></tr>
+<tr><td>[319]</td><td>Fréq.Jog. [tr/min]</td><td></td></tr>
+<tr><td>[341]</td><td>Temps d’accél. rampe 1</td><td></td></tr>
+<tr><td>[342]</td><td>Temps décél. rampe 1</td><td></td></tr>
+<tr><td>[351]</td><td>Temps d’accél. rampe 2</td><td></td></tr>
+<tr><td>[352]</td><td>Temps décél. rampe 2</td><td></td></tr>
+<tr><td>[380]</td><td>Tps rampe Jog.</td><td></td></tr>
+<tr><td>[381]</td><td>Temps rampe arrêt rapide</td><td></td></tr>
+<tr><td>[411]</td><td>Vit. mot., limite infér. [tr/min]</td><td></td></tr>
+<tr><td>[412]</td><td>Vitesse moteur limite basse [Hz]</td><td></td></tr>
+<tr><td>[413]</td><td>Vit.mot., limite supér. [tr/min]</td><td></td></tr>
+<tr><td>[414]</td><td>Vitesse moteur limite haute [Hz]</td><td></td></tr>
+<tr><td>[416]</td><td>Mode moteur limite couple</td><td></td></tr>
+<tr><td>[417]</td><td>Mode générateur limite couple</td><td></td></tr>
+<tr><td>[553]</td><td>Val.ret./Réf.haut.born.29</td><td></td></tr>
+<tr><td>[558]</td><td>Val.ret./Réf.haut.born.33</td><td></td></tr>
+<tr><td>[590]</td><td>Ctrl bus sortie dig.&amp;relais</td><td></td></tr>
+<tr><td>[593]</td><td>Ctrl par bus sortie impulsions 27</td><td></td></tr>
+<tr><td>[595]</td><td>Ctrl par bus sortie impulsions 29</td><td></td></tr>
+<tr><td>[597]</td><td>Ctrl bus sortie impuls.X30/6</td><td></td></tr>
+<tr><td>[615]</td><td>Val.ret./Réf.haut.born.53</td><td></td></tr>
+<tr><td>[625]</td><td>Val.ret./Réf.haut.born.54</td><td></td></tr>
+<tr><td>[653]</td><td>Ctrl bus sortie born. 42</td><td></td></tr>
+<tr><td>[663]</td><td>Ctrl par bus sortie borne X30/8</td><td></td></tr>
+<tr><td>[673]</td><td>Ctrl par bus sortie borne X45/1</td><td></td></tr>
+<tr><td>[683]</td><td>Ctrl par bus sortie borne X45/3</td><td></td></tr>
+<tr><td>[890]</td><td>Vitesse Bus Jog 1</td><td></td></tr>
+<tr><td>[891]</td><td>Vitesse Bus Jog 2</td><td></td></tr>
+<tr><td>[894]</td><td>Retour du bus 1</td><td></td></tr>
+<tr><td>[895]</td><td>Retour du bus 2</td><td></td></tr>
+<tr><td>[896]</td><td>Retour bus 3</td><td></td></tr>
+<tr><td>[1680]</td><td>Mot ctrl.1 bus</td><td></td></tr>
+<tr><td>[1682]</td><td>Fieldbus REF 1</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-247"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1685]|Mot ctrl.1 port FC||
-|[1686]|Réf.1 port FC||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1685]</td><td>Mot ctrl.1 port FC</td><td></td></tr>
+<tr><td>[1686]</td><td>Réf.1 port FC</td><td></td></tr>
+</table>
+</div>
 
 #### 9-18 Adresse station
 
-|Valeur par défaut :|126|Type de paramètre :|Plage, 1 à dépend de la taille|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>126</td><td>Type de paramètre :</td><td>Plage, 1 à dépend de la taille</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir l’adresse de la station dans ce paramètre ou bien sur un commutateur. Pour ajuster l’adresse de la station dans ce paramètre, régler le commutateur sur 126 ou 127 (c.-à-d. tous les commutateurs sont réglés sur ON). Sinon, ce paramètre affiche le réglage réel du commutateur.
 
 #### 9-22 Sélection Télégramme
 
-|Valeur par défaut :|[100] Aucun|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[100] Aucun</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner une configuration de télégramme PROFIBUS standard pour le variateur comme alternative aux télégrammes librement configurables dans le paramètre 9-15 Config. écriture PCD et le paramètre 9-16 Config. lecture PCD.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1]|Télégr. standard 1||
-|[100]*|Aucun||
-|[101]|PPO 1||
-|[102]|PPO 2||
-|[103]|PPO 3||
-|[104]|PPO 4||
-|[105]|PPO 5||
-|[106]|PPO 6||
-|[107]|PPO 7||
-|[108]|PPO 8||
-|[109]|PPO 9||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]</td><td>Télégr. standard 1</td><td></td></tr>
+<tr><td>[100]*</td><td>Aucun</td><td></td></tr>
+<tr><td>[101]</td><td>PPO 1</td><td></td></tr>
+<tr><td>[102]</td><td>PPO 2</td><td></td></tr>
+<tr><td>[103]</td><td>PPO 3</td><td></td></tr>
+<tr><td>[104]</td><td>PPO 4</td><td></td></tr>
+<tr><td>[105]</td><td>PPO 5</td><td></td></tr>
+<tr><td>[106]</td><td>PPO 6</td><td></td></tr>
+<tr><td>[107]</td><td>PPO 7</td><td></td></tr>
+<tr><td>[108]</td><td>PPO 8</td><td></td></tr>
+<tr><td>[109]</td><td>PPO 9</td><td></td></tr>
+</table>
+</div>
 
 #### 9-23 Signaux pour PAR
 
-|Valeur par défaut :|[0] Aucun|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Aucun</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-248"></span>
 
 Ce paramètre contient une liste de signaux pouvant être sélectionnés au paramètre 9-15 Config. écriture PCD et au paramètre 9-16 Config. lecture PCD.
 
-|**Option**|**Nom**<br>**Description**|
-|---|---|
-|[0]*|Aucun|
-|[15]|Readout: actual setup|
-|[302]|Référence minimale|
-|[303]|Référence maximale|
-|[311]|Fréq.Jog. [Hz]|
-|[319]|Fréq.Jog. [tr/min]|
-|[341]|Temps d’accél. rampe 1|
-|[342]|Temps décél. rampe 1|
-|[351]|Temps d’accél. rampe 2|
-|[352]|Temps décél. rampe 2|
-|[380]|Jog/homing ramp time jog ramp time|
-|[381]|Temps rampe arrêt rapide|
-|[411]|Vit. mot., limite infér. [tr/min]|
-|[412]|Vitesse moteur limite basse [Hz]|
-|[413]|Vit.mot., limite supér. [tr/min]|
-|[414]|Vitesse moteur limite haute [Hz]|
-|[416]|Mode moteur limite couple|
-|[417]|Mode générateur limite couple|
-|[553]|Val.ret./Réf.haut.born.29|
-|[558]|Val.ret./Réf.haut.born.33|
-|[590]|Ctrl bus sortie dig.&relais|
-|[593]|Ctrl par bus sortie impulsions 27|
-|[595]|Ctrl par bus sortie impulsions 29|
-|[597]|Ctrl bus sortie impuls.X30/6|
-|[615]|Val.ret./Réf.haut.born.53|
-|[625]|Val.ret./Réf.haut.born.54|
-|[653]|Ctrl bus sortie born. 42|
-|[663]|Ctrl par bus sortie borne X30/8|
-|[673]|Ctrl par bus sortie borne X45/1|
-|[683]|Ctrl par bus sortie borne X45/3|
-|[890]|Vitesse Bus Jog 1|
-|[891]|Vitesse Bus Jog 2|
-|[894]|Retour du bus 1|
-|[895]|Retour du bus 2|
-|[896]|Retour bus 3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Aucun</td><td></td></tr>
+<tr><td>[15]</td><td>Readout: actual setup</td><td></td></tr>
+<tr><td>[302]</td><td>Référence minimale</td><td></td></tr>
+<tr><td>[303]</td><td>Référence maximale</td><td></td></tr>
+<tr><td>[311]</td><td>Fréq.Jog. [Hz]</td><td></td></tr>
+<tr><td>[319]</td><td>Fréq.Jog. [tr/min]</td><td></td></tr>
+<tr><td>[341]</td><td>Temps d’accél. rampe 1</td><td></td></tr>
+<tr><td>[342]</td><td>Temps décél. rampe 1</td><td></td></tr>
+<tr><td>[351]</td><td>Temps d’accél. rampe 2</td><td></td></tr>
+<tr><td>[352]</td><td>Temps décél. rampe 2</td><td></td></tr>
+<tr><td>[380]</td><td>Jog/homing ramp time jog ramp time</td><td></td></tr>
+<tr><td>[381]</td><td>Temps rampe arrêt rapide</td><td></td></tr>
+<tr><td>[411]</td><td>Vit. mot., limite infér. [tr/min]</td><td></td></tr>
+<tr><td>[412]</td><td>Vitesse moteur limite basse [Hz]</td><td></td></tr>
+<tr><td>[413]</td><td>Vit.mot., limite supér. [tr/min]</td><td></td></tr>
+<tr><td>[414]</td><td>Vitesse moteur limite haute [Hz]</td><td></td></tr>
+<tr><td>[416]</td><td>Mode moteur limite couple</td><td></td></tr>
+<tr><td>[417]</td><td>Mode générateur limite couple</td><td></td></tr>
+<tr><td>[553]</td><td>Val.ret./Réf.haut.born.29</td><td></td></tr>
+<tr><td>[558]</td><td>Val.ret./Réf.haut.born.33</td><td></td></tr>
+<tr><td>[590]</td><td>Ctrl bus sortie dig.&amp;relais</td><td></td></tr>
+<tr><td>[593]</td><td>Ctrl par bus sortie impulsions 27</td><td></td></tr>
+<tr><td>[595]</td><td>Ctrl par bus sortie impulsions 29</td><td></td></tr>
+<tr><td>[597]</td><td>Ctrl bus sortie impuls.X30/6</td><td></td></tr>
+<tr><td>[615]</td><td>Val.ret./Réf.haut.born.53</td><td></td></tr>
+<tr><td>[625]</td><td>Val.ret./Réf.haut.born.54</td><td></td></tr>
+<tr><td>[653]</td><td>Ctrl bus sortie born. 42</td><td></td></tr>
+<tr><td>[663]</td><td>Ctrl par bus sortie borne X30/8</td><td></td></tr>
+<tr><td>[673]</td><td>Ctrl par bus sortie borne X45/1</td><td></td></tr>
+<tr><td>[683]</td><td>Ctrl par bus sortie borne X45/3</td><td></td></tr>
+<tr><td>[890]</td><td>Vitesse Bus Jog 1</td><td></td></tr>
+<tr><td>[891]</td><td>Vitesse Bus Jog 2</td><td></td></tr>
+<tr><td>[894]</td><td>Retour du bus 1</td><td></td></tr>
+<tr><td>[895]</td><td>Retour du bus 2</td><td></td></tr>
+<tr><td>[896]</td><td>Retour bus 3</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0248-03.png){width=701px}
 
 <span id="page-249"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1397]|Alert alarm word||
-|[1398]|Alert warning word||
-|[1399]|Alert status word||
-|[1500]|Heures mises ss tension||
-|[1501]|Heures fonction.||
-|[1502]|Compteur kWh||
-|[1600]|Mot de contrôle||
-|[1601]|Réf. [unité]||
-|[1602]|Référence %||
-|[1603]|Mot d’état||
-|[1605]|Valeur réelle princ. [%]||
-|[1609]|Lect.paramétr.||
-|[1610]|Puissance moteur [kW]||
-|[1611]|Puissance moteur[CV]||
-|[1612]|Tension du moteur||
-|[1613]|Fréquence||
-|[1614]|Courant du moteur||
-|[1615]|Fréquence [%]||
-|[1616]|Couple [Nm]||
-|[1617]|Vitesse moteur [tr/min]||
-|[1618]|Thermique moteur||
-|[1619]|Température du capteur KTY||
-|[1620]|Angle moteur||
-|[1622]|Couple [%]||
-|[1623]|Motor Shaft Power [kW]||
-|[1624]|Calibrated stator resistance||
-|[1626]|Puissance filtrée[kW]||
-|[1627]|Puissance filtrée[CV]||
-|[1630]|Tension DC bus||
-|[1632]|Puis.Frein. /s||
-|[1633]|Puis.Frein. /2 min||
-|[1634]|Temp. radiateur||
-|[1635]|Thermique onduleur||
-|[1638]|Etat ctrl log avancé||
-|[1639]|Temp. carte ctrl.||
-|[1642]|Service log counter||
-|[1645]|Motor phase U current||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1397]</td><td>Alert alarm word</td><td></td></tr>
+<tr><td>[1398]</td><td>Alert warning word</td><td></td></tr>
+<tr><td>[1399]</td><td>Alert status word</td><td></td></tr>
+<tr><td>[1500]</td><td>Heures mises ss tension</td><td></td></tr>
+<tr><td>[1501]</td><td>Heures fonction.</td><td></td></tr>
+<tr><td>[1502]</td><td>Compteur kWh</td><td></td></tr>
+<tr><td>[1600]</td><td>Mot de contrôle</td><td></td></tr>
+<tr><td>[1601]</td><td>Réf. [unité]</td><td></td></tr>
+<tr><td>[1602]</td><td>Référence %</td><td></td></tr>
+<tr><td>[1603]</td><td>Mot d’état</td><td></td></tr>
+<tr><td>[1605]</td><td>Valeur réelle princ. [%]</td><td></td></tr>
+<tr><td>[1609]</td><td>Lect.paramétr.</td><td></td></tr>
+<tr><td>[1610]</td><td>Puissance moteur [kW]</td><td></td></tr>
+<tr><td>[1611]</td><td>Puissance moteur[CV]</td><td></td></tr>
+<tr><td>[1612]</td><td>Tension du moteur</td><td></td></tr>
+<tr><td>[1613]</td><td>Fréquence</td><td></td></tr>
+<tr><td>[1614]</td><td>Courant du moteur</td><td></td></tr>
+<tr><td>[1615]</td><td>Fréquence [%]</td><td></td></tr>
+<tr><td>[1616]</td><td>Couple [Nm]</td><td></td></tr>
+<tr><td>[1617]</td><td>Vitesse moteur [tr/min]</td><td></td></tr>
+<tr><td>[1618]</td><td>Thermique moteur</td><td></td></tr>
+<tr><td>[1619]</td><td>Température du capteur KTY</td><td></td></tr>
+<tr><td>[1620]</td><td>Angle moteur</td><td></td></tr>
+<tr><td>[1622]</td><td>Couple [%]</td><td></td></tr>
+<tr><td>[1623]</td><td>Motor Shaft Power [kW]</td><td></td></tr>
+<tr><td>[1624]</td><td>Calibrated stator resistance</td><td></td></tr>
+<tr><td>[1626]</td><td>Puissance filtrée[kW]</td><td></td></tr>
+<tr><td>[1627]</td><td>Puissance filtrée[CV]</td><td></td></tr>
+<tr><td>[1630]</td><td>Tension DC bus</td><td></td></tr>
+<tr><td>[1632]</td><td>Puis.Frein. /s</td><td></td></tr>
+<tr><td>[1633]</td><td>Puis.Frein. /2 min</td><td></td></tr>
+<tr><td>[1634]</td><td>Temp. radiateur</td><td></td></tr>
+<tr><td>[1635]</td><td>Thermique onduleur</td><td></td></tr>
+<tr><td>[1638]</td><td>Etat ctrl log avancé</td><td></td></tr>
+<tr><td>[1639]</td><td>Temp. carte ctrl.</td><td></td></tr>
+<tr><td>[1642]</td><td>Service log counter</td><td></td></tr>
+<tr><td>[1645]</td><td>Motor phase U current</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-250"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[1646]|Motor phase V current||
-|[1647]|Motor phase W current||
-|[1648]|Speed ref. after ramp [RPM]||
-|[1650]|Réf.externe||
-|[1652]|Signal de retour [Unité]||
-|[1653]|Référence pot. dig.||
-|[1654]|Retour 1 [Unité]||
-|[1655]|Retour 2 [Unité]||
-|[1656]|Retour 3 [Unité]||
-|[1660]|Entrée dig.||
-|[1661]|Régl.commut.born.53||
-|[1662]|Entrée ANA 53||
-|[1663]|Régl.commut.born.54||
-|[1664]|Entrée ANA 54||
-|[1665]|Sortie ANA 42 [mA]||
-|[1666]|Sortie digitale [bin]||
-|[1667]|Freq. input #29 [Hz]||
-|[1668]|Freq. input #33 [Hz]||
-|[1669]|Sortie impulsions 27 [Hz]||
-|[1670]|Sortie impulsions 29 [Hz]||
-|[1671]|Sortie relais [bin]||
-|[1672]|Compteur A||
-|[1673]|Compteur B||
-|[1675]|Entrée ANA X30/11||
-|[1676]|Entrée ANA X30/12||
-|[1677]|Sortie ANA X30/8 [mA]||
-|[1678]|Sortie ANA X45/1 [mA]||
-|[1679]|Sortie ANA X45/3 [mA]||
-|[1680]|Mot ctrl.1 bus||
-|[1682]|Fieldbus REF 1||
-|[1684]|Impulsion démarrage||
-|[1685]|Mot ctrl.1 port FC||
-|[1686]|Réf.1 port FC||
-|[1687]|Bus readout alarm/warning||
-|[1690]|Mot d’alarme||
-|[1691]|Mot d’alarme 2||
-|[1692]|Mot d’alarme||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1646]</td><td>Motor phase V current</td><td></td></tr>
+<tr><td>[1647]</td><td>Motor phase W current</td><td></td></tr>
+<tr><td>[1648]</td><td>Speed ref. after ramp [RPM]</td><td></td></tr>
+<tr><td>[1650]</td><td>Réf.externe</td><td></td></tr>
+<tr><td>[1652]</td><td>Signal de retour [Unité]</td><td></td></tr>
+<tr><td>[1653]</td><td>Référence pot. dig.</td><td></td></tr>
+<tr><td>[1654]</td><td>Retour 1 [Unité]</td><td></td></tr>
+<tr><td>[1655]</td><td>Retour 2 [Unité]</td><td></td></tr>
+<tr><td>[1656]</td><td>Retour 3 [Unité]</td><td></td></tr>
+<tr><td>[1660]</td><td>Entrée dig.</td><td></td></tr>
+<tr><td>[1661]</td><td>Régl.commut.born.53</td><td></td></tr>
+<tr><td>[1662]</td><td>Entrée ANA 53</td><td></td></tr>
+<tr><td>[1663]</td><td>Régl.commut.born.54</td><td></td></tr>
+<tr><td>[1664]</td><td>Entrée ANA 54</td><td></td></tr>
+<tr><td>[1665]</td><td>Sortie ANA 42 [mA]</td><td></td></tr>
+<tr><td>[1666]</td><td>Sortie digitale [bin]</td><td></td></tr>
+<tr><td>[1667]</td><td>Freq. input #29 [Hz]</td><td></td></tr>
+<tr><td>[1668]</td><td>Freq. input #33 [Hz]</td><td></td></tr>
+<tr><td>[1669]</td><td>Sortie impulsions 27 [Hz]</td><td></td></tr>
+<tr><td>[1670]</td><td>Sortie impulsions 29 [Hz]</td><td></td></tr>
+<tr><td>[1671]</td><td>Sortie relais [bin]</td><td></td></tr>
+<tr><td>[1672]</td><td>Compteur A</td><td></td></tr>
+<tr><td>[1673]</td><td>Compteur B</td><td></td></tr>
+<tr><td>[1675]</td><td>Entrée ANA X30/11</td><td></td></tr>
+<tr><td>[1676]</td><td>Entrée ANA X30/12</td><td></td></tr>
+<tr><td>[1677]</td><td>Sortie ANA X30/8 [mA]</td><td></td></tr>
+<tr><td>[1678]</td><td>Sortie ANA X45/1 [mA]</td><td></td></tr>
+<tr><td>[1679]</td><td>Sortie ANA X45/3 [mA]</td><td></td></tr>
+<tr><td>[1680]</td><td>Mot ctrl.1 bus</td><td></td></tr>
+<tr><td>[1682]</td><td>Fieldbus REF 1</td><td></td></tr>
+<tr><td>[1684]</td><td>Impulsion démarrage</td><td></td></tr>
+<tr><td>[1685]</td><td>Mot ctrl.1 port FC</td><td></td></tr>
+<tr><td>[1686]</td><td>Réf.1 port FC</td><td></td></tr>
+<tr><td>[1687]</td><td>Bus readout alarm/warning</td><td></td></tr>
+<tr><td>[1690]</td><td>Mot d’alarme</td><td></td></tr>
+<tr><td>[1691]</td><td>Mot d’alarme 2</td><td></td></tr>
+<tr><td>[1692]</td><td>Mot d’alarme</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-251"></span>
 
-|**Option**|**Nom**<br>**Description**|
-|---|---|
-|[1693]|Mot d’alarme 2|
-|[1694]|Mot état élargi|
-|[1695]|Mot état élargi 2|
-|[1696]|Mot maintenance|
-|[1697]|Mot d’alarme 3|
-|[1698]|Warning word 3|
-|[1830]|Entrée ANA X42/1|
-|[1831]|Entrée ANA X42/3|
-|[1832]|Entrée ANA X42/5|
-|[1833]|Sortie ANA X42/7 [V]|
-|[1834]|Sortie ANA X42/9 [V]|
-|[1835]|Sortie ANA X42/11 [V]|
-|[1836]|Entrée ANA X48/2 [mA]|
-|[1837]|Entrée temp.X48/4|
-|[1838]|Entrée temp.X48/7|
-|[1839]|Entrée t° X48/10|
-|[1840]|Entrée ANA X49/1|
-|[1841]|Entrée ANA X49/3|
-|[1842]|Entrée ANA X49/5|
-|[1843]|Sortie ANA X49/7|
-|[1844]|Sortie ANA X49/9|
-|[1845]|Sortie ANA X49/11|
-|[1846]|Sortie digit. X49 [bin]|
-|[1847]|Last warning|
-|[1848]|Last warning count|
-|[1850]|Affichage ss capt. [unité]|
-|[1860]|Digital input 2|
-|[1867]|Alarm word 4|
-|[1868]|Warning word 4|
-|[2013]|Réf./retour minimum|
-|[2014]|Réf./retour maximum|
-|[2021]|Consigne 1|
-|[2022]|Consigne 2|
-|[2023]|Consigne 3|
-|[2643]|Ctrl par bus sortie borne X42/7|
-|[2653]|Ctrl par bus sortie borne X42/9|
-|[2663]|Ctrl par bus sortie borne X42/11|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1693]</td><td>Mot d’alarme 2</td><td></td></tr>
+<tr><td>[1694]</td><td>Mot état élargi</td><td></td></tr>
+<tr><td>[1695]</td><td>Mot état élargi 2</td><td></td></tr>
+<tr><td>[1696]</td><td>Mot maintenance</td><td></td></tr>
+<tr><td>[1697]</td><td>Mot d’alarme 3</td><td></td></tr>
+<tr><td>[1698]</td><td>Warning word 3</td><td></td></tr>
+<tr><td>[1830]</td><td>Entrée ANA X42/1</td><td></td></tr>
+<tr><td>[1831]</td><td>Entrée ANA X42/3</td><td></td></tr>
+<tr><td>[1832]</td><td>Entrée ANA X42/5</td><td></td></tr>
+<tr><td>[1833]</td><td>Sortie ANA X42/7 [V]</td><td></td></tr>
+<tr><td>[1834]</td><td>Sortie ANA X42/9 [V]</td><td></td></tr>
+<tr><td>[1835]</td><td>Sortie ANA X42/11 [V]</td><td></td></tr>
+<tr><td>[1836]</td><td>Entrée ANA X48/2 [mA]</td><td></td></tr>
+<tr><td>[1837]</td><td>Entrée temp.X48/4</td><td></td></tr>
+<tr><td>[1838]</td><td>Entrée temp.X48/7</td><td></td></tr>
+<tr><td>[1839]</td><td>Entrée t° X48/10</td><td></td></tr>
+<tr><td>[1840]</td><td>Entrée ANA X49/1</td><td></td></tr>
+<tr><td>[1841]</td><td>Entrée ANA X49/3</td><td></td></tr>
+<tr><td>[1842]</td><td>Entrée ANA X49/5</td><td></td></tr>
+<tr><td>[1843]</td><td>Sortie ANA X49/7</td><td></td></tr>
+<tr><td>[1844]</td><td>Sortie ANA X49/9</td><td></td></tr>
+<tr><td>[1845]</td><td>Sortie ANA X49/11</td><td></td></tr>
+<tr><td>[1846]</td><td>Sortie digit. X49 [bin]</td><td></td></tr>
+<tr><td>[1847]</td><td>Last warning</td><td></td></tr>
+<tr><td>[1848]</td><td>Last warning count</td><td></td></tr>
+<tr><td>[1850]</td><td>Affichage ss capt. [unité]</td><td></td></tr>
+<tr><td>[1860]</td><td>Digital input 2</td><td></td></tr>
+<tr><td>[1867]</td><td>Alarm word 4</td><td></td></tr>
+<tr><td>[1868]</td><td>Warning word 4</td><td></td></tr>
+<tr><td>[2013]</td><td>Réf./retour minimum</td><td></td></tr>
+<tr><td>[2014]</td><td>Réf./retour maximum</td><td></td></tr>
+<tr><td>[2021]</td><td>Consigne 1</td><td></td></tr>
+<tr><td>[2022]</td><td>Consigne 2</td><td></td></tr>
+<tr><td>[2023]</td><td>Consigne 3</td><td></td></tr>
+<tr><td>[2643]</td><td>Ctrl par bus sortie borne X42/7</td><td></td></tr>
+<tr><td>[2653]</td><td>Ctrl par bus sortie borne X42/9</td><td></td></tr>
+<tr><td>[2663]</td><td>Ctrl par bus sortie borne X42/11</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-252"></span>
 
-|**Option**|**Nom**<br>**Description**|
-|---|---|
-|[3126]|Capteur de pression 1|
-|[3127]|Capteur de pression 2|
-|[3128]|Capteur de pression 3|
-|[3129]|Capteur de pression 4|
-|[3130]|Press sens cmp state|
-|[3136]|Bus feedback pressure 1|
-|[3137]|Bus feedback pressure 2|
-|[3138]|Bus feedback pressure 3|
-|[3139]|Bus feedback pressure 4|
-|[3151]|Pressure warning w2|
-|[3159]|Current specific fan power|
-|[3163]|Nominal pressure sensor 1|
-|[3164]|Nominal pressure sensor 2|
-|[3165]|Nominal pressure sensor 3|
-|[3166]|Nominal pressure sensor 4|
-|[3172]|Differential energy cost|
-|[3173]|Differential kWh cost|
-|[3175]|Differential energy cost per day|
-|[3178]|Energy running hours|
-|[3180]|Filter running hours|
-|[3401]|Ecriture PCD 1 sur MCO|
-|[3402]|Ecriture PCD 2 sur MCO|
-|[3403]|Ecriture PCD 3 sur MCO|
-|[3404]|Ecriture PCD 4 sur MCO|
-|[3405]|Ecriture PCD 5 sur MCO|
-|[3406]|Ecriture PCD 6 sur MCO|
-|[3407]|Ecriture PCD 7 sur MCO|
-|[3408]|Ecriture PCD 8 sur MCO|
-|[3409]|Ecriture PCD 9 sur MCO|
-|[3410]|Ecriture PCD 10 sur MCO|
-|[3421]|Lecture MCO par PCD 1|
-|[3422]|Lecture MCO par PCD 2|
-|[3423]|Lecture MCO par PCD 3|
-|[3424]|Lecture MCO par PCD 4|
-|[3425]|Lecture MCO par PCD 5|
-|[3426]|Lecture MCO par PCD 6|
-|[3427]|Lecture MCO par PCD 7|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[3126]</td><td>Capteur de pression 1</td><td></td></tr>
+<tr><td>[3127]</td><td>Capteur de pression 2</td><td></td></tr>
+<tr><td>[3128]</td><td>Capteur de pression 3</td><td></td></tr>
+<tr><td>[3129]</td><td>Capteur de pression 4</td><td></td></tr>
+<tr><td>[3130]</td><td>Press sens cmp state</td><td></td></tr>
+<tr><td>[3136]</td><td>Bus feedback pressure 1</td><td></td></tr>
+<tr><td>[3137]</td><td>Bus feedback pressure 2</td><td></td></tr>
+<tr><td>[3138]</td><td>Bus feedback pressure 3</td><td></td></tr>
+<tr><td>[3139]</td><td>Bus feedback pressure 4</td><td></td></tr>
+<tr><td>[3151]</td><td>Pressure warning w2</td><td></td></tr>
+<tr><td>[3159]</td><td>Current specific fan power</td><td></td></tr>
+<tr><td>[3163]</td><td>Nominal pressure sensor 1</td><td></td></tr>
+<tr><td>[3164]</td><td>Nominal pressure sensor 2</td><td></td></tr>
+<tr><td>[3165]</td><td>Nominal pressure sensor 3</td><td></td></tr>
+<tr><td>[3166]</td><td>Nominal pressure sensor 4</td><td></td></tr>
+<tr><td>[3172]</td><td>Differential energy cost</td><td></td></tr>
+<tr><td>[3173]</td><td>Differential kWh cost</td><td></td></tr>
+<tr><td>[3175]</td><td>Differential energy cost per day</td><td></td></tr>
+<tr><td>[3178]</td><td>Energy running hours</td><td></td></tr>
+<tr><td>[3180]</td><td>Filter running hours</td><td></td></tr>
+<tr><td>[3401]</td><td>Ecriture PCD 1 sur MCO</td><td></td></tr>
+<tr><td>[3402]</td><td>Ecriture PCD 2 sur MCO</td><td></td></tr>
+<tr><td>[3403]</td><td>Ecriture PCD 3 sur MCO</td><td></td></tr>
+<tr><td>[3404]</td><td>Ecriture PCD 4 sur MCO</td><td></td></tr>
+<tr><td>[3405]</td><td>Ecriture PCD 5 sur MCO</td><td></td></tr>
+<tr><td>[3406]</td><td>Ecriture PCD 6 sur MCO</td><td></td></tr>
+<tr><td>[3407]</td><td>Ecriture PCD 7 sur MCO</td><td></td></tr>
+<tr><td>[3408]</td><td>Ecriture PCD 8 sur MCO</td><td></td></tr>
+<tr><td>[3409]</td><td>Ecriture PCD 9 sur MCO</td><td></td></tr>
+<tr><td>[3410]</td><td>Ecriture PCD 10 sur MCO</td><td></td></tr>
+<tr><td>[3421]</td><td>Lecture MCO par PCD 1</td><td></td></tr>
+<tr><td>[3422]</td><td>Lecture MCO par PCD 2</td><td></td></tr>
+<tr><td>[3423]</td><td>Lecture MCO par PCD 3</td><td></td></tr>
+<tr><td>[3424]</td><td>Lecture MCO par PCD 4</td><td></td></tr>
+<tr><td>[3425]</td><td>Lecture MCO par PCD 5</td><td></td></tr>
+<tr><td>[3426]</td><td>Lecture MCO par PCD 6</td><td></td></tr>
+<tr><td>[3427]</td><td>Lecture MCO par PCD 7</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-253"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[3428]|Lecture MCO par PCD 8||
-|[3429]|Lecture MCO par PCD 9||
-|[3430]|Lecture MCO par PCD 10||
-|[3644]|Ctrl par bus sortie borne X49/7||
-|[3654]|Ctrl par bus sortie borne X49/9||
-|[3664]|Ctrl par bus sortie borne X49/11||
-|[4520]|Type||
-|[4521]|État||
-|[4523]|Baseline failure||
-|[4590]|Stator [%]||
-|[4591]|Load [%]||
-|[4592]|Sensor 1 [%]||
-|[4593]|Sensor 1 [unit]||
-|[4594]|Sensor 2 [%]||
-|[4595]|Sensor 3 [unit]||
-|[4596]|Sensor 3 [%]||
-|[4597]|Sensor 3 [unit]||
-|[4598]|Sensor 4 [%]||
-|[4599]|Sensor 4 [unit]||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[3428]</td><td>Lecture MCO par PCD 8</td><td></td></tr>
+<tr><td>[3429]</td><td>Lecture MCO par PCD 9</td><td></td></tr>
+<tr><td>[3430]</td><td>Lecture MCO par PCD 10</td><td></td></tr>
+<tr><td>[3644]</td><td>Ctrl par bus sortie borne X49/7</td><td></td></tr>
+<tr><td>[3654]</td><td>Ctrl par bus sortie borne X49/9</td><td></td></tr>
+<tr><td>[3664]</td><td>Ctrl par bus sortie borne X49/11</td><td></td></tr>
+<tr><td>[4520]</td><td>Type</td><td></td></tr>
+<tr><td>[4521]</td><td>État</td><td></td></tr>
+<tr><td>[4523]</td><td>Baseline failure</td><td></td></tr>
+<tr><td>[4590]</td><td>Stator [%]</td><td></td></tr>
+<tr><td>[4591]</td><td>Load [%]</td><td></td></tr>
+<tr><td>[4592]</td><td>Sensor 1 [%]</td><td></td></tr>
+<tr><td>[4593]</td><td>Sensor 1 [unit]</td><td></td></tr>
+<tr><td>[4594]</td><td>Sensor 2 [%]</td><td></td></tr>
+<tr><td>[4595]</td><td>Sensor 3 [unit]</td><td></td></tr>
+<tr><td>[4596]</td><td>Sensor 3 [%]</td><td></td></tr>
+<tr><td>[4597]</td><td>Sensor 3 [unit]</td><td></td></tr>
+<tr><td>[4598]</td><td>Sensor 4 [%]</td><td></td></tr>
+<tr><td>[4599]</td><td>Sensor 4 [unit]</td><td></td></tr>
+</table>
+</div>
 
 #### 9-27 Edition param.
 
-|Valeur par défaut :|[1] Activé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Activé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Les paramètres peuvent être modifiés via :
 
@@ -371,65 +413,86 @@ l L’interface RS485 standard
 
 l LCP
 
-|**Option**|**Nom**|**Description**||
-|---|---|---|---|
-|[0]|Désactivé|||
-|[1]*|Activé|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]*</td><td>Activé</td><td></td></tr>
+</table>
+</div>
 
 #### 9-28 CTRL process
 
-|Valeur par défaut :|[1] Maître cycl.activé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Maître cycl.activé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-254"></span>
 
-|Type de données :<br>Uint8|Changement pendant<br>l’exploitation :|Faux|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Le contrôle de process (définition du mot de contrôle, de la référence de vitesse et des données de process) est possible soit via PROFIBUS, soit via le bus standard, mais pas via les deux en même temps. La commande locale reste possible via le LCP. Le contrôle de process est possible via les bornes ou le bus de terrain en fonction des réglages du paramètre 8-50 Sélect.roue libre au paramètre 8-56 Sélect. réf. par défaut.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Désactiver||
-|[1]*|Maître cycl.activé||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Désactiver</td><td></td></tr>
+<tr><td>[1]*</td><td>Maître cycl.activé</td><td></td></tr>
+</table>
+</div>
 
 #### 9-44 Compt. message déf.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Indique le nombre d’événements de défaut actuellement enregistrés au paramètre 9-45 Code déf.. Capacité du tampon = 8 éléments d’erreur max. Le tampon et le compteur sont mis à 0 par un reset ou une mise sous tension.
 
 #### 9-45 Code déf.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 0 N/A|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 0 N/A</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce tampon contient le mot d’alarme de toutes les alarmes et de tous les avertissements survenus depuis le dernier reset ou la dernière mise sous tension. Capacité du tampon = 8 éléments d’erreur max.
 
 #### 9-47 N° déf.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 0 N/A|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 0 N/A</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce tampon contient le mot d’alarme de toutes les alarmes et de tous les avertissements survenus depuis le dernier reset ou la dernière mise sous tension. Capacité du tampon = 8 éléments d’erreur max.
 
 #### 9-52 Compt. situation déf.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 1000|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 1000</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-255"></span>
 
@@ -437,73 +500,89 @@ Affiche le nombre d’événements de défaut survenus depuis le dernier reset o
 
 #### 9-53 Mot d’avertissement profibus.
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|V2|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>V2</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche les avertissements de communication PROFIBUS.
 
 **Tableau 35: Mot d’avertissement PROFIBUS**
 
-|**Bit**|**Description**|
-|---|---|
-|0|La connexion avec le maître DP n’est pas OK.|
-|1|Inutilisé.|
-|2|Le FDL (couche de liaison de données du bus de terrain) n’est pas<br>OK.|
-|3|Ordre d’effacement de données reçu.|
-|4|Valeur réelle non actualisée.|
-|5|Recherche de la vitesse de transmission|
-|6|Le PROFIBUS ASIC ne transmet pas.|
-|7|Initialisation incorrecte du PROFIBUS.|
-|8|Le variateur s’arrête.|
-|9|Erreur CAN interne.|
-|10|Données de configuration erronées en provenance du PLC|
-|11|ID incorrecte transmise par le PLC|
-|12|Une erreur interne s’est produite.|
-|13|Non configuré.|
-|14|Temporisation active.|
-|15|Avertissement 34, Fieldbus Fault is active.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>La connexion avec le maître DP n’est pas OK.</td></tr>
+<tr><td>1</td><td>Inutilisé.</td></tr>
+<tr><td>2</td><td>Le FDL (couche de liaison de données du bus de terrain) n’est pas OK.</td></tr>
+<tr><td>3</td><td>Ordre d’effacement de données reçu.</td></tr>
+<tr><td>4</td><td>Valeur réelle non actualisée.</td></tr>
+<tr><td>5</td><td>Recherche de la vitesse de transmission</td></tr>
+<tr><td>6</td><td>Le PROFIBUS ASIC ne transmet pas.</td></tr>
+<tr><td>7</td><td>Initialisation incorrecte du PROFIBUS.</td></tr>
+<tr><td>8</td><td>Le variateur s’arrête.</td></tr>
+<tr><td>9</td><td>Erreur CAN interne.</td></tr>
+<tr><td>10</td><td>Données de configuration erronées en provenance du PLC</td></tr>
+<tr><td>11</td><td>ID incorrecte transmise par le PLC</td></tr>
+<tr><td>12</td><td>Une erreur interne s’est produite.</td></tr>
+<tr><td>13</td><td>Non configuré.</td></tr>
+<tr><td>14</td><td>Temporisation active.</td></tr>
+<tr><td>15</td><td>Avertissement 34, Fieldbus Fault is active.</td></tr>
+</table>
+</div>
 
 #### 9-63 Vit. Trans. réelle
 
-|Valeur par défaut :|[255] Pas vit. trans. trouv.|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[255] Pas vit. trans. trouv.</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche la vitesse de transmission réelle du PROFIBUS. Le maître PROFIBUS règle automatiquement la vitesse de transmission.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|9,6 kbit/s||
-|[1]|19,2 kbit/s||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>9,6 kbit/s</td><td></td></tr>
+<tr><td>[1]</td><td>19,2 kbit/s</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0255-11.png){width=720px}
 
 <span id="page-256"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[2]|93,75 kbit/s||
-|[3]|187,5 kbit/s||
-|[4]|500 kbit/s||
-|[6]|1500 kbit/s||
-|[7]|3000 kbit/s||
-|[8]|6000 kbit/s||
-|[9]|12000 kbit/s||
-|[10]|31,25 kbit/s||
-|[11]|45,45 kbit/s||
-|[255]*|Pas vit. trans. trouv.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>93,75 kbit/s</td><td></td></tr>
+<tr><td>[3]</td><td>187,5 kbit/s</td><td></td></tr>
+<tr><td>[4]</td><td>500 kbit/s</td><td></td></tr>
+<tr><td>[6]</td><td>1500 kbit/s</td><td></td></tr>
+<tr><td>[7]</td><td>3000 kbit/s</td><td></td></tr>
+<tr><td>[8]</td><td>6000 kbit/s</td><td></td></tr>
+<tr><td>[9]</td><td>12000 kbit/s</td><td></td></tr>
+<tr><td>[10]</td><td>31,25 kbit/s</td><td></td></tr>
+<tr><td>[11]</td><td>45,45 kbit/s</td><td></td></tr>
+<tr><td>[255]*</td><td>Pas vit. trans. trouv.</td><td></td></tr>
+</table>
+</div>
 
 #### 9-64 Identific. dispositif
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 0, tableau [10]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 0, tableau [10]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -511,24 +590,30 @@ Ce paramètre n’est pas visible par le biais du panneau de commande.
 
 Paramètre d’identification du dispositif. Le type de données est tableau [n] unsigned16. L’attribution des premiers sous-indices est définie et représentée dans le tableau suivant.
 
-|**Indice**|**Contenu**|**Valeur**|
-|---|---|---|
-|[0]|Fabricant|128 (pour )|
-|[1]|Device type|1|
-|[2]|Version|xxyy|
-|[3]|Firmware date year|aaaa|
-|[4]|Firmware date month|jjmm|
-|[5]|No. of axes|Variable|
-|[6]|Vendor specific: PB version|xxyy|
-|[7]|Vendor specific: Database version|xxyy|
-|[8]|Vendor specific: Version AOC|xxyy|
-|[9]|Vendor specific: Version MOC|xxyy|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Contenu</strong></th><th><strong>Valeur</strong></th></tr>
+<tr><td>[0]</td><td>Fabricant</td><td>128 (pour )</td></tr>
+<tr><td>[1]</td><td>Device type</td><td>1</td></tr>
+<tr><td>[2]</td><td>Version</td><td>xxyy</td></tr>
+<tr><td>[3]</td><td>Firmware date year</td><td>aaaa</td></tr>
+<tr><td>[4]</td><td>Firmware date month</td><td>jjmm</td></tr>
+<tr><td>[5]</td><td>No. of axes</td><td>Variable</td></tr>
+<tr><td>[6]</td><td>Vendor specific: PB version</td><td>xxyy</td></tr>
+<tr><td>[7]</td><td>Vendor specific: Database version</td><td>xxyy</td></tr>
+<tr><td>[8]</td><td>Vendor specific: Version AOC</td><td>xxyy</td></tr>
+<tr><td>[9]</td><td>Vendor specific: Version MOC</td><td>xxyy</td></tr>
+</table>
+</div>
 
 #### 9-65 N° profil
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 0|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 0</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+</table>
+</div>
 
 <span id="page-257"></span>
 
@@ -542,97 +627,126 @@ Ce paramètre contient l’identification de profil. L’octet 1 contient le num
 
 #### 9-67 Mot de Contrôle 1
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|V2|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>V2</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre accepte le mot de contrôle d’un maître de classe 2 au même format que le PCD 1.
 
 #### 9-68 Mot d’Etat 1
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|V2|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>V2</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre fournit le mot d’état pour un maître de classe 2 dans le même format que le PCD 2.
 
 #### 9-70 Programming Set-up
 
-|Valeur par défaut :|[9] Active set-up 1|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[9] Active set-up 1</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner process à programmer pendant fct.
 
-|**Option**|**Nom**|**Description**||
-|---|---|---|---|
-|[0]|Process usine|||
-|[1]|Proc.1|||
-|[2]|Proc.2|||
-|[3]|Proc.3|||
-|[4]|Proc.4|||
-|[9]*|Process actuel|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Process usine</td><td></td></tr>
+<tr><td>[1]</td><td>Proc.1</td><td></td></tr>
+<tr><td>[2]</td><td>Proc.2</td><td></td></tr>
+<tr><td>[3]</td><td>Proc.3</td><td></td></tr>
+<tr><td>[4]</td><td>Proc.4</td><td></td></tr>
+<tr><td>[9]*</td><td>Process actuel</td><td></td></tr>
+</table>
+</div>
 
 #### 9-71 Sauv.Données Profibus
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0257-16.png){width=720px}
 
 <span id="page-258"></span>
 
-|Type de données :<br>Uint8|Changement pendant|Vrai|
-|---|---|---|
-||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Les valeurs de paramètres modifiées via RS485 ne sont pas automatiquement stockées dans une mémoire non volatile. Utiliser ce paramètre pour activer une fonction qui stocke toutes les valeurs de paramètres dans la mémoire non volatile EEPROM pour conserver, à la mise hors tension, les valeurs de paramètres modifiées.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif||
-|[1]|Stock.tous les proc.||
-|[2]|Stock.tous les proc.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td></td></tr>
+<tr><td>[1]</td><td>Stock.tous les proc.</td><td></td></tr>
+<tr><td>[2]</td><td>Stock.tous les proc.</td><td></td></tr>
+</table>
+</div>
 
 #### 9-72 Reset Var.Profibus
 
-|Valeur par défaut :|[0] Aucune action|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Aucune action</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
 Réinitialise l’option VLT® PROFIBUS DP-V1 MCA 101 uniquement.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Aucune action||
-|[1]|Res.rem.ss tens||
-|[3]|Reset option comm.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Aucune action</td><td></td></tr>
+<tr><td>[1]</td><td>Res.rem.ss tens</td><td></td></tr>
+<tr><td>[3]</td><td>Reset option comm.</td><td></td></tr>
+</table>
+</div>
 
 #### 9-80 Paramètres définis (1)
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [116]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [116]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche une liste de tous les paramètres définis dans le variateur disponibles pour PROFIBUS.
 
 #### 9-81 Paramètres définis (2)
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [116]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [116]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche une liste de tous les paramètres définis dans le variateur disponibles pour PROFIBUS.
 
@@ -640,97 +754,127 @@ Ce paramètre affiche une liste de tous les paramètres définis dans le variate
 
 #### 9-82 Paramètres définis (3)
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [116]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [116]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche une liste de tous les paramètres définis dans le variateur disponibles pour PROFIBUS.
 
 #### 9-83 Paramètres définis (4)
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [116]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [116]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche une liste de tous les paramètres définis dans le variateur disponibles pour PROFIBUS.
 
 #### 9-84 Paramètres définis (5)
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [116]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [116]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche une liste de tous les paramètres définis dans le variateur disponibles pour PROFIBUS.
 
 #### 9-85 Defined Parameters (6)
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [116]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [116]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche une liste de tous les paramètres définis dans le variateur disponibles pour PROFIBUS.
 
 #### 9-90 Paramètres modifiés (1)
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [116]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [116]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche une liste de tous les paramètres du variateur s’écartant du réglage par défaut.
 
 #### 9-91 Paramètres modifiés (2)
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [116]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [116]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+</table>
+</div>
 
 <span id="page-260"></span>
 
-|Type de données :<br>Uint16|Changement pendant<br>l’exploitation :|Faux|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche une liste de tous les paramètres du variateur s’écartant du réglage par défaut.
 
 #### 9-92 Paramètres modifiés (3)
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [116]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Changement|Faux|||
-|pendant||||
-|l’exploitation :||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [116]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Changement pendant l’exploitation :</td><td>Faux</td><td></td><td></td></tr>
+</table>
+</div>
 
 Ce paramètre affiche une liste de tous les paramètres du variateur s’écartant du réglage par défaut.
 
 #### 9-93 Paramètres modifiés (4)
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [116]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [116]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche une liste de tous les paramètres du variateur s’écartant du réglage par défaut.
 
 #### 9-94 Paramètres modifiés (5)
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 9999, tableau [116]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 9999, tableau [116]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Ce paramètre affiche une liste de tous les paramètres du variateur s’écartant du réglage par défaut.
 
 #### 9-99 Compteur révision Profibus
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 65535|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 65535</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Lecture compteur révision

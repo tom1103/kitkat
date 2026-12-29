@@ -27,87 +27,93 @@ In the event of malfunction, failure to follow the protection recommendation may
 
 **Table 23: Recommended Fuses and Circuit Breakers for UL508C Types**
 
-|**Enclosure**|**Power**|**Circuit breaker**||||**Fuse**|||
-|---|---|---|---|---|---|---|---|---|
-|**size**|**rating**<br>**[kW (hp)]**|**UL**|**Non-UL**||**UL**|||**Non-UL**|
-|||||**Bussmann**|**Bussmann**|**Bussmann**|**Bussmann**|**Maximum**<br>**fuse**|
-|||||**Type RK5**|**Type RK1**|**Type J**|**Type T**|**Type G**|
-|**3x200–240**|**V IP20/Open type**||||||||
-|H1|0.25–1.5<br>(0.33–2.0)|–|–|FRS-R-10|KTN-R10|JKS-10|JJN-10|10|
-|H2|2.2 (3.0)|–|–|FRS-R-15|KTN-R15|JKS-15|JJN-15|16|
-|H3|3.7 (5.0)|–|–|FRS-R-25|KTN-R25|JKS-25|JJN-25|25|
-|H4|5.5–7.5<br>(7.5–10)|–|–|FRS-R-50|KTN-R50|JKS-50|JJN-50|50|
-|H5|11 (15)|–|–|FRS-R-80|KTN-R80|JKS-80|JJN-80|65|
-|H6|15–18.5<br>(20–25)|Cutler-Hammer<br>EGE3100FFG|Moeller<br>NZMB1- A125|FRS-R-100|KTN-R100|JKS-100|JJN-100|125|
-|H7|22–30<br>(30–40)|Cutler-Hammer<br>JGE3150FFG|Moeller<br>NZMB1- A160|FRS-R-150|KTN-R150|JKS-150|JJN-150|160|
-|H8|37–45<br>(50–60)|Cutler-Hammer<br>JGE3200FFG|Moeller<br>NZMB1- A200|FRS-R-200|KTN-R200|JKS-200|JJN-200|200|
-|**3x380–480**|**V IP20/Open type**||||||||
-|H1|0.37–1.5<br>(0.5–2.0)|–|–|FRS-R-10|KTS-R10|JKS-10|JJS-10|10|
-|H2|2.2–4.0<br>(3.0–5.0)|–|–|FRS-R-15|KTS-R15|JKS-15|JJS-15|16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="4"><strong>Enclosure size</strong></th><th rowspan="4"><strong>Power rating [kW (hp)]</strong></th><th colspan="2"><strong>Circuit breaker</strong></th><th colspan="5"><strong>Fuse</strong></th></tr>
+<tr><td rowspan="3"><strong>UL</strong></td><td rowspan="3"><strong>Non-UL</strong></td><td colspan="4"><strong>UL</strong></td><td><strong>Non-UL</strong></td></tr>
+<tr><td><strong>Bussmann</strong></td><td><strong>Bussmann</strong></td><td><strong>Bussmann</strong></td><td><strong>Bussmann</strong></td><td><strong>Maximum fuse</strong></td></tr>
+<tr><td><strong>Type RK5</strong></td><td><strong>Type RK1</strong></td><td><strong>Type J</strong></td><td><strong>Type T</strong></td><td><strong>Type G</strong></td></tr>
+<tr><td colspan="9"><strong>3x200–240 V IP20/Open type</strong></td></tr>
+<tr><td>H1</td><td>0.25–1.5 (0.33–2.0)</td><td>–</td><td>–</td><td>FRS-R-10</td><td>KTN-R10</td><td>JKS-10</td><td>JJN-10</td><td>10</td></tr>
+<tr><td>H2</td><td>2.2 (3.0)</td><td>–</td><td>–</td><td>FRS-R-15</td><td>KTN-R15</td><td>JKS-15</td><td>JJN-15</td><td>16</td></tr>
+<tr><td>H3</td><td>3.7 (5.0)</td><td>–</td><td>–</td><td>FRS-R-25</td><td>KTN-R25</td><td>JKS-25</td><td>JJN-25</td><td>25</td></tr>
+<tr><td>H4</td><td>5.5–7.5 (7.5–10)</td><td>–</td><td>–</td><td>FRS-R-50</td><td>KTN-R50</td><td>JKS-50</td><td>JJN-50</td><td>50</td></tr>
+<tr><td>H5</td><td>11 (15)</td><td>–</td><td>–</td><td>FRS-R-80</td><td>KTN-R80</td><td>JKS-80</td><td>JJN-80</td><td>65</td></tr>
+<tr><td>H6</td><td>15–18.5 (20–25)</td><td>Cutler-Hammer EGE3100FFG</td><td>Moeller NZMB1- A125</td><td>FRS-R-100</td><td>KTN-R100</td><td>JKS-100</td><td>JJN-100</td><td>125</td></tr>
+<tr><td>H7</td><td>22–30 (30–40)</td><td>Cutler-Hammer JGE3150FFG</td><td>Moeller NZMB1- A160</td><td>FRS-R-150</td><td>KTN-R150</td><td>JKS-150</td><td>JJN-150</td><td>160</td></tr>
+<tr><td>H8</td><td>37–45 (50–60)</td><td>Cutler-Hammer JGE3200FFG</td><td>Moeller NZMB1- A200</td><td>FRS-R-200</td><td>KTN-R200</td><td>JKS-200</td><td>JJN-200</td><td>200</td></tr>
+<tr><td colspan="9"><strong>3x380–480 V IP20/Open type</strong></td></tr>
+<tr><td>H1</td><td>0.37–1.5 (0.5–2.0)</td><td>–</td><td>–</td><td>FRS-R-10</td><td>KTS-R10</td><td>JKS-10</td><td>JJS-10</td><td>10</td></tr>
+<tr><td>H2</td><td>2.2–4.0 (3.0–5.0)</td><td>–</td><td>–</td><td>FRS-R-15</td><td>KTS-R15</td><td>JKS-15</td><td>JJS-15</td><td>16</td></tr>
+</table>
+</div>
 
 <span id="page-66"></span>
 
 **Table 23: Recommended Fuses and Circuit Breakers for UL508C Types - (continued)**
 
-|**Enclosure**<br>|**Power**<br>|**Circuit**|**breaker**|||**Fuse**|||
-|---|---|---|---|---|---|---|---|---|
-|**size**|**rating**<br>|**UL**|**Non-UL**||**UL**|||**Non-UL**|
-||**[kW (hp)]**|||**Bussmann**|**Bussmann**|**Bussmann**|**Bussmann**|**Maximum**<br>**fuse**|
-|||||**Type RK5**|**Type RK1**|**Type J**|**Type T**|**Type G**|
-|H3|5.5–7.5<br>(7.5–10)|–|–|FRS-R-25|KTS-R25|JKS-25|JJS-25|25|
-|H4|11–15<br>(15–20)|–|–|FRS-R-50|KTS-R50|JKS-50|JJS-50|50|
-|H5|18.5–22<br>(25–30)|–|–|FRS-R-80|KTS-R80|JKS-80|JJS-80|65|
-|H6|30 (40)|Cutler-Hammer|Moeller|FRS-R-125|KTS-R125|JKS-R125|JJS-R125|80|
-||37 (50)|EGE3125FFG|NZMB1- A125|||||100|
-||45 (60)|||||||125|
-|H7|55 (70)<br>75 (100)|Cutler-Hammer<br>JGE3200FFG|Moeller<br>NZMB1- A200|FRS-R-200|KTS-R200|JKS-R200|JJS-R200|150<br>200|
-|H8|90 (125)|Cutler-Hammer|Moeller|FRS-R-250|KTS-R250|JKS-R250|JJS-R250|250|
-|||JGE3250FFG|NZMB2- A250||||||
-|**3x525–600**|**V IP20/Open type**||||||||
-|H9|2.2–7.5<br>(3.0–10)|–|–|FRS-R-20|KTS-R20|JKS-20|JJS-20|20|
-|H10|11–15<br>(15–20)|–|–|FRS-R-30|KTS-R30|JKS-30|JJS-30|35|
-|H6|18.5–30<br>(25–40)|Cutler-Hammer<br>EGE3080FFG|Cutler-Hammer<br>EGE3080FFG|FRS-R-80|KTS-R80|JKS-80|JJS-80|80|
-|H7|37–55<br>(50–70)|Cutler-Hammer<br>JGE3125FFG|Cutler-Hammer<br>JGE3125FFG|FRS-R-125|KTS-R125|JKS-125|JJS-125|125|
-|H8|75–90|Cutler-Hammer|Cutler-Hammer|FRS-R-200|KTS-R200|JKS-200|JJS-200|200|
-||(100–125)|JGE3200FAG|JGE3200FAG||||||
-|**3x380–480**|**V IP54**||||||||
-|I2|0.75–4.0<br>(1.0–5.0)|–|PKZM0-16|–|–|–|–|16|
-|I3|5.5–7.5<br>(7.5–10)|–|PKZM0-25|–|–|–|–|25|
-|I4|11–18.5<br>(15–25)|–|PKZM4-63|–|–|–|–|63|
-|I6|22–37<br>(30–50)|–|–|–|–|–|–|125|
-|I7|45–55<br>(60–70)|–|–|–|–|–|–|160|
-|I8|75–90<br>(100–125)|–|–|–|–|–|–|200|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="4"><strong>Enclosure size</strong></th><th rowspan="4"><strong>Power rating [kW (hp)]</strong></th><th colspan="2"><strong>Circuit breaker</strong></th><th colspan="5"><strong>Fuse</strong></th></tr>
+<tr><td rowspan="3"><strong>UL</strong></td><td rowspan="3"><strong>Non-UL</strong></td><td colspan="4"><strong>UL</strong></td><td><strong>Non-UL</strong></td></tr>
+<tr><td><strong>Bussmann</strong></td><td><strong>Bussmann</strong></td><td><strong>Bussmann</strong></td><td><strong>Bussmann</strong></td><td><strong>Maximum fuse</strong></td></tr>
+<tr><td><strong>Type RK5</strong></td><td><strong>Type RK1</strong></td><td><strong>Type J</strong></td><td><strong>Type T</strong></td><td><strong>Type G</strong></td></tr>
+<tr><td>H3</td><td>5.5–7.5 (7.5–10)</td><td>–</td><td>–</td><td>FRS-R-25</td><td>KTS-R25</td><td>JKS-25</td><td>JJS-25</td><td>25</td></tr>
+<tr><td>H4</td><td>11–15 (15–20)</td><td>–</td><td>–</td><td>FRS-R-50</td><td>KTS-R50</td><td>JKS-50</td><td>JJS-50</td><td>50</td></tr>
+<tr><td>H5</td><td>18.5–22 (25–30)</td><td>–</td><td>–</td><td>FRS-R-80</td><td>KTS-R80</td><td>JKS-80</td><td>JJS-80</td><td>65</td></tr>
+<tr><td rowspan="3">H6</td><td>30 (40)</td><td rowspan="3">Cutler-Hammer EGE3125FFG</td><td rowspan="3">Moeller NZMB1- A125</td><td rowspan="3">FRS-R-125</td><td rowspan="3">KTS-R125</td><td rowspan="3">JKS-R125</td><td rowspan="3">JJS-R125</td><td>80</td></tr>
+<tr><td>37 (50)</td><td>100</td></tr>
+<tr><td>45 (60)</td><td>125</td></tr>
+<tr><td rowspan="2">H7</td><td>55 (70)</td><td rowspan="2">Cutler-Hammer JGE3200FFG</td><td rowspan="2">Moeller NZMB1- A200</td><td rowspan="2">FRS-R-200</td><td rowspan="2">KTS-R200</td><td rowspan="2">JKS-R200</td><td rowspan="2">JJS-R200</td><td>150</td></tr>
+<tr><td>75 (100)</td><td>200</td></tr>
+<tr><td>H8</td><td>90 (125)</td><td>Cutler-Hammer JGE3250FFG</td><td>Moeller NZMB2- A250</td><td>FRS-R-250</td><td>KTS-R250</td><td>JKS-R250</td><td>JJS-R250</td><td>250</td></tr>
+<tr><td colspan="9"><strong>3x525–600 V IP20/Open type</strong></td></tr>
+<tr><td>H9</td><td>2.2–7.5 (3.0–10)</td><td>–</td><td>–</td><td>FRS-R-20</td><td>KTS-R20</td><td>JKS-20</td><td>JJS-20</td><td>20</td></tr>
+<tr><td>H10</td><td>11–15 (15–20)</td><td>–</td><td>–</td><td>FRS-R-30</td><td>KTS-R30</td><td>JKS-30</td><td>JJS-30</td><td>35</td></tr>
+<tr><td>H6</td><td>18.5–30 (25–40)</td><td>Cutler-Hammer EGE3080FFG</td><td>Cutler-Hammer EGE3080FFG</td><td>FRS-R-80</td><td>KTS-R80</td><td>JKS-80</td><td>JJS-80</td><td>80</td></tr>
+<tr><td>H7</td><td>37–55 (50–70)</td><td>Cutler-Hammer JGE3125FFG</td><td>Cutler-Hammer JGE3125FFG</td><td>FRS-R-125</td><td>KTS-R125</td><td>JKS-125</td><td>JJS-125</td><td>125</td></tr>
+<tr><td>H8</td><td>75–90 (100–125)</td><td>Cutler-Hammer JGE3200FAG</td><td>Cutler-Hammer JGE3200FAG</td><td>FRS-R-200</td><td>KTS-R200</td><td>JKS-200</td><td>JJS-200</td><td>200</td></tr>
+<tr><td colspan="9"><strong>3x380–480 V IP54</strong></td></tr>
+<tr><td>I2</td><td>0.75–4.0 (1.0–5.0)</td><td>–</td><td>PKZM0-16</td><td>–</td><td>–</td><td>–</td><td>–</td><td>16</td></tr>
+<tr><td>I3</td><td>5.5–7.5 (7.5–10)</td><td>–</td><td>PKZM0-25</td><td>–</td><td>–</td><td>–</td><td>–</td><td>25</td></tr>
+<tr><td>I4</td><td>11–18.5 (15–25)</td><td>–</td><td>PKZM4-63</td><td>–</td><td>–</td><td>–</td><td>–</td><td>63</td></tr>
+<tr><td>I6</td><td>22–37 (30–50)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>125</td></tr>
+<tr><td>I7</td><td>45–55 (60–70)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>160</td></tr>
+<tr><td>I8</td><td>75–90 (100–125)</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>200</td></tr>
+</table>
+</div>
 
 <span id="page-67"></span>
 
 **Table 24: Recommended Fuses for UL61800-5-1 Types**
 
-|**FC 101**||**UL Compliance (UL6**|**1800-5-1)**||**CE Compliance**|
-|---|---|---|---|---|---|
-|||**Short Circuit Current**<br>**5kA and 100kA: 0–37**<br>**10kA and 100kA: 45–**|**Ratings (SCCR)**<br>**kW (0–50 hp)**<br>**90 kW (60–125 hp)**||**5 kA and 10 kA**<sup>(1)</sup>|
-|**Enclosure size**|**Power rating**<br>**[kW (hp)]**|**Listed fuse**<br>**RK5/RK1**<sup>(2)</sup>**/J/T/CC**<br>**Amperes ratings (A)**|**Test cabinet**<br>**size**<sup>(3), (4)</sup><br>**[Height x Width x**<br>**Depth]**<br>**[mm (in)]**|**Minimum cabinet**<br>**volume [L]**|**gG**<br>**Amperes ratings (A)**|
-|**3x200Y/115-240Y/**|**139 V**|||||
-|H1|0.25–1.5 (0.33–2.0)|10|500 x 400 x 260|52|gG-10|
-|H2|2.2 (3.0)|15|(19.7 x 15.7 x 10.2)||gG-16|
-|H3|3.7 (5.0)|25|||gG-25|
-|H4|5.5–7.5 (7.5–10)|50|800 x 400 x 300|96|gG-50|
-|H5|11 (15)|80|(31.5 x 15.7 x 11.8)||gG-65|
-|H6|15–18.5 (20–25)|100|–|–|gG-125|
-|H7|22–30 (30–40)|150|800 x 600 x 400<br>(31.5 x 23.6 x 15.7)|192|gG-160|
-|H8|37–45 (50–60)|200|1200 x 600 x 500|360|gG-200|
-||||(47.2 x 23.6 x 19.7)|||
-|**3x380Y/220-480Y/**|**277 V**|||||
-|H1|0.37–1.5 (0.5–2.0)|10|500 x 400 x 260|52|gG-10|
-|H2|2.2–4.0 (3.0–5.0)|15|(19.7 x 15.7 x 10.2)||gG-16|
-|H3|5.5–7.5 (7.5–10)|25|||gG-25|
-|H4|11–15 (15–20)|50|800 x 400 x 300|96|gG-50|
-|H5|18.5–22 (25–30)|80|(31.5 x 15.7 x 11.8)||gG-65|
-|H6|30 (40)|125|–|–|gG-80|
-||37 (50)||||gG-100|
-||45 (60)||||gG-125|
-|H7|55 (75)|200|800 x 600 x 400|192|gG-150|
-||75 (100)||(31.5 x 23.6 x 15.7)||gG-200|
-|H8|90 (125)|250|1200 x 600 x 500<br>(47.2 x 23.6 x 19.7)|360|gG-250|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>FC 101</strong></th><th colspan="3"><strong>UL Compliance (UL61800-5-1)</strong><br><strong>Short Circuit Current Ratings (SCCR)</strong><br><strong>5kA and 100kA: 0–37 kW (0–50 hp)</strong><br><strong>10kA and 100kA: 45–90 kW (60–125 hp)</strong></th><th><strong>CE Compliance</strong><br><strong>5 kA and 10 kA</strong><sup>(1)</sup></th></tr>
+<tr><td><strong>Enclosure size</strong></td><td><strong>Power rating</strong><br><strong>[kW (hp)]</strong></td><td><strong>Listed fuse RK5/RK1</strong><sup>(2)</sup><strong>/J/T/CC Amperes ratings (A)</strong></td><td><strong>Test cabinet</strong><br><strong>size</strong><sup>(3), (4)</sup><br><strong>[Height x Width x Depth]</strong><br><strong>[mm (in)]</strong></td><td><strong>Minimum cabinet volume [L]</strong></td><td><strong>gG</strong><br><strong>Amperes ratings (A)</strong></td></tr>
+<tr><td colspan="6"><strong>3x200Y/115-240Y/139 V</strong></td></tr>
+<tr><td>H1</td><td>0.25–1.5 (0.33–2.0)</td><td>10</td><td rowspan="3">500 x 400 x 260 (19.7 x 15.7 x 10.2)</td><td rowspan="3">52</td><td>gG-10</td></tr>
+<tr><td>H2</td><td>2.2 (3.0)</td><td>15</td><td>gG-16</td></tr>
+<tr><td>H3</td><td>3.7 (5.0)</td><td>25</td><td>gG-25</td></tr>
+<tr><td>H4</td><td>5.5–7.5 (7.5–10)</td><td>50</td><td rowspan="2">800 x 400 x 300 (31.5 x 15.7 x 11.8)</td><td rowspan="2">96</td><td>gG-50</td></tr>
+<tr><td>H5</td><td>11 (15)</td><td>80</td><td>gG-65</td></tr>
+<tr><td>H6</td><td>15–18.5 (20–25)</td><td>100</td><td>–</td><td>–</td><td>gG-125</td></tr>
+<tr><td>H7</td><td>22–30 (30–40)</td><td>150</td><td>800 x 600 x 400 (31.5 x 23.6 x 15.7)</td><td>192</td><td>gG-160</td></tr>
+<tr><td>H8</td><td>37–45 (50–60)</td><td>200</td><td>1200 x 600 x 500 (47.2 x 23.6 x 19.7)</td><td>360</td><td>gG-200</td></tr>
+<tr><td colspan="6"><strong>3x380Y/220-480Y/277 V</strong></td></tr>
+<tr><td>H1</td><td>0.37–1.5 (0.5–2.0)</td><td>10</td><td rowspan="3">500 x 400 x 260 (19.7 x 15.7 x 10.2)</td><td rowspan="3">52</td><td>gG-10</td></tr>
+<tr><td>H2</td><td>2.2–4.0 (3.0–5.0)</td><td>15</td><td>gG-16</td></tr>
+<tr><td>H3</td><td>5.5–7.5 (7.5–10)</td><td>25</td><td>gG-25</td></tr>
+<tr><td>H4</td><td>11–15 (15–20)</td><td>50</td><td rowspan="2">800 x 400 x 300 (31.5 x 15.7 x 11.8)</td><td rowspan="2">96</td><td>gG-50</td></tr>
+<tr><td>H5</td><td>18.5–22 (25–30)</td><td>80</td><td>gG-65</td></tr>
+<tr><td rowspan="3">H6</td><td>30 (40)</td><td rowspan="3">125</td><td rowspan="3">–</td><td rowspan="3">–</td><td>gG-80</td></tr>
+<tr><td>37 (50)</td><td>gG-100</td></tr>
+<tr><td>45 (60)</td><td>gG-125</td></tr>
+<tr><td rowspan="2">H7</td><td>55 (75)</td><td rowspan="2">200</td><td rowspan="2">800 x 600 x 400 (31.5 x 23.6 x 15.7)</td><td rowspan="2">192</td><td>gG-150</td></tr>
+<tr><td>75 (100)</td><td>gG-200</td></tr>
+<tr><td>H8</td><td>90 (125)</td><td>250</td><td>1200 x 600 x 500 (47.2 x 23.6 x 19.7)</td><td>360</td><td>gG-250</td></tr>
+</table>
+</div>
 
 _1) For drives above 37 kW (50 hp), it is 10 kA for CE compliance._
 

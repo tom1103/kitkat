@@ -16,40 +16,44 @@ L’utilisation d’un câble de la section maximale autorisée nécessite plus 
 
 **Tableau 42: Dimensionnement du câble de puissance**
 
-|**Châssis**|**Borne**|**Section transversale**<br>**[mm**<sup>**2**</sup>**(AWG)]**<sup>(1)(1)</sup>|**Couple [Nm (po-lb)]**|**Longueur**<br>**de dénu-**<br>**dage**<br>**[mm (po)]**|**Type de connecteur**|**Type de**<br>**vis/cosse**|
-|---|---|---|---|---|---|---|
-|Fx02|Tous|0,2-6 (24-10)|0,7 (6,2)<sup>(2)(2)</sup>|10 (0,4)|Borne enfichable|SL1/PZ1|
-|Fx03|Tous|0,2-6 (24-10)|0,7 (6,2)|10 (0,4)|Borne enfichable|SL1/PZ1|
-|Fx04|Tous|6-16 (10-6)|1,2-1,5 (17)|15 (0,6)|Borne enfichable|SL1/T15|
-|Fx05|Tous|10-25 (8-4)|2,0-2,5 (26)|22 (0,9)|Borne enfichable|SL2/T20|
-|Fx06|Tous|16-35<sup>(3)(3)</sup>/50<sup>(4)(4)</sup>(6-2/1)|14 (124)|17 (0,7)|Borne|T30|
-|Fx07|Réseau et moteur|35-70<sup>(3)</sup>/95<sup>(4)</sup>[(2/0)/<br>(3/0)]|14 (124)|22 (0,9)|Borne|T30|
-||Frein et connexion CC|16-35<sup>(3)</sup>/50<sup>(4)</sup>(6-2/1)|14 (124)|17 (0,7)|Borne|T30|
-|Fx08|Réseau et moteur|50-120<sup>(3)</sup>/150<sup>(4)</sup>(1-<br>(4/0)/(300 MCM))|20 (177)|29 (1,1)|Borne|T50|
-||Frein et connexion CC|35-70<sup>(3)</sup>/95<sup>(4)</sup>[(2/0)/<br>(3/0)]|14 (124)|22 (0,9)|Borne|T30|
-|Fx09|Réseau et moteur|2x120 (2x4/0)|19 (168)|–|Boulon M10|Cosse de<br>câble|
-||Frein et connexion CC|2x120 (2x4/0)|19 (168)|–|Boulon M10|Cosse de<br>câble|
-|Fx10|Réseau et moteur|2x240 (2x400 MCM)|19 (168)|–|Boulon M10|Cosse de<br>câble|
-||Frein et connexion CC|2x240 (2x400 MCM)|19 (168)|–|Boulon M10|Cosse de<br>câble|
-|FA11|Réseau et moteur|6x240 (6x500 MCM)|19 (168)/35 (310)|–|Boulon M10/boulon<br>M12|Cosse de<br>câble|
-||Frein|2x185 (2x350 MCM)|19 (168)|–|Boulon M10|Cosse de<br>câble|
-|FK11/<br>FB11|Réseau et moteur sans<br>frein|5x240 (5x500 MCM)|19 (168)/35 (310)|–|Boulon M10/boulon<br>M12|Cosse de<br>câble|
-||Réseau et moteur avec<br>frein|4x240 (4x500 MCM)|19 (168)/35 (310)|–|Boulon M10/boulon<br>M12|Cosse de<br>câble|
-||Frein|2x185 (2x350 MCM)|19 (168)|–|Boulon M10|Cosse de<br>câble|
-|FA12|Réseau et moteur|6x240 (6x500 MCM)|19 (168)/35 (310)|–|Boulon M10/boulon<br>M12|Cosse de<br>câble|
-||Frein|2x185 (2x350 MCM)|19 (168)|–|Boulon M10|Cosse de<br>câble|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Borne</strong></th><th><strong>Section transversale [mm<sup>2</sup> (AWG)]</strong><sup>(1)(1)</sup></th><th><strong>Couple [Nm (po-lb)]</strong></th><th><strong>Longueur de dénu-dage [mm (po)]</strong></th><th><strong>Type de connecteur</strong></th><th><strong>Type de vis/cosse</strong></th></tr>
+<tr><td>Fx02</td><td>Tous</td><td>0,2-6 (24-10)</td><td>0,7 (6,2)<sup>(2)(2)</sup></td><td>10 (0,4)</td><td>Borne enfichable</td><td>SL1/PZ1</td></tr>
+<tr><td>Fx03</td><td>Tous</td><td>0,2-6 (24-10)</td><td>0,7 (6,2)</td><td>10 (0,4)</td><td>Borne enfichable</td><td>SL1/PZ1</td></tr>
+<tr><td>Fx04</td><td>Tous</td><td>6-16 (10-6)</td><td>1,2-1,5 (17)</td><td>15 (0,6)</td><td>Borne enfichable</td><td>SL1/T15</td></tr>
+<tr><td>Fx05</td><td>Tous</td><td>10-25 (8-4)</td><td>2,0-2,5 (26)</td><td>22 (0,9)</td><td>Borne enfichable</td><td>SL2/T20</td></tr>
+<tr><td>Fx06</td><td>Tous</td><td>16-35<sup>(3)(3)</sup>/50<sup>(4)(4)</sup> (6-2/1)</td><td>14 (124)</td><td>17 (0,7)</td><td>Borne</td><td>T30</td></tr>
+<tr><td rowspan="2">Fx07</td><td>Réseau et moteur</td><td>35-70<sup>(3)</sup>/95<sup>(4)</sup> [(2/0)/(3/0)]</td><td>14 (124)</td><td>22 (0,9)</td><td>Borne</td><td>T30</td></tr>
+<tr><td>Frein et connexion CC</td><td>16-35<sup>(3)</sup>/50<sup>(4)</sup> (6-2/1)</td><td>14 (124)</td><td>17 (0,7)</td><td>Borne</td><td>T30</td></tr>
+<tr><td rowspan="2">Fx08</td><td>Réseau et moteur</td><td>50-120<sup>(3)</sup>/150<sup>(4)</sup> (1-(4/0)/(300 MCM))</td><td>20 (177)</td><td>29 (1,1)</td><td>Borne</td><td>T50</td></tr>
+<tr><td>Frein et connexion CC</td><td>35-70<sup>(3)</sup>/95<sup>(4)</sup> [(2/0)/(3/0)]</td><td>14 (124)</td><td>22 (0,9)</td><td>Borne</td><td>T30</td></tr>
+<tr><td rowspan="2">Fx09</td><td>Réseau et moteur</td><td>2x120 (2x4/0)</td><td>19 (168)</td><td>–</td><td>Boulon M10</td><td>Cosse de câble</td></tr>
+<tr><td>Frein et connexion CC</td><td>2x120 (2x4/0)</td><td>19 (168)</td><td>–</td><td>Boulon M10</td><td>Cosse de câble</td></tr>
+<tr><td rowspan="2">Fx10</td><td>Réseau et moteur</td><td>2x240 (2x400 MCM)</td><td>19 (168)</td><td>–</td><td>Boulon M10</td><td>Cosse de câble</td></tr>
+<tr><td>Frein et connexion CC</td><td>2x240 (2x400 MCM)</td><td>19 (168)</td><td>–</td><td>Boulon M10</td><td>Cosse de câble</td></tr>
+<tr><td rowspan="2">FA11</td><td>Réseau et moteur</td><td>6x240 (6x500 MCM)</td><td>19 (168)/35 (310)</td><td>–</td><td>Boulon M10/boulon M12</td><td>Cosse de câble</td></tr>
+<tr><td>Frein</td><td>2x185 (2x350 MCM)</td><td>19 (168)</td><td>–</td><td>Boulon M10</td><td>Cosse de câble</td></tr>
+<tr><td rowspan="3">FK11/FB11</td><td>Réseau et moteur sans frein</td><td>5x240 (5x500 MCM)</td><td>19 (168)/35 (310)</td><td>–</td><td>Boulon M10/boulon M12</td><td>Cosse de câble</td></tr>
+<tr><td>Réseau et moteur avec frein</td><td>4x240 (4x500 MCM)</td><td>19 (168)/35 (310)</td><td>–</td><td>Boulon M10/boulon M12</td><td>Cosse de câble</td></tr>
+<tr><td>Frein</td><td>2x185 (2x350 MCM)</td><td>19 (168)</td><td>–</td><td>Boulon M10</td><td>Cosse de câble</td></tr>
+<tr><td rowspan="2">FA12</td><td>Réseau et moteur</td><td>6x240 (6x500 MCM)</td><td>19 (168)/35 (310)</td><td>–</td><td>Boulon M10/boulon M12</td><td>Cosse de câble</td></tr>
+<tr><td>Frein</td><td>2x185 (2x350 MCM)</td><td>19 (168)</td><td>–</td><td>Boulon M10</td><td>Cosse de câble</td></tr>
+</table>
+</div>
 
 <span id="page-73"></span>
 
 **Tableau 42: Dimensionnement du câble de puissance - (suite)**
 
-|**Châssis**|**Borne**|**Section transversale**<br>**[mm**<sup>**2**</sup>**(AWG)]**<sup>(1)(1)</sup>|**Couple [Nm (po-lb)]**|**Longueur**<br>**de dénu-**<br>**dage**<br>**[mm (po)]**|**Type de connecteur**|**Type de**<br>**vis/cosse**|
-|---|---|---|---|---|---|---|
-|FK12/|Réseau et moteur sans|6x240 (6x500 MCM)|19 (168)/35 (310)|–|Boulon M10/boulon|Cosse de|
-|FB12|frein||||M12|câble|
-||Réseau et moteur avec|5x240 (5x500 MCM)|19 (168)/35 (310)|–|Boulon M10/boulon|Cosse de|
-||frein||||M12|câble|
-||Frein|2x185 (2x350 MCM)|19 (168)|–|Boulon M10|Cosse de<br>câble|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Borne</strong></th><th><strong>Section transversale [mm<sup>2</sup> (AWG)]</strong><sup>(1)(1)</sup></th><th><strong>Couple [Nm (po-lb)]</strong></th><th><strong>Longueur de dénu-dage [mm (po)]</strong></th><th><strong>Type de connecteur</strong></th><th><strong>Type de vis/cosse</strong></th></tr>
+<tr><td rowspan="3">FK12/FB12</td><td>Réseau et moteur sans frein</td><td>6x240 (6x500 MCM)</td><td>19 (168)/35 (310)</td><td>–</td><td>Boulon M10/boulon M12</td><td>Cosse de câble</td></tr>
+<tr><td>Réseau et moteur avec frein</td><td>5x240 (5x500 MCM)</td><td>19 (168)/35 (310)</td><td>–</td><td>Boulon M10/boulon M12</td><td>Cosse de câble</td></tr>
+<tr><td>Frein</td><td>2x185 (2x350 MCM)</td><td>19 (168)</td><td>–</td><td>Boulon M10</td><td>Cosse de câble</td></tr>
+</table>
+</div>
 
 _1) Pour les châssis Fx09-Fx12, le nombre et la taille maximum de câbles par phase sont également indiqués._
 

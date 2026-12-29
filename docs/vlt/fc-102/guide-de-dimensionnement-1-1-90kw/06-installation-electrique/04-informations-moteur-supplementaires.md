@@ -80,18 +80,21 @@ e) Utiliser le filtre LC pour les longs câbles parallèles.
 
 ## Manuel de configuration
 
-|**Type de**<br>**protection**|**Puissance [kW]**|**Tension [V]**|**1 câble [m]**|**2 câbles [m]**|**3 câbles [m]**|**4 câbles [m]**|
-|---|---|---|---|---|---|---|
-|A5|5|400|150|45|8|6|
-|||500|150|7|4|3|
-|A2, A5|1.1-1.5|400|150|45|20|8|
-|||500|150|45|5|4|
-|A2, A5|2,2-4|400|150|45|20|11|
-|||500|150|45|20|6|
-|A3, A5|5.5-7.5|400|150|45|20|11|
-|||500|150|45|20|11|
-|B1, B2, B3, B4,|11-90|400|150|75|50|37|
-|C1, C2, C3, C4||500|150|75|50|37|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de protection</strong></th><th><strong>Puissance [kW]</strong></th><th><strong>Tension [V]</strong></th><th><strong>1 câble [m]</strong></th><th><strong>2 câbles [m]</strong></th><th><strong>3 câbles [m]</strong></th><th><strong>4 câbles [m]</strong></th></tr>
+<tr><td>A5</td><td>5</td><td>400</td><td>150</td><td>45</td><td>8</td><td>6</td></tr>
+<tr><td></td><td></td><td>500</td><td>150</td><td>7</td><td>4</td><td>3</td></tr>
+<tr><td>A2, A5</td><td>1.1-1.5</td><td>400</td><td>150</td><td>45</td><td>20</td><td>8</td></tr>
+<tr><td></td><td></td><td>500</td><td>150</td><td>45</td><td>5</td><td>4</td></tr>
+<tr><td>A2, A5</td><td>2,2-4</td><td>400</td><td>150</td><td>45</td><td>20</td><td>11</td></tr>
+<tr><td></td><td></td><td>500</td><td>150</td><td>45</td><td>20</td><td>6</td></tr>
+<tr><td>A3, A5</td><td>5.5-7.5</td><td>400</td><td>150</td><td>45</td><td>20</td><td>11</td></tr>
+<tr><td></td><td></td><td>500</td><td>150</td><td>45</td><td>20</td><td>11</td></tr>
+<tr><td rowspan="2">B1, B2, B3, B4, C1, C2, C3, C4</td><td>11-90</td><td>400</td><td>150</td><td>75</td><td>50</td><td>37</td></tr>
+<tr><td></td><td>500</td><td>150</td><td>75</td><td>50</td><td>37</td></tr>
+</table>
+</div>
 
 **Tableau 6.35 Longueur de câble maximum pour chaque câble parallèle, en fonction de la quantité de câbles parallèles.**
 
@@ -119,12 +122,15 @@ Le contrôle de la rotation du moteur peut être effectué à l'aide du par. 1-2
 
 Pour les longueurs de câble du moteur ≤ à la longueur de câble répertoriée dans la section chapitre 9 Spécifications générales et dépannage, l'isolation du moteur recommandée est indiquée dans le Tableau 6.36. Si un moteur présente une valeur d'isolation nominale inférieure, il est conseillé d'utiliser un filtre du/dt ou sinus.
 
-|**Tension secteur nominale [V] **|**Isolation du moteur [V]**|
-|---|---|
-|UN ≤420|ULLstandard = 1 300|
-|420 V < UN≤ 500|ULLrenforcée = 1 600|
-|500 V < UN≤ 600|ULLrenforcée = 1 800|
-|600 V < UN≤ 690|ULLrenforcée = 2 000|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension secteur nominale [V]</strong></th><th><strong>Isolation du moteur [V]</strong></th></tr>
+<tr><td>UN ≤ 420</td><td>ULL standard = 1 300</td></tr>
+<tr><td>420 V &lt; UN ≤ 500</td><td>ULL renforcée = 1 600</td></tr>
+<tr><td>500 V &lt; UN ≤ 600</td><td>ULL renforcée = 1 800</td></tr>
+<tr><td>600 V &lt; UN ≤ 690</td><td>ULL renforcée = 2 000</td></tr>
+</table>
+</div>
 
 **Tableau 6.36 Isolation du moteur**
 

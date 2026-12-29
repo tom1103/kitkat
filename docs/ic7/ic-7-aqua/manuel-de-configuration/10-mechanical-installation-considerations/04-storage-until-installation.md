@@ -16,11 +16,14 @@ When the drive is operational, DC-link capacitors that have not been reformed ca
 
 **Table 60: Drive Storage Duration and Reforming Recommendations**
 
-|**Storage duration**|**Reforming guideline**|
-|---|---|
-|Under 2 years|No reforming required. Connect to mains voltage.|
-|2–3 years|Connect to mains voltage and wait a minimum of 30 minutes before loading the drive.|
-|Over 3 years|Using a DC supply connected directly to the DC-link terminals of the drive, ramp up the voltage 0–<br>100% of DC-bus voltage in increments of 25%, 50%, 75%, and 100% rated voltage under no load for<br>30 minutes at each increment. See Figure<br>66<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Storage duration</strong></th><th><strong>Reforming guideline</strong></th></tr>
+<tr><td>Under 2 years</td><td>No reforming required. Connect to mains voltage.</td></tr>
+<tr><td>2–3 years</td><td>Connect to mains voltage and wait a minimum of 30 minutes before loading the drive.</td></tr>
+<tr><td>Over 3 years</td><td>Using a DC supply connected directly to the DC-link terminals of the drive, ramp up the voltage 0– 100% of DC-bus voltage in increments of 25%, 50%, 75%, and 100% rated voltage under no load for 30 minutes at each increment. See Figure 66.</td></tr>
+</table>
+</div>
 
 <span id="page-137"></span>
 
@@ -28,14 +31,20 @@ When the drive is operational, DC-link capacitors that have not been reformed ca
 
 **Figure 66: Reforming Procedure for DC Capacitors**
 
-|A<br>Reforming voltage (percentage of rated voltage)<br>B<br>Hours|
-|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Reforming voltage (percentage of rated voltage)</td><td>B</td><td>Hours</td></tr>
+</table>
+</div>
 
 **Table 61: DC Bus Voltage Ramp-up Value**
 
-|**AC input voltage**|**Voltage across the DC link**|
-|---|---|
-|380–480 V AC|680 V DC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>AC input voltage</strong></th><th><strong>Voltage across the DC link</strong></th></tr>
+<tr><td>380–480 V AC</td><td>680 V DC</td></tr>
+</table>
+</div>
 
 ## 10.4.2 Safe Transportation and Storage
 

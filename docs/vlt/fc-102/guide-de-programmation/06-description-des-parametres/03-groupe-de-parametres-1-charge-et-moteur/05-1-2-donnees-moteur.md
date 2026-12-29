@@ -20,10 +20,13 @@ l Paramètre 1-23 Fréq. moteur
 
 ### 1-20 Puissance moteur [kW]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,09 à 3000,00 kW|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|1|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,09 à 3000,00 kW</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>1</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -33,21 +36,25 @@ Saisir la puissance nominale du moteur en kW conformément aux données de la pl
 
 ### 1-21 Puissance moteur [CV]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,09 à 3000,00 CV|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Uint32|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,09 à 3000,00 CV</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Saisir la puissance nominale du moteur en CV en fonction des données de la plaque signalétique du moteur. La valeur par défaut correspond à la sortie nominale du variateur. Ce paramètre est visible sur le LCP si le paramètre 0-03 Réglages régionaux est réglé sur [1] Amérique du Nord.
 
 ### 1-22 Tension moteur
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 10 à 1000 V|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 10 à 1000 V</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -91,9 +98,12 @@ Saisir la tension nominale du moteur conformément aux données de la plaque sig
 
 ### 1-23 Fréq. moteur
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 5 à 1000 Hz|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 5 à 1000 Hz</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+</table>
+</div>
 
 <span id="page-90"></span>
 
@@ -107,10 +117,13 @@ Sélectionner la valeur de fréquence du moteur indiquée dans les données de l
 
 ### 1-24 Courant moteur
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,1 à 10000,00 A|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,1 à 10000,00 A</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -152,9 +165,12 @@ Saisir le courant nominal du moteur indiqué sur la plaque signalétique du mote
 
 ### 1-25 Vit.nom.moteur
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 100 à 60000 tr/min|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 100 à 60000 tr/min</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+</table>
+</div>
 
 <span id="page-91"></span>
 
@@ -174,10 +190,13 @@ Saisir la vitesse nominale du moteur en fonction des données de la plaque signa
 
 ### 1-26 Couple nominal cont. moteur
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,1-10000,0 Nm|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,1-10000,0 Nm</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -187,11 +206,13 @@ Saisir la valeur selon les données de la plaque signalétique du moteur. La val
 
 ### 1-28 Ctrl rotation moteur
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion.|–|
-|Type de données :|Uint8|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion.</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **AVERTISSEMENT**
 
@@ -209,18 +230,23 @@ Une fois le contrôle de la rotation du moteur activé, l’affichage indique : 
 
 Après avoir installé et raccordé le moteur, cette fonction permet de vérifier le sens de rotation correct du moteur. L’activation de cette fonction annule tout ordre de bus ou toute entrée digitale, sauf le verrouillage externe et la fonction STO (si inclus).
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif|Le contrôle de la rotation du moteur n’est pas activé.|
-|[1]|Activé|Le contrôle de la rotation du moteur est activé.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td>Le contrôle de la rotation du moteur n’est pas activé.</td></tr>
+<tr><td>[1]</td><td>Activé</td><td>Le contrôle de la rotation du moteur est activé.</td></tr>
+</table>
+</div>
 
 ### 1-29 Adaptation auto. au moteur (AMA)
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -234,14 +260,15 @@ S’assurer qu’une valeur est définie au paramètre 14-43 Cos phi moteur avan
 
 <span id="page-93"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif||
-|[1]|AMA activée compl.|Réalise l’AMA de :|
-|||l<br>la résistance stator Rs;<br>l<br>la résistance du rotor Rr;<br>l<br>la réactance de fuite stator X1;<br>l<br>la réactance du rotor à la fuite X2; et|
-|||l<br>la réactance principale Xh.<br>**Ne pas**sélectionner cette option si un filtre LC est utilisé entre le<br>variateur et le moteur. Pour obtenir les meilleures performances,<br>il est recommandé d’obtenir les données avancées du moteur<br>du fabricant du moteur afin de le saisir dans lesparamètres 1-31<br>Résistance rotor (Rr)à1-36 Résistance perte de fer (Rfe). Une AMA<br>complète ne peut être effectuée sur des moteurs à magnétisation<br>permanente.|
-|[2]|AMA activée réduite|Effectue une AMA réduite de la résistance stator Rsdans le<br>système uniquement. Cette option est disponible pour les<br>moteurs asynchrones standard et les moteurs PM non saillants.<br>Sélectionner cette option si un filtre LC est utilisé entre le variateur<br>et le moteur.|
-|[3]|Enable reduced AMA II|Effectue une AMA de la résistance du stator Rs, de la résistance du<br>rotor Rr, de la réactance de fuite stator X1, de la réactance du rotor<br>à la fuite X21et de la réactance principale Xh.|
-|[4]|Enable reduced AMA II|Effectue une AMA réduite de la résistance stator Rsdans le<br>système uniquement. Sélectionner cette option si un filtre LC est<br>utilisé entre le variateur et le moteur. L’AMA II est une variante de<br>l’AMA basée sur les principes de l’étalonnage du couple. Elle est<br>recommandée pour les moteurs spéciaux (par exemple S3) et les<br>moteurs haute puissance.|
-|[5]|Enable rotating AMA II|Effectue la rotation à 60 % de la vitesse nominale en mode flux<br>sans capteur avec PID progressif, indépendamment de la sélection<br>auparamètre 1-01 Principe Contrôle Moteur. Mesure la FCEM<br>sur les moteurs PM et mesure à nouveau la réactance principale<br>(Xh) sur les moteurs à induction. S’assurer que les pôles moteur<br>spécifiés auparamètre 1-39 Pôles moteursont corrects pour une<br>mesure précise de la FCEM.|
-|[7]|Enable inertia run|Utiliser cette option pour accélérer dans le mode comme spécifié<br>auparamètre 1-01 Principe Contrôle Moteur. L’inertie mesurée est<br>définie auparamètre 1-69 Inertie maximaleet leparamètre 7-08<br>Facteur d’anticipation PID vitesseest réglé sur 90 %.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td></td></tr>
+<tr><td>[1]</td><td>AMA activée compl.</td><td>Réalise l’AMA de :<br>• la résistance stator Rs ;<br>• la résistance du rotor Rr ;<br>• la réactance de fuite stator X1 ;<br>• la réactance du rotor à la fuite X2 ; et<br>• la réactance principale Xh.<br><strong>Ne pas</strong> sélectionner cette option si un filtre LC est utilisé entre le variateur et le moteur. Pour obtenir les meilleures performances, il est recommandé d’obtenir les données avancées du moteur<br>du fabricant du moteur afin de le saisir dans les paramètres 1-31 Résistance rotor (Rr) à 1-36 Résistance perte de fer (Rfe). Une AMA complète ne peut être effectuée sur des moteurs à magnétisation permanente.</td></tr>
+<tr><td>[2]</td><td>AMA activée réduite</td><td>Effectue une AMA réduite de la résistance stator Rs dans le système uniquement. Cette option est disponible pour les moteurs asynchrones standard et les moteurs PM non saillants. Sélectionner cette option si un filtre LC est utilisé entre le variateur et le moteur.</td></tr>
+<tr><td>[3]</td><td>Enable reduced AMA II</td><td>Effectue une AMA de la résistance du stator Rs, de la résistance du rotor Rr, de la réactance de fuite stator X1, de la réactance du rotor à la fuite X21 et de la réactance principale Xh.</td></tr>
+<tr><td>[4]</td><td>Enable reduced AMA II</td><td>Effectue une AMA réduite de la résistance stator Rs dans le système uniquement. Sélectionner cette option si un filtre LC est utilisé entre le variateur et le moteur. L’AMA II est une variante de l’AMA basée sur les principes de l’étalonnage du couple. Elle est recommandée pour les moteurs spéciaux (par exemple S3) et les moteurs haute puissance.</td></tr>
+<tr><td>[5]</td><td>Enable rotating AMA II</td><td>Effectue la rotation à 60 % de la vitesse nominale en mode flux sans capteur avec PID progressif, indépendamment de la sélection au paramètre 1-01 Principe Contrôle Moteur. Mesure la FCEM<br>sur les moteurs PM et mesure à nouveau la réactance principale (Xh ) sur les moteurs à induction. S’assurer que les pôles moteur spécifiés au paramètre 1-39 Pôles moteur sont corrects pour une mesure précise de la FCEM.</td></tr>
+<tr><td>[7]</td><td>Enable inertia run</td><td>Utiliser cette option pour accélérer dans le mode comme spécifié au paramètre 1-01 Principe Contrôle Moteur. L’inertie mesurée est définie au paramètre 1-69 Inertie maximale et le paramètre 7-08 Facteur d’anticipation PID vitesse est réglé sur 90 %.</td></tr>
+</table>
+</div>

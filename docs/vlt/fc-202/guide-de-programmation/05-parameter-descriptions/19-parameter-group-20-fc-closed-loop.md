@@ -24,396 +24,465 @@ This parameter group is used to configure the feedback signal for the closed-loo
 
 ### 20-00 Feedback 1 Source
 
-|**Default value:**|[2] Analog input 54|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[2] Analog input 54</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Up to 3 different feedback signals can be used to provide the feedback signal for the PID controller of the drive. This parameter defines which input is used as the source of the 1st feedback signal. Analog input X30/11 and analog input X30/12 refer to inputs on VLT® General Purpose I/O MCB 101.
 
 <span id="page-419"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|No function|Use this selection if feedback is not used.|
-|[1]|Analog input 53||
-|[2]*|Analog input 54||
-|[3]|Pulse input 29||
-|[4]|Pulse input 33||
-|[7]|Analog input X30/11||
-|[8]|Analog input X30/12||
-|[9]|Analog input X42/1||
-|[10]|Analog input X42/3||
-|[11]|Analog input X42/5||
-|[15]|Analog input X48/2||
-|[16]|Analog input X49/1||
-|[17]|Analog input X49/3||
-|[18]|Analog input X49/5||
-|[99]|Normal feedback||
-|[100]|Bus feedback 1||
-|[101]|Bus feedback 2||
-|[102]|Bus feedback 3||
-|[104]|Sensorless flow|Requires setup by VLT® Motion Control Tool MCT 10 with<br>sensorless plug-in.|
-|[105]|Sensorless pressure|Requires setup by VLT® Motion Control Tool MCT 10 with<br>sensorless plug-in.|
-|[200]|Ext. closed loop 1||
-|[201]|Ext. closed loop 2||
-|[202]|Ext. closed loop 3||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>No function</td><td>Use this selection if feedback is not used.</td></tr>
+<tr><td>[1]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[2]*</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[3]</td><td>Pulse input 29</td><td></td></tr>
+<tr><td>[4]</td><td>Pulse input 33</td><td></td></tr>
+<tr><td>[7]</td><td>Analog input X30/11</td><td></td></tr>
+<tr><td>[8]</td><td>Analog input X30/12</td><td></td></tr>
+<tr><td>[9]</td><td>Analog input X42/1</td><td></td></tr>
+<tr><td>[10]</td><td>Analog input X42/3</td><td></td></tr>
+<tr><td>[11]</td><td>Analog input X42/5</td><td></td></tr>
+<tr><td>[15]</td><td>Analog input X48/2</td><td></td></tr>
+<tr><td>[16]</td><td>Analog input X49/1</td><td></td></tr>
+<tr><td>[17]</td><td>Analog input X49/3</td><td></td></tr>
+<tr><td>[18]</td><td>Analog input X49/5</td><td></td></tr>
+<tr><td>[99]</td><td>Normal feedback</td><td></td></tr>
+<tr><td>[100]</td><td>Bus feedback 1</td><td></td></tr>
+<tr><td>[101]</td><td>Bus feedback 2</td><td></td></tr>
+<tr><td>[102]</td><td>Bus feedback 3</td><td></td></tr>
+<tr><td>[104]</td><td>Sensorless flow</td><td>Requires setup by VLT® Motion Control Tool MCT 10 with sensorless plug-in.</td></tr>
+<tr><td>[105]</td><td>Sensorless pressure</td><td>Requires setup by VLT® Motion Control Tool MCT 10 with sensorless plug-in.</td></tr>
+<tr><td>[200]</td><td>Ext. closed loop 1</td><td></td></tr>
+<tr><td>[201]</td><td>Ext. closed loop 2</td><td></td></tr>
+<tr><td>[202]</td><td>Ext. closed loop 3</td><td></td></tr>
+</table>
+</div>
 
 ### 20-01 Feedback 1 Conversion
 
-|**Default value:**|[0] Linear|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Linear</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 This parameter allows a conversion function to be applied to feedback 1.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Linear|Linear has no effect on the feedback.|
-|[1]|Square root|Commonly used when a pressure sensor is used to provide flow<br>feedback.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Linear</td><td>Linear has no effect on the feedback.</td></tr>
+<tr><td>[1]</td><td>Square root</td><td>Commonly used when a pressure sensor is used to provide flow feedback.</td></tr>
+</table>
+</div>
 
 <span id="page-420"></span>
 
 ### 20-02 Feedback 1 Source Unit
 
-|**Default value:**|[0] None|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] None</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter is only available when using pressure to temperature feedback conversion. If option [0] Linear is selected in parameter 20-01 Feedback 1 Conversion, the setting of any option in parameter 20-02 Feedback 1 Source Unit does not matter as the conversion is 1-to-1.
 
 This parameter determines the unit that is used for this feedback source before applying the feedback conversion of parameter 20-01 Feedback 1 Conversion. This unit is not used by the PID controller.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|None||
-|[1]|%||
-|[5]|PPM||
-|[10]|1/min||
-|[11]|RPM||
-|[12]|Pulse/s||
-|[20]|l/s||
-|[21]|l/min||
-|[22]|l/h||
-|[23]|m<sup>3</sup>/s||
-|[24]|m<sup>3</sup>/min||
-|[25]|m<sup>3</sup>/h||
-|[30]|kg/s||
-|[31]|kg/min||
-|[32]|kg/h||
-|[33]|t/min||
-|[34]|t/h||
-|[40]|m/s||
-|[41]|m/min||
-|[45]|m||
-|[60]|°C||
-|[70]|mbar||
-|[71]|bar||
-|[72]|Pa||
-|[73]|kPa||
-|[74]|m WG||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>None</td><td></td></tr>
+<tr><td>[1]</td><td>%</td><td></td></tr>
+<tr><td>[5]</td><td>PPM</td><td></td></tr>
+<tr><td>[10]</td><td>1/min</td><td></td></tr>
+<tr><td>[11]</td><td>RPM</td><td></td></tr>
+<tr><td>[12]</td><td>Pulse/s</td><td></td></tr>
+<tr><td>[20]</td><td>l/s</td><td></td></tr>
+<tr><td>[21]</td><td>l/min</td><td></td></tr>
+<tr><td>[22]</td><td>l/h</td><td></td></tr>
+<tr><td>[23]</td><td>m<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[24]</td><td>m<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[25]</td><td>m<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[30]</td><td>kg/s</td><td></td></tr>
+<tr><td>[31]</td><td>kg/min</td><td></td></tr>
+<tr><td>[32]</td><td>kg/h</td><td></td></tr>
+<tr><td>[33]</td><td>t/min</td><td></td></tr>
+<tr><td>[34]</td><td>t/h</td><td></td></tr>
+<tr><td>[40]</td><td>m/s</td><td></td></tr>
+<tr><td>[41]</td><td>m/min</td><td></td></tr>
+<tr><td>[45]</td><td>m</td><td></td></tr>
+<tr><td>[60]</td><td>°C</td><td></td></tr>
+<tr><td>[70]</td><td>mbar</td><td></td></tr>
+<tr><td>[71]</td><td>bar</td><td></td></tr>
+<tr><td>[72]</td><td>Pa</td><td></td></tr>
+<tr><td>[73]</td><td>kPa</td><td></td></tr>
+<tr><td>[74]</td><td>m WG</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0420-06.png){width=702px}
 
 <span id="page-421"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[75]|mm Hg||
-|[80]|kW||
-|[120]|GPM||
-|[121]|gal/s||
-|[122]|gal/min||
-|[123]|gal/h||
-|[124]|CFM||
-|[125]|ft<sup>3</sup>/s||
-|[126]|ft<sup>3</sup>/min||
-|[127]|ft<sup>3</sup>/h||
-|[130]|lb/s||
-|[131]|lb/min||
-|[132]|lb/h||
-|[140]|ft/s||
-|[141]|ft/min||
-|[145]|ft||
-|[160]|°F||
-|[170]|psi||
-|[171]|lb/in<sup>2</sup>||
-|[172]|in WG||
-|[173]|ft WG||
-|[174]|in HG||
-|[180]|hp||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[75]</td><td>mm Hg</td><td></td></tr>
+<tr><td>[80]</td><td>kW</td><td></td></tr>
+<tr><td>[120]</td><td>GPM</td><td></td></tr>
+<tr><td>[121]</td><td>gal/s</td><td></td></tr>
+<tr><td>[122]</td><td>gal/min</td><td></td></tr>
+<tr><td>[123]</td><td>gal/h</td><td></td></tr>
+<tr><td>[124]</td><td>CFM</td><td></td></tr>
+<tr><td>[125]</td><td>ft<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[126]</td><td>ft<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[127]</td><td>ft<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[130]</td><td>lb/s</td><td></td></tr>
+<tr><td>[131]</td><td>lb/min</td><td></td></tr>
+<tr><td>[132]</td><td>lb/h</td><td></td></tr>
+<tr><td>[140]</td><td>ft/s</td><td></td></tr>
+<tr><td>[141]</td><td>ft/min</td><td></td></tr>
+<tr><td>[145]</td><td>ft</td><td></td></tr>
+<tr><td>[160]</td><td>°F</td><td></td></tr>
+<tr><td>[170]</td><td>psi</td><td></td></tr>
+<tr><td>[171]</td><td>lb/in<sup>2</sup></td><td></td></tr>
+<tr><td>[172]</td><td>in WG</td><td></td></tr>
+<tr><td>[173]</td><td>ft WG</td><td></td></tr>
+<tr><td>[174]</td><td>in HG</td><td></td></tr>
+<tr><td>[180]</td><td>hp</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0421-02.png){width=362px}
 
 ### 20-03 Feedback 2 Source
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Up to 3 different feedback signals can be used to provide the feedback signal for the PID controller of the drive. This parameter defines which input is used as the source of the 2nd feedback signal. Analog input X30/11 and analog input X30/12 refer to inputs on VLT® General Purpose I/O MCB 101.
 
 <span id="page-422"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function|Use this selection if feedback is not used.|
-|[1]|Analog input 53||
-|[2]|Analog input 54||
-|[3]|Pulse input 29||
-|[4]|Pulse input 33||
-|[7]|Analog input X30/11||
-|[8]|Analog input X30/12||
-|[9]|Analog input X42/1||
-|[10]|Analog input X42/3||
-|[11]|Analog input X42/5||
-|[15]|Analog input X48/2||
-|[16]|Analog input X49/1||
-|[17]|Analog input X49/3||
-|[18]|Analog input X49/5||
-|[99]|Normal feedback||
-|[100]|Bus feedback 1||
-|[101]|Bus feedback 2||
-|[102]|Bus feedback 3||
-|[104]|Sensorless flow|Requires setup by VLT® Motion Control Tool MCT 10 with<br>sensorless plug-in.|
-|[105]|Sensorless pressure|Requires setup by VLT® Motion Control Tool MCT 10 with<br>sensorless plug-in.|
-|[200]|Ext. closed loop 1||
-|[201]|Ext. closed loop 2||
-|[202]|Ext. closed loop 3||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td>Use this selection if feedback is not used.</td></tr>
+<tr><td>[1]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[2]</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[3]</td><td>Pulse input 29</td><td></td></tr>
+<tr><td>[4]</td><td>Pulse input 33</td><td></td></tr>
+<tr><td>[7]</td><td>Analog input X30/11</td><td></td></tr>
+<tr><td>[8]</td><td>Analog input X30/12</td><td></td></tr>
+<tr><td>[9]</td><td>Analog input X42/1</td><td></td></tr>
+<tr><td>[10]</td><td>Analog input X42/3</td><td></td></tr>
+<tr><td>[11]</td><td>Analog input X42/5</td><td></td></tr>
+<tr><td>[15]</td><td>Analog input X48/2</td><td></td></tr>
+<tr><td>[16]</td><td>Analog input X49/1</td><td></td></tr>
+<tr><td>[17]</td><td>Analog input X49/3</td><td></td></tr>
+<tr><td>[18]</td><td>Analog input X49/5</td><td></td></tr>
+<tr><td>[99]</td><td>Normal feedback</td><td></td></tr>
+<tr><td>[100]</td><td>Bus feedback 1</td><td></td></tr>
+<tr><td>[101]</td><td>Bus feedback 2</td><td></td></tr>
+<tr><td>[102]</td><td>Bus feedback 3</td><td></td></tr>
+<tr><td>[104]</td><td>Sensorless flow</td><td>Requires setup by VLT® Motion Control Tool MCT 10 with sensorless plug-in.</td></tr>
+<tr><td>[105]</td><td>Sensorless pressure</td><td>Requires setup by VLT® Motion Control Tool MCT 10 with sensorless plug-in.</td></tr>
+<tr><td>[200]</td><td>Ext. closed loop 1</td><td></td></tr>
+<tr><td>[201]</td><td>Ext. closed loop 2</td><td></td></tr>
+<tr><td>[202]</td><td>Ext. closed loop 3</td><td></td></tr>
+</table>
+</div>
 
 ### 20-04 Feedback 2 Conversion
 
-|**Default value:**|[0] Linear|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Linear</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 This parameter allows a conversion function to be applied to feedback 2.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Linear|Linear has no effect on the feedback.|
-|[1]|Square root|Commonly used when a pressure sensor is used to provide flow<br>feedback.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Linear</td><td>Linear has no effect on the feedback.</td></tr>
+<tr><td>[1]</td><td>Square root</td><td>Commonly used when a pressure sensor is used to provide flow feedback.</td></tr>
+</table>
+</div>
 
 <span id="page-423"></span>
 
 ### 20-05 Feedback 2 Source Unit
 
-|**Default value:**|[0]* None|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0]* None</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter is only available when using pressure to temperature feedback conversion. If option [0] Linear is selected in parameter 20-04 Feedback 2 Conversion, the setting of any option in parameter 20-05 Feedback 2 Source Unit does not matter as the conversion is 1-to-1.
 
 This parameter determines the unit that is used for this feedback source before applying the feedback conversion of parameter 20-04 Feedback 2 Conversion. This unit is not used by the PID controller.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|None||
-|[1]|%||
-|[5]|PPM||
-|[10]|1/min||
-|[11]|RPM||
-|[12]|Pulse/s||
-|[20]|l/s||
-|[21]|l/min||
-|[22]|l/h||
-|[23]|m<sup>3</sup>/s||
-|[24]|m<sup>3</sup>/min||
-|[25]|m<sup>3</sup>/h||
-|[30]|kg/s||
-|[31]|kg/min||
-|[32]|kg/h||
-|[33]|t/min||
-|[34]|t/h||
-|[40]|m/s||
-|[41]|m/min||
-|[45]|m||
-|[60]|°C||
-|[70]|mbar||
-|[71]|bar||
-|[72]|Pa||
-|[73]|kPa||
-|[74]|m WG||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>None</td><td></td></tr>
+<tr><td>[1]</td><td>%</td><td></td></tr>
+<tr><td>[5]</td><td>PPM</td><td></td></tr>
+<tr><td>[10]</td><td>1/min</td><td></td></tr>
+<tr><td>[11]</td><td>RPM</td><td></td></tr>
+<tr><td>[12]</td><td>Pulse/s</td><td></td></tr>
+<tr><td>[20]</td><td>l/s</td><td></td></tr>
+<tr><td>[21]</td><td>l/min</td><td></td></tr>
+<tr><td>[22]</td><td>l/h</td><td></td></tr>
+<tr><td>[23]</td><td>m<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[24]</td><td>m<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[25]</td><td>m<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[30]</td><td>kg/s</td><td></td></tr>
+<tr><td>[31]</td><td>kg/min</td><td></td></tr>
+<tr><td>[32]</td><td>kg/h</td><td></td></tr>
+<tr><td>[33]</td><td>t/min</td><td></td></tr>
+<tr><td>[34]</td><td>t/h</td><td></td></tr>
+<tr><td>[40]</td><td>m/s</td><td></td></tr>
+<tr><td>[41]</td><td>m/min</td><td></td></tr>
+<tr><td>[45]</td><td>m</td><td></td></tr>
+<tr><td>[60]</td><td>°C</td><td></td></tr>
+<tr><td>[70]</td><td>mbar</td><td></td></tr>
+<tr><td>[71]</td><td>bar</td><td></td></tr>
+<tr><td>[72]</td><td>Pa</td><td></td></tr>
+<tr><td>[73]</td><td>kPa</td><td></td></tr>
+<tr><td>[74]</td><td>m WG</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0423-06.png){width=702px}
 
 <span id="page-424"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[75]|mm Hg||
-|[80]|kW||
-|[120]|GPM||
-|[121]|gal/s||
-|[122]|gal/min||
-|[123]|gal/h||
-|[124]|CFM||
-|[125]|ft<sup>3</sup>/s||
-|[126]|ft<sup>3</sup>/min||
-|[127]|ft<sup>3</sup>/h||
-|[130]|lb/s||
-|[131]|lb/min||
-|[132]|lb/h||
-|[140]|ft/s||
-|[141]|ft/min||
-|[145]|ft||
-|[160]|°F||
-|[170]|psi||
-|[171]|lb/in<sup>2</sup>||
-|[172]|in WG||
-|[173]|ft WG||
-|[174]|in HG||
-|[180]|hp||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[75]</td><td>mm Hg</td><td></td></tr>
+<tr><td>[80]</td><td>kW</td><td></td></tr>
+<tr><td>[120]</td><td>GPM</td><td></td></tr>
+<tr><td>[121]</td><td>gal/s</td><td></td></tr>
+<tr><td>[122]</td><td>gal/min</td><td></td></tr>
+<tr><td>[123]</td><td>gal/h</td><td></td></tr>
+<tr><td>[124]</td><td>CFM</td><td></td></tr>
+<tr><td>[125]</td><td>ft<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[126]</td><td>ft<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[127]</td><td>ft<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[130]</td><td>lb/s</td><td></td></tr>
+<tr><td>[131]</td><td>lb/min</td><td></td></tr>
+<tr><td>[132]</td><td>lb/h</td><td></td></tr>
+<tr><td>[140]</td><td>ft/s</td><td></td></tr>
+<tr><td>[141]</td><td>ft/min</td><td></td></tr>
+<tr><td>[145]</td><td>ft</td><td></td></tr>
+<tr><td>[160]</td><td>°F</td><td></td></tr>
+<tr><td>[170]</td><td>psi</td><td></td></tr>
+<tr><td>[171]</td><td>lb/in<sup>2</sup></td><td></td></tr>
+<tr><td>[172]</td><td>in WG</td><td></td></tr>
+<tr><td>[173]</td><td>ft WG</td><td></td></tr>
+<tr><td>[174]</td><td>in HG</td><td></td></tr>
+<tr><td>[180]</td><td>hp</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0424-02.png){width=362px}
 
 ### 20-06 Feedback 3 Source
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Up to 3 different feedback signals can be used to provide the feedback signal for the PID controller of the drive. This parameter defines which input is used as the source of the 3rd feedback signal. Analog input X30/11 and analog input X30/12 refer to inputs on VLT® General Purpose I/O MCB 101.
 
 <span id="page-425"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function|Use this selection if feedback is not used.|
-|[1]|Analog input 53||
-|[2]|Analog input 54||
-|[3]|Pulse input 29||
-|[4]|Pulse input 33||
-|[7]|Analog input X30/11||
-|[8]|Analog input X30/12||
-|[9]|Analog input X42/1||
-|[10]|Analog input X42/3||
-|[11]|Analog input X42/5||
-|[15]|Analog input X48/2||
-|[16]|Analog input X49/1||
-|[17]|Analog input X49/3||
-|[18]|Analog input X49/5||
-|[99]|Normal feedback||
-|[100]|Bus feedback 1||
-|[101]|Bus feedback 2||
-|[102]|Bus feedback 3||
-|[104]|Sensorless flow|Requires setup by VLT® Motion Control Tool MCT 10 with<br>sensorless plug-in.|
-|[105]|Sensorless pressure|Requires setup by VLT® Motion Control Tool MCT 10 with<br>sensorless plug-in.|
-|[200]|Ext. closed loop 1||
-|[201]|Ext. closed loop 2||
-|[202]|Ext. closed loop 3||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td>Use this selection if feedback is not used.</td></tr>
+<tr><td>[1]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[2]</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[3]</td><td>Pulse input 29</td><td></td></tr>
+<tr><td>[4]</td><td>Pulse input 33</td><td></td></tr>
+<tr><td>[7]</td><td>Analog input X30/11</td><td></td></tr>
+<tr><td>[8]</td><td>Analog input X30/12</td><td></td></tr>
+<tr><td>[9]</td><td>Analog input X42/1</td><td></td></tr>
+<tr><td>[10]</td><td>Analog input X42/3</td><td></td></tr>
+<tr><td>[11]</td><td>Analog input X42/5</td><td></td></tr>
+<tr><td>[15]</td><td>Analog input X48/2</td><td></td></tr>
+<tr><td>[16]</td><td>Analog input X49/1</td><td></td></tr>
+<tr><td>[17]</td><td>Analog input X49/3</td><td></td></tr>
+<tr><td>[18]</td><td>Analog input X49/5</td><td></td></tr>
+<tr><td>[99]</td><td>Normal feedback</td><td></td></tr>
+<tr><td>[100]</td><td>Bus feedback 1</td><td></td></tr>
+<tr><td>[101]</td><td>Bus feedback 2</td><td></td></tr>
+<tr><td>[102]</td><td>Bus feedback 3</td><td></td></tr>
+<tr><td>[104]</td><td>Sensorless flow</td><td>Requires setup by VLT® Motion Control Tool MCT 10 with sensorless plug-in.</td></tr>
+<tr><td>[105]</td><td>Sensorless pressure</td><td>Requires setup by VLT® Motion Control Tool MCT 10 with sensorless plug-in.</td></tr>
+<tr><td>[200]</td><td>Ext. closed loop 1</td><td></td></tr>
+<tr><td>[201]</td><td>Ext. closed loop 2</td><td></td></tr>
+<tr><td>[202]</td><td>Ext. closed loop 3</td><td></td></tr>
+</table>
+</div>
 
 ### 20-07 Feedback 3 Conversion
 
-|**Default value:**|[0] Linear|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Linear</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 This parameter allows a conversion function to be applied to feedback 3.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Linear|Linear has no effect on the feedback.|
-|[1]|Square root|Commonly used when a pressure sensor is used to provide flow<br>feedback.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Linear</td><td>Linear has no effect on the feedback.</td></tr>
+<tr><td>[1]</td><td>Square root</td><td>Commonly used when a pressure sensor is used to provide flow feedback.</td></tr>
+</table>
+</div>
 
 <span id="page-426"></span>
 
 ### 20-08 Feedback 3 Source Unit
 
-|**Default value:**|[0] None|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] None</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter is only available when using pressure to temperature feedback conversion. If option [0] Linear is selected in parameter 20-07 Feedback 3 Conversion, the setting of any option in parameter 20-08 Feedback 3 Source Unit does not matter as the conversion is 1-to-1.
 
 This parameter determines the unit that is used for this feedback source before applying the feedback conversion of parameter 20-07 Feedback 3 Conversion. This unit is not used by the PID controller.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|None||
-|[1]|%||
-|[5]|PPM||
-|[10]|1/min||
-|[11]|RPM||
-|[12]|Pulse/s||
-|[20]|l/s||
-|[21]|l/min||
-|[22]|l/h||
-|[23]|m<sup>3</sup>/s||
-|[24]|m<sup>3</sup>/min||
-|[25]|m<sup>3</sup>/h||
-|[30]|kg/s||
-|[31]|kg/min||
-|[32]|kg/h||
-|[33]|t/min||
-|[34]|t/h||
-|[40]|m/s||
-|[41]|m/min||
-|[45]|m||
-|[60]|°C||
-|[70]|mbar||
-|[71]|bar||
-|[72]|Pa||
-|[73]|kPa||
-|[74]|m WG||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>None</td><td></td></tr>
+<tr><td>[1]</td><td>%</td><td></td></tr>
+<tr><td>[5]</td><td>PPM</td><td></td></tr>
+<tr><td>[10]</td><td>1/min</td><td></td></tr>
+<tr><td>[11]</td><td>RPM</td><td></td></tr>
+<tr><td>[12]</td><td>Pulse/s</td><td></td></tr>
+<tr><td>[20]</td><td>l/s</td><td></td></tr>
+<tr><td>[21]</td><td>l/min</td><td></td></tr>
+<tr><td>[22]</td><td>l/h</td><td></td></tr>
+<tr><td>[23]</td><td>m<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[24]</td><td>m<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[25]</td><td>m<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[30]</td><td>kg/s</td><td></td></tr>
+<tr><td>[31]</td><td>kg/min</td><td></td></tr>
+<tr><td>[32]</td><td>kg/h</td><td></td></tr>
+<tr><td>[33]</td><td>t/min</td><td></td></tr>
+<tr><td>[34]</td><td>t/h</td><td></td></tr>
+<tr><td>[40]</td><td>m/s</td><td></td></tr>
+<tr><td>[41]</td><td>m/min</td><td></td></tr>
+<tr><td>[45]</td><td>m</td><td></td></tr>
+<tr><td>[60]</td><td>°C</td><td></td></tr>
+<tr><td>[70]</td><td>mbar</td><td></td></tr>
+<tr><td>[71]</td><td>bar</td><td></td></tr>
+<tr><td>[72]</td><td>Pa</td><td></td></tr>
+<tr><td>[73]</td><td>kPa</td><td></td></tr>
+<tr><td>[74]</td><td>m WG</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0426-06.png){width=702px}
 
 <span id="page-427"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[75]|mm Hg||
-|[80]|kW||
-|[120]|GPM||
-|[121]|gal/s||
-|[122]|gal/min||
-|[123]|gal/h||
-|[124]|CFM||
-|[125]|ft<sup>3</sup>/s||
-|[126]|ft<sup>3</sup>/min||
-|[127]|ft<sup>3</sup>/h||
-|[130]|lb/s||
-|[131]|lb/min||
-|[132]|lb/h||
-|[140]|ft/s||
-|[141]|ft/min||
-|[145]|ft||
-|[160]|°F||
-|[170]|psi||
-|[171]|lb/in<sup>2</sup>||
-|[172]|in WG||
-|[173]|ft WG||
-|[174]|in HG||
-|[180]|hp||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[75]</td><td>mm Hg</td><td></td></tr>
+<tr><td>[80]</td><td>kW</td><td></td></tr>
+<tr><td>[120]</td><td>GPM</td><td></td></tr>
+<tr><td>[121]</td><td>gal/s</td><td></td></tr>
+<tr><td>[122]</td><td>gal/min</td><td></td></tr>
+<tr><td>[123]</td><td>gal/h</td><td></td></tr>
+<tr><td>[124]</td><td>CFM</td><td></td></tr>
+<tr><td>[125]</td><td>ft<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[126]</td><td>ft<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[127]</td><td>ft<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[130]</td><td>lb/s</td><td></td></tr>
+<tr><td>[131]</td><td>lb/min</td><td></td></tr>
+<tr><td>[132]</td><td>lb/h</td><td></td></tr>
+<tr><td>[140]</td><td>ft/s</td><td></td></tr>
+<tr><td>[141]</td><td>ft/min</td><td></td></tr>
+<tr><td>[145]</td><td>ft</td><td></td></tr>
+<tr><td>[160]</td><td>°F</td><td></td></tr>
+<tr><td>[170]</td><td>psi</td><td></td></tr>
+<tr><td>[171]</td><td>lb/in<sup>2</sup></td><td></td></tr>
+<tr><td>[172]</td><td>in WG</td><td></td></tr>
+<tr><td>[173]</td><td>ft WG</td><td></td></tr>
+<tr><td>[174]</td><td>in HG</td><td></td></tr>
+<tr><td>[180]</td><td>hp</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0427-02.png){width=362px}
 
 ### 20-12 Reference/Feedback Unit
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter determines the unit that is used for references and feedback in closed-loop operation.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|None||
-|[1]|%||
-|[5]|PPM||
-|[10]|1/min||
-|[11]|RPM||
-|[12]|Pulse/s||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>None</td><td></td></tr>
+<tr><td>[1]</td><td>%</td><td></td></tr>
+<tr><td>[5]</td><td>PPM</td><td></td></tr>
+<tr><td>[10]</td><td>1/min</td><td></td></tr>
+<tr><td>[11]</td><td>RPM</td><td></td></tr>
+<tr><td>[12]</td><td>Pulse/s</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0427-07.png){width=702px}
 
@@ -425,15 +494,18 @@ This parameter determines the unit that is used for references and feedback in c
 
 <span id="page-429"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[160]|°F||
-|[170]|psi||
-|[171]|lb/in<sup>2</sup>||
-|[172]|in WG||
-|[173]|ft WG||
-|[174]|in HG||
-|[180]|hp||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[160]</td><td>°F</td><td></td></tr>
+<tr><td>[170]</td><td>psi</td><td></td></tr>
+<tr><td>[171]</td><td>lb/in<sup>2</sup></td><td></td></tr>
+<tr><td>[172]</td><td>in WG</td><td></td></tr>
+<tr><td>[173]</td><td>ft WG</td><td></td></tr>
+<tr><td>[174]</td><td>in HG</td><td></td></tr>
+<tr><td>[180]</td><td>hp</td><td></td></tr>
+</table>
+</div>
 
 ## 5.19.3 20-2* Feedback/Setpoint
 
@@ -441,46 +513,44 @@ This parameter group is used to determine how the PID controller uses the 3 poss
 
 ### Parameter 20-20 Feedback Function
 
-|**Default value:**|[4] Maximum|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[4] Maximum</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter determines how the 3 possible forms of feedback are used to control the output frequency of the drive.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Sum|Sets up the PID controller to use the sum of feedback 1, feedback<br>2, and feedback 3 as the feedback.|
-|||**NOTE:**Set any unused feedback to[0] No functionin:|
-|||l<br>Parameter20-00 Feedback 1 Source|
-|||l<br>Parameter20-02 Feedback 2 Source<br>l<br>Parameter20-06 Feedback 3 Source|
-|||The sum of setpoint 1 and any other references that are enabled<br>(see parameter group3-1* References) are used as the setpoint<br>reference of the PID controller.|
-|[1]|Difference|Sets up the PID controller to use the difference between feedback<br>1 and feedback 2 as the feedback. Feedback 3 is not used with<br>this selection. Only setpoint 1 is used. The sum of setpoint 1 and<br>any other references that are enabled are used as the setpoint<br>reference of the PID controller.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Sum</td><td>Sets up the PID controller to use the sum of feedback 1, feedback 2, and feedback 3 as the feedback.<br><strong>NOTE:</strong> Set any unused feedback to [0] No function in:<br>• Parameter 20-00 Feedback 1 Source<br>• Parameter 20-02 Feedback 2 Source<br>• Parameter 20-06 Feedback 3 Source<br>The sum of setpoint 1 and any other references that are enabled (see parameter group 3-1* References) are used as the setpoint reference of the PID controller.</td></tr>
+<tr><td>[1]</td><td>Difference</td><td>Sets up the PID controller to use the difference between feedback 1 and feedback 2 as the feedback. Feedback 3 is not used with this selection. Only setpoint 1 is used. The sum of setpoint 1 and any other references that are enabled are used as the setpoint reference of the PID controller.</td></tr>
+</table>
+</div>
 
 <span id="page-430"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Average|Sets up the PID controller to use the average of feedback 1,<br>feedback 2, and feedback 3 as the feedback.|
-|||**NOTE:**Set any unused feedback to[0] No functionin:<br>l<br>Parameter20-00 Feedback 1 Source<br>l<br>Parameter20-02 Feedback 2 Source<br>l<br>Parameter20-06 Feedback 3 Source|
-|||The sum of setpoint 1 and any other references that are enabled<br>are used as the setpoint reference of the PID controller.|
-|[3]|Minimum|Sets up the PID controller to compare feedback 1, feedback 2,<br>and feedback 3. The PID controller uses the lowest value as the<br>feedback.|
-|||**NOTE:**Set any unused feedback to[0] No functionin:<br>l<br>Parameter20-00 Feedback 1 Source<br>l<br>Parameter20-02 Feedback 2 Source<br>l<br>Parameter20-06 Feedback 3 Source|
-|||Only setpoint 1 is used. The sum of setpoint 1 and any other<br>references that are enabled are used as the PID controller's<br>reference.|
-|[4]*|Maximum|Sets up the PID controller to compare feedback 1, feedback 2,<br>and feedback 3. The PID controller uses the highest value as the<br>feedback.|
-|||**NOTE:**Set any unused feedback to[0] No functionin:<br>l<br>Parameter20-00 Feedback 1 Source<br>l<br>Parameter20-02 Feedback 2 Source<br>l<br>Parameter20-06 Feedback 3 Source|
-|||Only setpoint 1 is used. The sum of setpoint 1 and any other<br>references that are enabled are used as the setpoint reference of<br>the PID controller.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Average</td><td>Sets up the PID controller to use the average of feedback 1, feedback 2, and feedback 3 as the feedback.<br><strong>NOTE:</strong> Set any unused feedback to [0] No function in:<br>• Parameter 20-00 Feedback 1 Source<br>• Parameter 20-02 Feedback 2 Source<br>• Parameter 20-06 Feedback 3 Source<br>The sum of setpoint 1 and any other references that are enabled are used as the setpoint reference of the PID controller.</td></tr>
+<tr><td>[3]</td><td>Minimum</td><td>Sets up the PID controller to compare feedback 1, feedback 2, and feedback 3. The PID controller uses the lowest value as the feedback.<br><strong>NOTE:</strong> Set any unused feedback to [0] No function in:<br>• Parameter 20-00 Feedback 1 Source<br>• Parameter 20-02 Feedback 2 Source<br>• Parameter 20-06 Feedback 3 Source<br>Only setpoint 1 is used. The sum of setpoint 1 and any other references that are enabled are used as the PID controller's reference.</td></tr>
+<tr><td>[4]*</td><td>Maximum</td><td>Sets up the PID controller to compare feedback 1, feedback 2, and feedback 3. The PID controller uses the highest value as the feedback.<br><strong>NOTE:</strong> Set any unused feedback to [0] No function in:<br>• Parameter 20-00 Feedback 1 Source<br>• Parameter 20-02 Feedback 2 Source<br>• Parameter 20-06 Feedback 3 Source<br>Only setpoint 1 is used. The sum of setpoint 1 and any other references that are enabled are used as the setpoint reference of the PID controller.</td></tr>
+</table>
+</div>
 
 <span id="page-431"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[5]|Multi setpoint min|Sets up the PID controller to calculate the difference between<br>feedback 1 and setpoint 1, feedback 2 and setpoint 2, and<br>feedback 3 and setpoint 3. It uses the feedback/setpoint pair<br>in which the feedback is the farthest below its corresponding<br>setpoint reference. If all feedback signals are above their<br>corresponding setpoints, the PID controller uses the feedback/<br>setpoint pair with the least difference between the 2.|
-|||**NOTE:**Set any unused feedback to[0] No functionin:<br>l<br>Parameter20-00 Feedback 1 Source<br>l<br>Parameter20-02 Feedback 2 Source<br>l<br>Parameter20-06 Feedback 3 Source|
-|||Each setpoint reference is the sum of its respective parameter<br>value and any other references that are enabled.|
-|[6]|Multi setpoint max|Sets up the PID controller to calculate the difference between<br>feedback 1 and setpoint 1, feedback 2 and setpoint 2, and<br>feedback 3 and setpoint 3. It uses the feedback/setpoint pair in<br>which the feedback is farthest above its corresponding setpoint<br>reference. If all feedback signals are below their corresponding<br>setpoints, the PID controller uses the feedback/setpoint pair with<br>the least difference between the 2.|
-|||**NOTE:**Set any unused feedback to[0] No functionin:<br>l<br>Parameter20-00 Feedback 1 Source<br>l<br>Parameter20-02 Feedback 2 Source<br>l<br>Parameter20-06 Feedback 3 Source|
-|||Each setpoint reference is the sum of its respective parameter<br>value and any other references that are enabled.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[5]</td><td>Multi setpoint min</td><td>Sets up the PID controller to calculate the difference between feedback 1 and setpoint 1, feedback 2 and setpoint 2, and feedback 3 and setpoint 3. It uses the feedback/setpoint pair<br>in which the feedback is the farthest below its corresponding setpoint reference. If all feedback signals are above their corresponding setpoints, the PID controller uses the feedback/setpoint pair with the least difference between the 2.<br><strong>NOTE:</strong> Set any unused feedback to [0] No function in:<br>• Parameter 20-00 Feedback 1 Source<br>• Parameter 20-02 Feedback 2 Source<br>• Parameter 20-06 Feedback 3 Source<br>Each setpoint reference is the sum of its respective parameter value and any other references that are enabled.</td></tr>
+<tr><td>[6]</td><td>Multi setpoint max</td><td>Sets up the PID controller to calculate the difference between feedback 1 and setpoint 1, feedback 2 and setpoint 2, and feedback 3 and setpoint 3. It uses the feedback/setpoint pair in which the feedback is farthest above its corresponding setpoint reference. If all feedback signals are below their corresponding setpoints, the PID controller uses the feedback/setpoint pair with the least difference between the 2.<br><strong>NOTE:</strong> Set any unused feedback to [0] No function in:<br>• Parameter 20-00 Feedback 1 Source<br>• Parameter 20-02 Feedback 2 Source<br>• Parameter 20-06 Feedback 3 Source<br>Each setpoint reference is the sum of its respective parameter value and any other references that are enabled.</td></tr>
+</table>
+</div>
 
 The PID controller uses the feedback resulting from the function selected in parameter 20-20 Feedback Function to control the output frequency of the drive. This feedback can also be:
 
@@ -522,11 +592,13 @@ By selecting [5] Multi-setpoint minimum in parameter 20-20 Feedback Function, th
 
 ### 20-21 Setpoint 1
 
-|**Default value:**|0 ProcessCtrlUnit|**Parameter type:**|Range, -999999.999 -|
-|---|---|---|---|
-||||999999.999 ProcessCtrlUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ProcessCtrlUnit</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 -999999.999 ProcessCtrlUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** The setpoint entered in this parameter is added to any other references that are enabled.
 
@@ -534,11 +606,13 @@ Setpoint 1 is used in closed-loop mode to enter a setpoint reference that is use
 
 ### 20-22 Setpoint 2
 
-|**Default value:**|0 ProcessCtrlUnit|**Parameter type:**|Range, -999999.999 -|
-|---|---|---|---|
-||||999999.999 ProcessCtrlUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ProcessCtrlUnit</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 -999999.999 ProcessCtrlUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** The setpoint entered in this parameter is added to any other references that are enabled.
 
@@ -548,11 +622,13 @@ Setpoint 2 is used in closed-loop mode to enter a setpoint reference that is use
 
 ### 20-23 Setpoint 3
 
-|**Default value:**|0 ProcessCtrlUnit|**Parameter type:**|Range, -999999.999 -|
-|---|---|---|---|
-||||999999.999 ProcessCtrlUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ProcessCtrlUnit</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 -999999.999 ProcessCtrlUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** The setpoint entered in this parameter is added to any other references that are enabled.
 
@@ -562,44 +638,59 @@ Setpoint 3 is used in closed-loop mode to enter a setpoint reference that is use
 
 ### 20-50 Controller Selection
 
-|**Default value:**|[0] PID|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] PID</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the PCL control principle. For extended PCL, the control principle is always PID.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|PID||
-|[1]|DRC||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>PID</td><td></td></tr>
+<tr><td>[1]</td><td>DRC</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0433-11.png){width=362px}
 
 ### 20-52 Gain Estimate
 
-|**Default value:**|1.00|**Parameter type:**|Range, 0.00 - 100.00|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1.00</td><td><strong>Parameter type:</strong></td><td>Range, 0.00 - 100.00</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter for estimating the system gain.
 
 ### 20-53 Time Constant Estimate
 
-|**Default value:**|1.000 s|**Parameter type:**|Range, 0.000 - 100.000 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1.000 s</td><td><strong>Parameter type:</strong></td><td>Range, 0.000 - 100.000 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter for estimating the system time constant.
 
 ### 20-54 Deadtime Estimate
 
-|**Default value:**|10.000 s|**Parameter type:**|Range, 0.000 - 100.000 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10.000 s</td><td><strong>Parameter type:</strong></td><td>Range, 0.000 - 100.000 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter for estimating the system deadtime.
 
@@ -607,19 +698,25 @@ Use this parameter for estimating the system deadtime.
 
 ### 20-55 Controller Gain
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.0 - 1.0|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.0 - 1.0</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter determines the dynamic response of the DRC controller. To achieve a fast response, increase the parameter value. To prioritize stability over fast responses, decrease the parameter value.
 
 ### 20-56 Tuned Cascade Capacity
 
-|**Default value:**|100%|**Parameter type:**|Range, 100 - 800%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 100 - 800%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the combined capacity of the motors that were part of the last successful tuning experiment.
 
@@ -639,51 +736,63 @@ Parameters for sensorless function. See also:
 
 ### 20-60 Sensorless Unit
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the unit to be used with parameter 18-50 Sensorless Readout [Unit].
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[20]|l/s||
-|[23]|m<sup>3</sup>/s||
-|[24]|m<sup>3</sup>/min||
-|[25]|m<sup>3</sup>/h||
-|[71]|bar||
-|[73]|kPa||
-|[74]|m WG||
-|[75]|mm Hg||
-|[120]|GPM||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[20]</td><td>l/s</td><td></td></tr>
+<tr><td>[23]</td><td>m <sup>3</sup> /s</td><td></td></tr>
+<tr><td>[24]</td><td>m <sup>3</sup> /min</td><td></td></tr>
+<tr><td>[25]</td><td>m <sup>3</sup> /h</td><td></td></tr>
+<tr><td>[71]</td><td>bar</td><td></td></tr>
+<tr><td>[73]</td><td>kPa</td><td></td></tr>
+<tr><td>[74]</td><td>m WG</td><td></td></tr>
+<tr><td>[75]</td><td>mm Hg</td><td></td></tr>
+<tr><td>[120]</td><td>GPM</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0434-18.png){width=702px}
 
 <span id="page-435"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[121]|gal/s||
-|[122]|gal/min||
-|[123]|gal/h||
-|[124]|CFM||
-|[125]|ft<sup>3</sup>/s||
-|[126]|ft<sup>3</sup>/min||
-|[170]|psi||
-|[171]|lb/in<sup>2</sup>||
-|[172]|in WG||
-|[173]|ft WG||
-|[174]|in Hg||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[121]</td><td>gal/s</td><td></td></tr>
+<tr><td>[122]</td><td>gal/min</td><td></td></tr>
+<tr><td>[123]</td><td>gal/h</td><td></td></tr>
+<tr><td>[124]</td><td>CFM</td><td></td></tr>
+<tr><td>[125]</td><td>ft <sup>3</sup> /s</td><td></td></tr>
+<tr><td>[126]</td><td>ft <sup>3</sup> /min</td><td></td></tr>
+<tr><td>[170]</td><td>psi</td><td></td></tr>
+<tr><td>[171]</td><td>lb/in <sup>2</sup></td><td></td></tr>
+<tr><td>[172]</td><td>in WG</td><td></td></tr>
+<tr><td>[173]</td><td>ft WG</td><td></td></tr>
+<tr><td>[174]</td><td>in Hg</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0435-02.png){width=362px}
 
 ### 20-69 Sensorless Information
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|VisStr[25]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>VisStr[25]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 View the information about the sensorless data.
 
@@ -735,72 +844,94 @@ DCR assumes that the target applications of the drive can be generically modeled
 
 ### 20-70 Closed Loop Type
 
-|**Default value:**|[0] Auto|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Auto</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the application response speed if it is known. The default setting is sufficient for most applications. A more precise value decreases the time needed for carrying out PID adaptation. The setting has no impact on values of parameters and only affects the auto-tuning speed.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Auto|Takes 30–120 s to complete.|
-|[1]|Fast pressure|Takes 10–60 s to complete.|
-|[2]|Slow pressure|Takes 30–120 s to complete|
-|[3]|Fast temperature|Takes 10–20 minutes to complete.|
-|[4]|Slow temperature|Takes 30–60 minutes to complete.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Auto</td><td>Takes 30–120 s to complete.</td></tr>
+<tr><td>[1]</td><td>Fast pressure</td><td>Takes 10–60 s to complete.</td></tr>
+<tr><td>[2]</td><td>Slow pressure</td><td>Takes 30–120 s to complete</td></tr>
+<tr><td>[3]</td><td>Fast temperature</td><td>Takes 10–20 minutes to complete.</td></tr>
+<tr><td>[4]</td><td>Slow temperature</td><td>Takes 30–60 minutes to complete.</td></tr>
+</table>
+</div>
 
 <span id="page-437"></span>
 
 ### 20-71 PID Performance
 
-|**Default value:**|[0] Normal|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Normal</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the application response speed if it is known. The default setting is sufficient for most applications. A more precise value decreases the time needed for carrying out PID adaptation. The setting has no impact on values of parameters and only affects the auto-tuning speed.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Normal|Normal setting of this parameter is suitable for pressure control in<br>fan systems.|
-|[1]|Fast|Fast setting is used in pumping systems where a faster control<br>response is wanted.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Normal</td><td>Normal setting of this parameter is suitable for pressure control in fan systems.</td></tr>
+<tr><td>[1]</td><td>Fast</td><td>Fast setting is used in pumping systems where a faster control response is wanted.</td></tr>
+</table>
+</div>
 
 ### 20-72 PID Output Change
 
-|**Default value:**|0.10|**Parameter type:**|Range, 0.01 - 0.5|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.10</td><td><strong>Parameter type:</strong></td><td>Range, 0.01 - 0.5</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter sets the magnitude of step change during auto tuning. The value is a percentage of full speed. That is, if maximum output frequency in parameter 4-13 Motor Speed High Limit [RPM]/parameter 4-14 Motor Speed High Limit [Hz] is set to 40 Hz, 0.10 is 10% of 50 Hz, which is 5 Hz. Set this parameter to a value resulting in feedback changes of 10–20% for best tuning accuracy.
 
 ### 20-73 Minimum Feedback Level
 
-|**Default value:**|-999999 ProcessCtrlUnit|**Parameter type:**|Range, -999999.999 -|
-|---|---|---|---|
-||||999999.999 ProcessCtrlUnit|
-|**Setup:**|2 setups|**Conversion index:**|-2|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>-999999 ProcessCtrlUnit</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 -999999.999 ProcessCtrlUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the minimum allowable feedback level in user units as defined in parameter 20-12 Reference/Feedback Unit. If the level drops below parameter 20-73 Minimum Feedback Level, auto tuning is aborted and an error message appears in the LCP.
 
 ### 20-74 Maximum Feedback Level
 
-|**Default value:**|999999 ProcessCtrlUnit|**Parameter type:**|Range, -999999.999 -|
-|---|---|---|---|
-||||999999.999 ProcessCtrlUnit|
-|**Setup:**|2 setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>999999 ProcessCtrlUnit</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 -999999.999 ProcessCtrlUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the maximum allowable feedback level in user units as defined in parameter 20-12 Reference/Feedback Unit. If the level rises above parameter 20-74 Maximum Feedback Level, auto tuning is aborted and an error message appears in the LCP.
 
 ### 20-79 Autotuning
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0437-16.png){width=701px}
 
@@ -808,12 +939,15 @@ Enter the maximum allowable feedback level in user units as defined in parameter
 
 Select the controller which should be autotuned. Once the auto tuning has successfully completed and the settings have been accepted or rejected via [ _OK_ ] or [ _Cancel_ ] at the end of tuning, this parameter resets to [0] Disabled.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled|Auto tuning is disabled.|
-|[1]|PID||
-|[2]|Smart process||
-|[3]|DRC||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>Auto tuning is disabled.</td></tr>
+<tr><td>[1]</td><td>PID</td><td></td></tr>
+<tr><td>[2]</td><td>Smart process</td><td></td></tr>
+<tr><td>[3]</td><td>DRC</td><td></td></tr>
+</table>
+</div>
 
 ## 5.19.7 20-8* PID Basic Settings
 
@@ -827,20 +961,31 @@ This parameter group is used to configure the basic operation of the PID control
 
 ### 20-81 PID Normal/Inverse Control
 
-|**Default value:**|[0] Normal|**Parameter type:**<br>Option|
-|---|---|---|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]*|Normal|The output frequency of the drive decreases when the feedback is<br>greater than the setpoint reference. This behavior is common for<br>pressure-controlled supply fan and pump applications.|
-|[1]|Inverse|The output frequency of the drive increases when the feedback<br>is greater than the setpoint reference. This behavior is common<br>for temperature-controlled cooling applications, such as cooling<br>towers.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Normal</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Normal</td><td>The output frequency of the drive decreases when the feedback is greater than the setpoint reference. This behavior is common for pressure-controlled supply fan and pump applications.</td></tr>
+<tr><td>[1]</td><td>Inverse</td><td>The output frequency of the drive increases when the feedback<br>is greater than the setpoint reference. This behavior is common for temperature-controlled cooling applications, such as cooling towers.</td></tr>
+</table>
+</div>
 
 ### 20-82 PID Start Speed [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - Par. 4-13 [RPM]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - Par. 4-13 [RPM]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter is only visible if parameter 0-02 Motor Speed Unit is set to [0] RPM.
 
@@ -848,9 +993,12 @@ When the drive is first started, it initially ramps up to this output speed in o
 
 ### 20-83 PID Start Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - Par. 4-14 [Hz]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - Par. 4-14 [Hz]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+</table>
+</div>
 
 <span id="page-439"></span>
 
@@ -860,10 +1008,13 @@ When the drive is first started, it initially ramps up to this output frequency 
 
 ### 20-84 On Reference Bandwidth
 
-|**Default value:**|5%|**Parameter type:**|Range, 0 - 200%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>5%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 200%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 When the difference between the feedback and the setpoint reference is less than the value of this parameter, the display of the drive shows _Run on reference_ . This status can be communicated externally by programming the function of a digital output for [8] Run on reference/no warning. Also, for serial communication, the On Reference status bit of the drive status word is high (value = 1). The _On reference bandwidth_ is calculated as a percentage of the setpoint reference.
 
@@ -873,24 +1024,33 @@ Use these parameters to adjust the PID controller manually. By adjusting the PID
 
 ### 20-91 PID Anti Windup
 
-|**Default value:**|[1] On|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] On</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Option [1] On is activated automatically if 1 of the following options is selected in parameters in parameter group 21-** Ext. Closed Loop: [0] Normal, _[X] Enabled Ext CLX PID_ .
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Off|The integrator continues to change value also after output has<br>reached 1 of the extremes. This can afterwards cause a delay of<br>change of the output of the controller.|
-|[1]*|On|The integrator is locked if the output of the built-in PID controller<br>has reached 1 of the extremes (minimum or maximum value)<br>and therefore is not able to add further changes to the value of<br>the process parameter controlled. This allows the controller to<br>respond more quickly when it can control the system again.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td>The integrator continues to change value also after output has reached 1 of the extremes. This can afterwards cause a delay of change of the output of the controller.</td></tr>
+<tr><td>[1]*</td><td>On</td><td>The integrator is locked if the output of the built-in PID controller has reached 1 of the extremes (minimum or maximum value) and therefore is not able to add further changes to the value of the process parameter controlled. This allows the controller to respond more quickly when it can control the system again.</td></tr>
+</table>
+</div>
 
 ### 20-93 PID Proportional Gain
 
-|**Default value:**|2|**Parameter type:**|Range, 0=Off - 10|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>2</td><td><strong>Parameter type:</strong></td><td>Range, 0=Off - 10</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-440"></span>
 
@@ -904,28 +1064,37 @@ Calculate the proportional band (error causing output to change from 0–100%) w
 
 ### 20-94 PID Integral Time
 
-|**Default value:**|8 s|**Parameter type:**|Range, 0.01 - 10000 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>8 s</td><td><strong>Parameter type:</strong></td><td>Range, 0.01 - 10000 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The integrator accumulates a contribution to the output from the PID controller as long as there is a deviation between the reference/ setpoint and feedback signals. The contribution is proportional to the size of the deviation. This ensures that the deviation (error) approaches zero. Quick response on any deviation is obtained when the integral time is set to a low value. Setting it too low, however, may cause the control to become unstable. The value set is the time needed for the integrator to add the same contribution as the proportional for a certain deviation. If the value is set to 10000, the controller acts as a pure proportional controller with a P-band based on the value set in parameter 20-93 PID Proportional Gain. When no deviation is present, the output from the proportional controller is 0.
 
 ### 20-95 PID Differentiation Time
 
-|**Default value:**|0 s|**Parameter type:**|Range, 0=Off - 10 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0=Off - 10 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The differentiator monitors the rate of change of the feedback. If the feedback is changing quickly, it adjusts the output of the PID controller to reduce the rate of change of the feedback. Quick PID controller response is obtained when this value is large. However, if too large a value is used, the output frequency of the drive may become unstable. Differentiation time is useful in situations where extremely fast drive response and precise speed control are required. It can be difficult to adjust this for proper system control. Differentiation time is not commonly used in HVAC applications. Therefore, it is best to leave this parameter at 0 or OFF.
 
 ### 20-96 PID Diff. Gain Limit
 
-|**Default value:**|5|**Parameter type:**|Range, 1 - 50|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>5</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 50</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The differential function of a PID controller responds to the rate of change of the feedback. As a result, an abrupt change in the feedback can cause the differential function to make a large change in the PID controller output. This parameter limits the maximum effect that the PID controller differential function can produce. A smaller value reduces the maximum effect of the PID controller differential function. This parameter is only active when parameter 20-95 PID Differentiation Time is not set to OFF (0 s).
 

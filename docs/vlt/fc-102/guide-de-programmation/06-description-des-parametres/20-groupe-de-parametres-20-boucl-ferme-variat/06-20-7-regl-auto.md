@@ -50,88 +50,116 @@ Le DRC suppose que les applications cibles du variateur peuvent être configuré
 
 ### 20-70 Type boucle fermée
 
-|Valeur par défaut :|[0] Auto|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Auto</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la vitesse de réponse de l’application si elle est connue. Le réglage par défaut est suffisant pour la plupart des applications. Une valeur plus précise diminue le temps nécessaire pour effectuer l’adaptation PID. Le réglage n’a pas d’incidence sur la valeur des paramètres et n’affecte que la vitesse du réglage automatique.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Auto|Nécessite 30 à 120 s.|
-|[1]|Pression rapide|Nécessite 10 à 60 s.|
-|[2]|Pression lente|Nécessite 30 à 120 s.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Auto</td><td>Nécessite 30 à 120 s.</td></tr>
+<tr><td>[1]</td><td>Pression rapide</td><td>Nécessite 10 à 60 s.</td></tr>
+<tr><td>[2]</td><td>Pression lente</td><td>Nécessite 30 à 120 s.</td></tr>
+</table>
+</div>
 
 <span id="page-464"></span>
 
-|**Option**|**Nom**|**Description**||
-|---|---|---|---|
-|[3]|Température rapide|Nécessite 10 à 20 minutes.||
-|[4]|Température lente|Nécessite 30 à 60 minutes.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[3]</td><td>Température rapide</td><td>Nécessite 10 à 20 minutes.</td></tr>
+<tr><td>[4]</td><td>Température lente</td><td>Nécessite 30 à 60 minutes.</td></tr>
+</table>
+</div>
 
 ### 20-71 Mode réglage
 
-|Valeur par défaut :|[0] Normal|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Normal</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la vitesse de réponse de l’application si elle est connue. Le réglage par défaut est suffisant pour la plupart des applications. Une valeur plus précise diminue le temps nécessaire pour effectuer l’adaptation PID. Le réglage n’a pas d’incidence sur la valeur des paramètres et n’affecte que la vitesse du réglage automatique.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Normal|Le réglage Normal de ce paramètre convient pour le contrôle de la<br>pression dans les systèmes de ventilateur.|
-|[1]|Rapide|Le réglage rapide est utilisé dans les systèmes de pompage, où<br>une réponse de contrôle plus rapide est requise.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Normal</td><td>Le réglage Normal de ce paramètre convient pour le contrôle de la pression dans les systèmes de ventilateur.</td></tr>
+<tr><td>[1]</td><td>Rapide</td><td>Le réglage rapide est utilisé dans les systèmes de pompage, où une réponse de contrôle plus rapide est requise.</td></tr>
+</table>
+</div>
 
 ### 20-72 Modif. sortie PID
 
-|Valeur par défaut :|0,10|Type de paramètre :|Plage, 0,01 à 0,5|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|-2|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0,10</td><td>Type de paramètre :</td><td>Plage, 0,01 à 0,5</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre règle l’amplitude du changement de pas lors du réglage automatique. La valeur correspond à un pourcentage de la vitesse maximale. En d’autres termes, si la fréquence de sortie maximale au paramètre 4-13 Vit.mot., limite supér. [tr/min]/paramètre 4-14 Vitesse moteur limite haute [Hz] est réglée sur 40 Hz, 0,10 correspond à 10 % de 50 Hz, soit 5 Hz. Régler ce paramètre sur une valeur entraînant des modifications de signal de retour comprises entre 10 et 20 % afin d’obtenir le réglage le plus précis possible.
 
 ### 20-73 Niveau de retour min.
 
-|Valeur par défaut :|-999999 ProcessCtrlUnit|Type de paramètre :|Plage, -999999,999 à<br>999999,999 ProcessCtrlUnit|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|-2|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>-999999 ProcessCtrlUnit</td><td>Type de paramètre :</td><td>Plage, -999999,999 à 999999,999 ProcessCtrlUnit</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le niveau de retour minimum autorisé en unités utilisateur, tel que défini au paramètre 20-12 Unité référence/retour. Si le niveau descend en dessous du paramètre 20-73 Niveau de retour min., le réglage automatique est interrompu et un message d’erreur s’affiche sur le LCP.
 
 ### 20-74 Niveau de retour max.
 
-|Valeur par défaut :|999999 ProcessCtrlUnit|Type de paramètre :|Plage, -999999,999 à|
-|---|---|---|---|
-||||999999,999 ProcessCtrlUnit|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>999999 ProcessCtrlUnit</td><td>Type de paramètre :</td><td>Plage, -999999,999 à 999999,999 ProcessCtrlUnit</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0464-13.png){width=701px}
 
 <span id="page-465"></span>
 
-|Process :|2 process|Indice de conversion :|-3|
-|---|---|---|---|
-|Type de données :|Int32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le niveau de retour maximum autorisé en unités utilisateur, tel que défini au paramètre 20-12 Unité référence/retour. Si le niveau dépasse la valeur du paramètre 20-74 Niveau de retour max., le réglage automatique est interrompu et un message d’erreur s’affiche sur le LCP.
 
 ### 20-79 Régl. auto
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner le contrôleur à régler automatiquement. Une fois le réglage automatique effectué et les paramètres acceptés ou rejetés en appuyant sur [ _OK_ ] ou [ _Cancel_ ] à la fin du réglage, ce paramètre est réinitialisé sur [0] Désactivé.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé|Le réglage automatique est désactivé.|
-|[1]|Activé|Le réglage automatique est activé.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td>Le réglage automatique est désactivé.</td></tr>
+<tr><td>[1]</td><td>Activé</td><td>Le réglage automatique est activé.</td></tr>
+</table>
+</div>

@@ -40,17 +40,23 @@ Clients are divided into 2 groups:
 
 **Table 1: OPC UA User Types**
 
-|**User type**|**Description**|**Conformance units**|
-|---|---|---|
-|Anonymous|A user that is not yet authenticated.|Security Role Well Known Group 2|
-|AuthenticatedUser|A user that has authenticated and is known<br>to the device.|Security Role Well Known Group 2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>User type</strong></th><th><strong>Description</strong></th><th><strong>Conformance units</strong></th></tr>
+<tr><td>Anonymous</td><td>A user that is not yet authenticated.</td><td>Security Role Well Known Group 2</td></tr>
+<tr><td>AuthenticatedUser</td><td>A user that has authenticated and is known to the device.</td><td>Security Role Well Known Group 2</td></tr>
+</table>
+</div>
 
 Core concepts
 
-|**Roles**|Roles define the permissions and rights granted to users. Each role allows specific actions on the drive.|
-|---|---|
-|**Users**|User accounts are created on the drive. A user account requires authentication. Each user must be assigned at<br>least 1 role to define their access level.|
-|**Anonymous**|Anonymous represents access to the drive without logging in. Anonymous is not a user account but a special<br>designation for unauthenticated access. Roles can be assigned to or removed from Anonymous to control what<br>can be done without authentication.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Roles</strong></td><td>Roles define the permissions and rights granted to users. Each role allows specific actions on the drive.</td></tr>
+<tr><td><strong>Users</strong></td><td>User accounts are created on the drive. A user account requires authentication. Each user must be assigned at least 1 role to define their access level.</td></tr>
+<tr><td><strong>Anonymous</strong></td><td>Anonymous represents access to the drive without logging in. Anonymous is not a user account but a special designation for unauthenticated access. Roles can be assigned to or removed from Anonymous to control what can be done without authentication.</td></tr>
+</table>
+</div>
 
 The supported roles are explained in the following table:
 

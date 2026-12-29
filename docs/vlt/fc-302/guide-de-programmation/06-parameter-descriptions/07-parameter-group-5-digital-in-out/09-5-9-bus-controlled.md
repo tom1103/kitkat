@@ -6,86 +6,110 @@ This parameter group contains parameters for selecting digital and relay outputs
 
 ## 5-90 Digital & Relay Bus Control
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 0xFFFFFFFF|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 0xFFFFFFFF</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter holds the state of the digital outputs and relays that is controlled by bus. A logical 1 indicates that the output is high or active. A logical 0 indicates that the output is low or inactive.
 
 **Table 38: Bus-controlled Digital Outputs and Relays**
 
-|**Bit**|**Output/Relay**|
-|---|---|
-|0|Digital output terminal 27|
-|1|Digital output terminal 29|
-|2|Digital output terminal X30/6|
-|3|Digital output terminal X30/7|
-|4|Relay 1 output terminal|
-|5|Relay 2 output terminal|
-|6|Option B relay 1 output terminal|
-|7|Option B relay 2 output terminal|
-|8|Option B relay 3 output terminal|
-|9-15|Reserved for future terminals|
-|16|Option C relay 1 output terminal|
-|17|Option C relay 2 output terminal|
-|18|Option C relay 3 output terminal|
-|19|Option C relay 4 output terminal|
-|20|Option C relay 5 output terminal|
-|21|Option C relay 6 output terminal|
-|22|Option C relay 7 output terminal|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Output/Relay</strong></th></tr>
+<tr><td>0</td><td>Digital output terminal 27</td></tr>
+<tr><td>1</td><td>Digital output terminal 29</td></tr>
+<tr><td>2</td><td>Digital output terminal X30/6</td></tr>
+<tr><td>3</td><td>Digital output terminal X30/7</td></tr>
+<tr><td>4</td><td>Relay 1 output terminal</td></tr>
+<tr><td>5</td><td>Relay 2 output terminal</td></tr>
+<tr><td>6</td><td>Option B relay 1 output terminal</td></tr>
+<tr><td>7</td><td>Option B relay 2 output terminal</td></tr>
+<tr><td>8</td><td>Option B relay 3 output terminal</td></tr>
+<tr><td>9-15</td><td>Reserved for future terminals</td></tr>
+<tr><td>16</td><td>Option C relay 1 output terminal</td></tr>
+<tr><td>17</td><td>Option C relay 2 output terminal</td></tr>
+<tr><td>18</td><td>Option C relay 3 output terminal</td></tr>
+<tr><td>19</td><td>Option C relay 4 output terminal</td></tr>
+<tr><td>20</td><td>Option C relay 5 output terminal</td></tr>
+<tr><td>21</td><td>Option C relay 6 output terminal</td></tr>
+<tr><td>22</td><td>Option C relay 7 output terminal</td></tr>
+</table>
+</div>
 
 <span id="page-270"></span>
 
 **Table 38: Bus-controlled Digital Outputs and Relays -** (continued)
 
-|**Bit**|**Output/Relay**|
-|---|---|
-|23|Option C relay 8 output terminal|
-|21–31|Reserved for future terminals|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Output/Relay</strong></th></tr>
+<tr><td>23</td><td>Option C relay 8 output terminal</td></tr>
+<tr><td>21–31</td><td>Reserved for future terminals</td></tr>
+</table>
+</div>
 
 ## 5-93 Pulse Out #27 Bus Control
 
-|**Default value:**|0%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|N2|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>N2</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the output frequency transferred to output terminal 27 when the terminal is configured as [45] Bus Controlled in parameter 5-60 Terminal 27 Pulse Output Variable.
 
 ## 5-94 Pulse Out #27 Timeout Preset
 
-|**Default value:**|0%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the output frequency transferred to output terminal 27 when the terminal is configured as [48] Bus Ctrl Timeout in parameter 5-60 Terminal 27 Pulse Output Variable and a timeout is detected.
 
 ## 5-95 Pulse Out #29 Bus Control
 
-|**Default value:**|0%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|N2|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>N2</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the output frequency transferred to output terminal 29 when the terminal is configured as [45] Bus Controlled in parameter 5-63 Terminal 29 Pulse Output Variable.
 
 ## 5-96 Pulse Out #29 Timeout Preset
 
-|**Default value:**|0%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the output frequency transferred to output terminal 29 when the terminal is configured as [48] Bus Ctrl Timeout in parameter 5-63 Terminal 29 Pulse Output Variable and a timeout is detected.
 
 ## 5-97 Pulse Out #30/6 Bus Control
 
-|**Default value:**|0%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|N2|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>N2</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-271"></span>
 
@@ -93,9 +117,12 @@ Set the output frequency transferred to output terminal X30/6 when the terminal 
 
 ## 5-98 Pulse Out #30/6 Timeout Preset
 
-|**Default value:**|0%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Changing during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Changing during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the output frequency transferred to output terminal X30/6 when the terminal is configured as [48] Bus Ctrl Timeout in parameter 5-66 Terminal X30/6 Pulse Output Variable and a timeout is detected.

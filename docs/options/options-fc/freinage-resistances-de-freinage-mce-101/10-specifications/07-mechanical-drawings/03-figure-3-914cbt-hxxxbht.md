@@ -8,14 +8,17 @@
 
 **Table 68: Mechanical Dimensions**
 
-|**Code**<br>|**Type code**|**Ω**|**L**||**L1**||**Weight**|
-|---|---|---|---|---|---|---|---|
-|**number**|||**±2 mm**|**±0.08 in**|**±2 mm**|**±0.08 in**|**[kg (lbs)]**|
-|175U3107|MCE101A145RP2K2<br>0E65TAW|145|560|22.1|460|18.11|11 (24.3)|
-|175U3123|MCE101A200RP1K7<br>0E65TAW|200|460|18.11|360|14.2|9.2 (20.3)|
-|175U3131|MCE101A110RP2K2<br>0E65TAW|110|560|22.1|460|18.11|11 (24.3)|
-|175U3133|MCE101A105RP3K2<br>0E65TAW|105|760|29.9|660|26|14.6 (32.2)|
-|175U3147|MCE101A56R0P2K8<br>0E65TAW|56|660|26|560|22.1|12.8 (28.2)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Code number</strong></th><th rowspan="2"><strong>Type code</strong></th><th rowspan="2"><strong>Ω</strong></th><th colspan="2"><strong>L</strong></th><th colspan="2"><strong>L1</strong></th><th><strong>Weight</strong></th></tr>
+<tr><td><strong>±2 mm</strong></td><td><strong>±0.08 in</strong></td><td><strong>±2 mm</strong></td><td><strong>±0.08 in</strong></td><td><strong>[kg (lbs)]</strong></td></tr>
+<tr><td>175U3107</td><td>MCE101A145RP2K2 0E65TAW</td><td>145</td><td>560</td><td>22.1</td><td>460</td><td>18.11</td><td>11 (24.3)</td></tr>
+<tr><td>175U3123</td><td>MCE101A200RP1K7 0E65TAW</td><td>200</td><td>460</td><td>18.11</td><td>360</td><td>14.2</td><td>9.2 (20.3)</td></tr>
+<tr><td>175U3131</td><td>MCE101A110RP2K2 0E65TAW</td><td>110</td><td>560</td><td>22.1</td><td>460</td><td>18.11</td><td>11 (24.3)</td></tr>
+<tr><td>175U3133</td><td>MCE101A105RP3K2 0E65TAW</td><td>105</td><td>760</td><td>29.9</td><td>660</td><td>26</td><td>14.6 (32.2)</td></tr>
+<tr><td>175U3147</td><td>MCE101A56R0P2K8 0E65TAW</td><td>56</td><td>660</td><td>26</td><td>560</td><td>22.1</td><td>12.8 (28.2)</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0121-07.png){width=720px}
 

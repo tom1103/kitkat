@@ -2,111 +2,159 @@
 
 ### 32-00 Incremental Signal Type
 
-|**Default value:**|[1] RS422 (5V TTL)|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]|None|||
-|[1]*|RS422 (5V TTL)|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] RS422 (5V TTL)</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>None</td><td></td></tr>
+<tr><td>[1]*</td><td>RS422 (5V TTL)</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0637-14.png){width=720px}
 
 <span id="page-638"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Sinusoidal 1Vpp||
-|[3]|CAN encoder||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Sinusoidal 1Vpp</td><td></td></tr>
+<tr><td>[3]</td><td>CAN encoder</td><td></td></tr>
+</table>
+</div>
 
 ### 32-01 Incremental Resolution
 
-|**Default value:**|1024|**Parameter type:**|Range,|1 - 1073741823|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0||
-|**Data type:**|Uint32|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1024</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 1073741823</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the resolution of the incremental encoder connected to terminal X55. The maximum frequency must not exceed 410 kHz.
 
 ### 32-02 Absolute Protocol
 
-|**Default value:**|[0] None|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|None|||
-|[1]|HIPERFACE|||
-|[2]|EnDat|||
-|[4]|SSI|||
-|[5]|SSI with filter|||
-|[6]|BiSS-C|||
-|[7]|BiSS-B|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] None</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>None</td><td></td></tr>
+<tr><td>[1]</td><td>HIPERFACE</td><td></td></tr>
+<tr><td>[2]</td><td>EnDat</td><td></td></tr>
+<tr><td>[4]</td><td>SSI</td><td></td></tr>
+<tr><td>[5]</td><td>SSI with filter</td><td></td></tr>
+<tr><td>[6]</td><td>BiSS-C</td><td></td></tr>
+<tr><td>[7]</td><td>BiSS-B</td><td></td></tr>
+</table>
+</div>
 
 ### 32-03 Absolute Resolution
 
-|**Default value:**|8192|**Parameter type:**|Range, 0 - 1073741823|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>8192</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 1073741823</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The encoder resolution is used for calculating velocity in RPM. Set the resolution of the absolute encoder connected to terminal X55 in positions per revolution. Find the encoder resolution on the encoder nameplate.
 
 ### 32-04 Absolute Encoder Baudrate X55
 
-|**Default value:**|[4] 9600|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[4] 9600</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Select the baud rate of the attached encoder.
 
 <span id="page-639"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|600||
-|[1]|1200||
-|[2]|2400||
-|[3]|4800||
-|[4]*|9600||
-|[5]|19200||
-|[6]|38400||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>600</td><td></td></tr>
+<tr><td>[1]</td><td>1200</td><td></td></tr>
+<tr><td>[2]</td><td>2400</td><td></td></tr>
+<tr><td>[3]</td><td>4800</td><td></td></tr>
+<tr><td>[4]*</td><td>9600</td><td></td></tr>
+<tr><td>[5]</td><td>19200</td><td></td></tr>
+<tr><td>[6]</td><td>38400</td><td></td></tr>
+</table>
+</div>
 
 ### 32-05 Absolute Encoder Data Length
 
-|**Default value:**|25|**Parameter type:**|Range, 8 - 37|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>25</td><td><strong>Parameter type:</strong></td><td>Range, 8 - 37</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Specify the number of data bits for the connected absolute encoder, see encoder datasheet. This specification is required for VLT® Motion Control Option MCO 305 and VLT® Motion Control Option MCO 302 to generate the correct number of clock bits.
 
 ### 32-06 Absolute Encoder Clock Frequency
 
-|**Default value:**|262|**Parameter type:**|Range, 78.125 - 2000 kHz|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|3|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>262</td><td><strong>Parameter type:</strong></td><td>Range, 78.125 - 2000 kHz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Specifies the frequency of the absolute encoder clock signal generated by VLT® Motion Control Option MCO 305 and VLT® Motion Control Option MCO 302. Set a frequency appropriate for the connected encoder.
 
 ### 32-07 Absolute Encoder Clock Generation
 
-|**Default value:**|[1] On|**Parameter type:**<br>Option|
-|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]|Off|Select[0] Offwhen more MCOs are connected to the same<br>absolute encoder. Only 1 MCO is allowed to generate the clock<br>signal when multiple MCOs are interconnected.|
-|[1]*|On|Select[1] Onwhen 1 MCO is connected to 1 absolute encoder.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] On</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td>Select [0] Off when more MCOs are connected to the same absolute encoder. Only 1 MCO is allowed to generate the clock signal when multiple MCOs are interconnected.</td></tr>
+<tr><td>[1]*</td><td>On</td><td>Select [1] On when 1 MCO is connected to 1 absolute encoder.</td></tr>
+</table>
+</div>
 
 32-08 Absolute Encoder Cable Length
 
-|**Default value:**|0 m|**Parameter type:**|Range, 0 - 300 m|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 m</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 300 m</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-640"></span>
 
@@ -114,48 +162,68 @@ Set the total cable length (in meters) to avoid that the absolute encoder (SSI) 
 
 ### 32-09 Encoder Monitoring
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|Off|||
-|[1]|3 channels|||
-|[2]|2 channels|||
-|[3]|Warning|||
-|[4]|Alarm|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td></td></tr>
+<tr><td>[1]</td><td>3 channels</td><td></td></tr>
+<tr><td>[2]</td><td>2 channels</td><td></td></tr>
+<tr><td>[3]</td><td>Warning</td><td></td></tr>
+<tr><td>[4]</td><td>Alarm</td><td></td></tr>
+</table>
+</div>
 
 ### 32-10 Rotational Direction
 
-|**Default value:**|[1] No action|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] No action</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Normally, a positive reference value brings about a positive change of the position. If this is not the case, the reference value can be reversed internally.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[1]*|No action||
-|[2]|Reference reversed||
-|[3]|User units reserved||
-|[4]|Uu and ref reversed||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]*</td><td>No action</td><td></td></tr>
+<tr><td>[2]</td><td>Reference reversed</td><td></td></tr>
+<tr><td>[3]</td><td>User units reserved</td><td></td></tr>
+<tr><td>[4]</td><td>Uu and ref reversed</td><td></td></tr>
+</table>
+</div>
 
 ### 32-11 User Unit Denominator
 
-|**Default value:**|1|**Parameter type:**|Range,|1 - 1073741823|
-|---|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0||
-|**Data type:**|Uint32|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 1073741823</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 All target positions are made in user units and are converted to quad-counts internally. By selecting scaling units, it is possible to work with any measurement unit (for example mm). This factor consists of a numerator and denominator.
 
 ### 32-12 User Units Numerator
 
-|**Default value:**|1|**Parameter type:**|1 - 1073741823|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1</td><td><strong>Parameter type:</strong></td><td>1 - 1073741823</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0640-13.png){width=701px}
 
@@ -165,39 +233,54 @@ All target positions are made in user units and are converted to quad-counts int
 
 ### 32-13 Enc.2 Control
 
-|**Default value:**|[0] No soft changing|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No soft changing</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enables bump-less changing of feedback encoder in software while running and setting position to 0 without loosing the actual position.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No soft changing||
-|[1]|Encoder soft changing enable||
-|[2]|Soft zero setting enable||
-|[3]|Encoder soft changing and soft zero enable||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No soft changing</td><td></td></tr>
+<tr><td>[1]</td><td>Encoder soft changing enable</td><td></td></tr>
+<tr><td>[2]</td><td>Soft zero setting enable</td><td></td></tr>
+<tr><td>[3]</td><td>Encoder soft changing and soft zero enable</td><td></td></tr>
+</table>
+</div>
 
 ### 32-14 Enc.2 Node ID
 
-|**Default value:**|127|**Parameter type:**|Range, 1 - 127|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>127</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 127</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the node ID for the feedback CAN encoder.
 
 ### 32-15 Enc.2 CAN Guard
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select if the feedback CAN encoder guardians should be off or on.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off||
-|[1]|On||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td></td></tr>
+<tr><td>[1]</td><td>On</td><td></td></tr>
+</table>
+</div>

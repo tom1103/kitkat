@@ -132,52 +132,58 @@ l Ensure that all safety covers are in place and securely fastened before applyi
 
 **Table 1: Abbreviations**
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|AR|Application relations|
-|BMPA|Base mode parameter access|
-|CAN|Controller area network|
-|CiA|CAN in Automation|
-|CTW|Control word|
-|DAP|Device access point|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>AR</td><td>Application relations</td></tr>
+<tr><td>BMPA</td><td>Base mode parameter access</td></tr>
+<tr><td>CAN</td><td>Controller area network</td></tr>
+<tr><td>CiA</td><td>CAN in Automation</td></tr>
+<tr><td>CTW</td><td>Control word</td></tr>
+<tr><td>DAP</td><td>Device access point</td></tr>
+</table>
+</div>
 
 <span id="page-8"></span>
 
 **Table 1: Abbreviations -** (continued)
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|DCP|Discovery and configuration protocol|
-|DHCP|Dynamic host configuration protocol|
-|DO|Drive object|
-|DU|Drive unit|
-|EMC|Electromagnetic compatibility|
-|I/O|Input/Output|
-|IP|Internet protocol|
-|IRT|Isochronous real time|
-|LED|Light-emitting diode|
-|LLDP|Link layer discovery protocol|
-|LSB|Least significant bit|
-|MAP|Module access point|
-|MAV|Main actual value|
-|MRC|Media redundancy client|
-|MRM|Media redundancy manager|
-|MRP|Media redundancy protocol|
-|MRV|Main reference value|
-|MSB|Most significant bit|
-|NAP|Network access point|
-|PAP|Parameter access point|
-|PC|Personal computer|
-|PCD|Process channel data|
-|PDEV|P-Device|
-|PLC|Programmable logic controller|
-|PNU|Parameter number|
-|PPO|Process parameter object|
-|REF|Reference|
-|RFG|Ramp frequency generator|
-|RT|Real time|
-|SR|System redundancy|
-|STW|Status word|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>DCP</td><td>Discovery and configuration protocol</td></tr>
+<tr><td>DHCP</td><td>Dynamic host configuration protocol</td></tr>
+<tr><td>DO</td><td>Drive object</td></tr>
+<tr><td>DU</td><td>Drive unit</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>I/O</td><td>Input/Output</td></tr>
+<tr><td>IP</td><td>Internet protocol</td></tr>
+<tr><td>IRT</td><td>Isochronous real time</td></tr>
+<tr><td>LED</td><td>Light-emitting diode</td></tr>
+<tr><td>LLDP</td><td>Link layer discovery protocol</td></tr>
+<tr><td>LSB</td><td>Least significant bit</td></tr>
+<tr><td>MAP</td><td>Module access point</td></tr>
+<tr><td>MAV</td><td>Main actual value</td></tr>
+<tr><td>MRC</td><td>Media redundancy client</td></tr>
+<tr><td>MRM</td><td>Media redundancy manager</td></tr>
+<tr><td>MRP</td><td>Media redundancy protocol</td></tr>
+<tr><td>MRV</td><td>Main reference value</td></tr>
+<tr><td>MSB</td><td>Most significant bit</td></tr>
+<tr><td>NAP</td><td>Network access point</td></tr>
+<tr><td>PAP</td><td>Parameter access point</td></tr>
+<tr><td>PC</td><td>Personal computer</td></tr>
+<tr><td>PCD</td><td>Process channel data</td></tr>
+<tr><td>PDEV</td><td>P-Device</td></tr>
+<tr><td>PLC</td><td>Programmable logic controller</td></tr>
+<tr><td>PNU</td><td>Parameter number</td></tr>
+<tr><td>PPO</td><td>Process parameter object</td></tr>
+<tr><td>REF</td><td>Reference</td></tr>
+<tr><td>RFG</td><td>Ramp frequency generator</td></tr>
+<tr><td>RT</td><td>Real time</td></tr>
+<tr><td>SR</td><td>System redundancy</td></tr>
+<tr><td>STW</td><td>Status word</td></tr>
+</table>
+</div>
 
 ## 1.7 Trademarks
 
@@ -195,12 +201,13 @@ The original language of this guide is English.
 
 **Table 2: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AQ408626183394,version 0301|Added information related to software release 26B and expanded the descriptions of the|
-||PROFIdrive-specific parameters in5.4<br>PROFIdrive Parameter Numbers<br>.|
-|AQ408626183394, version 0201|Updated to include the Active Front End application, S2 redundancy, and parameter ac-<br>cess handling.|
-||Editorial changes.|
-|AQ408626183394, version 0101|The information in this version applies to PROFINET RT OS7PR (+BAPR).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AQ408626183394,version 0301</td><td>Added information related to software release 26B and expanded the descriptions of the PROFIdrive-specific parameters in 5.4 PROFIdrive Parameter Numbers.</td></tr>
+<tr><td>AQ408626183394, version 0201</td><td>Updated to include the Active Front End application, S2 redundancy, and parameter ac-cess handling.<br>Editorial changes.</td></tr>
+<tr><td>AQ408626183394, version 0101</td><td>The information in this version applies to PROFINET RT OS7PR (+BAPR).</td></tr>
+</table>
+</div>
 
 <span id="page-10"></span>

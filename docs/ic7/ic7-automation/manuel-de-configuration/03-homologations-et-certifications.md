@@ -8,22 +8,26 @@ La série de produits iC7 est conforme aux normes et directives en vigueur. Pour
 
 **Tableau 2: Homologations et certifications applicables aux variateurs**
 
-|**Homologation**|**Description**|
-|---|---|
-||Le variateur est conforme aux directives applicables et aux normes associées pour le marché unique étendu<br>de l’Espace économique européen. Le variateur est également conforme à la réglementation en vigueur et aux<br>normes correspondantes en Grande-Bretagne.<br>**Coordonnées UKCA :**<br>Danfoss, 22 Wycombe End, HP9 1NB, Grande-Bretagne|
-||La marque Underwriters Laboratory (UL) certifie la sécurité des produits et leurs déclarations environnemen-<br>tales sur la base d’essais normalisés. Les variateurs de tension 525-690 V sont homologués UL uniquement pour<br>525-600 V. Le variateur est conforme aux exigences de la norme UL 61800-5-1. Pour connaître le numéro de fi-<br>chier UL, consulter l’étiquette du produit.|
-||La marque RCM indique la conformité avec les normes techniques applicables en matière de compatibilité élec-<br>tromagnétique (CEM). L’étiquette de marquage RCM est obligatoire pour vendre des appareils électriques et<br>électroniques sur les marchés australien et néo-zélandais. Les dispositions réglementaires de la marque RCM<br>concernent uniquement les émissions par conduction et les émissions rayonnées. Pour les variateurs, les limites<br>d’émission spécifiées dans la norme EN/CEI 61800-3 s’appliquent. Une déclaration de conformité peut être four-<br>nie à la demande.|
-||Le marquage de certification coréenne (KC) indique que le produit est conforme aux normes coréennes en vi-<br>gueur.|
-||TÜV Süd certifie la sécurité fonctionnelle du variateur conformément à la norme EN/CEI 61800-5-2. TÜV SÜD<br>teste les produits et surveille leur production pour s’assurer que les entreprises se conforment aux réglementa-<br>tions applicables.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Homologation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td></td><td>Le variateur est conforme aux directives applicables et aux normes associées pour le marché unique étendu<br>de l’Espace économique européen. Le variateur est également conforme à la réglementation en vigueur et aux normes correspondantes en Grande-Bretagne.<br><strong>Coordonnées UKCA :</strong><br>Danfoss, 22 Wycombe End, HP9 1NB, Grande-Bretagne</td></tr>
+<tr><td></td><td>La marque Underwriters Laboratory (UL) certifie la sécurité des produits et leurs déclarations environnemen-tales sur la base d’essais normalisés. Les variateurs de tension 525-690 V sont homologués UL uniquement pour 525-600 V. Le variateur est conforme aux exigences de la norme UL 61800-5-1. Pour connaître le numéro de fi-chier UL, consulter l’étiquette du produit.</td></tr>
+<tr><td></td><td>La marque RCM indique la conformité avec les normes techniques applicables en matière de compatibilité élec-tromagnétique (CEM). L’étiquette de marquage RCM est obligatoire pour vendre des appareils électriques et électroniques sur les marchés australien et néo-zélandais. Les dispositions réglementaires de la marque RCM concernent uniquement les émissions par conduction et les émissions rayonnées. Pour les variateurs, les limites d’émission spécifiées dans la norme EN/CEI 61800-3 s’appliquent. Une déclaration de conformité peut être four-nie à la demande.</td></tr>
+<tr><td></td><td>Le marquage de certification coréenne (KC) indique que le produit est conforme aux normes coréennes en vi-gueur.</td></tr>
+<tr><td></td><td>TÜV Süd certifie la sécurité fonctionnelle du variateur conformément à la norme EN/CEI 61800-5-2. TÜV SÜD teste les produits et surveille leur production pour s’assurer que les entreprises se conforment aux réglementa-tions applicables.</td></tr>
+</table>
+</div>
 
 **Tableau 3: Directives UE applicables aux variateurs**
 
-|**Directive UE**|**Description**|
-|---|---|
-|Directive basse tension|L’objectif de la directive basse tension est de protéger les personnes, les animaux domestiques et les|
-|(2014/35/EU)|biens contre les dangers causés par les équipements électriques, lors de l’utilisation d’équipements<br>électriques correctement installés et entretenus, dans leur application prévue. La directive s’applique<br>à tous les appareils électriques utilisés dans les plages de tension allant de 50 à 1000 V CA et de 75 à<br>1500 V CC.|
-|Directive CEM|La directive CEM (compatibilité électromagnétique) vise à réduire les interférences électromagné-|
-|(2014/30/EU)|tiques et à améliorer l’immunité des équipements et installations électriques. Les conditions de base<br>relatives à la protection de la directive CEM indiquent que les appareils qui génèrent des interfé-<br>rences électromagnétiques (EMI), ou dont le fonctionnement peut être affecté par les EMI, doivent<br>être conçus pour limiter la génération d’interférences électromagnétiques et doivent présenter un<br>degré d’immunité adapté vis-à-vis des EMI lorsqu’ils sont correctement installés, entretenus et utili-<br>sés conformément à l’usage prévu. Les dispositifs des équipements électriques utilisés seuls ou in-<br>tégrés à un système doivent porter le marquage CE. Les systèmes ne requièrent pas le marquage CE<br>mais doivent être conformes aux conditions relatives à la protection de base de la directive CEM.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Directive UE</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Directive basse tension (2014/35/EU)</td><td>L’objectif de la directive basse tension est de protéger les personnes, les animaux domestiques et les biens contre les dangers causés par les équipements électriques, lors de l’utilisation d’équipements électriques correctement installés et entretenus, dans leur application prévue. La directive s’applique à tous les appareils électriques utilisés dans les plages de tension allant de 50 à 1000 V CA et de 75 à 1500 V CC.</td></tr>
+<tr><td>Directive CEM<br>(2014/30/EU)</td><td>La directive CEM (compatibilité électromagnétique) vise à réduire les interférences électromagné-tiques et à améliorer l’immunité des équipements et installations électriques. Les conditions de base relatives à la protection de la directive CEM indiquent que les appareils qui génèrent des interfé-rences électromagnétiques (EMI), ou dont le fonctionnement peut être affecté par les EMI, doivent être conçus pour limiter la génération d’interférences électromagnétiques et doivent présenter un degré d’immunité adapté vis-à-vis des EMI lorsqu’ils sont correctement installés, entretenus et utili-sés conformément à l’usage prévu. Les dispositifs des équipements électriques utilisés seuls ou in-tégrés à un système doivent porter le marquage CE. Les systèmes ne requièrent pas le marquage CE mais doivent être conformes aux conditions relatives à la protection de base de la directive CEM.</td></tr>
+</table>
+</div>
 
 ![](_img/p0017-09.png){width=702px}
 
@@ -31,13 +35,15 @@ La série de produits iC7 est conforme aux normes et directives en vigueur. Pour
 
 **Tableau 3: Directives UE applicables aux variateurs - (suite)**
 
-|**Directive UE**|**Description**|
-|---|---|
-|Directive Machines<br>(2006/42/EC)|La directive Machines vise à garantir la sécurité individuelle et à éviter les dégâts matériels de<br>l’équipement mécanique utilisé pour l’application prévue. La directive Machines s’applique aux ma-<br>chines composées d’un ensemble de composants ou de dispositifs interconnectés dont au moins un<br>est capable de mouvements mécaniques. Les variateurs avec fonction de sécurité fonctionnelle in-<br>tégrée doivent être conformes à la directive Machines. Les variateurs sans fonction de sécurité fonc-<br>tionnelle ne sont pas concernés par cette directive. Si un variateur est intégré à un système de ma-<br>chines, précise les règles de sécurité applicables au variateur. Lorsque les variateurs sont utilisés sur<br>des machines comportant au moins une pièce mobile, le fabricant de la machine doit fournir une dé-<br>claration précisant la conformité avec toutes les lois et mesures de sécurité applicables.|
-|Directive ErP<br>(2009/125/EC)|La directive ErP est la directive européenne relative à l’écoconception des produits liés à l’énergie. La<br>directive fixe des exigences en matière d’écoconception applicables aux produits liés à l’énergie, y<br>compris les variateurs, et vise à réduire la consommation d’énergie et l’impact environnemental des<br>produits en établissant des normes minimales d’efficacité énergétique.|
-|Directive RoHS<br>(2011/65/EU)|La directive relative à la limitation de l’utilisation de certaines substances dangereuses (RoHS) est<br>une directive européenne qui limite l’utilisation de substances dangereuses dans la fabrication de<br>produits électroniques et électriques. En savoir plus sur www.danfoss.com<br>.|
-|Directive relative aux déchets<br>d’équipements électriques et<br>électroniques|La directive relative aux déchets d’équipements électriques et électroniques (directive DEEE) fixe des<br>objectifs de collecte, de recyclage et de valorisation pour tous les types d’équipements électriques.|
-|(2012/19/EU)||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Directive UE</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Directive Machines (2006/42/EC)</td><td>La directive Machines vise à garantir la sécurité individuelle et à éviter les dégâts matériels de l’équipement mécanique utilisé pour l’application prévue. La directive Machines s’applique aux ma-chines composées d’un ensemble de composants ou de dispositifs interconnectés dont au moins un est capable de mouvements mécaniques. Les variateurs avec fonction de sécurité fonctionnelle in-tégrée doivent être conformes à la directive Machines. Les variateurs sans fonction de sécurité fonc-tionnelle ne sont pas concernés par cette directive. Si un variateur est intégré à un système de ma-chines, précise les règles de sécurité applicables au variateur. Lorsque les variateurs sont utilisés sur des machines comportant au moins une pièce mobile, le fabricant de la machine doit fournir une dé-claration précisant la conformité avec toutes les lois et mesures de sécurité applicables.</td></tr>
+<tr><td>Directive ErP<br>(2009/125/EC)</td><td>La directive ErP est la directive européenne relative à l’écoconception des produits liés à l’énergie. La directive fixe des exigences en matière d’écoconception applicables aux produits liés à l’énergie, y compris les variateurs, et vise à réduire la consommation d’énergie et l’impact environnemental des produits en établissant des normes minimales d’efficacité énergétique.</td></tr>
+<tr><td>Directive RoHS<br>(2011/65/EU)</td><td>La directive relative à la limitation de l’utilisation de certaines substances dangereuses (RoHS) est une directive européenne qui limite l’utilisation de substances dangereuses dans la fabrication de produits électroniques et électriques. En savoir plus sur www.danfoss.com.</td></tr>
+<tr><td>Directive relative aux déchets d’équipements électriques et électroniques<br>(2012/19/EU)</td><td>La directive relative aux déchets d’équipements électriques et électroniques (directive DEEE) fixe des objectifs de collecte, de recyclage et de valorisation pour tous les types d’équipements électriques.</td></tr>
+</table>
+</div>
 
 ![](_img/p0018-03.png){width=703px}
 

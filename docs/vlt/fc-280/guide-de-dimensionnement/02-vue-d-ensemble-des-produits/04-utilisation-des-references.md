@@ -80,12 +80,17 @@ Les références et le signal de retour sont mis à l'échelle à partir des ent
 
 Les valeurs limites P1 et P2 sont définies dans le Tableau 2.5 en fonction de l'entrée utilisée.
 
-|**Entrée**<br>P1 = (valeur entrée minimum, va|**Analogique 53**<br>**Mode tension**<br>leur référence minim|**Analogique 54**<br>**Mode tension**<br>um)|**Analogique 54**<br>**Mode courant**|**Entrée impulsions**<br>**29**|**Entrée impulsions 33**|
-|---|---|---|---|---|---|
-|Valeur référence minimum|Paramétre 6-14 V<br>al.ret./<br>Réf.bas.born.53|Paramétre 6-24 V<br>al.ret./<br>Réf.bas.born.54|Paramétre 6-24 Val.r<br>et./Réf.bas.born.54|Paramétre 5-52 Val.<br>ret./Réf.bas.born.29|Paramétre 5-57 Val.ret./<br>Réf.bas.born.33|
-|Valeur entrée minimum<br>P2 = (valeur d'entrée maximale,|Paramétre 6-10 Ec<br>h.min.U/born.53<br>[V]<br>valeur de référence|Paramétre 6-20 Ec<br>h.min.U/born.54<br>[V]<br>maximale)|Paramétre 6-22 Ech.<br>min.I/born.54[mA]|Paramétre 5-50 F.b<br>as born.29[Hz]|Paramétre 5-55 F.bas<br>born.33[Hz]|
-|Valeur de référence maximale|Paramétre 6-15 V<br>al.ret./<br>Réf.haut.born.53|Paramétre 6-25 V<br>al.ret./<br>Réf.haut.born.54|Paramétre 6-25 Val.r<br>et./Réf.haut.born.54|Paramétre 5-53 Val.<br>ret./Réf.haut.born.<br>29|Paramétre 5-58 Val.ret./<br>Réf.haut.born.33|
-|Valeur d'entrée maximale|Paramétre 6-11 Ec<br>h.max.U/born.53<br>[V]|Paramétre 6-21 Ec<br>h.max.U/born.54<br>[V]|Paramétre 6-23 Ech.<br>max.I/born.54[mA]|Paramétre 5-51 F.h<br>aute born.29[Hz]|Paramétre 5-56 F.haute<br>born.33[Hz]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Entrée</strong></th><th><strong>Analogique 53 Mode tension</strong></th><th><strong>Analogique 54 Mode tension</strong></th><th><strong>Analogique 54 Mode courant</strong></th><th><strong>Entrée impulsions 29</strong></th><th><strong>Entrée impulsions 33</strong></th></tr>
+<tr><td colspan="6">P1 = (valeur entrée minimum, valeur référence minimum)</td></tr>
+<tr><td>Valeur référence minimum</td><td>Paramétre 6-14 V al.ret./Réf.bas.born.53</td><td>Paramétre 6-24 V al.ret./Réf.bas.born.54</td><td>Paramétre 6-24 Val.r et./Réf.bas.born.54</td><td>Paramétre 5-52 Val. ret./Réf.bas.born.29</td><td>Paramétre 5-57 Val.ret./Réf.bas.born.33</td></tr>
+<tr><td>Valeur entrée minimum</td><td>Paramétre 6-10 Ec h.min.U/born.53 [V]</td><td>Paramétre 6-20 Ec h.min.U/born.54 [V]</td><td>Paramétre 6-22 Ech. min.I/born.54 [mA]</td><td>Paramétre 5-50 F.b as born.29 [Hz]</td><td>Paramétre 5-55 F.bas born.33 [Hz]</td></tr>
+<tr><td colspan="6">P2 = (valeur d'entrée maximale, valeur de référence maximale)</td></tr>
+<tr><td>Valeur de référence maximale</td><td>Paramétre 6-15 V al.ret./Réf.haut.born.53</td><td>Paramétre 6-25 V al.ret./Réf.haut.born.54</td><td>Paramétre 6-25 Val.r et./Réf.haut.born.54</td><td>Paramétre 5-53 Val. ret./Réf.haut.born. 29</td><td>Paramétre 5-58 Val.ret./Réf.haut.born.33</td></tr>
+<tr><td>Valeur d'entrée maximale</td><td>Paramétre 6-11 Ec h.max.U/born.53 [V]</td><td>Paramétre 6-21 Ec h.max.U/born.54 [V]</td><td>Paramétre 6-23 Ech. max.I/born.54 [mA]</td><td>Paramétre 5-51 F.h aute born.29 [Hz]</td><td>Paramétre 5-56 F.haute born.33 [Hz]</td></tr>
+</table>
+</div>
 
 **Tableau 2.5 Valeurs limites P1 et P2**
 

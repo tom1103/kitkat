@@ -40,9 +40,12 @@ The original language of this guide is English.
 
 **Table 1: Document and Software Versions**
 
-|**Edition**|**Remarks**|**Software version**|
-|---|---|---|
-|AU554619617010, version 0101|First release|7.00|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Edition</strong></th><th><strong>Remarks</strong></th><th><strong>Software version</strong></th></tr>
+<tr><td>AU554619617010, version 0101</td><td>First release</td><td>7.00</td></tr>
+</table>
+</div>
 
 ## 1.5 Product Overview
 

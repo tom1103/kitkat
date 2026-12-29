@@ -4,10 +4,13 @@
 
 Select an output to control the motor and cabinet heaters.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>220|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>220</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -15,14 +18,20 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select an output to control the motor fan.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+</table>
+</div>
 
 <span id="page-324"></span>
 
-|**Parameter Number:**|221|**Unit:**|–|
-|---|---|---|---|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>221</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -30,9 +39,12 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select an output to control the cabinet cooling fan.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>222|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>222</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>

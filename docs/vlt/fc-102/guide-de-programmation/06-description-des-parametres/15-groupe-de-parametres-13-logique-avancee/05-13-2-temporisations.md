@@ -4,10 +4,12 @@ Utiliser le résultat (vrai ou faux) des temporisations pour définir directemen
 
 ## 13-20 Tempo.contrôleur de logique avancé
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 0, tableau [10]|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|-3|
-|Type de données :|Timediff w/o DateID|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 0, tableau [10]</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Timediff w/o DateID</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la valeur de durée de la temporisation programmée (sortie faux). Une temporisation est fausse uniquement si elle est déclenchée par une action (c.-à-d. _[29] Start timer 1_ ) et jusqu’à l’expiration du temps.

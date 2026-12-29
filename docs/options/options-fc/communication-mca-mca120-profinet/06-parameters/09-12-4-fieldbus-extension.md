@@ -2,36 +2,42 @@
 
 ### 12-49 Ethernet Extended Status
 
-|**Default value:**|0hex|**Parameter type:**|Array [20]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0hex</td><td><strong>Parameter type:</strong></td><td>Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter provides extra information from Ethernet-based communication.
 
 **Table 27: Parameter Index**
 
-|**ID**|**Description**|
-|---|---|
-|[0]|Reserved.|
-|[1]|Reserved.|
-|[2]|Reserved.|
-|[3]|Reserved.|
-|[4]|Reserved.|
-|[5]|Reserved.|
-|[6]|Reserved.|
-|[7]|Reserved.|
-|[8]|Reserved.|
-|[9]|Reserved.|
-|[10]|Reserved.|
-|[11]|Reserved.|
-|[12]|Reserved.|
-|[13]|PROFINET telegram information.|
-|[14]|PROFINET telegram information.|
-|[15]|Reserved.|
-|[16]|Reserved.|
-|[17]|Reserved.|
-|[18]|Reserved.|
-|[19]|Reserved.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Reserved.</td></tr>
+<tr><td>[1]</td><td>Reserved.</td></tr>
+<tr><td>[2]</td><td>Reserved.</td></tr>
+<tr><td>[3]</td><td>Reserved.</td></tr>
+<tr><td>[4]</td><td>Reserved.</td></tr>
+<tr><td>[5]</td><td>Reserved.</td></tr>
+<tr><td>[6]</td><td>Reserved.</td></tr>
+<tr><td>[7]</td><td>Reserved.</td></tr>
+<tr><td>[8]</td><td>Reserved.</td></tr>
+<tr><td>[9]</td><td>Reserved.</td></tr>
+<tr><td>[10]</td><td>Reserved.</td></tr>
+<tr><td>[11]</td><td>Reserved.</td></tr>
+<tr><td>[12]</td><td>Reserved.</td></tr>
+<tr><td>[13]</td><td>PROFINET telegram information.</td></tr>
+<tr><td>[14]</td><td>PROFINET telegram information.</td></tr>
+<tr><td>[15]</td><td>Reserved.</td></tr>
+<tr><td>[16]</td><td>Reserved.</td></tr>
+<tr><td>[17]</td><td>Reserved.</td></tr>
+<tr><td>[18]</td><td>Reserved.</td></tr>
+<tr><td>[19]</td><td>Reserved.</td></tr>
+</table>
+</div>
 
 <span id="page-91"></span>

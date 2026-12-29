@@ -18,12 +18,15 @@ La fonction STO sur le variateur de fréquence est commandée via les bornes de 
 
 ![](_img/p0045-12.png){width=308px}
 
-|**Borne 37**|**Borne 38**|**Couple**|**Avertissement**<br>**ou alarme**|
-|---|---|---|---|
-|Sous tension<sup>1)</sup>|Sous tension|Oui<sup>2)</sup>|Pas d'avertis-<br>sements ou<br>d'alarmes|
-|Hors tension<sup>3)</sup>|Hors tension|Non|Avertissement/<br>alarme 68 : Safe<br>Torque Off|
-|Hors tension|Sous tension|Non|Alarme 188 : STO<br>Function Fault.|
-|Sous tension|Hors tension|Non|Alarme 188 : STO<br>Function Fault.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne 37</strong></th><th><strong>Borne 38</strong></th><th><strong>Couple</strong></th><th><strong>Avertissement ou alarme</strong></th></tr>
+<tr><td>Sous tension<sup>1)</sup></td><td>Sous tension</td><td>Oui<sup>2)</sup></td><td>Pas d'avertis-sements ou d'alarmes</td></tr>
+<tr><td>Hors tension<sup>3)</sup></td><td>Hors tension</td><td>Non</td><td>Avertissement/alarme 68 : Safe Torque Oﬀ</td></tr>
+<tr><td>Hors tension</td><td>Sous tension</td><td>Non</td><td>Alarme 188 : STO Function Fault.</td></tr>
+<tr><td>Sous tension</td><td>Hors tension</td><td>Non</td><td>Alarme 188 : STO Function Fault.</td></tr>
+</table>
+</div>
 
 **Tableau 6.1 Statut de la fonction STO**
 
@@ -141,10 +144,13 @@ Suivre les instructions du Tableau 6.2 pour désactiver la fonction STO et repre
 
 <span id="page-48"></span>
 
-|**Mode de**<br>**redémarr**<br>**age**|**Étapes à suivre pour**<br>**désactiver la STO et**<br>**reprendre le fonction-**<br>**nement normal**|**Configuration du mode**<br>**de redémarrage**|
-|---|---|---|
-|Redémarr<br>age<br>manuel|1. Appliquer à nouveau<br>la tension 24 V CC aux<br>bornes 37 et 38.<br>2. Créer un signal de<br>reset (via le bus de<br>terrain, une E/S<br>digitale ou la touche<br>[Reset]/[Off Reset] du<br>LCP).|Réglage par défaut.<br>Paramétre 5-19 Arrêt de<br>sécurité borne 37=[1]<br>Arrêt sécurité alarme|
-|Redémarr<br>age<br>automatiq<br>ue|Appliquer à nouveau la<br>tension 24 V CC aux<br>bornes 37 et 38.|Paramétre 5-19 Arrêt de<br>sécurité borne 37=[3]<br>Arrêt sécu avertiss.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Mode de redémarr age</strong></th><th><strong>Étapes à suivre pour désactiver la STO et reprendre le fonction-nement normal</strong></th><th><strong>Conﬁguration du mode de redémarrage</strong></th></tr>
+<tr><td>Redémarr age manuel</td><td>1. Appliquer à nouveau la tension 24 V CC aux bornes 37 et 38.<br>2. Créer un signal de reset (via le bus de terrain, une E/S digitale ou la touche [Reset]/[Oﬀ Reset] du LCP).</td><td>Réglage par défaut. Paramétre 5-19 Arrêt de sécurité borne 37 = [1] Arrêt sécurité alarme</td></tr>
+<tr><td>Redémarr age automatiq ue</td><td>Appliquer à nouveau la tension 24 V CC aux bornes 37 et 38.</td><td>Paramétre 5-19 Arrêt de sécurité borne 37= [3] Arrêt sécu avertiss.</td></tr>
+</table>
+</div>
 
 **Tableau 6.2 Désactivation de la fonction STO**
 
@@ -282,29 +288,31 @@ L'analyse des modes de défaillance, de leurs effets et de l'aide au diagnostic 
 
 - Une sortie de couple nulle correspond à l'état de sécurité.
 
-|Normes de sécrité|Sécurité des machines|ISO 13849-1, CEI 62061|
-|---|---|---|
-|u|Sécurité fonctionnelle|CEI 61508|
-|Fonction de sécurité|Safe Torque Off|CEI 61800-5-2|
-||**ISO 13849-1**||
-||Catégorie|Cat. 3|
-||Couverture du diagnostic (DC)|60 % (bas)|
-||Durée moyenne de fonctionnement<br>avant défaillance (MTTFD)|2 400 ans (haut)|
-||Niveau de performance|PL d|
-||**CEI 61508/CEI 61800-5-2/CEI 62061**<br>||
-||Niveau d’intégrité de sécurité|SIL2|
-||Probabilité de défaillance<br>dangereuse par heure (PFH) (mode<br>à forte sollicitation)|7.54E-9 (1/h)|
-||Probabilité de défaillance||
-|Performance de sécurité|dangereuse à la sollicitation (PFDavg<br>pour PTI = 20 ans) (mode à faible<br>sollicitation)|6.05E-4|
-||Pourcentage de défaillance en|Pour les pièces à double canal : > 84 %|
-||sécurité (SFF)|Pour les pièces à canal simple : > 99 %|
-||Tolérance aux défaillances du|Pour les pièces à double canal : HFT = 1|
-||matériel (HFT)|Pour les pièces à canal simple : HFT = 0|
-||Intervalle des essais de validité<sup>2)</sup><br>(PTI)|20 ans|
-||Défaillance de cause commune<br>(CCF)|β = 5 % ; βD= 5 %|
-||Intervalle des essais diagnostiques<br>(DTI)|160 ms|
-||Capacité du système|SC 2|
-|Temps de réaction<sup>1)</sup>|Temps de réponse de l’entrée à la<br>sortie|Boîtiers de tailles K1-K3 : 50 ms maximum<br>Boitiers de tailles K4 et K5 : 30 ms maximum|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td rowspan="2">Normes de sécurité</td><td>Sécurité des machines</td><td>ISO 13849-1, CEI 62061</td></tr>
+<tr><td>Sécurité fonctionnelle</td><td>CEI 61508</td></tr>
+<tr><td>Fonction de sécurité</td><td>Safe Torque Oﬀ</td><td>CEI 61800-5-2</td></tr>
+<tr><td rowspan="17">Performance de sécurité</td><td colspan="2"><strong>ISO 13849-1</strong></td></tr>
+<tr><td>Catégorie</td><td>Cat. 3</td></tr>
+<tr><td>Couverture du diagnostic (DC)</td><td>60 % (bas)</td></tr>
+<tr><td>Durée moyenne de fonctionnement avant défaillance (MTTFD)</td><td>2 400 ans (haut)</td></tr>
+<tr><td>Niveau de performance</td><td>PL d</td></tr>
+<tr><td colspan="2"><strong>CEI 61508/CEI 61800-5-2/CEI 62061</strong></td></tr>
+<tr><td>Niveau d’intégrité de sécurité</td><td>SIL2</td></tr>
+<tr><td>Probabilité de défaillance dangereuse par heure (PFH) (mode à forte sollicitation)</td><td>7.54E-9 (1/h)</td></tr>
+<tr><td>Probabilité de défaillance dangereuse à la sollicitation (PFDavg pour PTI = 20 ans) (mode à faible sollicitation)</td><td>6.05E-4</td></tr>
+<tr><td rowspan="2">Pourcentage de défaillance en sécurité (SFF)</td><td>Pour les pièces à double canal : &gt; 84 %</td></tr>
+<tr><td>Pour les pièces à canal simple : &gt; 99 %</td></tr>
+<tr><td rowspan="2">Tolérance aux défaillances du matériel (HFT)</td><td>Pour les pièces à double canal : HFT = 1</td></tr>
+<tr><td>Pour les pièces à canal simple : HFT = 0</td></tr>
+<tr><td>Intervalle des essais de validité<sup>2)</sup> (PTI)</td><td>20 ans</td></tr>
+<tr><td>Défaillance de cause commune (CCF)</td><td>β = 5 % ; βD = 5 %</td></tr>
+<tr><td>Intervalle des essais diagnostiques (DTI)</td><td>160 ms</td></tr>
+<tr><td>Capacité du système</td><td>SC 2</td></tr>
+<tr><td>Temps de réaction<sup>1)</sup></td><td>Temps de réponse de l’entrée à la sortie</td><td>Boîtiers de tailles K1-K3 : 50 ms maximum<br>Boitiers de tailles K4 et K5 : 30 ms maximum</td></tr>
+</table>
+</div>
 
 **Tableau 6.3 Caractéristiques techniques de la fonction STO**
 

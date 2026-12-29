@@ -30,26 +30,31 @@ Ne pas utiliser le variateur dans des applications qui ne sont pas conformes aux
 
 **Tableau 5: Fonctions de chaque composant**
 
-|**Zone**|**Composant**|**Fonctions**|
-|---|---|---|
-|1|Entrée réseau|Alimentation réseau CA du variateur.|
-|2|Filtre RFI|Le filtre RFI est utilisé pour répondre aux exigences réglementaires en matière de compatibilité élec-|
-|||tromagnétique.|
-|3|Redresseur|Le pont redresseur convertit l’entrée CA en courant CC pour alimenter l’onduleur.|
-|4|Bus CC|Le circuit du bus CC intermédiaire traite le courant CC.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Zone</strong></th><th><strong>Composant</strong></th><th><strong>Fonctions</strong></th></tr>
+<tr><td>1</td><td>Entrée réseau</td><td>Alimentation réseau CA du variateur.</td></tr>
+<tr><td>2</td><td>Filtre RFI</td><td>Le filtre RFI est utilisé pour répondre aux exigences réglementaires en matière de compatibilité élec-tromagnétique.</td></tr>
+<tr><td>3</td><td>Redresseur</td><td>Le pont redresseur convertit l’entrée CA en courant CC pour alimenter l’onduleur.</td></tr>
+<tr><td>4</td><td>Bus CC</td><td>Le circuit du bus CC intermédiaire traite le courant CC.</td></tr>
+</table>
+</div>
 
 <span id="page-17"></span>
 
 **Tableau 5: Fonctions de chaque composant** (suite)
 
-|**Zone**|**Composant**|**Fonctions**|
-|---|---|---|
-|5|Réactance CC<sup>(1)</sup>|• Filtre le courant du bus CC.<br>• Assure la protection contre les transitoires réseau.<br>• Réduit la valeur efficace (RMS) du courant.<br>• Augmente le facteur de puissance répercuté vers la ligne.<br>• Réduit les harmoniques sur l’entrée CA.|
-|6|Batterie de<br>condensateurs|• Stocke l’énergie CC.<br>• Assure une protection anti-panne pendant les courtes pertes de puissance.|
-|7|Hacheur de frei-<br>nage<sup>(2)</sup>|Le hacheur de freinage est utilisé sur le bus CC pour réguler la tension CC lorsque la charge renvoie<br>de l’énergie.|
-|8|Onduleur|Convertit le courant CC en une forme d’onde CA à modulation d’impulsions en durée (PWM) régulée<br>pour une sortie variable contrôlée du moteur.|
-|9|Sortie vers le mo-<br>teur|Alimentation de sortie triphasée régulée vers le moteur.|
-|10|Circuit de com-<br>mande|• La puissance d’entrée, le traitement interne, la sortie et le courant du moteur sont surveillés pour<br>assurer un fonctionnement et un contrôle efficaces.<br>• L’interface utilisateur et les ordres externes sont surveillés et mis en œuvre.<br>• La sortie d’état et le contrôle peuvent être assurés.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Zone</strong></th><th><strong>Composant</strong></th><th><strong>Fonctions</strong></th></tr>
+<tr><td>5</td><td>Réactance CC<sup>(1)</sup></td><td>• Filtre le courant du bus CC.<br>• Assure la protection contre les transitoires réseau.<br>• Réduit la valeur efficace (RMS) du courant.<br>• Augmente le facteur de puissance répercuté vers la ligne.<br>• Réduit les harmoniques sur l’entrée CA.</td></tr>
+<tr><td>6</td><td>Batterie de condensateurs</td><td>• Stocke l’énergie CC.<br>• Assure une protection anti-panne pendant les courtes pertes de puissance.</td></tr>
+<tr><td>7</td><td>Hacheur de frei-nage<sup>(2)</sup></td><td>Le hacheur de freinage est utilisé sur le bus CC pour réguler la tension CC lorsque la charge renvoie de l’énergie.</td></tr>
+<tr><td>8</td><td>Onduleur</td><td>Convertit le courant CC en une forme d’onde CA à modulation d’impulsions en durée (PWM) régulée pour une sortie variable contrôlée du moteur.</td></tr>
+<tr><td>9</td><td>Sortie vers le mo-teur</td><td>Alimentation de sortie triphasée régulée vers le moteur.</td></tr>
+<tr><td>10</td><td>Circuit de com-mande</td><td>• La puissance d’entrée, le traitement interne, la sortie et le courant du moteur sont surveillés pour assurer un fonctionnement et un contrôle efficaces.<br>• L’interface utilisateur et les ordres externes sont surveillés et mis en œuvre.<br>• La sortie d’état et le contrôle peuvent être assurés.</td></tr>
+</table>
+</div>
 
 _1) La réactance CC s’applique uniquement au coffret de taille MA05a._
 
@@ -203,16 +208,19 @@ l Le commutateur de terminaison RS485 doit être réglé sur ON si le variateur 
 
 l Ne pas actionner le commutateur de terminaison RS485 lorsque le variateur est sous tension.
 
-||1 2 3 4 5 6 7 8||e30bv088.10|||
-|---|---|---|---|---|---|
+|1 2 3 4 5 6 7 8|e30bv088.10|
+|---|---|
 
 **Illustration 7: Définition des broches du RJ45**
 
-|**1**||Alimentation 5 V||**2**|Alimentation 5 V|
-|---|---|---|---|---|---|
-|**3**||GND||**4**|RS485_P|
-|**5**||RS485_N||**6**|GND|
-|**7**||Réservé||**8**|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>1</strong></td><td>Alimentation 5 V</td><td><strong>2</strong></td><td>Alimentation 5 V</td></tr>
+<tr><td><strong>3</strong></td><td>GND</td><td><strong>4</strong></td><td>RS485_P</td></tr>
+<tr><td><strong>5</strong></td><td>RS485_N</td><td><strong>6</strong></td><td>GND</td></tr>
+<tr><td><strong>7</strong></td><td>Réservé</td><td><strong>8</strong></td><td>Réservé</td></tr>
+</table>
+</div>
 
 ### 3.5.3 Panneau de commande et panneau de commande 2.0 OP2
 
@@ -263,25 +271,31 @@ Voici une vue d’ensemble plus détaillée du panneau de commande 2.0 OP2 :
 
 **Tableau 7: Voyants de statut**
 
-|**Nom**|**Fonction**|
-|---|---|
-|MON|Actif : L’écran principal affiche l’état du variateur.|
-|PGM|Actif : Le variateur est en mode programmation.|
-|TOR|Actif : L’entraînement est en mode couple.|
-||Inactif : Le variateur est en mode vitesse.|
-|LOC|Actif : Le variateur est en mode local.|
-||Inactif : Le variateur est en mode distant.|
-|REV|Actif : Le variateur est en marche arrière.|
-||Inactif : Le variateur est en marche avant.|
-|ST2|Se reporter au .|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>MON</td><td>Actif : L’écran principal affiche l’état du variateur.</td></tr>
+<tr><td>PGM</td><td>Actif : Le variateur est en mode programmation.</td></tr>
+<tr><td rowspan="2">TOR</td><td>Actif : L’entraînement est en mode couple.</td></tr>
+<tr><td>Inactif : Le variateur est en mode vitesse.</td></tr>
+<tr><td rowspan="2">LOC</td><td>Actif : Le variateur est en mode local.</td></tr>
+<tr><td>Inactif : Le variateur est en mode distant.</td></tr>
+<tr><td rowspan="2">REV</td><td>Actif : Le variateur est en marche arrière.</td></tr>
+<tr><td>Inactif : Le variateur est en marche avant.</td></tr>
+<tr><td>ST2</td><td>Se reporter au .</td></tr>
+</table>
+</div>
 
 **Tableau 8: Témoins lumineux de fonctionnement**
 
-|**Nom**|**Fonction**|
-|---|---|
-|WARN|Allumé en permanence en cas d’avertissement.|
-|READY|Allumé en permanence lorsque le variateur est prêt.|
-|FAULT|Clignote en cas d’erreur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>WARN</td><td>Allumé en permanence en cas d’avertissement.</td></tr>
+<tr><td>READY</td><td>Allumé en permanence lorsque le variateur est prêt.</td></tr>
+<tr><td>FAULT</td><td>Clignote en cas d’erreur.</td></tr>
+</table>
+</div>
 
 **Tableau 9: Voyant de fonctionnement**
 
@@ -307,26 +321,32 @@ _2) Sélectionner la programmation process au paramètre_ P 6.6.2 Process actif 
 
 **Tableau 11: Description des éléments du panneau de commande**
 
-|**Légende**|**Nom de l’élément**|**Description**|
-|---|---|---|
-|1|Écran|Permet d’accéder au contenu et aux paramètres. L’écran fournit des informations détaillées sur<br>l’état du variateur.|
-|2|Home/Menu|• Bascule entre l’affichage d’état et le menu principal.<br>• Appuyer longuement pour accéder au menu de raccourcis permettant de lire et de modifier<br>rapidement les paramètres.|
-|3|Flèches et [OK]|• **Flèches**: Naviguer dans les différents écrans et menus, et régler les valeurs des paramètres.<br>• **[OK]**: Confirme les sélections et les données sur l’écran du panneau de commande.|
-|4|Info|Fournit des informations relatives au variateur en appuyant sur le bouton_Info_depuis la page<br>d’accueil, par exemple le type de variateur, le code du modèle commandé, le numéro de série du<br>variateur, la version de l’application.|
-|5|Arrêt/Reset|Arrête le fonctionnement du variateur.|
-|6|LED OFF|Le voyant présente les états suivants :<br>• **Allumé en continu :**Le voyant est dans cet état lorsque :<br>-Le variateur n’est pas en modulation et est en roue libre.<br>-Le signal d’arrêt ou de roue libre est appliqué. Les temps de rampe, les protections et les<br>fonctions d’arrêt peuvent prolonger cet état.<br>• **Inactif :**Le variateur fonctionne, un signal de démarrage est appliqué, et la sortie est active. Cela<br>inclut également la rampe, le fonctionnement sur référence et l’AMA.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Légende</strong></th><th><strong>Nom de l’élément</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Écran</td><td>Permet d’accéder au contenu et aux paramètres. L’écran fournit des informations détaillées sur l’état du variateur.</td></tr>
+<tr><td>2</td><td>Home/Menu</td><td>• Bascule entre l’affichage d’état et le menu principal.<br>• Appuyer longuement pour accéder au menu de raccourcis permettant de lire et de modifier rapidement les paramètres.</td></tr>
+<tr><td>3</td><td>Flèches et [OK]</td><td>• <strong>Flèches</strong> : Naviguer dans les différents écrans et menus, et régler les valeurs des paramètres.<br>• <strong>[OK]</strong> : Confirme les sélections et les données sur l’écran du panneau de commande.</td></tr>
+<tr><td>4</td><td>Info</td><td>Fournit des informations relatives au variateur en appuyant sur le bouton Info depuis la page d’accueil, par exemple le type de variateur, le code du modèle commandé, le numéro de série du variateur, la version de l’application.</td></tr>
+<tr><td>5</td><td>Arrêt/Reset</td><td>Arrête le fonctionnement du variateur.</td></tr>
+<tr><td>6</td><td>LED OFF</td><td>Le voyant présente les états suivants :<br>• <strong>Allumé en continu :</strong> Le voyant est dans cet état lorsque :<br>-Le variateur n’est pas en modulation et est en roue libre.<br>-Le signal d’arrêt ou de roue libre est appliqué. Les temps de rampe, les protections et les fonctions d’arrêt peuvent prolonger cet état.<br>• <strong>Inactif :</strong> Le variateur fonctionne, un signal de démarrage est appliqué, et la sortie est active. Cela inclut également la rampe, le fonctionnement sur référence et l’AMA.</td></tr>
+</table>
+</div>
 
 <span id="page-25"></span>
 
 **Tableau 11: Description des éléments du panneau de commande** (suite)
 
-|**Légende**|**Nom de l’élément**|**Description**|
-|---|---|---|
-|7|LED RUN|Le voyant présente les états suivants :<br>• **Actif :**Le variateur est en fonctionnement normal.<br>• **Inactif :**Le variateur s’est arrêté.<br>• **Clignotement :**Le voyant est dans cet état lorsque :<br>-Pendant le processus d’arrêt du moteur (rampe de décélération).<br>-Le variateur a reçu un ordre_RUN_, mais aucune fréquence en sortie.|
-|8|Run|Lance le fonctionnement du variateur.|
-|9|REM/LOC|Permet de passer de la commande distance à la commande locale.|
-|10|Retour|Permet de naviguer vers l’écran affiché précédemment ou vers un niveau de menu supérieur au<br>menu actuel.|
-|11|Indicateurs de statut<br>du variateur|Les LED correspondantes indiquent l’état du variateur.<br>• **[WARN]**: Un voyant jaune allumé en continu indique un avertissement.<br>• **[READY]**: Un voyant vert allumé en continu indique que le variateur est prêt.<br>• **[FAULT]**: Un voyant rouge clignotant indique un défaut.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Légende</strong></th><th><strong>Nom de l’élément</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>7</td><td>LED RUN</td><td>Le voyant présente les états suivants :<br>• <strong>Actif :</strong> Le variateur est en fonctionnement normal.<br>• <strong>Inactif :</strong> Le variateur s’est arrêté.<br>• <strong>Clignotement :</strong> Le voyant est dans cet état lorsque :<br>-Pendant le processus d’arrêt du moteur (rampe de décélération).<br>-Le variateur a reçu un ordre RUN, mais aucune fréquence en sortie.</td></tr>
+<tr><td>8</td><td>Run</td><td>Lance le fonctionnement du variateur.</td></tr>
+<tr><td>9</td><td>REM/LOC</td><td>Permet de passer de la commande distance à la commande locale.</td></tr>
+<tr><td>10</td><td>Retour</td><td>Permet de naviguer vers l’écran affiché précédemment ou vers un niveau de menu supérieur au menu actuel.</td></tr>
+<tr><td>11</td><td>Indicateurs de statut du variateur</td><td>Les LED correspondantes indiquent l’état du variateur.<br>• <strong>[WARN]</strong> : Un voyant jaune allumé en continu indique un avertissement.<br>• <strong>[READY]</strong> : Un voyant vert allumé en continu indique que le variateur est prêt.<br>• <strong>[FAULT]</strong> : Un voyant rouge clignotant indique un défaut.</td></tr>
+</table>
+</div>
 
 ### 3.5.6 Porte coulissante sur le cache du bornier
 
@@ -714,10 +734,13 @@ T = temps de cycle en secondes.
 
 **Tableau 12: Freinage en surcouple Niveau de couple**
 
-|Temps de cycle (s)|120|
-|---|---|
-|Cycle d’utilisation du freinage au couple de 100 %|Continu|
-|Cycle d’utilisation du freinage en surcouple (150/160 %)|40 %|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Temps de cycle (s)</td><td>120</td></tr>
+<tr><td>Cycle d’utilisation du freinage au couple de 100 %</td><td>Continu</td></tr>
+<tr><td>Cycle d’utilisation du freinage en surcouple (150/160 %)</td><td>40 %</td></tr>
+</table>
+</div>
 
 Danfoss propose des résistances de freinage avec des cycles d’utilisation de 10 et 40 %. Si un cycle d’utilisation de 10 % est appliqué, les résistances de freinage sont capables d’absorber la puissance de freinage pendant 10 % du temps de cycle. Les 90 % restants du temps de cycle sont utilisés pour évacuer la chaleur excédentaire.
 
@@ -736,10 +759,12 @@ Comme indiqué, la résistance de freinage dépend de la tension du bus CC (Udc)
 
 **Tableau 13: Seuil de la résistance de freinage**
 
-|**Taille**|**Frein actif Udc,br**|**Avertissement avant**|**Désactivation (arrêt)**|
-|---|---|---|---|
-|||**désactivation**||
-|3x380-480 V|770 V|800 V|800 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille</strong></th><th><strong>Frein actif Udc,br</strong></th><th><strong>Avertissement avant désactivation</strong></th><th><strong>Désactivation (arrêt)</strong></th></tr>
+<tr><td>3x380-480 V</td><td>770 V</td><td>800 V</td><td>800 V</td></tr>
+</table>
+</div>
 
 Le seuil peut être ajusté au paramètre P 3.2.2 Réduction de la tension du hacheur de freinage, avec une plage de 70 V.
 

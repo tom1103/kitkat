@@ -34,37 +34,43 @@ Le variateur VLT<sup>®</sup> 12-pulse est un variateur de fréquence à haute e
 
 - 4.2 Taille de boîtier en fonction de la puissance
 
-|||**Boîtiers disponibles**||
-|---|---|---|---|
-|**kW**<sup>**1)**</sup>|**HP**<sup>**1)**</sup>|**6 impulsions**|**12 impulsions**|
-|250|350|–|F8-F9|
-|315|450|E1-E2|F8-F9|
-|355|500|E1-E2|F8-F9|
-|400|550|E1-E2|F8-F9|
-|450|600|F1-F3|F10-F11|
-|500|650|F1-F3|F10-F11|
-|560|750|F1-F3|F10-F11|
-|630|900|F1-F3|F10-F11|
-|710|1000|F2-F4|F12-F13|
-|800|1200|F2-F4|F12-F13|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>kW<sup>1)</sup></strong></th><th rowspan="2"><strong>HP<sup>1)</sup></strong></th><th colspan="2"><strong>Boîtiers disponibles</strong></th></tr>
+<tr><td><strong>6 impulsions</strong></td><td><strong>12 impulsions</strong></td></tr>
+<tr><td>250</td><td>350</td><td>–</td><td>F8-F9</td></tr>
+<tr><td>315</td><td>450</td><td>E1-E2</td><td>F8-F9</td></tr>
+<tr><td>355</td><td>500</td><td>E1-E2</td><td>F8-F9</td></tr>
+<tr><td>400</td><td>550</td><td>E1-E2</td><td>F8-F9</td></tr>
+<tr><td>450</td><td>600</td><td>F1-F3</td><td>F10-F11</td></tr>
+<tr><td>500</td><td>650</td><td>F1-F3</td><td>F10-F11</td></tr>
+<tr><td>560</td><td>750</td><td>F1-F3</td><td>F10-F11</td></tr>
+<tr><td>630</td><td>900</td><td>F1-F3</td><td>F10-F11</td></tr>
+<tr><td>710</td><td>1000</td><td>F2-F4</td><td>F12-F13</td></tr>
+<tr><td>800</td><td>1200</td><td>F2-F4</td><td>F12-F13</td></tr>
+</table>
+</div>
 
 **Tableau 4.1 Dimensionnement puissance des boîtiers, 380-500 V**
 
 1) Tous les dimensionnements puissance sont pris à surcharge élevée. La sortie est mesurée à 400 V (kW) et 460 V (HP).
 
-|||**Boîtiers disponibles**||
-|---|---|---|---|
-|**kW**<sup>**1)**</sup>|**HP**<sup>**1)**</sup>|**6 impulsions**|**12 impulsions**|
-|355|400|E1-E2|F8-F9|
-|400|400|E1-E2|F8-F9|
-|500|500|E1-E2|F8-F9|
-|560|600|E1-E2|F8-F9|
-|630|650|F1-F3|F10-F11|
-|710|750|F1-F3|F10-F11|
-|800|950|F1-F3|F10-F11|
-|900|1050|F2-F4|F12-F13|
-|1000|1150|F2-F4|F12-F13|
-|1200|1350|F2-F4|F12-F13|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>kW<sup>1)</sup></strong></th><th rowspan="2"><strong>HP<sup>1)</sup></strong></th><th colspan="2"><strong>Boîtiers disponibles</strong></th></tr>
+<tr><td><strong>6 impulsions</strong></td><td><strong>12 impulsions</strong></td></tr>
+<tr><td>355</td><td>400</td><td>E1-E2</td><td>F8-F9</td></tr>
+<tr><td>400</td><td>400</td><td>E1-E2</td><td>F8-F9</td></tr>
+<tr><td>500</td><td>500</td><td>E1-E2</td><td>F8-F9</td></tr>
+<tr><td>560</td><td>600</td><td>E1-E2</td><td>F8-F9</td></tr>
+<tr><td>630</td><td>650</td><td>F1-F3</td><td>F10-F11</td></tr>
+<tr><td>710</td><td>750</td><td>F1-F3</td><td>F10-F11</td></tr>
+<tr><td>800</td><td>950</td><td>F1-F3</td><td>F10-F11</td></tr>
+<tr><td>900</td><td>1050</td><td>F2-F4</td><td>F12-F13</td></tr>
+<tr><td>1000</td><td>1150</td><td>F2-F4</td><td>F12-F13</td></tr>
+<tr><td>1200</td><td>1350</td><td>F2-F4</td><td>F12-F13</td></tr>
+</table>
+</div>
 
 **Tableau 4.2 Dimensionnement puissance des boîtiers, 525-690 V**
 
@@ -76,50 +82,53 @@ Le variateur à 12 impulsions fournit les mêmes avantages que le variateur à 6
 
 ## 4.3 Vue d'ensemble des boîtiers, 380-500 V
 
-|**Taille de boîtier**|**E1**|**E2**|
-|---|---|---|
-|**Dimensionnement puissance**<sup>1)</sup>|||
-|Sortie à 400 V (kW)|315–400|315–400|
-|Sortie à 460 V (HP)|450–550|450–550|
-|**Configuration frontale**|||
-|6 impulsions|S|S|
-|12 impulsions|–|–|
-|**Protection nominale**|||
-|IP|IP21/54|IP00|
-|Type UL|Type 1/12|Châssis|
-|**Options matérielles**<sup>3)</sup>|||
-|Canal de ventilation arrière en acier inoxydable|–|O|
-|Plaque de protection contre les pièces nues sous tension|O|–|
-|Appareil de chauffage et thermostat|–|–|
-|Éclairage de l'armoire avec prise|–|–|
-|Filtre RFI (classe A1)|O|O|
-|Bornes NAMUR|–|–|
-|IRM (dispositif de surveillance de la résistance d'isolation)|–|–|
-|RCM (dispositif de surveillance du courant résiduel)|–|–|
-|Hacheur de freinage (IGBT)|O|O|
-|Safe Torque Off|S|S|
-|Bornes régénératrices|O|O|
-|Bornes communes du moteur|–|–|
-|Arrêt d'urgence avec relais de sécurité Pilz|–|–|
-|Safe Torque Off avec relais de sécurité Pilz|–|–|
-|Sans LCP|–|–|
-|LCP graphique|S|S|
-|LCP numérique|O|O|
-|Fusibles|O|O|
-|Bornes de répartition de la charge|O|O|
-|Fusibles + bornes de répartition de la charge|O|O|
-|Sectionneur|O|O|
-|Disjoncteurs|–|–|
-|Contacteurs|–|–|
-|Démarreurs manuels|–|–|
-|Bornes protégées par fusible 30 A|–|–|
-|Alimentation 24 V CC (SMPS, 5 A)|O|O|
-|Surveillance de la température extérieure|–|–|
-|**Dimensions**|||
-|Hauteur, mm (po)|2 000 (78,8)|1 547 (60,9)|
-|Largeur, mm (po)|600 (23,6)|585 (23,0)|
-|Profondeur, mm (po)|494 (19,4)|498 (19,5)|
-|Poids, kg (lb)|270–313 (595–690)|234–277 (516–611)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>E1</strong></th><th><strong>E2</strong></th></tr>
+<tr><td colspan="3"><strong>Dimensionnement puissance</strong><sup>1)</sup></td></tr>
+<tr><td>Sortie à 400 V (kW)</td><td>315–400</td><td>315–400</td></tr>
+<tr><td>Sortie à 460 V (HP)</td><td>450–550</td><td>450–550</td></tr>
+<tr><td colspan="3"><strong>Conﬁguration frontale</strong></td></tr>
+<tr><td>6 impulsions</td><td>S</td><td>S</td></tr>
+<tr><td>12 impulsions</td><td>–</td><td>–</td></tr>
+<tr><td colspan="3"><strong>Protection nominale</strong></td></tr>
+<tr><td>IP</td><td>IP21/54</td><td>IP00</td></tr>
+<tr><td>Type UL</td><td>Type 1/12</td><td>Châssis</td></tr>
+<tr><td colspan="3"><strong>Options matérielles</strong><sup>3)</sup></td></tr>
+<tr><td>Canal de ventilation arrière en acier inoxydable</td><td>–</td><td>O</td></tr>
+<tr><td>Plaque de protection contre les pièces nues sous tension</td><td>O</td><td>–</td></tr>
+<tr><td>Appareil de chauﬀage et thermostat</td><td>–</td><td>–</td></tr>
+<tr><td>Éclairage de l'armoire avec prise</td><td>–</td><td>–</td></tr>
+<tr><td>Filtre RFI (classe A1)</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes NAMUR</td><td>–</td><td>–</td></tr>
+<tr><td>IRM (dispositif de surveillance de la résistance d'isolation)</td><td>–</td><td>–</td></tr>
+<tr><td>RCM (dispositif de surveillance du courant résiduel)</td><td>–</td><td>–</td></tr>
+<tr><td>Hacheur de freinage (IGBT)</td><td>O</td><td>O</td></tr>
+<tr><td>Safe Torque Oﬀ</td><td>S</td><td>S</td></tr>
+<tr><td>Bornes régénératrices</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes communes du moteur</td><td>–</td><td>–</td></tr>
+<tr><td>Arrêt d'urgence avec relais de sécurité Pilz</td><td>–</td><td>–</td></tr>
+<tr><td>Safe Torque Oﬀ avec relais de sécurité Pilz</td><td>–</td><td>–</td></tr>
+<tr><td>Sans LCP</td><td>–</td><td>–</td></tr>
+<tr><td>LCP graphique</td><td>S</td><td>S</td></tr>
+<tr><td>LCP numérique</td><td>O</td><td>O</td></tr>
+<tr><td>Fusibles</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes de répartition de la charge</td><td>O</td><td>O</td></tr>
+<tr><td>Fusibles + bornes de répartition de la charge</td><td>O</td><td>O</td></tr>
+<tr><td>Sectionneur</td><td>O</td><td>O</td></tr>
+<tr><td>Disjoncteurs</td><td>–</td><td>–</td></tr>
+<tr><td>Contacteurs</td><td>–</td><td>–</td></tr>
+<tr><td>Démarreurs manuels</td><td>–</td><td>–</td></tr>
+<tr><td>Bornes protégées par fusible 30 A</td><td>–</td><td>–</td></tr>
+<tr><td>Alimentation 24 V CC (SMPS, 5 A)</td><td>O</td><td>O</td></tr>
+<tr><td>Surveillance de la température extérieure</td><td>–</td><td>–</td></tr>
+<tr><td colspan="3"><strong>Dimensions</strong></td></tr>
+<tr><td>Hauteur, mm (po)</td><td>2 000 (78,8)</td><td>1 547 (60,9)</td></tr>
+<tr><td>Largeur, mm (po)</td><td>600 (23,6)</td><td>585 (23,0)</td></tr>
+<tr><td>Profondeur, mm (po)</td><td>494 (19,4)</td><td>498 (19,5)</td></tr>
+<tr><td>Poids, kg (lb)</td><td>270–313 (595–690)</td><td>234–277 (516–611)</td></tr>
+</table>
+</div>
 
 **Tableau 4.3 Variateurs E1-E2, 380-500 V**
 
@@ -131,50 +140,53 @@ Le variateur à 12 impulsions fournit les mêmes avantages que le variateur à 6
 
 <span id="page-15"></span>
 
-|**Taille de boîtier**|**F1**|**F2**|**F3**|**F4**|
-|---|---|---|---|---|
-|**Dimensionnement puissance**<sup>1)</sup>|||||
-|<br>Sortie à 400 V (kW)|315–400|450–500|315–400|450–500|
-|Sortie à 460 V (HP)|450–550|600–650|450–550|600–650|
-|**Configuration frontale**|||||
-|6 impulsions|S|S|S|S|
-|12 impulsions|–|–|–|–|
-|**Protection nominale**|||||
-|IP|IP21/54|IP21/54|IP21/54|IP21/54|
-|Type UL|Type 1/12|Type 1/12|Type 1/12|Type 1/12|
-|**Options matérielles**<sup>3)</sup>|||||
-|Canal de ventilation arrière en acier<br>inoxydable|O|O|O|O|
-|Plaque de protection contre les pièces<br>nues sous tension|–|–|–|–|
-|Appareil de chauffage et thermostat|O|O|O|O|
-|Éclairage de l'armoire avec prise|O|O|O|O|
-|Filtre RFI (classe A1)|–|–|O|O|
-|Bornes NAMUR|O|O|O|O|
-|IRM (dispositif de surveillance de la<br>résistance d'isolation)|–|–|O|O|
-|RCM (dispositif de surveillance du<br>courant résiduel)|–|–|O|O|
-|Hacheur de freinage (IGBT)|O|O|O|O|
-|Safe Torque Off|S|S|S|S|
-|Bornes régénératrices|O|O|O|O|
-|Bornes communes du moteur|O|O|O|O|
-|Arrêt d'urgence avec relais de sécurité<br>Pilz|–|–|O|O|
-|Safe Torque Off avec relais de sécurité<br>Pilz|O|O|O|O|
-|Sans LCP|–|–|–|–|
-|LCP graphique|S|S|S|S|
-|LCP numérique|–|–|–|–|
-|Fusibles|O|O|O|O|
-|Bornes de répartition de la charge|O|O|O|O|
-|Fusibles + bornes de répartition de la<br>charge|O|O|O|O|
-|Sectionneur|–|–|O|O|
-|Disjoncteurs|–|–|O|O|
-|Contacteurs|–|–|O|O|
-|Démarreurs manuels|O|O|O|O|
-|Bornes protégées par fusible 30 A|O|O|O|O|
-|Alimentation 24 V CC (SMPS, 5 A)|O|O|O|O|
-|Surveillance de la température extérieure|O|O|O|O|
-|**Dimensions**|||||
-|Hauteur, mm (po)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|
-|Largeur, mm (po)|1 400 (55,1)|1 800 (70,9)|2 000 (78,7)|2 400 (94,5)|
-|Profondeur, mm (po)|606 (23,9)|606 (23,9)|606 (23,9)|606 (23,9)|
-|Poids, kg (lb)|1 017 (2 242,1)|1 260 (2 777,9)|1 318 (2 905,7)|1 561 (3 441,5)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>F1</strong></th><th><strong>F2</strong></th><th><strong>F3</strong></th><th><strong>F4</strong></th></tr>
+<tr><td colspan="5"><strong>Dimensionnement puissance</strong><sup>1)</sup></td></tr>
+<tr><td>Sortie à 400 V (kW)</td><td>315–400</td><td>450–500</td><td>315–400</td><td>450–500</td></tr>
+<tr><td>Sortie à 460 V (HP)</td><td>450–550</td><td>600–650</td><td>450–550</td><td>600–650</td></tr>
+<tr><td colspan="5"><strong>Conﬁguration frontale</strong></td></tr>
+<tr><td>6 impulsions</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td>12 impulsions</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td colspan="5"><strong>Protection nominale</strong></td></tr>
+<tr><td>IP</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td></tr>
+<tr><td>Type UL</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td></tr>
+<tr><td colspan="5"><strong>Options matérielles</strong><sup>3)</sup></td></tr>
+<tr><td>Canal de ventilation arrière en acier inoxydable</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Plaque de protection contre les pièces nues sous tension</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Appareil de chauﬀage et thermostat</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Éclairage de l'armoire avec prise</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Filtre RFI (classe A1)</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes NAMUR</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>IRM (dispositif de surveillance de la résistance d'isolation)</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>RCM (dispositif de surveillance du courant résiduel)</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Hacheur de freinage (IGBT)</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Safe Torque Oﬀ</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td>Bornes régénératrices</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes communes du moteur</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Arrêt d'urgence avec relais de sécurité Pilz</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Safe Torque Oﬀ avec relais de sécurité Pilz</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Sans LCP</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>LCP graphique</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td>LCP numérique</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Fusibles</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes de répartition de la charge</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Fusibles + bornes de répartition de la charge</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Sectionneur</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Disjoncteurs</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Contacteurs</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Démarreurs manuels</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes protégées par fusible 30 A</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Alimentation 24 V CC (SMPS, 5 A)</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Surveillance de la température extérieure</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td colspan="5"><strong>Dimensions</strong></td></tr>
+<tr><td>Hauteur, mm (po)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td></tr>
+<tr><td>Largeur, mm (po)</td><td>1 400 (55,1)</td><td>1 800 (70,9)</td><td>2 000 (78,7)</td><td>2 400 (94,5)</td></tr>
+<tr><td>Profondeur, mm (po)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td></tr>
+<tr><td>Poids, kg (lb)</td><td>1 017 (2 242,1)</td><td>1 260 (2 777,9)</td><td>1 318 (2 905,7)</td><td>1 561 (3 441,5)</td></tr>
+</table>
+</div>
 
 **Tableau 4.4 Variateurs F1-F4, 380-500 V**
 
@@ -186,56 +198,61 @@ Le variateur à 12 impulsions fournit les mêmes avantages que le variateur à 6
 
 3) S = standard, O = en option, et un tiret indique que cette option n'est pas disponible.
 
-|**Taille de boîtier**<br>**Dimensionnement puissance**<sup>1)</sup>|**F8**|**F9**|**F10**|**F11**|**F12**|**F13**|
-|---|---|---|---|---|---|---|
-|<br>Sortie à 400 V (kW)|90–132|160–250|450–630|450–630|710–800|710–800|
-|Sortie à 460 V (HP)|125–200|250–350|600–900|600–900|1000–1200|1000–1200|
-|**Configuration frontale**|||||||
-|6 impulsions|–|–|–|–|–|–|
-|12 impulsions|S|S|S|S|S|S|
-|**Protection nominale**|||||||
-|IP|IP21/54|IP21/54|IP21/54|IP21/54|IP21/54|IP21/54|
-|NEMA|Type 1/12|Type 1/12|Type 1/12|Type 1/12|Type 1/12|Type 1/12|
-|**Options matérielles**<sup>2)</sup>|||||||
-|Canal de ventilation arrière en|||||||
-|acier inoxydable|–|–|–|–|–|–|
-|Plaque de protection contre<br>les pièces nues sous tension|–|–|–|–|–|–|
-|Appareil de chauffage et<br>thermostat|–|–|O|O|O|O|
-|Éclairage de l'armoire avec<br>prise|–|–|O|O|O|O|
-|Filtre RFI (classe A1)|–|O|–|–|O|O|
-|Bornes NAMUR|O|O|O|O|O|O|
-|IRM (dispositif de surveillance<br>de la résistance d'isolation)|–|O|–|–|O|O|
-|RCM (dispositif de surveillance<br>du courant résiduel)|–|O|–|–|O|O|
-|Hacheur de freinage (IGBT)|O|O|O|O|O|O|
-|Safe Torque Off|S|S|S|S|S|S|
-|Bornes régénératrices|–|–|–|–|–|–|
-|Bornes communes du moteur|–|–|O|O|O|O|
-|Arrêt d'urgence avec relais de<br>sécurité Pilz|–|–|–|–|–|–|
-|Safe Torque Off avec relais de<br>sécurité Pilz|O|O|O|O|O|O|
-|Sans LCP|–|–|–|–|–|–|
-|LCP graphique|S|S|S|S|S|S|
-|LCP numérique|–|–|–|–|–|–|
-|Fusibles|O|O|O|O|O|O|
-|Bornes de répartition de la<br>charge|–|–|–|–|–|–|
-|Fusibles + bornes de|–|–|–|–|–|–|
-|répartition de la charge|||||||
-|Sectionneur|–|O|O|O|O|O|
-|Disjoncteurs|–|–|–|–|–|–|
-|Contacteurs|–|–|–|–|–|–|
-|Démarreurs manuels|–|–|O|O|O|O|
-|Bornes protégées par fusible<br>30 A|–|–|O|O|O|O|
-|Alimentation 24 V CC (SMPS,<br>5 A)|O|O|O|O|O|O|
-|Surveillance de la température<br>extérieure|–|–|O|O|O|O|
-|**Dimensions**|||||||
-|Hauteur, mm (po)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>F8</strong></th><th><strong>F9</strong></th><th><strong>F10</strong></th><th><strong>F11</strong></th><th><strong>F12</strong></th><th><strong>F13</strong></th></tr>
+<tr><td colspan="7"><strong>Dimensionnement puissance</strong><sup>1)</sup></td></tr>
+<tr><td>Sortie à 400 V (kW)</td><td>90–132</td><td>160–250</td><td>450–630</td><td>450–630</td><td>710–800</td><td>710–800</td></tr>
+<tr><td>Sortie à 460 V (HP)</td><td>125–200</td><td>250–350</td><td>600–900</td><td>600–900</td><td>1000–1200</td><td>1000–1200</td></tr>
+<tr><td colspan="7"><strong>Conﬁguration frontale</strong></td></tr>
+<tr><td>6 impulsions</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>12 impulsions</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td colspan="7"><strong>Protection nominale</strong></td></tr>
+<tr><td>IP</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td></tr>
+<tr><td>NEMA</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td></tr>
+<tr><td colspan="7"><strong>Options matérielles</strong><sup>2)</sup></td></tr>
+<tr><td>Canal de ventilation arrière en acier inoxydable</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Plaque de protection contre les pièces nues sous tension</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Appareil de chauﬀage et thermostat</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Éclairage de l'armoire avec prise</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Filtre RFI (classe A1)</td><td>–</td><td>O</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes NAMUR</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>IRM (dispositif de surveillance de la résistance d'isolation)</td><td>–</td><td>O</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>RCM (dispositif de surveillance du courant résiduel)</td><td>–</td><td>O</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Hacheur de freinage (IGBT)</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Safe Torque Oﬀ</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td>Bornes régénératrices</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Bornes communes du moteur</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Arrêt d'urgence avec relais de sécurité Pilz</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Safe Torque Oﬀ avec relais de sécurité Pilz</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Sans LCP</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>LCP graphique</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td>LCP numérique</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Fusibles</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes de répartition de la charge</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Fusibles + bornes de répartition de la charge</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Sectionneur</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Disjoncteurs</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Contacteurs</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Démarreurs manuels</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes protégées par fusible 30 A</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Alimentation 24 V CC (SMPS, 5 A)</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Surveillance de la température extérieure</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td colspan="7"><strong>Dimensions</strong></td></tr>
+<tr><td>Hauteur, mm (po)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td></tr>
+</table>
+</div>
 
 <span id="page-17"></span>
 
-|**Taille de boîtier**|**F8**|**F9**|**F10**|**F11**|**F12**|**F13**|
-|---|---|---|---|---|---|---|
-|Largeur, mm (po)|800 (31,5)|1 400 (55,2)|1 600 (63,0)|2 400 (94,5)|2 000 (78,7)|2 800 (110,2)|
-|Profondeur, mm (po)|606 (23,9)|606 (23,9)|606 (23,9)|606 (23,9)|606 (23,9)|606 (23,9)|
-|Poids, kg (lb)|447 (985,5)|669 (1 474,9)|893 (1 968,8)|1 116 (2 460,4)|1 037 (2 286,4)|1 259 (2 775,7)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>F8</strong></th><th><strong>F9</strong></th><th><strong>F10</strong></th><th><strong>F11</strong></th><th><strong>F12</strong></th><th><strong>F13</strong></th></tr>
+<tr><td>Largeur, mm (po)</td><td>800 (31,5)</td><td>1 400 (55,2)</td><td>1 600 (63,0)</td><td>2 400 (94,5)</td><td>2 000 (78,7)</td><td>2 800 (110,2)</td></tr>
+<tr><td>Profondeur, mm (po)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td></tr>
+<tr><td>Poids, kg (lb)</td><td>447 (985,5)</td><td>669 (1 474,9)</td><td>893 (1 968,8)</td><td>1 116 (2 460,4)</td><td>1 037 (2 286,4)</td><td>1 259 (2 775,7)</td></tr>
+</table>
+</div>
 
 **Tableau 4.5 Variateurs F8-F13, 380-500 V**
 
@@ -245,57 +262,63 @@ Le variateur à 12 impulsions fournit les mêmes avantages que le variateur à 6
 
 ## 4.4 Vue d'ensemble des boîtiers, 525-690 V
 
-|**Taille de boîtier**|**E1**|**E2**|
-|---|---|---|
-|**Dimensionnement puissance**<sup>1)</sup>|||
-|Sortie à 690 V (kW)|355–560|355–560|
-|Sortie à 575 V (HP)|400–600|400–600|
-|**Configuration frontale**|||
-|6 impulsions|S|S|
-|12 impulsions|–|–|
-|**Protection nominale**|||
-|IP|IP21/54|IP00|
-|Type UL|Type 1/12|Châssis|
-|**Options matérielles**<sup>3)</sup>|||
-|Canal de ventilation arrière en acier inoxydable|–|O|
-|Plaque de protection contre les pièces nues sous tension|O|–|
-|Appareil de chauffage et thermostat|–|–|
-|Éclairage de l'armoire avec prise|–|–|
-|Filtre RFI (classe A1)|O|O|
-|Bornes NAMUR|–|–|
-|IRM (dispositif de surveillance de la résistance d'isolation)|–|–|
-|RCM (dispositif de surveillance du courant résiduel)|–|–|
-|Hacheur de freinage (IGBT)|O|O|
-|Safe Torque Off|S|S|
-|Bornes régénératrices|O|O|
-|Bornes communes du moteur|–|–|
-|Arrêt d'urgence avec relais de sécurité Pilz|–|–|
-|Safe Torque Off avec relais de sécurité Pilz|–|–|
-|Sans LCP|–|–|
-|LCP graphique|S|S|
-|LCP numérique|O|O|
-|Fusibles|O|O|
-|Bornes de répartition de la charge|O|O|
-|Fusibles + bornes de répartition de la charge|O|O|
-|Sectionneur|O|O|
-|Disjoncteurs|–|–|
-|Contacteurs|–|–|
-|Démarreurs manuels|–|–|
-|Bornes protégées par fusible 30 A|–|–|
-|Alimentation 24 V CC (SMPS, 5 A)|O|O|
-|Surveillance de la température extérieure|–|–|
-|**Dimensions**|||
-|Hauteur, mm (po)|2 000 (78,8)|1 547 (60,9)|
-|Largeur, mm (po)|600 (23,6)|585 (23,0)|
-|Profondeur, mm (po)|494 (19,4)|498 (19,5)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>E1</strong></th><th><strong>E2</strong></th></tr>
+<tr><td colspan="3"><strong>Dimensionnement puissance</strong><sup>1)</sup></td></tr>
+<tr><td>Sortie à 690 V (kW)</td><td>355–560</td><td>355–560</td></tr>
+<tr><td>Sortie à 575 V (HP)</td><td>400–600</td><td>400–600</td></tr>
+<tr><td colspan="3"><strong>Conﬁguration frontale</strong></td></tr>
+<tr><td>6 impulsions</td><td>S</td><td>S</td></tr>
+<tr><td>12 impulsions</td><td>–</td><td>–</td></tr>
+<tr><td colspan="3"><strong>Protection nominale</strong></td></tr>
+<tr><td>IP</td><td>IP21/54</td><td>IP00</td></tr>
+<tr><td>Type UL</td><td>Type 1/12</td><td>Châssis</td></tr>
+<tr><td colspan="3"><strong>Options matérielles</strong><sup>3)</sup></td></tr>
+<tr><td>Canal de ventilation arrière en acier inoxydable</td><td>–</td><td>O</td></tr>
+<tr><td>Plaque de protection contre les pièces nues sous tension</td><td>O</td><td>–</td></tr>
+<tr><td>Appareil de chauﬀage et thermostat</td><td>–</td><td>–</td></tr>
+<tr><td>Éclairage de l'armoire avec prise</td><td>–</td><td>–</td></tr>
+<tr><td>Filtre RFI (classe A1)</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes NAMUR</td><td>–</td><td>–</td></tr>
+<tr><td>IRM (dispositif de surveillance de la résistance d'isolation)</td><td>–</td><td>–</td></tr>
+<tr><td>RCM (dispositif de surveillance du courant résiduel)</td><td>–</td><td>–</td></tr>
+<tr><td>Hacheur de freinage (IGBT)</td><td>O</td><td>O</td></tr>
+<tr><td>Safe Torque Oﬀ</td><td>S</td><td>S</td></tr>
+<tr><td>Bornes régénératrices</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes communes du moteur</td><td>–</td><td>–</td></tr>
+<tr><td>Arrêt d'urgence avec relais de sécurité Pilz</td><td>–</td><td>–</td></tr>
+<tr><td>Safe Torque Oﬀ avec relais de sécurité Pilz</td><td>–</td><td>–</td></tr>
+<tr><td>Sans LCP</td><td>–</td><td>–</td></tr>
+<tr><td>LCP graphique</td><td>S</td><td>S</td></tr>
+<tr><td>LCP numérique</td><td>O</td><td>O</td></tr>
+<tr><td>Fusibles</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes de répartition de la charge</td><td>O</td><td>O</td></tr>
+<tr><td>Fusibles + bornes de répartition de la charge</td><td>O</td><td>O</td></tr>
+<tr><td>Sectionneur</td><td>O</td><td>O</td></tr>
+<tr><td>Disjoncteurs</td><td>–</td><td>–</td></tr>
+<tr><td>Contacteurs</td><td>–</td><td>–</td></tr>
+<tr><td>Démarreurs manuels</td><td>–</td><td>–</td></tr>
+<tr><td>Bornes protégées par fusible 30 A</td><td>–</td><td>–</td></tr>
+<tr><td>Alimentation 24 V CC (SMPS, 5 A)</td><td>O</td><td>O</td></tr>
+<tr><td>Surveillance de la température extérieure</td><td>–</td><td>–</td></tr>
+<tr><td colspan="3"><strong>Dimensions</strong></td></tr>
+<tr><td>Hauteur, mm (po)</td><td>2 000 (78,8)</td><td>1 547 (60,9)</td></tr>
+<tr><td>Largeur, mm (po)</td><td>600 (23,6)</td><td>585 (23,0)</td></tr>
+<tr><td>Profondeur, mm (po)</td><td>494 (19,4)</td><td>498 (19,5)</td></tr>
+</table>
+</div>
 
 <span id="page-18"></span>
 
 **Vue d'ensemble des produits**
 
-|**Taille de boîtier**|**E1**|**E2**|
-|---|---|---|
-|Poids, kg (lb)|263–313 (580–690)|221–277 (487–611)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>E1</strong></th><th><strong>E2</strong></th></tr>
+<tr><td>Poids, kg (lb)</td><td>263–313 (580–690)</td><td>221–277 (487–611)</td></tr>
+</table>
+</div>
 
 **Tableau 4.6 Variateurs E1-E2, 525-690 V**
 
@@ -305,55 +328,61 @@ Le variateur à 12 impulsions fournit les mêmes avantages que le variateur à 6
 
 3) S = standard, O = en option, et un tiret indique que cette option n'est pas disponible.
 
-|**Taille de boîtier**|**F1**|**F2**|**F3**|**F4**|
-|---|---|---|---|---|
-|**Dimensionnement puissance**<sup>1)</sup>|||||
-|Sortie à 690 V (kW)|630–800|900–1200|630–800|900–1200|
-|Sortie à 575 V (HP)|650–950|1050–1350|650–950|1050–1350|
-|**Configuration frontale**|||||
-|6 impulsions|S|S|S|S|
-|12 impulsions|–|–|–|–|
-|**Protection nominale**|||||
-|IP|IP21/54|IP21/54|IP21/54|IP21/54|
-|Type UL|Type 1/12|Type 1/12|Type 1/12|Type 1/12|
-|**Options matérielles**<sup>3)</sup>|||||
-|Canal de ventilation arrière en acier<br>inoxydable|O|O|O|O|
-|Plaque de protection contre les pièces<br>nues sous tension|–|–|–|–|
-|Appareil de chauffage et thermostat|O|O|O|O|
-|Éclairage de l'armoire avec prise|O|O|O|O|
-|Filtre RFI (classe A1)|–|–|O|O|
-|Bornes NAMUR|O|O|O|O|
-|IRM (dispositif de surveillance de la<br>résistance d'isolation)|–|–|O|O|
-|RCM (dispositif de surveillance du<br>courant résiduel)|–|–|O|O|
-|Hacheur de freinage (IGBT)|O|O|O|O|
-|Safe Torque Off|S|S|S|S|
-|Bornes régénératrices|O|O|O|O|
-|Bornes communes du moteur|O|O|O|O|
-|Arrêt d'urgence avec relais de sécurité<br>Pilz|–|–|O|O|
-|Safe Torque Off avec relais de sécurité<br>Pilz|O|O|O|O|
-|Sans LCP|–|–|–|–|
-|LCP graphique|S|S|S|S|
-|LCP numérique|–|–|–|–|
-|Fusibles|O|O|O|O|
-|Bornes de répartition de la charge|O|O|O|O|
-|Fusibles + bornes de répartition de la<br>charge|O|O|O|O|
-|Sectionneur|–|–|O|O|
-|Disjoncteurs|–|–|O|O|
-|Contacteurs|–|–|O|O|
-|Démarreurs manuels|O|O|O|O|
-|Bornes protégées par fusible 30 A|O|O|O|O|
-|Alimentation 24 V CC (SMPS, 5 A)|O|O|O|O|
-|Surveillance de la température extérieure|O|O|O|O|
-|**Dimensions**|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>F1</strong></th><th><strong>F2</strong></th><th><strong>F3</strong></th><th><strong>F4</strong></th></tr>
+<tr><td colspan="5"><strong>Dimensionnement puissance</strong><sup>1)</sup></td></tr>
+<tr><td>Sortie à 690 V (kW)</td><td>630–800</td><td>900–1200</td><td>630–800</td><td>900–1200</td></tr>
+<tr><td>Sortie à 575 V (HP)</td><td>650–950</td><td>1050–1350</td><td>650–950</td><td>1050–1350</td></tr>
+<tr><td colspan="5"><strong>Conﬁguration frontale</strong></td></tr>
+<tr><td>6 impulsions</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td>12 impulsions</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td colspan="5"><strong>Protection nominale</strong></td></tr>
+<tr><td>IP</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td></tr>
+<tr><td>Type UL</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td></tr>
+<tr><td colspan="5"><strong>Options matérielles</strong><sup>3)</sup></td></tr>
+<tr><td>Canal de ventilation arrière en acier inoxydable</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Plaque de protection contre les pièces nues sous tension</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Appareil de chauﬀage et thermostat</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Éclairage de l'armoire avec prise</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Filtre RFI (classe A1)</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes NAMUR</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>IRM (dispositif de surveillance de la résistance d'isolation)</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>RCM (dispositif de surveillance du courant résiduel)</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Hacheur de freinage (IGBT)</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Safe Torque Oﬀ</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td>Bornes régénératrices</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes communes du moteur</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Arrêt d'urgence avec relais de sécurité Pilz</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Safe Torque Oﬀ avec relais de sécurité Pilz</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Sans LCP</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>LCP graphique</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td>LCP numérique</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Fusibles</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes de répartition de la charge</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Fusibles + bornes de répartition de la charge</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Sectionneur</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Disjoncteurs</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Contacteurs</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Démarreurs manuels</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes protégées par fusible 30 A</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Alimentation 24 V CC (SMPS, 5 A)</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Surveillance de la température extérieure</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td colspan="5"><strong>Dimensions</strong></td></tr>
+</table>
+</div>
 
 <span id="page-19"></span>
 
-|**Taille de boîtier**|**F1**|**F2**|**F3**|**F4**|
-|---|---|---|---|---|
-|Hauteur, mm (po)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|
-|Largeur, mm (po)|1 400 (55,1)|1 800 (70,9)|2 000 (78,7)|2 400 (94,5)|
-|Profondeur, mm (po)|606 (23,9)|606 (23,9)|606 (23,9)|606 (23,9)|
-|Poids, kg (lb)|1 017 (2 242,1)|1 260 (2 777,9)|1 318 (2 905,7)|1 561 (3 441,5)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>F1</strong></th><th><strong>F2</strong></th><th><strong>F3</strong></th><th><strong>F4</strong></th></tr>
+<tr><td>Hauteur, mm (po)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td></tr>
+<tr><td>Largeur, mm (po)</td><td>1 400 (55,1)</td><td>1 800 (70,9)</td><td>2 000 (78,7)</td><td>2 400 (94,5)</td></tr>
+<tr><td>Profondeur, mm (po)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td></tr>
+<tr><td>Poids, kg (lb)</td><td>1 017 (2 242,1)</td><td>1 260 (2 777,9)</td><td>1 318 (2 905,7)</td><td>1 561 (3 441,5)</td></tr>
+</table>
+</div>
 
 **Tableau 4.7 Variateurs F1-F4, 525-690 V**
 
@@ -363,57 +392,63 @@ Le variateur à 12 impulsions fournit les mêmes avantages que le variateur à 6
 
 3) S = standard, O = en option, et un tiret indique que cette option n'est pas disponible.
 
-|**Taille de boîtier**|**F8**|**F9**|**F10**|**F11**|**F12**|**F13**|
-|---|---|---|---|---|---|---|
-|**Dimensionnement puissance**<sup>1)</sup>|||||||
-|Sortie à 690 V (kW)|355–560|355–560|630–800|630–800|900–1200|900–1200|
-|Sortie à 575 V (HP)|400–600|400–600|650–950|650–950|1050–1350|1050–1350|
-|**Configuration frontale**|||||||
-|6 impulsions|–|–|–|–|–|–|
-|12 impulsions|S|S|S|S|S|S|
-|**Protection nominale**|||||||
-|IP|IP21/54|IP21/54|IP21/54|IP21/54|IP21/54|IP21/54|
-|NEMA|Type 1/12|Type 1/12|Type 1/12|Type 1/12|Type 1/12|Type 1/12|
-|**Options matérielles**<sup>2)</sup>|||||||
-|Canal de ventilation arrière en<br>acier inoxydable|–|–|–|–|–|–|
-|Plaque de protection contre<br>les pièces nues sous tension|–|–|–|–|–|–|
-|Appareil de chauffage et<br>thermostat|–|–|O|O|O|O|
-|Éclairage de l'armoire avec<br>prise|–|–|O|O|O|O|
-|Filtre RFI (classe A1)|–|O|–|–|O|O|
-|Bornes NAMUR|O|O|O|O|O|O|
-|IRM (dispositif de surveillance<br>de la résistance d'isolation)|–|O|–|–|O|O|
-|RCM (dispositif de surveillance<br>du courant résiduel)|–|O|–|–|O|O|
-|Hacheur de freinage (IGBT)|O|O|O|O|O|O|
-|Safe Torque Off|S|S|S|S|S|S|
-|Bornes régénératrices|–|–|–|–|–|–|
-|Bornes communes du moteur|–|–|O|O|O|O|
-|Arrêt d'urgence avec relais de<br>sécurité Pilz|–|–|–|–|–|–|
-|Safe Torque Off avec relais de<br>sécurité Pilz|O|O|O|O|O|O|
-|Sans LCP|–|–|–|–|–|–|
-|LCP graphique|S|S|S|S|S|S|
-|LCP numérique|–|–|–|–|–|–|
-|Fusibles|O|O|O|O|O|O|
-|Bornes de répartition de la<br>charge|–|–|–|–|–|–|
-|Fusibles + bornes de<br>répartition de la charge|–|–|–|–|–|–|
-|Sectionneur|–|O|O|O|O|O|
-|Disjoncteurs|–|–|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>F8</strong></th><th><strong>F9</strong></th><th><strong>F10</strong></th><th><strong>F11</strong></th><th><strong>F12</strong></th><th><strong>F13</strong></th></tr>
+<tr><td colspan="7"><strong>Dimensionnement puissance</strong><sup>1)</sup></td></tr>
+<tr><td>Sortie à 690 V (kW)</td><td>355–560</td><td>355–560</td><td>630–800</td><td>630–800</td><td>900–1200</td><td>900–1200</td></tr>
+<tr><td>Sortie à 575 V (HP)</td><td>400–600</td><td>400–600</td><td>650–950</td><td>650–950</td><td>1050–1350</td><td>1050–1350</td></tr>
+<tr><td colspan="7"><strong>Conﬁguration frontale</strong></td></tr>
+<tr><td>6 impulsions</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>12 impulsions</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td colspan="7"><strong>Protection nominale</strong></td></tr>
+<tr><td>IP</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td><td>IP21/54</td></tr>
+<tr><td>NEMA</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td><td>Type 1/12</td></tr>
+<tr><td colspan="7"><strong>Options matérielles</strong><sup>2)</sup></td></tr>
+<tr><td>Canal de ventilation arrière en acier inoxydable</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Plaque de protection contre les pièces nues sous tension</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Appareil de chauﬀage et thermostat</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Éclairage de l'armoire avec prise</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Filtre RFI (classe A1)</td><td>–</td><td>O</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes NAMUR</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>IRM (dispositif de surveillance de la résistance d'isolation)</td><td>–</td><td>O</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>RCM (dispositif de surveillance du courant résiduel)</td><td>–</td><td>O</td><td>–</td><td>–</td><td>O</td><td>O</td></tr>
+<tr><td>Hacheur de freinage (IGBT)</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Safe Torque Oﬀ</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td>Bornes régénératrices</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Bornes communes du moteur</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Arrêt d'urgence avec relais de sécurité Pilz</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Safe Torque Oﬀ avec relais de sécurité Pilz</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Sans LCP</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>LCP graphique</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td><td>S</td></tr>
+<tr><td>LCP numérique</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Fusibles</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes de répartition de la charge</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Fusibles + bornes de répartition de la charge</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Sectionneur</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Disjoncteurs</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
 #### Vue d'ensemble des produits
 
-|**Taille de boîtier**|**F8**|**F9**|**F10**|**F11**|**F12**|**F13**|
-|---|---|---|---|---|---|---|
-|Contacteurs|–|–|–|–|–|–|
-|Démarreurs manuels|–|–|O|O|O|O|
-|Bornes protégées par fusible<br>30 A|–|–|O|O|O|O|
-|Alimentation 24 V CC (SMPS,<br>5 A)|O|O|O|O|O|O|
-|Surveillance de la température<br>extérieure|–|–|O|O|O|O|
-|**Dimensions**|||||||
-|Hauteur, mm (po)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|2 204 (86,8)|
-|Largeur, mm (po)|800 (31,5)|1 400 (55,1)|1 600 (63,0)|2 400 (94,5)|2 000 (78,7)|2 800 (110,2)|
-|Profondeur, mm (po)|606 (23,9)|606 (23,9)|606 (23,9)|606 (23,9)|606 (23,9)|606 (23,9)|
-|Poids, kg (lb)|447 (985,5)|669 (1 474,9)|893 (1 968,8)|1 116 (2 460,4)|1 037 (2 286,4)|1 259 (2 775,7)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>F8</strong></th><th><strong>F9</strong></th><th><strong>F10</strong></th><th><strong>F11</strong></th><th><strong>F12</strong></th><th><strong>F13</strong></th></tr>
+<tr><td>Contacteurs</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Démarreurs manuels</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Bornes protégées par fusible 30 A</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Alimentation 24 V CC (SMPS, 5 A)</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Surveillance de la température extérieure</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td colspan="7"><strong>Dimensions</strong></td></tr>
+<tr><td>Hauteur, mm (po)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td><td>2 204 (86,8)</td></tr>
+<tr><td>Largeur, mm (po)</td><td>800 (31,5)</td><td>1 400 (55,1)</td><td>1 600 (63,0)</td><td>2 400 (94,5)</td><td>2 000 (78,7)</td><td>2 800 (110,2)</td></tr>
+<tr><td>Profondeur, mm (po)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td><td>606 (23,9)</td></tr>
+<tr><td>Poids, kg (lb)</td><td>447 (985,5)</td><td>669 (1 474,9)</td><td>893 (1 968,8)</td><td>1 116 (2 460,4)</td><td>1 037 (2 286,4)</td><td>1 259 (2 775,7)</td></tr>
+</table>
+</div>
 
 **Tableau 4.8 Variateurs F8-F13, 525-690 V**
 
@@ -423,27 +458,30 @@ Le variateur à 12 impulsions fournit les mêmes avantages que le variateur à 6
 
 ## 4.5 Disponibilité du kit
 
-|**Description du kit**<sup>**1)**</sup>|**E1**|**E2**|**F1**|**F2**|**F3**|**F4**|**F8**|**F9**|**F10**|**F11**|**F12**|**F13**|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|USB dans la porte|O|–|O|O|O|O|O|O|O|O|O|O|
-|LCP numérique|O|O|O|O|O|O|O|O|O|O|O|O|
-|LCP graphique<sup>2)</sup>|O|O|O|O|O|O|O|O|O|O|O|O|
-|Câble LCP, 3 m (9 pi)|O|O|O|O|O|O|O|O|O|O|O|O|
-|Kit de montage du LCP numérique<br>(LCP, fixations, joint et câble)|O|O|O|O|O|O|O|O|O|O|O|O|
-|Kit de montage du LCP graphique<br>(LCP, fixations, joint et câble)|O|O|O|O|O|O|O|O|O|O|O|O|
-|Kit de montage pour tous les LCP<br>(fixations, joint et câble)|O|O|O|O|O|O|O|O|O|O|O|O|
-|Entrée supérieure des câbles du moteur|–|–|O|O|O|O|O|O|O|O|O|O|
-|Entrée supérieure des câbles secteur|–|–|O|O|O|O|O|O|O|O|O|O|
-|Entrée supérieure des câbles secteur avec<br>sectionneur|–|–|–|–|O|O|–|–|–|–|–|–|
-|Entrée supérieure des câbles du bus de terrain|–|O|–|–|–|–|–|–|–|–|–|–|
-|Bornes communes du moteur|–|–|O|O|O|O|–|–|–|–|–|–|
-|Boîtier NEMA 3R|–|O|–|–|–|–|–|–|–|–|–|–|
-|Socle|O|O|–|–|–|–|–|–|–|–|–|–|
-|Plaque d'options d'entrée|O|O|–|–|–|–|–|–|–|–|–|–|
-|Conversion IP20|–|O|–|–|–|–|–|–|–|–|–|–|
-|Refroidissement (uniquement) par sortie haute|–|O|–|–|–|–|–|–|–|–|–|–|
-|Refroidissement par le canal arrière (entrée par<br>l'arrière/sortie par l'arrière)|O|O|O|O|O|O|O|O|O|O|O|O|
-|Refroidissement par le canal arrière (entrée par le<br>bas/sortie par le haut)|–|O|–|–|–|–|–|–|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description du kit<sup>1)</sup></strong></th><th><strong>E1</strong></th><th><strong>E2</strong></th><th><strong>F1</strong></th><th><strong>F2</strong></th><th><strong>F3</strong></th><th><strong>F4</strong></th><th><strong>F8</strong></th><th><strong>F9</strong></th><th><strong>F10</strong></th><th><strong>F11</strong></th><th><strong>F12</strong></th><th><strong>F13</strong></th></tr>
+<tr><td>USB dans la porte</td><td>O</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>LCP numérique</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>LCP graphique<sup>2)</sup></td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Câble LCP, 3 m (9 pi)</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Kit de montage du LCP numérique<br>(LCP, ﬁxations, joint et câble)</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Kit de montage du LCP graphique<br>(LCP, ﬁxations, joint et câble)</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Kit de montage pour tous les LCP<br>(ﬁxations, joint et câble)</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Entrée supérieure des câbles du moteur</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Entrée supérieure des câbles secteur</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Entrée supérieure des câbles secteur avec sectionneur</td><td>–</td><td>–</td><td>–</td><td>–</td><td>O</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Entrée supérieure des câbles du bus de terrain</td><td>–</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Bornes communes du moteur</td><td>–</td><td>–</td><td>O</td><td>O</td><td>O</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Boîtier NEMA 3R</td><td>–</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Socle</td><td>O</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Plaque d'options d'entrée</td><td>O</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Conversion IP20</td><td>–</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Refroidissement (uniquement) par sortie haute</td><td>–</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Refroidissement par le canal arrière (entrée par l'arrière/sortie par l'arrière)</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>Refroidissement par le canal arrière (entrée par le bas/sortie par le haut)</td><td>–</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 4.9 Kits disponibles pour les boîtiers E1-E2, F1-F4 et F8-F13**
 

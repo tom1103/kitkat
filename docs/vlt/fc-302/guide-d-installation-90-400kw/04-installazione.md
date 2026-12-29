@@ -224,11 +224,14 @@ Assicurarsi che gli elementi forniti e le informazioni sull'etichetta corrispond
 
 Figura **1: Esempio di etichetta di un prodotto**
 
-|1|Codice|2<br>Codice articolo e numero seriale|
-|---|---|---|
-|3|Potenza nominale|4<br>Tensione, frequenza e corrente di ingresso/uscita|
-|5|Grado di protezione contenitore|6<br>Dimensioni meccaniche|
-|7|Codice 2D|8<br>Etichetta del prodotto con tempo di scarica|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Codice</td><td>2</td><td>Codice articolo e numero seriale</td></tr>
+<tr><td>3</td><td>Potenza nominale</td><td>4</td><td>Tensione, frequenza e corrente di ingresso/uscita</td></tr>
+<tr><td>5</td><td>Grado di protezione contenitore</td><td>6</td><td>Dimensioni meccaniche</td></tr>
+<tr><td>7</td><td>Codice 2D</td><td>8</td><td>Etichetta del prodotto con tempo di scarica</td></tr>
+</table>
+</div>
 
 ## 1.8 Impianto conforme ai requisiti EMC
 

@@ -20,9 +20,12 @@ Refer to the appropriate guides for more information about master-to-master comm
 
 This manual is regularly reviewed and updated. All suggestions for improvement are welcome.
 
-|**Edition**|**Remarks**|**Software version**|
-|---|---|---|
-|AQ283728700891, version 13|Security Administration Tool added.|6.3X|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Edition</strong></th><th><strong>Remarks</strong></th><th><strong>Software version</strong></th></tr>
+<tr><td>AQ283728700891, version 13</td><td>Security Administration Tool added.</td><td>6.3X</td></tr>
+</table>
+</div>
 
 ## 1.3 Intended Use
 

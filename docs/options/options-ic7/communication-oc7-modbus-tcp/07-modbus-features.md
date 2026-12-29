@@ -4,11 +4,14 @@
 
 **Table 34: Supported Object Types**
 
-|**Object type**|**Access**|**Size**|
-|---|---|---|
-|Coil|Read/write|1 bit|
-|Input register|Read only|16 bits|
-|Holding register|Read/write|16 bits|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Object type</strong></th><th><strong>Access</strong></th><th><strong>Size</strong></th></tr>
+<tr><td>Coil</td><td>Read/write</td><td>1 bit</td></tr>
+<tr><td>Input register</td><td>Read only</td><td>16 bits</td></tr>
+<tr><td>Holding register</td><td>Read/write</td><td>16 bits</td></tr>
+</table>
+</div>
 
 ## 7.2 Function Codes
 
@@ -20,18 +23,21 @@ The function code of a message frame contains 8 bits. Valid codes are in the ran
 
 **Table 35: Supported Function Codes**
 
-|**Function**|**code**|**Object type**|**Access type**|**Address range**|
-|---|---|---|---|---|
-|**Dec**|**Hex**||||
-|1|1|Read coils|Discrete (1 bit)|00001–09999|
-|3|3|Read multiple holding registers|Register (16 bit)|40001–49999|
-|4|4|Read input registers|Register (16 bit)|30001–39999|
-|5|5|Write single coils|Discrete (1 bit)|00001–09999|
-|6|6|Write single holding register|Register (16 bit)|40001–49999|
-|15|F|Write multiple coils|Discrete (1 bit)|00001–09999|
-|16|10|Write multiple holding registers|Register (16 bit)|40001–49999|
-|23|17|Read/write multiple registers|Register (16 bit)|40001–49999|
-|43|28|Read device ident|MEI|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Function code</strong></th><th rowspan="2"><strong>Object type</strong></th><th rowspan="2"><strong>Access type</strong></th><th rowspan="2"><strong>Address range</strong></th></tr>
+<tr><td><strong>Dec</strong></td><td><strong>Hex</strong></td></tr>
+<tr><td>1</td><td>1</td><td>Read coils</td><td>Discrete (1 bit)</td><td>00001–09999</td></tr>
+<tr><td>3</td><td>3</td><td>Read multiple holding registers</td><td>Register (16 bit)</td><td>40001–49999</td></tr>
+<tr><td>4</td><td>4</td><td>Read input registers</td><td>Register (16 bit)</td><td>30001–39999</td></tr>
+<tr><td>5</td><td>5</td><td>Write single coils</td><td>Discrete (1 bit)</td><td>00001–09999</td></tr>
+<tr><td>6</td><td>6</td><td>Write single holding register</td><td>Register (16 bit)</td><td>40001–49999</td></tr>
+<tr><td>15</td><td>F</td><td>Write multiple coils</td><td>Discrete (1 bit)</td><td>00001–09999</td></tr>
+<tr><td>16</td><td>10</td><td>Write multiple holding registers</td><td>Register (16 bit)</td><td>40001–49999</td></tr>
+<tr><td>23</td><td>17</td><td>Read/write multiple registers</td><td>Register (16 bit)</td><td>40001–49999</td></tr>
+<tr><td>43</td><td>28</td><td>Read device ident</td><td>MEI</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-46"></span>
 
@@ -45,23 +51,28 @@ The Read Device Identity function code is for reading the device manifest data v
 
 **Table 36: Request Structure**
 
-|Function code|0x2B|
-|---|---|
-|MEI type|0x0E|
-|MEI type specific data|Object ID|
-||SeeTable<br>37<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Function code</td><td>0x2B</td></tr>
+<tr><td>MEI type</td><td>0x0E</td></tr>
+<tr><td>MEI type specific data</td><td>Object ID<br>See Table 37.</td></tr>
+</table>
+</div>
 
 **Table 37: Object IDs**
 
-|**Object ID**|**Object name/description**|**Type**|
-|---|---|---|
-|0x00|VendorName|ASCII String|
-|0x01|ProductCode|ASCII String|
-|0x02|MajorMinorRevision|ASCII String|
-|0x03|VendoreUrl|ASCII String|
-|0x04|ProductName|ASCII String|
-|0x05|ModelName|ASCII String|
-|0x06|UserApplicationName|ASCII String|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Object ID</strong></th><th><strong>Object name/description</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>0x00</td><td>VendorName</td><td>ASCII String</td></tr>
+<tr><td>0x01</td><td>ProductCode</td><td>ASCII String</td></tr>
+<tr><td>0x02</td><td>MajorMinorRevision</td><td>ASCII String</td></tr>
+<tr><td>0x03</td><td>VendoreUrl</td><td>ASCII String</td></tr>
+<tr><td>0x04</td><td>ProductName</td><td>ASCII String</td></tr>
+<tr><td>0x05</td><td>ModelName</td><td>ASCII String</td></tr>
+<tr><td>0x06</td><td>UserApplicationName</td><td>ASCII String</td></tr>
+</table>
+</div>
 
 <span id="page-47"></span>
 

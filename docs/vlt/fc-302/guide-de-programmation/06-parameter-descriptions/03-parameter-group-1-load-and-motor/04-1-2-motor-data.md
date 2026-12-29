@@ -18,10 +18,13 @@ The following parameters have no effect when parameter 1-10 Motor Construction i
 
 ### 1-20 Motor Power [kW]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.09 - 3000.00 kW|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|1|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.09 - 3000.00 kW</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: This parameter cannot be adjusted while the motor is running.
 
@@ -29,19 +32,25 @@ Enter the nominal motor power in kW according to the motor nameplate data. The d
 
 ### 1-21 Motor Power [HP]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.09 - 3000.00 hp|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.09 - 3000.00 hp</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Enter the nominal motor power in hp according to the motor nameplate data. The default value corresponds to the nominal rated output of the drive. This parameter is visible in the LCP if parameter 0-03 Regional Settings is set to [1] North America.
 
 ### 1-22 Motor Voltage
 
-|**Default value:**|Size related|**Parameter type:**|Range, 10 - 1000 V|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 10 - 1000 V</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 <span id="page-91"></span>
 
@@ -83,10 +92,13 @@ Enter the nominal motor voltage according to the motor nameplate data. The defau
 
 ### 1-23 Motor Frequency
 
-|**Default value:**|–|**Parameter type:**|Range, 5 - 1000 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Range, 5 - 1000 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: From software version 6.72 onwards, the output frequency of the drive is limited to 590 Hz.
 
@@ -130,10 +142,13 @@ Select the motor frequency value from the motor nameplate data. If a value other
 
 ### 1-24 Motor Current
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.10 - 10000.00 A|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.10 - 10000.00 A</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 <span id="page-93"></span>
 
@@ -169,10 +184,13 @@ Enter the nominal motor current value from the motor nameplate data. The data is
 
 ### 1-25 Motor Nominal Speed
 
-|**Default value:**|Size related|**Parameter type:**|Range, 10 - 60000 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 10 - 60000 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: This parameter cannot be adjusted while the motor is running.
 
@@ -182,10 +200,13 @@ Enter the nominal motor speed value from the motor nameplate data. The data is u
 
 ### 1-26 Motor Cont. Rated Torque
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.1 - 10000.0 Nm|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.1 - 10000.0 Nm</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: Changing this parameter sets certain other parameters to their default settings.
 
@@ -195,10 +216,13 @@ Enter the value from the motor nameplate data. The default value corresponds to 
 
 ### 1-29 Automatic Motor Adaptation (AMA)
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: This parameter cannot be adjusted while the motor is running.
 
@@ -206,25 +230,27 @@ The AMA function optimizes dynamic motor performance by automatically optimizing
 
 NOTE: Ensure that a value is set in parameter 14-43 Motor Cosphi before running AMA II.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off||
-|[1]|Enable complete AMA|Performs<br>l<br>AMA of the stator resistance Rs<br>l<br>The rotor resistance Rr|
-|||l<br>The stator leakage reactance X1|
-|||l<br>The rotor leakage reactance X2|
-|||l<br>The main reactance Xh<br>Do**not**select this option if an LC filter is used between the drive<br>and the motor. For best performance, it is recommended to obtain<br>the advanced motor data from the motor manufacturer to enter<br>into parameter1-31 Rotor Resistance (Rr)through parameter1-36<br>Iron Loss Resistance (Rfe). Complete AMA cannot be performed on<br>permanent magnet motors.|
-|[2]|Enable Reduced AMA|Performs a reduced AMA of the stator resistance Rsin the system<br>only. This option is available for standard asynchronous motors<br>and non-salient PM motors.|
-|[3]|Enable reduced AMA II|Performs AMA of the stator resistance Rs, the rotor resistance Rr,<br>the stator leakage reactance X1, the rotor leakage reactance X21,<br>and the main reactance Xh.|
-|[4]|Enable reduced AMA II|Performs a reduced AMA of the stator resistance Rsin the system<br>only. Select this option if an LC filter is used between the drive and<br>the motor. The AMA II is a variant of AMA, based on the principles<br>of the torque calibration. It is recommended for special motors|
-|||(for example S3) and high-power motors.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td></td></tr>
+<tr><td>[1]</td><td>Enable complete AMA</td><td>Performs<br>• AMA of the stator resistance Rs<br>• The rotor resistance Rr<br>• The stator leakage reactance X1<br>• The rotor leakage reactance X2<br>• The main reactance Xh<br>Do <strong>not</strong> select this option if an LC filter is used between the drive and the motor. For best performance, it is recommended to obtain the advanced motor data from the motor manufacturer to enter into parameter 1-31 Rotor Resistance (Rr) through parameter 1-36 Iron Loss Resistance (Rfe). Complete AMA cannot be performed on permanent magnet motors.</td></tr>
+<tr><td>[2]</td><td>Enable Reduced AMA</td><td>Performs a reduced AMA of the stator resistance Rs in the system only. This option is available for standard asynchronous motors and non-salient PM motors.</td></tr>
+<tr><td>[3]</td><td>Enable reduced AMA II</td><td>Performs AMA of the stator resistance Rs, the rotor resistance Rr, the stator leakage reactance X1, the rotor leakage reactance X21, and the main reactance Xh.</td></tr>
+<tr><td>[4]</td><td>Enable reduced AMA II</td><td>Performs a reduced AMA of the stator resistance Rs in the system only. Select this option if an LC filter is used between the drive and the motor. The AMA II is a variant of AMA, based on the principles of the torque calibration. It is recommended for special motors (for example S3) and high-power motors.</td></tr>
+</table>
+</div>
 
 <span id="page-95"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[5]|Enable rotating AMA II|Performs rotation with 60% of nominal speed in Flux Sensorless<br>with soft PID independent of selection in parameter1-01 Motor<br>Control Principle. Measures Back EMF on PM motors and re-<br>measures main reactance (Xh) on induction motors. Ensure that<br>the motor poles specified in parameter1-39 Motor Polesare<br>correct for accurate back EMF measurement.|
-|[6]|Enable 360° turn OL|**Sensorless:**Performs a 360° test run in sensorless mode to verify<br>the number of motor poles specified in parameter1-39 Motor<br>Poles.<br>**Closed loop:**Performs a 360° test run in sensorless mode to test<br>the encoder before running in closed loop. The speed is set in<br>parameter3-19 Jog Speed [RPM]. During the test run, the direction<br>of rotation is verified and the number of pulses per revolution<br>is verified to match the configuration in parameter group_17-**_<br>_Motor Feedb. Option_or parameter group_5-** Digital In/Out_based<br>on the selected encoder.<br>After completing the 360° test run, either of the following<br>messages are shown:<br>l<br>Encoder/Resolver OK<br>l<br>Encoder/Resolver Fail<br>l<br>Encoder/Resolver Inverted<br>l<br>Encoder/Resolver resolution/poles low<br>l<br>Encoder/Resolver resolution/poles high<br>The parameter1-41 Motor Angle Offsetis automatically set when<br>using PM motor and absolute encoder or resolver.|
-|[7]|Enable inertia run|Use this option to ramp up in the mode as specified in parameter<br>1-01 Motor Control Principle. Measured inertia is set in parameter<br>1-69 System Inertiaand parameter7-08 Speed PID Feed Forward<br>Factoris set to 90%.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[5]</td><td>Enable rotating AMA II</td><td>Performs rotation with 60% of nominal speed in Flux Sensorless with soft PID independent of selection in parameter 1-01 Motor Control Principle. Measures Back EMF on PM motors and re-measures main reactance (Xh) on induction motors. Ensure that the motor poles specified in parameter 1-39 Motor Poles are correct for accurate back EMF measurement.</td></tr>
+<tr><td>[6]</td><td>Enable 360° turn OL</td><td><strong>Sensorless:</strong> Performs a 360° test run in sensorless mode to verify the number of motor poles specified in parameter 1-39 Motor Poles.<br><strong>Closed loop:</strong> Performs a 360° test run in sensorless mode to test the encoder before running in closed loop. The speed is set in parameter 3-19 Jog Speed [RPM]. During the test run, the direction of rotation is verified and the number of pulses per revolution<br>is verified to match the configuration in parameter group 17-** Motor Feedb. Option or parameter group 5-** Digital In/Out based on the selected encoder.<br>After completing the 360° test run, either of the following messages are shown:<br>• Encoder/Resolver OK<br>• Encoder/Resolver Fail<br>• Encoder/Resolver Inverted<br>• Encoder/Resolver resolution/poles low<br>• Encoder/Resolver resolution/poles high<br>The parameter 1-41 Motor Angle Offset is automatically set when using PM motor and absolute encoder or resolver.</td></tr>
+<tr><td>[7]</td><td>Enable inertia run</td><td>Use this option to ramp up in the mode as specified in parameter 1-01 Motor Control Principle. Measured inertia is set in parameter 1-69 System Inertia and parameter 7-08 Speed PID Feed Forward Factor is set to 90%.</td></tr>
+</table>
+</div>
 
 NOTE:
 

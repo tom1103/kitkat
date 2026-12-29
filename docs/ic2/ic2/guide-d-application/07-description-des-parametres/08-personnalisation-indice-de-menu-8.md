@@ -6,98 +6,115 @@
 
 Afficher les affichages définis par l’utilisateur aux paramètres P 8.1.2 Unité lect. déf. par utilis., P 8.1.3 Val. min. lecture déf. par utilis. et P 8.1.4 Val. max. lecture déf. par utilis.
 
-|**Valeur par défaut :**|0,00|**Type de paramètre :**|Plage (0,00-9999,00)|
-|---|---|---|---|
-|**Numéro de**|1609|**Unité :**|CustomReadoutUnit|
-|**paramètre :**||||
-|**Type de données :**|int32|**Type d’accès :**|Lecture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0,00</td><td><strong>Type de paramètre :</strong></td><td>Plage (0,00-9999,00)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1609</td><td><strong>Unité :</strong></td><td>CustomReadoutUnit</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>int32</td><td><strong>Type d’accès :</strong></td><td>Lecture</td></tr>
+</table>
+</div>
 
 #### P 8.1.1 Unité lect. déf. par utilis.
 
 Définir l’unité d’affichage définie par l’utilisateur.
 
-|**Valeur par défaut :**<br>1 [%]|**Type de paramètre :**|Sélection|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>1 [%]</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+</table>
+</div>
 
 <span id="page-198"></span>
 
-|**Numéro de**|30|**Unité :**|–|
-|---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Numéro de paramètre :</strong></td><td>30</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections disponibles pour le paramètre.
 
-|**Numéro de sélection**|**Nom de la sélection**|
-|---|---|
-|0|Aucun|
-|1|%|
-|5|PPM|
-|10|1/min|
-|11|tr/min|
-|12|Imp/s|
-|20|l/s|
-|21|l/min|
-|22|l/h|
-|23|m³/s|
-|24|m³/min|
-|25|m³/h|
-|30|kg/s|
-|31|kg/min|
-|32|kg/h|
-|33|t/min|
-|34|t/h|
-|40|m/s|
-|41|m/min|
-|45|m|
-|60|°C|
-|70|mbar|
-|71|bar|
-|72|Pa|
-|73|kPa|
-|74|m WG|
-|80|kW|
-|120|GPM|
-|121|gal/s|
-|122|gal/min|
-|123|gal/h|
-|124|CFM|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th></tr>
+<tr><td>0</td><td>Aucun</td></tr>
+<tr><td>1</td><td>%</td></tr>
+<tr><td>5</td><td>PPM</td></tr>
+<tr><td>10</td><td>1/min</td></tr>
+<tr><td>11</td><td>tr/min</td></tr>
+<tr><td>12</td><td>Imp/s</td></tr>
+<tr><td>20</td><td>l/s</td></tr>
+<tr><td>21</td><td>l/min</td></tr>
+<tr><td>22</td><td>l/h</td></tr>
+<tr><td>23</td><td>m³/s</td></tr>
+<tr><td>24</td><td>m³/min</td></tr>
+<tr><td>25</td><td>m³/h</td></tr>
+<tr><td>30</td><td>kg/s</td></tr>
+<tr><td>31</td><td>kg/min</td></tr>
+<tr><td>32</td><td>kg/h</td></tr>
+<tr><td>33</td><td>t/min</td></tr>
+<tr><td>34</td><td>t/h</td></tr>
+<tr><td>40</td><td>m/s</td></tr>
+<tr><td>41</td><td>m/min</td></tr>
+<tr><td>45</td><td>m</td></tr>
+<tr><td>60</td><td>°C</td></tr>
+<tr><td>70</td><td>mbar</td></tr>
+<tr><td>71</td><td>bar</td></tr>
+<tr><td>72</td><td>Pa</td></tr>
+<tr><td>73</td><td>kPa</td></tr>
+<tr><td>74</td><td>m WG</td></tr>
+<tr><td>80</td><td>kW</td></tr>
+<tr><td>120</td><td>GPM</td></tr>
+<tr><td>121</td><td>gal/s</td></tr>
+<tr><td>122</td><td>gal/min</td></tr>
+<tr><td>123</td><td>gal/h</td></tr>
+<tr><td>124</td><td>CFM</td></tr>
+</table>
+</div>
 
 ![](../_img/p0198-04.png){width=701px}
 
 <span id="page-199"></span>
 
-|**Numéro de sélection**|**Nom de la sélection**|
-|---|---|
-|127|pi³/h|
-|140|pi/s|
-|141|pi/min|
-|160|°F|
-|170|psi|
-|171|lb/po2|
-|172|po WG|
-|173|pi WG|
-|180|ch|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th></tr>
+<tr><td>127</td><td>pi³/h</td></tr>
+<tr><td>140</td><td>pi/s</td></tr>
+<tr><td>141</td><td>pi/min</td></tr>
+<tr><td>160</td><td>°F</td></tr>
+<tr><td>170</td><td>psi</td></tr>
+<tr><td>171</td><td>lb/po2</td></tr>
+<tr><td>172</td><td>po WG</td></tr>
+<tr><td>173</td><td>pi WG</td></tr>
+<tr><td>180</td><td>ch</td></tr>
+</table>
+</div>
 
 #### P 8.1.3 Val. min. lecture déf. par utilis.
 
 Définir la valeur d’affichage personnalisée correspondant à la vitesse zéro.
 
-|**Valeur par défaut :**|0,00|**Type de paramètre :**|Plage (0,00–999999,99)|
-|---|---|---|---|
-|**Numéro de**|31|**Unité :**|CustomReadoutUnit|
-|**paramètre :**||||
-|**Type de données :**|int32|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0,00</td><td><strong>Type de paramètre :</strong></td><td>Plage (0,00–999999,99)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>31</td><td><strong>Unité :</strong></td><td>CustomReadoutUnit</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>int32</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 #### P 8.1.4 Val. max. déf. par utilis.
 
 Définir la valeur d’affichage personnalisée correspondant à la vitesse limite haute du moteur.
 
-|**Valeur par défaut :**|100,00|**Type de paramètre :**|Plage (0,00–999999,99)|
-|---|---|---|---|
-|**Numéro de**|32|**Unité :**|CustomReadoutUnit|
-|**paramètre :**||||
-|**Type de données :**|int32|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>100,00</td><td><strong>Type de paramètre :</strong></td><td>Plage (0,00–999999,99)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>32</td><td><strong>Unité :</strong></td><td>CustomReadoutUnit</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>int32</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## 7.8.2 Contrôleur logique avancé (indice de menu 8.4)
 
@@ -133,31 +150,37 @@ Le SLC est actif uniquement en mode distant, et non pas en mode local.
 
 Indiquer l’état réel du contrôleur logique avancé (SLC).
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0-20)|
-|---|---|---|---|
-|**Numéro de**|1638|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|uint8|**Type d’accès :**|Lecture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Plage (0-20)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1638</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>uint8</td><td><strong>Type d’accès :</strong></td><td>Lecture</td></tr>
+</table>
+</div>
 
 #### P 8.4.1.2 Compteur A
 
 Afficher la valeur actuelle du compteur A. Les compteurs sont utiles en tant qu’opérandes comparateurs, voir P 8.4.3.1 Opérande comparateur. La valeur peut être réinitialisée ou modifiée via les entrées digitales (groupe de paramètres P 9.4 Entrées/sorties digitales) ou via une action SLC (P 8.4.6.2 Action).
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (-32768–32767)|
-|---|---|---|---|
-|**Numéro de**|1672|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|int16|**Type d’accès :**|Lecture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Plage (-32768–32767)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1672</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>int16</td><td><strong>Type d’accès :</strong></td><td>Lecture</td></tr>
+</table>
+</div>
 
 #### P 8.4.1.3 Compteur B
 
 Afficher la valeur actuelle du compteur B. Les compteurs sont utiles en tant qu’opérandes comparateurs, voir P 8.4.3.1 Opérande comparateur. La valeur peut être réinitialisée ou modifiée via les entrées digitales (groupe de paramètres P 9.4 Entrées/sorties digitales) ou via une action SLC (P 8.4.6.2 Action).
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (-32768–32767)|
-|---|---|---|---|
-|**Numéro de**|1673|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|int16|**Type d’accès :**|Lecture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Plage (-32768–32767)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1673</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>int16</td><td><strong>Type d’accès :</strong></td><td>Lecture</td></tr>
+</table>
+</div>
 
 <span id="page-201"></span>
 
@@ -169,170 +192,191 @@ Utiliser les réglages du SLC pour activer, désactiver et réinitialiser le con
 
 Activer ou désactiver le contrôle logique avancé.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|1300|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1300</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Inactif|Permettre le démarrage du contrôle logique avancé en présence|
-|||d’un ordre de démarrage, p. ex. via une entrée digitale.|
-|1|Actif|Désactiver le contrôle logique avancé.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Inactif</td><td>Permettre le démarrage du contrôle logique avancé en présence d’un ordre de démarrage, p. ex. via une entrée digitale.</td></tr>
+<tr><td>1</td><td>Actif</td><td>Désactiver le contrôle logique avancé.</td></tr>
+</table>
+</div>
 
 #### P 8.4.2.2 Démarrer contrôleur
 
 Sélectionner la condition (TRUE ou FALSE) qui active le contrôleur logique avancé.
 
-|**Valeur par défaut :**|39|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|1301|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>39</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1301</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|FALSE|Saisit FALSE dans la règle logique.|
-|1|TRUE|Saisit TRUE dans la règle logique.|
-|2|Fonctionnement|VoirP 9.4.3.1 Fonction relais [5]pour une description.|
-|3|Dans gamme|VoirP 9.4.3.1 Fonction relais [7]pour une description.|
-|4|À la référence|VoirP 9.4.3.1 Fonction relais [8]pour une description.|
-|7|Hors gamme courant|VoirP 9.4.3.1 Fonction relais [12]pour une description.|
-|8|I inf. basse|VoirP 9.4.3.1 Fonction relais [13]pour une description.|
-|9|I sup. haute|VoirP 9.4.3.1 Fonction relais [14]pour une description.|
-|16|Avertis.thermiq.|VoirP 9.4.3.1 Fonction relais [21]pour une description.|
-|17|Tens.sect.horsplage|La tension réseau n’est pas dans la plage de tension spécifiée.|
-|18|Inversion|VoirP 9.4.3.1 Fonction relais [25]pour une description.|
-|19|Avertissement|Un avertissement est actif.|
-|20|Défaut (Déclenchement)|Un défaut de déclenchement est actif.|
-|21|Défaut (alarme verrouillée)|Un défaut alarme verrouillée est actif.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>FALSE</td><td>Saisit FALSE dans la règle logique.</td></tr>
+<tr><td>1</td><td>TRUE</td><td>Saisit TRUE dans la règle logique.</td></tr>
+<tr><td>2</td><td>Fonctionnement</td><td>Voir P 9.4.3.1 Fonction relais [5] pour une description.</td></tr>
+<tr><td>3</td><td>Dans gamme</td><td>Voir P 9.4.3.1 Fonction relais [7] pour une description.</td></tr>
+<tr><td>4</td><td>À la référence</td><td>Voir P 9.4.3.1 Fonction relais [8] pour une description.</td></tr>
+<tr><td>7</td><td>Hors gamme courant</td><td>Voir P 9.4.3.1 Fonction relais [12] pour une description.</td></tr>
+<tr><td>8</td><td>I inf. basse</td><td>Voir P 9.4.3.1 Fonction relais [13] pour une description.</td></tr>
+<tr><td>9</td><td>I sup. haute</td><td>Voir P 9.4.3.1 Fonction relais [14] pour une description.</td></tr>
+<tr><td>16</td><td>Avertis.thermiq.</td><td>Voir P 9.4.3.1 Fonction relais [21] pour une description.</td></tr>
+<tr><td>17</td><td>Tens.sect.horsplage</td><td>La tension réseau n’est pas dans la plage de tension spécifiée.</td></tr>
+<tr><td>18</td><td>Inversion</td><td>Voir P 9.4.3.1 Fonction relais [25] pour une description.</td></tr>
+<tr><td>19</td><td>Avertissement</td><td>Un avertissement est actif.</td></tr>
+<tr><td>20</td><td>Défaut (Déclenchement)</td><td>Un défaut de déclenchement est actif.</td></tr>
+<tr><td>21</td><td>Défaut (alarme verrouillée)</td><td>Un défaut alarme verrouillée est actif.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0201-13.png){width=720px}
 
 <span id="page-202"></span>
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|22|Comparateur 0|Utiliser le résultat du comparateur 0 dans la règle logique.|
-|23|Comparator 1|Utiliser le résultat du comparateur 1 dans la règle logique.|
-|24|Comparator 2|Utiliser le résultat du comparateur 2 dans la règle logique.|
-|25|Comparator 3|Utiliser le résultat du comparateur 3 dans la règle logique.|
-|26|Logic rule 0|Utiliser le résultat de la règle logique 0 dans la règle logique.|
-|27|Logic rule 1|Utiliser le résultat de la règle logique 1 dans la règle logique.|
-|28|Logic rule 2|Utiliser le résultat de la règle logique 2 dans la règle logique.|
-|29|Logic rule 3|Utiliser le résultat de la règle logique 3 dans la règle logique.|
-|33|Entrée DIG T13|Utiliser la valeur de DI1 dans la règle logique.|
-|34|Entrée DIG T14|Utiliser la valeur de DI2 dans la règle logique.|
-|35|Entrée DIG T15|Utiliser la valeur de DIO dans la règle logique.|
-|36|Entrée DIG T17|Utiliser la valeur de DI3 dans la règle logique.|
-|39|Start command|Cet événement est TRUE si le variateur de fréquence est démarré<br>par quelque moyen que ce soit (entrée digitale ou autre).|
-|40|Variateur arrêté|Cet événement est TRUE si le variateur de fréquence est arrêté ou<br>mis en roue libre par quelque moyen que ce soit (entrée digitale<br>ou autre).|
-|42|Arrêt reset auto|Un auto-reset est effectué.|
-|50|Comparator 4|Utiliser le résultat du comparateur 4 dans la règle logique.|
-|51|Comparator 5|Utiliser le résultat du comparateur 5 dans la règle logique.|
-|60|Logic rule 4|Utiliser le résultat de la règle logique 4 dans la règle logique.|
-|61|Logic rule 5|Utiliser le résultat de la règle logique 5 dans la règle logique.|
-|83|Charge perdue|La perte de charge est effectuée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>22</td><td>Comparateur 0</td><td>Utiliser le résultat du comparateur 0 dans la règle logique.</td></tr>
+<tr><td>23</td><td>Comparator 1</td><td>Utiliser le résultat du comparateur 1 dans la règle logique.</td></tr>
+<tr><td>24</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
+<tr><td>25</td><td>Comparator 3</td><td>Utiliser le résultat du comparateur 3 dans la règle logique.</td></tr>
+<tr><td>26</td><td>Logic rule 0</td><td>Utiliser le résultat de la règle logique 0 dans la règle logique.</td></tr>
+<tr><td>27</td><td>Logic rule 1</td><td>Utiliser le résultat de la règle logique 1 dans la règle logique.</td></tr>
+<tr><td>28</td><td>Logic rule 2</td><td>Utiliser le résultat de la règle logique 2 dans la règle logique.</td></tr>
+<tr><td>29</td><td>Logic rule 3</td><td>Utiliser le résultat de la règle logique 3 dans la règle logique.</td></tr>
+<tr><td>33</td><td>Entrée DIG T13</td><td>Utiliser la valeur de DI1 dans la règle logique.</td></tr>
+<tr><td>34</td><td>Entrée DIG T14</td><td>Utiliser la valeur de DI2 dans la règle logique.</td></tr>
+<tr><td>35</td><td>Entrée DIG T15</td><td>Utiliser la valeur de DIO dans la règle logique.</td></tr>
+<tr><td>36</td><td>Entrée DIG T17</td><td>Utiliser la valeur de DI3 dans la règle logique.</td></tr>
+<tr><td>39</td><td>Start command</td><td>Cet événement est TRUE si le variateur de fréquence est démarré par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+<tr><td>40</td><td>Variateur arrêté</td><td>Cet événement est TRUE si le variateur de fréquence est arrêté ou mis en roue libre par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+<tr><td>42</td><td>Arrêt reset auto</td><td>Un auto-reset est effectué.</td></tr>
+<tr><td>50</td><td>Comparator 4</td><td>Utiliser le résultat du comparateur 4 dans la règle logique.</td></tr>
+<tr><td>51</td><td>Comparator 5</td><td>Utiliser le résultat du comparateur 5 dans la règle logique.</td></tr>
+<tr><td>60</td><td>Logic rule 4</td><td>Utiliser le résultat de la règle logique 4 dans la règle logique.</td></tr>
+<tr><td>61</td><td>Logic rule 5</td><td>Utiliser le résultat de la règle logique 5 dans la règle logique.</td></tr>
+<tr><td>83</td><td>Charge perdue</td><td>La perte de charge est effectuée.</td></tr>
+</table>
+</div>
 
 #### P 8.4.2.3 Arrêter contrôleur
 
 Sélectionner la condition (TRUE ou FALSE) qui désactive le contrôleur logique avancé.
 
-|**Valeur par défaut :**|40|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|1302|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>40</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1302</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|FALSE|Saisit FALSE dans la règle logique.|
-|1|TRUE|Saisit TRUE dans la règle logique.|
-|2|Fonctionnement|VoirP 9.4.3.1 Fonction relais [5]pour une description.|
-|3|Dans gamme|VoirP 9.4.3.1 Fonction relais [7]pour une description.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>FALSE</td><td>Saisit FALSE dans la règle logique.</td></tr>
+<tr><td>1</td><td>TRUE</td><td>Saisit TRUE dans la règle logique.</td></tr>
+<tr><td>2</td><td>Fonctionnement</td><td>Voir P 9.4.3.1 Fonction relais [5] pour une description.</td></tr>
+<tr><td>3</td><td>Dans gamme</td><td>Voir P 9.4.3.1 Fonction relais [7] pour une description.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0202-07.png){width=701px}
 
 <span id="page-203"></span>
 
-|**Numéro de**<br>|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|4|À la référence|VoirP 9.4.3.1 Fonction relais [8]pour une description.|
-|7|Hors gamme courant|VoirP 9.4.3.1 Fonction relais [12]pour une description.|
-|8|I inf. basse|VoirP 9.4.3.1 Fonction relais [13]pour une description.|
-|9|I sup. haute|VoirP 9.4.3.1 Fonction relais [14]pour une description.|
-|16|Avertis.thermiq.|VoirP 9.4.3.1 Fonction relais [21]pour une description.|
-|17|Tens.sect.horsplage|La tension réseau n’est pas dans la plage de tension spécifiée.|
-|18|Inversion|VoirP 9.4.3.1 Fonction relais [25]pour une description.|
-|19|Avertissement|Un avertissement est actif.|
-|20|Défaut (Déclenchement)|Un défaut de déclenchement est actif.|
-|21|Défaut (alarme verrouillée)|Un défaut alarme verrouillée est actif.|
-|22|Comparateur 0|Utiliser le résultat du comparateur 0 dans la règle logique.|
-|23|Comparator 1|Utiliser le résultat du comparateur 1 dans la règle logique.|
-|24|Comparator 2|Utiliser le résultat du comparateur 2 dans la règle logique.|
-|25|Comparator 3|Utiliser le résultat du comparateur 3 dans la règle logique.|
-|26|Logic rule 0|Utiliser le résultat de la règle logique 0 dans la règle logique.|
-|27|Logic rule 1|Utiliser le résultat de la règle logique 1 dans la règle logique.|
-|28|Logic rule 2|Utiliser le résultat de la règle logique 2 dans la règle logique.|
-|29|Logic rule 3|Utiliser le résultat de la règle logique 3 dans la règle logique.|
-|30|Temporisation 0|Utiliser le résultat de la temporisation 0 dans la règle logique.|
-|31|Temporisation 1|Utiliser le résultat de la temporisation 1 dans la règle logique.|
-|32|Temporisation 2|Utiliser le résultat de la temporisation 2 dans la règle logique.|
-|33|Entrée DIG T13|Utiliser la valeur de DI1 dans la règle logique.|
-|34|Entrée DIG T14|Utiliser la valeur de DI2 dans la règle logique.|
-|35|Entrée DIG T15|Utiliser la valeur de DIO dans la règle logique.|
-|36|Entrée DIG T17|Utiliser la valeur de DI3 dans la règle logique.|
-|39|Start command|Cet événement est TRUE si le variateur de fréquence est démarré<br>par quelque moyen que ce soit (entrée digitale ou autre).|
-|40|Variateur arrêté|Cet événement est TRUE si le variateur de fréquence est arrêté ou<br>mis en roue libre par quelque moyen que ce soit (entrée digitale<br>ou autre).|
-|42|Arrêt reset auto|Un auto-reset est effectué.|
-|50|Comparator 4|Utiliser le résultat du comparateur 4 dans la règle logique.|
-|51|Comparator 5|Utiliser le résultat du comparateur 5 dans la règle logique.|
-|60|Logic rule 4|Utiliser le résultat de la règle logique 4 dans la règle logique.|
-|61|Logic rule 5|Utiliser le résultat de la règle logique 5 dans la règle logique.|
-|70|Temporisation 3|Utiliser le résultat de la temporisation 3 dans la règle logique.|
-|71|Temporisation 4|Utiliser le résultat de la temporisation 4 dans la règle logique.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>4</td><td>À la référence</td><td>Voir P 9.4.3.1 Fonction relais [8] pour une description.</td></tr>
+<tr><td>7</td><td>Hors gamme courant</td><td>Voir P 9.4.3.1 Fonction relais [12] pour une description.</td></tr>
+<tr><td>8</td><td>I inf. basse</td><td>Voir P 9.4.3.1 Fonction relais [13] pour une description.</td></tr>
+<tr><td>9</td><td>I sup. haute</td><td>Voir P 9.4.3.1 Fonction relais [14] pour une description.</td></tr>
+<tr><td>16</td><td>Avertis.thermiq.</td><td>Voir P 9.4.3.1 Fonction relais [21] pour une description.</td></tr>
+<tr><td>17</td><td>Tens.sect.horsplage</td><td>La tension réseau n’est pas dans la plage de tension spécifiée.</td></tr>
+<tr><td>18</td><td>Inversion</td><td>Voir P 9.4.3.1 Fonction relais [25] pour une description.</td></tr>
+<tr><td>19</td><td>Avertissement</td><td>Un avertissement est actif.</td></tr>
+<tr><td>20</td><td>Défaut (Déclenchement)</td><td>Un défaut de déclenchement est actif.</td></tr>
+<tr><td>21</td><td>Défaut (alarme verrouillée)</td><td>Un défaut alarme verrouillée est actif.</td></tr>
+<tr><td>22</td><td>Comparateur 0</td><td>Utiliser le résultat du comparateur 0 dans la règle logique.</td></tr>
+<tr><td>23</td><td>Comparator 1</td><td>Utiliser le résultat du comparateur 1 dans la règle logique.</td></tr>
+<tr><td>24</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
+<tr><td>25</td><td>Comparator 3</td><td>Utiliser le résultat du comparateur 3 dans la règle logique.</td></tr>
+<tr><td>26</td><td>Logic rule 0</td><td>Utiliser le résultat de la règle logique 0 dans la règle logique.</td></tr>
+<tr><td>27</td><td>Logic rule 1</td><td>Utiliser le résultat de la règle logique 1 dans la règle logique.</td></tr>
+<tr><td>28</td><td>Logic rule 2</td><td>Utiliser le résultat de la règle logique 2 dans la règle logique.</td></tr>
+<tr><td>29</td><td>Logic rule 3</td><td>Utiliser le résultat de la règle logique 3 dans la règle logique.</td></tr>
+<tr><td>30</td><td>Temporisation 0</td><td>Utiliser le résultat de la temporisation 0 dans la règle logique.</td></tr>
+<tr><td>31</td><td>Temporisation 1</td><td>Utiliser le résultat de la temporisation 1 dans la règle logique.</td></tr>
+<tr><td>32</td><td>Temporisation 2</td><td>Utiliser le résultat de la temporisation 2 dans la règle logique.</td></tr>
+<tr><td>33</td><td>Entrée DIG T13</td><td>Utiliser la valeur de DI1 dans la règle logique.</td></tr>
+<tr><td>34</td><td>Entrée DIG T14</td><td>Utiliser la valeur de DI2 dans la règle logique.</td></tr>
+<tr><td>35</td><td>Entrée DIG T15</td><td>Utiliser la valeur de DIO dans la règle logique.</td></tr>
+<tr><td>36</td><td>Entrée DIG T17</td><td>Utiliser la valeur de DI3 dans la règle logique.</td></tr>
+<tr><td>39</td><td>Start command</td><td>Cet événement est TRUE si le variateur de fréquence est démarré par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+<tr><td>40</td><td>Variateur arrêté</td><td>Cet événement est TRUE si le variateur de fréquence est arrêté ou mis en roue libre par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+<tr><td>42</td><td>Arrêt reset auto</td><td>Un auto-reset est effectué.</td></tr>
+<tr><td>50</td><td>Comparator 4</td><td>Utiliser le résultat du comparateur 4 dans la règle logique.</td></tr>
+<tr><td>51</td><td>Comparator 5</td><td>Utiliser le résultat du comparateur 5 dans la règle logique.</td></tr>
+<tr><td>60</td><td>Logic rule 4</td><td>Utiliser le résultat de la règle logique 4 dans la règle logique.</td></tr>
+<tr><td>61</td><td>Logic rule 5</td><td>Utiliser le résultat de la règle logique 5 dans la règle logique.</td></tr>
+<tr><td>70</td><td>Temporisation 3</td><td>Utiliser le résultat de la temporisation 3 dans la règle logique.</td></tr>
+<tr><td>71</td><td>Temporisation 4</td><td>Utiliser le résultat de la temporisation 4 dans la règle logique.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0203-02.png){width=720px}
 
 <span id="page-204"></span>
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|72|Temporisation 5|Utiliser le résultat de la temporisation 5 dans la règle logique.|
-|73|Temporisation 6|Utiliser le résultat de la temporisation 6 dans la règle logique.|
-|74|Temporisation 7|Utiliser le résultat de la temporisation 7 dans la règle logique.|
-|83|Charge perdue|La perte de charge est effectuée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>72</td><td>Temporisation 5</td><td>Utiliser le résultat de la temporisation 5 dans la règle logique.</td></tr>
+<tr><td>73</td><td>Temporisation 6</td><td>Utiliser le résultat de la temporisation 6 dans la règle logique.</td></tr>
+<tr><td>74</td><td>Temporisation 7</td><td>Utiliser le résultat de la temporisation 7 dans la règle logique.</td></tr>
+<tr><td>83</td><td>Charge perdue</td><td>La perte de charge est effectuée.</td></tr>
+</table>
+</div>
 
 #### P 8.4.2.4 Reset contrôleur
 
 Sélectionner pour réinitialiser les paramètres aux réglages par défaut.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|1303|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1303</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Pas de reset SLC|Pas de reset SLC.|
-|1|Reset SLC|Réinitialiser tous les paramètres du SLC aux réglages par défaut.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Pas de reset SLC</td><td>Pas de reset SLC.</td></tr>
+<tr><td>1</td><td>Reset SLC</td><td>Réinitialiser tous les paramètres du SLC aux réglages par défaut.</td></tr>
+</table>
+</div>
 
 ### 7.8.2.4 Comparateurs (indice de menu 8.4.3)
 
@@ -352,50 +396,58 @@ De plus, les valeurs digitales sont comparées à des valeurs de temps fixes. Vo
 
 Sélectionner la variable qui doit être surveillée par le comparateur. C’est un paramètre sous forme de tableau contenant les comparateurs 0 à 5.
 
-|**Valeur par défaut :**|1|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|1310|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>1</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1310</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 <span id="page-205"></span>
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Désactivé|Le comparateur est désactivé.|
-|1|Référence|Référence distante résultante (non locale) en pourcentage.|
-|2|Retour|Retour en Hz.|
-|3|Vit. moteur|Vitesse du moteur en Hz.|
-|4|Courant du moteur|Courant du moteur en A.|
-|6|Puissance moteur|Puissance moteur en [kW] ou [ch].|
-|7|Tension du moteur|Tension du moteur en [V].|
-|8|Tension du bus CC|Tension bus-CC en [V].|
-|12|Entrée ANA AI33|Exprimé sous la forme d’une valeur réelle.|
-|13|Entrée ANA AI34|Exprimé sous la forme d’une valeur réelle.|
-|19|Entrée impuls FI18|Exprimé sous la forme d’une valeur réelle.|
-|20|N° défaut|Indique le numéro du défaut.|
-|30|Compteur A|Nombre de comptages.|
-|31|Compteur B|Nombre de comptages.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Désactivé</td><td>Le comparateur est désactivé.</td></tr>
+<tr><td>1</td><td>Référence</td><td>Référence distante résultante (non locale) en pourcentage.</td></tr>
+<tr><td>2</td><td>Retour</td><td>Retour en Hz.</td></tr>
+<tr><td>3</td><td>Vit. moteur</td><td>Vitesse du moteur en Hz.</td></tr>
+<tr><td>4</td><td>Courant du moteur</td><td>Courant du moteur en A.</td></tr>
+<tr><td>6</td><td>Puissance moteur</td><td>Puissance moteur en [kW] ou [ch].</td></tr>
+<tr><td>7</td><td>Tension du moteur</td><td>Tension du moteur en [V].</td></tr>
+<tr><td>8</td><td>Tension du bus CC</td><td>Tension bus-CC en [V].</td></tr>
+<tr><td>12</td><td>Entrée ANA AI33</td><td>Exprimé sous la forme d’une valeur réelle.</td></tr>
+<tr><td>13</td><td>Entrée ANA AI34</td><td>Exprimé sous la forme d’une valeur réelle.</td></tr>
+<tr><td>19</td><td>Entrée impuls FI18</td><td>Exprimé sous la forme d’une valeur réelle.</td></tr>
+<tr><td>20</td><td>N° défaut</td><td>Indique le numéro du défaut.</td></tr>
+<tr><td>30</td><td>Compteur A</td><td>Nombre de comptages.</td></tr>
+<tr><td>31</td><td>Compteur B</td><td>Nombre de comptages.</td></tr>
+</table>
+</div>
 
 #### P 8.4.3.2 Opérateur comparateur
 
 Sélectionner l’opérateur à utiliser dans la comparaison. C’est un paramètre sous forme de tableau contenant les opérateurs des comparateurs 0 à 5.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|1311|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1311</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**||
-|---|---|---|---|
-|**sélection**||||
-|0|Inférieur à (<)|Le résultat de l’évaluation est TRUE si la variable sélectionnée au P<br>8.4.3.1 Opérande comparateur est inférieure à la valeur fixe du P<br>8.4.3.3 Valeur comparateur . Le résultat de l’évaluation est FALSE<br>si la variable sélectionnée au P 8.4.3.1 Opérande comparateur est<br>supérieure à la valeur fixe du P 8.4.3.3 Valeur comparateur .||
-|1|Environ égal (~)|Le résultat de l’évaluation est TRUE si la variable sélectionnée au P<br>8.4.3.1 Opérande comparateur est environ égale à la valeur fixe du<br>P 8.4.3.3 Valeur comparateur .||
-|2|Supérieur à (>)|Logique inversée de la sélection 0.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Inférieur à (&lt;)</td><td>Le résultat de l’évaluation est TRUE si la variable sélectionnée au P 8.4.3.1 Opérande comparateur est inférieure à la valeur fixe du P 8.4.3.3 Valeur comparateur. Le résultat de l’évaluation est FALSE si la variable sélectionnée au P 8.4.3.1 Opérande comparateur est supérieure à la valeur fixe du P 8.4.3.3 Valeur comparateur.</td></tr>
+<tr><td>1</td><td>Environ égal (~)</td><td>Le résultat de l’évaluation est TRUE si la variable sélectionnée au P 8.4.3.1 Opérande comparateur est environ égale à la valeur fixe du P 8.4.3.3 Valeur comparateur.</td></tr>
+<tr><td>2</td><td>Supérieur à (&gt;)</td><td>Logique inversée de la sélection 0.</td></tr>
+</table>
+</div>
 
 #### P 8.4.3.3 Valeur comparateur
 
@@ -403,11 +455,13 @@ Saisir le « niveau de déclenchement » de la variable surveillée par ce compa
 
 <span id="page-206"></span>
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (-9999000-9999000)|
-|---|---|---|---|
-|**Numéro de**|1312|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|int32|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Plage (-9999000-9999000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1312</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>int32</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### 7.8.2.5 Temporisations (indice de menu 8.4.4)
 
@@ -419,11 +473,13 @@ Lorsque la valeur de temporisation est expirée, la temporisation passe de l’�
 
 Saisir la valeur de durée de la tempo. programmée (sortie FALSE). Une temporisation est FALSE uniquement si elle est déclenchée par une action (voir P 8.4.6.2 Action [29-31] et P 8.4.6.2 Action [70-74] Tempo début X) et jusqu’à l’expiration de la temporisation. C’est un paramètre sous forme de tableau contenant les temporisations 0 à 7.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0–360000)|
-|---|---|---|---|
-|**Numéro de**|1320|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|uint32|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–360000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1320</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>uint32</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### 7.8.2.6 Règles logiques (indice de menu 8.4.5)
 
@@ -443,11 +499,13 @@ Les résultats des P 8.4.5.1 Règle logique booléenne 1, P 8.4.5.2 Opérateur d
 
 Sélectionner la première entrée booléenne (TRUE ou FALSE) pour la règle logique sélectionnée. C’est un paramètre sous forme de tableau contenant les règles logiques 0 à 5.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|1340|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1340</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ![](../_img/p0206-18.png){width=701px}
 
@@ -455,84 +513,92 @@ Sélectionner la première entrée booléenne (TRUE ou FALSE) pour la règle log
 
 ##### Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|FALSE|Saisit FALSE dans la règle logique.|
-|1|TRUE|Saisit TRUE dans la règle logique.|
-|2|Fonctionnement|VoirP 9.4.3.1 Fonction relais [5]pour une description.|
-|3|Dans gamme|VoirP 9.4.3.1 Fonction relais [7]pour une description.|
-|4|À la référence|VoirP 9.4.3.1 Fonction relais [8]pour une description.|
-|7|Hors gamme courant|VoirP 9.4.3.1 Fonction relais [12]pour une description.|
-|8|I inf. basse|VoirP 9.4.3.1 Fonction relais [13]pour une description.|
-|9|I sup. haute|VoirP 9.4.3.1 Fonction relais [14]pour une description.|
-|16|Avertis.thermiq.|VoirP 9.4.3.1 Fonction relais [21]pour une description.|
-|17|Tens.sect.horsplage|La tension réseau n’est pas dans la plage de tension spécifiée.|
-|18|Inversion|VoirP 9.4.3.1 Fonction relais [25]pour une description.|
-|19|Avertissement|Un avertissement est actif.|
-|20|Défaut (Déclenchement)|Un défaut de déclenchement est actif.|
-|21|Défaut (alarme verrouillée)|Un défaut alarme verrouillée est actif.|
-|22|Comparateur 0|Utiliser le résultat du comparateur 0 dans la règle logique.|
-|23|Comparator 1|Utiliser le résultat du comparateur 1 dans la règle logique.|
-|24|Comparator 2|Utiliser le résultat du comparateur 2 dans la règle logique.|
-|25|Comparator 3|Utiliser le résultat du comparateur 3 dans la règle logique.|
-|26|Logic rule 0|Utiliser le résultat de la règle logique 0 dans la règle logique.|
-|27|Logic rule 1|Utiliser le résultat de la règle logique 1 dans la règle logique.|
-|28|Logic rule 2|Utiliser le résultat de la règle logique 2 dans la règle logique.|
-|29|Logic rule 3|Utiliser le résultat de la règle logique 3 dans la règle logique.|
-|30|Temporisation 0|Utiliser le résultat de la temporisation 0 dans la règle logique.|
-|31|Temporisation 1|Utiliser le résultat de la temporisation 1 dans la règle logique.|
-|32|Temporisation 2|Utiliser le résultat de la temporisation 2 dans la règle logique.|
-|33|Entrée DIG T13|Utiliser la valeur de DI1 dans une règle logique.|
-|34|Entrée DIG T14|Utiliser la valeur de DI2 dans une règle logique.|
-|35|Entrée DIG T15|Utiliser la valeur de DIO dans une règle logique.|
-|36|Entrée DIG T17|Utiliser la valeur de DI3 dans une règle logique.|
-|39|Start command|Cet événement est TRUE si le variateur de fréquence est démarré<br>par quelque moyen que ce soit (entrée digitale ou autre).|
-|40|Variateur arrêté|Cet événement est TRUE si le variateur de fréquence est arrêté ou<br>mis en roue libre par quelque moyen que ce soit (entrée digitale<br>ou autre).|
-|42|Arrêt reset auto|Un auto-reset est effectué.|
-|50|Comparator 4|Utiliser le résultat du comparateur 4 dans la règle logique.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>FALSE</td><td>Saisit FALSE dans la règle logique.</td></tr>
+<tr><td>1</td><td>TRUE</td><td>Saisit TRUE dans la règle logique.</td></tr>
+<tr><td>2</td><td>Fonctionnement</td><td>Voir P 9.4.3.1 Fonction relais [5] pour une description.</td></tr>
+<tr><td>3</td><td>Dans gamme</td><td>Voir P 9.4.3.1 Fonction relais [7] pour une description.</td></tr>
+<tr><td>4</td><td>À la référence</td><td>Voir P 9.4.3.1 Fonction relais [8] pour une description.</td></tr>
+<tr><td>7</td><td>Hors gamme courant</td><td>Voir P 9.4.3.1 Fonction relais [12] pour une description.</td></tr>
+<tr><td>8</td><td>I inf. basse</td><td>Voir P 9.4.3.1 Fonction relais [13] pour une description.</td></tr>
+<tr><td>9</td><td>I sup. haute</td><td>Voir P 9.4.3.1 Fonction relais [14] pour une description.</td></tr>
+<tr><td>16</td><td>Avertis.thermiq.</td><td>Voir P 9.4.3.1 Fonction relais [21] pour une description.</td></tr>
+<tr><td>17</td><td>Tens.sect.horsplage</td><td>La tension réseau n’est pas dans la plage de tension spécifiée.</td></tr>
+<tr><td>18</td><td>Inversion</td><td>Voir P 9.4.3.1 Fonction relais [25] pour une description.</td></tr>
+<tr><td>19</td><td>Avertissement</td><td>Un avertissement est actif.</td></tr>
+<tr><td>20</td><td>Défaut (Déclenchement)</td><td>Un défaut de déclenchement est actif.</td></tr>
+<tr><td>21</td><td>Défaut (alarme verrouillée)</td><td>Un défaut alarme verrouillée est actif.</td></tr>
+<tr><td>22</td><td>Comparateur 0</td><td>Utiliser le résultat du comparateur 0 dans la règle logique.</td></tr>
+<tr><td>23</td><td>Comparator 1</td><td>Utiliser le résultat du comparateur 1 dans la règle logique.</td></tr>
+<tr><td>24</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
+<tr><td>25</td><td>Comparator 3</td><td>Utiliser le résultat du comparateur 3 dans la règle logique.</td></tr>
+<tr><td>26</td><td>Logic rule 0</td><td>Utiliser le résultat de la règle logique 0 dans la règle logique.</td></tr>
+<tr><td>27</td><td>Logic rule 1</td><td>Utiliser le résultat de la règle logique 1 dans la règle logique.</td></tr>
+<tr><td>28</td><td>Logic rule 2</td><td>Utiliser le résultat de la règle logique 2 dans la règle logique.</td></tr>
+<tr><td>29</td><td>Logic rule 3</td><td>Utiliser le résultat de la règle logique 3 dans la règle logique.</td></tr>
+<tr><td>30</td><td>Temporisation 0</td><td>Utiliser le résultat de la temporisation 0 dans la règle logique.</td></tr>
+<tr><td>31</td><td>Temporisation 1</td><td>Utiliser le résultat de la temporisation 1 dans la règle logique.</td></tr>
+<tr><td>32</td><td>Temporisation 2</td><td>Utiliser le résultat de la temporisation 2 dans la règle logique.</td></tr>
+<tr><td>33</td><td>Entrée DIG T13</td><td>Utiliser la valeur de DI1 dans une règle logique.</td></tr>
+<tr><td>34</td><td>Entrée DIG T14</td><td>Utiliser la valeur de DI2 dans une règle logique.</td></tr>
+<tr><td>35</td><td>Entrée DIG T15</td><td>Utiliser la valeur de DIO dans une règle logique.</td></tr>
+<tr><td>36</td><td>Entrée DIG T17</td><td>Utiliser la valeur de DI3 dans une règle logique.</td></tr>
+<tr><td>39</td><td>Start command</td><td>Cet événement est TRUE si le variateur de fréquence est démarré par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+<tr><td>40</td><td>Variateur arrêté</td><td>Cet événement est TRUE si le variateur de fréquence est arrêté ou mis en roue libre par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+<tr><td>42</td><td>Arrêt reset auto</td><td>Un auto-reset est effectué.</td></tr>
+<tr><td>50</td><td>Comparator 4</td><td>Utiliser le résultat du comparateur 4 dans la règle logique.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0207-03.png){width=720px}
 
 <span id="page-208"></span>
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|51|Comparator 5|Utiliser le résultat du comparateur 5 dans la règle logique.|
-|60|Logic rule 4|Utiliser le résultat de la règle logique 4 dans la règle logique.|
-|61|Logic rule 5|Utiliser le résultat de la règle logique 5 dans la règle logique.|
-|70|Temporisation 3|Utiliser le résultat de la temporisation 3 dans la règle logique.|
-|71|Temporisation 4|Utiliser le résultat de la temporisation 4 dans la règle logique.|
-|72|Temporisation 5|Utiliser le résultat de la temporisation 5 dans la règle logique.|
-|73|Temporisation 6|Utiliser le résultat de la temporisation 6 dans la règle logique.|
-|74|Temporisation 7|Utiliser le résultat de la temporisation 7 dans la règle logique.|
-|83|Charge perdue|La perte de charge est effectuée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>51</td><td>Comparator 5</td><td>Utiliser le résultat du comparateur 5 dans la règle logique.</td></tr>
+<tr><td>60</td><td>Logic rule 4</td><td>Utiliser le résultat de la règle logique 4 dans la règle logique.</td></tr>
+<tr><td>61</td><td>Logic rule 5</td><td>Utiliser le résultat de la règle logique 5 dans la règle logique.</td></tr>
+<tr><td>70</td><td>Temporisation 3</td><td>Utiliser le résultat de la temporisation 3 dans la règle logique.</td></tr>
+<tr><td>71</td><td>Temporisation 4</td><td>Utiliser le résultat de la temporisation 4 dans la règle logique.</td></tr>
+<tr><td>72</td><td>Temporisation 5</td><td>Utiliser le résultat de la temporisation 5 dans la règle logique.</td></tr>
+<tr><td>73</td><td>Temporisation 6</td><td>Utiliser le résultat de la temporisation 6 dans la règle logique.</td></tr>
+<tr><td>74</td><td>Temporisation 7</td><td>Utiliser le résultat de la temporisation 7 dans la règle logique.</td></tr>
+<tr><td>83</td><td>Charge perdue</td><td>La perte de charge est effectuée.</td></tr>
+</table>
+</div>
 
 #### P 8.4.5.2 Opérateur de règle logique 1
 
 Sélectionner le premier opérateur logique à utiliser sur les entrées booléennes à partir des P 8.4.5.1 Règle logique booléenne 1 et P 8.4.5.3 Règle logique booléenne 2. C’est un paramètre sous forme de tableau contenant les opérateurs logiques 0 à 5.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|1341|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1341</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Désactivé|Ignore lesP 8.4.5.3 Règle logique booléenne 2,P 8.4.5.4 Opérateur<br>de règle logique 2etP 8.4.5.5 Règle logique booléenne 3.|
-|1|ET|Évalue l’expressionP 8.4.5.1 Règle logique booléenne 1ETP 8.4.5.3<br>Règle logique booléenne 2.|
-|2|OU|Évalue l’expressionP 8.4.5.1 Règle logique booléenne 1OUP<br>8.4.5.3 Règle logique booléenne 2.|
-|3|ET NON|Évalue l’expressionP 8.4.5.1 Règle logique booléenne 1ET NONP<br>8.4.5.3 Règle logique booléenne 2.|
-|4|OU NON|Évalue l’expressionP 8.4.5.1 Règle logique booléenne 1OU NONP<br>8.4.5.3 Règle logique booléenne 2.|
-|5|NON ET|Évalue l’expression NONP 8.4.5.1 Règle logique booléenne 1ETP<br>8.4.5.3 Règle logique booléenne 2.|
-|6|NON OU|Évalue l’expression NONP 8.4.5.1 Règle logique booléenne 1OUP<br>8.4.5.3 Règle logique booléenne 2.|
-|7|NON ET NON|Évalue l’expression NONP 8.4.5.1 Règle logique booléenne 1ET<br>NONP 8.4.5.3 Règle logique booléenne 2.|
-|8|NON OU NON|Évalue l’expression NONP 8.4.5.1 Règle logique booléenne 1OU<br>NONP 8.4.5.3 Règle logique booléenne 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Désactivé</td><td>Ignore les P 8.4.5.3 Règle logique booléenne 2, P 8.4.5.4 Opérateur de règle logique 2 et P 8.4.5.5 Règle logique booléenne 3.</td></tr>
+<tr><td>1</td><td>ET</td><td>Évalue l’expression P 8.4.5.1 Règle logique booléenne 1 ET P 8.4.5.3 Règle logique booléenne 2.</td></tr>
+<tr><td>2</td><td>OU</td><td>Évalue l’expression P 8.4.5.1 Règle logique booléenne 1 OU P 8.4.5.3 Règle logique booléenne 2.</td></tr>
+<tr><td>3</td><td>ET NON</td><td>Évalue l’expression P 8.4.5.1 Règle logique booléenne 1 ET NON P 8.4.5.3 Règle logique booléenne 2.</td></tr>
+<tr><td>4</td><td>OU NON</td><td>Évalue l’expression P 8.4.5.1 Règle logique booléenne 1 OU NON P 8.4.5.3 Règle logique booléenne 2.</td></tr>
+<tr><td>5</td><td>NON ET</td><td>Évalue l’expression NON P 8.4.5.1 Règle logique booléenne 1 ET P 8.4.5.3 Règle logique booléenne 2.</td></tr>
+<tr><td>6</td><td>NON OU</td><td>Évalue l’expression NON P 8.4.5.1 Règle logique booléenne 1 OU P 8.4.5.3 Règle logique booléenne 2.</td></tr>
+<tr><td>7</td><td>NON ET NON</td><td>Évalue l’expression NON P 8.4.5.1 Règle logique booléenne 1 ET NON P 8.4.5.3 Règle logique booléenne 2.</td></tr>
+<tr><td>8</td><td>NON OU NON</td><td>Évalue l’expression NON P 8.4.5.1 Règle logique booléenne 1 OU NON P 8.4.5.3 Règle logique booléenne 2.</td></tr>
+</table>
+</div>
 
 <span id="page-209"></span>
 
@@ -540,153 +606,178 @@ Voici les sélections pour le paramètre.
 
 Sélectionner la deuxième entrée booléenne (TRUE ou FALSE) pour la règle logique sélectionnée. C’est un paramètre sous forme de tableau contenant les règles logiques 0 à 5.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**<br>Sélection|
-|---|---|---|
-|**Numéro de**<br>**paramètre :**|1342|**Unité :**<br>–|
-|**Type de données :**|enum|**Type d’accès :**<br>Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**|
-|0|FALSE|Saisit FALSE dans la règle logique.|
-|1|TRUE|Saisit TRUE dans la règle logique.|
-|2|Fonctionnement|VoirP 9.4.3.1 Fonction relais [5]pour une description.|
-|3|Dans gamme|VoirP 9.4.3.1 Fonction relais [7]pour une description.|
-|4|À la référence|VoirP 9.4.3.1 Fonction relais [8]pour une description.|
-|7|Hors gamme courant|VoirP 9.4.3.1 Fonction relais [12]pour une description.|
-|8|I inf. basse|VoirP 9.4.3.1 Fonction relais [13]pour une description.|
-|9|I sup. haute|VoirP 9.4.3.1 Fonction relais [14]pour une description.|
-|16|Avertis.thermiq.|VoirP 9.4.3.1 Fonction relais [21]pour une description.|
-|17|Tens.sect.horsplage|La tension réseau n’est pas dans la plage de tension spécifiée.|
-|18|Inversion|VoirP 9.4.3.1 Fonction relais [25]pour une description.|
-|19|Avertissement|Un avertissement est actif.|
-|20|Défaut (Déclenchement)|Un défaut de déclenchement est actif.|
-|21|Défaut (alarme verrouillée)|Un défaut alarme verrouillée est actif.|
-|22|Comparateur 0|Utiliser le résultat du comparateur 0 dans la règle logique.|
-|23|Comparator 1|Utiliser le résultat du comparateur 1 dans la règle logique.|
-|24|Comparator 2|Utiliser le résultat du comparateur 2 dans la règle logique.|
-|25|Comparator 3|Utiliser le résultat du comparateur 3 dans la règle logique.|
-|26|Logic rule 0|Utiliser le résultat de la règle logique 0 dans la règle logique.|
-|27|Logic rule 1|Utiliser le résultat de la règle logique 1 dans la règle logique.|
-|28|Logic rule 2|Utiliser le résultat de la règle logique 2 dans la règle logique.|
-|29|Logic rule 3|Utiliser le résultat de la règle logique 3 dans la règle logique.|
-|30|Temporisation 0|Utiliser le résultat de la temporisation 0 dans la règle logique.|
-|31|Temporisation 1|Utiliser le résultat de la temporisation 1 dans la règle logique.|
-|32|Temporisation 2|Utiliser le résultat de la temporisation 2 dans la règle logique.|
-|33|Entrée DIG T13|Utiliser la valeur de DI1 dans une règle logique.|
-|34|Entrée DIG T14|Utiliser la valeur de DI2 dans une règle logique.|
-|35|Entrée DIG T15|Utiliser la valeur de DIO dans une règle logique.|
-|36|Entrée DIG T17|Utiliser la valeur de DI3 dans une règle logique.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1342</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>FALSE</td><td>Saisit FALSE dans la règle logique.</td></tr>
+<tr><td>1</td><td>TRUE</td><td>Saisit TRUE dans la règle logique.</td></tr>
+<tr><td>2</td><td>Fonctionnement</td><td>Voir P 9.4.3.1 Fonction relais [5] pour une description.</td></tr>
+<tr><td>3</td><td>Dans gamme</td><td>Voir P 9.4.3.1 Fonction relais [7] pour une description.</td></tr>
+<tr><td>4</td><td>À la référence</td><td>Voir P 9.4.3.1 Fonction relais [8] pour une description.</td></tr>
+<tr><td>7</td><td>Hors gamme courant</td><td>Voir P 9.4.3.1 Fonction relais [12] pour une description.</td></tr>
+<tr><td>8</td><td>I inf. basse</td><td>Voir P 9.4.3.1 Fonction relais [13] pour une description.</td></tr>
+<tr><td>9</td><td>I sup. haute</td><td>Voir P 9.4.3.1 Fonction relais [14] pour une description.</td></tr>
+<tr><td>16</td><td>Avertis.thermiq.</td><td>Voir P 9.4.3.1 Fonction relais [21] pour une description.</td></tr>
+<tr><td>17</td><td>Tens.sect.horsplage</td><td>La tension réseau n’est pas dans la plage de tension spécifiée.</td></tr>
+<tr><td>18</td><td>Inversion</td><td>Voir P 9.4.3.1 Fonction relais [25] pour une description.</td></tr>
+<tr><td>19</td><td>Avertissement</td><td>Un avertissement est actif.</td></tr>
+<tr><td>20</td><td>Défaut (Déclenchement)</td><td>Un défaut de déclenchement est actif.</td></tr>
+<tr><td>21</td><td>Défaut (alarme verrouillée)</td><td>Un défaut alarme verrouillée est actif.</td></tr>
+<tr><td>22</td><td>Comparateur 0</td><td>Utiliser le résultat du comparateur 0 dans la règle logique.</td></tr>
+<tr><td>23</td><td>Comparator 1</td><td>Utiliser le résultat du comparateur 1 dans la règle logique.</td></tr>
+<tr><td>24</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
+<tr><td>25</td><td>Comparator 3</td><td>Utiliser le résultat du comparateur 3 dans la règle logique.</td></tr>
+<tr><td>26</td><td>Logic rule 0</td><td>Utiliser le résultat de la règle logique 0 dans la règle logique.</td></tr>
+<tr><td>27</td><td>Logic rule 1</td><td>Utiliser le résultat de la règle logique 1 dans la règle logique.</td></tr>
+<tr><td>28</td><td>Logic rule 2</td><td>Utiliser le résultat de la règle logique 2 dans la règle logique.</td></tr>
+<tr><td>29</td><td>Logic rule 3</td><td>Utiliser le résultat de la règle logique 3 dans la règle logique.</td></tr>
+<tr><td>30</td><td>Temporisation 0</td><td>Utiliser le résultat de la temporisation 0 dans la règle logique.</td></tr>
+<tr><td>31</td><td>Temporisation 1</td><td>Utiliser le résultat de la temporisation 1 dans la règle logique.</td></tr>
+<tr><td>32</td><td>Temporisation 2</td><td>Utiliser le résultat de la temporisation 2 dans la règle logique.</td></tr>
+<tr><td>33</td><td>Entrée DIG T13</td><td>Utiliser la valeur de DI1 dans une règle logique.</td></tr>
+<tr><td>34</td><td>Entrée DIG T14</td><td>Utiliser la valeur de DI2 dans une règle logique.</td></tr>
+<tr><td>35</td><td>Entrée DIG T15</td><td>Utiliser la valeur de DIO dans une règle logique.</td></tr>
+<tr><td>36</td><td>Entrée DIG T17</td><td>Utiliser la valeur de DI3 dans une règle logique.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0209-04.png){width=720px}
 
 <span id="page-210"></span>
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|39|Start command|Cet événement est TRUE si le variateur de fréquence est démarré<br>par quelque moyen que ce soit (entrée digitale ou autre).|
-|40|Variateur arrêté|Cet événement est TRUE si le variateur de fréquence est arrêté ou<br>mis en roue libre par quelque moyen que ce soit (entrée digitale<br>ou autre).|
-|42|Arrêt reset auto|Un auto-reset est effectué.|
-|50|Comparator 4|Utiliser le résultat du comparateur 4 dans la règle logique.|
-|51|Comparator 5|Utiliser le résultat du comparateur 5 dans la règle logique.|
-|60|Logic rule 4|Utiliser le résultat de la règle logique 4 dans la règle logique.|
-|61|Logic rule 5|Utiliser le résultat de la règle logique 5 dans la règle logique.|
-|70|Temporisation 3|Utiliser le résultat de la temporisation 3 dans la règle logique.|
-|71|Temporisation 4|Utiliser le résultat de la temporisation 4 dans la règle logique.|
-|72|Temporisation 5|Utiliser le résultat de la temporisation 5 dans la règle logique.|
-|73|Temporisation 6|Utiliser le résultat de la temporisation 6 dans la règle logique.|
-|74|Temporisation 7|Utiliser le résultat de la temporisation 7 dans la règle logique.|
-|83|Charge perdue|La perte de charge est effectuée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>39</td><td>Start command</td><td>Cet événement est TRUE si le variateur de fréquence est démarré par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+<tr><td>40</td><td>Variateur arrêté</td><td>Cet événement est TRUE si le variateur de fréquence est arrêté ou mis en roue libre par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+<tr><td>42</td><td>Arrêt reset auto</td><td>Un auto-reset est effectué.</td></tr>
+<tr><td>50</td><td>Comparator 4</td><td>Utiliser le résultat du comparateur 4 dans la règle logique.</td></tr>
+<tr><td>51</td><td>Comparator 5</td><td>Utiliser le résultat du comparateur 5 dans la règle logique.</td></tr>
+<tr><td>60</td><td>Logic rule 4</td><td>Utiliser le résultat de la règle logique 4 dans la règle logique.</td></tr>
+<tr><td>61</td><td>Logic rule 5</td><td>Utiliser le résultat de la règle logique 5 dans la règle logique.</td></tr>
+<tr><td>70</td><td>Temporisation 3</td><td>Utiliser le résultat de la temporisation 3 dans la règle logique.</td></tr>
+<tr><td>71</td><td>Temporisation 4</td><td>Utiliser le résultat de la temporisation 4 dans la règle logique.</td></tr>
+<tr><td>72</td><td>Temporisation 5</td><td>Utiliser le résultat de la temporisation 5 dans la règle logique.</td></tr>
+<tr><td>73</td><td>Temporisation 6</td><td>Utiliser le résultat de la temporisation 6 dans la règle logique.</td></tr>
+<tr><td>74</td><td>Temporisation 7</td><td>Utiliser le résultat de la temporisation 7 dans la règle logique.</td></tr>
+<tr><td>83</td><td>Charge perdue</td><td>La perte de charge est effectuée.</td></tr>
+</table>
+</div>
 
 #### P 8.4.5.4 Opérateur de règle logique 2
 
 Sélectionner le deuxième opérateur logique à utiliser sur les entrées booléennes calculées dans les P 8.4.5.1 Règle logique booléenne 1, P 8.4.5.2 Opérateur de règle logique 1 et P 8.4.5.3 Règle logique booléenne 2 et sur l’entrée booléenne à partir du P 8.4.5.5 Règle logique booléenne 3. C’est un paramètre sous forme de tableau contenant les opérateurs logiques 0 à 5.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|1343|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1343</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Désactivé|Ignore leP 8.4.5.5 Règle logique booléenne 3.|
-|1|ET|Évalue l’expression [P 8.4.5.1 Règle logique booléenne 1 P 8.4.5.3<br>Règle logique booléenne 2] ETP 8.4.5.5 Règle logique booléenne 3.|
-|2|OU|Évalue l’expression [P 8.4.5.1 Règle logique booléenne 1/P 8.4.5.3<br>Règle logique booléenne 2] OUP 8.4.5.5 Règle logique booléenne<br>3.|
-|3|ET NON|Évalue l’expression [P 8.4.5.1 Règle logique booléenne 1 P 8.4.5.3<br>Règle logique booléenne 2] ET NONP 8.4.5.5 Règle logique<br>booléenne 3.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Désactivé</td><td>Ignore le P 8.4.5.5 Règle logique booléenne 3.</td></tr>
+<tr><td>1</td><td>ET</td><td>Évalue l’expression [P 8.4.5.1 Règle logique booléenne 1 P 8.4.5.3 Règle logique booléenne 2] ET P 8.4.5.5 Règle logique booléenne 3.</td></tr>
+<tr><td>2</td><td>OU</td><td>Évalue l’expression [P 8.4.5.1 Règle logique booléenne 1/P 8.4.5.3 Règle logique booléenne 2] OU P 8.4.5.5 Règle logique booléenne 3.</td></tr>
+<tr><td>3</td><td>ET NON</td><td>Évalue l’expression [P 8.4.5.1 Règle logique booléenne 1 P 8.4.5.3 Règle logique booléenne 2] ET NON P 8.4.5.5 Règle logique booléenne 3.</td></tr>
+</table>
+</div>
 
 <span id="page-211"></span>
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|4|OU NON|Évalue l’expression [P 8.4.5.1 Règle logique booléenne 1/P 8.4.5.3<br>Règle logique booléenne 2] OU NONP 8.4.5.5 Règle logique<br>booléenne 3.|
-|5|NON ET|Évalue l’expression NON [P 8.4.5.1 Règle logique booléenne 1<br>P 8.4.5.3 Règle logique booléenne 2] ETP 8.4.5.5 Règle logique<br>booléenne 3.|
-|6|NON OU|Évalue l’expression NON [P 8.4.5.1 Règle logique booléenne 1/P<br>8.4.5.3 Règle logique booléenne 2] OUP 8.4.5.5 Règle logique<br>booléenne 3.|
-|7|NON ET NON|Évalue l’expression NON [P 8.4.5.1 Règle logique booléenne 1 P<br>8.4.5.3 Règle logique booléenne 2] ET NONP 8.4.5.5 Règle logique<br>booléenne 3.|
-|8|NON OU NON|Évalue l’expression NON [P 8.4.5.1 Règle logique booléenne 1/P<br>8.4.5.3 Règle logique booléenne 2] OU NONP 8.4.5.5 Règle logique<br>booléenne 3.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>4</td><td>OU NON</td><td>Évalue l’expression [P 8.4.5.1 Règle logique booléenne 1/P 8.4.5.3 Règle logique booléenne 2] OU NON P 8.4.5.5 Règle logique booléenne 3.</td></tr>
+<tr><td>5</td><td>NON ET</td><td>Évalue l’expression NON [P 8.4.5.1 Règle logique booléenne 1<br>P 8.4.5.3 Règle logique booléenne 2] ET P 8.4.5.5 Règle logique booléenne 3.</td></tr>
+<tr><td>6</td><td>NON OU</td><td>Évalue l’expression NON [P 8.4.5.1 Règle logique booléenne 1/P 8.4.5.3 Règle logique booléenne 2] OU P 8.4.5.5 Règle logique booléenne 3.</td></tr>
+<tr><td>7</td><td>NON ET NON</td><td>Évalue l’expression NON [P 8.4.5.1 Règle logique booléenne 1 P 8.4.5.3 Règle logique booléenne 2] ET NON P 8.4.5.5 Règle logique booléenne 3.</td></tr>
+<tr><td>8</td><td>NON OU NON</td><td>Évalue l’expression NON [P 8.4.5.1 Règle logique booléenne 1/P 8.4.5.3 Règle logique booléenne 2] OU NON P 8.4.5.5 Règle logique booléenne 3.</td></tr>
+</table>
+</div>
 
 #### P 8.4.5.5 Règle logique booléenne 3
 
 Sélectionner la troisième entrée booléenne (TRUE ou FALSE) pour la règle logique sélectionnée. C’est un paramètre sous forme de tableau contenant les règles logiques 0 à 5.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**<br>Sélection|
-|---|---|---|
-|**Numéro de**|1344|**Unité :**<br>–|
-|**paramètre :**|||
-|**Type de données :**|enum|**Type d’accès :**<br>Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**|
-|0|FALSE|Saisit FALSE dans la règle logique.|
-|1|TRUE|Saisit TRUE dans la règle logique.|
-|2|Fonctionnement|VoirP 9.4.3.1 Fonction relais [5]pour une description.|
-|3|Dans gamme|VoirP 9.4.3.1 Fonction relais [7]pour une description.|
-|4|À la référence|VoirP 9.4.3.1 Fonction relais [8]pour une description.|
-|7|Hors gamme courant|VoirP 9.4.3.1 Fonction relais [12]pour une description.|
-|8|I inf. basse|VoirP 9.4.3.1 Fonction relais [13]pour une description.|
-|9|I sup. haute|VoirP 9.4.3.1 Fonction relais [14]pour une description.|
-|16|Avertis.thermiq.|VoirP 9.4.3.1 Fonction relais [21]pour une description.|
-|17|Tens.sect.horsplage|La tension réseau n’est pas dans la plage de tension spécifiée.|
-|18|Inversion|VoirP 9.4.3.1 Fonction relais [25]pour une description.|
-|19|Avertissement|Un avertissement est actif.|
-|20|Défaut (Déclenchement)|Un défaut de déclenchement est actif.|
-|21|Défaut (alarme verrouillée)|Un défaut alarme verrouillée est actif.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1344</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>FALSE</td><td>Saisit FALSE dans la règle logique.</td></tr>
+<tr><td>1</td><td>TRUE</td><td>Saisit TRUE dans la règle logique.</td></tr>
+<tr><td>2</td><td>Fonctionnement</td><td>Voir P 9.4.3.1 Fonction relais [5] pour une description.</td></tr>
+<tr><td>3</td><td>Dans gamme</td><td>Voir P 9.4.3.1 Fonction relais [7] pour une description.</td></tr>
+<tr><td>4</td><td>À la référence</td><td>Voir P 9.4.3.1 Fonction relais [8] pour une description.</td></tr>
+<tr><td>7</td><td>Hors gamme courant</td><td>Voir P 9.4.3.1 Fonction relais [12] pour une description.</td></tr>
+<tr><td>8</td><td>I inf. basse</td><td>Voir P 9.4.3.1 Fonction relais [13] pour une description.</td></tr>
+<tr><td>9</td><td>I sup. haute</td><td>Voir P 9.4.3.1 Fonction relais [14] pour une description.</td></tr>
+<tr><td>16</td><td>Avertis.thermiq.</td><td>Voir P 9.4.3.1 Fonction relais [21] pour une description.</td></tr>
+<tr><td>17</td><td>Tens.sect.horsplage</td><td>La tension réseau n’est pas dans la plage de tension spécifiée.</td></tr>
+<tr><td>18</td><td>Inversion</td><td>Voir P 9.4.3.1 Fonction relais [25] pour une description.</td></tr>
+<tr><td>19</td><td>Avertissement</td><td>Un avertissement est actif.</td></tr>
+<tr><td>20</td><td>Défaut (Déclenchement)</td><td>Un défaut de déclenchement est actif.</td></tr>
+<tr><td>21</td><td>Défaut (alarme verrouillée)</td><td>Un défaut alarme verrouillée est actif.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0211-05.png){width=720px}
 
 <span id="page-212"></span>
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|22|Comparateur 0|Utiliser le résultat du comparateur 0 dans la règle logique.|
-|23|Comparator 1|Utiliser le résultat du comparateur 1 dans la règle logique.|
-|24|Comparator 2|Utiliser le résultat du comparateur 2 dans la règle logique.|
-|25|Comparator 3|Utiliser le résultat du comparateur 3 dans la règle logique.|
-|26|Logic rule 0|Utiliser le résultat de la règle logique 0 dans la règle logique.|
-|27|Logic rule 1|Utiliser le résultat de la règle logique 1 dans la règle logique.|
-|28|Logic rule 2|Utiliser le résultat de la règle logique 2 dans la règle logique.|
-|29|Logic rule 3|Utiliser le résultat de la règle logique 3 dans la règle logique.|
-|30|Temporisation 0|Utiliser le résultat de la temporisation 0 dans la règle logique.|
-|31|Temporisation 1|Utiliser le résultat de la temporisation 1 dans la règle logique.|
-|32|Temporisation 2|Utiliser le résultat de la temporisation 2 dans la règle logique.|
-|33|Entrée DIG T13|Utiliser la valeur de DI1 dans une règle logique.|
-|34|Entrée DIG T14|Utiliser la valeur de DI2 dans une règle logique.|
-|35|Entrée DIG T15|Utiliser la valeur de DIO dans une règle logique.|
-|36|Entrée DIG T17|Utiliser la valeur de DI3 dans une règle logique.|
-|39|Start command|Cet événement est TRUE si le variateur de fréquence est démarré<br>par quelque moyen que ce soit (entrée digitale ou autre).|
-|40|Variateur arrêté|Cet événement est TRUE si le variateur de fréquence est arrêté ou<br>mis en roue libre par quelque moyen que ce soit (entrée digitale<br>ou autre).|
-|42|Arrêt reset auto|Un auto-reset est effectué.|
-|50|Comparator 4|Utiliser le résultat du comparateur 4 dans la règle logique.|
-|51|Comparator 5|Utiliser le résultat du comparateur 5 dans la règle logique.|
-|60|Logic rule 4|Utiliser le résultat de la règle logique 4 dans la règle logique.|
-|61|Logic rule 5|Utiliser le résultat de la règle logique 5 dans la règle logique.|
-|70|Temporisation 3|Utiliser le résultat de la temporisation 3 dans la règle logique.|
-|71|Temporisation 4|Utiliser le résultat de la temporisation 4 dans la règle logique.|
-|72|Temporisation 5|Utiliser le résultat de la temporisation 5 dans la règle logique.|
-|73|Temporisation 6|Utiliser le résultat de la temporisation 6 dans la règle logique.|
-|74|Temporisation 7|Utiliser le résultat de la temporisation 7 dans la règle logique.|
-|83|Charge perdue|La perte de charge est effectuée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>22</td><td>Comparateur 0</td><td>Utiliser le résultat du comparateur 0 dans la règle logique.</td></tr>
+<tr><td>23</td><td>Comparator 1</td><td>Utiliser le résultat du comparateur 1 dans la règle logique.</td></tr>
+<tr><td>24</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
+<tr><td>25</td><td>Comparator 3</td><td>Utiliser le résultat du comparateur 3 dans la règle logique.</td></tr>
+<tr><td>26</td><td>Logic rule 0</td><td>Utiliser le résultat de la règle logique 0 dans la règle logique.</td></tr>
+<tr><td>27</td><td>Logic rule 1</td><td>Utiliser le résultat de la règle logique 1 dans la règle logique.</td></tr>
+<tr><td>28</td><td>Logic rule 2</td><td>Utiliser le résultat de la règle logique 2 dans la règle logique.</td></tr>
+<tr><td>29</td><td>Logic rule 3</td><td>Utiliser le résultat de la règle logique 3 dans la règle logique.</td></tr>
+<tr><td>30</td><td>Temporisation 0</td><td>Utiliser le résultat de la temporisation 0 dans la règle logique.</td></tr>
+<tr><td>31</td><td>Temporisation 1</td><td>Utiliser le résultat de la temporisation 1 dans la règle logique.</td></tr>
+<tr><td>32</td><td>Temporisation 2</td><td>Utiliser le résultat de la temporisation 2 dans la règle logique.</td></tr>
+<tr><td>33</td><td>Entrée DIG T13</td><td>Utiliser la valeur de DI1 dans une règle logique.</td></tr>
+<tr><td>34</td><td>Entrée DIG T14</td><td>Utiliser la valeur de DI2 dans une règle logique.</td></tr>
+<tr><td>35</td><td>Entrée DIG T15</td><td>Utiliser la valeur de DIO dans une règle logique.</td></tr>
+<tr><td>36</td><td>Entrée DIG T17</td><td>Utiliser la valeur de DI3 dans une règle logique.</td></tr>
+<tr><td>39</td><td>Start command</td><td>Cet événement est TRUE si le variateur de fréquence est démarré par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+<tr><td>40</td><td>Variateur arrêté</td><td>Cet événement est TRUE si le variateur de fréquence est arrêté ou mis en roue libre par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+<tr><td>42</td><td>Arrêt reset auto</td><td>Un auto-reset est effectué.</td></tr>
+<tr><td>50</td><td>Comparator 4</td><td>Utiliser le résultat du comparateur 4 dans la règle logique.</td></tr>
+<tr><td>51</td><td>Comparator 5</td><td>Utiliser le résultat du comparateur 5 dans la règle logique.</td></tr>
+<tr><td>60</td><td>Logic rule 4</td><td>Utiliser le résultat de la règle logique 4 dans la règle logique.</td></tr>
+<tr><td>61</td><td>Logic rule 5</td><td>Utiliser le résultat de la règle logique 5 dans la règle logique.</td></tr>
+<tr><td>70</td><td>Temporisation 3</td><td>Utiliser le résultat de la temporisation 3 dans la règle logique.</td></tr>
+<tr><td>71</td><td>Temporisation 4</td><td>Utiliser le résultat de la temporisation 4 dans la règle logique.</td></tr>
+<tr><td>72</td><td>Temporisation 5</td><td>Utiliser le résultat de la temporisation 5 dans la règle logique.</td></tr>
+<tr><td>73</td><td>Temporisation 6</td><td>Utiliser le résultat de la temporisation 6 dans la règle logique.</td></tr>
+<tr><td>74</td><td>Temporisation 7</td><td>Utiliser le résultat de la temporisation 7 dans la règle logique.</td></tr>
+<tr><td>83</td><td>Charge perdue</td><td>La perte de charge est effectuée.</td></tr>
+</table>
+</div>
 
 ### 7.8.2.7 État (indice de menu 8.4.6)
 
@@ -694,122 +785,139 @@ Sélectionner la troisième entrée booléenne (TRUE ou FALSE) pour la règle lo
 
 Sélectionner l’entrée booléenne (TRUE ou FALSE) pour définir l’événement de contrôleur logique avancé. C’est un paramètre sous forme de tableau contenant les événements de SLC 0 à 19.
 
-|**Valeur par défaut :**<br>0|**Type de paramètre :**|Sélection|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+</table>
+</div>
 
 <span id="page-213"></span>
 
-|**Numéro de**|1351|**Unité :**<br>–|
-|---|---|---|
-|**paramètre :**|||
-|**Type de données :**|enum|**Type d’accès :**<br>Lecture/écriture|
-|**Numéro de**<br>**sélection**|**Nom de la sélection**|**Description de la sélection**|
-|0|FALSE|Saisit FALSE dans la règle logique.|
-|1|TRUE|Saisit TRUE dans la règle logique.|
-|2|Fonctionnement|VoirP 9.4.3.1 Fonction relais [5]pour une description.|
-|3|Dans gamme|VoirP 9.4.3.1 Fonction relais [7]pour une description.|
-|4|À la référence|VoirP 9.4.3.1 Fonction relais [8]pour une description.|
-|7|Hors gamme courant|VoirP 9.4.3.1 Fonction relais [12]pour une description.|
-|8|I inf. basse|VoirP 9.4.3.1 Fonction relais [13]pour une description.|
-|9|I sup. haute|VoirP 9.4.3.1 Fonction relais [14]pour une description.|
-|16|Avertis.thermiq.|VoirP 9.4.3.1 Fonction relais [21]pour une description.|
-|17|Tens.sect.horsplage|La tension réseau n’est pas dans la plage de tension spécifiée.|
-|18|Inversion|VoirP 9.4.3.1 Fonction relais [25]pour une description.|
-|19|Avertissement|Un avertissement est actif.|
-|20|Défaut (Déclenchement)|Un défaut de déclenchement est actif.|
-|21|Défaut (alarme verrouillée)|Un défaut alarme verrouillée est actif.|
-|22|Comparateur 0|Utiliser le résultat du comparateur 0 dans la règle logique.|
-|23|Comparator 1|Utiliser le résultat du comparateur 1 dans la règle logique.|
-|24|Comparator 2|Utiliser le résultat du comparateur 2 dans la règle logique.|
-|25|Comparator 3|Utiliser le résultat du comparateur 3 dans la règle logique.|
-|26|Logic rule 0|Utiliser le résultat de la règle logique 0 dans la règle logique.|
-|27|Logic rule 1|Utiliser le résultat de la règle logique 1 dans la règle logique.|
-|28|Logic rule 2|Utiliser le résultat de la règle logique 2 dans la règle logique.|
-|29|Logic rule 3|Utiliser le résultat de la règle logique 3 dans la règle logique.|
-|30|Temporisation 0|Utiliser le résultat de la temporisation 0 dans la règle logique.|
-|31|Temporisation 1|Utiliser le résultat de la temporisation 1 dans la règle logique.|
-|32|Temporisation 2|Utiliser le résultat de la temporisation 2 dans la règle logique.|
-|33|Entrée DIG T13|Utiliser la valeur de DI1 dans une règle logique.|
-|34|Entrée DIG T14|Utiliser la valeur de DI2 dans une règle logique.|
-|35|Entrée DIG T15|Utiliser la valeur de DIO dans une règle logique.|
-|36|Entrée DIG T17|Utiliser la valeur de DI3 dans une règle logique.|
-|39|Start command|Cet événement est TRUE si le variateur de fréquence est démarré|
-|||par quelque moyen que ce soit (entrée digitale ou autre).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1351</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>FALSE</td><td>Saisit FALSE dans la règle logique.</td></tr>
+<tr><td>1</td><td>TRUE</td><td>Saisit TRUE dans la règle logique.</td></tr>
+<tr><td>2</td><td>Fonctionnement</td><td>Voir P 9.4.3.1 Fonction relais [5] pour une description.</td></tr>
+<tr><td>3</td><td>Dans gamme</td><td>Voir P 9.4.3.1 Fonction relais [7] pour une description.</td></tr>
+<tr><td>4</td><td>À la référence</td><td>Voir P 9.4.3.1 Fonction relais [8] pour une description.</td></tr>
+<tr><td>7</td><td>Hors gamme courant</td><td>Voir P 9.4.3.1 Fonction relais [12] pour une description.</td></tr>
+<tr><td>8</td><td>I inf. basse</td><td>Voir P 9.4.3.1 Fonction relais [13] pour une description.</td></tr>
+<tr><td>9</td><td>I sup. haute</td><td>Voir P 9.4.3.1 Fonction relais [14] pour une description.</td></tr>
+<tr><td>16</td><td>Avertis.thermiq.</td><td>Voir P 9.4.3.1 Fonction relais [21] pour une description.</td></tr>
+<tr><td>17</td><td>Tens.sect.horsplage</td><td>La tension réseau n’est pas dans la plage de tension spécifiée.</td></tr>
+<tr><td>18</td><td>Inversion</td><td>Voir P 9.4.3.1 Fonction relais [25] pour une description.</td></tr>
+<tr><td>19</td><td>Avertissement</td><td>Un avertissement est actif.</td></tr>
+<tr><td>20</td><td>Défaut (Déclenchement)</td><td>Un défaut de déclenchement est actif.</td></tr>
+<tr><td>21</td><td>Défaut (alarme verrouillée)</td><td>Un défaut alarme verrouillée est actif.</td></tr>
+<tr><td>22</td><td>Comparateur 0</td><td>Utiliser le résultat du comparateur 0 dans la règle logique.</td></tr>
+<tr><td>23</td><td>Comparator 1</td><td>Utiliser le résultat du comparateur 1 dans la règle logique.</td></tr>
+<tr><td>24</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
+<tr><td>25</td><td>Comparator 3</td><td>Utiliser le résultat du comparateur 3 dans la règle logique.</td></tr>
+<tr><td>26</td><td>Logic rule 0</td><td>Utiliser le résultat de la règle logique 0 dans la règle logique.</td></tr>
+<tr><td>27</td><td>Logic rule 1</td><td>Utiliser le résultat de la règle logique 1 dans la règle logique.</td></tr>
+<tr><td>28</td><td>Logic rule 2</td><td>Utiliser le résultat de la règle logique 2 dans la règle logique.</td></tr>
+<tr><td>29</td><td>Logic rule 3</td><td>Utiliser le résultat de la règle logique 3 dans la règle logique.</td></tr>
+<tr><td>30</td><td>Temporisation 0</td><td>Utiliser le résultat de la temporisation 0 dans la règle logique.</td></tr>
+<tr><td>31</td><td>Temporisation 1</td><td>Utiliser le résultat de la temporisation 1 dans la règle logique.</td></tr>
+<tr><td>32</td><td>Temporisation 2</td><td>Utiliser le résultat de la temporisation 2 dans la règle logique.</td></tr>
+<tr><td>33</td><td>Entrée DIG T13</td><td>Utiliser la valeur de DI1 dans une règle logique.</td></tr>
+<tr><td>34</td><td>Entrée DIG T14</td><td>Utiliser la valeur de DI2 dans une règle logique.</td></tr>
+<tr><td>35</td><td>Entrée DIG T15</td><td>Utiliser la valeur de DIO dans une règle logique.</td></tr>
+<tr><td>36</td><td>Entrée DIG T17</td><td>Utiliser la valeur de DI3 dans une règle logique.</td></tr>
+<tr><td>39</td><td>Start command</td><td>Cet événement est TRUE si le variateur de fréquence est démarré par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+</table>
+</div>
 
 <span id="page-214"></span>
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|40|Variateur arrêté|Cet événement est TRUE si le variateur de fréquence est arrêté ou<br>mis en roue libre par quelque moyen que ce soit (entrée digitale<br>ou autre).|
-|42|Arrêt reset auto|Un auto-reset est effectué.|
-|50|Comparator 4|Utiliser le résultat du comparateur 4 dans la règle logique.|
-|51|Comparator 5|Utiliser le résultat du comparateur 5 dans la règle logique.|
-|60|Logic rule 4|Utiliser le résultat de la règle logique 4 dans la règle logique.|
-|61|Logic rule 5|Utiliser le résultat de la règle logique 5 dans la règle logique.|
-|70|Temporisation 3|Utiliser le résultat de la temporisation 3 dans la règle logique.|
-|71|Temporisation 4|Utiliser le résultat de la temporisation 4 dans la règle logique.|
-|72|Temporisation 5|Utiliser le résultat de la temporisation 5 dans la règle logique.|
-|73|Temporisation 6|Utiliser le résultat de la temporisation 6 dans la règle logique.|
-|74|Temporisation 7|Utiliser le résultat de la temporisation 7 dans la règle logique.|
-|83|Charge perdue|La perte de charge est effectuée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>40</td><td>Variateur arrêté</td><td>Cet événement est TRUE si le variateur de fréquence est arrêté ou mis en roue libre par quelque moyen que ce soit (entrée digitale ou autre).</td></tr>
+<tr><td>42</td><td>Arrêt reset auto</td><td>Un auto-reset est effectué.</td></tr>
+<tr><td>50</td><td>Comparator 4</td><td>Utiliser le résultat du comparateur 4 dans la règle logique.</td></tr>
+<tr><td>51</td><td>Comparator 5</td><td>Utiliser le résultat du comparateur 5 dans la règle logique.</td></tr>
+<tr><td>60</td><td>Logic rule 4</td><td>Utiliser le résultat de la règle logique 4 dans la règle logique.</td></tr>
+<tr><td>61</td><td>Logic rule 5</td><td>Utiliser le résultat de la règle logique 5 dans la règle logique.</td></tr>
+<tr><td>70</td><td>Temporisation 3</td><td>Utiliser le résultat de la temporisation 3 dans la règle logique.</td></tr>
+<tr><td>71</td><td>Temporisation 4</td><td>Utiliser le résultat de la temporisation 4 dans la règle logique.</td></tr>
+<tr><td>72</td><td>Temporisation 5</td><td>Utiliser le résultat de la temporisation 5 dans la règle logique.</td></tr>
+<tr><td>73</td><td>Temporisation 6</td><td>Utiliser le résultat de la temporisation 6 dans la règle logique.</td></tr>
+<tr><td>74</td><td>Temporisation 7</td><td>Utiliser le résultat de la temporisation 7 dans la règle logique.</td></tr>
+<tr><td>83</td><td>Charge perdue</td><td>La perte de charge est effectuée.</td></tr>
+</table>
+</div>
 
 #### P 8.4.6.2 Action
 
 Sélectionner l’action correspondant à l’événement SLC. Les actions sont exécutées lorsque l’événement correspondant (défini au P 8.4.6.1 Événement) est évalué comme étant TRUE. C’est un paramètre sous forme de tableau contenant les actions de SLC 0 à 19.
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|1352|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|enum|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>1352</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>enum</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Désactivé|La fonction est désactivée.|
-|1|Aucune action|Aucune action n’est exécutée.|
-|2|Sélect.proc.1|Remplace le process actif par le process 1.|
-|3|Sélect.proc.2|Remplace le process actif par le process 2.|
-|10|Réf. prédéf. 0|Sélectionne la référence prédéfinie 0.|
-|11|Réf. prédéf. 1|Sélectionne la référence prédéfinie 1.|
-|12|Réf. prédéf. 2|Sélectionne la référence prédéfinie 2.|
-|13|Réf. prédéf. 3|Sélectionne la référence prédéfinie 3.|
-|14|Réf. prédéf. 4|Sélectionne la référence prédéfinie 4.|
-|15|Réf. prédéf. 5|Sélectionne la référence prédéfinie 5.|
-|16|Réf. prédéf. 6|Sélectionne la référence prédéfinie 6.|
-|17|Réf. prédéf. 7|Sélectionne la référence prédéfinie 7.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Désactivé</td><td>La fonction est désactivée.</td></tr>
+<tr><td>1</td><td>Aucune action</td><td>Aucune action n’est exécutée.</td></tr>
+<tr><td>2</td><td>Sélect.proc.1</td><td>Remplace le process actif par le process 1.</td></tr>
+<tr><td>3</td><td>Sélect.proc.2</td><td>Remplace le process actif par le process 2.</td></tr>
+<tr><td>10</td><td>Réf. prédéf. 0</td><td>Sélectionne la référence prédéfinie 0.</td></tr>
+<tr><td>11</td><td>Réf. prédéf. 1</td><td>Sélectionne la référence prédéfinie 1.</td></tr>
+<tr><td>12</td><td>Réf. prédéf. 2</td><td>Sélectionne la référence prédéfinie 2.</td></tr>
+<tr><td>13</td><td>Réf. prédéf. 3</td><td>Sélectionne la référence prédéfinie 3.</td></tr>
+<tr><td>14</td><td>Réf. prédéf. 4</td><td>Sélectionne la référence prédéfinie 4.</td></tr>
+<tr><td>15</td><td>Réf. prédéf. 5</td><td>Sélectionne la référence prédéfinie 5.</td></tr>
+<tr><td>16</td><td>Réf. prédéf. 6</td><td>Sélectionne la référence prédéfinie 6.</td></tr>
+<tr><td>17</td><td>Réf. prédéf. 7</td><td>Sélectionne la référence prédéfinie 7.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0214-07.png){width=701px}
 
 <span id="page-215"></span>
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|18|Sélect. Rampe 1|Sélectionne la rampe 1.|
-|19|Sélect. Rampe 2|Sélectionne la rampe 2.|
-|22|Run|Émet un ordre de démarrage à destination du variateur.|
-|23|Fonction sens antihor|Émet un ordre de démarrage inversé à destination du variateur.|
-|24|Arrêt|Émet un ordre d’arrêt à destination du variateur.|
-|25|Arrêt rapide|Émet un ordre d’arrêt rapide à destination du variateur.|
-|26|Freinage CC|Émet un ordre de freinage CC à destination du variateur.|
-|27|Roue libre|Le variateur passe immédiatement en roue libre. Tous les ordres<br>d’arrêt y compris celui de roue libre arrête le SLC.|
-|28|Sortie gelée|Gèle la fréquence de sortie.|
-|29|Tempo début 0|Démarre la temporisation 0.|
-|30|Tempo début 1|Démarre la temporisation 1.|
-|31|Tempo début 2|Démarre la temporisation 2.|
-|32|Déf. sort. dig. A bas|Régler la sortie digitale A sur bas.|
-|33|Déf. sort. dig. B bas|Régler la sortie digitale B sur bas.|
-|38|Déf. sort. dig. A haut|Régler la sortie digitale A sur haut.|
-|39|Déf. sort. dig. B haut|Régler la sortie digitale B sur haut.|
-|60|Reset compteur A|Remet le compteur A à 0.|
-|61|Reset compteur B|Remet le compteur B à 0.|
-|70|Dém. Tempo.3|Démarre la temporisation 3.|
-|71|Dém. Tempo.4|Démarre la temporisation 4.|
-|72|Dém. Tempo.5|Démarre la temporisation 5.|
-|73|Dém. Tempo.6|Démarre la temporisation 6.|
-|74|Dém. Tempo.7|Démarre la temporisation 7.|
-|100|Réinitialiser défaut|Réinitialiser le défaut.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>18</td><td>Sélect. Rampe 1</td><td>Sélectionne la rampe 1.</td></tr>
+<tr><td>19</td><td>Sélect. Rampe 2</td><td>Sélectionne la rampe 2.</td></tr>
+<tr><td>22</td><td>Run</td><td>Émet un ordre de démarrage à destination du variateur.</td></tr>
+<tr><td>23</td><td>Fonction sens antihor</td><td>Émet un ordre de démarrage inversé à destination du variateur.</td></tr>
+<tr><td>24</td><td>Arrêt</td><td>Émet un ordre d’arrêt à destination du variateur.</td></tr>
+<tr><td>25</td><td>Arrêt rapide</td><td>Émet un ordre d’arrêt rapide à destination du variateur.</td></tr>
+<tr><td>26</td><td>Freinage CC</td><td>Émet un ordre de freinage CC à destination du variateur.</td></tr>
+<tr><td>27</td><td>Roue libre</td><td>Le variateur passe immédiatement en roue libre. Tous les ordres d’arrêt y compris celui de roue libre arrête le SLC.</td></tr>
+<tr><td>28</td><td>Sortie gelée</td><td>Gèle la fréquence de sortie.</td></tr>
+<tr><td>29</td><td>Tempo début 0</td><td>Démarre la temporisation 0.</td></tr>
+<tr><td>30</td><td>Tempo début 1</td><td>Démarre la temporisation 1.</td></tr>
+<tr><td>31</td><td>Tempo début 2</td><td>Démarre la temporisation 2.</td></tr>
+<tr><td>32</td><td>Déf. sort. dig. A bas</td><td>Régler la sortie digitale A sur bas.</td></tr>
+<tr><td>33</td><td>Déf. sort. dig. B bas</td><td>Régler la sortie digitale B sur bas.</td></tr>
+<tr><td>38</td><td>Déf. sort. dig. A haut</td><td>Régler la sortie digitale A sur haut.</td></tr>
+<tr><td>39</td><td>Déf. sort. dig. B haut</td><td>Régler la sortie digitale B sur haut.</td></tr>
+<tr><td>60</td><td>Reset compteur A</td><td>Remet le compteur A à 0.</td></tr>
+<tr><td>61</td><td>Reset compteur B</td><td>Remet le compteur B à 0.</td></tr>
+<tr><td>70</td><td>Dém. Tempo.3</td><td>Démarre la temporisation 3.</td></tr>
+<tr><td>71</td><td>Dém. Tempo.4</td><td>Démarre la temporisation 4.</td></tr>
+<tr><td>72</td><td>Dém. Tempo.5</td><td>Démarre la temporisation 5.</td></tr>
+<tr><td>73</td><td>Dém. Tempo.6</td><td>Démarre la temporisation 6.</td></tr>
+<tr><td>74</td><td>Dém. Tempo.7</td><td>Démarre la temporisation 7.</td></tr>
+<tr><td>100</td><td>Réinitialiser défaut</td><td>Réinitialiser le défaut.</td></tr>
+</table>
+</div>

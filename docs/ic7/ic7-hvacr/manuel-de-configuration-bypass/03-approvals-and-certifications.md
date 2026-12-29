@@ -8,12 +8,14 @@ The iC7-HVACR Bypass complies with the required standards and directives. For de
 
 **Table 2: Applicable Approvals and Certifications**
 
-|**Approval**|**Description**|
-|---|---|
-||The Underwriters Laboratory (UL) mark indicates the safety of products and their environmental claims based<br>on standardized testing. Drives of voltage 525–690 V are UL-certified for only 525–600 V. The iC7-HVACR Bypass<br>complies with UL 61800-5-1.<br>The UL file number for iC7-HVACR Bypass is E70524.|
-|RoHS Directive<br>(2011/65/EU)|The Restriction of Hazardous Substances (RoHS) Directive is an EU directive that restricts the use of hazardous<br>materials in the manufacturing of electronic and electrical products. Read more on www.danfoss.com<br>.|
-|Waste Electrical and<br>Electronic Equip-<br>ment Directive|The Waste Electrical and Electronic Equipment Directive (WEEE Directive) sets collection, recycling and recovery<br>targets for all types of electrical goods.|
-|(2012/19/EU)||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Approval</strong></th><th><strong>Description</strong></th></tr>
+<tr><td></td><td>The Underwriters Laboratory (UL) mark indicates the safety of products and their environmental claims based on standardized testing. Drives of voltage 525–690 V are UL-certified for only 525–600 V. The iC7-HVACR Bypass complies with UL 61800-5-1.<br>The UL file number for iC7-HVACR Bypass is E70524.</td></tr>
+<tr><td>RoHS Directive (2011/65/EU)</td><td>The Restriction of Hazardous Substances (RoHS) Directive is an EU directive that restricts the use of hazardous materials in the manufacturing of electronic and electrical products. Read more on www.danfoss.com.</td></tr>
+<tr><td>Waste Electrical and Electronic Equip-ment Directive (2012/19/EU)</td><td>The Waste Electrical and Electronic Equipment Directive (WEEE Directive) sets collection, recycling and recovery targets for all types of electrical goods.</td></tr>
+</table>
+</div>
 
 ## 3.2 Standards
 

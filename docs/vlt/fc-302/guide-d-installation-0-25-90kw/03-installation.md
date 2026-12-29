@@ -222,11 +222,14 @@ Vérifier que les éléments fournis et les informations figurant sur l’étiqu
 
 Illustration **1: Exemple d’étiquette de produit**
 
-|1|Code type|2<br>Code produit (P/N) et numéro de série (S/N)|
-|---|---|---|
-|3|Dimensionnement puissance|4<br>Entrées/sorties tension, fréquence et courant|
-|5|Classe de protection du variateur|6<br>Taille du boîtier de protection|
-|7|Code 2D|8<br>Étiquette du produit avec temps de décharge|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Code type</td><td>2</td><td>Code produit (P/N) et numéro de série (S/N)</td></tr>
+<tr><td>3</td><td>Dimensionnement puissance</td><td>4</td><td>Entrées/sorties tension, fréquence et courant</td></tr>
+<tr><td>5</td><td>Classe de protection du variateur</td><td>6</td><td>Taille du boîtier de protection</td></tr>
+<tr><td>7</td><td>Code 2D</td><td>8</td><td>Étiquette du produit avec temps de décharge</td></tr>
+</table>
+</div>
 
 ## 1.8 Installation conforme aux critères CEM
 

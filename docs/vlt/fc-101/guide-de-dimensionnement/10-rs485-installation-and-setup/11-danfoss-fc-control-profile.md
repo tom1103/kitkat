@@ -8,23 +8,26 @@ Master-follower CTW Speed ref. Bit no.: 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0
 
 **Table 76: Control Word According to FC Profile**
 
-|**Bit**|**Bit value=0**|**Bit value=1**|
-|---|---|---|
-|00|Reference value|External selection lsb|
-|01|Reference value|External selection msb|
-|02|DC brake|Ramp|
-|03|Coasting|No coasting|
-|04|Quick stop|Ramp|
-|05|Hold output frequency|Use ramp|
-|06|Ramp stop|Start|
-|07|No function|Reset|
-|08|No function|Jog|
-|09|Ramp 1|Ramp 2|
-|10|Data invalid|Data valid|
-|11|Relay 01 open|Relay 01 active|
-|12|Relay 02 open|Relay 02 active|
-|13|Parameter setup|Selection lsb|
-|15|No function|Reverse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value=0</strong></th><th><strong>Bit value=1</strong></th></tr>
+<tr><td>00</td><td>Reference value</td><td>External selection lsb</td></tr>
+<tr><td>01</td><td>Reference value</td><td>External selection msb</td></tr>
+<tr><td>02</td><td>DC brake</td><td>Ramp</td></tr>
+<tr><td>03</td><td>Coasting</td><td>No coasting</td></tr>
+<tr><td>04</td><td>Quick stop</td><td>Ramp</td></tr>
+<tr><td>05</td><td>Hold output frequency</td><td>Use ramp</td></tr>
+<tr><td>06</td><td>Ramp stop</td><td>Start</td></tr>
+<tr><td>07</td><td>No function</td><td>Reset</td></tr>
+<tr><td>08</td><td>No function</td><td>Jog</td></tr>
+<tr><td>09</td><td>Ramp 1</td><td>Ramp 2</td></tr>
+<tr><td>10</td><td>Data invalid</td><td>Data valid</td></tr>
+<tr><td>11</td><td>Relay 01 open</td><td>Relay 01 active</td></tr>
+<tr><td>12</td><td>Relay 02 open</td><td>Relay 02 active</td></tr>
+<tr><td>13</td><td>Parameter setup</td><td>Selection lsb</td></tr>
+<tr><td>15</td><td>No function</td><td>Reverse</td></tr>
+</table>
+</div>
 
 #### Explanation of the control bits
 
@@ -34,12 +37,15 @@ Bits 00 and 01 are used to select among the 4 reference values, which are prepro
 
 **Table 77: Control Bits**
 
-|**Programmed reference value**|**Parameter**|**Bit 01**|**Bit 00**|
-|---|---|---|---|
-|1|Parameter3-10 Preset Reference[0]|0|0|
-|2|Parameter3-10 Preset Reference[1]|0|1|
-|3|Parameter3-10 Preset Reference[2]|1|0|
-|4|Parameter3-10 Preset Reference[3]|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Programmed reference value</strong></th><th><strong>Parameter</strong></th><th><strong>Bit 01</strong></th><th><strong>Bit 00</strong></th></tr>
+<tr><td>1</td><td>Parameter 3-10 Preset Reference[0]</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>Parameter 3-10 Preset Reference[1]</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>Parameter 3-10 Preset Reference[2]</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>Parameter 3-10 Preset Reference[3]</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 **NOTICE**
 
@@ -131,10 +137,13 @@ Use bit 13 to select from the 2 menu setups according to the following table.
 
 **Table 78: Menu Setups**
 
-|**Setup**|**Bit 13**|
-|---|---|
-|1|0|
-|2|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Setup</strong></th><th><strong>Bit 13</strong></th></tr>
+<tr><td>1</td><td>0</td></tr>
+<tr><td>2</td><td>1</td></tr>
+</table>
+</div>
 
 The function is only possible when [9] Multi set-ups is selected in parameter 0-10 Active Set-up.
 
@@ -156,31 +165,37 @@ Follower-master STW Output freq. Bit no.: 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0
 
 **Table 79: Status Word According to FC Profile**
 
-|**Bit**|**Bit value=0**|**Bit value=1**|
-|---|---|---|
-|00|Control not ready|Control ready|
-|01|Drive not ready|Drive ready|
-|02|Coasting|Enable|
-|03|No error|Trip|
-|04|No error|Error (no trip)|
-|05|Reserved|–|
-|06|No error|Trip lock|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value=0</strong></th><th><strong>Bit value=1</strong></th></tr>
+<tr><td>00</td><td>Control not ready</td><td>Control ready</td></tr>
+<tr><td>01</td><td>Drive not ready</td><td>Drive ready</td></tr>
+<tr><td>02</td><td>Coasting</td><td>Enable</td></tr>
+<tr><td>03</td><td>No error</td><td>Trip</td></tr>
+<tr><td>04</td><td>No error</td><td>Error (no trip)</td></tr>
+<tr><td>05</td><td>Reserved</td><td>–</td></tr>
+<tr><td>06</td><td>No error</td><td>Trip lock</td></tr>
+</table>
+</div>
 
 <span id="page-131"></span>
 
 **Table 79: Status Word According to FC Profile - (continued)**
 
-|**Bit**|**Bit value=0**|**Bit value=1**|
-|---|---|---|
-|07|No warning|Warning|
-|08|Speed≠reference|Speed=reference|
-|09|Local operation|Bus control|
-|10|Out of frequency limit|Frequency limit OK|
-|11|No operation|In operation|
-|12|Drive OK|Stopped, auto start|
-|13|Voltage OK|Voltage exceeded|
-|14|Torque OK|Torque exceeded|
-|15|Timer OK|Timer exceeded|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value=0</strong></th><th><strong>Bit value=1</strong></th></tr>
+<tr><td>07</td><td>No warning</td><td>Warning</td></tr>
+<tr><td>08</td><td>Speed≠reference</td><td>Speed=reference</td></tr>
+<tr><td>09</td><td>Local operation</td><td>Bus control</td></tr>
+<tr><td>10</td><td>Out of frequency limit</td><td>Frequency limit OK</td></tr>
+<tr><td>11</td><td>No operation</td><td>In operation</td></tr>
+<tr><td>12</td><td>Drive OK</td><td>Stopped, auto start</td></tr>
+<tr><td>13</td><td>Voltage OK</td><td>Voltage exceeded</td></tr>
+<tr><td>14</td><td>Torque OK</td><td>Torque exceeded</td></tr>
+<tr><td>15</td><td>Timer OK</td><td>Timer exceeded</td></tr>
+</table>
+</div>
 
 #### Explanation of the status bits
 

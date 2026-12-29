@@ -6,13 +6,13 @@ The iC7 series supports diagnostic event messaging for control systems by using 
 
 **Table 28: Diagnostics Parameters**
 
-|**Parameter name**|**Parameter number**|**Value**|**Description**|
-|---|---|---|---|
-|Diagnostics Fault|7081|l<br>Enabled|Enables diagnostic fault.|
-|||(default)<br>l<br>Disabled|When disabled, the device does not send any PROFINET diagnosis<br>message with severityFaultwhen a fault is present on the device.|
-|Diagnostics Warning|7083|l<br>Enabled|Enables diagnostic warning.|
-|||(default)|When disabled, the device does not send any PROFINET diagno-|
-|||l<br>Disabled|sis message with severityMaintenance requiredwhen a warning is<br>present on the device.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Diagnostics Fault</td><td>7081</td><td>• Enabled (default)<br>• Disabled</td><td>Enables diagnostic fault.<br>When disabled, the device does not send any PROFINET diagnosis message with severity Fault when a fault is present on the device.</td></tr>
+<tr><td>Diagnostics Warning</td><td>7083</td><td>• Enabled (default)<br>• Disabled</td><td>Enables diagnostic warning.<br>When disabled, the device does not send any PROFINET diagno-sis message with severity Maintenance required when a warning is present on the device.</td></tr>
+</table>
+</div>
 
 ## 6.2 PROFINET Report
 
@@ -42,15 +42,15 @@ Enable or disable the port mirroring function for network troubleshooting with a
 
 **Table 29: Port Mirroring Settings**
 
-|**Function**|**Selections**|**Description**|
-|---|---|---|
-|Source port|l<br>X1|Frames are mirrored from this port.|
-||l<br>X2||
-|Destination port|l<br>X1|Frames are mirrored to this port.|
-||l<br>X2||
-|Block RX from destina-|Enable/Disable|Device does not receive any frames from Destination Port when en-|
-|tion port||abled.|
-|Enable port mirroring|Enable/Disable|Enables the Port Mirroring feature.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Selections</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Source port</td><td>• X1<br>• X2</td><td>Frames are mirrored from this port.</td></tr>
+<tr><td>Destination port</td><td>• X1<br>• X2</td><td>Frames are mirrored to this port.</td></tr>
+<tr><td>Block RX from destina-tion port</td><td>Enable/Disable</td><td>Device does not receive any frames from Destination Port when en-abled.</td></tr>
+<tr><td>Enable port mirroring</td><td>Enable/Disable</td><td>Enables the Port Mirroring feature.</td></tr>
+</table>
+</div>
 
 ## 6.4 Identifying a Unit
 
@@ -94,18 +94,21 @@ The fieldbus indicator LEDs are in the top right corner of the control panel and
 
 **Table 30: Fieldbus Indicator LED Functions**
 
-|**LED label**|**Status**|**LED pattern**|**Description**|
-|---|---|---|---|
-|ST|DCP blink|Flashing yel-<br>low|PROFINET discovery protocol active, 3 s flashing.|
-||Not configured|Off|PROFINET not configured.|
-||I/O connection faulted|Steady red|A PROFINET I/O connection has faulted.|
-||Configuration mismatch|Flashing red|PROFINET configuration mismatch.|
-||Configured/No I/O connection|Flashing green|Device is configured from PLC master but no I/O<br>connection has been established.|
-||All I/O connections OK|Solid green|PROFINET I/O connection to device established.|
-|X1/X2|DCP blink|Flashing yel-<br>low|PROFINET discovery protocol active, 3 s flashing.|
-||Link down|Off|–|
-||Invalid configuration/Duplicated IP address|Solid red|IP configuration error|
-||Link up|Solid green|The Ethernet link is active.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LED label</strong></th><th><strong>Status</strong></th><th><strong>LED pattern</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="6">ST</td><td>DCP blink</td><td>Flashing yel-low</td><td>PROFINET discovery protocol active, 3 s flashing.</td></tr>
+<tr><td>Not configured</td><td>Off</td><td>PROFINET not configured.</td></tr>
+<tr><td>I/O connection faulted</td><td>Steady red</td><td>A PROFINET I/O connection has faulted.</td></tr>
+<tr><td>Configuration mismatch</td><td>Flashing red</td><td>PROFINET configuration mismatch.</td></tr>
+<tr><td>Configured/No I/O connection</td><td>Flashing green</td><td>Device is configured from PLC master but no I/O connection has been established.</td></tr>
+<tr><td>All I/O connections OK</td><td>Solid green</td><td>PROFINET I/O connection to device established.</td></tr>
+<tr><td rowspan="4">X1/X2</td><td>DCP blink</td><td>Flashing yel-low</td><td>PROFINET discovery protocol active, 3 s flashing.</td></tr>
+<tr><td>Link down</td><td>Off</td><td>–</td></tr>
+<tr><td>Invalid configuration/Duplicated IP address</td><td>Solid red</td><td>IP configuration error</td></tr>
+<tr><td>Link up</td><td>Solid green</td><td>The Ethernet link is active.</td></tr>
+</table>
+</div>
 
 <span id="page-48"></span>
 

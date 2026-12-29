@@ -44,18 +44,21 @@ Communication protocols can be selected when ordering the bypass, or alternative
 
 **Table 3: Control Board Features**
 
-|**Feature**|**Control board**|
-|---|---|
-||**Standard serial (B5S)**|
-|Ethernet port (for service)|X0|
-|Communication protocol|Serial (RS-485)|
-|Communication interfaces for fieldbus|X4|
-|Supported fieldbus protocols<sup>(1)</sup>|Modbus RTU, BACnet MSTP|
-|24 V external supply|–|
-|I/O configuration|4 DI, 2 combined DI/DO, 2 AI, 1 AO, 2 x relay|
-|Real-time clock with battery backup|X|
-|SD card reader|–|
-|Number of option slots|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Feature</strong></th><th><strong>Control board</strong></th></tr>
+<tr><td><strong>Standard serial (B5S)</strong></td></tr>
+<tr><td>Ethernet port (for service)</td><td>X0</td></tr>
+<tr><td>Communication protocol</td><td>Serial (RS-485)</td></tr>
+<tr><td>Communication interfaces for fieldbus</td><td>X4</td></tr>
+<tr><td>Supported fieldbus protocols<sup>(1)</sup></td><td>Modbus RTU, BACnet MSTP</td></tr>
+<tr><td>24 V external supply</td><td>–</td></tr>
+<tr><td>I/O configuration</td><td>4 DI, 2 combined DI/DO, 2 AI, 1 AO, 2 x relay</td></tr>
+<tr><td>Real-time clock with battery backup</td><td>X</td></tr>
+<tr><td>SD card reader</td><td>–</td></tr>
+<tr><td>Number of option slots</td><td>1</td></tr>
+</table>
+</div>
 
 _1) See 12.2.3 Communication Interface (+Bxxx) for a list of available fieldbus protocols._
 

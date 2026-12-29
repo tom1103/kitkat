@@ -18,19 +18,25 @@ The gray background of a parameter in the illustration denotes a read-only param
 
 Shows the actual motor speed.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9011|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9011</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.3 Output Frequency
 
 Shows the output frequency.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|9015|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9015</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -40,64 +46,85 @@ Shows the feedback speed.
 
 <span id="page-227"></span>
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-10000 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|9007|**Unit:**|rpm|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-10000 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9007</td><td><strong>Unit:</strong></td><td>rpm</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.5 Feedback Electrical Angle
 
 Shows the feedback device angle in the electrical domain. Its value is needed for manually tuning the feedback angle offset.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 360)|
-|---|---|---|---|
-|**Parameter Number:**|9016|**Unit:**|°|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 360)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9016</td><td><strong>Unit:</strong></td><td>°</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.6 Speed Error
 
 Shows the difference between speed reference after ramp and motor speed.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|4023|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4023</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.7 Speed Reference
 
 Shows the speed reference.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-2000 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|1718|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-2000 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1718</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.8 Speed Reference Before Ramp
 
 Shows the value of speed reference before the ramp generator.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-2000 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|6049|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-2000 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6049</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.9 Speed Reference After Ramp
 
 Shows the value of the speed reference after the ramp generator.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|6150|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6150</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.10 Final Speed Reference
 
 Shows the value of the speed reference before feeding it to the speed controller.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|6151|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6151</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0227-20.png){width=720px}
 
@@ -107,19 +134,25 @@ Shows the value of the speed reference before feeding it to the speed controller
 
 Shows the value of the speed reference given from the control panel.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|6153|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>6153</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.12 Absolute Output Frequency Output
 
 Select an output terminal for the output frequency scaled between 0 Hz and positive speed limits in Hz.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2300|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2300</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 NOTE: Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list.
 
@@ -129,10 +162,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select an output terminal for the absolute speed reference, scaled between 0 and positive speed limit.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>2304|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2304</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 NOTE: Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list.
 
@@ -144,10 +180,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select an output terminal for the output frequency scaled between minimum speed limit and positive speed limits in Hz.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2308|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2308</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 NOTE: Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list.
 
@@ -157,19 +196,25 @@ NOTE: Selection lists with inputs and/or outputs consist of the name of the hard
 
 Shows the load drooping speed.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 2000)|
-|---|---|---|---|
-|**Parameter Number:**|674|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>674</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## P 5.8.1.17 Logic Speed Reference
 
 Shows Logic speed reference.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|21110|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>21110</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## 8.7.9.3 Group 5.8.2 Speed Controller
 
@@ -179,35 +224,47 @@ Shows Logic speed reference.
 
 Select the speed controller type.
 
-|**Default Value:**|1 (PI-Controller)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5005|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (PI-Controller)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5005</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|P-Controller|Select P-controller (proportional control).|
-|1|PI-Controller|Select PI-controller (proportional and integration control).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>P-Controller</td><td>Select P-controller (proportional control).</td></tr>
+<tr><td>1</td><td>PI-Controller</td><td>Select PI-controller (proportional and integration control).</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.1.2 Speed Controller Kp FVC+
 
 Set the proportional gain of the speed controller.
 
-|**Default Value:**|15|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|4020|**Unit:**|PercentPerHertz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>15</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4020</td><td><strong>Unit:</strong></td><td>PercentPerHertz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.1.3 Speed Controller Ti FVC+
 
 Set the integration time of the speed controller.
 
-|**Default Value:**|0.1|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|4021|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4021</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0229-21.png){width=720px}
 
@@ -217,37 +274,49 @@ Set the integration time of the speed controller.
 
 Set the acceleration feedforward gain. It bypasses the speed controller by adding torque reference based on requested acceleration and system inertia. Improves tracking of speed reference changes.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|4022|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4022</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.1.5 Acceleration Feedforward Filter Tc
 
 Set the acceleration feedforward filter time constant.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0.00 — 1000000.00)|
-|---|---|---|---|
-|**Parameter Number:**|4039|**Unit:**|ms|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 1000000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4039</td><td><strong>Unit:</strong></td><td>ms</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.1.7 Speed Controller Kp VVC+
 
 Set the proportional gain of the speed controller.
 
-|**Default Value:**|0.015|**Parameter Type:**|Range (0 — 1)|
-|---|---|---|---|
-|**Parameter Number:**|4080|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.015</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4080</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.1.8 Speed Controller Ti VVC+
 
 Set the integration time of the speed controller.
 
-|**Default Value:**|0.008|**Parameter Type:**|Range (0.001 — 20)|
-|---|---|---|---|
-|**Parameter Number:**|4081|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.008</td><td><strong>Parameter Type:</strong></td><td>Range (0.001 — 20)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4081</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.7.9.3.2 Group 5.8.2.2 Advanced Settings
 
@@ -255,129 +324,174 @@ Set the integration time of the speed controller.
 
 Set the virtual friction gain, adding friction to the speed control loop to increase damping and stability. It is automatically adjusted when the system inertia is changed and parameter "5.8.11.1 Speed Controller Auto Tuning" is enabled.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|4549|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4549</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.2.2 Low-speed Controller
 
 Enables the low-speed controller. It should be enabled if fast torque reaction at low speed references is needed.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4070|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4070</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-231"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.2.3 Low-speed Controller Gain
 
 Set the proportional part of the low-speed controller. A higher value leads to higher dynamics.
 
-|**Default Value:**|50|**Parameter Type:**|Range (\* — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|4071|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>50</td><td><strong>Parameter Type:</strong></td><td>Range (\* — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4071</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.2.4 Kp Ratio at Low Speed
 
 Set the gain ratio for the proportional part of the speed controller at frequencies below the value set in "5.8.2.2.5 Kp Adaptation Low Speed".
 
-|**Default Value:**|100|**Parameter Type:**|Range (1 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|4072|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (1 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4072</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.2.5 Kp Adaptation Low Speed
 
 Set the speed below which the speed controller proportional gain is fully using the value set in "5.8.2.2.4 Kp Ratio at Low Speed".
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|
-|**Parameter Number:**<br>4073|**Unit:**|Hz|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4073</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.2.6 Kp Adaptation High Speed
 
 Set the speed above which the speed controller proportional gain is fully using the value set in "5.8.2.1.2 Speed Controller Kp FVC+".
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|
-|**Parameter Number:**<br>4074|**Unit:**|Hz|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4074</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.2.7 Kp Ratio at Low Torque
 
 Set the gain ratio for the proportional part of the speed controller at a torque level below the lower torque limit.
 
-|**Default Value:**|100|**Parameter Type:**|Range (1 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|4075|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (1 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4075</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.2.8 Kp Adaptation Low Torque
 
 Set the torque level below which the speed controller proportional gain is fully using the value set in "5.8.2.2.7 Kp Ratio at Low Torque".
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|
-|**Parameter Number:**<br>4077|**Unit:**|%|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4077</td><td><strong>Unit:</strong></td><td>%</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0231-20.png){width=720px}
 
 <span id="page-232"></span>
 
-|**Data Type:**<br>REAL<br>**Access Type:**|Read/Write|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.2.9 Kp Adaptation High Torque
 
 Set the torque level above which the speed controller proportional gain is fully using the value set in "5.8.2.1.2 Speed Controller Kp FVC +".
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|
-|**Parameter Number:**<br>4078|**Unit:**|%|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4078</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.2.10 Kp Adaptation Min at Low Flux
 
 Set the gain ratio for the proportional part, if flux is reduced by field weakening or Automatic Energy Optimization (AEO).
 
-|**Default Value:**|40|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|4079|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>40</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4079</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.2.11 Zero-speed Damping Gain
 
 Set the zero-speed damping gain. It dampens speed fluctuations when the speed reference is 0.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|5434|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5434</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.2.2.12 Additional Torque Feedforward
 
 Enables additional torque feedforward using the torque reference chain. An extra torque can be added to the speed controller output by using the normal torque reference.
 
-|**Default Value:**|False|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|5020|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>False</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>5020</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ## 8.7.9.4 Group 5.8.3 Speed Limits and Monitor
 
@@ -385,10 +499,13 @@ The following are the selections for the parameter.
 
 Set the speed limit for positive direction.
 
-|**Default Value:**|50|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|1729|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>50</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1729</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-233"></span>
 
@@ -396,86 +513,116 @@ Set the speed limit for positive direction.
 
 Set the speed limit for negative direction.
 
-|**Default Value:**|-50|**Parameter Type:**|Range (\* — 0)|
-|---|---|---|---|
-|**Parameter Number:**|1728|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>-50</td><td><strong>Parameter Type:</strong></td><td>Range (\* — 0)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1728</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.3.3 Minimum Speed Limit
 
 Set the minimum speed for positive and negative direction.
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|
-|**Parameter Number:**<br>1722|**Unit:**|Hz|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1722</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.3.4 High Speed Warning
 
 Set the speed value which activates the high speed warning. Activated after 1 s.
 
-|**Default Value:**|1100|**Parameter Type:**|Range (0 — 1100)|
-|---|---|---|---|
-|**Parameter Number:**|1200|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1200</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.3.5 High Speed Fault
 
 Set the speed value which activates the high speed fault after a delay.
 
-|**Default Value:**|1100|**Parameter Type:**|Range (0 — 1100)|
-|---|---|---|---|
-|**Parameter Number:**|1201|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1201</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.3.6 High Speed Fault Delay
 
 Set the delay time after which a fault is issued if the speed set for high speed fault is exceeded.
 
-|**Default Value:**|10|**Parameter Type:**|Range (0 — 360)|
-|---|---|---|---|
-|**Parameter Number:**|1202|**Unit:**|s|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 360)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1202</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.3.7 Start Speed Fault
 
 Set the speed which must be reached within the delay time after start. Otherwise a fault is issued.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 1100)|
-|---|---|---|---|
-|**Parameter Number:**|1203|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1203</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.3.8 Start Speed Fault Delay
 
 Set the time after which a fault is the issued if start speed fault value is not reached.
 
-|**Default Value:**<br>20|**Parameter Type:**|Range (0 — 360)|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>20</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 360)</td></tr>
+</table>
+</div>
 
 <span id="page-234"></span>
 
-|**Parameter Number:**|1204|**Unit:**|s|
-|---|---|---|---|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>1204</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.3.9 Low Speed Monitor Limit
 
 Set the speed value which activates the low speed fault after a delay.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 1100)|
-|---|---|---|---|
-|**Parameter Number:**|1205|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1205</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.3.10 Low Speed Fault Delay
 
 Set the delay after which a fault is issued if speed drops below the level set for low speed monitor limit.
 
-|**Default Value:**|20|**Parameter Type:**|Range (0 — 360)|
-|---|---|---|---|
-|**Parameter Number:**|1206|**Unit:**|s|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>20</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 360)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1206</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## 8.7.9.5 Group 5.8.4 Speed Reference
 
@@ -483,10 +630,13 @@ Set the delay after which a fault is issued if speed drops below the level set f
 
 Select the input terminal or a predefined fixed value for the speed reference.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|501|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>501</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -494,10 +644,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the input terminal or a predefined fixed value for the speed reference.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>502|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>502</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -505,10 +658,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Set the maximum value of the reference. It defines the upper point for the scaling of the reference input.
 
-|**Default Value:**|100|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|1724|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1724</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-235"></span>
 
@@ -516,118 +672,157 @@ Set the maximum value of the reference. It defines the upper point for the scali
 
 Set the minimum value of the reference. It defines the lower point for the scaling of the reference input.
 
-|**Default Value:**|–|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|1725|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1725</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.5 Speed Reference 2 Max.
 
 Set the maximum value of the reference. It defines the upper point for the scaling of the reference input.
 
-|**Default Value:**|100|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|1726|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1726</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.6 Speed Reference 2 Min.
 
 Set the minimum value of the reference. It defines the lower point for the scaling of the reference input.
 
-|**Default Value:**|–|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|1727|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1727</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.7 Preset Speed Reference Selector
 
 Select the preset reference. The preset reference can be selected as a fixed value or by 3 digital inputs.
 
-|**Default Value:**|1 (Preset 1)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|702|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Preset 1)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>702</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Bit Selection|Use digital inputs to select the preset reference number.|
-|1|Preset 1|Use preset 1.|
-|2|Preset 2|Use preset 2.|
-|3|Preset 3|Use preset 3.|
-|4|Preset 4|Use preset 4.|
-|5|Preset 5|Use preset 5.|
-|6|Preset 6|Use preset 6.|
-|7|Preset 7|Use preset 7.|
-|8|Preset 8|Use preset 8.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Bit Selection</td><td>Use digital inputs to select the preset reference number.</td></tr>
+<tr><td>1</td><td>Preset 1</td><td>Use preset 1.</td></tr>
+<tr><td>2</td><td>Preset 2</td><td>Use preset 2.</td></tr>
+<tr><td>3</td><td>Preset 3</td><td>Use preset 3.</td></tr>
+<tr><td>4</td><td>Preset 4</td><td>Use preset 4.</td></tr>
+<tr><td>5</td><td>Preset 5</td><td>Use preset 5.</td></tr>
+<tr><td>6</td><td>Preset 6</td><td>Use preset 6.</td></tr>
+<tr><td>7</td><td>Preset 7</td><td>Use preset 7.</td></tr>
+<tr><td>8</td><td>Preset 8</td><td>Use preset 8.</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.8 Preset Speed 1
 
 Set the value of the preset reference.
 
-|**Default Value:**<br>0|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+</table>
+</div>
 
 <span id="page-236"></span>
 
-|**Parameter Number:**|703|**Unit:**|Hz|
-|---|---|---|---|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>703</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.9 Preset Speed 2
 
 Set the value of the preset reference.
 
-|**Default Value:**|20|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|704|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>20</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>704</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.10 Preset Speed 3
 
 Set the value of the preset reference.
 
-|**Default Value:**|30|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|705|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>30</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>705</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.11 Preset Speed 4
 
 Set the value of the preset reference.
 
-|**Default Value:**|40|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|706|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>40</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>706</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.12 Preset Speed 5
 
 Set the value of the preset reference.
 
-|**Default Value:**|50|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|707|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>50</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>707</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.13 Preset Speed 6
 
 Set the value of the preset reference.
 
-|**Default Value:**|60|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|708|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>60</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>708</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.14 Preset Speed 7
 
 Set the value of the preset reference.
 
-|**Default Value:**|70|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|709|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>70</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>709</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.15 Preset Speed 8
 
@@ -635,19 +830,25 @@ Set the value of the preset reference.
 
 Set the value of the preset reference.
 
-|**Default Value:**|80|**Parameter Type:**|Range (-1000 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|710|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>80</td><td><strong>Parameter Type:</strong></td><td>Range (-1000 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>710</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.16 Preset Speed Reference Bit 0 Input
 
 Select the digital input used as bit 0 addressing the preset reference.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>711|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>711</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -655,10 +856,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the digital input used as bit 1 for addressing the preset reference.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>712|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>712</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -666,10 +870,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the digital input used as bit 2 for addressing the preset reference.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>713|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>713</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -677,10 +884,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Set the fieldbus reference scale equal to 100% reference.
 
-|**Default Value:**|50|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|1723|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>50</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1723</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.4.21 Speed Ref. Filter Tc
 
@@ -688,10 +898,13 @@ Set the time constant of the reference filter. Set to 0 disables the filter.
 
 <span id="page-238"></span>
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|
-|**Parameter Number:**<br>1719|**Unit:**|s|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1719</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## 8.7.9.6 Group 5.8.5 Reference Freeze
 
@@ -713,10 +926,13 @@ When reaching the upper speed limit or the lower speed limit of the drive, the f
 
 Select the digital input for freezing the reference. Freezing is used to control the speed reference with 2 digital inputs, 1 increasing the reference and the other decreasing the reference.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>1000|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1000</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.5.2 Freeze Up Input
 
@@ -724,10 +940,13 @@ Select the digital input for freezing the reference. Freezing is used to control
 
 Select the digital input for increasing the reference while reference freezing is activated.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>1001|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1001</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -735,10 +954,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the digital input for decreasing the reference while reference freezing is activated.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>1002|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1002</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -746,67 +968,91 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Set the ramp time for increasing/decreasing the reference while reference freeze is active.
 
-|**Default Value:**|10|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|1003|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1003</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.5.5 Freeze Ramp Delay
 
 Set the delay before ramping the reference while reference freeze is active.
 
-|**Default Value:**|4|**Parameter Type:**|Range (0 — 3600)|
-|---|---|---|---|
-|**Parameter Number:**|1004|**Unit:**|s|
-|**Data Type:**|UDINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>4</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 3600)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1004</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UDINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.5.6 Freeze Step Delta
 
 Set the reference step for increasing/decreasing the reference while reference freeze is active.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|1005|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1005</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.5.7 Freeze Initialization
 
 Enable freeze initialization. If enabled, freeze reference is initialized to the minimum speed after start-up or a start signal is applied. If disabled, the latest value is used.
 
-|**Default Value:**<br>False|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>1006|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>False</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1006</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0239-20.png){width=720px}
 
 <span id="page-240"></span>
 
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**||
-|---|---|---|---|
-|0|Disabled|Disables the function.||
-|1|Enabled|Enables the function.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ## P 5.8.5.8 Freeze Ramp/Step Mode
 
 Select how to increase or decrease the reference while reference freeze is active.
 
-|**Default Value:**|0 (Step and Ramp)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1007|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Step and Ramp)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1007</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Step and Ramp|Step increment and ramp thereafter.|
-|1|Ramp|Ramp increment.|
-|2|Step|Step increment.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Step and Ramp</td><td>Step increment and ramp thereafter.</td></tr>
+<tr><td>1</td><td>Ramp</td><td>Ramp increment.</td></tr>
+<tr><td>2</td><td>Step</td><td>Step increment.</td></tr>
+</table>
+</div>
 
 ## 8.7.9.7 Group 5.8.6 Speed Ramps
 
@@ -826,10 +1072,13 @@ The following diagram illustrates how the ramp parameters are used for adjusting
 
 <span id="page-241"></span>
 
-|1|Ramp acceleration time|2<br>Ramp deceleration time|
-|---|---|---|
-|3|Ramp acceleration increase time for S-ramps|4<br>Ramp acceleration decrease time for S-ramps|
-|5|Ramp deceleration increase time for S-ramps|6<br>Ramp deceleration decrease time for S-ramps|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Ramp acceleration time</td><td>2</td><td>Ramp deceleration time</td></tr>
+<tr><td>3</td><td>Ramp acceleration increase time for S-ramps</td><td>4</td><td>Ramp acceleration decrease time for S-ramps</td></tr>
+<tr><td>5</td><td>Ramp deceleration increase time for S-ramps</td><td>6</td><td>Ramp deceleration decrease time for S-ramps</td></tr>
+</table>
+</div>
 
 Furthermore, the drive supports a variable ramp profile, which allows the changing of the acceleration and deceleration time dynamically with analog inputs.
 
@@ -849,30 +1098,39 @@ Anti-sway is enabled with parameter 5.8.6.1.7 Enable Anti-Sway, and configured w
 
 Select the speed ramp.
 
-|**Default Value:**|0 (Ramp 1)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1100|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Ramp 1)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1100</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|4|Bit Selection|Use digital inputs to select ramp.|
-|0|Ramp 1|Use ramp 1.|
-|1|Ramp 2|Use ramp 2.|
-|2|Ramp 3|Use ramp 3.|
-|3|Ramp 4|Use ramp 4.|
-|5|Variable Ramp.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>4</td><td>Bit Selection</td><td>Use digital inputs to select ramp.</td></tr>
+<tr><td>0</td><td>Ramp 1</td><td>Use ramp 1.</td></tr>
+<tr><td>1</td><td>Ramp 2</td><td>Use ramp 2.</td></tr>
+<tr><td>2</td><td>Ramp 3</td><td>Use ramp 3.</td></tr>
+<tr><td>3</td><td>Ramp 4</td><td>Use ramp 4.</td></tr>
+<tr><td>5</td><td>Variable Ramp.</td><td></td></tr>
+</table>
+</div>
 
 ## P 5.8.6.1.2 Ramp Selection Bit 0 Input
 
 Select the digital input used as bit 0 addressing the speed ramp.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>1130|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1130</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-242"></span>
 
@@ -880,10 +1138,13 @@ Select the digital input used as bit 0 addressing the speed ramp.
 
 Select the digital input used as bit 1 addressing the speed ramp.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>1131|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1131</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -891,17 +1152,23 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Enable the anti-sway functionality.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1144|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1144</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ### 8.7.9.7.3 Group 5.8.6.2 Ramp 1
 
@@ -909,26 +1176,35 @@ The following are the selections for the parameter.
 
 Select the ramp type.
 
-|**Default Value:**|0 (Linear Ramp)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1125|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Linear Ramp)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1125</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Linear Ramp|Use linear ramp.|
-|1|S-Ramp|Use S-ramp ramp reducing torque changes.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Linear Ramp</td><td>Use linear ramp.</td></tr>
+<tr><td>1</td><td>S-Ramp</td><td>Use S-ramp ramp reducing torque changes.</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.2.2 Ramp 1 Accel. Time
 
 Set the acceleration time from 0 to nominal motor speed.
 
-|**Default Value:**|5|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1101|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1101</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.2.3 Ramp 1 Decel. Time
 
@@ -936,46 +1212,61 @@ Set the deceleration time from nominal motor speed to 0.
 
 <span id="page-243"></span>
 
-|**Default Value:**|5|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1105|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1105</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.2.4 S-Ramp 1 Accel. Increase Time
 
 Set the ramp acceleration increase time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1109|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1109</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.2.5 S-Ramp 1 Accel. Decrease Time
 
 Set the ramp acceleration decrease time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1113|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1113</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.2.6 S-Ramp 1 Decel. Increase Time
 
 Set the ramp deceleration increase time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1117|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1117</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.2.7 S-Ramp 1 Decel. Decrease Time
 
 Set the ramp deceleration decrease time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1121|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1121</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.7.9.7.4 Group 5.8.6.3 Ramp 2
 
@@ -983,17 +1274,23 @@ Set the ramp deceleration decrease time for S-ramp.
 
 Select the ramp type.
 
-|**Default Value:**|0 (Linear Ramp)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1126|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Linear Ramp)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1126</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Linear Ramp|Use linear ramp.|
-|1|S-Ramp|Use S-ramp ramp reducing torque changes.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Linear Ramp</td><td>Use linear ramp.</td></tr>
+<tr><td>1</td><td>S-Ramp</td><td>Use S-ramp ramp reducing torque changes.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0243-20.png){width=720px}
 
@@ -1003,55 +1300,73 @@ The following are the selections for the parameter.
 
 Set the acceleration time from 0 to nominal motor speed.
 
-|**Default Value:**|5|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1106|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1106</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.3.3 Ramp 2 Decel. Time
 
 Set the deceleration time from nominal motor speed to 0.
 
-|**Default Value:**|5|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1102|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1102</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.3.4 S-Ramp 2 Accel. Increase Time
 
 Set the ramp acceleration increase time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1110|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1110</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.3.5 S-Ramp 2 Accel. Decrease Time
 
 Set the ramp acceleration decrease time for S-ramp.
 
-|**Default Value:**<br>1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|
-|**Parameter Number:**<br>1114|**Unit:**|s|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1114</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.3.6 S-Ramp 2 Decel. Increase Time
 
 Set the ramp deceleration increase time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1118|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1118</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.3.7 S-Ramp 2 Decel. Decrease Time
 
 Set the ramp deceleration decrease time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1122|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1122</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.7.9.7.5 Group 5.8.6.4 Ramp 3
 
@@ -1061,62 +1376,83 @@ Select the ramp type.
 
 <span id="page-245"></span>
 
-|**Default Value:**|0 (Linear Ramp)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1127|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Linear Ramp)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1127</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Linear Ramp|Use linear ramp.|
-|1|S-Ramp|Use S-ramp ramp reducing torque changes.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Linear Ramp</td><td>Use linear ramp.</td></tr>
+<tr><td>1</td><td>S-Ramp</td><td>Use S-ramp ramp reducing torque changes.</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.4.2 Ramp 3 Accel. Time
 
 Set the acceleration time from 0 to nominal motor speed.
 
-|**Default Value:**|5|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1103|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1103</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.4.3 Ramp 3 Decel. Time
 
 Set the deceleration time from nominal motor speed to 0.
 
-|**Default Value:**|5|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1107|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1107</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.4.4 S-Ramp 3 Accel. Increase Time
 
 Set the ramp acceleration increase time for S-ramp.
 
-|**Default Value:**<br>1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|
-|**Parameter Number:**<br>1111|**Unit:**|s|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1111</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.4.5 S-Ramp 3 Accel. Decrease Time
 
 Set the ramp acceleration decrease time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1115|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1115</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.4.6 S-Ramp 3 Decel. Increase Time
 
 Set the ramp deceleration increase time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1119|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1119</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 P 5.8.6.4.7 S-Ramp 3 Decel. Decrease Time
 
@@ -1124,10 +1460,13 @@ P 5.8.6.4.7 S-Ramp 3 Decel. Decrease Time
 
 Set the ramp deceleration decrease time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1123|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1123</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.7.9.7.6 Group 5.8.6.5 Ramp 4
 
@@ -1135,77 +1474,104 @@ Set the ramp deceleration decrease time for S-ramp.
 
 Select the ramp type.
 
-|**Default Value:**|0 (Linear Ramp)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1128|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Linear Ramp)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1128</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Linear Ramp|Use linear ramp.|
-|1|S-Ramp|Use S-ramp ramp reducing torque changes.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Linear Ramp</td><td>Use linear ramp.</td></tr>
+<tr><td>1</td><td>S-Ramp</td><td>Use S-ramp ramp reducing torque changes.</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.5.2 Ramp 4 Accel. Time
 
 Set the acceleration time from 0 to nominal motor speed.
 
-|**Default Value:**|5|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1104|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1104</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.5.3 Ramp 4 Decel. Time
 
 Set the deceleration time from nominal motor speed to 0.
 
-|**Default Value:**|5|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1108|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1108</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.5.4 S-Ramp 4 Accel. Increase Time
 
 Set the ramp acceleration increase time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1112|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1112</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.5.5 S-Ramp 4 Accel. Decrease Time
 
 Set the ramp acceleration decrease time for S-ramp.
 
-|**Default Value:**<br>1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|
-|**Parameter Number:**<br>1116|**Unit:**|s|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1116</td><td><strong>Unit:</strong></td><td>s</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0246-21.png){width=701px}
 
 <span id="page-247"></span>
 
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.5.6 S-Ramp 4 Decel. Increase Time
 
 Set the ramp deceleration increase time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1120|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1120</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.5.7 S-Ramp 4 Decel. Decrease Time
 
 Set the ramp deceleration decrease time for S-ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1124|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1124</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.7.9.7.7 Group 5.8.6.6 Variable Ramp
 
@@ -1213,10 +1579,13 @@ Set the ramp deceleration decrease time for S-ramp.
 
 Select the input or a fixed value for adjusting the variable ramp acceleration time.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>1132|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1132</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -1224,32 +1593,44 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Set the maximum of the acceleration time for the variable ramp.
 
-|**Default Value:**|120|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1134|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>120</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1134</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.6.3 Accel. Time Minimum
 
 Set the minimum of the acceleration time for the variable ramp.
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|
-|**Parameter Number:**<br>1135|**Unit:**|s|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1135</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.6.4 Decel. Time Input
 
 Select the input or a fixed value for adjusting the variable ramp deceleration time.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+</table>
+</div>
 
 <span id="page-248"></span>
 
-|**Parameter Number:**|1133|**Unit:**|–|
-|---|---|---|---|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>1133</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -1257,19 +1638,25 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Set the maximum of the deceleration time for the variable ramp.
 
-|**Default Value:**|120|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1136|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>120</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1136</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.6.6 Decel. Time Minimum
 
 Set the minimum of the deceleration time for the variable ramp.
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|
-|**Parameter Number:**<br>1137|**Unit:**|s|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1137</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### 8.7.9.7.8 Group 5.8.6.8 Anti-sway
 
@@ -1277,28 +1664,37 @@ Set the minimum of the deceleration time for the variable ramp.
 
 Length of the cable. Used in the calculation of ramps in the anti-sway functionality.
 
-|**Default Value:**|1.49|**Parameter Type:**|Range (0.50 — 24.91)|
-|---|---|---|---|
-|**Parameter Number:**|1140|**Unit:**|LengthInMeters|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1.49</td><td><strong>Parameter Type:</strong></td><td>Range (0.50 — 24.91)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1140</td><td><strong>Unit:</strong></td><td>LengthInMeters</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.8.2 Swing Period
 
 Swing period. Used in the calculation of ramps in the anti-sway functionality.
 
-|**Default Value:**|3|**Parameter Type:**|Range (1 — 50)|
-|---|---|---|---|
-|**Parameter Number:**|1141|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>3</td><td><strong>Parameter Type:</strong></td><td>Range (1 — 50)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1141</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.8.3 Reference Change Limit
 
 Limit of speed reference change for using the ramps calculated in the anti-sway functionality.
 
-|**Default Value:**|2|**Parameter Type:**|Range (1 — 50)|
-|---|---|---|---|
-|**Parameter Number:**|1142|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>2</td><td><strong>Parameter Type:</strong></td><td>Range (1 — 50)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1142</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.6.8.4 Actual Ramp Time
 
@@ -1308,10 +1704,13 @@ Actual ramp time calculated in the anti-sway functionality.
 
 iC7 Series Motion > Application Guide > Parameters
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|1143|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1143</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## 8.7.9.8 Group 5.8.7 Speed Feedback
 
@@ -1319,28 +1718,37 @@ iC7 Series Motion > Application Guide > Parameters
 
 Set the speed feedback filter time constant (when the speed is controlled with speed sensor).
 
-|**Default Value:**|5.00|**Parameter Type:**|Range (0.00 — 1000.00)|
-|---|---|---|---|
-|**Parameter Number:**|4544|**Unit:**|ms|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 1000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4544</td><td><strong>Unit:</strong></td><td>ms</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.7.2 Estimated Speed Filter Tc
 
 Set the filter time constant for the estimated speed (when the speed is controlled without speed sensor).
 
-|**Default Value:**|10.00|**Parameter Type:**|Range (5.00 — 100000.00)|
-|---|---|---|---|
-|**Parameter Number:**|4545|**Unit:**|ms|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10.00</td><td><strong>Parameter Type:</strong></td><td>Range (5.00 — 100000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4545</td><td><strong>Unit:</strong></td><td>ms</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.7.3 Feedback Angle Offset
 
 Set the offset between permanent magnet (direct axis) angle and absolute feedback angle in the electrical domain. The offset value is summed with the feedback angle to attain the permanent magnet angle used in the control. Its correct setting is important when running FVC+ with synchronous motors in closed loop.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 360)|
-|---|---|---|---|
-|**Parameter Number:**|9017|**Unit:**|°|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 360)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>9017</td><td><strong>Unit:</strong></td><td>°</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The feedback angle offset can be identified by running AMA. After it has been identified, it can be fine-tuned.
 
@@ -1356,10 +1764,13 @@ These parameters allow the setting of up to 4 speed bands that are avoided.
 
 Set the bypass hysteresis speed band, low limit.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|4520|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4520</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.2 Band 1, High Limit
 
@@ -1367,64 +1778,85 @@ Set the bypass hysteresis speed band, high limit.
 
 <span id="page-250"></span>
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|4521|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4521</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.3 Band 2, Low Limit
 
 Set the bypass hysteresis speed band, low limit.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|4522|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4522</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.4 Band 2, High Limit
 
 Set the bypass hysteresis speed band, high limit.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|4523|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4523</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.5 Band 3, Low Limit
 
 Set the bypass hysteresis speed band, low limit.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|4524|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4524</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.6 Band 3, High Limit
 
 Set the bypass hysteresis speed band, high limit.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|4525|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4525</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.7 Band 4, Low Limit
 
 Set the bypass hysteresis speed band, low limit.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|4526|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4526</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.8 Band 4, High Limit
 
 Set the bypass hysteresis speed band, high limit.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|4527|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4527</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0250-19.png){width=701px}
 
@@ -1436,98 +1868,131 @@ Set the bypass hysteresis speed band, high limit.
 
 Select the load drooping mode - Only available in FVC+ mode.
 
-|**Default Value:**|0 (Static)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|670|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Static)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>670</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Static|Simple and robust drooping, but will result in a speed error<br>depending on load.|
-|1|Dynamic|This will run at correct speed independent of load, but requires<br>syncroniced start stop to avoid torque deviation between drives.|
-|2|Combined|This will run a mix of static and dynamic drooping at low speed,<br>otherwise identical with dynamic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Static</td><td>Simple and robust drooping, but will result in a speed error depending on load.</td></tr>
+<tr><td>1</td><td>Dynamic</td><td>This will run at correct speed independent of load, but requires syncroniced start stop to avoid torque deviation between drives.</td></tr>
+<tr><td>2</td><td>Combined</td><td>This will run a mix of static and dynamic drooping at low speed, otherwise identical with dynamic.</td></tr>
+</table>
+</div>
 
 ### P 5.8.9.2 Load Drooping %
 
 Set the load drooping amount in % of nominal motor speed at nominal load conditions.
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|
-|**Parameter Number:**<br>671|**Unit:**|%|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>671</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.8.9.3 Load Drooping LP Tc
 
 Set the load drooping low pass filter time constant.
 
-|**Default Value:**|5.00|**Parameter Type:**|Range (0.00 — 1000.00)|
-|---|---|---|---|
-|**Parameter Number:**|672|**Unit:**|ms|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 1000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>672</td><td><strong>Unit:</strong></td><td>ms</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.8.9.4 Load Drooping HP Tc
 
 Set the load drooping high pass filter time constant. Only active in dynamic drooping mode.
 
-|**Default Value:**|1000.00|**Parameter Type:**|Range (0.00 — 100000.00)|
-|---|---|---|---|
-|**Parameter Number:**|673|**Unit:**|ms|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1000.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 100000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>673</td><td><strong>Unit:</strong></td><td>ms</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.8.9.5 Drooping Removal Mode
 
 Select the drooping removal mode.
 
-|**Default Value:**|0 (Constant droop)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4581|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Constant droop)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4581</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-252"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Constant droop|If Constant Droop is selected drooping removal functionality<br>is disabled. Speed could be even reduced to opposite speed<br>direction.|
-|1|Below removal frequency|Drooping gain is reduced from removal frequency to zero. This<br>mode protects from running opposite speed direction.|
-|2|Linear below nom. speed|Drooping gain is reduced linear from nominal motor frequency to<br>zero.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Constant droop</td><td>If Constant Droop is selected drooping removal functionality<br>is disabled. Speed could be even reduced to opposite speed direction.</td></tr>
+<tr><td>1</td><td>Below removal frequency</td><td>Drooping gain is reduced from removal frequency to zero. This mode protects from running opposite speed direction.</td></tr>
+<tr><td>2</td><td>Linear below nom. speed</td><td>Drooping gain is reduced linear from nominal motor frequency to zero.</td></tr>
+</table>
+</div>
 
 ### P 5.8.9.6 Drooping Removal Transition Speed
 
 Set the drooping removal transition speed.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0.001 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|4582|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0.001 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4582</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.8.9.15 Enhanced Static Part
 
 Set the % of static drooping at speeds lower than the value set in "5.8.9.16 Enhanced Lower Transition Speed". 0% means dynamic drooping only and 100% static drooping only.
 
-|**Default Value:**|1.5|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|675|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1.5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>675</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.8.9.16 Enhanced Lower Transition Speed
 
 Set the speed at which transition from combined static and dynamic drooping to dynamic drooping only starts.
 
-|**Default Value:**|589.999|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|676|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>589.999</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>676</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.8.9.17 Enhanced Higher Transition Speed
 
 Set the speed at which the transition from combined static and dynamic drooping to dynamic drooping only is complete.
 
-|**Default Value:**|590|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|677|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>590</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>677</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## 8.7.9.11 Group 5.8.11 Auto Tuning
 
@@ -1535,38 +2000,53 @@ Set the speed at which the transition from combined static and dynamic drooping 
 
 Enables the auto tuning of the speed controller. Auto tuning is started when the value of the parameter "5.3.2.4 System Inertia" is changed and unequal to "0".
 
-|**Default Value:**|False|**Parameter Type:**|Selection|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>False</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+</table>
+</div>
 
 <span id="page-253"></span>
 
-|**Parameter Number:**|4546|**Unit:**|–|
-|---|---|---|---|
-|**Data Type:**|BOOL|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>4546</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ### P 5.8.11.2 Auto Tuning Bandwidth
 
 Set the auto tuning bandwidth. A higher value leads to a faster response to speed or reference changes.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|4547|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4547</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.8.11.3 System Friction
 
 Set the total system friction in % of the nominal motor torque at nominal motor speed.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|4548|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4548</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-254"></span>

@@ -40,9 +40,12 @@ La langue d’origine de ce manuel est l’anglais.
 
 **Tableau 1: Version de document et de logiciel**
 
-|**Édition**|**Remarques**|**Version logicielle**|
-|---|---|---|
-|AU275648914272, version 0801|Mise à jour du logiciel.|6.4x|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Édition</strong></th><th><strong>Remarques</strong></th><th><strong>Version logicielle</strong></th></tr>
+<tr><td>AU275648914272, version 0801</td><td>Mise à jour du logiciel.</td><td>6.4x</td></tr>
+</table>
+</div>
 
 ## 1.4 Câblage électrique
 

@@ -52,32 +52,38 @@ NOTE: The LED icons are active only when the safe plug-in for MCB 15x is accesse
 
 **Table 15: LED Status Information**
 
-|**LED status**|**Description**|
-|---|---|
-|Green|OK state - the option is enabled or active.|
-|Flashing green|Pending state - the option is pending. This state applies only to<br>DI1 and DI2 LEDs.|
-|Yellow|Active state - the option is active.|
-|Flashing red|Warning state - the option has encountered a warning state.|
-|Red|Error state - the option has encountered an error.|
-|Gray|Off state - the option is either disabled, offline, or inactive.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LED status</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Green</td><td>OK state - the option is enabled or active.</td></tr>
+<tr><td>Flashing green</td><td>Pending state - the option is pending. This state applies only to DI1 and DI2 LEDs.</td></tr>
+<tr><td>Yellow</td><td>Active state - the option is active.</td></tr>
+<tr><td>Flashing red</td><td>Warning state - the option has encountered a warning state.</td></tr>
+<tr><td>Red</td><td>Error state - the option has encountered an error.</td></tr>
+<tr><td>Gray</td><td>Off state - the option is either disabled, offline, or inactive.</td></tr>
+</table>
+</div>
 
 **Table 16: LED Status Information**
 
-|**LED**|**Status**|
-|---|---|
-|DI1|Status of digital input 1.|
-|DI2|Status of digital input 2.|
-|S37|Status of S37 safe output for terminal T37 on the drive.|
-|STO|Status of Safe Torque Off.|
-|SS1-A|Status of Safe Stop 1 A.|
-|SS1-B|Status of Safe Stop 1 B.|
-|SLS-A|Status of Safely Limited Speed A.|
-|SLS-B|Status of Safely Limited Speed B.|
-|SMS|Status of Safe Maximum Speed|
-|Power cycle required|This LED lights up when the device requires a power cycle.|
-|Yearly test needed|Test digital inputs once a year. A warning indicates when it is time<br>to perform the test.|
-|Blank initial|If the LED lights up, the MCB 15x is in a blank initial state, that is,<br>in factory settings. When writing to the MCB 15x for the 1st time,<br>provide a new password.|
-|Error|The MCB 15x has detected an error. The specific fault code is<br>shown in the fault code display below the error LED: For more<br>information regarding fault codes, refer to 13.3.3<br>Warnings and<br>Alarms<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LED</strong></th><th><strong>Status</strong></th></tr>
+<tr><td>DI1</td><td>Status of digital input 1.</td></tr>
+<tr><td>DI2</td><td>Status of digital input 2.</td></tr>
+<tr><td>S37</td><td>Status of S37 safe output for terminal T37 on the drive.</td></tr>
+<tr><td>STO</td><td>Status of Safe Torque Off.</td></tr>
+<tr><td>SS1-A</td><td>Status of Safe Stop 1 A.</td></tr>
+<tr><td>SS1-B</td><td>Status of Safe Stop 1 B.</td></tr>
+<tr><td>SLS-A</td><td>Status of Safely Limited Speed A.</td></tr>
+<tr><td>SLS-B</td><td>Status of Safely Limited Speed B.</td></tr>
+<tr><td>SMS</td><td>Status of Safe Maximum Speed</td></tr>
+<tr><td>Power cycle required</td><td>This LED lights up when the device requires a power cycle.</td></tr>
+<tr><td>Yearly test needed</td><td>Test digital inputs once a year. A warning indicates when it is time to perform the test.</td></tr>
+<tr><td>Blank initial</td><td>If the LED lights up, the MCB 15x is in a blank initial state, that is, in factory settings. When writing to the MCB 15x for the 1st time, provide a new password.</td></tr>
+<tr><td>Error</td><td>The MCB 15x has detected an error. The specific fault code is shown in the fault code display below the error LED: For more information regarding fault codes, refer to 13.3.3 Warnings and Alarms.</td></tr>
+</table>
+</div>
 
 ### 8.7.4.2.3 Configuration Area
 
@@ -115,25 +121,29 @@ The left side of the tab contains the following configuration options:
 
 **Table 17: Options for General Speed Monitoring**
 
-|**Option**|**Description**|
-|---|---|
-|Measured speed source|This option defines the measured speed feedback source. The fol-<br>lowing options are available:<br>l<br>Safe plug-in for VLT® Safety Option MCB 15x Series - the<br>feedback source is the safe plug-in for MCB 15x.<br>l<br>None - no feedback source is used.<br>l<br>Factory setting: [Safe plug-in for MCB 15x].|
-|Mounting type|This option defines where the encoder is mounted. The following<br>options are available:|
-||l<br>Gear mounted - the encoder reading the speed is mounted on<br>a shaft using a gear system.<br>l<br>Motor shaft mounted - the encoder is mounted directly to the<br>motor shaft.|
-||l<br>Sensorless - the drive is mounted with the VLT® Sensorless<br>Safety MCB 159 option. The encoder senses the motor speed<br>via back EMF.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Measured speed source</td><td>This option defines the measured speed feedback source. The fol-lowing options are available:<br>• Safe plug-in for VLT® Safety Option MCB 15x Series - the feedback source is the safe plug-in for MCB 15x.<br>• None - no feedback source is used.<br>• Factory setting: [Safe plug-in for MCB 15x].</td></tr>
+<tr><td>Mounting type</td><td>This option defines where the encoder is mounted. The following options are available:<br>• Gear mounted - the encoder reading the speed is mounted on a shaft using a gear system.<br>• Motor shaft mounted - the encoder is mounted directly to the motor shaft.<br>• Sensorless - the drive is mounted with the VLT® Sensorless Safety MCB 159 option. The encoder senses the motor speed via back EMF.</td></tr>
+</table>
+</div>
 
 <span id="page-141"></span>
 
 **Table 17: Options for General Speed Monitoring -** (continued)
 
-|**Option**|**Description**|
-|---|---|
-|Gear ratio|This option defines the ratio between the motor shaft and the en-<br>coder speed.<br>Range: 0.0001 and 32.0000.<br>Factory setting: 1.0000.|
-|VLT® Safety Option MCB 150 encoder resolution|This option defines the encoder resolution connected to the safe<br>plug-in for MCB 15x.<br>Range: 1 and 4096 PPR for HTL, and 1 and 1000 PPR for TTL.<br>Factory setting: 1024 PPR.|
-|Encoder direction|This option provides the option to change the detected encoder<br>rotation direction without altering the wiring to the encoder itself.<br>The following options are available:<br>l<br>Clockwise - that is positive feedback when the encoder rotates<br>clockwise.<br>l<br>Counterclockwise - that is positive feedback when the encoder<br>rotates counterclockwise.<br>Factory setting: [Clockwise].|
-|Feedback type|This option defines the feedback type. The following options are<br>available:<br>l<br>With direction info - the feedback provides direction<br>information, for example an encoder.<br>l<br>Without direction info - the feedback does not provide<br>direction information (proximity switch configuration).<br>Factory setting: [With direction info].|
-|Feedback filter|This option defines the frequency used by the feedback filter for<br>low-resolution encoder or proximity switch if the resolution is low.<br>Range: 0.01–200 Hz (off).<br>Factory setting: [200 Hz (off)].|
-|Zero speed timer|This option allows the speed to be below 120 RPM when SLS is ac-<br>tive before STO is engaged.<br>Range: 0 s and 10000 s.<br>Factory setting: [10].|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Gear ratio</td><td>This option defines the ratio between the motor shaft and the en-coder speed.<br>Range: 0.0001 and 32.0000.<br>Factory setting: 1.0000.</td></tr>
+<tr><td>VLT® Safety Option MCB 150 encoder resolution</td><td>This option defines the encoder resolution connected to the safe plug-in for MCB 15x.<br>Range: 1 and 4096 PPR for HTL, and 1 and 1000 PPR for TTL. Factory setting: 1024 PPR.</td></tr>
+<tr><td>Encoder direction</td><td>This option provides the option to change the detected encoder rotation direction without altering the wiring to the encoder itself. The following options are available:<br>• Clockwise - that is positive feedback when the encoder rotates clockwise.<br>• Counterclockwise - that is positive feedback when the encoder rotates counterclockwise.<br>Factory setting: [Clockwise].</td></tr>
+<tr><td>Feedback type</td><td>This option defines the feedback type. The following options are available:<br>• With direction info - the feedback provides direction information, for example an encoder.<br>• Without direction info - the feedback does not provide direction information (proximity switch configuration). Factory setting: [With direction info].</td></tr>
+<tr><td>Feedback filter</td><td>This option defines the frequency used by the feedback filter for low-resolution encoder or proximity switch if the resolution is low. Range: 0.01–200 Hz (off).<br>Factory setting: [200 Hz (off)].</td></tr>
+<tr><td>Zero speed timer</td><td>This option allows the speed to be below 120 RPM when SLS is ac-tive before STO is engaged.<br>Range: 0 s and 10000 s.<br>Factory setting: [10].</td></tr>
+</table>
+</div>
 
 ### 8.7.4.3.2 Safe Input
 
@@ -151,45 +161,50 @@ The _Safe Input_ tab contains several sections and configuration possibilities.
 
 **Table 18: Options for Safe Input**
 
-|**Option**|**Description**|
-|---|---|
-|DI1 safe function|This option defines the safe function used by DI1. The following<br>options are available:<br>l<br>STO - Safe Torque Off is used as the safe functions by DI1.<br>l<br>SS1-A - Safe Stop 1 A is used as the safe function by DI1.<br>l<br>SS1-B - Safe Stop 1 B is used as the safe function by DI1.<br>l<br>SLS-A - Safely Limited Speed A is used as the safe function by<br>DI1.<br>l<br>SLS-B - Safely Limited Speed B is used as the safe function by<br>DI1.<br>l<br>Disabled - The DI1 safe function is disabled.<br>Factory setting: STO.|
-|DI1 type|This option defines the DI type used. The following options are<br>available:<br>l<br>NCNC - NCNC type is used.<br>l<br>Antivalent - NO/NC (antivalent) type is used.<br>l<br>NC - 1 NC input type is used.|
-|DI1 restart behavior|Restart of the MCB 15x configures the DI1 start behavior. The fol-<br>lowing options are available:<br>l<br>Manual - The restart is performed manually.<br>l<br>Automatic - The restart is performed automatically.<br>Factory setting: Manual.|
-|DI2|This option defines the safety function used by DI2. The following<br>options are available:<br>l<br>STO - Safe Torque Off is used as the safe functions by DI2.<br>l<br>SS1-A - Safe Stop 1 A is used as the safe function by DI2.<br>l<br>SS1-B - Safe Stop 1 B is used as the safe function by DI2.<br>l<br>SLS-A - Safely Limited Speed A is used as the safe function by<br>DI2.<br>l<br>SLS-B - Safely Limited Speed B is used as the safe function by<br>DI2.<br>l<br>Disabled - The DI2 safe function is disabled.<br>Factory setting: STO.|
-|DI2 type|The option defines the DI2 type used. The following options are<br>available:<br>l<br>NCNC - NCNC type is used.<br>l<br>Antivalent - NO/NC (antivalent) type is used.<br>l<br>NC - 1 NC input type is used.|
-|DI2 restart behavior|This option defines the DI2 restart behavior. The following options<br>are available:<br>l<br>Manual – The restart is performed manually.<br>l<br>Automatic – The restart is performed automatically.<br>Factory setting: Manual.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Table 18: Options for Safe Input</strong></th><th></th></tr>
+<tr><td><strong>Option</strong></td><td><strong>Description</strong></td></tr>
+<tr><td>DI1 safe function</td><td>This option defines the safe function used by DI1. The following options are available:<br>• STO - Safe Torque Off is used as the safe functions by DI1.<br>• SS1-A - Safe Stop 1 A is used as the safe function by DI1.<br>• SS1-B - Safe Stop 1 B is used as the safe function by DI1.<br>• SLS-A - Safely Limited Speed A is used as the safe function by DI1.<br>• SLS-B - Safely Limited Speed B is used as the safe function by DI1.<br>• Disabled - The DI1 safe function is disabled.<br>Factory setting: STO.</td></tr>
+<tr><td>DI1 type</td><td>This option defines the DI type used. The following options are available:<br>• NCNC - NCNC type is used.<br>• Antivalent - NO/NC (antivalent) type is used.<br>• NC - 1 NC input type is used.</td></tr>
+<tr><td>DI1 restart behavior</td><td>Restart of the MCB 15x configures the DI1 start behavior. The fol-lowing options are available:<br>• Manual - The restart is performed manually.<br>• Automatic - The restart is performed automatically.<br>Factory setting: Manual.</td></tr>
+<tr><td>DI2</td><td>This option defines the safety function used by DI2. The following options are available:<br>• STO - Safe Torque Off is used as the safe functions by DI2.<br>• SS1-A - Safe Stop 1 A is used as the safe function by DI2.<br>• SS1-B - Safe Stop 1 B is used as the safe function by DI2.<br>• SLS-A - Safely Limited Speed A is used as the safe function by DI2.<br>• SLS-B - Safely Limited Speed B is used as the safe function by DI2.<br>• Disabled - The DI2 safe function is disabled.<br>Factory setting: STO.</td></tr>
+<tr><td>DI2 type</td><td>The option defines the DI2 type used. The following options are available:<br>• NCNC - NCNC type is used.<br>• Antivalent - NO/NC (antivalent) type is used.<br>• NC - 1 NC input type is used.</td></tr>
+<tr><td>DI2 restart behavior</td><td>This option defines the DI2 restart behavior. The following options are available:<br>• Manual – The restart is performed manually.<br>• Automatic – The restart is performed automatically.<br>Factory setting: Manual.</td></tr>
+</table>
+</div>
 
 <span id="page-144"></span>
 
 **Table 19: Options for Input Settings**
 
-|**Option**|**Description**|
-|---|---|
-|DI1 discrepancy time|This option defines the time for the DI1 signal discrepancy.<br>Range: 0–5000 ms.<br>Factory setting: 10 ms.|
-|DI1 stable signal time|This option defines the time for the DI1 signal to become stable.<br>Range: 0–5000 ms.<br>Factory setting: 10 ms.|
-|DI2 discrepancy time|This option defines the time for the DI2 signal discrepancy.<br>Range: 0–5000 ms.<br>Factory setting: 10 ms.|
-|DI2 stable signal time|This option defines the time for the DI2 signal to become stable.<br>Range 0–5000 ms.<br>Factory setting: 10 ms.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>DI1 discrepancy time</td><td>This option defines the time for the DI1 signal discrepancy.<br>Range: 0–5000 ms.<br>Factory setting: 10 ms.</td></tr>
+<tr><td>DI1 stable signal time</td><td>This option defines the time for the DI1 signal to become stable. Range: 0–5000 ms.<br>Factory setting: 10 ms.</td></tr>
+<tr><td>DI2 discrepancy time</td><td>This option defines the time for the DI2 signal discrepancy.<br>Range: 0–5000 ms.<br>Factory setting: 10 ms.</td></tr>
+<tr><td>DI2 stable signal time</td><td>This option defines the time for the DI2 signal to become stable. Range 0–5000 ms.<br>Factory setting: 10 ms.</td></tr>
+</table>
+</div>
 
 **Table 20: Options for Failure Reaction**
 
-|**Option**|**Description**|
-|---|---|
-|External failure reaction|This option defines the reaction that is executed if there is an ex-|
-||ternal failure. The following options are available:|
-||l<br>STO - STO is executed.|
-||l<br>SS1-A - SS1-A is executed.|
-||l<br>SS1-B - SS1-B is executed.|
-||Factory setting: STO.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>External failure reaction</td><td>This option defines the reaction that is executed if there is an ex-ternal failure. The following options are available:<br>• STO - STO is executed.<br>• SS1-A - SS1-A is executed.<br>• SS1-B - SS1-B is executed.<br>Factory setting: STO.</td></tr>
+</table>
+</div>
 
 **Table 21: Options for Reset Settings**
 
-|**Option**|**Description**|
-|---|---|
-|Reset source|This option defines the source for the reset signal for the safe<br>plug-in for MCB 15x. The following options are available:|
-||l<br>Drive Reset - The source is a drive reset.|
-||l<br>Drive Safe Reset - The source is a safe drive reset.|
-||l<br>Safe Option DI2_A - The source is MCB 15x DI2_A.<br>Factory setting: Drive Reset.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Reset source</td><td>This option defines the source for the reset signal for the safe plug-in for MCB 15x. The following options are available:<br>• Drive Reset - The source is a drive reset.<br>• Drive Safe Reset - The source is a safe drive reset.<br>• Safe Option DI2_A - The source is MCB 15x DI2_A.<br>Factory setting: Drive Reset.</td></tr>
+</table>
+</div>
 
 ### 8.7.4.3.3 Safe Stop 1
 
@@ -207,63 +222,67 @@ The _Safe Stop 1_ tab contains the following separated sections with the followi
 
 **Table 22: Options for SS1-A**
 
-|**Option**|**Description**||
-|---|---|---|
-|Type|This option defines the type for th<br>are available:<br>l<br>Delay - a delay is used to stop<br>l<br>Ramp - a ramp is used to stop<br>Factory setting: Delay.|e safe stopping configuration. The following options<br>the drive safely.<br>the drive safely.|
-|Type: Delay|The following configuration options are available when the type is set to delay:||
-||Delay time|This option defines the amount of time that<br>is used by the SS1 delay function to ramp<br>the speed down to 0 RPM.<br>Range: 0.1–3600 s.<br>Factory setting: 1 s.|
-||Ramp profile|This option defines the ramp profile set-<br>ting. The following options are available:<br>l<br>Linear - a linear ramp is used for the<br>delay.|
-|||l<br>S-ramp const. time - a constant time<br>ramp is used to stop the drive safely.<br>Factory setting: Linear.|
-||Delta time|This option defines the buffer time that is<br>added to the delay time before activating<br>STO.<br>Range: 0–99%.|
-||S-ramp Ratio start|This option is configurable only when S-<br>ramp constant time is selected as the ramp<br>profile. This option defines the proportion<br>of the total ramp-down time where the de-<br>celeration torque increases. The greater the<br>percentage value, the greater the jerk com-<br>pensation achieved, and thus the lower the<br>torque jerks in the application.<br>Range: 1–50%.<br>Factory setting: 50%.|
-||S-ramp Ratio end|This option is configurable only when S-<br>ramp constant time is selected as the ramp<br>profile. This option defines the proportion<br>of the total ramp-down time where the de-<br>celeration torque increases. The greater the<br>percentage value, the greater the jerk com-<br>pensation achieved, and thus the lower the<br>torque jerks in the application.|
-|||Range: 1–50%.|
-|||Factory setting: 50%.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th colspan="2"><strong>Description</strong></th></tr>
+<tr><td>Type</td><td colspan="2">This option defines the type for the safe stopping configuration. The following options are available:<br>• Delay - a delay is used to stop the drive safely.<br>• Ramp - a ramp is used to stop the drive safely.<br>Factory setting: Delay.</td></tr>
+<tr><td rowspan="6">Type: Delay</td><td colspan="2">The following configuration options are available when the type is set to delay:</td></tr>
+<tr><td>Delay time</td><td>This option defines the amount of time that is used by the SS1 delay function to ramp the speed down to 0 RPM.<br>Range: 0.1–3600 s.<br>Factory setting: 1 s.</td></tr>
+<tr><td>Ramp profile</td><td>This option defines the ramp profile set-ting. The following options are available:<br>• Linear - a linear ramp is used for the delay.<br>• S-ramp const. time - a constant time ramp is used to stop the drive safely. Factory setting: Linear.</td></tr>
+<tr><td>Delta time</td><td>This option defines the buffer time that is added to the delay time before activating STO.<br>Range: 0–99%.</td></tr>
+<tr><td>S-ramp Ratio start</td><td>This option is configurable only when S-ramp constant time is selected as the ramp profile. This option defines the proportion of the total ramp-down time where the de-celeration torque increases. The greater the percentage value, the greater the jerk com-pensation achieved, and thus the lower the torque jerks in the application.<br>Range: 1–50%.<br>Factory setting: 50%.</td></tr>
+<tr><td>S-ramp Ratio end</td><td>This option is configurable only when S-ramp constant time is selected as the ramp profile. This option defines the proportion of the total ramp-down time where the de-celeration torque increases. The greater the percentage value, the greater the jerk com-pensation achieved, and thus the lower the torque jerks in the application.<br>Range: 1–50%.<br>Factory setting: 50%.</td></tr>
+</table>
+</div>
 
 <span id="page-147"></span>
 
 **Table 22: Options for SS1-A -** (continued)
 
-|**Option**|**Description**||
-|---|---|---|
-|Type: Ramp|The following configuration options are available when the type is set to ramp:||
-||Ramping set-up|This option defines the ramping setup<br>used. The following options are available:<br>l<br>Slope - a sloping ramp is used.<br>l<br>Time - a time ramp is used.|
-||Deceleration rate|This option is configurable only when slope<br>is selected for the ramping setup. This op-<br>tion defines the deceleration rate for the<br>SS1 slope-based ramp style.<br>Range: 1–30000 RPM/s.<br>Factory setting: 1500 RPM/s.|
-||Ramp time|This option is configurable only when time<br>is selected for the ramping setup. It defines<br>the time after which the safe plug-in for<br>VLT® Safety Option MCB 15x Series engages<br>the STO.|
-||Delta V|This option defines the tolerance between<br>the calculated speed and the actual speed<br>that the safe plug-in for MCB 15x allows.<br>Range: 1–10000 RPM.<br>Factory setting: 120 RPM.|
-||Zero speed|This option defines the speed at which the<br>safe plug-in for MCB 15x engages the STO.<br>Range: 1–600 RPM.|
-|||Factory setting: 10 RPM.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th colspan="2"><strong>Description</strong></th></tr>
+<tr><td rowspan="6">Type: Ramp</td><td colspan="2">The following configuration options are available when the type is set to ramp:</td></tr>
+<tr><td>Ramping set-up</td><td>This option defines the ramping setup used. The following options are available:<br>• Slope - a sloping ramp is used.<br>• Time - a time ramp is used.</td></tr>
+<tr><td>Deceleration rate</td><td>This option is configurable only when slope is selected for the ramping setup. This op-tion defines the deceleration rate for the SS1 slope-based ramp style.<br>Range: 1–30000 RPM/s.<br>Factory setting: 1500 RPM/s.</td></tr>
+<tr><td>Ramp time</td><td>This option is configurable only when time is selected for the ramping setup. It defines the time after which the safe plug-in for VLT® Safety Option MCB 15x Series engages the STO.</td></tr>
+<tr><td>Delta V</td><td>This option defines the tolerance between the calculated speed and the actual speed that the safe plug-in for MCB 15x allows. Range: 1–10000 RPM.<br>Factory setting: 120 RPM.</td></tr>
+<tr><td>Zero speed</td><td>This option defines the speed at which the safe plug-in for MCB 15x engages the STO. Range: 1–600 RPM.<br>Factory setting: 10 RPM.</td></tr>
+</table>
+</div>
 
 <span id="page-148"></span>
 
 **Table 23: Options for SS1-B**
 
-|**Option**|**Description**||
-|---|---|---|
-|Type|This option defines the type for th<br>are available:<br>l<br>Delay - a delay is used to stop<br>l<br>Ramp - a ramp is used to stop<br>Factory setting: Delay.|e safe stopping configuration. The following options<br>the drive safely.<br>the drive safely.|
-|Type: Delay|The following configuration options are available when the type is set to delay:||
-||Delay time|This option defines the amount of time that<br>is used by the SS1 delay function to ramp<br>the speed down to 0 RPM.<br>Range: 0.1–3600 s.<br>Factory setting: 1 s.|
-||Ramp profile|This option defines the ramp profile set-<br>ting. The following options are available:<br>l<br>Linear - a linear ramp is used for the<br>delay.|
-|||l<br>S-ramp const. time - a constant time<br>ramp is used to stop the drive safely.<br>Factory setting: Linear.|
-||Delta time|This option defines the buffer time that is<br>added to the delay time before activating<br>STO.<br>Range: 0–99%.|
-||S-ramp Ratio start|This option is configurable only when S-<br>ramp constant time is selected as the ramp<br>profile. This option defines the proportion<br>of the total ramp-down time where the de-<br>celeration torque increases. The greater the<br>percentage value, the greater the jerk com-<br>pensation achieved, and thus the lower the<br>torque jerks in the application.<br>Range: 1–50%.<br>Factory setting: 50%.|
-||S-ramp Ratio end|This option is configurable only when S-<br>ramp constant time is selected as the ramp<br>profile. This option defines the proportion<br>of the total ramp-down time where the de-<br>celeration torque increases. The greater the<br>percentage value, the greater the jerk com-<br>pensation achieved, and thus the lower the<br>torque jerks in the application.|
-|||Range: 1–50%.|
-|||Factory setting: 50%.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th colspan="2"><strong>Description</strong></th></tr>
+<tr><td>Type</td><td colspan="2">This option defines the type for the safe stopping configuration. The following options are available:<br>• Delay - a delay is used to stop the drive safely.<br>• Ramp - a ramp is used to stop the drive safely.<br>Factory setting: Delay.</td></tr>
+<tr><td rowspan="6">Type: Delay</td><td colspan="2">The following configuration options are available when the type is set to delay:</td></tr>
+<tr><td>Delay time</td><td>This option defines the amount of time that is used by the SS1 delay function to ramp the speed down to 0 RPM.<br>Range: 0.1–3600 s.<br>Factory setting: 1 s.</td></tr>
+<tr><td>Ramp profile</td><td>This option defines the ramp profile set-ting. The following options are available:<br>• Linear - a linear ramp is used for the delay.<br>• S-ramp const. time - a constant time ramp is used to stop the drive safely. Factory setting: Linear.</td></tr>
+<tr><td>Delta time</td><td>This option defines the buffer time that is added to the delay time before activating STO.<br>Range: 0–99%.</td></tr>
+<tr><td>S-ramp Ratio start</td><td>This option is configurable only when S-ramp constant time is selected as the ramp profile. This option defines the proportion of the total ramp-down time where the de-celeration torque increases. The greater the percentage value, the greater the jerk com-pensation achieved, and thus the lower the torque jerks in the application.<br>Range: 1–50%.<br>Factory setting: 50%.</td></tr>
+<tr><td>S-ramp Ratio end</td><td>This option is configurable only when S-ramp constant time is selected as the ramp profile. This option defines the proportion of the total ramp-down time where the de-celeration torque increases. The greater the percentage value, the greater the jerk com-pensation achieved, and thus the lower the torque jerks in the application.<br>Range: 1–50%.<br>Factory setting: 50%.</td></tr>
+</table>
+</div>
 
 <span id="page-149"></span>
 
 **Table 23: Options for SS1-B -** (continued)
 
-|**Option**|**Description**||
-|---|---|---|
-|Type: Ramp|The following configuration options are available when the type is set to ramp:||
-||Ramping set-up|This option defines the ramping setup<br>used. The following options are available:<br>l<br>Slope - a sloping ramp is used.<br>l<br>Time - a time ramp is used.|
-||Deceleration rate|This option is configurable only when slope<br>is selected for the ramping setup. This op-<br>tion defines the deceleration rate for the<br>SS1 slope-based ramp style.<br>Range: 1–30000 RPM/s.<br>Factory setting: 1500 RPM/s.|
-||Ramp time|This option is configurable only when time<br>is selected for the ramping setup. It defines<br>the time after which the safe plug-in for<br>VLT® Safety Option MCB 15x Series engages<br>the STO.|
-||Delta V|This option defines the tolerance between<br>the calculated speed and the actual speed<br>that the safe plug-in for MCB 15x allows.<br>Range: 1–10000 RPM.<br>Factory setting: 120 RPM.|
-||Zero speed|This option defines the speed at which safe<br>plug-in for MCB 15x engages the STO.<br>Range: 1–600 RPM.|
-|||Factory setting: 10 RPM.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th colspan="2"><strong>Description</strong></th></tr>
+<tr><td rowspan="6">Type: Ramp</td><td colspan="2">The following configuration options are available when the type is set to ramp:</td></tr>
+<tr><td>Ramping set-up</td><td>This option defines the ramping setup used. The following options are available:<br>• Slope - a sloping ramp is used.<br>• Time - a time ramp is used.</td></tr>
+<tr><td>Deceleration rate</td><td>This option is configurable only when slope is selected for the ramping setup. This op-tion defines the deceleration rate for the SS1 slope-based ramp style.<br>Range: 1–30000 RPM/s.<br>Factory setting: 1500 RPM/s.</td></tr>
+<tr><td>Ramp time</td><td>This option is configurable only when time is selected for the ramping setup. It defines the time after which the safe plug-in for VLT® Safety Option MCB 15x Series engages the STO.</td></tr>
+<tr><td>Delta V</td><td>This option defines the tolerance between the calculated speed and the actual speed that the safe plug-in for MCB 15x allows. Range: 1–10000 RPM.<br>Factory setting: 120 RPM.</td></tr>
+<tr><td>Zero speed</td><td>This option defines the speed at which safe plug-in for MCB 15x engages the STO. Range: 1–600 RPM.<br>Factory setting: 10 RPM.</td></tr>
+</table>
+</div>
 
 ### 8.7.4.3.4 Safely Limited Speed
 
@@ -279,33 +298,39 @@ The safely limited speed contains the following separated sections with the foll
 
 **Table 24: Options for SLS-A**
 
-|**Option**|**Description**|
-|---|---|
-|SLS setup|This option defines the type of the safely limited speed setup. The<br>following options are available:<br>l<br>SLS without ramp.<br>l<br>SLS with ramp.|
-|Ramp-down time|This option is configurable only when the SLS with ramp is se-<br>lected in the SLS setup. It defines the ramp-down time for start<br>ramp.<br>Range: 0.1–3600 s.<br>Factory setting: 1 s.|
-|Cut Off Speed|This option defines the speed at which the fail-safe reaction is acti-<br>vated. This setting should equal the value of the speed limit para-<br>meter plus tolerance.<br>Range: 1–10000 RPM.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>SLS setup</td><td>This option defines the type of the safely limited speed setup. The following options are available:<br>• SLS without ramp.<br>• SLS with ramp.</td></tr>
+<tr><td>Ramp-down time</td><td>This option is configurable only when the SLS with ramp is se-lected in the SLS setup. It defines the ramp-down time for start ramp.<br>Range: 0.1–3600 s.<br>Factory setting: 1 s.</td></tr>
+<tr><td>Cut Off Speed</td><td>This option defines the speed at which the fail-safe reaction is acti-vated. This setting should equal the value of the speed limit para-meter plus tolerance.<br>Range: 1–10000 RPM.</td></tr>
+</table>
+</div>
 
 <span id="page-151"></span>
 
 **Table 24: Options for SLS-A -** (continued)
 
-|**Option**|**Description**|
-|---|---|
-|Speed Limit|This option defines the maximum allowed speed when the SLS<br>function is engaged. This is a speed unit measured in RPM.|
-|Fail Safe Reaction|This option defines the safety function that is engaged when the<br>maximum speed is exceeded. The following options are available:|
-||l<br>STO - Safe Torque Off is used.|
-||l<br>SS1-A - Safe Stop 1-A is used.|
-||l<br>SS1-B - Safe Stop 1-B is used.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Speed Limit</td><td>This option defines the maximum allowed speed when the SLS function is engaged. This is a speed unit measured in RPM.</td></tr>
+<tr><td>Fail Safe Reaction</td><td>This option defines the safety function that is engaged when the maximum speed is exceeded. The following options are available:<br>• STO - Safe Torque Off is used.<br>• SS1-A - Safe Stop 1-A is used.<br>• SS1-B - Safe Stop 1-B is used.</td></tr>
+</table>
+</div>
 
 **Table 25: Options for SLS-B**
 
-|**Option**|**Description**|
-|---|---|
-|SLS Setup|This option defines the type of the safely limited speed setup. The<br>following options are available:<br>l<br>SLS without ramp.<br>l<br>SLS with ramp.|
-|Ramp-down time|This option is configurable only when the SLS with ramp is se-<br>lected in the SLS Setup. It defines the ramp-down time for start<br>ramp.<br>Range: 0.1–3600 s.<br>Factory setting: 1 s.|
-|Cut Off Speed|This option defines the speed at which the fail-safe reaction is acti-<br>vated. This setting should equal the value of the speed limit para-<br>meter plus tolerance.<br>Range: 1–10000 RPM.|
-|Speed Limit|This option defines the maximum allowed speed when the SLS<br>function is engaged. This is a speed unit measured in RPM.|
-|Fail Safe Reaction|This option defines the safety function that is engaged when the<br>maximum speed is exceeded. The following options are available:<br>l<br>STO - Safe Torque Off is used.<br>l<br>SS1-A - Safe Stop 1-A is used.<br>l<br>SS1-B - Safe Stop 1-B is used.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>SLS Setup</td><td>This option defines the type of the safely limited speed setup. The following options are available:<br>• SLS without ramp.<br>• SLS with ramp.</td></tr>
+<tr><td>Ramp-down time</td><td>This option is configurable only when the SLS with ramp is se-lected in the SLS Setup. It defines the ramp-down time for start ramp.<br>Range: 0.1–3600 s.<br>Factory setting: 1 s.</td></tr>
+<tr><td>Cut Off Speed</td><td>This option defines the speed at which the fail-safe reaction is acti-vated. This setting should equal the value of the speed limit para-meter plus tolerance.<br>Range: 1–10000 RPM.</td></tr>
+<tr><td>Speed Limit</td><td>This option defines the maximum allowed speed when the SLS function is engaged. This is a speed unit measured in RPM.</td></tr>
+<tr><td>Fail Safe Reaction</td><td>This option defines the safety function that is engaged when the maximum speed is exceeded. The following options are available:<br>• STO - Safe Torque Off is used.<br>• SS1-A - Safe Stop 1-A is used.<br>• SS1-B - Safe Stop 1-B is used.</td></tr>
+</table>
+</div>
 
 ### 8.7.4.3.5 Safe Maximum Speed - SMS
 
@@ -329,10 +354,10 @@ Use the SMS function to monitor machine speed. When the maximum allowed speed is
 
 **Table 26: Options for Safe Maximum Speed**
 
-|**Option**|**Description**|
-|---|---|
-|SMS enable|The setting of this option selects whether or not the SMS function|
-||is enabled:|
-||l<br>Inactive - the SMS function is not enabled.|
-||l<br>Active - the SMS function is enabled.|
-|SMS Cut off Speed|Set at which RPM the SMS function should cut off the drive.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>SMS enable</td><td>The setting of this option selects whether or not the SMS function is enabled:<br>• Inactive - the SMS function is not enabled.<br>• Active - the SMS function is enabled.</td></tr>
+<tr><td>SMS Cut off Speed</td><td>Set at which RPM the SMS function should cut off the drive.</td></tr>
+</table>
+</div>

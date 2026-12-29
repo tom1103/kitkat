@@ -98,25 +98,28 @@ La fonction STO intégrée est conforme aux normes suivantes :
 
 ## 1.5 Symboles, abréviations et conventions
 
-|**Abréviation**|**Référence**|**Description**|
-|---|---|---|
-|B10d||Nombre de cycles jusqu’à ce que 10 % des composants présentent une panne<br>dangereuse (pour composants pneumatiques et électromécaniques).|
-|Cat.|EN ISO 13849-1|Catégorie, niveau « B, 1-4 »|
-|CCF||Panne de cause commune|
-|DC||Couverture de diagnostic divisée en faible, moyenne et élevée.|
-|FIT||Taux de panne : 1E-9/heure|
-|HFT|EN CEI 61508|Tolérance aux défauts du matériel : HFT = n signifie que n+1 défauts peuvent entraîner<br>une perte de la fonction de sécurité.|
-|MTTFd|EN ISO 13849-1|Durée moyenne de fonctionnement avant une panne dangereuse. Unité : années<br>divisées en faible, moyenne et élevée.|
-|PFH|EN CEI 61508|Probabilité de panne dangereuse par heure. Prendre en compte cette valeur si le<br>dispositif de sécurité fonctionne à forte sollicitation ou en mode de fonctionnement<br>continu, lorsque la fréquence des demandes de fonctionnement sur un système lié à la<br>sécurité est supérieure à une fois par an.|
-|PFD|EN CEI 61508|Probabilité moyenne de panne à la sollicitation : valeur utilisée pour un fonctionnement<br>à faible demande.|
-|PL|EN ISO 13849-1|Niveau discret utilisé pour spécifier la capacité de pièces liées à la sécurité de systèmes<br>de contrôle à exécuter une fonction de sécurité dans des conditions prévisibles. Niveaux<br>divisés de a à e.|
-|PLr||Niveau de performance requis (le niveau de performance requis propre à une fonction<br>de sécurité).|
-|SIL|EN CEI 61508<br>EN CEI 62061|Niveau d’intégrité de sécurité|
-|STO|EN CEI 61800-5-2|Safe Torque Off|
-|SS1|EN CEI 61800-5-2|Arrêt de sécurité 1|
-|SRECS|EN CEI 62061|Système de commande électrique lié à la sécurité|
-|SRP/CS|EN ISO 13849-1|Parties du système de commande liées à la sécurité|
-|PDS/SR|EN CEI 61800-5-2|Système de variateur de puissance (associé à la sécurité)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abréviation</strong></th><th><strong>Référence</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>B10d</td><td></td><td>Nombre de cycles jusqu’à ce que 10 % des composants présentent une panne dangereuse (pour composants pneumatiques et électromécaniques).</td></tr>
+<tr><td>Cat.</td><td>EN ISO 13849-1</td><td>Catégorie, niveau « B, 1-4 »</td></tr>
+<tr><td>CCF</td><td></td><td>Panne de cause commune</td></tr>
+<tr><td>DC</td><td></td><td>Couverture de diagnostic divisée en faible, moyenne et élevée.</td></tr>
+<tr><td>FIT</td><td></td><td>Taux de panne : 1E-9/heure</td></tr>
+<tr><td>HFT</td><td>EN CEI 61508</td><td>Tolérance aux défauts du matériel : HFT = n signiﬁe que n+1 défauts peuvent entraîner une perte de la fonction de sécurité.</td></tr>
+<tr><td>MTTFd</td><td>EN ISO 13849-1</td><td>Durée moyenne de fonctionnement avant une panne dangereuse. Unité : années divisées en faible, moyenne et élevée.</td></tr>
+<tr><td>PFH</td><td>EN CEI 61508</td><td>Probabilité de panne dangereuse par heure. Prendre en compte cette valeur si le dispositif de sécurité fonctionne à forte sollicitation ou en mode de fonctionnement continu, lorsque la fréquence des demandes de fonctionnement sur un système lié à la sécurité est supérieure à une fois par an.</td></tr>
+<tr><td>PFD</td><td>EN CEI 61508</td><td>Probabilité moyenne de panne à la sollicitation : valeur utilisée pour un fonctionnement à faible demande.</td></tr>
+<tr><td>PL</td><td>EN ISO 13849-1</td><td>Niveau discret utilisé pour spéciﬁer la capacité de pièces liées à la sécurité de systèmes de contrôle à exécuter une fonction de sécurité dans des conditions prévisibles. Niveaux divisés de a à e.</td></tr>
+<tr><td>PLr</td><td></td><td>Niveau de performance requis (le niveau de performance requis propre à une fonction de sécurité).</td></tr>
+<tr><td>SIL</td><td>EN CEI 61508<br>EN CEI 62061</td><td>Niveau d’intégrité de sécurité</td></tr>
+<tr><td>STO</td><td>EN CEI 61800-5-2</td><td>Safe Torque Oﬀ</td></tr>
+<tr><td>SS1</td><td>EN CEI 61800-5-2</td><td>Arrêt de sécurité 1</td></tr>
+<tr><td>SRECS</td><td>EN CEI 62061</td><td>Système de commande électrique lié à la sécurité</td></tr>
+<tr><td>SRP/CS</td><td>EN ISO 13849-1</td><td>Parties du système de commande liées à la sécurité</td></tr>
+<tr><td>PDS/SR</td><td>EN CEI 61800-5-2</td><td>Système de variateur de puissance (associé à la sécurité)</td></tr>
+</table>
+</div>
 
 **Tableau 1.2 Abréviations liées à la sécurité fonctionnelle**
 

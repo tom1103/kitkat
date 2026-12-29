@@ -124,19 +124,22 @@ Dans des atmosphères explosives, les protections IP restreintes sont recommand�
 
 **Le variateur de fréquence est livré en standard avec un revêtement de classe 3C2. Le revêtement de classe 3C3 est disponible à la demande.**
 
-|||||**Classe**|||
-|---|---|---|---|---|---|---|
-|**Type de gaz**|**Unité**|**3C1**|**3**|**C2**|**3C3**||
-||||**Valeur moyenne**|**Valeur max.**|**Valeur moyenne**|**Valeur max.**|
-|Sel marin|n/a|Aucun|Brouillard salin||Brouillard salin||
-|Oxydes de soufre|mg/m<sup>3</sup>|0,1|0,3|1,0|5,0|10|
-|Sulfure d'hydrogène|mg/m<sup>3</sup>|0,01|0,1|0,5|3,0|10|
-|Chlore|mg/m<sup>3</sup>|0,01|0,1|0,03|0,3|1,0|
-|Chlorure d'hydrogène|mg/m<sup>3</sup>|0,01|0,1|0,5|1,0|5,0|
-|Fluorure d'hydrogène|mg/m<sup>3</sup>|0,003|0,01|0,03|0,1|3,0|
-|Ammoniaque|mg/m<sup>3</sup>|0,3|1,0|3,0|10|35|
-|Ozone|mg/m<sup>3</sup>|0,01|0,05|0,1|0,1|0,3|
-|Azote|mg/m<sup>3</sup>|0,1|0,5|1,0|3,0|9,0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="3"><strong>Type de gaz</strong></th><th rowspan="3"><strong>Unité</strong></th><th colspan="5"><strong>Classe</strong></th></tr>
+<tr><td><strong>3C1</strong></td><td colspan="2"><strong>3C2</strong></td><td colspan="2"><strong>3C3</strong></td></tr>
+<tr><td></td><td><strong>Valeur moyenne</strong></td><td><strong>Valeur max.</strong></td><td><strong>Valeur moyenne</strong></td><td><strong>Valeur max.</strong></td></tr>
+<tr><td>Sel marin</td><td>n/a</td><td>Aucun</td><td colspan="2">Brouillard salin</td><td colspan="2">Brouillard salin</td></tr>
+<tr><td>Oxydes de soufre</td><td>mg/m<sup>3</sup></td><td>0,1</td><td>0,3</td><td>1,0</td><td>5,0</td><td>10</td></tr>
+<tr><td>Sulfure d'hydrogène</td><td>mg/m<sup>3</sup></td><td>0,01</td><td>0,1</td><td>0,5</td><td>3,0</td><td>10</td></tr>
+<tr><td>Chlore</td><td>mg/m<sup>3</sup></td><td>0,01</td><td>0,1</td><td>0,03</td><td>0,3</td><td>1,0</td></tr>
+<tr><td>Chlorure d'hydrogène</td><td>mg/m<sup>3</sup></td><td>0,01</td><td>0,1</td><td>0,5</td><td>1,0</td><td>5,0</td></tr>
+<tr><td>Fluorure d'hydrogène</td><td>mg/m<sup>3</sup></td><td>0,003</td><td>0,01</td><td>0,03</td><td>0,1</td><td>3,0</td></tr>
+<tr><td>Ammoniaque</td><td>mg/m<sup>3</sup></td><td>0,3</td><td>1,0</td><td>3,0</td><td>10</td><td>35</td></tr>
+<tr><td>Ozone</td><td>mg/m<sup>3</sup></td><td>0,01</td><td>0,05</td><td>0,1</td><td>0,1</td><td>0,3</td></tr>
+<tr><td>Azote</td><td>mg/m<sup>3</sup></td><td>0,1</td><td>0,5</td><td>1,0</td><td>3,0</td><td>9,0</td></tr>
+</table>
+</div>
 
 **Tableau 5.1 Classes des revêtements conformes**
 
@@ -232,33 +235,36 @@ Les résultats des essais suivants ont été obtenus sur un système regroupant 
 
 **Consulter le Tableau 9.19 pour les câbles moteur parallèles.**
 
-|**Filtre de type**<br>**RFI**||**Émission transmise**|||**Émission par rayonnement**|||
-|---|---|---|---|---|---|---|---|
-|||**Longueur de câble**||**[m]**||||
-|**Normes et**<br>**exigences**|**EN 55011/CISPR 11**|**Classe B**|**Classe A**<br>**groupe 1**|**Classe A**<br>**Groupe 2**|**Classe B**|**Classe A**<br>**Groupe 1**|**Classe A**<br>**Groupe 2**|
-||**EN/CEI 61800-3**|**Catégorie C1**|**Catégorie C2**|**Catégorie C3**|**Catégorie C1**|**Catégorie C2**|**Catégorie C3**|
-|**H1**||||||||
-|FC 301|0-37 kW 200-240 V|10|50|50|Non|Oui|Oui|
-||0-75 kW 380-480 V|10|50|50|Non|Oui|Oui|
-|FC 302|0-37 kW 200-240 V|50|150|150|Non|Oui|Oui|
-||0-75 kW 380-480 V|50|150|150|Non|Oui|Oui|
-|**H2/H5**||||||||
-|FC 301|0-3,7 kW 200-240 V|Non|Non|5|Non|Non|Oui|
-|FC 302|5,5-37 kW 200-240 V<sup>2)</sup>|Non|Non|25|Non|Non|Oui|
-||0-7,5 kW 380-500 V|Non|Non|5|Non|Non|Oui|
-||11-75 kW 380-500 V<sup>2)</sup>|Non|Non|25|Non|Non|Oui|
-||11-22 kW 525-690 V<sup>2)</sup>|Non|Non|25|Non|Non|Oui|
-||30-75 kW 525-690 V<sup>2)</sup>|Non|Non|25|Non|Non|Oui|
-|**H3**||||||||
-|FC 301|0-1,5 kW 200-240V|2,5|25|25|Non|Oui|Oui|
-||0-1,5 kW 380-480 V|2,5|25|25|Non|Oui|Oui|
-|**H4**||||||||
-|FC 302|1,1-7,5 kW 525-690 V|Non|100|100|Non|Oui|Oui|
-||11-22 kW 525-690 V|Non|100|100|Non|Oui|Oui|
-||11-37 kW 525-690 V<sup>3</sup>|Non|150|150|Non|Oui|Oui|
-||30-75 kW 525-690 V|Non|150|150|Non|Oui|Oui|
-|**Hx**<sup>1)</sup>||||||||
-|FC 302|0,75-75 kW 525-600 V|Non|Non|Non|Non|Non|Non|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Filtre de type RFI</strong></th><th></th><th colspan="3"><strong>Émission transmise</strong></th><th colspan="3"><strong>Émission par rayonnement</strong></th></tr>
+<tr><td></td><td></td><td colspan="3"><strong>Longueur de câble [m]</strong></td><td colspan="3"></td></tr>
+<tr><td rowspan="2"><strong>Normes et exigences</strong></td><td><strong>EN 55011/CISPR 11</strong></td><td><strong>Classe B</strong></td><td><strong>Classe A groupe 1</strong></td><td><strong>Classe A Groupe 2</strong></td><td><strong>Classe B</strong></td><td><strong>Classe A Groupe 1</strong></td><td><strong>Classe A Groupe 2</strong></td></tr>
+<tr><td><strong>EN/CEI 61800-3</strong></td><td><strong>Catégorie C1</strong></td><td><strong>Catégorie C2</strong></td><td><strong>Catégorie C3</strong></td><td><strong>Catégorie C1</strong></td><td><strong>Catégorie C2</strong></td><td><strong>Catégorie C3</strong></td></tr>
+<tr><td colspan="8"><strong>H1</strong></td></tr>
+<tr><td>FC 301</td><td>0-37 kW 200-240 V</td><td>10</td><td>50</td><td>50</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td></td><td>0-75 kW 380-480 V</td><td>10</td><td>50</td><td>50</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td>FC 302</td><td>0-37 kW 200-240 V</td><td>50</td><td>150</td><td>150</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td></td><td>0-75 kW 380-480 V</td><td>50</td><td>150</td><td>150</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td colspan="7"><strong>H2/H5</strong></td><td></td></tr>
+<tr><td>FC 301</td><td>0-3,7 kW 200-240 V</td><td>Non</td><td>Non</td><td>5</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td>FC 302</td><td>5,5-37 kW 200-240 V<sup>2)</sup></td><td>Non</td><td>Non</td><td>25</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td></td><td>0-7,5 kW 380-500 V</td><td>Non</td><td>Non</td><td>5</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td></td><td>11-75 kW 380-500 V<sup>2)</sup></td><td>Non</td><td>Non</td><td>25</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td></td><td>11-22 kW 525-690 V<sup>2)</sup></td><td>Non</td><td>Non</td><td>25</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td></td><td>30-75 kW 525-690 V<sup>2)</sup></td><td>Non</td><td>Non</td><td>25</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+<tr><td colspan="8"><strong>H3</strong></td></tr>
+<tr><td>FC 301</td><td>0-1,5 kW 200-240V</td><td>2,5</td><td>25</td><td>25</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td></td><td>0-1,5 kW 380-480 V</td><td>2,5</td><td>25</td><td>25</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td colspan="8"><strong>H4</strong></td></tr>
+<tr><td>FC 302</td><td>1,1-7,5 kW 525-690 V</td><td>Non</td><td>100</td><td>100</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td></td><td>11-22 kW 525-690 V</td><td>Non</td><td>100</td><td>100</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td></td><td>11-37 kW 525-690 V<sup>3</sup></td><td>Non</td><td>150</td><td>150</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td></td><td>30-75 kW 525-690 V</td><td>Non</td><td>150</td><td>150</td><td>Non</td><td>Oui</td><td>Oui</td></tr>
+<tr><td colspan="8"><strong>Hx</strong><sup>1)</sup></td></tr>
+<tr><td>FC 302</td><td>0,75-75 kW 525-600 V</td><td>Non</td><td>Non</td><td>Non</td><td>Non</td><td>Non</td><td>Non</td></tr>
+</table>
+</div>
 
 **Tableau 5.2  Résultats du test CEM (émissions) Longueur de câble du moteur maximale**
 
@@ -276,12 +282,15 @@ Hx, H1, H2, H3, H4 ou H5 est défini dans le code de type en pos. 16-17 pour les
 
 La norme produit CEM pour les variateurs de fréquence définit 4 catégories (C1, C2, C3 et C4) avec des exigences spécifiques pour les émissions et l'immunité. Le Tableau 5.3 fournit la définition des 4 catégories et la classification équivalente de la norme EN 55011.
 
-|**Catégorie**|**Définition**|**Classe**<br>**d'émission**<br>**équivalente**<br>**dans la norme**<br>**EN 55011**|
-|---|---|---|
-|C1|Variateurs de fréquence installés<br>dans un environnement premier<br>(habitat et commerce) avec une<br>tension d'alimentation inférieure à<br>1 000 V.|Classe B|
-|C2|Variateurs de fréquence installés<br>dans un environnement premier<br>(habitat et commerce) avec une<br>tension d'alimentation inférieure à<br>1 000 V, qui ne sont ni enfichables<br>ni amovibles et prévus pour être<br>installés et mis en service par un<br>professionnel.|Classe A<br>groupe 1|
-|C3|Variateurs de fréquence installés<br>dans un environnement second<br>(industriel) avec une tension<br>d'alimentation inférieure à 1 000 V.|Classe A<br>groupe 2|
-|C4|Variateurs de fréquence installés<br>dans un environnement second<br>avec une tension d'alimentation<br>égale ou supérieure à 1 000 V ou<br>un courant nominal égal ou<br>supérieur à 400 A ou prévus pour<br>un usage dans des systèmes<br>complexes.|Aucune limite.<br>Un plan CEM<br>doit être<br>effectué.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Définition</strong></th><th><strong>Classe d'émission équivalente dans la norme EN 55011</strong></th></tr>
+<tr><td>C1</td><td>Variateurs de fréquence installés dans un environnement premier (habitat et commerce) avec une tension d'alimentation inférieure à 1 000 V.</td><td>Classe B</td></tr>
+<tr><td>C2</td><td>Variateurs de fréquence installés dans un environnement premier (habitat et commerce) avec une tension d'alimentation inférieure à 1 000 V, qui ne sont ni enfichables ni amovibles et prévus pour être installés et mis en service par un professionnel.</td><td>Classe A groupe 1</td></tr>
+<tr><td>C3</td><td>Variateurs de fréquence installés dans un environnement second (industriel) avec une tension d'alimentation inférieure à 1 000 V.</td><td>Classe A groupe 2</td></tr>
+<tr><td>C4</td><td>Variateurs de fréquence installés dans un environnement second avec une tension d'alimentation égale ou supérieure à 1 000 V ou un courant nominal égal ou supérieur à 400 A ou prévus pour un usage dans des systèmes complexes.</td><td>Aucune limite. Un plan CEM doit être effectué.</td></tr>
+</table>
+</div>
 
 **Tableau 5.3 Corrélation entre la norme CEI 61800-3 et la norme EN 55011**
 
@@ -323,21 +332,24 @@ Afin de pouvoir documenter l'immunité à l'égard d'interférences provenant de
 
 Voir le par. Tableau 5.5.
 
-|**Norme de base**|**Rafale**<br>**CEI 61000-4-4**|**Surtension**<br>**CEI 61000-4-5**|**Décharge**<br>**électro-**<br>**statique**<br>**CEI**<br>**61000-4-2**|**Champ électromagnétique**<br>**rayonné**<br>**CEI 61000-4-3**|**Tension mode**<br>**commun RF**<br>**CEI 61000-4-6**|
-|---|---|---|---|---|---|
-|**Critère d'acceptation**|**B**|**B**|**B**|**A**|**A**|
-|**Plage de tension : 200-240 V,**|**380-500 V, 525-60**|**0 V, 525-690 V**||||
-|Ligne|4 kV CM|2 kV/2 Ω DM<br>4 kV/12 Ω CM|—|—|10 VRMS|
-|Moteur|4 kV CM|4 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Frein|4 kV CM|4 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Répartition de la charge|4 kV CM|4 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Fils de commande|2 kV CM|2 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Bus standard|2 kV CM|2 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Fils du relais|2 kV CM|2 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Options d'application et de<br>bus de terrain|2 kV CM|2 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|câble LCP|2 kV CM|2 kV/2 Ω<sup>1)</sup>|—|—|10 VRMS|
-|Alimentation externe<br>24 V CC|2 V CM|0,5 kV/2 Ω DM<br>1 kV/12 Ω CM|—|—|10 VRMS|
-|Protection|—|—|8 kV AD<br>6 kV CD|10 V/m|—|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Norme de base</strong></th><th><strong>Rafale</strong><br><strong>CEI 61000-4-4</strong></th><th><strong>Surtension CEI 61000-4-5</strong></th><th><strong>Décharge électro-statique CEI 61000-4-2</strong></th><th><strong>Champ électromagnétique rayonné</strong><br><strong>CEI 61000-4-3</strong></th><th><strong>Tension mode commun RF CEI 61000-4-6</strong></th></tr>
+<tr><td><strong>Critère d'acceptation</strong></td><td><strong>B</strong></td><td><strong>B</strong></td><td><strong>B</strong></td><td><strong>A</strong></td><td><strong>A</strong></td></tr>
+<tr><td colspan="6"><strong>Plage de tension : 200-240 V, 380-500 V, 525-600 V, 525-690 V</strong></td></tr>
+<tr><td>Ligne</td><td>4 kV CM</td><td>2 kV/2 Ω DM<br>4 kV/12 Ω CM</td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Moteur</td><td>4 kV CM</td><td>4 kV/2 Ω<sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Frein</td><td>4 kV CM</td><td>4 kV/2 Ω<sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Répartition de la charge</td><td>4 kV CM</td><td>4 kV/2 Ω<sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Fils de commande</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Bus standard</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Fils du relais</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Options d'application et de bus de terrain</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>câble LCP</td><td>2 kV CM</td><td>2 kV/2 Ω<sup>1)</sup></td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Alimentation externe<br>24 V CC</td><td>2 V CM</td><td>0,5 kV/2 Ω DM 1 kV/12 Ω CM</td><td>—</td><td>—</td><td>10 VRMS</td></tr>
+<tr><td>Protection</td><td>—</td><td>—</td><td>8 kV AD 6 kV CD</td><td>10 V/m</td><td>—</td></tr>
+</table>
+</div>
 
 **Tableau 5.5 Schéma d'immunité CEM**
 
@@ -349,12 +361,15 @@ La conception moderne des moteurs à utiliser avec des variateurs de fréquence 
 
 Pour les longueurs de câble du moteur ≤ à la longueur de câble répertoriée au chapitre 6.2 Spécifications générales, l'isolation du moteur recommandée est indiquée dans le Tableau 5.6. Si un moteur présente une valeur d'isolation nominale inférieure, il est conseillé d'utiliser un filtre du/dt ou sinus.
 
-|**Tension secteur nominale [V]**|**Isolation du moteur [V]**|
-|---|---|
-|UN ≤420|ULLstandard = 1 300|
-|420 V < UN≤ 500|ULLrenforcée = 1 600|
-|500 V < UN≤ 600|ULLrenforcée = 1 800|
-|600 V < UN≤ 690|ULLrenforcée = 2 000|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension secteur nominale [V]</strong></th><th><strong>Isolation du moteur [V]</strong></th></tr>
+<tr><td>UN ≤ 420</td><td>ULL standard = 1 300</td></tr>
+<tr><td>420 V &lt; UN ≤ 500</td><td>ULL renforcée = 1 600</td></tr>
+<tr><td>500 V &lt; UN ≤ 600</td><td>ULL renforcée = 1 800</td></tr>
+<tr><td>600 V &lt; UN ≤ 690</td><td>ULL renforcée = 2 000</td></tr>
+</table>
+</div>
 
 **Tableau 5.6 Isolation du moteur**
 
@@ -408,9 +423,12 @@ Pour minimiser les courants d'entraînement des paliers et des arbres, relier le
 
 Un variateur de fréquence consomme un courant non sinusoïdal qui accroît le courant d'entrée IRMS. Un courant non sinusoïdal peut être transformé à l'aide d'une analyse de Fourier en une somme de courants sinusoïdaux de fréquences différentes, c'est-à-dire en harmoniques de courant In différents dont la fréquence de base est égale à 50 Hz :
 
-|Harmoniques de courant|I1|I5|I7|
-|---|---|---|---|
-|Hz|50|250|350|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Harmoniques de courant</td><td>I1</td><td>I5</td><td>I7</td></tr>
+<tr><td>Hz</td><td>50</td><td>250</td><td>350</td></tr>
+</table>
+</div>
 
 **Tableau 5.7 Courant non sinusoïdal transformé**
 
@@ -424,13 +442,16 @@ Les harmoniques de courant ne contribuent pas directement à la consommation de 
 
 **Certaines harmoniques de courant sont susceptibles de perturber les équipements de communication reliés au même transformateur ou de provoquer des résonances dans les connexions avec les unités de correction du facteur de puissance.**
 
-||**Courant d'entrée**|
-|---|---|
-|IRMS|1,0|
-|I1|0,9|
-|I5|0,4|
-|I7|0,2|
-|I11-49|< 0,1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Courant d'entrée</strong></th></tr>
+<tr><td>IRMS</td><td>1,0</td></tr>
+<tr><td>I1</td><td>0,9</td></tr>
+<tr><td>I5</td><td>0,4</td></tr>
+<tr><td>I7</td><td>0,2</td></tr>
+<tr><td>I11-49</td><td>&lt; 0,1</td></tr>
+</table>
+</div>
 
 **Tableau 5.8 Comparaison entre les harmoniques de courant et le courant d'entrée RMS**
 
@@ -600,21 +621,24 @@ T = temps de cycle en secondes tb est le temps de freinage en secondes (du temps
 
 **Illustration 5.8 Cycle de freinage type**
 
-||**Durée du cycle**<br>**(s)**|**Cycle d'utili-**<br>**sation du**<br>**freinage au**<br>**couple de**<br>**100 %**|**Cycle d'utili-**<br>**sation du**<br>**freinage en**<br>**surcouple**<br>**(150/160 %)**|
-|---|---|---|---|
-|**200-240 V**||||
-|PK25-P11K|120|Continu|40%|
-|P15K-P37K|300|10%|10%|
-|**380-500 V**||||
-|PK37-P75K|120|Continu|40%|
-|P90K-P160|600|Continu|10%|
-|P200-P800|600|40%|10%|
-|**525-600 V**||||
-|PK75-P75K|120|Continu|40%|
-|**525-690 V**||||
-|P37K-P400|600|40%|10%|
-|P500-P560|600|40%<sup>1)</sup>|10%<sup>2)</sup>|
-|P630-P1M0|600|40%|10%|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Durée du cycle (s)</strong></th><th><strong>Cycle d'utili-sation du freinage au couple de 100 %</strong></th><th><strong>Cycle d'utili-sation du freinage en surcouple (150/160 %)</strong></th></tr>
+<tr><td colspan="4"><strong>200-240 V</strong></td></tr>
+<tr><td>PK25-P11K</td><td>120</td><td>Continu</td><td>40%</td></tr>
+<tr><td>P15K-P37K</td><td>300</td><td>10%</td><td>10%</td></tr>
+<tr><td colspan="4"><strong>380-500 V</strong></td></tr>
+<tr><td>PK37-P75K</td><td>120</td><td>Continu</td><td>40%</td></tr>
+<tr><td>P90K-P160</td><td>600</td><td>Continu</td><td>10%</td></tr>
+<tr><td>P200-P800</td><td>600</td><td>40%</td><td>10%</td></tr>
+<tr><td colspan="4"><strong>525-600 V</strong></td></tr>
+<tr><td>PK75-P75K</td><td>120</td><td>Continu</td><td>40%</td></tr>
+<tr><td colspan="4"><strong>525-690 V</strong></td></tr>
+<tr><td>P37K-P400</td><td>600</td><td>40%</td><td>10%</td></tr>
+<tr><td>P500-P560</td><td>600</td><td>40% <sup>1)</sup></td><td>10% <sup>2)</sup></td></tr>
+<tr><td>P630-P1M0</td><td>600</td><td>40%</td><td>10%</td></tr>
+</table>
+</div>
 
 La charge maximale autorisée pour la résistance de freinage est indiquée comme une puissance de pointe à un cycle d'utilisation intermittent donné et peut être calculée comme suit :
 
@@ -632,14 +656,16 @@ La résistance de freinage dépend de la tension du circuit intermédiaire (Ucc)
 
 La fonction de freinage des FC 301 et FC 302 est définie dans 4 zones de secteur.
 
-|**Taille**|**Frein activé**|**Avertis-**<br>**sement avant**<br>**coupure**|**Coupure**<br>**(arrêt**<br>**verrouillé)**|
-|---|---|---|---|
-|FC 301/FC 302|390 V|405 V|410 V|
-|200-240 V||||
-|FC 301 380-480 V|778 V|810 V|820 V|
-|FC 302 380-500 V|810 V|840 V|850 V|
-|FC 302 525-600 V|943 V|965 V|975 V|
-|FC 302 525-690 V|1084 V|1 109 V|1 130 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille</strong></th><th><strong>Frein activé</strong></th><th><strong>Avertis-sement avant coupure</strong></th><th><strong>Coupure (arrêt verrouillé)</strong></th></tr>
+<tr><td>FC 301/FC 302 200-240 V</td><td>390 V</td><td>405 V</td><td>410 V</td></tr>
+<tr><td>FC 301 380-480 V</td><td>778 V</td><td>810 V</td><td>820 V</td></tr>
+<tr><td>FC 302 380-500 V</td><td>810 V</td><td>840 V</td><td>850 V</td></tr>
+<tr><td>FC 302 525-600 V</td><td>943 V</td><td>965 V</td><td>975 V</td></tr>
+<tr><td>FC 302 525-690 V</td><td>1084 V</td><td>1 109 V</td><td>1 130 V</td></tr>
+</table>
+</div>
 
 **Tableau 5.10 Limites de freinage [UCC]**
 

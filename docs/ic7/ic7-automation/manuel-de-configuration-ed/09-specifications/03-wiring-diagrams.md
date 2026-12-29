@@ -6,10 +6,13 @@
 
 **Figure 126: Wiring Diagram, FE9, FE10**
 
-|A|Switch disconnector +GAMS|B<br>Contactor +GACO|
-|---|---|---|
-|C|dU/dt Filter choke +MADU|D<br>Common-mode Filter +MACM|
-|E|dU/dt Filter capacitor +MADU||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Switch disconnector +GAMS</td><td>B</td><td>Contactor +GACO</td></tr>
+<tr><td>C</td><td>dU/dt Filter choke +MADU</td><td>D</td><td>Common-mode Filter +MACM</td></tr>
+<tr><td>E</td><td>dU/dt Filter capacitor +MADU</td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-137"></span>
 
@@ -119,9 +122,12 @@ This wiring diagram applies to these model codes:
 
 **Figure 136: Wiring Diagram, 3 x AE11 + 3 x IE11 (continued)**
 
-|A<br>Power unit of the AFE module|B<br>Power unit of the inverter module|
-|---|---|
-|C<br>Integration unit||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Power unit of the AFE module</td><td>B</td><td>Power unit of the inverter module</td></tr>
+<tr><td>C</td><td>Integration unit</td><td></td><td></td></tr>
+</table>
+</div>
 
 ## 9.3.7 Pre-charging Control Wiring Diagram, AE10, AE11, IE10, IE11
 
@@ -139,12 +145,15 @@ The products with frame designations FE9 and FE10 do not have a pre-charging con
 
 **Figure 137: Pre-charging Control Wiring Diagram, AE10, AE11, IE10, IE11**
 
-|A|AFE remote control start/stop|B|Mains 0-enable|
-|---|---|---|---|
-|C|Pre-charging man-auto|D|Main input device status|
-|E|Main input device tripped (circuit breaker)|F|Main input section thermal fault|
-|G|Status/supervision|H|I/O and Relay Option|
-|I|AFE start/stop|J|Field connection|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>AFE remote control start/stop</td><td>B</td><td>Mains 0-enable</td></tr>
+<tr><td>C</td><td>Pre-charging man-auto</td><td>D</td><td>Main input device status</td></tr>
+<tr><td>E</td><td>Main input device tripped (circuit breaker)</td><td>F</td><td>Main input section thermal fault</td></tr>
+<tr><td>G</td><td>Status/supervision</td><td>H</td><td>I/O and Relay Option</td></tr>
+<tr><td>I</td><td>AFE start/stop</td><td>J</td><td>Field connection</td></tr>
+</table>
+</div>
 
 ![](../_img/p0147-04.png){width=631px}
 
@@ -152,10 +161,13 @@ The products with frame designations FE9 and FE10 do not have a pre-charging con
 
 <span id="page-148"></span>
 
-|A|Pre-charging contactor control|B<br>Main input device control|
-|---|---|---|
-|C|-QA6, Pre-charging contactor coil|D<br>-QA3, Mains contactor coil|
-|E|I/O and Relay Option|F<br>Short-circuit protected supply|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Pre-charging contactor control</td><td>B</td><td>Main input device control</td></tr>
+<tr><td>C</td><td>-QA6, Pre-charging contactor coil</td><td>D</td><td>-QA3, Mains contactor coil</td></tr>
+<tr><td>E</td><td>I/O and Relay Option</td><td>F</td><td>Short-circuit protected supply</td></tr>
+</table>
+</div>
 
 ## 9.3.8 The Pre-charging Function
 

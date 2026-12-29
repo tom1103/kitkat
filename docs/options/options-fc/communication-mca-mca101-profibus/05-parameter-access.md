@@ -112,12 +112,15 @@ PROFIBUS DP services are activated via specific service access points (SAP). Tab
 
 <span id="page-29"></span>
 
-|**Master**<br>**SAP**|**Slave SAP**|**Description**|
-|---|---|---|
-|50 (32H)|49 (31H)|Master Class 2: Initiate request|
-|50 (32H)|0..48 (0..30H)|Master Class 2: Abort, read, write,<br>data transfer|
-|51 (33H)|50, 51 (32H,<br>33H)|Master Class 2: Alarm|
-|51 (33H)|51 (33H)|Master Class 2: Read, write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Master SAP</strong></th><th><strong>Slave SAP</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>50 (32H)</td><td>49 (31H)</td><td>Master Class 2: Initiate request</td></tr>
+<tr><td>50 (32H)</td><td>0..48 (0..30H)</td><td>Master Class 2: Abort, read, write, data transfer</td></tr>
+<tr><td>51 (33H)</td><td>50, 51 (32H, 33H)</td><td>Master Class 2: Alarm</td></tr>
+<tr><td>51 (33H)</td><td>51 (33H)</td><td>Master Class 2: Read, write</td></tr>
+</table>
+</div>
 
 **Table 5.2 Service Access Points (SAP)**
 
@@ -139,25 +142,28 @@ Slot=0 Index=47
 
 Table 5.4 shows the content of the DP-V1 command/ response headers and their possible attributes.
 
-|**DU byte **|**Value**|**Meaning**|**Specified**|
-|---|---|---|---|
-|0|Function<br>number<br>0x48|Idle REQ, RES|–|
-||0x51|Data transport<br>REQ, RES|–|
-||0x56|Resource manager<br>REQ|–|
-||0x57|Initiate REQ, RES|–|
-||0x58|Abort REQ|–|
-||0x5C|Alarm REQ, RES|–|
-||0x5E|Read REQ, RES|–|
-||0x5F|Write REQ, RES|–|
-||0xD1|Data transport<br>negative response|–|
-||0xD7|Initiate negative<br>response|–|
-||0xDC|Alarm negative<br>response|–|
-||0xDE|Read negative<br>response|–|
-||0xDF|Write negative<br>response|–|
-|1|Always zero|Slot number|DP-V1|
-|2|47|Index|DP-V1|
-|3|xx|Data length|DP-V1|
-|4..n||User data|PNO drive profile<br>V3.0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>DU byte</strong></th><th><strong>Value</strong></th><th><strong>Meaning</strong></th><th><strong>Speciﬁed</strong></th></tr>
+<tr><td rowspan="13">0</td><td>Function number 0x48</td><td>Idle REQ, RES</td><td>–</td></tr>
+<tr><td>0x51</td><td>Data transport REQ, RES</td><td>–</td></tr>
+<tr><td>0x56</td><td>Resource manager REQ</td><td>–</td></tr>
+<tr><td>0x57</td><td>Initiate REQ, RES</td><td>–</td></tr>
+<tr><td>0x58</td><td>Abort REQ</td><td>–</td></tr>
+<tr><td>0x5C</td><td>Alarm REQ, RES</td><td>–</td></tr>
+<tr><td>0x5E</td><td>Read REQ, RES</td><td>–</td></tr>
+<tr><td>0x5F</td><td>Write REQ, RES</td><td>–</td></tr>
+<tr><td>0xD1</td><td>Data transport negative response</td><td>–</td></tr>
+<tr><td>0xD7</td><td>Initiate negative response</td><td>–</td></tr>
+<tr><td>0xDC</td><td>Alarm negative response</td><td>–</td></tr>
+<tr><td>0xDE</td><td>Read negative response</td><td>–</td></tr>
+<tr><td>0xDF</td><td>Write negative response</td><td>–</td></tr>
+<tr><td>1</td><td>Always zero</td><td>Slot number</td><td>DP-V1</td></tr>
+<tr><td>2</td><td>47</td><td>Index</td><td>DP-V1</td></tr>
+<tr><td>3</td><td>xx</td><td>Data length</td><td>DP-V1</td></tr>
+<tr><td>4..n</td><td></td><td>User data</td><td>PNO drive proﬁle V3.0</td></tr>
+</table>
+</div>
 
 **Table 5.4 DP-V1 Command/Response Headers**
 
@@ -189,12 +195,13 @@ The DP-V1 parameter response telegram consists of 2 data blocks:
 
 - A response header, which indicates:
 
-|**PROFIBUS**|**Data**|**unit**|||||**PROFIBUS**|
-|---|---|---|---|---|---|---|---|
-|**telegram**|**DP-V**|**1**|||**PROFIdrive**|**V3.0**|**telegram**|
-|**header**|**comm**|**and/**|**response**||**parameter**||**trailer**|
-||||||**channel**|||
-||DU<br>0|DU<br>1|DU<br>2|DU<br>3|Req./Res.<br>Header|Data||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2" colspan="4"><strong>PROFIBUS telegram header</strong></th><th colspan="6"><strong>Data unit</strong></th><th rowspan="2" colspan="2"><strong>PROFIBUS telegram trailer</strong></th></tr>
+<tr><td colspan="4"><strong>DP-V1 command/response</strong></td><td colspan="2"><strong>PROFIdrive V3.0 parameter channel</strong></td></tr>
+<tr><td></td><td></td><td></td><td></td><td>DU 0</td><td>DU 1</td><td>DU 2</td><td>DU 3</td><td>Req./Res. Header</td><td>Data</td><td></td><td></td></tr>
+</table>
+</div>
 
 **Table 5.5 Structure of the PROFIdrive Parameter Channel**
 
@@ -237,16 +244,19 @@ The DP-V1 parameter request telegram consists of 3 data blocks:
 
 - A data field, where the requested data are placed. If 1 or more internal requests have failed, a fault code is placed instead of the data values.
 
-|**DP-V1**|**Parameter response**|**Byte**<br>**number**|
-|---|---|---|
-|Response header|Request reference mirrored|0|
-||Response ID|1|
-||Axis mirrored|2|
-|Parameter values|Number of parameters|3|
-||Format|4|
-||Number of values|5|
-||Values of error values|6|
-||n'th parameter value|...|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>DP-V1</strong></th><th><strong>Parameter response</strong></th><th><strong>Byte number</strong></th></tr>
+<tr><td rowspan="3">Response header</td><td>Request reference mirrored</td><td>0</td></tr>
+<tr><td>Response ID</td><td>1</td></tr>
+<tr><td>Axis mirrored</td><td>2</td></tr>
+<tr><td rowspan="5">Parameter values</td><td>Number of parameters</td><td>3</td></tr>
+<tr><td>Format</td><td>4</td></tr>
+<tr><td>Number of values</td><td>5</td></tr>
+<tr><td>Values of error values</td><td>6</td></tr>
+<tr><td>n'th parameter value</td><td>...</td></tr>
+</table>
+</div>
 
 **Table 5.7 DP-V1 Parameter Response Telegram**
 
@@ -256,37 +266,42 @@ As the response telegram does not include parameter addressing information, the 
 
 Table 5.8 contains an overview of the possible attributes of the PROFIdrive parameter channel.
 
-|**Field**|**Data**<br>**type**<sup>**1)**</sup>|**Values**||**Remark**|
-|---|---|---|---|---|
-|Request<br>reference|U8|0x01–0xFF|–|–|
-|Request ID|U8|0x01|Request<br>parameter value|Identification<br>of read or|
-|||0x02|Change<br>parameter value|write request|
-|||0x42|Change<br>parameter non-<br>volatile||
-|||0x51|Request<br>parameter value<br>double word||
-|||0x52|Change<br>parameter value<br>double word||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Data type<sup>1)</sup></strong></th><th colspan="2"><strong>Values</strong></th><th><strong>Remark</strong></th></tr>
+<tr><td>Request reference</td><td>U8</td><td>0x01–0xFF</td><td>–</td><td>–</td></tr>
+<tr><td rowspan="5">Request ID</td><td rowspan="5">U8</td><td>0x01</td><td>Request parameter value</td><td rowspan="5">Identiﬁcation of read or write request</td></tr>
+<tr><td>0x02</td><td>Change parameter value</td></tr>
+<tr><td>0x42</td><td>Change parameter non-volatile</td></tr>
+<tr><td>0x51</td><td>Request parameter value double word</td></tr>
+<tr><td>0x52</td><td>Change parameter value double word</td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 
-|**Field**|**Data**<br>**type**<sup>**1)**</sup>|**Values**||**Remark**|
-|---|---|---|---|---|
-|Response|U8|0x01|Request|Identification|
-|ID|||parameter (+)<br>Positive|of the<br>response|
-|||0x02|Change<br>parameter (+)<br>Positive||
-|||0x81|Request<br>parameter (-)<br>Negative||
-|||0x82|Change<br>parameter (-)<br>Negative||
-|Axis|U8|0x00–0xFF|Number (always<br>0)|–|
-|Number of<br>parameters|U8|0x01–<br>0x25|–|Limitation:<br>DP-V1<br>telegram<br>length|
-|Attribute|U8|0x10|Value|–|
-|||0x20|Description|Data<br>description|
-|||0x30|Text|–|
-|Number of<br>elements|U8|0x01–<br>0xFA|Quantity 1–234|Limitation:<br>DP-V1<br>telegram<br>length|
-|Parameter<br>number|U16|0x0001...|Number 1–65535|Parameter<br>number|
-|||0xFFFF|–|–|
-|Subindex|U16|0x0000|Number 0–65535|Array pointer|
-|||0xFFFF|–|–|
-|Format|U8|SeeTable 5|.12|–|
-|Number of<br>values|U8|0x01–<br>0xEA|Quantity 0–234|Limitation:<br>DP-V1<br>telegram<br>length|
-|Error<br>number|U16|0x0000...|Error number|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Data type<sup>1)</sup></strong></th><th colspan="2"><strong>Values</strong></th><th><strong>Remark</strong></th></tr>
+<tr><td rowspan="4">Response ID</td><td rowspan="4">U8</td><td>0x01</td><td>Request parameter (+) Positive</td><td rowspan="4">Identiﬁcation of the response</td></tr>
+<tr><td>0x02</td><td>Change parameter (+) Positive</td></tr>
+<tr><td>0x81</td><td>Request parameter (-) Negative</td></tr>
+<tr><td>0x82</td><td>Change parameter (-) Negative</td></tr>
+<tr><td>Axis</td><td>U8</td><td>0x00–0xFF</td><td>Number (always 0)</td><td>–</td></tr>
+<tr><td>Number of parameters</td><td>U8</td><td>0x01– 0x25</td><td>–</td><td>Limitation: DP-V1 telegram length</td></tr>
+<tr><td rowspan="3">Attribute</td><td rowspan="3">U8</td><td>0x10</td><td>Value</td><td>–</td></tr>
+<tr><td>0x20</td><td>Description</td><td>Data description</td></tr>
+<tr><td>0x30</td><td>Text</td><td>–</td></tr>
+<tr><td>Number of elements</td><td>U8</td><td>0x01– 0xFA</td><td>Quantity 1–234</td><td>Limitation: DP-V1 telegram length</td></tr>
+<tr><td rowspan="2">Parameter number</td><td rowspan="2">U16</td><td>0x0001...</td><td>Number 1–65535</td><td>Parameter number</td></tr>
+<tr><td>0xFFFF</td><td>–</td><td>–</td></tr>
+<tr><td rowspan="2">Subindex</td><td rowspan="2">U16</td><td>0x0000</td><td>Number 0–65535</td><td>Array pointer</td></tr>
+<tr><td>0xFFFF</td><td>–</td><td>–</td></tr>
+<tr><td>Format</td><td>U8</td><td colspan="2">See Table 5.12</td><td>–</td></tr>
+<tr><td>Number of values</td><td>U8</td><td>0x01– 0xEA</td><td>Quantity 0–234</td><td>Limitation: DP-V1 telegram length</td></tr>
+<tr><td>Error number</td><td>U16</td><td>0x0000...</td><td>Error number</td><td>–</td></tr>
+</table>
+</div>
 
 **Table 5.8 Overview: Possible Attributes of the PROFIdrive Parameter Channel**
 
@@ -294,12 +309,15 @@ Table 5.8 contains an overview of the possible attributes of the PROFIdrive para
 
 ### 5.2.11 Request ID
 
-|0x01|Request parameter.|
-|---|---|
-|0x02|Change parameter (data is NOT stored in non-volatile<br>memory, lost at power cycle).|
-|0x42|Change parameter non-volatile (data is stored in non-<br>volatile memory).|
-|0x51|Request parameter value double word. All parameters are<br>formatted and transferred as double word size, regardless<br>of the actual data type.|
-|0x52|Change parameter value double word. All parameters<br>must be formatted and sent as double word size,<br>regardless of data type.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>0x01</td><td>Request parameter.</td></tr>
+<tr><td>0x02</td><td>Change parameter (data is NOT stored in non-volatile memory, lost at power cycle).</td></tr>
+<tr><td>0x42</td><td>Change parameter non-volatile (data is stored in non-volatile memory).</td></tr>
+<tr><td>0x51</td><td>Request parameter value double word. All parameters are formatted and transferred as double word size, regardless of the actual data type.</td></tr>
+<tr><td>0x52</td><td>Change parameter value double word. All parameters must be formatted and sent as double word size, regardless of data type.</td></tr>
+</table>
+</div>
 
 **Table 5.9 Defined Request Identification**
 
@@ -333,21 +351,24 @@ Unique identification of request/response pair for the master. The master change
 
 The attribute description allows access to the parameter description. It is possible to read out 1 single description element, or all elements for 1 parameter in 1 telegram. Table 5.10 provides an overview of the existing parameter description, which exists for each parameter in the frequency converter.
 
-|**Subindex **|**Description**|**Data type**|
-|---|---|---|
-|1|Identifier ID|V2|
-|2|Number of array<br>elements or length or<br>string|U16|
-|3|Standardization factor|Float|
-|4|Variable attribute|Octet string 2|
-|5|Reserved|Octet string 4|
-|6|Name|Visible string 16|
-|7|Lower limit|Octet string 4|
-|8|Upper limit|Octet string 4|
-|9|Reserved|Octet string 2|
-|10|ID extension|V2|
-|11|PCD reference parameter|U16|
-|12|PCD normalization|V2|
-|0|Complete description|Octet string 46|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Subindex</strong></th><th><strong>Description</strong></th><th><strong>Data type</strong></th></tr>
+<tr><td>1</td><td>Identiﬁer ID</td><td>V2</td></tr>
+<tr><td>2</td><td>Number of array elements or length or string</td><td>U16</td></tr>
+<tr><td>3</td><td>Standardization factor</td><td>Float</td></tr>
+<tr><td>4</td><td>Variable attribute</td><td>Octet string 2</td></tr>
+<tr><td>5</td><td>Reserved</td><td>Octet string 4</td></tr>
+<tr><td>6</td><td>Name</td><td>Visible string 16</td></tr>
+<tr><td>7</td><td>Lower limit</td><td>Octet string 4</td></tr>
+<tr><td>8</td><td>Upper limit</td><td>Octet string 4</td></tr>
+<tr><td>9</td><td>Reserved</td><td>Octet string 2</td></tr>
+<tr><td>10</td><td>ID extension</td><td>V2</td></tr>
+<tr><td>11</td><td>PCD reference parameter</td><td>U16</td></tr>
+<tr><td>12</td><td>PCD normalization</td><td>V2</td></tr>
+<tr><td>0</td><td>Complete description</td><td>Octet string 46</td></tr>
+</table>
+</div>
 
 **Table 5.10 Parameter Description Elements (all Elements are Read-only)**
 
@@ -383,17 +404,20 @@ Not supported.
 
 #### Identifier ID
 
-|**Bit**|**Description**|
-|---|---|
-|15|Reserved.|
-|14|Array.|
-|13|Parameter value can be reset only.|
-|12|Parameter has been changed from factory setting.|
-|11|Reserved.|
-|10|Additional text array available.|
-|9|Parameter is read-only.|
-|8|Standardization factor and variable attribute not<br>relevant.|
-|0–7|Data type.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>15</td><td>Reserved.</td></tr>
+<tr><td>14</td><td>Array.</td></tr>
+<tr><td>13</td><td>Parameter value can be reset only.</td></tr>
+<tr><td>12</td><td>Parameter has been changed from factory setting.</td></tr>
+<tr><td>11</td><td>Reserved.</td></tr>
+<tr><td>10</td><td>Additional text array available.</td></tr>
+<tr><td>9</td><td>Parameter is read-only.</td></tr>
+<tr><td>8</td><td>Standardization factor and variable attribute not relevant.</td></tr>
+<tr><td>0–7</td><td>Data type.</td></tr>
+</table>
+</div>
 
 **Table 5.11 Extra Characteristics of a Parameter**
 
@@ -433,19 +457,22 @@ Specifies the format type for each parameter (word, byte, and so on), see Table 
 
 ### 5.2.20 Supported Data types
 
-|**Value**|**Data type**|
-|---|---|
-|3|Integer16|
-|4|Integer32|
-|5|Unsigned8|
-|6|Unsigned16|
-|7|Unsigned32|
-|9|Visible string|
-|10|Octet string (byte string)|
-|33|N2 (standardised value)|
-|35|V2 (bit sequence)|
-|44|Error|
-|54|Time difference without date indication|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Data type</strong></th></tr>
+<tr><td>3</td><td>Integer16</td></tr>
+<tr><td>4</td><td>Integer32</td></tr>
+<tr><td>5</td><td>Unsigned8</td></tr>
+<tr><td>6</td><td>Unsigned16</td></tr>
+<tr><td>7</td><td>Unsigned32</td></tr>
+<tr><td>9</td><td>Visible string</td></tr>
+<tr><td>10</td><td>Octet string (byte string)</td></tr>
+<tr><td>33</td><td>N2 (standardised value)</td></tr>
+<tr><td>35</td><td>V2 (bit sequence)</td></tr>
+<tr><td>44</td><td>Error</td></tr>
+<tr><td>54</td><td>Time diﬀerence without date indication</td></tr>
+</table>
+</div>
 
 **Table 5.12 Supported Data Types**
 
@@ -467,29 +494,32 @@ For a negative partial response, the parameter value field contains the followin
 
 When the parameter request is invalid, the frequency converter returns a corresponding fault code. Table 5.13 lists the full range of fault codes.
 
-|**Fault**<br>**code**|**Description**|**More Info**|
-|---|---|---|
-|0x00|Unknown parameter.|0|
-|0x01|Parameter is read-only.|Subindex|
-|0x02|Value out of range due to maximum/<br>minimum value.|Subindex|
-|0x03|Wrong subindex.|Subindex|
-|0x04|Parameter is no array.|0|
-|0x05|Wrong data type (wrong data length).|0|
-|0x06|This parameter may not be set, only reset.|Subindex|
-|0x07|Descriptive element is read-only.|Subindex|
-|0x09|No description available (only value).|0|
-|0x0b|Process control not possible.|0|
-|0x0f|No text array available (only value).|0|
-|0x11|Not possible in current state.|0|
-|0x14|Value out of range due to frequency<br>converter state/configuration.|Subindex|
-|0x15|Reply too long (more than 240 bytes).|0|
-|0x16|Wrong parameter address (unknown or<br>unsupported value for attribute, element,<br>parameter number, or subindex, or illegal<br>combination).|0|
-|0x17|Illegal format (for writing).|0|
-|0x18|Value amount not consistent.|0|
-|0x65|Wrong axis: Action not possible with this<br>axis.|–|
-|0x66|Unknown service request.|–|
-|0x67|This service is not possible with multi-<br>parameter access.|–|
-|0x68|Parameter value cannot be read from bus.|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fault code</strong></th><th><strong>Description</strong></th><th><strong>More Info</strong></th></tr>
+<tr><td>0x00</td><td>Unknown parameter.</td><td>0</td></tr>
+<tr><td>0x01</td><td>Parameter is read-only.</td><td>Subindex</td></tr>
+<tr><td>0x02</td><td>Value out of range due to maximum/minimum value.</td><td>Subindex</td></tr>
+<tr><td>0x03</td><td>Wrong subindex.</td><td>Subindex</td></tr>
+<tr><td>0x04</td><td>Parameter is no array.</td><td>0</td></tr>
+<tr><td>0x05</td><td>Wrong data type (wrong data length).</td><td>0</td></tr>
+<tr><td>0x06</td><td>This parameter may not be set, only reset.</td><td>Subindex</td></tr>
+<tr><td>0x07</td><td>Descriptive element is read-only.</td><td>Subindex</td></tr>
+<tr><td>0x09</td><td>No description available (only value).</td><td>0</td></tr>
+<tr><td>0x0b</td><td>Process control not possible.</td><td>0</td></tr>
+<tr><td>0x0f</td><td>No text array available (only value).</td><td>0</td></tr>
+<tr><td>0x11</td><td>Not possible in current state.</td><td>0</td></tr>
+<tr><td>0x14</td><td>Value out of range due to frequency converter state/conﬁguration.</td><td>Subindex</td></tr>
+<tr><td>0x15</td><td>Reply too long (more than 240 bytes).</td><td>0</td></tr>
+<tr><td>0x16</td><td>Wrong parameter address (unknown or unsupported value for attribute, element, parameter number, or subindex, or illegal combination).</td><td>0</td></tr>
+<tr><td>0x17</td><td>Illegal format (for writing).</td><td>0</td></tr>
+<tr><td>0x18</td><td>Value amount not consistent.</td><td>0</td></tr>
+<tr><td>0x65</td><td>Wrong axis: Action not possible with this axis.</td><td>–</td></tr>
+<tr><td>0x66</td><td>Unknown service request.</td><td>–</td></tr>
+<tr><td>0x67</td><td>This service is not possible with multi-parameter access.</td><td>–</td></tr>
+<tr><td>0x68</td><td>Parameter value cannot be read from bus.</td><td>–</td></tr>
+</table>
+</div>
 
 **Table 5.13 Fault Codes for DP-V1 Parameter Requests**
 
@@ -543,19 +573,22 @@ The RC portion of the PCA word defines:
 
 The content of the RC portion of the PCA word for a request is listed in Table 5.15.
 
-|**Request**|**Function**|
-|---|---|
-|0|No request.|
-|1|Request parameter value.|
-|2|Change parameter value (word).|
-|3|Change parameter value (long word).|
-|4|Request description element.|
-|5|Change description element.|
-|6|Request parameter value (array).|
-|7|Change parameter value (array word).|
-|8|Change parameter value (array long word).|
-|9|Request number of array elements.|
-|10–15|Not used.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Request</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>No request.</td></tr>
+<tr><td>1</td><td>Request parameter value.</td></tr>
+<tr><td>2</td><td>Change parameter value (word).</td></tr>
+<tr><td>3</td><td>Change parameter value (long word).</td></tr>
+<tr><td>4</td><td>Request description element.</td></tr>
+<tr><td>5</td><td>Change description element.</td></tr>
+<tr><td>6</td><td>Request parameter value (array).</td></tr>
+<tr><td>7</td><td>Change parameter value (array word).</td></tr>
+<tr><td>8</td><td>Change parameter value (array long word).</td></tr>
+<tr><td>9</td><td>Request number of array elements.</td></tr>
+<tr><td>10–15</td><td>Not used.</td></tr>
+</table>
+</div>
 
 #### Response
 
@@ -563,49 +596,55 @@ When the slave rejects a request from the master, the RC word in the PPO-read in
 
 The content of the RC portion of the PCA word for a response is listed in Table 5.16.
 
-|**Response**|**Function**|
-|---|---|
-|0|No response.|
-|1|Transfer parameter value (word).|
-|2|Transfer parameter value (long word).|
-|3|Transfer description element.|
-|4|Transfer parameter value (array word).|
-|5|Transfer parameter value (array long word).|
-|6|Transfer number of array elements.|
-|7|Request rejected (including fault number, see<br>Table 5.17).|
-|8|Not serviceable by PCV interface.|
-|9|Not used.|
-|10|Not used.|
-|11|Not used.|
-|12|Not used.|
-|13–15|Not used.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Response</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>No response.</td></tr>
+<tr><td>1</td><td>Transfer parameter value (word).</td></tr>
+<tr><td>2</td><td>Transfer parameter value (long word).</td></tr>
+<tr><td>3</td><td>Transfer description element.</td></tr>
+<tr><td>4</td><td>Transfer parameter value (array word).</td></tr>
+<tr><td>5</td><td>Transfer parameter value (array long word).</td></tr>
+<tr><td>6</td><td>Transfer number of array elements.</td></tr>
+<tr><td>7</td><td>Request rejected (including fault number, see Table 5.17).</td></tr>
+<tr><td>8</td><td>Not serviceable by PCV interface.</td></tr>
+<tr><td>9</td><td>Not used.</td></tr>
+<tr><td>10</td><td>Not used.</td></tr>
+<tr><td>11</td><td>Not used.</td></tr>
+<tr><td>12</td><td>Not used.</td></tr>
+<tr><td>13–15</td><td>Not used.</td></tr>
+</table>
+</div>
 
 **Table 5.16 Response**
 
-|**Fault**<br>**number**|**Interpretation**|
-|---|---|
-|0|Illegal PNU.|
-|1|Parameter value cannot be changed.|
-|2|Upper or lower limit exceeded.|
-|3|Subindex corrupted.|
-|4|No array.|
-|5|Data type false.|
-|6|Cannot be set by user (reset only).|
-|7|Description element cannot be changed.|
-|8|IR required PPO-write not available.|
-|9|Description data not available.|
-|10|Access group.|
-|11|No parameter write access.|
-|12|Key word missing.|
-|13|Text in cyclic transmission not readable.|
-|14|Name in cyclic transmission not readable.|
-|15|Text array not available.|
-|16|PPO-write missing.|
-|17|Request temporarily rejected.|
-|18|Other fault.|
-|19|Data in cyclic transmission not readable.|
-|130|There is no bus access to the parameter called.|
-|131|Data change is not possible because factory set-up is<br>selected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fault number</strong></th><th><strong>Interpretation</strong></th></tr>
+<tr><td>0</td><td>Illegal PNU.</td></tr>
+<tr><td>1</td><td>Parameter value cannot be changed.</td></tr>
+<tr><td>2</td><td>Upper or lower limit exceeded.</td></tr>
+<tr><td>3</td><td>Subindex corrupted.</td></tr>
+<tr><td>4</td><td>No array.</td></tr>
+<tr><td>5</td><td>Data type false.</td></tr>
+<tr><td>6</td><td>Cannot be set by user (reset only).</td></tr>
+<tr><td>7</td><td>Description element cannot be changed.</td></tr>
+<tr><td>8</td><td>IR required PPO-write not available.</td></tr>
+<tr><td>9</td><td>Description data not available.</td></tr>
+<tr><td>10</td><td>Access group.</td></tr>
+<tr><td>11</td><td>No parameter write access.</td></tr>
+<tr><td>12</td><td>Key word missing.</td></tr>
+<tr><td>13</td><td>Text in cyclic transmission not readable.</td></tr>
+<tr><td>14</td><td>Name in cyclic transmission not readable.</td></tr>
+<tr><td>15</td><td>Text array not available.</td></tr>
+<tr><td>16</td><td>PPO-write missing.</td></tr>
+<tr><td>17</td><td>Request temporarily rejected.</td></tr>
+<tr><td>18</td><td>Other fault.</td></tr>
+<tr><td>19</td><td>Data in cyclic transmission not readable.</td></tr>
+<tr><td>130</td><td>There is no bus access to the parameter called.</td></tr>
+<tr><td>131</td><td>Data change is not possible because factory set-up is selected.</td></tr>
+</table>
+</div>
 
 **Table 5.17 Fault Numbers**
 
@@ -669,57 +708,63 @@ Control word (CTW) according to PROFIdrive profile: Control words consist of 16 
 
 Find the size index and the conversion index for each parameter from the parameter list in the respective operating instructions. See also size and conversion indices in Table 5.18.
 
-|**Data type**|**Short name**|**Description**|
-|---|---|---|
-|3|I2|Integer 16|
-|4|I4|Integer 32|
-|5|–|Unsigned 8|
-|6|O2|Unsigned 16|
-|7|O4|Unsigned 32|
-|9|–|Visible string|
-|10|–|Byte string|
-|33|N2|Standardized value (16 bit)|
-|35|V2|Bit sequence|
-|54|–|Time difference without date<br>indication|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Data type</strong></th><th><strong>Short name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3</td><td>I2</td><td>Integer 16</td></tr>
+<tr><td>4</td><td>I4</td><td>Integer 32</td></tr>
+<tr><td>5</td><td>–</td><td>Unsigned 8</td></tr>
+<tr><td>6</td><td>O2</td><td>Unsigned 16</td></tr>
+<tr><td>7</td><td>O4</td><td>Unsigned 32</td></tr>
+<tr><td>9</td><td>–</td><td>Visible string</td></tr>
+<tr><td>10</td><td>–</td><td>Byte string</td></tr>
+<tr><td>33</td><td>N2</td><td>Standardized value (16 bit)</td></tr>
+<tr><td>35</td><td>V2</td><td>Bit sequence</td></tr>
+<tr><td>54</td><td>–</td><td>Time diﬀerence without date indication</td></tr>
+</table>
+</div>
 
-|**Physical**|**Size**|**SI unit name**|**SI unit**|**Conver-**|**Conver-**|7|||O4|Unsigned||
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|**quantity**|**index**<br>0|No dimension<br>Second|**symbol**<br>s|**sion**<br>**index**<br>0<br>-1<br>-2|**sion**<br>**factor**<br>1<br>0.1<br>0.01|9<br>10<br>33<br>35<br>54|||–<br>–<br>N2<br>V2<br>–|Visible stri<br>Byte string<br>Standardiz<br>Bit sequen<br>Time diﬀer<br>indication||
-|Time|4|Millisecond<br>Minute<br>Hour<br>Day<br>Watt hour|ms<br>min<br>h<br>d<br>Wh|-3<br>70<br>74<br>77<br>0|0.001<br>60<br>3600<br>86400<br>1|**Table 5.19 Supported Data Types**<br>5.4.4 Standardized Value||||||
-|Energy|8|Kilowatt hour|kWh|3|1000|||||||
+|**Physical**|**Size**|**SI unit name**|**SI unit**|**Conver-**|**Conver-**|7|O4|Unsigned|
+|---|---|---|---|---|---|---|---|---|
+|**quantity**|**index**<br>0|No dimension<br>Second|**symbol**<br>s|**sion**<br>**index**<br>0<br>-1<br>-2|**sion**<br>**factor**<br>1<br>0.1<br>0.01|9<br>10<br>33<br>35<br>54|–<br>–<br>N2<br>V2<br>–|Visible stri<br>Byte string<br>Standardiz<br>Bit sequen<br>Time diﬀer<br>indication|
+|Time|4|Millisecond<br>Minute<br>Hour<br>Day<br>Watt hour|ms<br>min<br>h<br>d<br>Wh|-3<br>70<br>74<br>77<br>0|0.001<br>60<br>3600<br>86400<br>1|**Table 5.19 Supported Data Types**<br>5.4.4 Standardized Value|||
+|Energy|8|Kilowatt hour|kWh|3|1000||||
 
 The frequency reference value transmits to the frequency converter in the form of a 16-bit word. The value transmits in integers (0–32767). The value 16384 (4000 hex) corresponds to 100%. Negative numbers are formed with the aid of the 2s complement. 0%=0 (0h), 100%=2<sup>14</sup> (4000 h)
 
-|||Megawatt hour<br>Milliwatt<br>Watt|MWh<br>mW<br>W|6<br>-3<br>0|10 6<br>0.001<br>1|||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|Power|9|Kilowatt<br>Megawatt|kW<br>MW|3<br>6|1000<br>10 6|||||||
-|Rotation|11|Rotation per<br>minute<br>Newton meter|RPM<br>Nm|67<br>0|1<br>1|Data type<br>Range|||N2<br>-200% to +200%|||
-|Torque|16|Kilo newton<br>meter|kNm|3|1000|Resolution<br>Length|||2 -14 =0.0061%<br>2 bytes|||
-|Tempera-|17|Degree celsius|ºC|0|1|||||||
-|ture||Millivolt|mV|-3|0.001|**Table 5.20 N2 Data Type**||||||
-|Voltage|21|Volt|V|0|1|||||||
+|||Megawatt hour<br>Milliwatt<br>Watt|MWh<br>mW<br>W|6<br>-3<br>0|10 6<br>0.001<br>1|||
+|---|---|---|---|---|---|---|---|
+|Power|9|Kilowatt<br>Megawatt|kW<br>MW|3<br>6|1000<br>10 6|||
+|Rotation|11|Rotation per<br>minute<br>Newton meter|RPM<br>Nm|67<br>0|1<br>1|Data type<br>Range|N2<br>-200% to +200%|
+|Torque|16|Kilo newton<br>meter|kNm|3|1000|Resolution<br>Length|2 -14 =0.0061%<br>2 bytes|
+|Tempera-|17|Degree celsius|ºC|0|1|||
+|ture||Millivolt|mV|-3|0.001|**Table 5.20 N2 Data Type**||
+|Voltage|21|Volt|V|0|1|||
 
 Msb is the first bit after the sign bit in the first byte.
 
-|||Kilovolt<br>Milliampere|kV<br>mA|3<br>-3|1000<br>0.001|**•**|Sign bit = 0 = positive number.|||||
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|Current|22|Ampere<br>Kilo ampere<br>Milliohm|A<br>kA<br>m Ω|0<br>3<br>-3|1<br>1000<br>0.001|**•**<br>**Bit**|Sign bit = 1 = negative number.|**Byte 1**|||**Byte 2**|
-|Resistance|23|Kiloohm<br>Ohm|k Ω<br>Ω|0<br>3|1<br>1000|**7**<br>**8**||2 14<br>SIGN|||2 6<br>2 7|
-|Ratio|24|Percent|%|0|1|**6**||2 13|||2 5|
-|Relative|27|Percent|%|0|1|||||||
-|change||Hertz<br>Kilohertz|Hz<br>kHz|0<br>3|1<br>1000|**5**<br>**4**<br>**3**||2 12<br>2 11<br>2 10|||24<br>2 3<br>2 2|
-|Frequency|28|Megahertz<br>Gigahertz|MHz<br>GHz|6<br>9|10 6<br>10 9|**2**<br>**1**||2 9<br>2|||2 1<br>2 0|
+|||Kilovolt<br>Milliampere|kV<br>mA|3<br>-3|1000<br>0.001|**•**|Sign bit = 0 = positive number.|||
+|---|---|---|---|---|---|---|---|---|---|
+|Current|22|Ampere<br>Kilo ampere<br>Milliohm|A<br>kA<br>m Ω|0<br>3<br>-3|1<br>1000<br>0.001|**•**<br>**Bit**|Sign bit = 1 = negative number.|**Byte 1**|**Byte 2**|
+|Resistance|23|Kiloohm<br>Ohm|k Ω<br>Ω|0<br>3|1<br>1000|**7**<br>**8**||2 14<br>SIGN|2 6<br>2 7|
+|Ratio|24|Percent|%|0|1|**6**||2 13|2 5|
+|Relative|27|Percent|%|0|1|||||
+|change||Hertz<br>Kilohertz|Hz<br>kHz|0<br>3|1<br>1000|**5**<br>**4**<br>**3**||2 12<br>2 11<br>2 10|24<br>2 3<br>2 2|
+|Frequency|28|Megahertz<br>Gigahertz|MHz<br>GHz|6<br>9|10 6<br>10 9|**2**<br>**1**||2 9<br>2|2 1<br>2 0|
 
-|**Bit**|**Byte 1**|**Byte 2**|
-|---|---|---|
-|**8**|SIGN|2<sup>7</sup>|
-|**7**|2<sup>14</sup>|2<sup>6</sup>|
-|**6**|2<sup>13</sup>|2<sup>5</sup>|
-|**5**|2<sup>12</sup>|24|
-|**4**|2<sup>11</sup>|2<sup>3</sup>|
-|**3**|2<sup>10</sup>|2<sup>2</sup>|
-|**2**|2<sup>9</sup>|2<sup>1</sup>|
-|**1**|2|2<sup>0</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Byte 1</strong></th><th><strong>Byte 2</strong></th></tr>
+<tr><td><strong>8</strong></td><td>SIGN</td><td>2<sup>7</sup></td></tr>
+<tr><td><strong>7</strong></td><td>2<sup>14</sup></td><td>2<sup>6</sup></td></tr>
+<tr><td><strong>6</strong></td><td>2<sup>13</sup></td><td>2<sup>5</sup></td></tr>
+<tr><td><strong>5</strong></td><td>2<sup>12</sup></td><td>24</td></tr>
+<tr><td><strong>4</strong></td><td>2<sup>11</sup></td><td>2<sup>3</sup></td></tr>
+<tr><td><strong>3</strong></td><td>2<sup>10</sup></td><td>2<sup>2</sup></td></tr>
+<tr><td><strong>2</strong></td><td>2<sup>9</sup></td><td>2<sup>1</sup></td></tr>
+<tr><td><strong>1</strong></td><td>2</td><td>2<sup>0</sup></td></tr>
+</table>
+</div>
 
 **Table 5.18 Size Index and Conversion Index**
 
@@ -731,16 +776,19 @@ Msb is the first bit after the sign bit in the first byte.
 
 16 boolean values for control and presentation of user functions.
 
-|**Bit**|**Byte 1**|**Byte 2**|
-|---|---|---|
-|**8**|15|7|
-|**7**|14|6|
-|**6**|13|5|
-|**5**|12|4|
-|**4**|11|3|
-|**3**|10|2|
-|**2**|9|1|
-|**1**|8|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Byte 1</strong></th><th><strong>Byte 2</strong></th></tr>
+<tr><td><strong>8</strong></td><td>15</td><td>7</td></tr>
+<tr><td><strong>7</strong></td><td>14</td><td>6</td></tr>
+<tr><td><strong>6</strong></td><td>13</td><td>5</td></tr>
+<tr><td><strong>5</strong></td><td>12</td><td>4</td></tr>
+<tr><td><strong>4</strong></td><td>11</td><td>3</td></tr>
+<tr><td><strong>3</strong></td><td>10</td><td>2</td></tr>
+<tr><td><strong>2</strong></td><td>9</td><td>1</td></tr>
+<tr><td><strong>1</strong></td><td>8</td><td>0</td></tr>
+</table>
+</div>
 
 **Table 5.22 Notation is Binary**
 

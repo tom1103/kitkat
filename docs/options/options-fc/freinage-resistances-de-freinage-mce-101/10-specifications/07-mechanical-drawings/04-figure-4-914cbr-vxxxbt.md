@@ -8,16 +8,18 @@
 
 **Table 69: Mechanical Dimensions**
 
-|**Code**<br>|**Type code**|**Ω**|**L**||**L1**||**Weight**|
-|---|---|---|---|---|---|---|---|
-|**number**||||||||
-||||**±2 mm**|**±0.08 in**|**±2 mm**|**±0.08 in**|**[kg (lbs)]**|
-|175U3010|MCE101A200RP360<br>RE65TAW|200|210|8.3|110|4.3|1.8 (4.0)|
-|175U3103|MCE101A1K20P360<br>RE65TAW|1200|210|8.3|110|4.3|1.8 (4.0)|
-|175U3109|MCE101A630RP360<br>RE65TAW|630|210|8.3|110|4.3|1.8 (4.0)|
-|175U3111|MCE101A570RP570<br>RE65TAW|570|330|13|230|9.1|3.0 (6.6)|
-|175U3113|MCE101A415RP790<br>RE65TAW|415|460|18.1|360|14.2|3.9 (8.6)|
-|175U3119|MCE101A270RP1K1<br>3E65TAW|270|660|26|560|22.1|5.4 (11.9)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Code number</strong></th><th rowspan="2"><strong>Type code</strong></th><th rowspan="2"><strong>Ω</strong></th><th colspan="2"><strong>L</strong></th><th colspan="2"><strong>L1</strong></th><th><strong>Weight</strong></th></tr>
+<tr><td><strong>±2 mm</strong></td><td><strong>±0.08 in</strong></td><td><strong>±2 mm</strong></td><td><strong>±0.08 in</strong></td><td><strong>[kg (lbs)]</strong></td></tr>
+<tr><td>175U3010</td><td>MCE101A200RP360 RE65TAW</td><td>200</td><td>210</td><td>8.3</td><td>110</td><td>4.3</td><td>1.8 (4.0)</td></tr>
+<tr><td>175U3103</td><td>MCE101A1K20P360 RE65TAW</td><td>1200</td><td>210</td><td>8.3</td><td>110</td><td>4.3</td><td>1.8 (4.0)</td></tr>
+<tr><td>175U3109</td><td>MCE101A630RP360 RE65TAW</td><td>630</td><td>210</td><td>8.3</td><td>110</td><td>4.3</td><td>1.8 (4.0)</td></tr>
+<tr><td>175U3111</td><td>MCE101A570RP570 RE65TAW</td><td>570</td><td>330</td><td>13</td><td>230</td><td>9.1</td><td>3.0 (6.6)</td></tr>
+<tr><td>175U3113</td><td>MCE101A415RP790 RE65TAW</td><td>415</td><td>460</td><td>18.1</td><td>360</td><td>14.2</td><td>3.9 (8.6)</td></tr>
+<tr><td>175U3119</td><td>MCE101A270RP1K1 3E65TAW</td><td>270</td><td>660</td><td>26</td><td>560</td><td>22.1</td><td>5.4 (11.9)</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0125-03.png){width=682px}
 

@@ -26,24 +26,27 @@ The acoustic noise from the drive comes from 3 sources:
 
 **Table 39: Typical Values Measured at a Distance of 1 m (3.28 ft) from the Unit**
 
-|**Enclosure size**|**Level [dBA]**<sup>(1)</sup>|
-|---|---|
-|H1|43.6|
-|H2|50.2|
-|H3|53.8|
-|H4|64|
-|H5|63.7|
-|H6|71.5|
-|H7|67.5 (75 kW (100 hp) 71.5 dB)|
-|H8|73.5|
-|H9|60|
-|H10|62.9|
-|I2|50.2|
-|I3|54|
-|I4|67.4|
-|I6|70|
-|I7|65|
-|I8|65.6|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Enclosure size</strong></th><th><strong>Level [dBA]</strong><sup>(1)</sup></th></tr>
+<tr><td>H1</td><td>43.6</td></tr>
+<tr><td>H2</td><td>50.2</td></tr>
+<tr><td>H3</td><td>53.8</td></tr>
+<tr><td>H4</td><td>64</td></tr>
+<tr><td>H5</td><td>63.7</td></tr>
+<tr><td>H6</td><td>71.5</td></tr>
+<tr><td>H7</td><td>67.5 (75 kW (100 hp) 71.5 dB)</td></tr>
+<tr><td>H8</td><td>73.5</td></tr>
+<tr><td>H9</td><td>60</td></tr>
+<tr><td>H10</td><td>62.9</td></tr>
+<tr><td>I2</td><td>50.2</td></tr>
+<tr><td>I3</td><td>54</td></tr>
+<tr><td>I4</td><td>67.4</td></tr>
+<tr><td>I6</td><td>70</td></tr>
+<tr><td>I7</td><td>65</td></tr>
+<tr><td>I8</td><td>65.6</td></tr>
+</table>
+</div>
 
 _1) The values are measured under the background of 35 dBA noise and the fan running with full speed._
 

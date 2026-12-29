@@ -128,26 +128,29 @@ La mise en service guidée à l’aide du panneau opérateur est simplifiée gr�
 |iC7-Aqua|Self DC intégrée,<br>THDi < 40 % (pleine charge)|
 |iC7-Aqua ULH|Active front-end intégré,<br>THDi < 3 % (pleine charge),<br>THDi < 5 % (50-90 % de charge)|
 
-|**Protection CEM (classe de**<br>**conformité EN/CEI 61800-3)**|**Longueur de câble**<sup>**2]**</sup>|
-|---|---|
-|C1|Jusqu’à 50 m|
-|C2|Jusqu’à 150 m|
-|C3|Jusqu’à 300 m|
-|**Conformité**||
-|Classe d’efficacité (CEI61800-9-2)|IE2|
-|Homologations|UL, CE, autres bientôt disponibles|
-|**E/S de sécurité fonctionnelle**||
-|STO|SIL3, PLe|
-|**E/S de commande – standard**||
-|Entrées analogiques (AI)|2|
-|– Mode tension|0-10 V, échelonnable|
-|– Mode courant|0/4-20 mA|
-|–  Prise en charge du capteur<br>de température|Pt1000, Ni1000, KTY81, KTY82, KTY84|
-|Sorties analogiques (AO)|1 ( 0/4-20 mA)|
-|Entrées digitales (DI)|4+2 (0/24 V, PNP ou NPN sélectionnable)|
-|Sorties digitales (DO)|2 (0/24 V)<br>Les sorties digitales sont reconfigurées<br>à partir des entrées digitales|
-|Sorties relais  (RO)|2 (NO/NF), 2 A/250 V CA|
-|Tensions auxiliaires|Sortie 10 V (10 mA), sortie 24 V<br>(150 mA), entrée d’alimentation<br>externe 24 V (2 A)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Protection CEM (classe de conformité EN/CEI 61800-3)</strong></th><th><strong>Longueur de câble <sup>2]</sup></strong></th></tr>
+<tr><td>C1</td><td>Jusqu’à 50 m</td></tr>
+<tr><td>C2</td><td>Jusqu’à 150 m</td></tr>
+<tr><td>C3</td><td>Jusqu’à 300 m</td></tr>
+<tr><td><strong>Conformité</strong></td><td></td></tr>
+<tr><td>Classe d’eﬃcacité (CEI61800-9-2)</td><td>IE2</td></tr>
+<tr><td>Homologations</td><td>UL, CE, autres bientôt disponibles</td></tr>
+<tr><td><strong>E/S de sécurité fonctionnelle</strong></td><td></td></tr>
+<tr><td>STO</td><td>SIL3, PLe</td></tr>
+<tr><td><strong>E/S de commande – standard</strong></td><td></td></tr>
+<tr><td>Entrées analogiques (AI)</td><td>2</td></tr>
+<tr><td>– Mode tension</td><td>0-10 V, échelonnable</td></tr>
+<tr><td>– Mode courant</td><td>0/4-20 mA</td></tr>
+<tr><td>– P rise en charge du capteur<br>de température</td><td>Pt1000, Ni1000, KTY81, KTY82, KTY84</td></tr>
+<tr><td>Sorties analogiques (AO)</td><td>1 ( 0/4-20 mA)</td></tr>
+<tr><td>Entrées digitales (DI)</td><td>4+2 (0/24 V, PNP ou NPN sélectionnable)</td></tr>
+<tr><td>Sorties digitales (DO)</td><td>2 (0/24 V)<br>Les sorties digitales sont reconﬁgurées à partir des entrées digitales</td></tr>
+<tr><td>Sorties relais (RO)</td><td>2 (NO/NF), 2 A/250 V CA</td></tr>
+<tr><td>Tensions auxiliaires</td><td>Sortie 10 V (10 mA), sortie 24 V<br>(150 mA), entrée d’alimentation externe 24 V (2 A)</td></tr>
+</table>
+</div>
 
 1] La température nominale de fonctionnement varie selon les produits
 
@@ -181,23 +184,26 @@ La mise en service guidée à l’aide du panneau opérateur est simplifiée gr�
 |Outils techniques<br>MyDrive® Harmonics,<br>MyDrive® Select, MyDrive® Energy|
 |Installation facile des câbles<br>Bornes coulissantes pour unités<br>de 30-90 kW (45-125 ch).<br>Bornes enfichables pour unités<br>IP20 jusqu’à 22 kW (30 ch).|
 
-|**Fonctions dédiées aux pompes**||
-|---|---|
-|Détection de fonctionnement à sec|Protège la pompe|
-|Fonction de compensation du débit|Permet d’économiser de l’énergie|
-|Rampes en 2 étapes (rampe<br>initiale/finale) et commande<br>de la vitesse minimale|Protège les pompes de puits profonds|
-|Rampe de clapet anti-retour|Évite les coups de bélier et permet<br>d’économiser le coût de l’installation<br>de vannes progressives|
-|Mode de remplissage des tuyaux|Élimine les coups de bélier|
-|Fonction intégrée d’alternance<br>des moteurs|Fonctionnement intermittent<br>en veille, réduction des coûts|
-|Mode veille et détection<br>de débit nul/faible|Permet d’économiser de l’énergie<br>et protège la pompe|
-|Détection de la courbe des pompes|Protection de la pompe,<br>détection des fuites|
-|Contrôleur de cascade de pompes|Permet d’économiser de l’énergie<br>et réduit les frais d’équipement|
-|Contrôleur logique MyDrive®|Rend souvent le PLC inutile|
-|Commande multi-pompe avancée<sup>1] </sup>|Système en cascade entièrement<br>redondant pour une disponibilité<br>maximale|
-|Décolmatage|Nettoyage préventif/réactif<br>de la pompe|
-|Pré/post-lubrification|Protection du système et de la pompe|
-|Programmation libre des<br>informations/avertissements/alertes|Parfaite intégration du système<br>et adaptation à l’application|
-|Confirmation du débit|Protection du système et de la pompe|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonctions dédiées aux pompes</strong></th><th></th></tr>
+<tr><td>Détection de fonctionnement à sec</td><td>Protège la pompe</td></tr>
+<tr><td>Fonction de compensation du débit</td><td>Permet d’économiser de l’énergie</td></tr>
+<tr><td>Rampes en 2 étapes (rampe initiale/ﬁnale) et commande<br>de la vitesse minimale</td><td>Protège les pompes de puits profonds</td></tr>
+<tr><td>Rampe de clapet anti-retour</td><td>Évite les coups de bélier et permet d’économiser le coût de l’installation de vannes progressives</td></tr>
+<tr><td>Mode de remplissage des tuyaux</td><td>Élimine les coups de bélier</td></tr>
+<tr><td>Fonction intégrée d’alternance<br>des moteurs</td><td>Fonctionnement intermittent<br>en veille, réduction des coûts</td></tr>
+<tr><td>Mode veille et détection<br>de débit nul/faible</td><td>Permet d’économiser de l’énergie et protège la pompe</td></tr>
+<tr><td>Détection de la courbe des pompes</td><td>Protection de la pompe,<br>détection des fuites</td></tr>
+<tr><td>Contrôleur de cascade de pompes</td><td>Permet d’économiser de l’énergie et réduit les frais d’équipement</td></tr>
+<tr><td>Contrôleur logique MyDrive®</td><td>Rend souvent le PLC inutile</td></tr>
+<tr><td>Commande multi-pompe avancée <sup>1]</sup></td><td>Système en cascade entièrement redondant pour une disponibilité maximale</td></tr>
+<tr><td>Décolmatage</td><td>Nettoyage préventif/réactif<br>de la pompe</td></tr>
+<tr><td>Pré/post-lubriﬁcation</td><td>Protection du système et de la pompe</td></tr>
+<tr><td>Programmation libre des informations/avertissements/alertes</td><td>Parfaite intégration du système<br>et adaptation à l’application</td></tr>
+<tr><td>Conﬁrmation du débit</td><td>Protection du système et de la pompe</td></tr>
+</table>
+</div>
 
 1] Bientôt disponible
 

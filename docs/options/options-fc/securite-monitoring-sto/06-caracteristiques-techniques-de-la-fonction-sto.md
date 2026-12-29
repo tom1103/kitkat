@@ -8,33 +8,35 @@
 
 ### Le signal STO doit être fourni par SELV ou PELV.
 
-||Dii Mhi|EN ISO 13849-1|
-|---|---|---|
-||rectve acnes<br>(2006/42/CE)|EN CEI 62061|
-|||EN CEI 61800-5-2|
-|Directives européennes|Directive CEM|EN 50011|
-||(2014/30/UE)|EN 61000-6-3|
-|||EN 61800-3|
-||Directive Basse Tension|EN 50178|
-||(2014/35/UE)|EN 61800-5-1|
-|Normes de sécurité|Sécurité des machines|EN ISO 13849-1, CEI 62061, CEI 60204-1|
-||Sécurité fonctionnelle|CEI 61508-1 à -7, CEI 61800-5-2|
-|Fti d éité||CEI 61800-5-2<br>CEI 60204-1|
-|oncon e scur||Safe Torque Off (STO)<br>Catégorie d’arrêt 0|
-||**ISO 13849-1**||
-||Catégorie|Cat 3|
-||Couverture du diagnostic|DC : 90 % (moyenne)|
-||Durée moyenne de fonction-<br>nement avant une panne<br>dangereuse|MTTFd : 14 000 ans (élevée)|
-||Niveau de performance|PL d|
-||**CEI 61508/CEI 62061**||
-||Niveau d’intégrité de sécurité|SIL 2, SIL CL2|
-|Performance de sécurité|Probabilité de<br>panne dangereuse<br>par heure|PFH : 1E-10/h ; 1E-8/h pour certaines variantes<sup>1), 2)</sup><br>(mode à forte sollicitation)|
-||Probabilité de<br>panne dangereuse<br>à la sollicitation|PFD : 1E-10 ; 1E-4 pour certaines variantes<sup>1), 2)</sup><br>(mode à faible sollicitation)|
-||Tolérance aux défauts du<br>matériel|HFT : 0 (1oo1)|
-||Intervalle des essais de validité||
-||T1|20 ans|
-||Durée de mission TM|20 ans|
-|Temps de réaction|Temps de réponse de l’entrée<br>à la sortie|Maximum 20 ms, 60 ms pour certaines variantes<sup>1), 2)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td rowspan="8">Directives européennes</td><td rowspan="3">Directive Machines (2006/42/CE)</td><td colspan="2">EN ISO 13849-1</td></tr>
+<tr><td colspan="2">EN CEI 62061</td></tr>
+<tr><td colspan="2">EN CEI 61800-5-2</td></tr>
+<tr><td rowspan="3">Directive CEM<br>(2014/30/UE)</td><td colspan="2">EN 50011</td></tr>
+<tr><td colspan="2">EN 61000-6-3</td></tr>
+<tr><td colspan="2">EN 61800-3</td></tr>
+<tr><td rowspan="2">Directive Basse Tension (2014/35/UE)</td><td colspan="2">EN 50178</td></tr>
+<tr><td colspan="2">EN 61800-5-1</td></tr>
+<tr><td rowspan="2">Normes de sécurité</td><td>Sécurité des machines</td><td colspan="2">EN ISO 13849-1, CEI 62061, CEI 60204-1</td></tr>
+<tr><td>Sécurité fonctionnelle</td><td colspan="2">CEI 61508-1 à -7, CEI 61800-5-2</td></tr>
+<tr><td rowspan="2">Fonction de sécurité</td><td rowspan="2"></td><td>CEI 61800-5-2</td><td>CEI 60204-1</td></tr>
+<tr><td>Safe Torque Oﬀ (STO)</td><td>Catégorie d’arrêt 0</td></tr>
+<tr><td rowspan="12">Performance de sécurité</td><td colspan="3"><strong>ISO 13849-1</strong></td></tr>
+<tr><td>Catégorie</td><td colspan="2">Cat 3</td></tr>
+<tr><td>Couverture du diagnostic</td><td colspan="2">DC : 90 % (moyenne)</td></tr>
+<tr><td>Durée moyenne de fonction-nement avant une panne dangereuse</td><td colspan="2">MTTFd : 14 000 ans (élevée)</td></tr>
+<tr><td>Niveau de performance</td><td colspan="2">PL d</td></tr>
+<tr><td colspan="3"><strong>CEI 61508/CEI 62061</strong></td></tr>
+<tr><td>Niveau d’intégrité de sécurité</td><td colspan="2">SIL 2, SIL CL2</td></tr>
+<tr><td>Probabilité de<br>panne dangereuse<br>par heure</td><td colspan="2">PFH : 1E-10/h ; 1E-8/h pour certaines variantes<sup>1), 2)</sup><br>(mode à forte sollicitation)</td></tr>
+<tr><td>Probabilité de<br>panne dangereuse<br>à la sollicitation</td><td colspan="2">PFD : 1E-10 ; 1E-4 pour certaines variantes<sup>1), 2)</sup><br>(mode à faible sollicitation)</td></tr>
+<tr><td>Tolérance aux défauts du matériel</td><td colspan="2">HFT : 0 (1oo1)</td></tr>
+<tr><td>Intervalle des essais de validité T1</td><td colspan="2">20 ans</td></tr>
+<tr><td>Durée de mission TM</td><td colspan="2">20 ans</td></tr>
+<tr><td>Temps de réaction</td><td>Temps de réponse de l’entrée à la sortie</td><td colspan="2">Maximum 20 ms, 60 ms pour certaines variantes<sup>1), 2)</sup></td></tr>
+</table>
+</div>
 
 **Tableau 6.1 Caractéristiques techniques**
 

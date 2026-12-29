@@ -6,14 +6,16 @@ This example shows how to work with standard telegram 1 and universal data block
 
 **Table 36: Example: Process Data with Standard Telegram 1 and Universal Data Block 1**
 
-||**0**||**1**||**2**||**3**||
-|---|---|---|---|---|---|---|---|---|
-||**CTW**||**MRV**||**PCD [2]**||**PCD [3]**||
-|From con-|04|7C|20|00|00|00|00|00|
-|troller|||||||||
-||**STW**||**MAV**||**PCD [2]**||**PCD [3]**||
-|From drive|0F|07|20|00|3F|A6|00|08|
-|Byte #|1|2|3|4|5|6|7|8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>0</strong></th><th colspan="2"><strong>1</strong></th><th colspan="2"><strong>2</strong></th><th colspan="2"><strong>3</strong></th></tr>
+<tr><td></td><td colspan="2"><strong>CTW</strong></td><td colspan="2"><strong>MRV</strong></td><td colspan="2"><strong>PCD [2]</strong></td><td colspan="2"><strong>PCD [3]</strong></td></tr>
+<tr><td>From con-troller</td><td>04</td><td>7C</td><td>20</td><td>00</td><td>00</td><td>00</td><td>00</td><td>00</td></tr>
+<tr><td></td><td colspan="2"><strong>STW</strong></td><td colspan="2"><strong>MAV</strong></td><td colspan="2"><strong>PCD [2]</strong></td><td colspan="2"><strong>PCD [3]</strong></td></tr>
+<tr><td>From drive</td><td>0F</td><td>07</td><td>20</td><td>00</td><td>3F</td><td>A6</td><td>00</td><td>08</td></tr>
+<tr><td>Byte #</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr>
+</table>
+</div>
 
 The application requires monitoring of the motor torque and digital input, so PCD 2 is set up to read the current motor torque. PCD 3 is set up to monitor the state of an external sensor via the process signal digital input. The sensor is connected to digital input 18.
 
@@ -31,30 +33,36 @@ Program the drive as shown in <u>Table 37.</u>
 
 **Table 37: Parameter Settings**
 
-|**Parameter**|**Setting**|
-|---|---|
-|4-10 Motor Speed Direction|[2] Both directions|
-|5-10 Terminal 18 Digital Input|[0] No operations|
-|5-11 Terminal 19 Digital Input|[10] Reversing|
-|5-40 Functional Relay|[36] Control word bit 11/[37] Control word bit 12|
-|8-03 Control Word Timeout Time|1 s|
-|8-04 Control Word Timeout Function|[2] Stop|
-|8-10 Control Word Profile|[0] FC Profile|
-|8-50 Coasting Select|[1] Bus|
-|8-51 Quick Stop Select|[1] Bus|
-|8-52 DC Brake Select|[1] Bus|
-|8-53 Start Select|[1] Bus|
-|8-54 Reversing Select|[1] Bus|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>4-10 Motor Speed Direction</td><td>[2] Both directions</td></tr>
+<tr><td>5-10 Terminal 18 Digital Input</td><td>[0] No operations</td></tr>
+<tr><td>5-11 Terminal 19 Digital Input</td><td>[10] Reversing</td></tr>
+<tr><td>5-40 Functional Relay</td><td>[36] Control word bit 11/[37] Control word bit 12</td></tr>
+<tr><td>8-03 Control Word Timeout Time</td><td>1 s</td></tr>
+<tr><td>8-04 Control Word Timeout Function</td><td>[2] Stop</td></tr>
+<tr><td>8-10 Control Word Profile</td><td>[0] FC Profile</td></tr>
+<tr><td>8-50 Coasting Select</td><td>[1] Bus</td></tr>
+<tr><td>8-51 Quick Stop Select</td><td>[1] Bus</td></tr>
+<tr><td>8-52 DC Brake Select</td><td>[1] Bus</td></tr>
+<tr><td>8-53 Start Select</td><td>[1] Bus</td></tr>
+<tr><td>8-54 Reversing Select</td><td>[1] Bus</td></tr>
+</table>
+</div>
 
 <span id="page-102"></span>
 
 **Table 37: Parameter Settings -** (continued)
 
-|**Parameter**|**Setting**|
-|---|---|
-|8-55 Set-up Select|[1] Bus|
-|8-56 Preset Reference Select|[1] Bus|
-|9-16 PCD Read Configuration|[2] Sub-index parameter 16-16 Torque [Nm]<br>[3] Subindex parameter 16-60 Digital Input|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>8-55 Set-up Select</td><td>[1] Bus</td></tr>
+<tr><td>8-56 Preset Reference Select</td><td>[1] Bus</td></tr>
+<tr><td>9-16 PCD Read Configuration</td><td>[2] Sub-index parameter 16-16 Torque [Nm]<br>[3] Subindex parameter 16-60 Digital Input</td></tr>
+</table>
+</div>
 
 ## 7.2 Example: Control Word Telegram Using Standard Telegram 1
 
@@ -64,31 +72,37 @@ The control word telegram is sent from the PLC to the drive. Standard telegram 1
 
 **Table 38: PCD, Bits 31–16 (MRV)**
 
-||0||1||2||3||||||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-||CTW||MRV||PCD||PCD||||||||||
-||04|7C|20|00|||||||||||||
-|PQW:|256||258||260||262||||||||||
-||CTW||MRV||||||||||||||
-|Bit|31|30|29|28|27|26|25|24|23|22|21|20|19|18|17|16|
-|num-|||||||||||||||||
-|ber:|||||||||||||||||
-||0|0|0|0|0|1|0|0|0|1|1|1|1|1|0|0|
-||2||||0||||0||||0||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td colspan="2">0</td><td colspan="2">1</td><td colspan="2">2</td><td colspan="2">3</td><td rowspan="7" colspan="8"></td></tr>
+<tr><td></td><td colspan="2">CTW</td><td colspan="2">MRV</td><td colspan="2">PCD</td><td colspan="2">PCD</td></tr>
+<tr><td></td><td>04</td><td>7C</td><td>20</td><td>00</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>PQW:</td><td colspan="2">256</td><td colspan="2">258</td><td colspan="2">260</td><td colspan="2">262</td></tr>
+<tr><td></td><td colspan="2">CTW</td><td colspan="2">MRV</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Bit num-ber:</td><td>31</td><td>30</td><td>29</td><td>28</td><td>27</td><td>26</td><td>25</td><td>24</td><td>23</td><td>22</td><td>21</td><td>20</td><td>19</td><td>18</td><td>17</td><td>16</td></tr>
+<tr><td></td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td></td><td colspan="4">2</td><td colspan="4">0</td><td colspan="4">0</td><td colspan="4">0</td></tr>
+</table>
+</div>
 
 **Table 39: PCD, Bits 15–0 (CTW)**
 
-||0||1||2||3||||||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-||CTW||MRV||PCD||PCD||||||||||
-||04|7C|20|00|||||||||||||
-|PQW:|256||258||260||262||||||||||
-||CTW||MRV||||||||||||||
-|Bit|15|14|13|12|11|10|9|8|7|6|5|4|3|2|1|0|
-|num-|||||||||||||||||
-|ber:|||||||||||||||||
-||0|0|1|0|0|0|0|0|0|0|0|1|0|0|0|0|
-||0||||4||||7||||C||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td colspan="2">0</td><td colspan="2">1</td><td colspan="2">2</td><td colspan="2">3</td><td rowspan="7" colspan="8"></td></tr>
+<tr><td></td><td colspan="2">CTW</td><td colspan="2">MRV</td><td colspan="2">PCD</td><td colspan="2">PCD</td></tr>
+<tr><td></td><td>04</td><td>7C</td><td>20</td><td>00</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>PQW:</td><td colspan="2">256</td><td colspan="2">258</td><td colspan="2">260</td><td colspan="2">262</td></tr>
+<tr><td></td><td colspan="2">CTW</td><td colspan="2">MRV</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Bit num-ber:</td><td>15</td><td>14</td><td>13</td><td>12</td><td>11</td><td>10</td><td>9</td><td>8</td><td>7</td><td>6</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td><td>0</td></tr>
+<tr><td></td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td></td><td colspan="4">0</td><td colspan="4">4</td><td colspan="4">7</td><td colspan="4">C</td></tr>
+</table>
+</div>
 
 In this example, Table 38 and Table 39 show the bits contained in the control word, and how they are shown as process data in standard telegram 1, while Table 40 shows the active bit functions and their corresponding bit value.
 
@@ -96,26 +110,29 @@ In this example, Table 38 and Table 39 show the bits contained in the control wo
 
 **Table 40: Control Word Telegram Using Standard Telegram 1**
 
-|**Bit**|**Bit value = 0**|**Bit value = 1**|**Bit value**||
-|---|---|---|---|---|
-|00|Reference value|External selection lsb|0|C|
-|01|Reference value|External selection msb|0||
-|02|DC brake|Ramp|1||
-|03|Coasting|Enable|1||
-|04|Quick stop|Ramp|1|7|
-|05|Freeze output|Ramp enable|1||
-|06|Ramp stop|Start|1||
-|07|No function|Reset|0||
-|08|No function|Jog|0|4|
-|09|Ramp 1|Ramp 2|0||
-|10|Data not valid|Valid|1||
-|11|No function|Relay 01 active|0||
-|12|No function|Relay 02 active|0|0|
-|13|Parameter setup|Selection lsb|0||
-|14|Parameter setup|Selection msb|0||
-|15|No function|Reversing|0||
-|Function active||–|–|–|
-|Function inactive||–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value = 0</strong></th><th><strong>Bit value = 1</strong></th><th><strong>Bit value</strong></th><th></th></tr>
+<tr><td>00</td><td>Reference value</td><td>External selection lsb</td><td>0</td><td rowspan="4">C</td></tr>
+<tr><td>01</td><td>Reference value</td><td>External selection msb</td><td>0</td></tr>
+<tr><td>02</td><td>DC brake</td><td>Ramp</td><td>1</td></tr>
+<tr><td>03</td><td>Coasting</td><td>Enable</td><td>1</td></tr>
+<tr><td>04</td><td>Quick stop</td><td>Ramp</td><td>1</td><td rowspan="4">7</td></tr>
+<tr><td>05</td><td>Freeze output</td><td>Ramp enable</td><td>1</td></tr>
+<tr><td>06</td><td>Ramp stop</td><td>Start</td><td>1</td></tr>
+<tr><td>07</td><td>No function</td><td>Reset</td><td>0</td></tr>
+<tr><td>08</td><td>No function</td><td>Jog</td><td>0</td><td rowspan="4">4</td></tr>
+<tr><td>09</td><td>Ramp 1</td><td>Ramp 2</td><td>0</td></tr>
+<tr><td>10</td><td>Data not valid</td><td>Valid</td><td>1</td></tr>
+<tr><td>11</td><td>No function</td><td>Relay 01 active</td><td>0</td></tr>
+<tr><td>12</td><td>No function</td><td>Relay 02 active</td><td>0</td><td rowspan="4">0</td></tr>
+<tr><td>13</td><td>Parameter setup</td><td>Selection lsb</td><td>0</td></tr>
+<tr><td>14</td><td>Parameter setup</td><td>Selection msb</td><td>0</td></tr>
+<tr><td>15</td><td>No function</td><td>Reversing</td><td>0</td></tr>
+<tr><td colspan="2">Function active</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td colspan="2">Function inactive</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 ## 7.3 Example: Status Word Telegram Using Standard Telegram 1
 
@@ -123,58 +140,67 @@ The status word telegram is sent from the drive to the controller. Standard tele
 
 **Table 41: PCD, Bits 31–16 (MAV)**
 
-||0||1||2||3||||||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-||STW||MAV||PCD||PCD||||||||||
-||0F|07|20|00|||||||||||||
-|PIW:|256||258||260||262||||||||||
-||STW||MAV||||||||||||||
-|Bit|31|30|29|28|27|26|25|24|23|22|21|20|19|18|17|16|
-|num-|||||||||||||||||
-|ber:|||||||||||||||||
-||0|0|0|0|0|1|0|0|0|1|1|1|1|1|0|0|
-||2||||0||||0||||0||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td colspan="2">0</td><td colspan="2">1</td><td colspan="2">2</td><td colspan="2">3</td><td rowspan="7" colspan="8"></td></tr>
+<tr><td></td><td colspan="2">STW</td><td colspan="2">MAV</td><td colspan="2">PCD</td><td colspan="2">PCD</td></tr>
+<tr><td></td><td>0F</td><td>07</td><td>20</td><td>00</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>PIW:</td><td colspan="2">256</td><td colspan="2">258</td><td colspan="2">260</td><td colspan="2">262</td></tr>
+<tr><td></td><td colspan="2">STW</td><td colspan="2">MAV</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Bit num-ber:</td><td>31</td><td>30</td><td>29</td><td>28</td><td>27</td><td>26</td><td>25</td><td>24</td><td>23</td><td>22</td><td>21</td><td>20</td><td>19</td><td>18</td><td>17</td><td>16</td></tr>
+<tr><td></td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td></td><td colspan="4">2</td><td colspan="4">0</td><td colspan="4">0</td><td colspan="4">0</td></tr>
+</table>
+</div>
 
 <span id="page-104"></span>
 
 **Table 42: PCD, Bits 15–0 (STW)**
 
-||0||1||2||3||||||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-||STW||MAV||PCD||PCD||||||||||
-||0F|07|20|00|||||||||||||
-|PIW:|256||258||260||262||||||||||
-||STW||MAV||||||||||||||
-|Bit|15|14|13|12|11|10|9|8|7|6|5|4|3|2|1|0|
-|num-|||||||||||||||||
-|ber:|||||||||||||||||
-||0|0|1|0|0|0|0|0|0|0|0|0|0|0|0|0|
-||0||||F||||0||||7||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td colspan="2">0</td><td colspan="2">1</td><td colspan="2">2</td><td colspan="2">3</td><td rowspan="7" colspan="8"></td></tr>
+<tr><td></td><td colspan="2">STW</td><td colspan="2">MAV</td><td colspan="2">PCD</td><td colspan="2">PCD</td></tr>
+<tr><td></td><td>0F</td><td>07</td><td>20</td><td>00</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>PIW:</td><td colspan="2">256</td><td colspan="2">258</td><td colspan="2">260</td><td colspan="2">262</td></tr>
+<tr><td></td><td colspan="2">STW</td><td colspan="2">MAV</td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Bit num-ber:</td><td>15</td><td>14</td><td>13</td><td>12</td><td>11</td><td>10</td><td>9</td><td>8</td><td>7</td><td>6</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td><td>0</td></tr>
+<tr><td></td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td></td><td colspan="4">0</td><td colspan="4">F</td><td colspan="4">0</td><td colspan="4">7</td></tr>
+</table>
+</div>
 
 In this example, Table 41 and Table 42 show the bits contained in the status word and how they are shown as process data in the standard telegram, while <u>Table 43 shows the active bit functions and their corresponding bit values.</u>
 
 **Table 43: Status Word Telegram Using Standard Telegram 1**
 
-|**Bit**|**Bit value = 0**|**Bit value = 1**|**Bit value**|
-|---|---|---|---|
-|00|Control not ready|Control ready|1<br>7|
-|01|Drive not ready|Drive ready|1|
-|02|Coasting|Enable|1|
-|03|No error|Trip|0|
-|04|No error|Error (no trip)|0<br>0|
-|05|Reserved|–|0|
-|06|No error|Trip lock|0|
-|07|No warning|Warning|0|
-|08|Speed reference|Speed≠reference|1<br>F|
-|09|Local operation|Bus control|1|
-|10|Outside frequency range|Within frequency range|1|
-|11|No operation|In operation|1|
-|12|Drive OK|Stopped, auto start|0<br>0|
-|13|Voltage OK|Voltage exceeded|0|
-|14|Torque OK|Torque exceeded|0|
-|15|Timers OK|Timers exceeded|0|
-|Function active||–|–<br>–|
-|Function inactive||–|–<br>–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value = 0</strong></th><th><strong>Bit value = 1</strong></th><th><strong>Bit value</strong></th><th></th></tr>
+<tr><td>00</td><td>Control not ready</td><td>Control ready</td><td>1</td><td rowspan="4">7</td></tr>
+<tr><td>01</td><td>Drive not ready</td><td>Drive ready</td><td>1</td></tr>
+<tr><td>02</td><td>Coasting</td><td>Enable</td><td>1</td></tr>
+<tr><td>03</td><td>No error</td><td>Trip</td><td>0</td></tr>
+<tr><td>04</td><td>No error</td><td>Error (no trip)</td><td>0</td><td rowspan="4">0</td></tr>
+<tr><td>05</td><td>Reserved</td><td>–</td><td>0</td></tr>
+<tr><td>06</td><td>No error</td><td>Trip lock</td><td>0</td></tr>
+<tr><td>07</td><td>No warning</td><td>Warning</td><td>0</td></tr>
+<tr><td>08</td><td>Speed reference</td><td>Speed≠reference</td><td>1</td><td rowspan="4">F</td></tr>
+<tr><td>09</td><td>Local operation</td><td>Bus control</td><td>1</td></tr>
+<tr><td>10</td><td>Outside frequency range</td><td>Within frequency range</td><td>1</td></tr>
+<tr><td>11</td><td>No operation</td><td>In operation</td><td>1</td></tr>
+<tr><td>12</td><td>Drive OK</td><td>Stopped, auto start</td><td>0</td><td rowspan="4">0</td></tr>
+<tr><td>13</td><td>Voltage OK</td><td>Voltage exceeded</td><td>0</td></tr>
+<tr><td>14</td><td>Torque OK</td><td>Torque exceeded</td><td>0</td></tr>
+<tr><td>15</td><td>Timers OK</td><td>Timers exceeded</td><td>0</td></tr>
+<tr><td colspan="2">Function active</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td colspan="2">Function inactive</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 ## 7.4 Example: PLC Programming
 
@@ -190,11 +216,12 @@ VLT® PROFINET MCA 120 > Programming Guide > Application Examples
 
 **Table 44: Standard Telegram and Universal Data Block 1 in Input/Output Address**
 
-|**Input**|**256–257**|**258–259**|**260–261**|**262–263**|**Output**|**256–257**|**258–259**|**260–261**|**262–263**|
-|---|---|---|---|---|---|---|---|---|---|
-|**address**|||||**address**|||||
-|Setup|Status|MAV|Motor|Digital in-|Setup|Control|Reference|Not used|Not used|
-||word||torque|put||word||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Input address</strong></th><th><strong>256–257</strong></th><th><strong>258–259</strong></th><th><strong>260–261</strong></th><th><strong>262–263</strong></th><th></th><th><strong>Output address</strong></th><th><strong>256–257</strong></th><th><strong>258–259</strong></th><th><strong>260–261</strong></th><th><strong>262–263</strong></th></tr>
+<tr><td>Setup</td><td>Status word</td><td>MAV</td><td>Motor torque</td><td>Digital in-put</td><td></td><td>Setup</td><td>Control word</td><td>Reference</td><td>Not used</td><td>Not used</td></tr>
+</table>
+</div>
 
 The network sends a start command (047C hex) and a reference (2000 hex) of 50% to the drive.
 

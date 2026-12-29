@@ -12,11 +12,14 @@ The VLT® BACnet/IP MCA 125 has 3 bicolored LEDs that allow a fast and detailed 
 
 **Table 4: LED Label**
 
-|**LED label**|**Description**|
-|---|---|
-|MS|Module status, reflects the activity on the BACnet/IP stack.|
-|NS1|Network status 1, reflects the activity on port 1.|
-|NS2|Network status 2, reflects the activity on port 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LED label</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>MS</td><td>Module status, reflects the activity on the BACnet/IP stack.</td></tr>
+<tr><td>NS1</td><td>Network status 1, reflects the activity on port 1.</td></tr>
+<tr><td>NS2</td><td>Network status 2, reflects the activity on port 2.</td></tr>
+</table>
+</div>
 
 ![](_img/p0021-09.png){width=682px}
 
@@ -30,23 +33,27 @@ IMPORTANT: When link speed for port 1 or port 2 is 10 Mbps, the NS1 and NS2 LEDs
 
 **Table 5: MS: Module Status**
 
-|**State**|**LED**||**Description**|
-|---|---|---|---|
-|Power up|Red/green:|Solid red/green|The device is powering up.|
-|Running|Yellow:|Solid yellow|No IP address is configured.|
-||Red:|Flashing red|Fault:|
-||||l<br>IP address conflict|
-||||l<br>Device ID error|
-||Red:|Solid red|Alarm|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th colspan="2"><strong>LED</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Power up</td><td>Red/green:</td><td>Solid red/green</td><td>The device is powering up.</td></tr>
+<tr><td rowspan="3">Running</td><td>Yellow:</td><td>Solid yellow</td><td>No IP address is configured.</td></tr>
+<tr><td>Red:</td><td>Flashing red</td><td>Fault:<br>• IP address conflict<br>• Device ID error</td></tr>
+<tr><td>Red:</td><td>Solid red</td><td>Alarm</td></tr>
+</table>
+</div>
 
 **Table 6: NS1 + NS2: Network Status (1 per Port)**
 
-|**State**|**LED**||**Description**|
-|---|---|---|---|
-|Power up|Red/green:|Solid red/green|The device is powering up (after<br>MS LED).|
-|Running|Green:|Solid green|The link is active.|
-||Red:|Solid red|The IP address assigned to the<br>device is already in use.|
-||Off|Off|There is no link or the link has<br>been removed after a valid IP<br>address has been entered.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th colspan="2"><strong>LED</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Power up</td><td>Red/green:</td><td>Solid red/green</td><td>The device is powering up (after MS LED).</td></tr>
+<tr><td rowspan="3">Running</td><td>Green:</td><td>Solid green</td><td>The link is active.</td></tr>
+<tr><td>Red:</td><td>Solid red</td><td>The IP address assigned to the device is already in use.</td></tr>
+<tr><td>Off</td><td>Off</td><td>There is no link or the link has been removed after a valid IP address has been entered.</td></tr>
+</table>
+</div>
 
 ## 4.3 No Communication with the Drive
 

@@ -22,48 +22,49 @@
 
 ![](_img/p0090-01.png){width=676px}
 
-|**FC-10**<br>A|**2 / FC-103 /**|**FC-202**|||||
-|---|---|---|---|---|---|---|
-|B|C|D|||||
-||||IEC|IEC|UL-508C|UL 61800-5-1|
-|200–240 V|B1|P5K5|25 A, gG|CB NZMB-63, PKZM4-63|50 A, T/J/RK1|50 A, T/J|
-|||P7K5|25 A, gG|CB NZMB-63,PKZM4-63|50 A,T/J/RK1|50 A,T/J|
-|||P11K|32 A, gG|CB NZMB-63,PKZM4-63|60 A,T/J/RK1|60 A,T/J|
-||B2|P15K|50 A, gG|ABB XT2H160-100A<br>(1)|80 A,T/J/RK1|80 A,T/J|
-||B3|P5K5|25A, gG|CBNZMB-50,PKZM4-50|50A,T/J/RK1|50A,T/J|
-|||P7K5|25 A, gG|CB NZMB-50,PKZM4-50|50 A,T/J/RK1|50 A,T/J|
-|||P11K|32 A, gG|CB NZMB-50,PKZM4-50|60 A,T/J/RK1|60 A,T/J|
-||B4|P15K|50 A, gG|CB NZMB-1-A100|80 A, T/J/RK1|80 A, T/J|
-|||P18K|63 A, gG|CB NZMB-1-A100|125 A,T/J/RK1|125 A,T/J|
-||C1|P18K|63 A, gG|–|125 A,T/J/RK1|125 A,T/J|
-|||P22K|80 A, gG|–|125 A,T/J/RK1|125 A,T/J|
-|||P30K|100 A, gG|–|150 A, T/J/RK1|150 A, T/J|
-||C2|P37K|160 A, aR|–|200 A, T/J/RK1|200 A, T/J|
-|||P45K|200 A, aR|–|250 A, T/J/RK1|250 A, T/J|
-||C3|P22K|80 A,gG|CB NZMB-2-A200|125 A, T/J/RK1|125 A, T/J|
-|||P30K|125 A,  aR|CB NZMB-2-A200|150 A, T/J/RK1|150 A, T/J|
-||C4|P37K|160 A, aR|CB NZMB-2-A250|200 A, T/J/RK1|200 A, T/J|
-|||P45K|200 A, aR|CB NZMB-2-A250|250 A, T/J/RK1|250 A, T/J|
-|380–480 V|B1|P11K|40 A, gG|CB NZMB-63,PKZM4-63|40 A,T/J/RK1|40 A,T/J|
-|||P15K|40 A, gG|CB NZMB-63,PKZM4-63|40 A,T/J/RK1|40 A,T/J|
-|||P18K|40 A, gG|CB NZMB-63, PKZM4-63|50 A, T/J/RK1|50 A, T/J|
-||B2|P22K|50 A, gG|ABB XT2H160-100A<br>(1)|60 A,T/J/RK1|60 A,T/J|
-|||P30K|63 A, gG|ABB XT2H160-100A<br>(1)|80 A, T/J/RK1|80 A, T/J|
-||B3|P11K|40 A, gG|CB NZMB-1-A100|40 A, T/J/RK1|40 A, T/J|
-|||P15K|40 A, gG|CB NZMB-1-A100|40 A,T/J/RK1|40 A,T/J|
-|||P18K|40 A, gG|CB NZMB-1-A100|50 A, T/J/RK1|50 A, T/J|
-||B4|P22K|<br>50 A, gG|CB NZMB-1-A100|60 A, T/J/RK1|60 A, T/J|
-|||P30K|63 A, gG|CB NZMB-1-A100|80 A,T/J/RK1|80 A,T/J|
-|||P37K|80 A, gG|CB NZMB-1-A100|100 A, T/J/RK1|100 A, T/J|
-||C1|P37K|80 A, gG|–|100 A, T/J/RK1|100 A, T/J|
-|||P45K|100 A, gG|–|125 A, T/J/RK1|125 A, T/J|
-|||P55K|160 A, gG|–|150 A, T/J/RK1|150 A, T/J|
-||C2|P75K|<br>200 A, aR|–|200 A, T/J/RK1|200 A, T/J|
-|||P90K|250 A, aR|–|250 A, T/J/RK1|250 A, T/J|
-||C3|P45K|100 A, gG|CB NZMB-2-A200|125 A,T/J/RK1|125 A,T/J|
-|||P55K|160 A, gG|CB NZMB-2-A200|150 A, T/J/RK1|150 A, T/J|
-||C4|P75K|200 A, aR|CB NZMB-2-A200|200 A, T/J/RK1|200 A, T/J|
-|||P90K|250 A, aR|CB NZMB-2-A200|250 A, T/J/RK1|250 A, T/J|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>B</td><td>C</td><td>D</td><td>IEC</td><td>IEC</td><td>UL-508C</td><td>UL 61800-5-1</td></tr>
+<tr><td rowspan="3">200–240 V</td><td rowspan="3">B1</td><td>P5K5</td><td>25 A, gG</td><td>CB NZMB-63, PKZM4-63</td><td>50 A, T/J/RK1</td><td>50 A, T/J</td></tr>
+<tr><td>P7K5</td><td>25 A, gG</td><td>CB NZMB-63, PKZM4-63</td><td>50 A, T/J/RK1</td><td>50 A, T/J</td></tr>
+<tr><td>P11K</td><td>32 A, gG</td><td>CB NZMB-63, PKZM4-63</td><td>60 A, T/J/RK1</td><td>60 A, T/J</td></tr>
+<tr><td></td><td>B2</td><td>P15K</td><td>50 A, gG</td><td>ABB XT2H160-100A(1)</td><td>80 A, T/J/RK1</td><td>80 A, T/J</td></tr>
+<tr><td rowspan="3"></td><td rowspan="3">B3</td><td>P5K5</td><td>25 A, gG</td><td>CB NZMB-50, PKZM4-50</td><td>50 A, T/J/RK1</td><td>50 A, T/J</td></tr>
+<tr><td>P7K5</td><td>25 A, gG</td><td>CB NZMB-50, PKZM4-50</td><td>50 A, T/J/RK1</td><td>50 A, T/J</td></tr>
+<tr><td>P11K</td><td>32 A, gG</td><td>CB NZMB-50, PKZM4-50</td><td>60 A, T/J/RK1</td><td>60 A, T/J</td></tr>
+<tr><td rowspan="2"></td><td rowspan="2">B4</td><td>P15K</td><td>50 A, gG</td><td>CB NZMB-1-A100</td><td>80 A, T/J/RK1</td><td>80 A, T/J</td></tr>
+<tr><td>P18K</td><td>63 A, gG</td><td>CB NZMB-1-A100</td><td>125 A, T/J/RK1</td><td>125 A, T/J</td></tr>
+<tr><td rowspan="3"></td><td rowspan="3">C1</td><td>P18K</td><td>63 A, gG</td><td>–</td><td>125 A, T/J/RK1</td><td>125 A, T/J</td></tr>
+<tr><td>P22K</td><td>80 A, gG</td><td>–</td><td>125 A, T/J/RK1</td><td>125 A, T/J</td></tr>
+<tr><td>P30K</td><td>100 A, gG</td><td>–</td><td>150 A, T/J/RK1</td><td>150 A, T/J</td></tr>
+<tr><td rowspan="2"></td><td rowspan="2">C2</td><td>P37K</td><td>160 A, aR</td><td>–</td><td>200 A, T/J/RK1</td><td>200 A, T/J</td></tr>
+<tr><td>P45K</td><td>200 A, aR</td><td>–</td><td>250 A, T/J/RK1</td><td>250 A, T/J</td></tr>
+<tr><td rowspan="2"></td><td rowspan="2">C3</td><td>P22K</td><td>80 A, gG</td><td>CB NZMB-2-A200</td><td>125 A, T/J/RK1</td><td>125 A, T/J</td></tr>
+<tr><td>P30K</td><td>125 A, aR</td><td>CB NZMB-2-A200</td><td>150 A, T/J/RK1</td><td>150 A, T/J</td></tr>
+<tr><td rowspan="2"></td><td rowspan="2">C4</td><td>P37K</td><td>160 A, aR</td><td>CB NZMB-2-A250</td><td>200 A, T/J/RK1</td><td>200 A, T/J</td></tr>
+<tr><td>P45K</td><td>200 A, aR</td><td>CB NZMB-2-A250</td><td>250 A, T/J/RK1</td><td>250 A, T/J</td></tr>
+<tr><td rowspan="3">380–480 V</td><td rowspan="3">B1</td><td>P11K</td><td>40 A, gG</td><td>CB NZMB-63, PKZM4-63</td><td>40 A, T/J/RK1</td><td>40 A, T/J</td></tr>
+<tr><td>P15K</td><td>40 A, gG</td><td>CB NZMB-63, PKZM4-63</td><td>40 A, T/J/RK1</td><td>40 A, T/J</td></tr>
+<tr><td>P18K</td><td>40 A, gG</td><td>CB NZMB-63, PKZM4-63</td><td>50 A, T/J/RK1</td><td>50 A, T/J</td></tr>
+<tr><td rowspan="5"></td><td rowspan="2">B2</td><td>P22K</td><td>50 A, gG</td><td>ABB XT2H160-100A(1)</td><td>60 A, T/J/RK1</td><td>60 A, T/J</td></tr>
+<tr><td>P30K</td><td>63 A, gG</td><td>ABB XT2H160-100A(1)</td><td>80 A, T/J/RK1</td><td>80 A, T/J</td></tr>
+<tr><td rowspan="3">B3</td><td>P11K</td><td>40 A, gG</td><td>CB NZMB-1-A100</td><td>40 A, T/J/RK1</td><td>40 A, T/J</td></tr>
+<tr><td>P15K</td><td>40 A, gG</td><td>CB NZMB-1-A100</td><td>40 A, T/J/RK1</td><td>40 A, T/J</td></tr>
+<tr><td>P18K</td><td>40 A, gG</td><td>CB NZMB-1-A100</td><td>50 A, T/J/RK1</td><td>50 A, T/J</td></tr>
+<tr><td rowspan="3"></td><td rowspan="3">B4</td><td>P22K</td><td>50 A, gG</td><td>CB NZMB-1-A100</td><td>60 A, T/J/RK1</td><td>60 A, T/J</td></tr>
+<tr><td>P30K</td><td>63 A, gG</td><td>CB NZMB-1-A100</td><td>80 A, T/J/RK1</td><td>80 A, T/J</td></tr>
+<tr><td>P37K</td><td>80 A, gG</td><td>CB NZMB-1-A100</td><td>100 A, T/J/RK1</td><td>100 A, T/J</td></tr>
+<tr><td rowspan="3"></td><td rowspan="3">C1</td><td>P37K</td><td>80 A, gG</td><td>–</td><td>100 A, T/J/RK1</td><td>100 A, T/J</td></tr>
+<tr><td>P45K</td><td>100 A, gG</td><td>–</td><td>125 A, T/J/RK1</td><td>125 A, T/J</td></tr>
+<tr><td>P55K</td><td>160 A, gG</td><td>–</td><td>150 A, T/J/RK1</td><td>150 A, T/J</td></tr>
+<tr><td rowspan="2"></td><td rowspan="2">C2</td><td>P75K</td><td>200 A, aR</td><td>–</td><td>200 A, T/J/RK1</td><td>200 A, T/J</td></tr>
+<tr><td>P90K</td><td>250 A, aR</td><td>–</td><td>250 A, T/J/RK1</td><td>250 A, T/J</td></tr>
+<tr><td rowspan="2"></td><td rowspan="2">C3</td><td>P45K</td><td>100 A, gG</td><td>CB NZMB-2-A200</td><td>125 A, T/J/RK1</td><td>125 A, T/J</td></tr>
+<tr><td>P55K</td><td>160 A, gG</td><td>CB NZMB-2-A200</td><td>150 A, T/J/RK1</td><td>150 A, T/J</td></tr>
+<tr><td rowspan="2"></td><td rowspan="2">C4</td><td>P75K</td><td>200 A, aR</td><td>CB NZMB-2-A200</td><td>200 A, T/J/RK1</td><td>200 A, T/J</td></tr>
+<tr><td>P90K</td><td>250 A, aR</td><td>CB NZMB-2-A200</td><td>250 A, T/J/RK1</td><td>250 A, T/J</td></tr>
+</table>
+</div>
 
 <span id="page-91"></span>
 
@@ -112,44 +113,45 @@
 
 ![](_img/p0092-02.png){width=22px}
 
-|**FC-30**<br>A|**1 /**|**FC-302**|||||
-|---|---|---|---|---|---|---|
-|B||C|D||||
-|||||IEC|IEC|UL-508C|
-|200–240 V||B1|P5K5|25 A, gG|CB NZMB-63,PKZM4-63|50 A,T/J/RK1|
-||||P7K5|32 A, gG|CB NZMB-63,PKZM4-63|60 A,T/J/RK1|
-|||B2|P11K|50 A, gG|ABB XT2H160-100A<br>(1)|80 A,T/J/RK1|
-|||B3|P5K5|25 A, gG|CB NZMB-50, PKZM4-50|50 A, T/J/RK1|
-|||B4|P7K5|32 A, gG|CB NZMB-1-A100|60 A,T/J/RK1|
-||||P11K|50 A, gG|CB NZMB-1-A100|80 A,T/J/RK1|
-||||P15K|63 A, gG|CB NZMB-1-A100|125 A,T/J/RK1|
-|||C1|P15K|63 A, gG|–|125 A,T/J/RK1|
-||||P18K|80 A, gG|–|125 A, T/J/RK1|
-||||P22K|100 A, gG|–|150 A,T/J/RK1|
-|||C2|P30K|160 A,aR|–|200 A,T/J/RK1|
-||||P37K|200 A, aR|–|250 A, T/J/RK1|
-|||C3|P18K|80 A, gG|CB NZMB-2-A200|125 A, T/J/RK1|
-||||P22K|125 A,aR|CB NZMB-2-A200|150 A,T/J/RK1|
-|||C4|P30K|160 A, aR|CB NZMB-2-A250|200 A, T/J/RK1|
-||||P37K|200 A,  aR|CB NZMB-2-A250|250 A, T/J/RK1|
-|380–500 V||B1|P11K|40 A, gG|CB NZMB-63, PKZM4-63|40 A, T/J/RK1|
-||||P15K|40 A, gG|CB NZMB-63,PKZM4-63|50 A,T/J/RK1|
-|||B2|P18K|50 A, gG|ABB XT2H160-100A<br>(1)|60 A, T/J/RK1|
-||||P22K|63 A, gG|ABB XT2H160-100A<br>(1)|80 A,T/J/RK1|
-|||B3|P11K|40 A, gG|CB NZMB-50,PKZM4-50|40 A,T/J/RK1|
-||||P15K|40 A, gG|CB NZMB-50,PKZM4-50|50 A,T/J/RK1|
-|||B4|P18K|40 A, gG|CB NZMB-1-A100|60 A, T/J/RK1|
-||||P22K|<br>50 A, gG|CB NZMB-1-A100|80 A,T/J/RK1|
-||||P30K|63 A, gG|CB NZMB-1-A100|100 A, T/J/RK1|
-|||C1|P30K|80 A, gG|–|100 A, T/J/RK1|
-||||P37K|100 A, gG|–|125 A,T/J/RK1|
-||||P45K|160A, gG|–|150A,T/J/RK1|
-|||C2|P55K|200 A, aR|–|200 A, T/J/RK1|
-||||P75K|250 A, aR|–|250 A, T/J/RK1|
-|||C3|P37K|100 A,gG|CB NZMB-2-A200|125 A, T/J/RK1|
-||||P45K|160 A, gG|CB NZMB-2-A200|150 A, T/J/RK1|
-|||C4|P55K|200 A, aR|CB NZMB-2-A250|200 A, T/J/RK1|
-||||P75K|250 A, aR|CB NZMB-2-A250|250 A, T/J/RK1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>B</td><td>C</td><td>D</td><td>IEC</td><td>IEC</td><td>UL-508C</td></tr>
+<tr><td rowspan="16">200–240 V</td><td rowspan="2">B1</td><td>P5K5</td><td>25 A, gG</td><td>CB NZMB-63, PKZM4-63</td><td>50 A, T/J/RK1</td></tr>
+<tr><td>P7K5</td><td>32 A, gG</td><td>CB NZMB-63, PKZM4-63</td><td>60 A, T/J/RK1</td></tr>
+<tr><td>B2</td><td>P11K</td><td>50 A, gG</td><td>ABB XT2H160-100A (1)</td><td>80 A, T/J/RK1</td></tr>
+<tr><td>B3</td><td>P5K5</td><td>25 A, gG</td><td>CB NZMB-50, PKZM4-50</td><td>50 A, T/J/RK1</td></tr>
+<tr><td rowspan="3">B4</td><td>P7K5</td><td>32 A, gG</td><td>CB NZMB-1-A100</td><td>60 A, T/J/RK1</td></tr>
+<tr><td>P11K</td><td>50 A, gG</td><td>CB NZMB-1-A100</td><td>80 A, T/J/RK1</td></tr>
+<tr><td>P15K</td><td>63 A, gG</td><td>CB NZMB-1-A100</td><td>125 A, T/J/RK1</td></tr>
+<tr><td rowspan="3">C1</td><td>P15K</td><td>63 A, gG</td><td>–</td><td>125 A, T/J/RK1</td></tr>
+<tr><td>P18K</td><td>80 A, gG</td><td>–</td><td>125 A, T/J/RK1</td></tr>
+<tr><td>P22K</td><td>100 A, gG</td><td>–</td><td>150 A, T/J/RK1</td></tr>
+<tr><td rowspan="2">C2</td><td>P30K</td><td>160 A, aR</td><td>–</td><td>200 A, T/J/RK1</td></tr>
+<tr><td>P37K</td><td>200 A, aR</td><td>–</td><td>250 A, T/J/RK1</td></tr>
+<tr><td rowspan="2">C3</td><td>P18K</td><td>80 A, gG</td><td>CB NZMB-2-A200</td><td>125 A, T/J/RK1</td></tr>
+<tr><td>P22K</td><td>125 A, aR</td><td>CB NZMB-2-A200</td><td>150 A, T/J/RK1</td></tr>
+<tr><td rowspan="2">C4</td><td>P30K</td><td>160 A, aR</td><td>CB NZMB-2-A250</td><td>200 A, T/J/RK1</td></tr>
+<tr><td>P37K</td><td>200 A, aR</td><td>CB NZMB-2-A250</td><td>250 A, T/J/RK1</td></tr>
+<tr><td rowspan="18">380–500 V</td><td rowspan="2">B1</td><td>P11K</td><td>40 A, gG</td><td>CB NZMB-63, PKZM4-63</td><td>40 A, T/J/RK1</td></tr>
+<tr><td>P15K</td><td>40 A, gG</td><td>CB NZMB-63, PKZM4-63</td><td>50 A, T/J/RK1</td></tr>
+<tr><td rowspan="2">B2</td><td>P18K</td><td>50 A, gG</td><td>ABB XT2H160-100A (1)</td><td>60 A, T/J/RK1</td></tr>
+<tr><td>P22K</td><td>63 A, gG</td><td>ABB XT2H160-100A(1)</td><td>80 A, T/J/RK1</td></tr>
+<tr><td rowspan="2">B3</td><td>P11K</td><td>40 A, gG</td><td>CB NZMB-50, PKZM4-50</td><td>40 A, T/J/RK1</td></tr>
+<tr><td>P15K</td><td>40 A, gG</td><td>CB NZMB-50, PKZM4-50</td><td>50 A, T/J/RK1</td></tr>
+<tr><td rowspan="3">B4</td><td>P18K</td><td>40 A, gG</td><td>CB NZMB-1-A100</td><td>60 A, T/J/RK1</td></tr>
+<tr><td>P22K</td><td>50 A, gG</td><td>CB NZMB-1-A100</td><td>80 A, T/J/RK1</td></tr>
+<tr><td>P30K</td><td>63 A, gG</td><td>CB NZMB-1-A100</td><td>100 A, T/J/RK1</td></tr>
+<tr><td rowspan="3">C1</td><td>P30K</td><td>80 A, gG</td><td>–</td><td>100 A, T/J/RK1</td></tr>
+<tr><td>P37K</td><td>100 A, gG</td><td>–</td><td>125 A, T/J/RK1</td></tr>
+<tr><td>P45K</td><td>160 A, gG</td><td>–</td><td>150 A, T/J/RK1</td></tr>
+<tr><td rowspan="2">C2</td><td>P55K</td><td>200 A, aR</td><td>–</td><td>200 A, T/J/RK1</td></tr>
+<tr><td>P75K</td><td>250 A, aR</td><td>–</td><td>250 A, T/J/RK1</td></tr>
+<tr><td rowspan="2">C3</td><td>P37K</td><td>100 A, gG</td><td>CB NZMB-2-A200</td><td>125 A, T/J/RK1</td></tr>
+<tr><td>P45K</td><td>160 A, gG</td><td>CB NZMB-2-A200</td><td>150 A, T/J/RK1</td></tr>
+<tr><td rowspan="2">C4</td><td>P55K</td><td>200 A, aR</td><td>CB NZMB-2-A250</td><td>200 A, T/J/RK1</td></tr>
+<tr><td>P75K</td><td>250 A, aR</td><td>CB NZMB-2-A250</td><td>250 A, T/J/RK1</td></tr>
+</table>
+</div>
 
 <span id="page-93"></span>
 
@@ -255,16 +257,30 @@
 
 <span id="page-108"></span>
 
-|6||||||||||
-|---|---|---|---|---|---|---|---|---|---|
-||A|B|C|||A|B|C||
-|**A1**|190 (7.5)|60 (2.4)|100 (3.9)|4 x M5|**B3**|380(14.9)|140(5.5)|200(7.9)|4 x M5|
-|**A2**|257 (10.1)|70 (2.8)|100 (3.9)|4 x M5|**B4**|495(19.5)|200(7.9)|200(7.9)|4 x M5|
-|**A3**|257 (10.1)|110 (4.3)|10 (3.9)|4 x M5|**C1**|648(25.5)|272(10.7)|200(7.9)|4 x M5|
-|**A4**|398 (15.7)|171 (6.7)|10 (3.9)|4 x M5|**C2**|727 (28.6)|339 (13.3)|225 (8.9)|4 x M5|
-|**A5**|402 (15.8)|215 (8.4)|100 (3.9)|4 x M5|**C3**|521(20.5)|270(10.6)|200(7.9)|4 x M5|
-|**B1**|454(17.8)|210(8.3)|100(3.9)|4 x M6|**C4**|631 (24.8)|330 (13.0)|225 (8.9)|4 x M6|
-|**B2**|624 (24.6)|210 (8.3)|200 (7.9)|4 x M6||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>A</td><td>B</td><td>C</td><td></td></tr>
+<tr><td><strong>A1</strong></td><td>190 (7.5)</td><td>60 (2.4)</td><td>100 (3.9)</td><td>4 x M5</td></tr>
+<tr><td><strong>A2</strong></td><td>257 (10.1)</td><td>70 (2.8)</td><td>100 (3.9)</td><td>4 x M5</td></tr>
+<tr><td><strong>A3</strong></td><td>257 (10.1)</td><td>110 (4.3)</td><td>10 (3.9)</td><td>4 x M5</td></tr>
+<tr><td><strong>A4</strong></td><td>398 (15.7)</td><td>171 (6.7)</td><td>10 (3.9)</td><td>4 x M5</td></tr>
+<tr><td><strong>A5</strong></td><td>402 (15.8)</td><td>215 (8.4)</td><td>100 (3.9)</td><td>4 x M5</td></tr>
+<tr><td><strong>B1</strong></td><td>454 (17.8)</td><td>210 (8.3)</td><td>100 (3.9)</td><td>4 x M6</td></tr>
+<tr><td><strong>B2</strong></td><td>624 (24.6)</td><td>210 (8.3)</td><td>200 (7.9)</td><td>4 x M6</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>A</td><td>B</td><td>C</td><td></td></tr>
+<tr><td><strong>B3</strong></td><td>380 (14.9)</td><td>140 (5.5)</td><td>200 (7.9)</td><td>4 x M5</td></tr>
+<tr><td><strong>B4</strong></td><td>495 (19.5)</td><td>200 (7.9)</td><td>200 (7.9)</td><td>4 x M5</td></tr>
+<tr><td><strong>C1</strong></td><td>648 (25.5)</td><td>272 (10.7)</td><td>200 (7.9)</td><td>4 x M5</td></tr>
+<tr><td><strong>C2</strong></td><td>727 (28.6)</td><td>339 (13.3)</td><td>225 (8.9)</td><td>4 x M5</td></tr>
+<tr><td><strong>C3</strong></td><td>521 (20.5)</td><td>270 (10.6)</td><td>200 (7.9)</td><td>4 x M5</td></tr>
+<tr><td><strong>C4</strong></td><td>631 (24.8)</td><td>330 (13.0)</td><td>225 (8.9)</td><td>4 x M6</td></tr>
+</table>
+</div>
 
 ![](_img/p0108-03.png){width=41px}
 
@@ -377,3 +393,13 @@ e30bm416.12
 ![](_img/p0121-04.png){width=583px}
 
 <span id="page-122"></span>
+
+<span id="page-123"></span>
+
+<span id="page-124"></span>
+
+![](_img/p0124-00.png){width=681px}
+
+**Danfoss A/S** Ulsnaes 1 DK-6300 Graasten
+
+Any information, including, but not limited to information on selection of product, its application or use, product design, weight, dimensions, capacity or any other technical data in product manuals, catalog descriptions, advertisements, etc. and whether made available in writing, orally, electronically, online or via download, shall be considered informative, and is only binding if and to the extent, explicit reference is made in a quotation or order confirmation. Danfoss cannot accept any responsibility for possible errors in catalogs, brochures, videos and other material. Danfoss reserves the right to alter its products without notice. This also applies to products ordered but not delivered provided that such alterations can be made without changes to form, fit or function of the product. All trademarks in this material are property of Danfoss A/S or Danfoss group companies. Danfoss and the Danfoss logo are trademarks of Danfoss A/S. All rights reserved.

@@ -50,12 +50,15 @@ Indicates information considered important, but not hazard-related (for example,
 
 <span id="page-6"></span>
 
-|ISO warning symbol for general warnings|
-|---|
-|ISO warning symbol for hot surfaces and burn hazard|
-|ISO warning symbol for high voltage and electric shock|
-|Symbol for indicating the required discharge time of the capacitors in the product.|
-|ISO action symbol for referring to the instructions|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>ISO warning symbol for general warnings</td></tr>
+<tr><td></td><td>ISO warning symbol for hot surfaces and burn hazard</td></tr>
+<tr><td></td><td>ISO warning symbol for high voltage and electric shock</td></tr>
+<tr><td></td><td>Symbol for indicating the required discharge time of the capacitors in the product.</td></tr>
+<tr><td></td><td>ISO action symbol for referring to the instructions</td></tr>
+</table>
+</div>
 
 ## 1.4 Qualified Personnel
 
@@ -135,47 +138,53 @@ l Ensure that all safety covers are in place and securely fastened before applyi
 
 **Table 1: Abbreviations**
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|CE|European test and certification mark.|
-|CiA|CAN in Automation|
-|CiA 402|Device profile for drives and motion control.|
-|CP|Control panel|
-|CTW|Control word|
-|DHCP|Dynamic host configuration protocol|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>CE</td><td>European test and certification mark.</td></tr>
+<tr><td>CiA</td><td>CAN in Automation</td></tr>
+<tr><td>CiA 402</td><td>Device profile for drives and motion control.</td></tr>
+<tr><td>CP</td><td>Control panel</td></tr>
+<tr><td>CTW</td><td>Control word</td></tr>
+<tr><td>DHCP</td><td>Dynamic host configuration protocol</td></tr>
+</table>
+</div>
 
 <span id="page-8"></span>
 
 **Table 1: Abbreviations -** (continued)
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|EMC|Electromagnetic compatibility|
-|ESC|EtherCAT® Slave Controller|
-|ESI|EtherCAT® slave information|
-|ESM|EtherCAT® State Machine|
-|ETG|EtherCAT® technology group|
-|EtherCAT|Ethernet for Control Automation Technology|
-|Firmware|Software in the unit. Firmware runs on the control board.|
-|I/O|Input/Output|
-|IP|Internet protocol|
-|IPC|Industrial Personal Computer|
-|LED|Light-emitting diode|
-|LSB|Least significant bit|
-|MAV|Main Actual Value|
-|MRV|Main Reference Value|
-|MSB|Most significant bit|
-|PDO|Process Data Object (cyclic data access)|
-|PELV|Protected extra low voltage.<br>Low Voltage Directive regarding voltage levels and distances between lines.|
-|PLC|Programmable logic controller.<br>A programmable logic controller is a digital computer used for automation of electromechanical<br>processes, such as control of machinery on factor assembly lines.|
-|REF|Reference|
-|RFG|Ramp frequency generator|
-|RJ45|Registered Jack 45.<br>A variant of the 8P8C (Modular connector 8 Position 8 Contact) connector.|
-|RPDO|Receive PDO|
-|SDO|Service Data Object (acyclic data access)|
-|STW|Status word|
-|TPDO|Transmit PDO|
-|vl|Velocity mode according to CiA 402|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>ESC</td><td>EtherCAT® Slave Controller</td></tr>
+<tr><td>ESI</td><td>EtherCAT® slave information</td></tr>
+<tr><td>ESM</td><td>EtherCAT® State Machine</td></tr>
+<tr><td>ETG</td><td>EtherCAT® technology group</td></tr>
+<tr><td>EtherCAT</td><td>Ethernet for Control Automation Technology</td></tr>
+<tr><td>Firmware</td><td>Software in the unit. Firmware runs on the control board.</td></tr>
+<tr><td>I/O</td><td>Input/Output</td></tr>
+<tr><td>IP</td><td>Internet protocol</td></tr>
+<tr><td>IPC</td><td>Industrial Personal Computer</td></tr>
+<tr><td>LED</td><td>Light-emitting diode</td></tr>
+<tr><td>LSB</td><td>Least significant bit</td></tr>
+<tr><td>MAV</td><td>Main Actual Value</td></tr>
+<tr><td>MRV</td><td>Main Reference Value</td></tr>
+<tr><td>MSB</td><td>Most significant bit</td></tr>
+<tr><td>PDO</td><td>Process Data Object (cyclic data access)</td></tr>
+<tr><td>PELV</td><td>Protected extra low voltage.<br>Low Voltage Directive regarding voltage levels and distances between lines.</td></tr>
+<tr><td>PLC</td><td>Programmable logic controller.<br>A programmable logic controller is a digital computer used for automation of electromechanical processes, such as control of machinery on factor assembly lines.</td></tr>
+<tr><td>REF</td><td>Reference</td></tr>
+<tr><td>RFG</td><td>Ramp frequency generator</td></tr>
+<tr><td>RJ45</td><td>Registered Jack 45.<br>A variant of the 8P8C (Modular connector 8 Position 8 Contact) connector.</td></tr>
+<tr><td>RPDO</td><td>Receive PDO</td></tr>
+<tr><td>SDO</td><td>Service Data Object (acyclic data access)</td></tr>
+<tr><td>STW</td><td>Status word</td></tr>
+<tr><td>TPDO</td><td>Transmit PDO</td></tr>
+<tr><td>vl</td><td>Velocity mode according to CiA 402</td></tr>
+</table>
+</div>
 
 ## 1.7 Trademarks
 
@@ -197,10 +206,12 @@ The original language of this guide is English.
 
 **Table 2: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AQ481922104455, version 0201|Updated to include the Active Front End application.|
-|AQ481922104455, version 0101|First release.|
-||The information in this version applies to iC7-Automation frequency converters (1.3–<br>1260 A).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AQ481922104455, version 0201</td><td>Updated to include the Active Front End application.</td></tr>
+<tr><td>AQ481922104455, version 0101</td><td>First release.<br>The information in this version applies to iC7-Automation frequency converters (1.3– 1260 A).</td></tr>
+</table>
+</div>
 
 <span id="page-10"></span>

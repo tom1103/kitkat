@@ -106,27 +106,33 @@ When in a specific parameter group, all parameters related to the parameter grou
 
 **Table 1: Legend Table**
 
-|**Legend**|**Description**|**Further information**|
-|---|---|---|
-|1|_Index_|Based on the parameter group structure,<br>the index defines the location of the para-<br>meter. The index is not used as a unique<br>identifier of a parameter.|
-|2|_Name_|Name of the parameter.|
-|3|Status parameters and parameters with no<br>write permission|The current status or value of a parame-<br>ter. The parameter value is shown in a light<br>gray color and cannot be changed.|
-|4|Selection parameters|To see all selections available for the para-<br>meter, click the value in the_Value_field.|
-|5|Range parameters|The parameter value can be modified<br>within the defined range (maximum and<br>minimum values).|
-|6|_Value_|The current value of the parameter.|
-|7|_Default_|The factory setting (default value) of the<br>parameter.|
-|8|_Min_and_Max_|When applicable, the minimum and maxi-<br>mum values of the parameter are shown in<br>the_Min_and_Max_.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Legend</strong></th><th><strong>Description</strong></th><th><strong>Further information</strong></th></tr>
+<tr><td>1</td><td>Index</td><td>Based on the parameter group structure, the index defines the location of the para-meter. The index is not used as a unique identifier of a parameter.</td></tr>
+<tr><td>2</td><td>Name</td><td>Name of the parameter.</td></tr>
+<tr><td>3</td><td>Status parameters and parameters with no write permission</td><td>The current status or value of a parame-ter. The parameter value is shown in a light gray color and cannot be changed.</td></tr>
+<tr><td>4</td><td>Selection parameters</td><td>To see all selections available for the para-meter, click the value in the Value field.</td></tr>
+<tr><td>5</td><td>Range parameters</td><td>The parameter value can be modified within the defined range (maximum and minimum values).</td></tr>
+<tr><td>6</td><td>Value</td><td>The current value of the parameter.</td></tr>
+<tr><td>7</td><td>Default</td><td>The factory setting (default value) of the parameter.</td></tr>
+<tr><td>8</td><td>Min and Max</td><td>When applicable, the minimum and maxi-mum values of the parameter are shown in the Min and Max.</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>
 
 **Table 1: Legend Table -** (continued)
 
-|**Legend**|**Description**|**Further information**|
-|---|---|---|
-|9|_Unit_|When applicable, the unit of the parameter<br>is shown in the_Unit_field.|
-|10|_Number_|The identifier for each parameter. The iden-<br>tifier is independent and decoupled from<br>the parameter index values, and is unique<br>per option.|
-|11|_Help_|Click the_?_button to see a description<br>about the parameter.|
-|12|_Favorites (star)_|Clicking the_Favorites_icon adds the para-<br>meter to Favorites.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Legend</strong></th><th><strong>Description</strong></th><th><strong>Further information</strong></th></tr>
+<tr><td>9</td><td>Unit</td><td>When applicable, the unit of the parameter is shown in the Unit field.</td></tr>
+<tr><td>10</td><td>Number</td><td>The identifier for each parameter. The iden-tifier is independent and decoupled from the parameter index values, and is unique per option.</td></tr>
+<tr><td>11</td><td>Help</td><td>Click the ? button to see a description about the parameter.</td></tr>
+<tr><td>12</td><td>Favorites (star)</td><td>Clicking the Favorites icon adds the para-meter to Favorites.</td></tr>
+</table>
+</div>
 
 ## 2.5 PC Control: Operating the Drive Using MyDrive® Insight
 
@@ -200,15 +206,18 @@ The following table describes the Datalogger settings:
 
 **Table 2: Datalogger Settings Fields**
 
-|**Field name**|**Field description**|
-|---|---|
-|Sample time (ms)|Set the frequency of the datalogger captures. Enter a sample<br>time in ms.|
-|Window time (s)|Define the length of a capture, or the size of the capture win-<br>dow. Enter the window time in seconds.<br>High sample rates and large capture times that result in large<br>capture files may be rejected when the configuration is ap-<br>plied.|
-|Storage|Select the location to which datalogger capture files are<br>stored. Available selections are:<br>l<br>**RAM**: Files are stored to the RAM of the drive.<br>l<br>**Flash**: Files are stored to the flash of the drive.|
-|Trigger position (s)|Adjust the slider to set the position of the trigger in the cap-<br>ture window. Setting the trigger position to 0 means the dat-<br>alogger capture starts at the time of the trigger. Setting a<br>larger value means that the datalogger capture starts before<br>the trigger has occurred.|
-|Trigger type|Following are the trigger types:<br>l<br>**No trigger**(manual trigger only).<br>l<br>**Equal**triggers when the value of the trigger source<br>variable is equal to trigger level 1.<br>l<br>**Not equal**triggers when the value of the trigger source<br>variable is not equal to trigger level 1.<br>l<br>**Greater than**triggers when the value of the trigger source<br>variable is greater than trigger level 1.<br>l<br>**Greater than or equal to**triggers when the value of the<br>trigger source variable is greater than or equal to trigger<br>level 1.<br>l<br>**Less than**triggers when the value of the trigger source<br>variable is less than trigger level 1.<br>l<br>**Less than or equal to**triggers when the value of the<br>trigger source variable is less than or equal to trigger level<br>1.<br>l<br>**Rising edge**triggers when the value of the trigger source<br>variable rises above trigger level 1. If the trigger source is<br>already above trigger level 1, the trigger must first drop<br>below the trigger level.<br>l<br>**Falling edge**triggers when the value of the trigger source<br>variable falls below trigger level 1. If the trigger source<br>is already below trigger level 1, the trigger must first rise<br>above the trigger level.|
-|Trigger level 1|Defines the trigger level associated with the defined trigger<br>type.|
-|File name|Name of the file for datalogger capture.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Field description</strong></th></tr>
+<tr><td>Sample time (ms)</td><td>Set the frequency of the datalogger captures. Enter a sample time in ms.</td></tr>
+<tr><td>Window time (s)</td><td>Define the length of a capture, or the size of the capture win-dow. Enter the window time in seconds.<br>High sample rates and large capture times that result in large capture files may be rejected when the configuration is ap-plied.</td></tr>
+<tr><td>Storage</td><td>Select the location to which datalogger capture files are stored. Available selections are:<br>• <strong>RAM</strong>: Files are stored to the RAM of the drive.<br>• <strong>Flash</strong>: Files are stored to the flash of the drive.</td></tr>
+<tr><td>Trigger position (s)</td><td>Adjust the slider to set the position of the trigger in the cap-ture window. Setting the trigger position to 0 means the dat-alogger capture starts at the time of the trigger. Setting a larger value means that the datalogger capture starts before the trigger has occurred.</td></tr>
+<tr><td>Trigger type</td><td>Following are the trigger types:<br>• <strong>No trigger</strong>(manual trigger only).<br>• <strong>Equal</strong>triggers when the value of the trigger source variable is equal to trigger level 1.<br>• <strong>Not equal</strong> triggers when the value of the trigger source variable is not equal to trigger level 1.<br>• <strong>Greater than</strong>triggers when the value of the trigger source variable is greater than trigger level 1.<br>• <strong>Greater than or equal to</strong> triggers when the value of the trigger source variable is greater than or equal to trigger level 1.<br>• <strong>Less than</strong>triggers when the value of the trigger source variable is less than trigger level 1.<br>• <strong>Less than or equal to</strong> triggers when the value of the trigger source variable is less than or equal to trigger level 1.<br>• <strong>Rising edge</strong>triggers when the value of the trigger source variable rises above trigger level 1. If the trigger source is already above trigger level 1, the trigger must first drop below the trigger level.<br>• <strong>Falling edge</strong>triggers when the value of the trigger source variable falls below trigger level 1. If the trigger source<br>is already below trigger level 1, the trigger must first rise above the trigger level.</td></tr>
+<tr><td>Trigger level 1</td><td>Defines the trigger level associated with the defined trigger type.</td></tr>
+<tr><td>File name</td><td>Name of the file for datalogger capture.</td></tr>
+</table>
+</div>
 
 <span id="page-15"></span>
 

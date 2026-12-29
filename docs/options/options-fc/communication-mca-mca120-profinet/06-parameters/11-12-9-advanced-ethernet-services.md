@@ -2,132 +2,180 @@
 
 ### 12-90 Cable Diagnostics
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enables/disables the advanced cable diagnosis function. If enabled, the distance to cable errors can be read out in parameter 12-93 Cable Error Length. The parameter resumes to the default setting [0] Disable after the diagnostics have finished.
 
 NOTE: The cable diagnostics function is only issued on ports where there is no link (see parameter 12-10 Link Status).
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled||
-|[1]|Enabled||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Enabled</td><td></td></tr>
+</table>
+</div>
 
 ### 12-91 Auto Cross Over
 
-|**Default value:**|[1] Enabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Enabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Disabling of the auto-crossover function requires crossed Ethernet cables for daisy-chaining the options.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Disabled||
-|[1]*|Enabled||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Enabled</td><td></td></tr>
+</table>
+</div>
 
 ### 12-92 IGMP Snooping
 
-|**Default value:**|[1] Enabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Enabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enabling the IGMP snooping function prevents flooding of the Ethernet protocol stack. Multicast packets are only forwarded to ports that are a member of the multicast group.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Disabled|The IGMP snooping function is disabled.|
-|[1]*|Enabled|The IGMP snooping function is enabled.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td>The IGMP snooping function is disabled.</td></tr>
+<tr><td>[1]*</td><td>Enabled</td><td>The IGMP snooping function is enabled.</td></tr>
+</table>
+</div>
 
 ### 12-93 Cable Error Length
 
-|**Default value:**<br>0|**Parameter type:**<br>Array [2]|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Array [2]</td></tr>
+</table>
+</div>
 
 <span id="page-94"></span>
 
-|**Setup:**|1 setup|**Conversion index:**|0|
-|---|---|---|---|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 If cable diagnostics is enabled in parameter 12-90 Cable Diagnostic, the built-in switch is possible via time domain reflectometry (TDR). This is a measurement technique which detects common cabling problems such as open circuits, short circuits, and impedance mismatches or breaks in transmission cables. The distance from the option to the error is shown in meters with an accuracy of ±2 m (6.6 ft). The value 0 means no errors detected.
 
 ### 12-94 Broadcast Storm Protection
 
-|**Default value:**|-1%|**Parameter type:**|Range, -1 - 20%|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Int8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>-1%</td><td><strong>Parameter type:</strong></td><td>Range, -1 - 20%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The built-in switch is capable of protecting the switch system from receiving too many broadcast packages, which can use up network resources. The value indicates a percentage of the total bandwidth that is allowed for broadcast messages. Example: OFF means that the filter is disabled - all broadcast messages are passed through. The value 0% means that no broadcast messages are passed through. A value of 10% means that 10% of the total bandwidth is allowed for broadcast messages. If the amount of broadcast messages exceeds the 10% threshold, they are blocked.
 
 ### 12-95 Inactivity Timeout
 
-|**Default value:**|120|**Parameter type:**|Range, 0 - 3600|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>120</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 3600</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Applies to parameter 12-94 Broadcast Storm Protection, if the broadcast storm protection also includes multicast telegrams.
 
 ### 12-96 Port Config
 
-|**Default value:**|–<sup>(1)(1)</sup>|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–<sup>(1)(1)</sup></td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 _1) In VLT® HVAC Drive FC 102, the default value is [0] Normal._
 
 Enable or disable the port-mirroring function. The function is used for troubleshooting with a network analyzer tool.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Normal/Disable||
-|[1]|Mirror port 1 to 2||
-|[2]|Mirror port 2 to 1||
-|[10]|Port 1 disabled||
-|[11]|Port 2 disabled||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Normal/Disable</td><td></td></tr>
+<tr><td>[1]</td><td>Mirror port 1 to 2</td><td></td></tr>
+<tr><td>[2]</td><td>Mirror port 2 to 1</td><td></td></tr>
+<tr><td>[10]</td><td>Port 1 disabled</td><td></td></tr>
+<tr><td>[11]</td><td>Port 2 disabled</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-95"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[254]|Mirror int. port to 1|NOTE:This option is only available in FC 202.|
-|[255]|Mirror int. port to 2|NOTE:This option is only available in FC 202.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[254]</td><td>Mirror int. port to 1</td><td>NOTE: This option is only available in FC 202.</td></tr>
+<tr><td>[255]</td><td>Mirror int. port to 2</td><td>NOTE: This option is only available in FC 202.</td></tr>
+</table>
+</div>
 
 ### 12-97 QoS Priority
 
-|**Default value:**|Size related|**Parameter type:**|Array [7]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Int8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [7]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Each index sets the DSCP value of different types of QoS prioritized messages.
 
 **Table 28: Parameter Index**
 
-|**Index**|**Value**|
-|---|---|
-|[0]|59|
-|[1]|47|
-|[2]|55|
-|[3]|47|
-|[4]|43|
-|[5]|31|
-|[6]|27|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>[0]</td><td>59</td></tr>
+<tr><td>[1]</td><td>47</td></tr>
+<tr><td>[2]</td><td>55</td></tr>
+<tr><td>[3]</td><td>47</td></tr>
+<tr><td>[4]</td><td>43</td></tr>
+<tr><td>[5]</td><td>31</td></tr>
+<tr><td>[6]</td><td>27</td></tr>
+</table>
+</div>
 
 ### 12-98 Interface Counters
 
-|**Default value:**|4000<sup>(1)(1)</sup>|**Parameter type:**|Readout, Array [20]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>4000<sup>(1)(1)</sup></td><td><strong>Parameter type:</strong></td><td>Readout, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 _1) For VLT® HVAC Drive FC 102, the default value is 0._
 
@@ -135,47 +183,59 @@ This parameter is read-only. Advanced interface counters from a built-in switch 
 
 **Table 29: Parameter Indices**
 
-|**Index**|**Description**|
-|---|---|
-|[0]|Octet received on the interface.|
-|[1]|Unicast packets received on the interface.|
-|[2]|Non-unicast packets received on the interface|
-|[3]|Inbound packets received on the interface, but discarded.|
-|[4]|Inbound packets that contain errors.|
-|[5]|Incound packets with unknown protocol.|
-|[6]|Octet sent on the interface.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Octet received on the interface.</td></tr>
+<tr><td>[1]</td><td>Unicast packets received on the interface.</td></tr>
+<tr><td>[2]</td><td>Non-unicast packets received on the interface</td></tr>
+<tr><td>[3]</td><td>Inbound packets received on the interface, but discarded.</td></tr>
+<tr><td>[4]</td><td>Inbound packets that contain errors.</td></tr>
+<tr><td>[5]</td><td>Incound packets with unknown protocol.</td></tr>
+<tr><td>[6]</td><td>Octet sent on the interface.</td></tr>
+</table>
+</div>
 
 <span id="page-96"></span>
 
 **Table 29: Parameter Indices -** (continued)
 
-|**Index**|**Description**|
-|---|---|
-|[7]|Unicast packets sent on the interface.|
-|[8]|Non-unicast packets sent on the interface.|
-|[9]|Outbound packets discarded.|
-|[10]|Outbound packets that contain errors.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[7]</td><td>Unicast packets sent on the interface.</td></tr>
+<tr><td>[8]</td><td>Non-unicast packets sent on the interface.</td></tr>
+<tr><td>[9]</td><td>Outbound packets discarded.</td></tr>
+<tr><td>[10]</td><td>Outbound packets that contain errors.</td></tr>
+</table>
+</div>
 
 ### 12-99 Media Counters
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [10]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [10]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter is read-only. Advanced interface counters from a built-in switch can be used for low-level troubleshooting. The parameter shows a sum of port 1 + port 2.
 
 **Table 30: Parameter Indices**
 
-|**Index**|**Description**|
-|---|---|
-|[0]|Alignment errors|
-|[1]|FCS errors|
-|[2]|Single collisions|
-|[3]|Multiple collisions|
-|[4]|SQE test errors|
-|[5]|Deferred transmissions|
-|[6]|Late collisions|
-|[7]|Excessive collisions|
-|[8]|MAC transmit errors|
-|[9]|Carrier sense errors|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Alignment errors</td></tr>
+<tr><td>[1]</td><td>FCS errors</td></tr>
+<tr><td>[2]</td><td>Single collisions</td></tr>
+<tr><td>[3]</td><td>Multiple collisions</td></tr>
+<tr><td>[4]</td><td>SQE test errors</td></tr>
+<tr><td>[5]</td><td>Deferred transmissions</td></tr>
+<tr><td>[6]</td><td>Late collisions</td></tr>
+<tr><td>[7]</td><td>Excessive collisions</td></tr>
+<tr><td>[8]</td><td>MAC transmit errors</td></tr>
+<tr><td>[9]</td><td>Carrier sense errors</td></tr>
+</table>
+</div>

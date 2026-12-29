@@ -26,18 +26,21 @@ There are 3 LEDs (X1, X2, and ST) on the top right corner of the control panel. 
 
 **Table 52: Fieldbus Indicator LED Functions**
 
-|**LED label**|**Status**|**LED pattern**|**Description**|
-|---|---|---|---|
-|X1|Infrequent good communication|Flashing green|No active RS-485 connections.|
-||Communication is good|Solid green|RS-485 connection active.|
-||No communication|Off|There is no communication, or no serial communica-<br>tion on the UART port.|
-||Intermittent problems|Flashing red|Received more error bytes compared to valid bytes.|
-||Wrong configuration|Steady red|Wrong serial configuration, for example, because of<br>a baud rate mismatch or parity mismatch.|
-|ST|No communication|Off|There is no communication, for example, because of<br>a broken cable.|
-||Infrequent valid Modbus RTU frames|Green blink|Infrequent valid Modbus RTU frames received.|
-||Frequent valid Modbus RTU frames.|Green|Frequent valid Modbus RTU frames received.|
-||Invalid Modbus RTU request|Flashing red|Invalid Modbus request, for example, because the<br>entity does not exist, the function code is not sup-<br>ported, or access is denied.|
-||Dropped Modbus RTU frames|Steady red|Dropped Modbus frames, for example, because of a<br>CRC error, invalid length, or an RTU framing error.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LED label</strong></th><th><strong>Status</strong></th><th><strong>LED pattern</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="5">X1</td><td>Infrequent good communication</td><td>Flashing green</td><td>No active RS-485 connections.</td></tr>
+<tr><td>Communication is good</td><td>Solid green</td><td>RS-485 connection active.</td></tr>
+<tr><td>No communication</td><td>Off</td><td>There is no communication, or no serial communica-tion on the UART port.</td></tr>
+<tr><td>Intermittent problems</td><td>Flashing red</td><td>Received more error bytes compared to valid bytes.</td></tr>
+<tr><td>Wrong configuration</td><td>Steady red</td><td>Wrong serial configuration, for example, because of a baud rate mismatch or parity mismatch.</td></tr>
+<tr><td rowspan="5">ST</td><td>No communication</td><td>Off</td><td>There is no communication, for example, because of a broken cable.</td></tr>
+<tr><td>Infrequent valid Modbus RTU frames</td><td>Green blink</td><td>Infrequent valid Modbus RTU frames received.</td></tr>
+<tr><td>Frequent valid Modbus RTU frames.</td><td>Green</td><td>Frequent valid Modbus RTU frames received.</td></tr>
+<tr><td>Invalid Modbus RTU request</td><td>Flashing red</td><td>Invalid Modbus request, for example, because the entity does not exist, the function code is not sup-ported, or access is denied.</td></tr>
+<tr><td>Dropped Modbus RTU frames</td><td>Steady red</td><td>Dropped Modbus frames, for example, because of a CRC error, invalid length, or an RTU framing error.</td></tr>
+</table>
+</div>
 
 ## 6.3 Diagnostic Counters
 
@@ -47,12 +50,15 @@ The counters monitor the status on the UART level and not in the module level.
 
 **Table 53: UART Diagnostic Counters**
 
-|**Counter name**|**Description**|
-|---|---|
-|RxByteCounter|Total count of all received bytes|
-|TxByteCounter|Total count of all transmitted bytes.|
-|RxDataFormatErrorCounter|Total count of all received data format error bytes.|
-|RxFifoOverflowCounter|Total count of all received overflow bytes.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Counter name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>RxByteCounter</td><td>Total count of all received bytes</td></tr>
+<tr><td>TxByteCounter</td><td>Total count of all transmitted bytes.</td></tr>
+<tr><td>RxDataFormatErrorCounter</td><td>Total count of all received data format error bytes.</td></tr>
+<tr><td>RxFifoOverflowCounter</td><td>Total count of all received overflow bytes.</td></tr>
+</table>
+</div>
 
 <span id="page-46"></span>
 

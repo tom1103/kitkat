@@ -20,47 +20,59 @@ Les puissances indiquées du Tableau 10.25 au Tableau 10.36 aux tensions secteur
 
 ### Résultats des essais pour 380–480 V
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|110–160 (150–250)|30 (98)|500|0,26|1180|2109|
-||150 (492)|500|0,21|1423|3087|
-||300 (984)|500|0,56|1557|1032|
-|200–315 (300–450)|30 (98)|500|0,63|1116|843|
-||150 (492)|500|0,80|1028|653|
-||300 (984)|500|0,71|835|651|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="3">110–160 (150–250)</td><td>30 (98)</td><td>500</td><td>0,26</td><td>1180</td><td>2109</td></tr>
+<tr><td>150 (492)</td><td>500</td><td>0,21</td><td>1423</td><td>3087</td></tr>
+<tr><td>300 (984)</td><td>500</td><td>0,56</td><td>1557</td><td>1032</td></tr>
+<tr><td rowspan="3">200–315 (300–450)</td><td>30 (98)</td><td>500</td><td>0,63</td><td>1116</td><td>843</td></tr>
+<tr><td>150 (492)</td><td>500</td><td>0,80</td><td>1028</td><td>653</td></tr>
+<tr><td>300 (984)</td><td>500</td><td>0,71</td><td>835</td><td>651</td></tr>
+</table>
+</div>
 
 **Tableau 10.25 Résultats des essais dU/dt NEMA pour D1h–D8h avec câbles non blindés et sans filtre de sortie, 380–480 V**
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|110–160 (150–250)|30 (98)|500|0,71|1180|1339|
-||150 (492)|500|0,76|1423|1497|
-||300 (984)|500|0,91|1557|1370|
-|200–315 (300–450)|30 (98)|500|1,10|1116|815|
-||150 (492)|500|2,53|1028|321|
-||300 (984)|500|1,29|835|517|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="3">110–160 (150–250)</td><td>30 (98)</td><td>500</td><td>0,71</td><td>1180</td><td>1339</td></tr>
+<tr><td>150 (492)</td><td>500</td><td>0,76</td><td>1423</td><td>1497</td></tr>
+<tr><td>300 (984)</td><td>500</td><td>0,91</td><td>1557</td><td>1370</td></tr>
+<tr><td rowspan="3">200–315 (300–450)</td><td>30 (98)</td><td>500</td><td>1,10</td><td>1116</td><td>815</td></tr>
+<tr><td>150 (492)</td><td>500</td><td>2,53</td><td>1028</td><td>321</td></tr>
+<tr><td>300 (984)</td><td>500</td><td>1,29</td><td>835</td><td>517</td></tr>
+</table>
+</div>
 
 **Tableau 10.26 Résultats des essais dU/dt CEI pour D1h–D8h avec câbles non blindés et sans filtre de sortie, 380–480 V**
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|110–160 (150–250)|30 (98)|500|–|–|–|
-||150 (492)|500|0,28|1418|2105|
-||300 (984)|500|0,21|1530|2450|
-|200–315 (300–450)|30 (98)|500|–|–|–|
-||150 (492)|500|0,23|1261|2465|
-||300 (984)|500|0,96|1278|597|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="3">110–160 (150–250)</td><td>30 (98)</td><td>500</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>500</td><td>0,28</td><td>1418</td><td>2105</td></tr>
+<tr><td>300 (984)</td><td>500</td><td>0,21</td><td>1530</td><td>2450</td></tr>
+<tr><td rowspan="3">200–315 (300–450)</td><td>30 (98)</td><td>500</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>500</td><td>0,23</td><td>1261</td><td>2465</td></tr>
+<tr><td>300 (984)</td><td>500</td><td>0,96</td><td>1278</td><td>597</td></tr>
+</table>
+</div>
 
 **Tableau 10.27 Résultats des essais dU/dt NEMA pour D1h–D8h avec câbles blindés et sans filtre de sortie, 380–480 V**
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|110–160 (150–250)|30 (98)|500|–|–|–|
-||150 (492)|500|0,66|1418|1725|
-||300 (984)|500|0,96|1530|1277|
-|200–315 (300–450)|30 (98)|500|–|–|–|
-||150 (492)|500|0,56|1261|1820|
-||300 (984)|500|0,78|1278|1295|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="3">110–160 (150–250)</td><td>30 (98)</td><td>500</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>500</td><td>0,66</td><td>1418</td><td>1725</td></tr>
+<tr><td>300 (984)</td><td>500</td><td>0,96</td><td>1530</td><td>1277</td></tr>
+<tr><td rowspan="3">200–315 (300–450)</td><td>30 (98)</td><td>500</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>500</td><td>0,56</td><td>1261</td><td>1820</td></tr>
+<tr><td>300 (984)</td><td>500</td><td>0,78</td><td>1278</td><td>1295</td></tr>
+</table>
+</div>
 
 **Tableau 10.28 Résultats des essais dU/dt CEI pour D1h–D8h avec câbles blindés et sans filtre de sortie, 380–480 V**
 
@@ -70,25 +82,31 @@ Les puissances indiquées du Tableau 10.25 au Tableau 10.36 aux tensions secteur
 
 NEMA ne fournit pas les résultats dU/dt pour 690 V.
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|75–160 (75–200)|30 (98)|690|–|–|–|
-||150 (492)|690|1,11|2135|1535|
-||300 (984)|690|1,28|2304|1433|
-|200–400 (250–400)|30 (98)|690|–|–|–|
-||150 (492)|690|0,42|996|1885|
-||300 (984)|690|1,38|2163|1253|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="3">75–160 (75–200)</td><td>30 (98)</td><td>690</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>690</td><td>1,11</td><td>2135</td><td>1535</td></tr>
+<tr><td>300 (984)</td><td>690</td><td>1,28</td><td>2304</td><td>1433</td></tr>
+<tr><td rowspan="3">200–400 (250–400)</td><td>30 (98)</td><td>690</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>690</td><td>0,42</td><td>996</td><td>1885</td></tr>
+<tr><td>300 (984)</td><td>690</td><td>1,38</td><td>2163</td><td>1253</td></tr>
+</table>
+</div>
 
 **Tableau 10.29 Résultats des essais dU/dt CEI pour D1h–D8h avec câbles non blindés et sans filtre de sortie, 525–690 V**
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|75–160 (75–200)|30 (98)|690|–|–|–|
-||150 (492)|690|1,03|2045|1590|
-||300 (984)|690|1,41|2132|1217|
-|200–400 (250–400)|30 (98)|690|–|–|–|
-||150 (492)|690|1,00|2022|1617|
-||300 (984)|690|1,15|2097|1459|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="3">75–160 (75–200)</td><td>30 (98)</td><td>690</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>690</td><td>1,03</td><td>2045</td><td>1590</td></tr>
+<tr><td>300 (984)</td><td>690</td><td>1,41</td><td>2132</td><td>1217</td></tr>
+<tr><td rowspan="3">200–400 (250–400)</td><td>30 (98)</td><td>690</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>690</td><td>1,00</td><td>2022</td><td>1617</td></tr>
+<tr><td>300 (984)</td><td>690</td><td>1,15</td><td>2097</td><td>1459</td></tr>
+</table>
+</div>
 
 **Tableau 10.30 Résultats des essais dU/dt CEI pour D1h–D8h avec câbles blindés et sans filtre de sortie, 525–690 V**
 
@@ -96,53 +114,65 @@ NEMA ne fournit pas les résultats dU/dt pour 690 V.
 
 ### Résultats des essais pour 380–480 V
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|355–450 (500–600)|5 (16)|460|0,23|1038|2372|
-||30 (98)|460|0,72|1061|644|
-||150 (492)|460|0,46|1142|1160|
-||300 (984)|460|1,84|1244|283|
-|500–560 (650–750)|5 (16)|460|0,42|1042|1295|
-||30 (98)|460|0,57|1200|820|
-||150 (492)|460|0,63|1110|844|
-||300 (984)|460|2,21|1175|239|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="4">355–450 (500–600)</td><td>5 (16)</td><td>460</td><td>0,23</td><td>1038</td><td>2372</td></tr>
+<tr><td>30 (98)</td><td>460</td><td>0,72</td><td>1061</td><td>644</td></tr>
+<tr><td>150 (492)</td><td>460</td><td>0,46</td><td>1142</td><td>1160</td></tr>
+<tr><td>300 (984)</td><td>460</td><td>1,84</td><td>1244</td><td>283</td></tr>
+<tr><td rowspan="4">500–560 (650–750)</td><td>5 (16)</td><td>460</td><td>0,42</td><td>1042</td><td>1295</td></tr>
+<tr><td>30 (98)</td><td>460</td><td>0,57</td><td>1200</td><td>820</td></tr>
+<tr><td>150 (492)</td><td>460</td><td>0,63</td><td>1110</td><td>844</td></tr>
+<tr><td>300 (984)</td><td>460</td><td>2,21</td><td>1175</td><td>239</td></tr>
+</table>
+</div>
 
 **Tableau 10.31 Résultats des essais dU/dt NEMA pour E1h–E4h avec câbles non blindés et sans filtre de sortie, 380–480 V**
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|355–450 (500–600)|5 (16)|460|0,33|1038|2556|
-||30 (98)|460|1,27|1061|668|
-||150 (492)|460|0,84|1142|1094|
-||300 (984)|460|2,25|1244|443|
-|500–560 (650–750)|5 (16)|460|0,53|1042|1569|
-||30 (98)|460|1,22|1200|1436|
-||150 (492)|460|0,90|1110|993|
-||300 (984)|460|2,29|1175|411|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="4">355–450 (500–600)</td><td>5 (16)</td><td>460</td><td>0,33</td><td>1038</td><td>2556</td></tr>
+<tr><td>30 (98)</td><td>460</td><td>1,27</td><td>1061</td><td>668</td></tr>
+<tr><td>150 (492)</td><td>460</td><td>0,84</td><td>1142</td><td>1094</td></tr>
+<tr><td>300 (984)</td><td>460</td><td>2,25</td><td>1244</td><td>443</td></tr>
+<tr><td rowspan="4">500–560 (650–750)</td><td>5 (16)</td><td>460</td><td>0,53</td><td>1042</td><td>1569</td></tr>
+<tr><td>30 (98)</td><td>460</td><td>1,22</td><td>1200</td><td>1436</td></tr>
+<tr><td>150 (492)</td><td>460</td><td>0,90</td><td>1110</td><td>993</td></tr>
+<tr><td>300 (984)</td><td>460</td><td>2,29</td><td>1175</td><td>411</td></tr>
+</table>
+</div>
 
 **Tableau 10.32 Résultats des essais dU/dt CEI pour E1h–E4h avec câbles non blindés et sans filtre de sortie, 380–480 V**
 
 <span id="page-179"></span>
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|355–450 (500–600)|5 (16)|460|0,17|1017|3176|
-||30 (98)|460|–|–|–|
-||150 (492)|460|0,41|1268|1311|
-|500–560 (650–750)|5 (16)|460|0,17|1042|3126|
-||30 (98)|460|–|–|–|
-||150 (492)|460|0,22|1233|2356|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="3">355–450 (500–600)</td><td>5 (16)</td><td>460</td><td>0,17</td><td>1017</td><td>3176</td></tr>
+<tr><td>30 (98)</td><td>460</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>460</td><td>0,41</td><td>1268</td><td>1311</td></tr>
+<tr><td rowspan="3">500–560 (650–750)</td><td>5 (16)</td><td>460</td><td>0,17</td><td>1042</td><td>3126</td></tr>
+<tr><td>30 (98)</td><td>460</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>460</td><td>0,22</td><td>1233</td><td>2356</td></tr>
+</table>
+</div>
 
 **Tableau 10.33 Résultats des essais dU/dt NEMA pour E1h–E4h avec câbles blindés et sans filtre de sortie, 380–480 V**
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|355–450 (500–600)|5 (16)|460|0,26|1017|3128|
-||30 (98)|460|–|–|–|
-||150 (492)|460|0,70|1268|1448|
-|500–560 (650–750)|5 (16)|460|0,27|1042|3132|
-||30 (98)|460|–|–|–|
-||150 (492)|460|0,52|1233|1897|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="3">355–450 (500–600)</td><td>5 (16)</td><td>460</td><td>0,26</td><td>1017</td><td>3128</td></tr>
+<tr><td>30 (98)</td><td>460</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>460</td><td>0,70</td><td>1268</td><td>1448</td></tr>
+<tr><td rowspan="3">500–560 (650–750)</td><td>5 (16)</td><td>460</td><td>0,27</td><td>1042</td><td>3132</td></tr>
+<tr><td>30 (98)</td><td>460</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>150 (492)</td><td>460</td><td>0,52</td><td>1233</td><td>1897</td></tr>
+</table>
+</div>
 
 **Tableau 10.34 Résultats des essais dU/dt CEI pour E1h–E4h avec câbles blindés et sans filtre de sortie, 380–480 V**
 
@@ -178,24 +208,30 @@ Ces valeurs reflètent un fonctionnement en état stable et à la plage de tensi
 
 NEMA ne fournit pas les résultats dU/dt pour 690 V.
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|450–630 (450–650)|30 (98)|690|0,37|1625|3494|
-||50 (164)|690|0,86|2030|1895|
-|710–800 (750–950)|5 (16)|690|0,25|1212|3850|
-||20 (65)|690|0,33|1525|3712|
-||50 (164)|690|0,82|2040|1996|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="2">450–630 (450–650)</td><td>30 (98)</td><td>690</td><td>0,37</td><td>1625</td><td>3494</td></tr>
+<tr><td>50 (164)</td><td>690</td><td>0,86</td><td>2030</td><td>1895</td></tr>
+<tr><td rowspan="3">710–800 (750–950)</td><td>5 (16)</td><td>690</td><td>0,25</td><td>1212</td><td>3850</td></tr>
+<tr><td>20 (65)</td><td>690</td><td>0,33</td><td>1525</td><td>3712</td></tr>
+<tr><td>50 (164)</td><td>690</td><td>0,82</td><td>2040</td><td>1996</td></tr>
+</table>
+</div>
 
 **Tableau 10.35 Résultats des essais dU/dt CEI pour E1h–E4h avec câbles non blindés et sans filtre de sortie, 525–690 V**
 
-|**Puissance [kW (HP)]**|**Câble [m (pi)]**|**Tension secteur**<br>**[V]**|**Temps de montée**<br>**[**µ**s]**|**Pic de tension [V]**|**dU/dt [V/**µ**s]**|
-|---|---|---|---|---|---|
-|450–630 (450–650)|5 (16)|690|0,23|1450|5217|
-||48 (157)|690|0,38|1637|3400|
-||150 (492)|690|0,94|1762|1502|
-|710–800 (750–950)|5 (16)|690|0,26|1262|3894|
-||48 (157)|690|0,46|1625|2826|
-||150 (492)|690|0,94|1710|1455|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Câble [m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>µ<strong>s]</strong></th><th><strong>Pic de tension [V]</strong></th><th><strong>dU/dt [V/</strong>µ<strong>s]</strong></th></tr>
+<tr><td rowspan="3">450–630 (450–650)</td><td>5 (16)</td><td>690</td><td>0,23</td><td>1450</td><td>5217</td></tr>
+<tr><td>48 (157)</td><td>690</td><td>0,38</td><td>1637</td><td>3400</td></tr>
+<tr><td>150 (492)</td><td>690</td><td>0,94</td><td>1762</td><td>1502</td></tr>
+<tr><td rowspan="3">710–800 (750–950)</td><td>5 (16)</td><td>690</td><td>0,26</td><td>1262</td><td>3894</td></tr>
+<tr><td>48 (157)</td><td>690</td><td>0,46</td><td>1625</td><td>2826</td></tr>
+<tr><td>150 (492)</td><td>690</td><td>0,94</td><td>1710</td><td>1455</td></tr>
+</table>
+</div>
 
 **Tableau 10.36 Résultats des essais dU/dt CEI pour E1h–E4h avec câbles blindés et sans filtre de sortie, 525–690 V**
 

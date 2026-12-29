@@ -4,11 +4,14 @@
 
 La carte PROFIBUS prend en charge des diagnostics externes. Le télégramme suivant est envoyé au maître si le démarreur progressif s'arrête ou si un paramètre est modifié au niveau du démarreur progressif.
 
-|**Octet**|**Détail**|
-|---|---|
-|0|Longueur de diagnostic utilisateur (toujours régler = 3)|
-|1|Code d'arrêt|
-|2|Numéro de paramètre modifié|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Détail</strong></th></tr>
+<tr><td>0</td><td>Longueur de diagnostic utilisateur (toujours régler = 3)</td></tr>
+<tr><td>1</td><td>Code d'arrêt</td></tr>
+<tr><td>2</td><td>Numéro de paramètre modifié</td></tr>
+</table>
+</div>
 
 ### 5.1.1 Code d'arrêt PROFIBUS
 

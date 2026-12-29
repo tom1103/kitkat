@@ -2,16 +2,19 @@
 
 ## 5.1 Abbreviations
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|EMC|Electromagnetic compatibility|
-|I/O|Input/output|
-|IP|Internet protocol|
-|LCP|Local control panel|
-|LED|Light-emitting diode|
-|PC|Personal computer|
-|PLC|Programmable logic controller|
-|s|Second|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>I/O</td><td>Input/output</td></tr>
+<tr><td>IP</td><td>Internet protocol</td></tr>
+<tr><td>LCP</td><td>Local control panel</td></tr>
+<tr><td>LED</td><td>Light-emitting diode</td></tr>
+<tr><td>PC</td><td>Personal computer</td></tr>
+<tr><td>PLC</td><td>Programmable logic controller</td></tr>
+<tr><td>s</td><td>Second</td></tr>
+</table>
+</div>
 
 ## 5.2 Conventions
 

@@ -36,14 +36,23 @@ La CEM du variateur a été testée avec un câble d'une longueur donnée. Racco
 
 Lorsque des variateurs sont utilisés avec des filtres sinus pour réduire le bruit acoustique d'un moteur, la fréquence de commutation doit être réglée conformément aux instructions du paramétre 14-01 Fréq. commut..
 
-|**Borne**|**96**|**97**|**98**|**99**|**Description**|
-|---|---|---|---|---|---|
-||U|V|W|PE<sup>1)</sup>|Tension du moteur 0 à<br>100 % de la tension secteur.<br>3 fils hors du moteur.|
-||U1|V1|W1|PE<sup>1)</sup>|Raccordement en triangle.|
-||W2|U2|V2|PE<sup>1)</sup>|6 fils hors du moteur.|
-||U1|V1|W1|PE<sup>1)</sup>|Raccordement en étoile U2,|
-||||||V2, W2|
-||||||U2, V2 et W2 à intercon-<br>necter séparément.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="5"><strong>Borne</strong></th><th><strong>96</strong></th><th><strong>97</strong></th><th><strong>98</strong></th><th><strong>99</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>U</td><td>V</td><td>W</td><td>PE<sup>1)</sup></td><td>Tension du moteur 0 à<br>100 % de la tension secteur. 3 ﬁls hors du moteur.</td></tr>
+<tr><td>U1</td><td>V1</td><td>W1</td><td>PE<sup>1)</sup></td><td>Raccordement en triangle.</td></tr>
+<tr><td>W2</td><td>U2</td><td>V2</td><td>PE<sup>1)</sup></td><td>6 ﬁls hors du moteur.</td></tr>
+<tr><td>U1</td><td>V1</td><td>W1</td><td>PE<sup>1)</sup></td><td>Raccordement en étoile U2, V2, W2<br>U2, V2 et W2 à intercon-necter séparément.</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="4">U2 V2 W2 U1 V1 W1</td></tr>
+<tr><td>FC</td><td></td><td></td><td></td></tr>
+<tr><td colspan="4">96 97 98</td></tr>
+</table>
+</div>
 
 **Tableau 10.1 Raccordement du câble du moteur**
 

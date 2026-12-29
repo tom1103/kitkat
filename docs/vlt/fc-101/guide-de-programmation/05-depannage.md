@@ -32,83 +32,97 @@ Le Tableau 23 définit si un avertissement précède une alarme et si le variate
 
 **Tableau 23: Liste des codes d’alarme/avertissement**
 
-|**N° défaut**|**Numéro**<br>**de bit**<br>**d’avertisse**<br>**ment/**<br>**alarme**|**Texte de défaut**|**Avertisse**<br>**ment**|**Alarme**|**Alarme**<br>**verrouil**<br>**lée**|**Cause du problème**|
-|---|---|---|---|---|---|---|
-|2|16|Live Zero Error|X|X|–|Le signal sur la borne 53 ou 54 est deux fois moins<br>important que la valeur définie auparamètre 6-10<br>Terminal 53 Low Voltage, auparamètre 6-12 Terminal<br>53 Low Current, auparamètre 6-20 Terminal 54 Low<br>Voltage, ou auparamètre 6-22 Terminal 54 Low<br>Current. Voir aussi legroupe de paramètres 6-0*<br>Analog I/O Mode.|
-|3|15/72|No Motor|X|X|–|Aucun moteur n’est connecté à la sortie du variateur.|
-|4|14|Mains Ph. Loss|X|X|X|Absence de l’une des phases réseau ou fluctuations<br>trop importantes de la tension. Vérifier la tension<br>d’alimentation. Voir leparamètre 14-12 Fonct.sur<br>désiqui.réseau.|
-|7|11|DC overvolt|X|X|–|La tension du bus CC dépasse la limite.|
-|8|10|DC undervolt|X|X|–|La tension du bus CC chute en dessous de la limite<br>d’avertissement de tension basse.|
-|9|9|Inverter Overld.|X|X|–|Durée trop longue de charge supérieure à 100 %.|
-|10|8|Motor ETR Overld.|X|X|–|le moteur est trop chaud en raison d’une charge de<br>plus de 100 % trop longue. Voir leparamètre 1-90<br>Motor Thermal Protection.|
-|11|7|Motor Th. Overld.|X|X|–|La thermistance ou la liaison de la thermistance est<br>interrompue. Voir leparamètre 1-90 Motor Thermal<br>Protection.|
-|13|5|Over Current|X|X|X|La limite de courant de pointe de l’onduleur est dé-<br>passée.|
-|14|2|Earth Fault|X|X|X|Présence de fuite à la terre d’une phase de sortie.|
-|16|12|Short Circuit|–|X|X|Court-circuit dans le moteur ou aux bornes du mo-<br>teur.|
-|17|4|Ctrl. Word TO|X|X|–|Aucune communication avec le variateur. Voir le<br>groupe de paramètres 8-0* General Settings.|
-|18|42|Start Failed|–|X|–|Vitesse de fonctionnement non atteinte dans un<br>temps spécifié. Cause possible : rotor bloqué. Régler<br>leparamètre 1-78 Compressor Start Max Speed [Hz]<br>et leparamètre 1-79 Compressor Start Max Time to<br>Trippour ajuster la vitesse et le temps attendus.|
-|24|50|Fan Fault|X|X|–|Le ventilateur de refroidissement du radiateur ne<br>fonctionne pas.|
-|30|19|U phase loss|–|X|X|Phase moteur U absente. Vérifier la phase. Voir le<br>paramètre 4-58 Missing Motor Phase Function.|
-|31|20|V phase loss|–|X|X|Phase moteur V absente. Vérifier la phase. Voir le<br>paramètre 4-58 Missing Motor Phase Function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° défaut</strong></th><th><strong>Numéro</strong><br><strong>de bit d’avertisse ment/alarme</strong></th><th><strong>Texte de défaut</strong></th><th><strong>Avertisse ment</strong></th><th><strong>Alarme</strong></th><th><strong>Alarme verrouil lée</strong></th><th><strong>Cause du problème</strong></th></tr>
+<tr><td>2</td><td>16</td><td>Live Zero Error</td><td>X</td><td>X</td><td>–</td><td>Le signal sur la borne 53 ou 54 est deux fois moins important que la valeur définie au paramètre 6-10 Terminal 53 Low Voltage, au paramètre 6-12 Terminal 53 Low Current, au paramètre 6-20 Terminal 54 Low Voltage, ou au paramètre 6-22 Terminal 54 Low Current. Voir aussi le groupe de paramètres 6-0* Analog I/O Mode.</td></tr>
+<tr><td>3</td><td>15/72</td><td>No Motor</td><td>X</td><td>X</td><td>–</td><td>Aucun moteur n’est connecté à la sortie du variateur.</td></tr>
+<tr><td>4</td><td>14</td><td>Mains Ph. Loss</td><td>X</td><td>X</td><td>X</td><td>Absence de l’une des phases réseau ou fluctuations trop importantes de la tension. Vérifier la tension d’alimentation. Voir le paramètre 14-12 Fonct.sur désiqui.réseau.</td></tr>
+<tr><td>7</td><td>11</td><td>DC overvolt</td><td>X</td><td>X</td><td>–</td><td>La tension du bus CC dépasse la limite.</td></tr>
+<tr><td>8</td><td>10</td><td>DC undervolt</td><td>X</td><td>X</td><td>–</td><td>La tension du bus CC chute en dessous de la limite d’avertissement de tension basse.</td></tr>
+<tr><td>9</td><td>9</td><td>Inverter Overld.</td><td>X</td><td>X</td><td>–</td><td>Durée trop longue de charge supérieure à 100 %.</td></tr>
+<tr><td>10</td><td>8</td><td>Motor ETR Overld.</td><td>X</td><td>X</td><td>–</td><td>le moteur est trop chaud en raison d’une charge de plus de 100 % trop longue. Voir le paramètre 1-90 Motor Thermal Protection.</td></tr>
+<tr><td>11</td><td>7</td><td>Motor Th. Overld.</td><td>X</td><td>X</td><td>–</td><td>La thermistance ou la liaison de la thermistance est interrompue. Voir le paramètre 1-90 Motor Thermal Protection.</td></tr>
+<tr><td>13</td><td>5</td><td>Over Current</td><td>X</td><td>X</td><td>X</td><td>La limite de courant de pointe de l’onduleur est dé-passée.</td></tr>
+<tr><td>14</td><td>2</td><td>Earth Fault</td><td>X</td><td>X</td><td>X</td><td>Présence de fuite à la terre d’une phase de sortie.</td></tr>
+<tr><td>16</td><td>12</td><td>Short Circuit</td><td>–</td><td>X</td><td>X</td><td>Court-circuit dans le moteur ou aux bornes du mo-teur.</td></tr>
+<tr><td>17</td><td>4</td><td>Ctrl. Word TO</td><td>X</td><td>X</td><td>–</td><td>Aucune communication avec le variateur. Voir le groupe de paramètres 8-0* General Settings.</td></tr>
+<tr><td>18</td><td>42</td><td>Start Failed</td><td>–</td><td>X</td><td>–</td><td>Vitesse de fonctionnement non atteinte dans un temps spécifié. Cause possible : rotor bloqué. Régler le paramètre 1-78 Compressor Start Max Speed [Hz] et le paramètre 1-79 Compressor Start Max Time to Trip pour ajuster la vitesse et le temps attendus.</td></tr>
+<tr><td>24</td><td>50</td><td>Fan Fault</td><td>X</td><td>X</td><td>–</td><td>Le ventilateur de refroidissement du radiateur ne fonctionne pas.</td></tr>
+<tr><td>30</td><td>19</td><td>U phase loss</td><td>–</td><td>X</td><td>X</td><td>Phase moteur U absente. Vérifier la phase. Voir le paramètre 4-58 Missing Motor Phase Function.</td></tr>
+<tr><td>31</td><td>20</td><td>V phase loss</td><td>–</td><td>X</td><td>X</td><td>Phase moteur V absente. Vérifier la phase. Voir le paramètre 4-58 Missing Motor Phase Function.</td></tr>
+</table>
+</div>
 
 <span id="page-206"></span>
 
-|**N° défaut**|**Numéro**<br>**de bit**<br>**d’avertisse**<br>**ment/**<br>**alarme**|**Texte de défaut**|**Avertisse**<br>**ment**|**Alarme**|**Alarme**<br>**verrouil**<br>**lée**|**Cause du problème**|
-|---|---|---|---|---|---|---|
-|32|21|W phase loss|–|X|X|Phase moteur W absente. Vérifier la phase. Voir le<br>paramètre 4-58 Missing Motor Phase Function.|
-|36|24|Mains Failure|X|X|–|Cet avertissement/alarme n’est actif que si la ten-<br>sion d’alimentation du variateur est perdue et si le<br>paramètre 14-10 Mains Failuren’est pas réglé sur[0]<br>No Function.|
-|38|17|Internal Fault|–|X|X|Contacter le fournisseur local.|
-|44|48|Earth Fault DESAT|–|X|X|Présence fuite à la masse d’une phase de sor-<br>tie, à l’aide de la valeur duparamètre 15-31<br>InternalFaultReasonsi possible.|
-|46|33|Gate drive Voltage<br>Fault|–|X|X|Tension de commande basse. Contacter le fournis-<br>seur local.|
-|47|23|24 V Supply Low|X|X|X|L’alimentation 24 V CC est peut-être en surcharge.|
-|50|–|AMA calibration|–|X|–|Contacter le fournisseur local.|
-|51|15|AMA Unom/Inom|–|X|–|La configuration de la tension, du courant et de la<br>puissance du moteur est fausse. Vérifier les réglages.|
-|52|–|AMA low Inom|–|X|–|Le courant du moteur est trop bas. Vérifier les ré-<br>glages.|
-|53|–|AMA big motor|–|X|–|Le moteur est trop gros pour réaliser l’AMA.|
-|54|–|AMA small mot|–|X|–|Le moteur utilisé est trop petit pour réaliser l’AMA.|
-|55|–|AMA par. range|–|X|–|Les valeurs des paramètres détectés pour le moteur<br>sont hors de la plage admissible.|
-|56|–|AMA interrupt|–|X|–|L’AMA a été interrompue par l’utilisateur.|
-|57|–|AMA timeout|–|X|–|Essayer de recommencer plusieurs fois l’AMA jusqu’à<br>ce qu’elle s’exécute.|
-|58|–|AMA internal|–|X|–|Contacter le fournisseur local.|
-|59|25/57|Current Limit|X|X|–|Le courant est supérieur à la valeur duparamètre<br>4-18 Current Limit.|
-|60|44|External Interlock|–|X|–|Fonction de verrouillage externe activée. Pour re-<br>prendre un fonctionnement normal, appliquer 24 V<br>CC à la borne programmée pour le verrouillage ex-<br>terne et réinitialiser le variateur (via la communi-<br>cation série, les E/S digitales ou en appuyant sur la<br>touche [_Reset_] du LCP).|
-|69|1|Pwr. Card Temp|X|X|X|Le capteur de température de la carte de puissance<br>dépasse la limite inférieure ou supérieure.|
-|70|36|Illegal FC config|–|X|X|La carte de commande et la carte de puissance sont<br>incompatibles.|
-|79|–|Illegal PS config|X|X|–|Défaut interne. Contacter le fournisseur local.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° défaut</strong></th><th><strong>Numéro</strong><br><strong>de bit d’avertisse ment/alarme</strong></th><th><strong>Texte de défaut</strong></th><th><strong>Avertisse ment</strong></th><th><strong>Alarme</strong></th><th><strong>Alarme verrouil lée</strong></th><th><strong>Cause du problème</strong></th></tr>
+<tr><td>32</td><td>21</td><td>W phase loss</td><td>–</td><td>X</td><td>X</td><td>Phase moteur W absente. Vérifier la phase. Voir le paramètre 4-58 Missing Motor Phase Function.</td></tr>
+<tr><td>36</td><td>24</td><td>Mains Failure</td><td>X</td><td>X</td><td>–</td><td>Cet avertissement/alarme n’est actif que si la ten-sion d’alimentation du variateur est perdue et si le paramètre 14-10 Mains Failure n’est pas réglé sur [0] No Function.</td></tr>
+<tr><td>38</td><td>17</td><td>Internal Fault</td><td>–</td><td>X</td><td>X</td><td>Contacter le fournisseur local.</td></tr>
+<tr><td>44</td><td>48</td><td>Earth Fault DESAT</td><td>–</td><td>X</td><td>X</td><td>Présence fuite à la masse d’une phase de sor-<br>tie, à l’aide de la valeur du paramètre 15-31 InternalFaultReason si possible.</td></tr>
+<tr><td>46</td><td>33</td><td>Gate drive Voltage Fault</td><td>–</td><td>X</td><td>X</td><td>Tension de commande basse. Contacter le fournis-seur local.</td></tr>
+<tr><td>47</td><td>23</td><td>24 V Supply Low</td><td>X</td><td>X</td><td>X</td><td>L’alimentation 24 V CC est peut-être en surcharge.</td></tr>
+<tr><td>50</td><td>–</td><td>AMA calibration</td><td>–</td><td>X</td><td>–</td><td>Contacter le fournisseur local.</td></tr>
+<tr><td>51</td><td>15</td><td>AMA Unom/Inom</td><td>–</td><td>X</td><td>–</td><td>La configuration de la tension, du courant et de la puissance du moteur est fausse. Vérifier les réglages.</td></tr>
+<tr><td>52</td><td>–</td><td>AMA low Inom</td><td>–</td><td>X</td><td>–</td><td>Le courant du moteur est trop bas. Vérifier les ré-glages.</td></tr>
+<tr><td>53</td><td>–</td><td>AMA big motor</td><td>–</td><td>X</td><td>–</td><td>Le moteur est trop gros pour réaliser l’AMA.</td></tr>
+<tr><td>54</td><td>–</td><td>AMA small mot</td><td>–</td><td>X</td><td>–</td><td>Le moteur utilisé est trop petit pour réaliser l’AMA.</td></tr>
+<tr><td>55</td><td>–</td><td>AMA par. range</td><td>–</td><td>X</td><td>–</td><td>Les valeurs des paramètres détectés pour le moteur sont hors de la plage admissible.</td></tr>
+<tr><td>56</td><td>–</td><td>AMA interrupt</td><td>–</td><td>X</td><td>–</td><td>L’AMA a été interrompue par l’utilisateur.</td></tr>
+<tr><td>57</td><td>–</td><td>AMA timeout</td><td>–</td><td>X</td><td>–</td><td>Essayer de recommencer plusieurs fois l’AMA jusqu’à ce qu’elle s’exécute.</td></tr>
+<tr><td>58</td><td>–</td><td>AMA internal</td><td>–</td><td>X</td><td>–</td><td>Contacter le fournisseur local.</td></tr>
+<tr><td>59</td><td>25/57</td><td>Current Limit</td><td>X</td><td>X</td><td>–</td><td>Le courant est supérieur à la valeur du paramètre 4-18 Current Limit.</td></tr>
+<tr><td>60</td><td>44</td><td>External Interlock</td><td>–</td><td>X</td><td>–</td><td>Fonction de verrouillage externe activée. Pour re-prendre un fonctionnement normal, appliquer 24 V CC à la borne programmée pour le verrouillage ex-terne et réinitialiser le variateur (via la communi-cation série, les E/S digitales ou en appuyant sur la touche [Reset] du LCP).</td></tr>
+<tr><td>69</td><td>1</td><td>Pwr. Card Temp</td><td>X</td><td>X</td><td>X</td><td>Le capteur de température de la carte de puissance dépasse la limite inférieure ou supérieure.</td></tr>
+<tr><td>70</td><td>36</td><td>Illegal FC config</td><td>–</td><td>X</td><td>X</td><td>La carte de commande et la carte de puissance sont incompatibles.</td></tr>
+<tr><td>79</td><td>–</td><td>Illegal PS config</td><td>X</td><td>X</td><td>–</td><td>Défaut interne. Contacter le fournisseur local.</td></tr>
+</table>
+</div>
 
 <span id="page-207"></span>
 
-|**N° défaut**|**Numéro**<br>**de bit**<br>**d’avertisse**<br>**ment/**<br>**alarme**|**Texte de défaut**|**Avertisse**<br>**ment**|**Alarme**|**Alarme**<br>**verrouil**<br>**lée**|**Cause du problème**|
-|---|---|---|---|---|---|---|
-|80|29|Drive Initialized|–|X|–|Tous les réglages des paramètres sont initialisés aux<br>réglages par défaut.|
-|87|47|Auto DC Braking|X|–|–|Le variateur freine par injection de CC.|
-|92|37|No Flow|X|X|–|Un état d’absence de débit a été détecté dans le sys-<br>tème. Leparamètre 22-23 No-Flow Functionest réglé<br>sur alarme.|
-|93|38|Dry Pump|X|X|–|Un état de pompe à sec a été détecté dans le sys-<br>tème. Leparamètre 22-26 Dry Pump Functionest ré-<br>glé sur alarme.|
-|94|39|End of Curve|X|X|–|Une condition de fin de courbe a été détectée dans le<br>système. Leparamètre 22-50 End of Curve Function<br>est réglé sur alarme.|
-|95|40|Broken Belt|X|X|–|Le couple est inférieur au niveau de couple défini<br>pour une absence de charge indiquant une courroie<br>cassée. Voir legroupe de paramètres 22-6* Broken<br>Belt Detection.|
-|99|54|Locked Rotor|–|X|–|Le rotor est verrouillé.|
-|101|47|Flow/Pressure info<br>missing|–|X|–|Tableau de pompe sans capteur absent ou erroné. Té-<br>lécharger de nouveau le tableau de pompe sans cap-<br>teur.|
-|126|–|Motor Rotating|–|X|–|Haute tension FCEM. Arrêter le rotor du moteur PM.|
-|127|61|Back EMF too High|X|–|–|Cet avertissement s’applique uniquement aux mo-<br>teurs PM. Lorsque la FCEM est supérieure à 90 % x<br>Uinvmax(seuil de surtension) et ne revient pas à un ni-<br>veau normal au bout de 5 s, cet avertissement appa-<br>raît. L’avertissement reste jusqu’à ce que la FCEM re-<br>vienne à un niveau normal.|
-|159|36|Check Valve Fai-<br>lure|X|–|–|Lorsque le variateur n’est pas en marche, un clapet<br>anti-retour cassé entraîne le fonctionnement du mo-<br>teur en sens inverse. Leparamètre 22-04 Check Valve<br>Monitorest réglé sur avertissement.|
-|200|–|Fire Mode|X|–|–|Le mode incendie a été activé.|
-|202|–|Fire Mode Limits<br>Exceeded|X|–|–|Le mode incendie a supprimé une ou plusieurs<br>alarmes annulant la garantie.|
-|203|42|Multi Motor Un-<br>derload|X|–|–|Moteur manquant dans un système multi-moteurs,<br>voir legroupe de paramètres 24-9* Multi-Motor<br>Funct.|
-|204|43|Multi Motor Over-<br>load|X|–|–|Rotor bloqué dans un système multi-moteurs, voir le<br>groupe de paramètres 24-9* Multi-Motor Funct.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° défaut</strong></th><th><strong>Numéro</strong><br><strong>de bit d’avertisse ment/alarme</strong></th><th><strong>Texte de défaut</strong></th><th><strong>Avertisse ment</strong></th><th><strong>Alarme</strong></th><th><strong>Alarme verrouil lée</strong></th><th><strong>Cause du problème</strong></th></tr>
+<tr><td>80</td><td>29</td><td>Drive Initialized</td><td>–</td><td>X</td><td>–</td><td>Tous les réglages des paramètres sont initialisés aux réglages par défaut.</td></tr>
+<tr><td>87</td><td>47</td><td>Auto DC Braking</td><td>X</td><td>–</td><td>–</td><td>Le variateur freine par injection de CC.</td></tr>
+<tr><td>92</td><td>37</td><td>No Flow</td><td>X</td><td>X</td><td>–</td><td>Un état d’absence de débit a été détecté dans le sys-tème. Le paramètre 22-23 No-Flow Function est réglé sur alarme.</td></tr>
+<tr><td>93</td><td>38</td><td>Dry Pump</td><td>X</td><td>X</td><td>–</td><td>Un état de pompe à sec a été détecté dans le sys-tème. Le paramètre 22-26 Dry Pump Function est ré-glé sur alarme.</td></tr>
+<tr><td>94</td><td>39</td><td>End of Curve</td><td>X</td><td>X</td><td>–</td><td>Une condition de fin de courbe a été détectée dans le système. Le paramètre 22-50 End of Curve Function est réglé sur alarme.</td></tr>
+<tr><td>95</td><td>40</td><td>Broken Belt</td><td>X</td><td>X</td><td>–</td><td>Le couple est inférieur au niveau de couple défini pour une absence de charge indiquant une courroie cassée. Voir le groupe de paramètres 22-6* Broken Belt Detection.</td></tr>
+<tr><td>99</td><td>54</td><td>Locked Rotor</td><td>–</td><td>X</td><td>–</td><td>Le rotor est verrouillé.</td></tr>
+<tr><td>101</td><td>47</td><td>Flow/Pressure info missing</td><td>–</td><td>X</td><td>–</td><td>Tableau de pompe sans capteur absent ou erroné. Té-lécharger de nouveau le tableau de pompe sans cap-teur.</td></tr>
+<tr><td>126</td><td>–</td><td>Motor Rotating</td><td>–</td><td>X</td><td>–</td><td>Haute tension FCEM. Arrêter le rotor du moteur PM.</td></tr>
+<tr><td>127</td><td>61</td><td>Back EMF too High</td><td>X</td><td>–</td><td>–</td><td>Cet avertissement s’applique uniquement aux mo-teurs PM. Lorsque la FCEM est supérieure à 90 % x Uinvmax (seuil de surtension) et ne revient pas à un ni-veau normal au bout de 5 s, cet avertissement appa-raît. L’avertissement reste jusqu’à ce que la FCEM re-vienne à un niveau normal.</td></tr>
+<tr><td>159</td><td>36</td><td>Check Valve Fai-lure</td><td>X</td><td>–</td><td>–</td><td>Lorsque le variateur n’est pas en marche, un clapet anti-retour cassé entraîne le fonctionnement du mo-teur en sens inverse. Le paramètre 22-04 Check Valve Monitor est réglé sur avertissement.</td></tr>
+<tr><td>200</td><td>–</td><td>Fire Mode</td><td>X</td><td>–</td><td>–</td><td>Le mode incendie a été activé.</td></tr>
+<tr><td>202</td><td>–</td><td>Fire Mode Limits Exceeded</td><td>X</td><td>–</td><td>–</td><td>Le mode incendie a supprimé une ou plusieurs alarmes annulant la garantie.</td></tr>
+<tr><td>203</td><td>42</td><td>Multi Motor Un-derload</td><td>X</td><td>–</td><td>–</td><td>Moteur manquant dans un système multi-moteurs, voir le groupe de paramètres 24-9* Multi-Motor Funct.</td></tr>
+<tr><td>204</td><td>43</td><td>Multi Motor Over-load</td><td>X</td><td>–</td><td>–</td><td>Rotor bloqué dans un système multi-moteurs, voir le groupe de paramètres 24-9* Multi-Motor Funct.</td></tr>
+</table>
+</div>
 
 <span id="page-208"></span>
 
-|**N° défaut**|**Numéro**<br>**de bit**<br>**d’avertisse**|**Texte de défaut**|**Avertisse**<br>**ment**|**Alarme**|**Alarme**<br>**verrouil**<br>**lée**|**Cause du problème**|
-|---|---|---|---|---|---|---|
-||**ment/**<br>**alarme**||||||
-|250|35|New Spare part|–|X|X|Échange de l’alimentation ou du mode de commuta-<br>tion. Contacter le fournisseur local.|
-|251|34|New Type code|–|X|X|Le variateur a un nouveau code de type. Contacter le<br>fournisseur local.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° défaut</strong></th><th><strong>Numéro</strong><br><strong>de bit d’avertisse ment/alarme</strong></th><th><strong>Texte de défaut</strong></th><th><strong>Avertisse ment</strong></th><th><strong>Alarme</strong></th><th><strong>Alarme verrouil lée</strong></th><th><strong>Cause du problème</strong></th></tr>
+<tr><td>250</td><td>35</td><td>New Spare part</td><td>–</td><td>X</td><td>X</td><td>Échange de l’alimentation ou du mode de commuta-tion. Contacter le fournisseur local.</td></tr>
+<tr><td>251</td><td>34</td><td>New Type code</td><td>–</td><td>X</td><td>X</td><td>Le variateur a un nouveau code de type. Contacter le fournisseur local.</td></tr>
+</table>
+</div>
 
 Un arrêt est l’action qui se produit lorsqu’une alarme apparaît. Il met le moteur en roue libre et peut être réinitialisé en appuyant sur [ _Reset_ ] ou via une entrée digitale (groupe de paramètres 5-1* Digital Inputs [1]). L’événement à l’origine d’une alarme ne peut pas endommager le variateur ni provoquer de conditions dangereuses. Une alarme verrouillée est une action qui se produit en cas d’alarme ; elle peut endommager le variateur ou les éléments raccordés. Une situation d’alarme verrouillée ne peut être réinitialisée que par un cycle de puissance.
 
-|Avertissement|Jaune|
-|---|---|
-|Alarme|Rouge clignotant|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Avertissement</td><td>Jaune</td></tr>
+<tr><td>Alarme</td><td>Rouge clignotant</td></tr>
+</table>
+</div>
 
 Les mots d’alarme, d’avertissement et d’état élargi peuvent être lus à des fins diagnostiques par l’intermédiaire du bus de terrain ou du bus de terrain optionnel. Voir également le paramètre 16-90 Alarm Word, le paramètre 16-92 Warning Word, et le paramètre 16-94 Ext. Status Word.
 
@@ -116,23 +130,26 @@ Les mots d’alarme, d’avertissement et d’état élargi peuvent être lus à
 
 **Tableau 24: Description du mot d’alarme**
 
-|**Bit**|**Hex**|**Déc**|**Mot d’alarme**|**Mot d’alarme 2**|**Mot d’alarme 3**|
-|---|---|---|---|---|---|
-||||Paramètre 16-90<br>Alarm Word|Paramètre 16-91<br>Alarm Word 2|Paramètre 16-97<br>Alarm Word 3|
-|0|00000001|1|0|0|0|
-|1|00000002|2|Pwr. Card Temp|Gate drive Voltage<br>Fault|0|
-|2|00000004|4|Earth Fault|New Typecode|0|
-|3|00000008|8|0|New Sparepart|0|
-|4|00000010|16|Ctrl.Word TO|Illegal FC config|0|
-|5|00000020|32|Over Current|No Flow|0|
-|6|00000040|64|0|Dry Pump|0|
-|7|00000080|128|Motor Th. Overld.|End of Curve|0|
-|8|00000100|256|Motor ETR Overld.|Broken Belt|No Motor|
-|9|00000200|512|Inverter Overld.|0|0|
-|10|00000400|1024|DC undervolt|Start Failed|0|
-|11|00000800|2048|DC overvolt|0|0|
-|12|00001000|4096|Short Circuit|External Interlock|0|
-|13|00002000|8192|0|0|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th rowspan="2"><strong>Hex</strong></th><th rowspan="2"><strong>Déc</strong></th><th><strong>Mot d’alarme</strong></th><th><strong>Mot d’alarme 2</strong></th><th><strong>Mot d’alarme 3</strong></th></tr>
+<tr><td>Paramètre 16-90 Alarm Word</td><td>Paramètre 16-91 Alarm Word 2</td><td>Paramètre 16-97 Alarm Word 3</td></tr>
+<tr><td>0</td><td>00000001</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>1</td><td>00000002</td><td>2</td><td>Pwr. Card Temp</td><td>Gate drive Voltage Fault</td><td>0</td></tr>
+<tr><td>2</td><td>00000004</td><td>4</td><td>Earth Fault</td><td>New Typecode</td><td>0</td></tr>
+<tr><td>3</td><td>00000008</td><td>8</td><td>0</td><td>New Sparepart</td><td>0</td></tr>
+<tr><td>4</td><td>00000010</td><td>16</td><td>Ctrl.Word TO</td><td>Illegal FC config</td><td>0</td></tr>
+<tr><td>5</td><td>00000020</td><td>32</td><td>Over Current</td><td>No Flow</td><td>0</td></tr>
+<tr><td>6</td><td>00000040</td><td>64</td><td>0</td><td>Dry Pump</td><td>0</td></tr>
+<tr><td>7</td><td>00000080</td><td>128</td><td>Motor Th. Overld.</td><td>End of Curve</td><td>0</td></tr>
+<tr><td>8</td><td>00000100</td><td>256</td><td>Motor ETR Overld.</td><td>Broken Belt</td><td>No Motor</td></tr>
+<tr><td>9</td><td>00000200</td><td>512</td><td>Inverter Overld.</td><td>0</td><td>0</td></tr>
+<tr><td>10</td><td>00000400</td><td>1024</td><td>DC undervolt</td><td>Start Failed</td><td>0</td></tr>
+<tr><td>11</td><td>00000800</td><td>2048</td><td>DC overvolt</td><td>0</td><td>0</td></tr>
+<tr><td>12</td><td>00001000</td><td>4096</td><td>Short Circuit</td><td>External Interlock</td><td>0</td></tr>
+<tr><td>13</td><td>00002000</td><td>8192</td><td>0</td><td>0</td><td>0</td></tr>
+</table>
+</div>
 
 ![](_img/p0208-09.png){width=706px}
 
@@ -140,27 +157,30 @@ Les mots d’alarme, d’avertissement et d’état élargi peuvent être lus à
 
 **Tableau 24: Description du mot d’alarme - (suite)**
 
-|**Bit**|**Hex**|**Déc**|**Mot d’alarme**|**Mot d’alarme 2**|**Mot d’alarme 3**|
-|---|---|---|---|---|---|
-||||Paramètre 16-90<br>Alarm Word|Paramètre 16-91<br>Alarm Word 2|Paramètre 16-97<br>Alarm Word 3|
-|14|00004000|16384|Mains Ph. Loss|0|0|
-|15|00008000|32768|AMA Unom/Inom|Flow/Pressure info<br>missing|0|
-|16|00010000|65536|Live Zero Error|Earth Fault DESAT|0|
-|17|00020000|131072|Internal Fault|0|0|
-|18|00040000|262144|0|Fan Fault|0|
-|19|00080000|524288|U phase loss|0|0|
-|20|00100000|1048576|V phase loss|0|0|
-|21|00200000|2097152|W phase loss|0|0|
-|22|00400000|4194304|0|Locked Rotor|0|
-|23|00800000|8388608|24 V Supply Low|0|0|
-|24|01000000|16777216|Mains Failure|0|0|
-|25|02000000|33554432|0|Current Limit|0|
-|26|04000000|67108864|0|0|0|
-|27|08000000|134217728|0|0|0|
-|28|10000000|268435456|0|0|0|
-|29|20000000|536870912|Drive Initialized|0|0|
-|30|40000000|1073741824|0|0|0|
-|31|80000000|2147483648|0|0|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th rowspan="2"><strong>Hex</strong></th><th rowspan="2"><strong>Déc</strong></th><th><strong>Mot d’alarme</strong></th><th><strong>Mot d’alarme 2</strong></th><th><strong>Mot d’alarme 3</strong></th></tr>
+<tr><td>Paramètre 16-90 Alarm Word</td><td>Paramètre 16-91 Alarm Word 2</td><td>Paramètre 16-97 Alarm Word 3</td></tr>
+<tr><td>14</td><td>00004000</td><td>16384</td><td>Mains Ph. Loss</td><td>0</td><td>0</td></tr>
+<tr><td>15</td><td>00008000</td><td>32768</td><td>AMA Unom/Inom</td><td>Flow/Pressure info missing</td><td>0</td></tr>
+<tr><td>16</td><td>00010000</td><td>65536</td><td>Live Zero Error</td><td>Earth Fault DESAT</td><td>0</td></tr>
+<tr><td>17</td><td>00020000</td><td>131072</td><td>Internal Fault</td><td>0</td><td>0</td></tr>
+<tr><td>18</td><td>00040000</td><td>262144</td><td>0</td><td>Fan Fault</td><td>0</td></tr>
+<tr><td>19</td><td>00080000</td><td>524288</td><td>U phase loss</td><td>0</td><td>0</td></tr>
+<tr><td>20</td><td>00100000</td><td>1048576</td><td>V phase loss</td><td>0</td><td>0</td></tr>
+<tr><td>21</td><td>00200000</td><td>2097152</td><td>W phase loss</td><td>0</td><td>0</td></tr>
+<tr><td>22</td><td>00400000</td><td>4194304</td><td>0</td><td>Locked Rotor</td><td>0</td></tr>
+<tr><td>23</td><td>00800000</td><td>8388608</td><td>24 V Supply Low</td><td>0</td><td>0</td></tr>
+<tr><td>24</td><td>01000000</td><td>16777216</td><td>Mains Failure</td><td>0</td><td>0</td></tr>
+<tr><td>25</td><td>02000000</td><td>33554432</td><td>0</td><td>Current Limit</td><td>0</td></tr>
+<tr><td>26</td><td>04000000</td><td>67108864</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>27</td><td>08000000</td><td>134217728</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>28</td><td>10000000</td><td>268435456</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>29</td><td>20000000</td><td>536870912</td><td>Drive Initialized</td><td>0</td><td>0</td></tr>
+<tr><td>30</td><td>40000000</td><td>1073741824</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>31</td><td>80000000</td><td>2147483648</td><td>0</td><td>0</td><td>0</td></tr>
+</table>
+</div>
 
 Noter que 0 dans le tableau indique que ce mot d’état n’est pas pris en charge.
 
@@ -168,17 +188,20 @@ Noter que 0 dans le tableau indique que ce mot d’état n’est pas pris en cha
 
 **Tableau 25: Description du mot d’avertissement**
 
-|**Bit**|**Hex**|**Déc**|**Mot d’avertissement**|**Mot d’avertissement**<br>**2**|**Mot d’avertissement**<br>**3**|
-|---|---|---|---|---|---|
-||||Paramètre 16-92<br>Warning Word|Paramètre 16-93<br>Warning Word 2|Paramètre 16-98<br>Warning Word 3|
-|0|00000001|1|0|0|0|
-|1|00000002|2|Pwr. Card Temp|0|0|
-|2|00000004|4|Earth Fault|0|0|
-|3|00000008|8|0|0|0|
-|4|00000010|16|Ctrl.Word TO|Check Valve Failure|0|
-|5|00000020|32|Over Current|No Flow|0|
-|6|00000040|64|0|Dry Pump|0|
-|7|00000080|128|Motor Th. Overld.|End of Curve|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th rowspan="2"><strong>Hex</strong></th><th rowspan="2"><strong>Déc</strong></th><th><strong>Mot d’avertissement</strong></th><th><strong>Mot d’avertissement 2</strong></th><th><strong>Mot d’avertissement 3</strong></th></tr>
+<tr><td>Paramètre 16-92 Warning Word</td><td>Paramètre 16-93 Warning Word 2</td><td>Paramètre 16-98 Warning Word 3</td></tr>
+<tr><td>0</td><td>00000001</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>1</td><td>00000002</td><td>2</td><td>Pwr. Card Temp</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>00000004</td><td>4</td><td>Earth Fault</td><td>0</td><td>0</td></tr>
+<tr><td>3</td><td>00000008</td><td>8</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>4</td><td>00000010</td><td>16</td><td>Ctrl.Word TO</td><td>Check Valve Failure</td><td>0</td></tr>
+<tr><td>5</td><td>00000020</td><td>32</td><td>Over Current</td><td>No Flow</td><td>0</td></tr>
+<tr><td>6</td><td>00000040</td><td>64</td><td>0</td><td>Dry Pump</td><td>0</td></tr>
+<tr><td>7</td><td>00000080</td><td>128</td><td>Motor Th. Overld.</td><td>End of Curve</td><td>0</td></tr>
+</table>
+</div>
 
 ![](_img/p0209-07.png){width=703px}
 
@@ -186,33 +209,36 @@ Noter que 0 dans le tableau indique que ce mot d’état n’est pas pris en cha
 
 **Tableau 25: Description du mot d’avertissement - (suite)**
 
-|**Bit**|**Hex**|**Déc**|**Mot d’avertissement**|**Mot d’avertissement**<br>**2**|**Mot d’avertissement**<br>**3**|
-|---|---|---|---|---|---|
-||||Paramètre 16-92<br>Warning Word|Paramètre 16-93<br>Warning Word 2|Paramètre 16-98<br>Warning Word 3|
-|8|00000100|256|Motor ETR Overld.|Broken Belt|0|
-|9|00000200|512|Inverter Overld.|0|0|
-|10|00000400|1024|DC undervolt|Multi Motor Under-<br>load|0|
-|11|00000800|2048|DC overvolt|Multi Motor Overload|0|
-|12|00001000|4096|0|0|0|
-|13|00002000|8192|0|0|0|
-|14|00004000|16384|Mains Ph. Loss|0|0|
-|15|00008000|32768|No Motor|Auto DC Braking|0|
-|16|00010000|65536|Live Zero Error|0|0|
-|17|00020000|131072|0|0|0|
-|18|00040000|262144|0|Fan Fault|0|
-|19|00080000|524288|0|0|0|
-|20|00100000|1048576|0|0|0|
-|21|00200000|2097152|0|0|0|
-|22|00400000|4194304|0|0|0|
-|23|00800000|8388608|24 V Supply Low|0|0|
-|24|01000000|16777216|Mains Failure|0|0|
-|25|02000000|33554432|Current Limit|0|0|
-|26|04000000|67108864|0|0|0|
-|27|08000000|134217728|0|0|0|
-|28|10000000|268435456|0|0|0|
-|29|20000000|536870912|0|Back EMF too High|0|
-|30|40000000|1073741824|0|0|0|
-|31|80000000|2147483648|0|0|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th rowspan="2"><strong>Hex</strong></th><th rowspan="2"><strong>Déc</strong></th><th><strong>Mot d’avertissement</strong></th><th><strong>Mot d’avertissement 2</strong></th><th><strong>Mot d’avertissement 3</strong></th></tr>
+<tr><td>Paramètre 16-92 Warning Word</td><td>Paramètre 16-93 Warning Word 2</td><td>Paramètre 16-98 Warning Word 3</td></tr>
+<tr><td>8</td><td>00000100</td><td>256</td><td>Motor ETR Overld.</td><td>Broken Belt</td><td>0</td></tr>
+<tr><td>9</td><td>00000200</td><td>512</td><td>Inverter Overld.</td><td>0</td><td>0</td></tr>
+<tr><td>10</td><td>00000400</td><td>1024</td><td>DC undervolt</td><td>Multi Motor Under-load</td><td>0</td></tr>
+<tr><td>11</td><td>00000800</td><td>2048</td><td>DC overvolt</td><td>Multi Motor Overload</td><td>0</td></tr>
+<tr><td>12</td><td>00001000</td><td>4096</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>13</td><td>00002000</td><td>8192</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>14</td><td>00004000</td><td>16384</td><td>Mains Ph. Loss</td><td>0</td><td>0</td></tr>
+<tr><td>15</td><td>00008000</td><td>32768</td><td>No Motor</td><td>Auto DC Braking</td><td>0</td></tr>
+<tr><td>16</td><td>00010000</td><td>65536</td><td>Live Zero Error</td><td>0</td><td>0</td></tr>
+<tr><td>17</td><td>00020000</td><td>131072</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>18</td><td>00040000</td><td>262144</td><td>0</td><td>Fan Fault</td><td>0</td></tr>
+<tr><td>19</td><td>00080000</td><td>524288</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>20</td><td>00100000</td><td>1048576</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>21</td><td>00200000</td><td>2097152</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>22</td><td>00400000</td><td>4194304</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>23</td><td>00800000</td><td>8388608</td><td>24 V Supply Low</td><td>0</td><td>0</td></tr>
+<tr><td>24</td><td>01000000</td><td>16777216</td><td>Mains Failure</td><td>0</td><td>0</td></tr>
+<tr><td>25</td><td>02000000</td><td>33554432</td><td>Current Limit</td><td>0</td><td>0</td></tr>
+<tr><td>26</td><td>04000000</td><td>67108864</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>27</td><td>08000000</td><td>134217728</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>28</td><td>10000000</td><td>268435456</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>29</td><td>20000000</td><td>536870912</td><td>0</td><td>Back EMF too High</td><td>0</td></tr>
+<tr><td>30</td><td>40000000</td><td>1073741824</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>31</td><td>80000000</td><td>2147483648</td><td>0</td><td>0</td><td>0</td></tr>
+</table>
+</div>
 
 Noter que 0 dans le tableau indique que ce mot d’état n’est pas pris en charge.
 
@@ -220,12 +246,15 @@ Noter que 0 dans le tableau indique que ce mot d’état n’est pas pris en cha
 
 **Tableau 26: Mots d’état élargi**
 
-|**Bit**|**Hex**|**Déc**|Paramètre 16-94 Ext. Status Word|Paramètre 16-95 Ext. Status Word 2|
-|---|---|---|---|---|
-|0|1|1|Ramping|Off|
-|1|2|2|AMA running|Hand/Auto|
-|2|4|4|Start CW/CCW|0|
-|3|8|8|0|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Bit</strong></td><td><strong>Hex</strong></td><td><strong>Déc</strong></td><td>Paramètre 16-94 Ext. Status Word</td><td>Paramètre 16-95 Ext. Status Word 2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>Ramping</td><td>Off</td></tr>
+<tr><td>1</td><td>2</td><td>2</td><td>AMA running</td><td>Hand/Auto</td></tr>
+<tr><td>2</td><td>4</td><td>4</td><td>Start CW/CCW</td><td>0</td></tr>
+<tr><td>3</td><td>8</td><td>8</td><td>0</td><td>0</td></tr>
+</table>
+</div>
 
 ![](_img/p0210-07.png){width=703px}
 
@@ -233,36 +262,39 @@ Noter que 0 dans le tableau indique que ce mot d’état n’est pas pris en cha
 
 **Tableau 26: Mots d’état élargi - (suite)**
 
-|**Bit**|**Hex**|**Déc**|Paramètre 16-94 Ext. Status Word|Paramètre 16-95 Ext. Status Word 2|
-|---|---|---|---|---|
-|4|10|16|0|0|
-|5|20|32|Feedback high|0|
-|6|40|64|Feedback low|0|
-|7|80|128|Output current high|Control Ready|
-|8|100|256|Output current low|Drive Ready|
-|9|200|512|Output freq. high|Quick Stop|
-|10|400|1024|Output freq. low|DC Brake|
-|11|800|2048|0|Stop|
-|12|1000|4096|0|0|
-|13|2000|8192|Braking|Freeze Output Request|
-|14|4000|16384|0|Freeze Output|
-|15|8000|32768|OVC active|Jog Request|
-|16|10000|65536|AC brake|Jog|
-|17|20000|131072|0|Start Request|
-|18|40000|262144|0|Start|
-|19|80000|524288|Reference high|0|
-|20|100000|1048576|Reference low|Start Delay|
-|21|200000|2097152|0|Sleep|
-|22|400000|4194304|0|Sleep Boost|
-|23|800000|8388608|0|Running|
-|24|1000000|16777216|0|Bypass|
-|25|2000000|33554432|0|Fire Mode|
-|26|4000000|67108864|0|External Interlock|
-|27|8000000|134217728|0|Firemodelimitexceed|
-|28|10000000|268435456|0|FlyStart Active|
-|29|20000000|536870912|0|0|
-|30|40000000|1073741824|0|0|
-|31|80000000|2147483648|DatabaseBusy|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Bit</strong></td><td><strong>Hex</strong></td><td><strong>Déc</strong></td><td>Paramètre 16-94 Ext. Status Word</td><td>Paramètre 16-95 Ext. Status Word 2</td></tr>
+<tr><td>4</td><td>10</td><td>16</td><td>0</td><td>0</td></tr>
+<tr><td>5</td><td>20</td><td>32</td><td>Feedback high</td><td>0</td></tr>
+<tr><td>6</td><td>40</td><td>64</td><td>Feedback low</td><td>0</td></tr>
+<tr><td>7</td><td>80</td><td>128</td><td>Output current high</td><td>Control Ready</td></tr>
+<tr><td>8</td><td>100</td><td>256</td><td>Output current low</td><td>Drive Ready</td></tr>
+<tr><td>9</td><td>200</td><td>512</td><td>Output freq. high</td><td>Quick Stop</td></tr>
+<tr><td>10</td><td>400</td><td>1024</td><td>Output freq. low</td><td>DC Brake</td></tr>
+<tr><td>11</td><td>800</td><td>2048</td><td>0</td><td>Stop</td></tr>
+<tr><td>12</td><td>1000</td><td>4096</td><td>0</td><td>0</td></tr>
+<tr><td>13</td><td>2000</td><td>8192</td><td>Braking</td><td>Freeze Output Request</td></tr>
+<tr><td>14</td><td>4000</td><td>16384</td><td>0</td><td>Freeze Output</td></tr>
+<tr><td>15</td><td>8000</td><td>32768</td><td>OVC active</td><td>Jog Request</td></tr>
+<tr><td>16</td><td>10000</td><td>65536</td><td>AC brake</td><td>Jog</td></tr>
+<tr><td>17</td><td>20000</td><td>131072</td><td>0</td><td>Start Request</td></tr>
+<tr><td>18</td><td>40000</td><td>262144</td><td>0</td><td>Start</td></tr>
+<tr><td>19</td><td>80000</td><td>524288</td><td>Reference high</td><td>0</td></tr>
+<tr><td>20</td><td>100000</td><td>1048576</td><td>Reference low</td><td>Start Delay</td></tr>
+<tr><td>21</td><td>200000</td><td>2097152</td><td>0</td><td>Sleep</td></tr>
+<tr><td>22</td><td>400000</td><td>4194304</td><td>0</td><td>Sleep Boost</td></tr>
+<tr><td>23</td><td>800000</td><td>8388608</td><td>0</td><td>Running</td></tr>
+<tr><td>24</td><td>1000000</td><td>16777216</td><td>0</td><td>Bypass</td></tr>
+<tr><td>25</td><td>2000000</td><td>33554432</td><td>0</td><td>Fire Mode</td></tr>
+<tr><td>26</td><td>4000000</td><td>67108864</td><td>0</td><td>External Interlock</td></tr>
+<tr><td>27</td><td>8000000</td><td>134217728</td><td>0</td><td>Firemodelimitexceed</td></tr>
+<tr><td>28</td><td>10000000</td><td>268435456</td><td>0</td><td>FlyStart Active</td></tr>
+<tr><td>29</td><td>20000000</td><td>536870912</td><td>0</td><td>0</td></tr>
+<tr><td>30</td><td>40000000</td><td>1073741824</td><td>0</td><td>0</td></tr>
+<tr><td>31</td><td>80000000</td><td>2147483648</td><td>DatabaseBusy</td><td>0</td></tr>
+</table>
+</div>
 
 Noter que 0 dans le tableau indique que ce mot d’état n’est pas pris en charge.
 
@@ -928,18 +960,21 @@ Les erreurs LCP ne sont ni des avertissements ni des alarmes. Ils n’affectent 
 
 **Tableau 27: Liste des erreurs LCP**
 
-|**Code d’erreur LCP**|**Message d’erreur**|**Description**|
-|---|---|---|
-|Err 84|LCP comm. lost|La communication entre le LCP et le variateur est perdue.|
-|Err 85|Key disabled|La touche du LCP est désactivée. L’une des touches du LCP a été désactivée dans<br>legroupe de paramètres 0-4* LCP Keypad.|
-|Err 86|LCP copy failed|Échec de copie des données. Cette erreur se produit lorsque des données sont<br>copiées du variateur vers le LCP ou du LCP vers le variateur (paramètre 0-50 LCP<br>Copy).|
-|Err 88|Data not compatible|Données LCP incompatibles. Cette erreur se produit lorsque des données sont en<br>cours de copie du LCP vers le variateur (paramètre 0-50 LCP Copy). Cela provient<br>généralement du déplacement des données entre un variateur et un LCP présen-<br>tant de grandes différences au niveau du logiciel.|
-|Err 89|Read only|Paramètre en lecture seule. Une action est émise via le LCP pour écrire une valeur<br>dans un paramètre en lecture seule.|
-|Err 90|Database busy|La base de données des paramètres du variateur est occupée.|
-|Err 91|Parameter invalid|La valeur du paramètre saisie via le LCP n’est pas valide.|
-|Err 92|Exceeds limits|La valeur du paramètre saisie via le LCP dépasse les limites.|
-|Err 93|Motor is running|La copie LCP ne peut pas être réalisée lorsque le variateur est en fonctionnement.|
-|Err 95|Not while running|Le paramètre ne peut pas être modifié tant que le variateur est en marche.|
-|Err 96|Password rejected|Le mot de passe saisi via le LCP est incorrect.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code d’erreur LCP</strong></th><th><strong>Message d’erreur</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Err 84</td><td>LCP comm. lost</td><td>La communication entre le LCP et le variateur est perdue.</td></tr>
+<tr><td>Err 85</td><td>Key disabled</td><td>La touche du LCP est désactivée. L’une des touches du LCP a été désactivée dans le groupe de paramètres 0-4* LCP Keypad.</td></tr>
+<tr><td>Err 86</td><td>LCP copy failed</td><td>Échec de copie des données. Cette erreur se produit lorsque des données sont copiées du variateur vers le LCP ou du LCP vers le variateur ( paramètre 0-50 LCP Copy ).</td></tr>
+<tr><td>Err 88</td><td>Data not compatible</td><td>Données LCP incompatibles. Cette erreur se produit lorsque des données sont en cours de copie du LCP vers le variateur (paramètre 0-50 LCP Copy). Cela provient généralement du déplacement des données entre un variateur et un LCP présen-tant de grandes différences au niveau du logiciel.</td></tr>
+<tr><td>Err 89</td><td>Read only</td><td>Paramètre en lecture seule. Une action est émise via le LCP pour écrire une valeur dans un paramètre en lecture seule.</td></tr>
+<tr><td>Err 90</td><td>Database busy</td><td>La base de données des paramètres du variateur est occupée.</td></tr>
+<tr><td>Err 91</td><td>Parameter invalid</td><td>La valeur du paramètre saisie via le LCP n’est pas valide.</td></tr>
+<tr><td>Err 92</td><td>Exceeds limits</td><td>La valeur du paramètre saisie via le LCP dépasse les limites.</td></tr>
+<tr><td>Err 93</td><td>Motor is running</td><td>La copie LCP ne peut pas être réalisée lorsque le variateur est en fonctionnement.</td></tr>
+<tr><td>Err 95</td><td>Not while running</td><td>Le paramètre ne peut pas être modifié tant que le variateur est en marche.</td></tr>
+<tr><td>Err 96</td><td>Password rejected</td><td>Le mot de passe saisi via le LCP est incorrect.</td></tr>
+</table>
+</div>
 
 <span id="page-223"></span>

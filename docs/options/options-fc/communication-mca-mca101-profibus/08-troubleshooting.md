@@ -18,23 +18,29 @@ See chapter 8.3 Warnings and Alarms for the extended diagnosis messages for the 
 
 **Coasting, quick stop, and DC brake functions are active for logic 0.**
 
-|**Terminal**|**Bit 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Coast/DC brake/Q-stop|
-|0|1|Coast/DC brake/Q-stop|
-|1|0|No coast/DC brake/Q-stop|
-|1|1|No coast/DC brake/Q-stop|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bit 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>0</td><td>1</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>0</td><td>No coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+</table>
+</div>
 
 **Table 8.1 [0] Digital Input**
 
 If [1] Serial communication is selected, commands are activated only when given via serial communication.
 
-|**Terminal**|**Bit 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Coast/DC brake/Q-stop|
-|0|1|No coast/DC brake/Q-stop|
-|1|0|Coast/DC brake/Q-stop|
-|1|1|No coast/DC brake/Q-stop|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bit 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>0</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>0</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+</table>
+</div>
 
 **NOTICE**
 
@@ -54,23 +60,29 @@ Select the FC control mode, digital input, and/or serial communication, using pa
 
 If [2] Logic AND is selected, activate both signals to perform the function.
 
-|**Terminal**|**Bit 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Coast/DC brake/Q-stop|
-|0|1|No coast/DC brake/Q-stop|
-|1|0|No coast/DC brake/Q-stop|
-|1|1|No coast/DC brake/Q-stop|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bit 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>0</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>0</td><td>No coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+</table>
+</div>
 
 **Table 8.3 [2] Logic AND**
 
 If [3] Logic OR is selected, activation of 1 signal activates the function.
 
-|**Terminal**|**Bit 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Coast/DC brake/Q-stop|
-|0|1|Coast/DC brake/Q-stop|
-|1|0|Coast/DC brake/Q-stop|
-|1|1|No coast/DC brake/Q-stop|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bit 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>0</td><td>1</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>0</td><td>Coast/DC brake/Q-stop</td></tr>
+<tr><td>1</td><td>1</td><td>No coast/DC brake/Q-stop</td></tr>
+</table>
+</div>
 
 **Table 8.4 [3] Logic OR**
 
@@ -80,23 +92,29 @@ If [3] Logic OR is selected, activation of 1 signal activates the function.
 
 If [0] Digital input is selected, the terminals control the start and reversing functions.
 
-|**Terminal**|**Bit 06/15**|**Function**|
-|---|---|---|
-|0|0|Stop/clockwise|
-|0|1|Stop/counterclockwise|
-|1|0|Start/clockwise|
-|1|1|Start/clockwise|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bit 06/15</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Stop/clockwise</td></tr>
+<tr><td>0</td><td>1</td><td>Stop/counterclockwise</td></tr>
+<tr><td>1</td><td>0</td><td>Start/clockwise</td></tr>
+<tr><td>1</td><td>1</td><td>Start/clockwise</td></tr>
+</table>
+</div>
 
 **Table 8.5 [0] Digital Input**
 
 If [1] Serial communication is selected, activate commands only when given via serial communication.
 
-|**Terminal**|**Bit 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Stop/counterclockwise|
-|0|1|Start/clockwise|
-|1|0|Stop/counterclockwise|
-|1|1|Start/clockwise|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bit 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Stop/counterclockwise</td></tr>
+<tr><td>0</td><td>1</td><td>Start/clockwise</td></tr>
+<tr><td>1</td><td>0</td><td>Stop/counterclockwise</td></tr>
+<tr><td>1</td><td>1</td><td>Start/clockwise</td></tr>
+</table>
+</div>
 
 **Table 8.6 [1] Serial Communication**
 
@@ -104,69 +122,81 @@ If [2] Logic AND is selected, activate both signals to perform the function.
 
 **Selecting control mode for parameter 8-55 Set-up Select and parameter 8-56 Preset Reference Select:** If [0] Digital input is selected, the terminals control the setup and preset reference functions.
 
-|**Terminal**||**Bit 00**|**/01, 13/14 **|**Function**|
-|---|---|---|---|---|
-|**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset reference, set-up**<br>**number**|
-|0|0|0|0|1|
-|0|0|0|1|1|
-|0|0|1|0|1|
-|0|0|1|1|1|
-|0|1|0|0|2|
-|0|1|0|1|2|
-|0|1|1|0|2|
-|0|1|1|1|2|
-|1|0|0|0|3|
-|1|0|0|1|3|
-|1|0|1|0|3|
-|1|0|1|1|3|
-|1|1|0|0|4|
-|1|1|0|1|4|
-|1|1|1|0|4|
-|1|1|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal</strong></th><th colspan="2"><strong>Bit 00/01, 13/14</strong></th><th><strong>Function</strong></th></tr>
+<tr><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Preset reference, set-up number</strong></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 **Table 8.9 [0] Digital Input**
 
-|**Terminal**|**Bit 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Stop/counterclockwise|
-|0|1|Stop/counterclockwise|
-|1|0|Stop/counterclockwise|
-|1|1|Start/clockwise|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bit 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Stop/counterclockwise</td></tr>
+<tr><td>0</td><td>1</td><td>Stop/counterclockwise</td></tr>
+<tr><td>1</td><td>0</td><td>Stop/counterclockwise</td></tr>
+<tr><td>1</td><td>1</td><td>Start/clockwise</td></tr>
+</table>
+</div>
 
 **Table 8.7 [2] Logic AND**
 
 If [3] Logic OR is selected, activation of 1 signal activates the function.
 
-|**Terminal**|**Bit 02/03/04**|**Function**|
-|---|---|---|
-|0|0|Stop/counterclockwise|
-|0|1|Start/clockwise|
-|1|0|Start/clockwise|
-|1|1|Start/clockwise|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Bit 02/03/04</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>0</td><td>0</td><td>Stop/counterclockwise</td></tr>
+<tr><td>0</td><td>1</td><td>Start/clockwise</td></tr>
+<tr><td>1</td><td>0</td><td>Start/clockwise</td></tr>
+<tr><td>1</td><td>1</td><td>Start/clockwise</td></tr>
+</table>
+</div>
 
 **Table 8.8 [3] Logic OR**
 
 If [1] Serial communication is selected, activate commands only when given via serial communication.
 
-|**Terminal**||**Bit 00**|**/01, 13/14 **|**Function**|
-|---|---|---|---|---|
-|**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset reference, set-up**<br>**number**|
-|0|0|0|0|1|
-|0|0|0|1|2|
-|0|0|1|0|3|
-|0|0|1|1|4|
-|0|1|0|0|1|
-|0|1|0|1|2|
-|0|1|1|0|3|
-|0|1|1|1|4|
-|1|0|0|0|1|
-|1|0|0|1|2|
-|1|0|1|0|3|
-|1|0|1|1|4|
-|1|1|0|0|1|
-|1|1|0|1|2|
-|1|1|1|0|3|
-|1|1|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal</strong></th><th colspan="2"><strong>Bit 00/01, 13/14</strong></th><th><strong>Function</strong></th></tr>
+<tr><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Preset reference, set-up number</strong></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 **Table 8.10 [1] Serial Communication**
 
@@ -174,48 +204,54 @@ If [2] Logic AND is selected, activate both signals to perform the function.
 
 <span id="page-57"></span>
 
-|**Terminal**||**Bit 00/**|**01, 13/14 **|**Function**|
-|---|---|---|---|---|
-|**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset reference, set-up**<br>**number**|
-|0|0|0|0|1|
-|0|0|0|1|1|
-|0|0|1|0|1|
-|0|0|1|1|1|
-|0|1|0|0|1|
-|0|1|0|1|2|
-|0|1|1|0|1|
-|0|1|1|1|2|
-|1|0|0|0|1|
-|1|0|0|1|1|
-|1|0|1|0|3|
-|1|0|1|1|3|
-|1|1|0|0|1|
-|1|1|0|1|2|
-|1|1|1|0|3|
-|1|1|1|1|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal</strong></th><th colspan="2"><strong>Bit 00/01, 13/14</strong></th><th><strong>Function</strong></th></tr>
+<tr><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Preset reference, set-up number</strong></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+</table>
+</div>
 
 **Table 8.11 [2] Logic AND**
 
 If [3] Logic OR is selected, activation of 1 signal activates the function.
 
-|**Terminal**||**Bit 00/**|**01, 13/14 **|**Function**|
-|---|---|---|---|---|
-|**Msb**|**Lsb**|**Msb**|**Lsb**|**Preset reference, set-up**<br>**number**|
-|0|0|0|0|1|
-|0|0|0|1|2|
-|0|0|1|0|3|
-|0|0|1|1|4|
-|0|1|0|0|2|
-|0|1|0|1|2|
-|0|1|1|0|4|
-|0|1|1|1|4|
-|1|0|0|0|3|
-|1|0|0|1|4|
-|1|0|1|0|3|
-|1|0|1|1|4|
-|1|1|0|0|4|
-|1|1|0|1|4|
-|1|1|1|0|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal</strong></th><th colspan="2"><strong>Bit 00/01, 13/14</strong></th><th><strong>Function</strong></th></tr>
+<tr><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Msb</strong></td><td><strong>Lsb</strong></td><td><strong>Preset reference, set-up number</strong></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>0</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>2</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>0</td><td>4</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>0</td><td>3</td></tr>
+<tr><td>1</td><td>0</td><td>1</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>0</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>4</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>4</td></tr>
+</table>
+</div>
 
 **Table 8.12 [3] Logic OR**
 
@@ -229,160 +265,175 @@ If [3] Logic OR is selected, activation of 1 signal activates the function.
 
 Alarm word, warning word, and PROFIBUS warning word are shown on the frequency converter display in hex format. When there is more than 1 warning or alarm, the sum of all warnings or alarms is shown. Alarm word, warning word, and PROFIBUS warning word can also be shown using the fieldbus in parameter 16-90 Alarm Word, parameter 16-92 Warning Word, and parameter 9-53 Profibus Warning Word.
 
-|**Bit (hex)**|**Dec**|**Unit**<br>**diagnose bit**|**Alarm word (parameter 16-90 Alarm**<br>**Word)**|**Alarm word 2**|**Alarm**<br>**number**|
-|---|---|---|---|---|---|
-|00000001|1|48|Brake check|ServiceTrip, Read/Write|28|
-|00000002|2|49|Power card overtemperature|ServiceTrip (reserved)|29|
-|00000004|4|50|Earth fault|ServiceTrip, Typecode/<br>Sparepart|14|
-|00000008|8|51|Control card over temperature|ServiceTrip (reserved)|65|
-|00000010|16|52|Control word timeout|ServiceTrip (reserved)|18|
-|00000020|32|53|Over current|–|13|
-|00000040|64|54|Torque limit|–|12|
-|00000080|128|55|Motor thermistor over temp.|–|11|
-|00000100|256|40|Motor ETR over temperature|–|10|
-|00000200|512|41|Inverter overloaded|–|9|
-|00000400|1024|42|DC-link undervoltage|–|8|
-|00000800|2048|43|DC-link overvoltage|–|7|
-|00001000|4096|44|Short circuit|–|16|
-|00002000|8192|45|Inrush fault|–|33|
-|00004000|16384|46|Mains phase loss|–|4|
-|00008000|32768|47|AMA not OK|–|50|
-|00010000|65536|32|Live zero error|–|2|
-|00020000|131072|33|Internal fault|KTY error|38|
-|00040000|262144|34|Brake overload|Fans error|26|
-|00080000|524288|35|Motor phase U is missing|ECB error|30|
-|00100000|1048576|36|Motor phase V is missing|–|31|
-|00200000|2097152|37|Motor phase W is missing|–|32|
-|00400000|4194304|38|Fieldbus comm. fault|–|34|
-|00800000|8388608|39|24 V supply fault|–|47|
-|01000000|16777216|24|Mains failure|–|36|
-|02000000|33554432|25|1.8 V supply fault|–|48|
-|04000000|67108864|26|Brake resistor short circuit|–|25|
-|08000000|134217728|27|Brake chopper fault|–|27|
-|10000000|268435456|28|Option change|–|67|
-|20000000|536870912|29|Drive initialisation|–|80|
-|40000000|1073741824|30|Safe stop|PTC 1 Safe Stop (A71)|68|
-|80000000|2147483648|31|Mechanical brake low|Dangerous Failure (A72)|63|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Dec</strong></th><th><strong>Unit diagnose bit</strong></th><th><strong>Alarm word (parameter 16-90 Alarm Word)</strong></th><th><strong>Alarm word 2</strong></th><th><strong>Alarm number</strong></th></tr>
+<tr><td>00000001</td><td>1</td><td>48</td><td>Brake check</td><td>ServiceTrip, Read/Write</td><td>28</td></tr>
+<tr><td>00000002</td><td>2</td><td>49</td><td>Power card overtemperature</td><td>ServiceTrip (reserved)</td><td>29</td></tr>
+<tr><td>00000004</td><td>4</td><td>50</td><td>Earth fault</td><td>ServiceTrip, Typecode/Sparepart</td><td>14</td></tr>
+<tr><td>00000008</td><td>8</td><td>51</td><td>Control card over temperature</td><td>ServiceTrip (reserved)</td><td>65</td></tr>
+<tr><td>00000010</td><td>16</td><td>52</td><td>Control word timeout</td><td>ServiceTrip (reserved)</td><td>18</td></tr>
+<tr><td>00000020</td><td>32</td><td>53</td><td>Over current</td><td>–</td><td>13</td></tr>
+<tr><td>00000040</td><td>64</td><td>54</td><td>Torque limit</td><td>–</td><td>12</td></tr>
+<tr><td>00000080</td><td>128</td><td>55</td><td>Motor thermistor over temp.</td><td>–</td><td>11</td></tr>
+<tr><td>00000100</td><td>256</td><td>40</td><td>Motor ETR over temperature</td><td>–</td><td>10</td></tr>
+<tr><td>00000200</td><td>512</td><td>41</td><td>Inverter overloaded</td><td>–</td><td>9</td></tr>
+<tr><td>00000400</td><td>1024</td><td>42</td><td>DC-link undervoltage</td><td>–</td><td>8</td></tr>
+<tr><td>00000800</td><td>2048</td><td>43</td><td>DC-link overvoltage</td><td>–</td><td>7</td></tr>
+<tr><td>00001000</td><td>4096</td><td>44</td><td>Short circuit</td><td>–</td><td>16</td></tr>
+<tr><td>00002000</td><td>8192</td><td>45</td><td>Inrush fault</td><td>–</td><td>33</td></tr>
+<tr><td>00004000</td><td>16384</td><td>46</td><td>Mains phase loss</td><td>–</td><td>4</td></tr>
+<tr><td>00008000</td><td>32768</td><td>47</td><td>AMA not OK</td><td>–</td><td>50</td></tr>
+<tr><td>00010000</td><td>65536</td><td>32</td><td>Live zero error</td><td>–</td><td>2</td></tr>
+<tr><td>00020000</td><td>131072</td><td>33</td><td>Internal fault</td><td>KTY error</td><td>38</td></tr>
+<tr><td>00040000</td><td>262144</td><td>34</td><td>Brake overload</td><td>Fans error</td><td>26</td></tr>
+<tr><td>00080000</td><td>524288</td><td>35</td><td>Motor phase U is missing</td><td>ECB error</td><td>30</td></tr>
+<tr><td>00100000</td><td>1048576</td><td>36</td><td>Motor phase V is missing</td><td>–</td><td>31</td></tr>
+<tr><td>00200000</td><td>2097152</td><td>37</td><td>Motor phase W is missing</td><td>–</td><td>32</td></tr>
+<tr><td>00400000</td><td>4194304</td><td>38</td><td>Fieldbus comm. fault</td><td>–</td><td>34</td></tr>
+<tr><td>00800000</td><td>8388608</td><td>39</td><td>24 V supply fault</td><td>–</td><td>47</td></tr>
+<tr><td>01000000</td><td>16777216</td><td>24</td><td>Mains failure</td><td>–</td><td>36</td></tr>
+<tr><td>02000000</td><td>33554432</td><td>25</td><td>1.8 V supply fault</td><td>–</td><td>48</td></tr>
+<tr><td>04000000</td><td>67108864</td><td>26</td><td>Brake resistor short circuit</td><td>–</td><td>25</td></tr>
+<tr><td>08000000</td><td>134217728</td><td>27</td><td>Brake chopper fault</td><td>–</td><td>27</td></tr>
+<tr><td>10000000</td><td>268435456</td><td>28</td><td>Option change</td><td>–</td><td>67</td></tr>
+<tr><td>20000000</td><td>536870912</td><td>29</td><td>Drive initialisation</td><td>–</td><td>80</td></tr>
+<tr><td>40000000</td><td>1073741824</td><td>30</td><td>Safe stop</td><td>PTC 1 Safe Stop (A71)</td><td>68</td></tr>
+<tr><td>80000000</td><td>2147483648</td><td>31</td><td>Mechanical brake low</td><td>Dangerous Failure (A72)</td><td>63</td></tr>
+</table>
+</div>
 
 **Table 8.13 Parameter 16-90 Alarm Word**
 
 <span id="page-59"></span>
 
-|**Bit (hex)**|**Dec**|**Unit**<br>**diagnose bit**|**Warning word (parameter 16-92 Warning**<br>**Word)**|**Warning word 2**|**Warning**<br>**number**|
-|---|---|---|---|---|---|
-|00000001|1|112|Brake check|–|28|
-|00000002|2|113|Power card overtemperature|–|29|
-|00000004|4|114|Earth fault|–|14|
-|00000008|8|115|Control card|–|65|
-|00000010|16|116|Control word timeout|–|18|
-|00000020|32|117|Over current|–|13|
-|00000040|64|118|Torque limit|–|12|
-|00000080|128|119|Motor thermistor over temp.|–|11|
-|00000100|256|104|Motor ETR over temperature|–|10|
-|00000200|512|105|Inverter overloaded|–|9|
-|00000400|1024|106|DC-link undervoltage|–|8|
-|00000800|2048|107|DC-link overvoltage|–|7|
-|00001000|4096|108|DC -link voltage low|–|6|
-|00002000|8192|109|DC -link voltage high|–|5|
-|00004000|16384|110|Mains phase loss|–|4|
-|00008000|32768|111|No motor|–|3|
-|00010000|65536|96|Live zero error|–|2|
-|00020000|131072|97|10 V low|KTY Warn|1|
-|00040000|262144|98|Brake overload|Fans Warn|26|
-|00080000|524288|99|Brake resistor short circuit|ECB Warn|25|
-|00100000|1048576|100|Brake chopper fault|–|27|
-|00200000|2097152|101|Speed limit|–|49|
-|00400000|4194304|102|Fieldbus comm. fault|–|34|
-|00800000|8388608|103|24 V supply fault|–|47|
-|01000000|16777216|88|Mains failure|–|36|
-|02000000|33554432|89|Current limit|–|59|
-|04000000|67108864|90|Low temperature|–|66|
-|08000000|134217728|91|Voltage limit|–|64|
-|10000000|268435456|92|Encoder loss|–|61|
-|20000000|536870912|93|Output frequency limit|–|62|
-|40000000|1073741824|94|Unused|PTC 1 Safe Stop (W71)|–|
-|80000000|2147483648|95|Warning word 2 (ext. stat. word)|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Dec</strong></th><th><strong>Unit diagnose bit</strong></th><th><strong>Warning word (parameter 16-92 Warning Word)</strong></th><th><strong>Warning word 2</strong></th><th><strong>Warning number</strong></th></tr>
+<tr><td>00000001</td><td>1</td><td>112</td><td>Brake check</td><td>–</td><td>28</td></tr>
+<tr><td>00000002</td><td>2</td><td>113</td><td>Power card overtemperature</td><td>–</td><td>29</td></tr>
+<tr><td>00000004</td><td>4</td><td>114</td><td>Earth fault</td><td>–</td><td>14</td></tr>
+<tr><td>00000008</td><td>8</td><td>115</td><td>Control card</td><td>–</td><td>65</td></tr>
+<tr><td>00000010</td><td>16</td><td>116</td><td>Control word timeout</td><td>–</td><td>18</td></tr>
+<tr><td>00000020</td><td>32</td><td>117</td><td>Over current</td><td>–</td><td>13</td></tr>
+<tr><td>00000040</td><td>64</td><td>118</td><td>Torque limit</td><td>–</td><td>12</td></tr>
+<tr><td>00000080</td><td>128</td><td>119</td><td>Motor thermistor over temp.</td><td>–</td><td>11</td></tr>
+<tr><td>00000100</td><td>256</td><td>104</td><td>Motor ETR over temperature</td><td>–</td><td>10</td></tr>
+<tr><td>00000200</td><td>512</td><td>105</td><td>Inverter overloaded</td><td>–</td><td>9</td></tr>
+<tr><td>00000400</td><td>1024</td><td>106</td><td>DC-link undervoltage</td><td>–</td><td>8</td></tr>
+<tr><td>00000800</td><td>2048</td><td>107</td><td>DC-link overvoltage</td><td>–</td><td>7</td></tr>
+<tr><td>00001000</td><td>4096</td><td>108</td><td>DC -link voltage low</td><td>–</td><td>6</td></tr>
+<tr><td>00002000</td><td>8192</td><td>109</td><td>DC -link voltage high</td><td>–</td><td>5</td></tr>
+<tr><td>00004000</td><td>16384</td><td>110</td><td>Mains phase loss</td><td>–</td><td>4</td></tr>
+<tr><td>00008000</td><td>32768</td><td>111</td><td>No motor</td><td>–</td><td>3</td></tr>
+<tr><td>00010000</td><td>65536</td><td>96</td><td>Live zero error</td><td>–</td><td>2</td></tr>
+<tr><td>00020000</td><td>131072</td><td>97</td><td>10 V low</td><td>KTY Warn</td><td>1</td></tr>
+<tr><td>00040000</td><td>262144</td><td>98</td><td>Brake overload</td><td>Fans Warn</td><td>26</td></tr>
+<tr><td>00080000</td><td>524288</td><td>99</td><td>Brake resistor short circuit</td><td>ECB Warn</td><td>25</td></tr>
+<tr><td>00100000</td><td>1048576</td><td>100</td><td>Brake chopper fault</td><td>–</td><td>27</td></tr>
+<tr><td>00200000</td><td>2097152</td><td>101</td><td>Speed limit</td><td>–</td><td>49</td></tr>
+<tr><td>00400000</td><td>4194304</td><td>102</td><td>Fieldbus comm. fault</td><td>–</td><td>34</td></tr>
+<tr><td>00800000</td><td>8388608</td><td>103</td><td>24 V supply fault</td><td>–</td><td>47</td></tr>
+<tr><td>01000000</td><td>16777216</td><td>88</td><td>Mains failure</td><td>–</td><td>36</td></tr>
+<tr><td>02000000</td><td>33554432</td><td>89</td><td>Current limit</td><td>–</td><td>59</td></tr>
+<tr><td>04000000</td><td>67108864</td><td>90</td><td>Low temperature</td><td>–</td><td>66</td></tr>
+<tr><td>08000000</td><td>134217728</td><td>91</td><td>Voltage limit</td><td>–</td><td>64</td></tr>
+<tr><td>10000000</td><td>268435456</td><td>92</td><td>Encoder loss</td><td>–</td><td>61</td></tr>
+<tr><td>20000000</td><td>536870912</td><td>93</td><td>Output frequency limit</td><td>–</td><td>62</td></tr>
+<tr><td>40000000</td><td>1073741824</td><td>94</td><td>Unused</td><td>PTC 1 Safe Stop (W71)</td><td>–</td></tr>
+<tr><td>80000000</td><td>2147483648</td><td>95</td><td>Warning word 2 (ext. stat. word)</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Table 8.14 Parameter 16-92 Warning Word**
 
 <span id="page-60"></span>
 
-|**Bit**|**hex**|**Dec**|**Extended status word**<br>**(parameter 16-94 Ext.**<br>**Status Word)**|
-|---|---|---|---|
-|0|00000001|1|Ramping|
-|1|00000002|2|AMA running|
-|2|00000004|4|Start CW/CCW|
-|3|00000008|8|Slow down|
-|4|00000010|16|Catch up|
-|5|00000020|32|Feedback high|
-|6|00000040|64|Feedback low|
-|7|00000080|128|Output current high|
-|8|00000100|256|Output current low|
-|9|00000200|512|Output freq hgh|
-|10|00000400|1024|Output freq low|
-|11|00000800|2048|Brake check OK|
-|12|00001000|4096|Braking max|
-|13|00002000|8192|Braking|
-|14|00004000|16384|Out of speed range|
-|15|00008000|32768|OVC active|
-|16|00010000|65536|AC brake|
-|17|00020000|131072|Password timelock|
-|18|00040000|262144|Password protection|
-|19|00080000|524288|–|
-|20|00100000|1048576|–|
-|21|00200000|2097152|–|
-|22|00400000|4194304|Unused|
-|23|00800000|8388608|Unused|
-|24|01000000|16777216|Unused|
-|25|02000000|33554432|Unused|
-|26|04000000|67108864|Unused|
-|27|08000000|134217728|Unused|
-|28|10000000|268435456|Unused|
-|29|20000000|536870912|Unused|
-|30|40000000|1073741824|Unused|
-|31|80000000|2147483648|Unused|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>hex</strong></th><th><strong>Dec</strong></th><th><strong>Extended status word (parameter 16-94 Ext. Status Word)</strong></th></tr>
+<tr><td>0</td><td>00000001</td><td>1</td><td>Ramping</td></tr>
+<tr><td>1</td><td>00000002</td><td>2</td><td>AMA running</td></tr>
+<tr><td>2</td><td>00000004</td><td>4</td><td>Start CW/CCW</td></tr>
+<tr><td>3</td><td>00000008</td><td>8</td><td>Slow down</td></tr>
+<tr><td>4</td><td>00000010</td><td>16</td><td>Catch up</td></tr>
+<tr><td>5</td><td>00000020</td><td>32</td><td>Feedback high</td></tr>
+<tr><td>6</td><td>00000040</td><td>64</td><td>Feedback low</td></tr>
+<tr><td>7</td><td>00000080</td><td>128</td><td>Output current high</td></tr>
+<tr><td>8</td><td>00000100</td><td>256</td><td>Output current low</td></tr>
+<tr><td>9</td><td>00000200</td><td>512</td><td>Output freq hgh</td></tr>
+<tr><td>10</td><td>00000400</td><td>1024</td><td>Output freq low</td></tr>
+<tr><td>11</td><td>00000800</td><td>2048</td><td>Brake check OK</td></tr>
+<tr><td>12</td><td>00001000</td><td>4096</td><td>Braking max</td></tr>
+<tr><td>13</td><td>00002000</td><td>8192</td><td>Braking</td></tr>
+<tr><td>14</td><td>00004000</td><td>16384</td><td>Out of speed range</td></tr>
+<tr><td>15</td><td>00008000</td><td>32768</td><td>OVC active</td></tr>
+<tr><td>16</td><td>00010000</td><td>65536</td><td>AC brake</td></tr>
+<tr><td>17</td><td>00020000</td><td>131072</td><td>Password timelock</td></tr>
+<tr><td>18</td><td>00040000</td><td>262144</td><td>Password protection</td></tr>
+<tr><td>19</td><td>00080000</td><td>524288</td><td>–</td></tr>
+<tr><td>20</td><td>00100000</td><td>1048576</td><td>–</td></tr>
+<tr><td>21</td><td>00200000</td><td>2097152</td><td>–</td></tr>
+<tr><td>22</td><td>00400000</td><td>4194304</td><td>Unused</td></tr>
+<tr><td>23</td><td>00800000</td><td>8388608</td><td>Unused</td></tr>
+<tr><td>24</td><td>01000000</td><td>16777216</td><td>Unused</td></tr>
+<tr><td>25</td><td>02000000</td><td>33554432</td><td>Unused</td></tr>
+<tr><td>26</td><td>04000000</td><td>67108864</td><td>Unused</td></tr>
+<tr><td>27</td><td>08000000</td><td>134217728</td><td>Unused</td></tr>
+<tr><td>28</td><td>10000000</td><td>268435456</td><td>Unused</td></tr>
+<tr><td>29</td><td>20000000</td><td>536870912</td><td>Unused</td></tr>
+<tr><td>30</td><td>40000000</td><td>1073741824</td><td>Unused</td></tr>
+<tr><td>31</td><td>80000000</td><td>2147483648</td><td>Unused</td></tr>
+</table>
+</div>
 
 **Table 8.15 Extended Status Word**
 
-|**Bit (hex)**|**Unit**<br>**diagnose**<br>**bit**|**PROFIBUS warning word**<br>**(parameter 9-53 Profibus Warning**<br>**Word)**|
-|---|---|---|
-|00000001|160|Connection with DP-master is not OK.|
-|00000002|161|Unused.|
-|00000004|162|FDL (fieldbus data link layer) is not OK.|
-|00000008|163|Clear data command received.|
-|00000010|164|Actual value is not updated.|
-|00000020|165|Baud rate search.|
-|00000040|166|PROFIBUS ASIC is not transmitting.|
-|00000080|167|Initializing of PROFIBUS is not OK.|
-|00000100|152|Frequency converter is tripped.|
-|00000200|153|Internal CAN error.|
-|00000400|154|Wrong configuration data from PLC.|
-|00000800|155|Wrong ID sent by PLC.|
-|00001000|156|Internal fault occurred.|
-|00002000|157|Not configured.|
-|00004000|158|Timeout active.|
-|00008000|159|Warning 34, Fieldbus faultactive|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Unit diagnose bit</strong></th><th><strong>PROFIBUS warning word</strong><br><strong>(parameter 9-53 Proﬁbus Warning Word)</strong></th></tr>
+<tr><td>00000001</td><td>160</td><td>Connection with DP-master is not OK.</td></tr>
+<tr><td>00000002</td><td>161</td><td>Unused.</td></tr>
+<tr><td>00000004</td><td>162</td><td>FDL (ﬁeldbus data link layer) is not OK.</td></tr>
+<tr><td>00000008</td><td>163</td><td>Clear data command received.</td></tr>
+<tr><td>00000010</td><td>164</td><td>Actual value is not updated.</td></tr>
+<tr><td>00000020</td><td>165</td><td>Baud rate search.</td></tr>
+<tr><td>00000040</td><td>166</td><td>PROFIBUS ASIC is not transmitting.</td></tr>
+<tr><td>00000080</td><td>167</td><td>Initializing of PROFIBUS is not OK.</td></tr>
+<tr><td>00000100</td><td>152</td><td>Frequency converter is tripped.</td></tr>
+<tr><td>00000200</td><td>153</td><td>Internal CAN error.</td></tr>
+<tr><td>00000400</td><td>154</td><td>Wrong conﬁguration data from PLC.</td></tr>
+<tr><td>00000800</td><td>155</td><td>Wrong ID sent by PLC.</td></tr>
+<tr><td>00001000</td><td>156</td><td>Internal fault occurred.</td></tr>
+<tr><td>00002000</td><td>157</td><td>Not conﬁgured.</td></tr>
+<tr><td>00004000</td><td>158</td><td>Timeout active.</td></tr>
+<tr><td>00008000</td><td>159</td><td>Warning 34, Fieldbus fault active</td></tr>
+</table>
+</div>
 
 **Table 8.16 Parameter 9-53 Profibus Warning Word**
 
-|**Bit (hex)**|**Communication option STW**<br>**(parameter 16-84 Comm. Option STW)**|
-|---|---|
-|00000001|Parameterization OK.|
-|00000002|Configuration OK.|
-|00000004|Clear mode active.|
-|00000008|Baud rate search.|
-|00000010|Waiting for parameterization.|
-|00000020|Waiting for configuration.|
-|00000040|In data exchange.|
-|00000080|Not used.|
-|00000100|Not used.|
-|00000200|Not used.|
-|00000400|Not used.|
-|00000800|MCL2/1 connected.|
-|00001000|MCL2/2 connected.|
-|00002000|MCL2/3 connected.|
-|00004000|Data transport active.|
-|00008000|Unused.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Communication option STW</strong><br><strong>(parameter 16-84 Comm. Option STW)</strong></th></tr>
+<tr><td>00000001</td><td>Parameterization OK.</td></tr>
+<tr><td>00000002</td><td>Conﬁguration OK.</td></tr>
+<tr><td>00000004</td><td>Clear mode active.</td></tr>
+<tr><td>00000008</td><td>Baud rate search.</td></tr>
+<tr><td>00000010</td><td>Waiting for parameterization.</td></tr>
+<tr><td>00000020</td><td>Waiting for conﬁguration.</td></tr>
+<tr><td>00000040</td><td>In data exchange.</td></tr>
+<tr><td>00000080</td><td>Not used.</td></tr>
+<tr><td>00000100</td><td>Not used.</td></tr>
+<tr><td>00000200</td><td>Not used.</td></tr>
+<tr><td>00000400</td><td>Not used.</td></tr>
+<tr><td>00000800</td><td>MCL2/1 connected.</td></tr>
+<tr><td>00001000</td><td>MCL2/2 connected.</td></tr>
+<tr><td>00002000</td><td>MCL2/3 connected.</td></tr>
+<tr><td>00004000</td><td>Data transport active.</td></tr>
+<tr><td>00008000</td><td>Unused.</td></tr>
+</table>
+</div>
 
 **Table 8.17 Parameter 16-84 Comm. Option STW**
 
@@ -412,34 +463,38 @@ The extended diagnosis sequence is as follows:
 
 If an alarm or warning appears, the frequency converter sends a high-priority message to the master via the output data telegram. The master then sends a request for extended diagnosis information, to which the frequency converter replies. When the alarm or warning disappears, the frequency converter again sends a message to the master, and on the following request from the master, returns a standard DP diagnosis frame (6 bytes).
 
-|**Byte**|**Bit**<br>**number**|**Name**|
-|---|---|---|
-|0–5|–|Standard DP diagnosis data.|
-|6|–|PDU length.|
-|7|0–7|Status type=0x81.|
-|8|8–15|Slot=0.|
-|9|16–23|Status information.|
-|10|24–31|Parameter 16-90 Alarm Word.|
-|11|32–39|Parameter 16-90 Alarm Word.|
-|12|40–47|Parameter 16-90 Alarm Word.|
-|13|48–55|Parameter 16-90 Alarm Word.|
-|14|56–63|Reserved for future use.|
-|15|64–71|Reserved for future use.|
-|16|72–79|Reserved for future use.|
-|17|80–87|Reserved for future use.|
-|18|88–95|Parameter 16-92 Warning Word.|
-|19|96–103|Parameter 16-92 Warning Word.|
-|20|104–111|Parameter 16-92 Warning Word.|
-|21|112–119|Parameter 16-92 Warning Word.|
-|22|120–127|Reserved for future use.|
-|23|128–135|Reserved for future use.|
-|24|136–143|Reserved for future use.|
-|25|144–151|Reserved for future use.|
-|26|152–159|Parameter 9-53 Profibus Warning Word.|
-|27|160–167|Parameter 9-53 Profibus Warning Word.|
-|28|168–175|Reserved for future use.|
-|29|176–183|Reserved for future use.|
-|30<br>31|184–191<br>192–199|Reserved for future use.<br>Reserved for future use.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Byte</strong></th><th><strong>Bit number</strong></th><th><strong>Name</strong></th></tr>
+<tr><td>0–5</td><td>–</td><td>Standard DP diagnosis data.</td></tr>
+<tr><td>6</td><td>–</td><td>PDU length.</td></tr>
+<tr><td>7</td><td>0–7</td><td>Status type=0x81.</td></tr>
+<tr><td>8</td><td>8–15</td><td>Slot=0.</td></tr>
+<tr><td>9</td><td>16–23</td><td>Status information.</td></tr>
+<tr><td>10</td><td>24–31</td><td>Parameter 16-90 Alarm Word.</td></tr>
+<tr><td>11</td><td>32–39</td><td>Parameter 16-90 Alarm Word.</td></tr>
+<tr><td>12</td><td>40–47</td><td>Parameter 16-90 Alarm Word.</td></tr>
+<tr><td>13</td><td>48–55</td><td>Parameter 16-90 Alarm Word.</td></tr>
+<tr><td>14</td><td>56–63</td><td>Reserved for future use.</td></tr>
+<tr><td>15</td><td>64–71</td><td>Reserved for future use.</td></tr>
+<tr><td>16</td><td>72–79</td><td>Reserved for future use.</td></tr>
+<tr><td>17</td><td>80–87</td><td>Reserved for future use.</td></tr>
+<tr><td>18</td><td>88–95</td><td>Parameter 16-92 Warning Word.</td></tr>
+<tr><td>19</td><td>96–103</td><td>Parameter 16-92 Warning Word.</td></tr>
+<tr><td>20</td><td>104–111</td><td>Parameter 16-92 Warning Word.</td></tr>
+<tr><td>21</td><td>112–119</td><td>Parameter 16-92 Warning Word.</td></tr>
+<tr><td>22</td><td>120–127</td><td>Reserved for future use.</td></tr>
+<tr><td>23</td><td>128–135</td><td>Reserved for future use.</td></tr>
+<tr><td>24</td><td>136–143</td><td>Reserved for future use.</td></tr>
+<tr><td>25</td><td>144–151</td><td>Reserved for future use.</td></tr>
+<tr><td>26</td><td>152–159</td><td>Parameter 9-53 Proﬁbus Warning Word.</td></tr>
+<tr><td>27</td><td>160–167</td><td>Parameter 9-53 Proﬁbus Warning Word.</td></tr>
+<tr><td>28</td><td>168–175</td><td>Reserved for future use.</td></tr>
+<tr><td>29</td><td>176–183</td><td>Reserved for future use.</td></tr>
+<tr><td>30</td><td>184–191</td><td>Reserved for future use.</td></tr>
+<tr><td>31</td><td>192–199</td><td>Reserved for future use.</td></tr>
+</table>
+</div>
 
 **Table 8.18 Content of the Extended Diagnosis Frame**
 

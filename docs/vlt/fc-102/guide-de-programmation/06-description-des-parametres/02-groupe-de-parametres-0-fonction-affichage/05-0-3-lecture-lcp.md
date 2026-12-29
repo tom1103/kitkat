@@ -32,34 +32,42 @@ La relation dépend du type d’unité sélectionné dans le paramètre 0-30 Uni
 
 **Tableau 13: Relations de vitesse pour différents types d’unités**
 
-|**Type d’unité**|**Relation de vitesse**|
-|---|---|
-|Sans dimension||
-|Vitesse||
-|Débit, volume||
-|Débit, masse|Linéaire|
-|Vitesse||
-|Longueur||
-|Température||
-|Pression|Quadratique|
-|Puissance|Cubique|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type d’unité</strong></th><th><strong>Relation de vitesse</strong></th></tr>
+<tr><td>Sans dimension</td><td rowspan="7">Linéaire</td></tr>
+<tr><td>Vitesse</td></tr>
+<tr><td>Débit, volume</td></tr>
+<tr><td>Débit, masse</td></tr>
+<tr><td>Vitesse</td></tr>
+<tr><td>Longueur</td></tr>
+<tr><td>Température</td></tr>
+<tr><td>Pression</td><td>Quadratique</td></tr>
+<tr><td>Puissance</td><td>Cubique</td></tr>
+</table>
+</div>
 
 ### 0-30 Unité lect. déf. par utilisateur
 
-|Valeur par défaut :|[1] %|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] %</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Il est possible de programmer une valeur à afficher sur l’écran du LCP. La valeur sélectionnée présente une relation linéaire, carrée ou cubique par rapport à la vitesse. Cette relation dépend de l’unité sélectionnée (voir tableau 3.2). La valeur réelle calculée peut être consultée au paramètre 16-09 Lect.Paramétr. et/ou affichée à l’écran en sélectionnant [16-09] Lect.Paramétr. du paramètre 0-20 Affich. ligne 1.1 petit au paramètre 0-24 Affich. ligne 3 grand.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Aucun||
-|[1]*|%||
-|[5]|PPM||
-|[10]|1/min||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Aucun</td><td></td></tr>
+<tr><td>[1]*</td><td>%</td><td></td></tr>
+<tr><td>[5]</td><td>PPM</td><td></td></tr>
+<tr><td>[10]</td><td>1/min</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0065-10.png){width=720px}
 
@@ -71,43 +79,54 @@ Il est possible de programmer une valeur à afficher sur l’écran du LCP. La v
 
 <span id="page-67"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[141]|pi/min||
-|[145]|pi||
-|[160]|°F||
-|[170]|psi||
-|[171]|lb/po<sup>2</sup>||
-|[172]|po WG||
-|[173]|pi WG||
-|[174]|in Hg||
-|[180]|CV||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[141]</td><td>pi/min</td><td></td></tr>
+<tr><td>[145]</td><td>pi</td><td></td></tr>
+<tr><td>[160]</td><td>°F</td><td></td></tr>
+<tr><td>[170]</td><td>psi</td><td></td></tr>
+<tr><td>[171]</td><td>lb/po<sup>2</sup></td><td></td></tr>
+<tr><td>[172]</td><td>po WG</td><td></td></tr>
+<tr><td>[173]</td><td>pi WG</td><td></td></tr>
+<tr><td>[174]</td><td>in Hg</td><td></td></tr>
+<tr><td>[180]</td><td>CV</td><td></td></tr>
+</table>
+</div>
 
 ### 0-31 Val.min.lecture déf.par utilis.
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, -999999,99<br>CustomReadoutUnit à 100,00<br>CustomReadoutUnit|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, -999999,99 CustomReadoutUnit à 100,00 CustomReadoutUnit</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre définit la valeur minimale de la lecture définie par l’utilisateur (à vitesse nulle). Il est uniquement possible de définir une valeur différente de 0 lors de la sélection d’une unité linéaire au paramètre 0-30 Unité lect. déf. par utilisateur. Pour les unités quadratique et cubique, la valeur minimale est 0.
 
 ### 0-32 Val.max. déf. par utilis.
 
-|Valeur par défaut :|100 CustomReadoutUnit|Type de paramètre :|Plage, par. 0-31 à 999999.99<br>CustomReadoutUnit|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>100 CustomReadoutUnit</td><td>Type de paramètre :</td><td>Plage, par. 0-31 à 999999.99 CustomReadoutUnit</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre définit la valeur maximale à afficher lorsque la vitesse du moteur a atteint la valeur définie au paramètre 4-13 Vit.mot., limite supér. [tr/min] ou au paramètre 4-14 Vitesse moteur limite haute [Hz] (selon le réglage du paramètre 0-02 Unité vit. mot.).
 
 ### Paramètre 0-37 Affich. texte 1
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 25|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|VisStr[25]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 25</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[25]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le texte pouvant être affiché sur l’affichage graphique en sélectionnant [37] Affich. texte 1 au
 
@@ -125,11 +144,13 @@ Saisir le texte pouvant être affiché sur l’affichage graphique en sélection
 
 ### 0-38 Affich. texte 2
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 25|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion|0|
-|Type de données :|VisStr[25]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 25</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[25]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le texte à afficher sur l’affichage graphique en sélectionnant [38] Affich. texte 2 dans le
 
@@ -145,11 +166,13 @@ Saisir le texte à afficher sur l’affichage graphique en sélectionnant [38] A
 
 ### 0-39 Affich. texte 3
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 25|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|VisStr[25]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 25</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[25]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir un texte pouvant être affiché sur l’affichage graphique en sélectionnant [39] Affich. texte 3 au
 

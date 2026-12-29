@@ -142,19 +142,22 @@ Un test de punere în funcțiune reușit pentru funcția STO este necesar după 
 
 **Tabel 1: Test de punere în funcțiune pentru funcția STO**
 
-|**Tip de test**|**Pași pentru punerea în funcțiune**<br>**X**|
-|---|---|
-|M/A|Convertizorul de frecvență este alimentat.|
-|M/A|Verificați să nu existe erori de siguranță.|
-|M/A|Porniți motorul.|
-|M/A|Fără a întrerupe alimentarea de la rețea, îndepărtați sursa de alimentare cu tensiune de 24 V c.c.<br>de la ambele borne de intrare STO utilizând dispozitivul de siguranță.|
-|M/A|Verificați dacă motorul se rotește din inerție. Acest proces poate dura.|
-|M/A|Verificați dacă funcția STO activată este afișată pe panoul de comandă sau în jurnalul de eveni-<br>mente.|
-|M/A|Dacă se utilizează feedbackul STO, verificați dacă funcția STO este activată verificând starea feed-<br>backului STO.|
-|M/A|Aplicați din nou tensiunea de 24 V c.c. la ambele borne de intrare ale funcției STO.|
-|M/–|Verificați dacă motorul rămâne în starea de rotire din inerție și dacă releele conectate rămân acti-<br>vate.|
-|M/–|Trimiteți un semnal de resetare prin magistrala de comunicație, prin I/E digitală sau de la panoul<br>de comandă.|
-|M/A|Verificați dacă motorul pornește și funcționează în intervalul de turație original.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tip de test</strong></th><th><strong>Pași pentru punerea în funcțiune</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Convertizorul de frecvență este alimentat.</td><td></td></tr>
+<tr><td>M/A</td><td>Verificați să nu existe erori de siguranță.</td><td></td></tr>
+<tr><td>M/A</td><td>Porniți motorul.</td><td></td></tr>
+<tr><td>M/A</td><td>Fără a întrerupe alimentarea de la rețea, îndepărtați sursa de alimentare cu tensiune de 24 V c.c. de la ambele borne de intrare STO utilizând dispozitivul de siguranță.</td><td></td></tr>
+<tr><td>M/A</td><td>Verificați dacă motorul se rotește din inerție. Acest proces poate dura.</td><td></td></tr>
+<tr><td>M/A</td><td>Verificați dacă funcția STO activată este afișată pe panoul de comandă sau în jurnalul de eveni-mente.</td><td></td></tr>
+<tr><td>M/A</td><td>Dacă se utilizează feedbackul STO, verificați dacă funcția STO este activată verificând starea feed-backului STO.</td><td></td></tr>
+<tr><td>M/A</td><td>Aplicați din nou tensiunea de 24 V c.c. la ambele borne de intrare ale funcției STO.</td><td></td></tr>
+<tr><td>M/–</td><td>Verificați dacă motorul rămâne în starea de rotire din inerție și dacă releele conectate rămân acti-vate.</td><td></td></tr>
+<tr><td>M/–</td><td>Trimiteți un semnal de resetare prin magistrala de comunicație, prin I/E digitală sau de la panoul de comandă.</td><td></td></tr>
+<tr><td>M/A</td><td>Verificați dacă motorul pornește și funcționează în intervalul de turație original.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Pierderile de putere și eficiența
 

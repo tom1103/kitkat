@@ -92,22 +92,25 @@ When position recovery is activated with parameter 5.13.4.2 Position Recovery at
 
 **Table 11: Position Recovery**
 
-|**Feedback type**|**Actual position after power-up**|**Actual position after power-up**|**Description**|
-|---|---|---|---|
-||**when**Position recovery**is set**|**when**Position recovery**is set to**||
-||**to**disabled|enabled||
-|Sensorless|0|Position value saved at power-|Position recovery can be used|
-|||down|to skip a new homing opera-|
-|Incremental encoder|0|Position value saved at power-<br>down|tion after each power cycle, pro-<br>vided there is no movement<br>while power is off.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Feedback type</strong></th><th><strong>Actual position after power-up when</strong> Position recovery <strong>is set to</strong> disabled</th><th><strong>Actual position after power-up when</strong> Position recovery <strong>is set to</strong> enabled</th><th><strong>Description</strong></th></tr>
+<tr><td>Sensorless</td><td>0</td><td>Position value saved at power-down</td><td rowspan="2">Position recovery can be used to skip a new homing opera-tion after each power cycle, pro-vided there is no movement while power is off.</td></tr>
+<tr><td>Incremental encoder</td><td>0</td><td>Position value saved at power-down</td></tr>
+</table>
+</div>
 
 <span id="page-57"></span>
 
 **Table 11: Position Recovery -** (continued)
 
-|**Feedback type**|**Actual position after power-up**<br>**when**Position recovery**is set**<br>**to**disabled|**Actual position after power-up**<br>**when**Position recovery**is set to**<br>enabled|**Description**|
-|---|---|---|---|
-|Resolver|Position value based on the<br>analog value from the resolver.<br>The analog value from the re-<br>solver represents the absolute<br>position/angle within 1 pole<br>pair of the resolver.|Position value saved at power-<br>down, combined with the posi-<br>tion value from the resolver.|Position recovery can be used<br>to skip a new homing opera-<br>tion after each power cycle, pro-<br>vided there is only movement<br>within +/- half a pole pair of the<br>resolver while the power is off.|
-|Absolute encoder|Absolute position read from the<br>encoder in position units.<br>NOTE:An offset by homing<br>is lost after a power cycle.|Absolute position read from the<br>encoder, combined with the<br>position value saved at power-<br>down.<br>In addition, offset by homing is<br>retained.|Position recovery can be used<br>to skip a new homing operation<br>after each power cycle when<br>operating past the encoder<br>range, provided there is only<br>movement within +/- half the<br>encoder range while the power<br>is off.<br>Example:<br>With a single-turn encoder, the<br>drive tracks the number of ro-<br>tations while the encoder only<br>provides the absolute position<br>within 1 rotation. At power-<br>down the actual position is<br>stored, and at the next power-<br>up the actual position is recov-<br>ered using the stored number<br>of rotations combined with the<br>absolute position within 1 ro-<br>tation that is read from the en-<br>coder.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Feedback type</strong></th><th><strong>Actual position after power-up when</strong> Position recovery <strong>is set to</strong> disabled</th><th><strong>Actual position after power-up when</strong> Position recovery <strong>is set to</strong> enabled</th><th><strong>Description</strong></th></tr>
+<tr><td>Resolver</td><td>Position value based on the analog value from the resolver. The analog value from the re-solver represents the absolute position/angle within 1 pole pair of the resolver.</td><td>Position value saved at power-down, combined with the posi-tion value from the resolver.</td><td>Position recovery can be used to skip a new homing opera-tion after each power cycle, pro-vided there is only movement within +/- half a pole pair of the resolver while the power is off.</td></tr>
+<tr><td>Absolute encoder</td><td>Absolute position read from the encoder in position units. NOTE: An offset by homing is lost after a power cycle.</td><td>Absolute position read from the encoder, combined with the position value saved at power-down.<br>In addition, offset by homing is retained.</td><td>Position recovery can be used to skip a new homing operation after each power cycle when operating past the encoder range, provided there is only movement within +/- half the encoder range while the power is off.<br>Example:<br>With a single-turn encoder, the drive tracks the number of ro-tations while the encoder only provides the absolute position within 1 rotation. At power-down the actual position is stored, and at the next power-up the actual position is recov-ered using the stored number of rotations combined with the absolute position within 1 ro-tation that is read from the en-coder.</td></tr>
+</table>
+</div>
 
 ### 6.2.7 Unit Scaling
 
@@ -141,12 +144,14 @@ The actual position error is the difference between the demanded position and th
 
 **Table 12: Position Error Actions**
 
-|**Action**|**Description**|
-|---|---|
-|Ignore|The position error window is ignored.|
-|Warning|The drive issues a warning.|
-|Fault, ramp down to|The drive ramps the motor down and issues a fault. The fault must be reset before operation can be resumed.|
-|stop||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Action</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Ignore</td><td>The position error window is ignored.</td></tr>
+<tr><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>Fault, ramp down to stop</td><td>The drive ramps the motor down and issues a fault. The fault must be reset before operation can be resumed.</td></tr>
+</table>
+</div>
 
 ![](_img/p0058-10.png){width=682px}
 
@@ -174,11 +179,14 @@ In control modes such as speed, torque, and gear control, where the final target
 
 **Table 13: Position limit actions**
 
-|**Action**|**Description**|
-|---|---|
-|Disabled|The software position limits are ignored.|
-|Warning|The drive issues a warning.|
-|Fault|The drive coasts the motor and issues a fault. The fault must be reset before operation can be resumed.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Action</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Disabled</td><td>The software position limits are ignored.</td></tr>
+<tr><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>Fault</td><td>The drive coasts the motor and issues a fault. The fault must be reset before operation can be resumed.</td></tr>
+</table>
+</div>
 
 ### 6.2.10 Hardware End Limits
 
@@ -218,11 +226,14 @@ The drive offers 3 basic positioning types: Absolute, Relative, and Touch Probe.
 
 **Table 14: Positioning Types**
 
-|**Positioning type**|**Description**|
-|---|---|
-|Absolute positioning|Target position is relative to the defined zero point of the machine.|
-|Relative positioning|Target position is relative to the actual position of the machine.|
-|Touch Probe positioning|Target position is relative to the position of a signal on a digital input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Positioning type</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Absolute positioning</td><td>Target position is relative to the defined zero point of the machine.</td></tr>
+<tr><td>Relative positioning</td><td>Target position is relative to the actual position of the machine.</td></tr>
+<tr><td>Touch Probe positioning</td><td>Target position is relative to the position of a signal on a digital input.</td></tr>
+</table>
+</div>
 
 The following example shows the resulting target for each positioning type with a start position of 2000 and a position reference or target of 1000:
 
@@ -242,21 +253,25 @@ With linear axis, the direction of movement depends on whether the target is beh
 
 **Table 15: Directions of Movement with Rotary Axis**
 
-|**Selection**|**Description**|
-|---|---|
-|Disable Direction Selection|Like linear axis, no crossing of minimum and maximum positions.|
-|Positive Direction|Movement always in the positive direction, even if it means crossing the minimum or maximum po-|
-||sition.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Disable Direction Selection</td><td>Like linear axis, no crossing of minimum and maximum positions.</td></tr>
+<tr><td>Positive Direction</td><td>Movement always in the positive direction, even if it means crossing the minimum or maximum po-sition.</td></tr>
+</table>
+</div>
 
 <span id="page-61"></span>
 
 **Table 15: Directions of Movement with Rotary Axis -** (continued)
 
-|**Selection**|**Description**|
-|---|---|
-|Shortest Way|Always takes the shortest way, even if it means crossing the minimum or maximum position.|
-|Negative Direction|Movement always in the negative direction, even if it means crossing the minimum or maximum po-|
-||sition.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Shortest Way</td><td>Always takes the shortest way, even if it means crossing the minimum or maximum position.</td></tr>
+<tr><td>Negative Direction</td><td>Movement always in the negative direction, even if it means crossing the minimum or maximum po-sition.</td></tr>
+</table>
+</div>
 
 The arrows of the following illustration show the movement path with absolute movement from 50 to 330, 330 to 50, 150 to 210, and 210 to 150 for the different selections in a rotary system going from 0 to 360:
 
@@ -272,13 +287,16 @@ With relative positioning, the target position is calculated from the set distan
 
 **Table 16: Relative Positioning Modes**
 
-|**Selection**|**Description**|
-|---|---|
-|Additive|The additive distance is added to the current target even if the target has not been reached. The ad-<br>ditive distance is added at every triggering of Enable Reference. As an example: Current position =<br>100, Position reference = 10, Enable Reference is toggled 5 times, the resulting target = 150.|
-|Relative to demanded position|The relative distance is added to the demanded position (reference for the position controller) when<br>Enable Reference is activated.|
-|Relative to actual position|The relative distance is added to the actual position when Enable Reference is activated.|
-|Relative to Touch Probe 1|The relative distance is added to the position of the latest Touch Probe 1. This selection requires that<br>the Touch Probe 1 sensor has been detected at least once.|
-|Relative to Touch Probe 2|The relative distance is added to the position of the latest Touch Probe 2. This selection requires that<br>the Touch Probe 2 sensor has been detected at least once.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Additive</td><td>The additive distance is added to the current target even if the target has not been reached. The ad-ditive distance is added at every triggering of Enable Reference. As an example: Current position = 100, Position reference = 10, Enable Reference is toggled 5 times, the resulting target = 150.</td></tr>
+<tr><td>Relative to demanded position</td><td>The relative distance is added to the demanded position (reference for the position controller) when Enable Reference is activated.</td></tr>
+<tr><td>Relative to actual position</td><td>The relative distance is added to the actual position when Enable Reference is activated.</td></tr>
+<tr><td>Relative to Touch Probe 1</td><td>The relative distance is added to the position of the latest Touch Probe 1. This selection requires that the Touch Probe 1 sensor has been detected at least once.</td></tr>
+<tr><td>Relative to Touch Probe 2</td><td>The relative distance is added to the position of the latest Touch Probe 2. This selection requires that the Touch Probe 2 sensor has been detected at least once.</td></tr>
+</table>
+</div>
 
 The sign of the position reference determines the direction of movement with both the linear and rotary axis. The distance of movement (position reference) can be greater than 1 rotation in rotary mode.
 
@@ -338,12 +356,15 @@ Executing and controlling the positioning is done by the following control signa
 
 **Table 17: Control Signals**
 
-|**Control signals (input)**|**Function**|
-|---|---|
-|Enable reference|Executes a positioning command and controls when new references are used depending on the position-<br>ing type:<br>**Absolute positioning**<br>A pulse executes a positioning command and completes it with the references active at the point of execu-<br>tion. Any change to the references is ignored unless activated with a new pulse.<br>A permanent high signal executes a positioning command, and any changes to the references are taken<br>into account while running or after reaching the target.<br>**Relative positioning**<br>A pulse executes a positioning command and completes it with the references active at the point of execu-<br>tion. Any change to the references is ignored unless activated with a new pulse.<br>A permanent high signal executes a positioning command once triggered by the rising edge, and any<br>changes to the speed and acceleration references are taken into account while running. Any change to the<br>position reference is ignored unless activated with a new pulse.|
-|Preset selector 1, 2, and 3|Used as binary code to select between the 8 preset position references.|
-|Relative positioning|l<br>Low signal = Absolute positioning<br>l<br>High signal = Relative positioning|
-|Touch probe positioning|At edge-triggered start of touch probe positioning, the drive runs in Speed mode until the touch sensor is<br>detected and then switches to Positioning mode.<br>Changes to speed reference are accepted until the touch sensor has been detected. Relative positioning is<br>executed using the actual speed and position reference.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Control signals (input)</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>Enable reference</td><td>Executes a positioning command and controls when new references are used depending on the position-ing type:<br><strong>Absolute positioning</strong><br>A pulse executes a positioning command and completes it with the references active at the point of execu-tion. Any change to the references is ignored unless activated with a new pulse.<br>A permanent high signal executes a positioning command, and any changes to the references are taken into account while running or after reaching the target.<br><strong>Relative positioning</strong><br>A pulse executes a positioning command and completes it with the references active at the point of execu-tion. Any change to the references is ignored unless activated with a new pulse.<br>A permanent high signal executes a positioning command once triggered by the rising edge, and any changes to the speed and acceleration references are taken into account while running. Any change to the position reference is ignored unless activated with a new pulse.</td></tr>
+<tr><td>Preset selector 1, 2, and 3</td><td>Used as binary code to select between the 8 preset position references.</td></tr>
+<tr><td>Relative positioning</td><td>• Low signal = Absolute positioning<br>• High signal = Relative positioning</td></tr>
+<tr><td>Touch probe positioning</td><td>At edge-triggered start of touch probe positioning, the drive runs in Speed mode until the touch sensor is detected and then switches to Positioning mode.<br>Changes to speed reference are accepted until the touch sensor has been detected. Relative positioning is executed using the actual speed and position reference.</td></tr>
+</table>
+</div>
 
 **NOTICE**
 
@@ -351,11 +372,13 @@ A prerequisite for any positioning movement is that the drive is enabled and has
 
 **Table 18: Status Signals**
 
-|**Status signal (output)**|**Function**|
-|---|---|
-|Positioning Active|Signals that a positioning command is active. The signal is reset when the target is reached.|
-|Positioning Target|Signals that a positioning command is completed, and the target is reached with the actual position within|
-|Reached|the On Target Window. Stays active while the actual position is inside the On Target Window, or until a new<br>target is activated.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Status signal (output)</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>Positioning Active</td><td>Signals that a positioning command is active. The signal is reset when the target is reached.</td></tr>
+<tr><td>Positioning Target Reached</td><td>Signals that a positioning command is completed, and the target is reached with the actual position within the On Target Window. Stays active while the actual position is inside the On Target Window, or until a new target is activated.</td></tr>
+</table>
+</div>
 
 ## 6.4 Gear Mode
 
@@ -607,10 +630,13 @@ The following illustrations show different scenarios with different positions de
 
 The illustrations show the position which is defined as Home Position, with the **Home Done** signal set. The function to be executed after finding the home position is configurable via parameter 5.17.2.12 Function after Home Found, with the following selections:
 
-|**Selection**|**Description**|
-|---|---|
-|Speed Stop|Ramp down to zero speed. The stop position depends on speed reference and ramps.|
-|Position Stop|Positioning to the target of parameter5.17.2.13 Home Offset, relative to the Home Position.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Speed Stop</td><td>Ramp down to zero speed. The stop position depends on speed reference and ramps.</td></tr>
+<tr><td>Position Stop</td><td>Positioning to the target of parameter 5.17.2.13 Home Offset, relative to the Home Position.</td></tr>
+</table>
+</div>
 
 ##### Home on block
 
@@ -664,19 +690,25 @@ The _Home Done_ signal is set at the first occurrence of the home sensor.
 
 Executing and controlling homing is done by the following control signals:
 
-|**Control signal (input)**|**Function**|
-|---|---|
-|Home Enable|Executes the selected home function and starts searching for<br>the home position, provided that the drive is enabled and has<br>received a start command. Homing is interrupted if Home Enable<br>is removed before finding the home position.|
-|Home Sensor|The signal used for Home on sensor and Homing on the fly.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Control signal (input)</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>Home Enable</td><td>Executes the selected home function and starts searching for<br>the home position, provided that the drive is enabled and has received a start command. Homing is interrupted if Home Enable is removed before finding the home position.</td></tr>
+<tr><td>Home Sensor</td><td>The signal used for Home on sensor and Homing on the fly.</td></tr>
+</table>
+</div>
 
 The following status signals are available for monitoring homing status:
 
 <span id="page-75"></span>
 
-|**Status signal (output)**|**Function**|
-|---|---|
-|Home Active|Signals that a homing procedure is active. The signal is reset when<br>homing is done and the Home Enable signal is inactive.|
-|Home Done|Signals that home is found. The condition for resetting the signal<br>is selected with parameter5.17.2.14 Reset of Home Done.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Status signal (output)</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>Home Active</td><td>Signals that a homing procedure is active. The signal is reset when homing is done and the Home Enable signal is inactive.</td></tr>
+<tr><td>Home Done</td><td>Signals that home is found. The condition for resetting the signal is selected with parameter 5.17.2.14 Reset of Home Done.</td></tr>
+</table>
+</div>
 
 ## 6.6 Touch Probe
 
@@ -690,12 +722,13 @@ The source of the touch probe signal is selected with parameter 5.18.1.2.1 Touch
 
 There are 2 modes for capturing the touch probe position selected via parameter 5.18.1.2.5 Touch Probe 1 Mode:
 
-|**Selection**|**Description**|
-|---|---|
-|Single Shot|After the touch probe is enabled, only the 1st occurrence of the touch probe is captured. The actual<br>position at the occurrence of the touch probe is shown in parameter5.18.1.1.5 Touch Probe 1<br>Recorded Position.|
-|Continuous|All occurrences of the touch probe are captured while the touch probe is enabled. The actual<br>position at the latest occurrence of the touch probe is shown in parameter5.18.1.1.5 Touch Probe 1<br>Recorded Position. The number of occurrences is counted and shown in parameter5.18.1.1.7 Touch|
-||Probe 1 Counter. The counter is automatically reset when the touch probe is enabled, but it can also|
-||be reset at any time by parameter5.18.1.2.4 Touch Probe 1 Reset Counter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Single Shot</td><td>After the touch probe is enabled, only the 1st occurrence of the touch probe is captured. The actual position at the occurrence of the touch probe is shown in parameter 5.18.1.1.5 Touch Probe 1 Recorded Position.</td></tr>
+<tr><td>Continuous</td><td>All occurrences of the touch probe are captured while the touch probe is enabled. The actual position at the latest occurrence of the touch probe is shown in parameter 5.18.1.1.5 Touch Probe 1 Recorded Position. The number of occurrences is counted and shown in parameter 5.18.1.1.7 Touch Probe 1 Counter. The counter is automatically reset when the touch probe is enabled, but it can also be reset at any time by parameter 5.18.1.2.4 Touch Probe 1 Reset Counter.</td></tr>
+</table>
+</div>
 
 The captured touch probe positions can be read out and used by an external controller, while they can be used inside the drive for Touch probe positioning, distance measurement, and marker synchronizing.
 
@@ -711,22 +744,27 @@ It is possible to define a position window for accepting the touch probe by defi
 
 Controlling touch probes is done by the following control signals:
 
-|**Control signal (input)**|**Function**|
-|---|---|
-|Touch Probe 1 Enable|Activates monitoring and capturing of Touch Probe 1 while signal<br>is high (level-triggered)|
-|Touch Probe 2 Enable|Activates monitoring and capturing of Touch Probe 2 while signal<br>is high (level-triggered)|
-|Touch Probe 1|The signal for capturing Actual Position of Touch Probe 1, edge-<br>triggered.|
-|Touch Probe 2|The signal for capturing Actual Position of Touch Probe 2, edge-<br>triggered.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Control signal (input)</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>Touch Probe 1 Enable</td><td>Activates monitoring and capturing of Touch Probe 1 while signal is high (level-triggered)</td></tr>
+<tr><td>Touch Probe 2 Enable</td><td>Activates monitoring and capturing of Touch Probe 2 while signal is high (level-triggered)</td></tr>
+<tr><td>Touch Probe 1</td><td>The signal for capturing Actual Position of Touch Probe 1, edge-triggered.</td></tr>
+<tr><td>Touch Probe 2</td><td>The signal for capturing Actual Position of Touch Probe 2, edge-triggered.</td></tr>
+</table>
+</div>
 
 The following status signals are available for monitoring Touch Probe status:
 
-|**Status signal (output)**|**Function**|
-|---|---|
-|Touch Probe 1 Detected|Signals that Touch Probe 1 has been detected. The signal is reset<br>when the Touch Probe is disabled.|
-|Touch Probe 2 Detected|Signals that Touch Probe 2 has been detected. The signal is reset|
-||when the Touch Probe is disabled.|
-|Touch Probe 1 Active|Signals that Touch Probe 1 is enabled.|
-|Touch Probe 2 Active|Signals that Touch Probe 2 is enabled.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Status signal (output)</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>Touch Probe 1 Detected</td><td>Signals that Touch Probe 1 has been detected. The signal is reset when the Touch Probe is disabled.</td></tr>
+<tr><td>Touch Probe 2 Detected</td><td>Signals that Touch Probe 2 has been detected. The signal is reset when the Touch Probe is disabled.</td></tr>
+<tr><td>Touch Probe 1 Active</td><td>Signals that Touch Probe 1 is enabled.</td></tr>
+<tr><td>Touch Probe 2 Active</td><td>Signals that Touch Probe 2 is enabled.</td></tr>
+</table>
+</div>
 
 ### 6.6.3 Distance Measurement
 
@@ -756,19 +794,25 @@ The following illustrations show how the distance is measured in different scena
 
 Superimposed movement is positioning on top of an underlying motion in Speed mode or Gear mode, used for offsetting the position while running. Superimposed movement is controlled by a separate profile generator, which calculates a speed profile on top of the underlying movement based on distance, speed, and ramps, defined with the following parameters:
 
-|**Parameter**|**Description**|
-|---|---|
-|5.19.2.4 Superimposed Speed Difference|Sets the speed reference for the superimposed motion, which is<br>added to the actual speed of the underlying motion.|
-|5.19.2.5 Superimposed Distance|Sets the distance for superimposition in position units.|
-|5.19.2.6 Superimposed Ramp Selection|Selects the set of ramp type and ramp times for the superimposed<br>movement.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>5.19.2.4 Superimposed Speed Difference</td><td>Sets the speed reference for the superimposed motion, which is added to the actual speed of the underlying motion.</td></tr>
+<tr><td>5.19.2.5 Superimposed Distance</td><td>Sets the distance for superimposition in position units.</td></tr>
+<tr><td>5.19.2.6 Superimposed Ramp Selection</td><td>Selects the set of ramp type and ramp times for the superimposed movement.</td></tr>
+</table>
+</div>
 
 Superimposed movement is triggered by the signal Superimposed Start. The source for this signal is selected with parameter 5.19.2.1 Superimposed Start Input. The superimposed distance can be relative to the previous target, the actual position, or an absolute value. This is configurable via parameter 5.19.2.2 Superimposed Mode, with the following selections:
 
-|**Selection**|**Description**|
-|---|---|
-|Additive to Previous Target|Distance is added to the previous superimposed target even if the<br>target is not yet reached.|
-|Additive to Covered Distance|Distance is added to the actual position meaning that the target<br>of an ongoing superimposed movement is replaced by the new<br>target.|
-|Absolute|Distance is used as the absolute target, relative to the starting<br>point of the first superimposed movement since the underlying<br>movement was started.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Additive to Previous Target</td><td>Distance is added to the previous superimposed target even if the target is not yet reached.</td></tr>
+<tr><td>Additive to Covered Distance</td><td>Distance is added to the actual position meaning that the target of an ongoing superimposed movement is replaced by the new target.</td></tr>
+<tr><td>Absolute</td><td>Distance is used as the absolute target, relative to the starting point of the first superimposed movement since the underlying movement was started.</td></tr>
+</table>
+</div>
 
 The following figures illustrate the results of different superimposed movements:
 
@@ -802,9 +846,12 @@ The following status signals are available for monitoring superimposed movement 
 
 iC7 Series Motion > Application Guide > Position Control and Motion Features
 
-|**Status signal (output)**|**Function**|
-|---|---|
-|Superimposed Active|Signals that superimposed movement is ongoing.|
-|Superimposed Target Reached|Signals that the superimposed target has been reached.<br>The condition is that Superimposed Demanded Position =<br>Superimposed Target Position.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Status signal (output)</strong></th><th><strong>Function</strong></th></tr>
+<tr><td>Superimposed Active</td><td>Signals that superimposed movement is ongoing.</td></tr>
+<tr><td>Superimposed Target Reached</td><td>Signals that the superimposed target has been reached.<br>The condition is that Superimposed Demanded Position = Superimposed Target Position.</td></tr>
+</table>
+</div>
 
 <span id="page-82"></span>

@@ -143,14 +143,17 @@ A View from the top
 
 <span id="page-24"></span>
 
-|1|Charging circuit|2|Air circuit breaker|
-|---|---|---|---|
-|3|Mains terminals|4|AC fuses|
-|5|PE busbar|6|Inlet air grill|
-|7|Control cable grommet, top|8|DC fuses, behind the touch protection plate|
-|9|Control compartment|10|Motor terminals|
-|11|Motor fan control/supply terminals (+ICFI1-4), Auxiliary AC<br>supply terminals (+IHAS), behind PE busbar|12|IP54 grommet for mains cables (IEC)|
-|13|IP54 grommet for motor cables (IEC)|14|Control cable grommet, bottom|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Charging circuit</td><td>2</td><td>Air circuit breaker</td></tr>
+<tr><td>3</td><td>Mains terminals</td><td>4</td><td>AC fuses</td></tr>
+<tr><td>5</td><td>PE busbar</td><td>6</td><td>Inlet air grill</td></tr>
+<tr><td>7</td><td>Control cable grommet, top</td><td>8</td><td>DC fuses, behind the touch protection plate</td></tr>
+<tr><td>9</td><td>Control compartment</td><td>10</td><td>Motor terminals</td></tr>
+<tr><td>11</td><td>Motor fan control/supply terminals (+ICFI1-4), Auxiliary AC supply terminals (+IHAS), behind PE busbar</td><td>12</td><td>IP54 grommet for mains cables (IEC)</td></tr>
+<tr><td>13</td><td>IP54 grommet for motor cables (IEC)</td><td>14</td><td>Control cable grommet, bottom</td></tr>
+</table>
+</div>
 
 ### 4.2.7 Interior View of the Cabinet, 3 x AE11 + 3 x IE11
 
@@ -164,10 +167,12 @@ A View from the top
 
 <span id="page-25"></span>
 
-|11|Motor fan control/supply terminals (+ICFI1-4), Auxiliary AC|12|IP54 grommet for mains cables (IEC)|
-|---|---|---|---|
-||supply terminals (+IHAS), behind PE busbar|||
-|13|IP54 grommet for motor cables (IEC)|14|Control cable grommet, bottom|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>11</td><td>Motor fan control/supply terminals (+ICFI1-4), Auxiliary AC supply terminals (+IHAS), behind PE busbar</td><td>12</td><td>IP54 grommet for mains cables (IEC)</td></tr>
+<tr><td>13</td><td>IP54 grommet for motor cables (IEC)</td><td>14</td><td>Control cable grommet, bottom</td></tr>
+</table>
+</div>
 
 ## 4.3 Description of the Frame Designation
 
@@ -181,29 +186,31 @@ The frame designation can have this format, for example:
 
 **Table 4: Description of the Frame Designation**
 
-|**Code**|**Description**|
-|---|---|
-|A|**Function**|
-||F = 6-pulse frequency converter|
-||A = Active front end<br>I = Inverter|
-|E|**Mechanical variant**|
-||E = enclosed drive|
-|11|**Size**|
-||9, 10, or 11|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>A</td><td><strong>Function</strong><br>F = 6-pulse frequency converter<br>A = Active front end<br>I = Inverter</td></tr>
+<tr><td>E</td><td><strong>Mechanical variant</strong><br>E = enclosed drive</td></tr>
+<tr><td>11</td><td><strong>Size</strong><br>9, 10, or 11</td></tr>
+</table>
+</div>
 
 ## 4.4 Weights
 
 **Table 5: Weights of the Enclosed Drives (Drive + Cabinet)**
 
-|**Product**|**Weight [kg]**|**Weight [lb]**|
-|---|---|---|
-|FE9|305|672|
-|FE10|420|926|
-|AE10 + IE10|690|1520|
-|AE11 + IE11|980|2160|
-|2 x AE10 + 2 x IE10|1580|3480|
-|2 x AE11 + 2 x IE11|1920|4230|
-|3 x AE11 + 3 x IE11|2750|6063|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Product</strong></th><th><strong>Weight [kg]</strong></th><th><strong>Weight [lb]</strong></th></tr>
+<tr><td>FE9</td><td>305</td><td>672</td></tr>
+<tr><td>FE10</td><td>420</td><td>926</td></tr>
+<tr><td>AE10 + IE10</td><td>690</td><td>1520</td></tr>
+<tr><td>AE11 + IE11</td><td>980</td><td>2160</td></tr>
+<tr><td>2 x AE10 + 2 x IE10</td><td>1580</td><td>3480</td></tr>
+<tr><td>2 x AE11 + 2 x IE11</td><td>1920</td><td>4230</td></tr>
+<tr><td>3 x AE11 + 3 x IE11</td><td>2750</td><td>6063</td></tr>
+</table>
+</div>
 
 ## 4.5 Description of the Model Code
 
@@ -219,17 +226,19 @@ iC7-60EA3A05-880AE21F3+XXXX
 
 **Table 6: Description of the Model Code**
 
-|**Code**|**Description**|
-|---|---|
-|iC7-60|**Product group**|
-|EA|**Product category**<br>EA = air-cooled enclosed drive|
-|3A|**Product type**<br>3N = 3-phase 6-pulse<br>3A = 3-phase AFE (regenerative)<br>3H = 3-phase LHD (low-harmonic)|
-|05|**Voltage rating**<br>05 = 380–500 V AC<br>07 = 525–690 V AC|
-|-880A|**Current rating (IL(1/5))**<br>-880A = 880 A<br>-1260 = 1260 A|
-|E21|**Protection rating**<br>E21 = IP21/UL type 1<br>E54 = IP54/UL type 12|
-|F3|**EMC level**<br>F3 = C3 industry compliance<br>F4 = C4 system component|
-|+XXXX|**Options**|
-||See separate list.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>iC7-60</td><td><strong>Product group</strong></td></tr>
+<tr><td>EA</td><td><strong>Product category</strong><br>EA = air-cooled enclosed drive</td></tr>
+<tr><td>3A</td><td><strong>Product type</strong><br>3N = 3-phase 6-pulse<br>3A = 3-phase AFE (regenerative)<br>3H = 3-phase LHD (low-harmonic)</td></tr>
+<tr><td>05</td><td><strong>Voltage rating</strong><br>05 = 380–500 V AC<br>07 = 525–690 V AC</td></tr>
+<tr><td>-880A</td><td><strong>Current rating (IL(1/5))</strong><br>-880A = 880 A<br>-1260 = 1260 A</td></tr>
+<tr><td>E21</td><td><strong>Protection rating</strong><br>E21 = IP21/UL type 1<br>E54 = IP54/UL type 12</td></tr>
+<tr><td>F3</td><td><strong>EMC level</strong><br>F3 = C3 industry compliance<br>F4 = C4 system component</td></tr>
+<tr><td>+XXXX</td><td><strong>Options</strong><br>See separate list.</td></tr>
+</table>
+</div>
 
 ## 4.6 Product Label
 
@@ -241,12 +250,15 @@ The product label gives information about the product.
 
 <span id="page-27"></span>
 
-|1|Model code of the product|2|Code number|
-|---|---|---|---|
-|3|Power, input, and output ratings|4|Protection rating|
-|5|Temperature rating for ambient air|6|Protection class|
-|7|Short-circuit current rating|8|Serial number|
-|9|Frame designation|10|2D code accessible with a Datamatrix ECC 200 compatible<br>barcode reader|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Model code of the product</td><td>2</td><td>Code number</td></tr>
+<tr><td>3</td><td>Power, input, and output ratings</td><td>4</td><td>Protection rating</td></tr>
+<tr><td>5</td><td>Temperature rating for ambient air</td><td>6</td><td>Protection class</td></tr>
+<tr><td>7</td><td>Short-circuit current rating</td><td>8</td><td>Serial number</td></tr>
+<tr><td>9</td><td>Frame designation</td><td>10</td><td>2D code accessible with a Datamatrix ECC 200 compatible barcode reader</td></tr>
+</table>
+</div>
 
 ## 4.7 Labels on the Power Units
 

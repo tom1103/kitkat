@@ -44,21 +44,27 @@ Numéro du kit pour la connexion du bus de terrain par le haut : 176F1742
 
 ## 6.5.3 Bornes de commande
 
-|**Élément**|**Description**|
-|---|---|
-|1|E/S digitale fiche 8pôles|
-|2|Bus RS-485 fiche 3pôles|
-|3|E/S analogique 6pôles|
-|4|Connexion USB|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Élément</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>E/S digitale fiche 8 pôles</td></tr>
+<tr><td>2</td><td>Bus RS-485 fiche 3 pôles</td></tr>
+<tr><td>3</td><td>E/S analogique 6 pôles</td></tr>
+<tr><td>4</td><td>Connexion USB</td></tr>
+</table>
+</div>
 
 **Tableau 6.38 Tableau de légende de l'Illustration 6.48, pour le FC 102**
 
-|**Élément**|**Description**|
-|---|---|
-|1|E/S digitale fiche 10pôles|
-|2|Bus RS-485 fiche 3pôles|
-|3|E/S analogique 6pôles|
-|4|Connexion SB|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Élément</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>E/S digitale fiche 10 pôles</td></tr>
+<tr><td>2</td><td>Bus RS-485 fiche 3 pôles</td></tr>
+<tr><td>3</td><td>E/S analogique 6 pôles</td></tr>
+<tr><td>4</td><td>Connexion SB</td></tr>
+</table>
+</div>
 
 **Tableau 6.39 Tableau de légende de l'Illustration 6.48, pour le FC 102**
 

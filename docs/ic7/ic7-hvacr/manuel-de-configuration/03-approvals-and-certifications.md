@@ -20,22 +20,28 @@ The UL file number for iC7-HVACR drives is E506002.
 
 **Table 3: EU Directives Applicable to Drives**
 
-|**EU Directive**|**Description**|
-|---|---|
-|Electromagnetic Compatibility<br>Directive (2014/30/EU)|The purpose of the EMC (electromagnetic compatibility) Directive is to reduce electromagnetic inter-<br>ference and enhance the immunity of electrical equipment and installations. The basic protection re-<br>quirement of the EMC Directive states that devices that generate electromagnetic interference (EMI),<br>or whose operation could be affected by EMI, must be designed to limit the generation of electro-<br>magnetic interference and shall have a suitable degree of immunity to EMI when properly installed,<br>maintained, and used as intended. Electrical equipment devices used alone or as part of an installa-<br>tion must bear the CE mark. Installations do not require the CE mark, but must comply with the basic<br>protection requirements of the EMC Directive.|
-|Ecodesign Directive (2009/125/<br>EC) & Ecodesign Commission<br>Regulation (2019/1781/EU)|The ErP Directive is the European Ecodesign Directive for energy-related products. The directive sets<br>ecodesign requirements for energy-related products, including drives, and aims at reducing the en-<br>ergy consumption and environmental impact of products by establishing minimum energy-effi-<br>ciency standards.|
-|Low Voltage Directive (LVD)<br>(2014/35/EU)|The aim of the Low Voltage Directive is to protect persons, domestic animals, and property against<br>dangers caused by the electrical equipment, when operating electrical equipment that is installed<br>and maintained correctly, in its intended application. The directive applies to all electrical equipment<br>in the 50–1000 V AC and the 75–1500 V DC voltage ranges.|
-|Machinery Directive (MD)<br>(2006/42/EC)|The aim of the Machinery Directive is to ensure personal safety and avoid property damage to me-<br>chanical equipment used in its intended application. The Machinery Directive applies to a machine<br>consisting of an aggregate of interconnected components or devices of which at least 1 is capable<br>of mechanical movement. Drives with an integrated functional safety function must comply with the<br>Machinery Directive. Drives without a functional safety function do not fall under the Machinery Di-<br>rective. If a drive is integrated into a machinery system, can provide information on safety aspects re-<br>lating to the drive. When drives are used in machines with at least 1 moving part, the machine man-<br>ufacturer must provide a declaration stating compliance with all relevant statutes and safety mea-<br>sures.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>EU Directive</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Electromagnetic Compatibility Directive (2014/30/EU)</td><td>The purpose of the EMC (electromagnetic compatibility) Directive is to reduce electromagnetic inter-ference and enhance the immunity of electrical equipment and installations. The basic protection re-quirement of the EMC Directive states that devices that generate electromagnetic interference (EMI), or whose operation could be affected by EMI, must be designed to limit the generation of electro-magnetic interference and shall have a suitable degree of immunity to EMI when properly installed, maintained, and used as intended. Electrical equipment devices used alone or as part of an installa-tion must bear the CE mark. Installations do not require the CE mark, but must comply with the basic protection requirements of the EMC Directive.</td></tr>
+<tr><td>Ecodesign Directive (2009/125/EC) &amp; Ecodesign Commission Regulation (2019/1781/EU)</td><td>The ErP Directive is the European Ecodesign Directive for energy-related products. The directive sets ecodesign requirements for energy-related products, including drives, and aims at reducing the en-ergy consumption and environmental impact of products by establishing minimum energy-effi-ciency standards.</td></tr>
+<tr><td>Low Voltage Directive (LVD) (2014/35/EU)</td><td>The aim of the Low Voltage Directive is to protect persons, domestic animals, and property against dangers caused by the electrical equipment, when operating electrical equipment that is installed and maintained correctly, in its intended application. The directive applies to all electrical equipment in the 50–1000 V AC and the 75–1500 V DC voltage ranges.</td></tr>
+<tr><td>Machinery Directive (MD) (2006/42/EC)</td><td>The aim of the Machinery Directive is to ensure personal safety and avoid property damage to me-chanical equipment used in its intended application. The Machinery Directive applies to a machine consisting of an aggregate of interconnected components or devices of which at least 1 is capable of mechanical movement. Drives with an integrated functional safety function must comply with the Machinery Directive. Drives without a functional safety function do not fall under the Machinery Di-rective. If a drive is integrated into a machinery system, can provide information on safety aspects re-lating to the drive. When drives are used in machines with at least 1 moving part, the machine man-ufacturer must provide a declaration stating compliance with all relevant statutes and safety mea-sures.</td></tr>
+</table>
+</div>
 
 <span id="page-18"></span>
 
 **Table 3: EU Directives Applicable to Drives -** (continued)
 
-|**EU Directive**|**Description**|
-|---|---|
-|RoHS Directive (2011/65/EU), as<br>amended by Commission Dele-<br>gated Directive (EU) 2015/863|The Restriction of Hazardous Substances (RoHS) Directive is an EU directive that restricts the use<br>of hazardous materials in the manufacturing of electronic and electrical products. Read more on<br>www.danfoss.com<br>.|
-|Waste Electrical and Electronic<br>Equipment Directive (WEEE)<br>(2012/19/EU)|The Waste Electrical and Electronic Equipment Directive (WEEE Directive) sets collection, recycling<br>and recovery targets for all types of electrical goods.|
-|Packaging and Packaging Waste<br>Regulation (PPWR) (2025/40/<br>EU)|The packaging complies with the requirements of the Packaging and Packaging Waste Regulation<br>(PPWR) (2025/40/EU), specifically articles 5–12 covering:<br>l<br>Chemical content restrictions<br>l<br>Recyclability<br>l<br>Recycled content<br>l<br>Packaging minimization<br>l<br>Labeling requirements|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>EU Directive</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>RoHS Directive (2011/65/EU), as amended by Commission Dele-gated Directive (EU) 2015/863</td><td>The Restriction of Hazardous Substances (RoHS) Directive is an EU directive that restricts the use<br>of hazardous materials in the manufacturing of electronic and electrical products. Read more on www.danfoss.com.</td></tr>
+<tr><td>Waste Electrical and Electronic Equipment Directive (WEEE) (2012/19/EU)</td><td>The Waste Electrical and Electronic Equipment Directive (WEEE Directive) sets collection, recycling and recovery targets for all types of electrical goods.</td></tr>
+<tr><td>Packaging and Packaging Waste Regulation (PPWR) (2025/40/EU)</td><td>The packaging complies with the requirements of the Packaging and Packaging Waste Regulation (PPWR) (2025/40/EU), specifically articles 5–12 covering:<br>• Chemical content restrictions<br>• Recyclability<br>• Recycled content<br>• Packaging minimization<br>• Labeling requirements</td></tr>
+</table>
+</div>
 
 ## 3.2 Standards
 

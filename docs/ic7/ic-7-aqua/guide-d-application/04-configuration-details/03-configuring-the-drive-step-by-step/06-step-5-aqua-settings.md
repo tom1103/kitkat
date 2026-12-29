@@ -20,14 +20,14 @@ Digital input/output terminals are configured (see parameter group 9.5 Analog In
 
 1. Configure run permissive with the following parameters.
 
-|**Index**|**Name**|**Default value**|**Impact**|
-|---|---|---|---|
-|5.2.11.1|Run Permissive En-|Disabled|Enables run permissive.|
-||able|||
-|5.2.11.2|Run Permissive In-|False|Run permissive digital input terminal selector, hosting the|
-||put||feedback signal.|
-|5.2.11.3|Run Permissive|None|Run permissive digital output terminal selector, controlling|
-||Output||the actuator (optional).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.2.11.1</td><td>Run Permissive En-able</td><td>Disabled</td><td>Enables run permissive.</td></tr>
+<tr><td>5.2.11.2</td><td>Run Permissive In-put</td><td>False</td><td>Run permissive digital input terminal selector, hosting the feedback signal.</td></tr>
+<tr><td>5.2.11.3</td><td>Run Permissive Output</td><td>None</td><td>Run permissive digital output terminal selector, controlling the actuator (optional).</td></tr>
+</table>
+</div>
 
 ## Low Reference Monitor
 
@@ -65,9 +65,12 @@ There are several features that are affected by the low reference monitor. The f
 
 1. Configure the following parameter.
 
-|**Index**|**Name**|**Impact**|
-|---|---|---|
-|5.8.4.20|Low Reference Limit|References below this limit are considered to be 0 and result in the drive<br>coasting.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.8.4.20</td><td>Low Reference Limit</td><td>References below this limit are considered to be 0 and result in the drive coasting.</td></tr>
+</table>
+</div>
 
 ## No-Flow Monitor
 
@@ -101,13 +104,16 @@ The boost detection function requires the drive to operate in process closed-loo
 
 1. Configure the following parameters.
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.1.4.3|No-Flow Speed Limit|6002|0.0 RPM/Hz|Set the minimum speed at which a no-flow<br>response is triggered. This value should<br>be the minimum pump speed. Also see<br>5.31.1.4.5 No-Flow Delay.|
-|5.31.1.4.4|Detection Time|6003|60 s|Set the time that the speed must be stable<br>before a boost is issued. Reduce the value to<br>have more frequent boosts, or increase the<br>value to have less frequent boosts. More fre-<br>quent boosts mean more disturbances in the<br>pressure.|
-|5.31.1.4.5|No-Flow Delay|6004|5 s|Set the time that the speed must stay below<br>5.21.1.4.3 No-Flow Speed Limitto trigger a<br>no-flow response.|
-|5.31.1.4.6|Setpoint Percent Boost Value|6007|5%|Set the level of boost that is applied to the<br>reference or setpoint. A value that is too low<br>does not trigger a sufficient slowdown in<br>speed. A value that is too high causes a no-<br>ticeable overpressure in the system.|
-|5.31.1.4.7|No-Flow Boost Timeout|6020|60 s|Set the maximum time that a boost can last.<br>This setting is needed to handle cases where<br>conditions change while boosting, and the<br>conditions to end the boost cannot be met.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.1.4.3</td><td>No-Flow Speed Limit</td><td>6002</td><td>0.0 RPM/Hz</td><td>Set the minimum speed at which a no-flow response is triggered. This value should<br>be the minimum pump speed. Also see 5.31.1.4.5 No-Flow Delay.</td></tr>
+<tr><td>5.31.1.4.4</td><td>Detection Time</td><td>6003</td><td>60 s</td><td>Set the time that the speed must be stable before a boost is issued. Reduce the value to have more frequent boosts, or increase the value to have less frequent boosts. More fre-quent boosts mean more disturbances in the pressure.</td></tr>
+<tr><td>5.31.1.4.5</td><td>No-Flow Delay</td><td>6004</td><td>5 s</td><td>Set the time that the speed must stay below 5.21.1.4.3 No-Flow Speed Limit to trigger a no-flow response.</td></tr>
+<tr><td>5.31.1.4.6</td><td>Setpoint Percent Boost Value</td><td>6007</td><td>5%</td><td>Set the level of boost that is applied to the reference or setpoint. A value that is too low does not trigger a sufficient slowdown in speed. A value that is too high causes a no-ticeable overpressure in the system.</td></tr>
+<tr><td>5.31.1.4.7</td><td>No-Flow Boost Timeout</td><td>6020</td><td>60 s</td><td>Set the maximum time that a boost can last. This setting is needed to handle cases where conditions change while boosting, and the conditions to end the boost cannot be met.</td></tr>
+</table>
+</div>
 
 ## Power Curve
 
@@ -129,13 +135,16 @@ Two speed and power points are required: A low point (~50% of nominal speed) and
 
 To make the detection of no-flow easier, increase the 5.31.1.3.2 Correction Factor slightly.
 
-|**Index**|**Name**|**Number**|**Default**<br>**value**|**Impact**|
-|---|---|---|---|---|
-|5.31.1.3.2|Correction Factor|6623|105%|Add a correction factor to the power curve.<br>An increased power curve makes detection<br>of no-flow easier.|
-|5.31.1.3.3|Low Point Power|6620|0 kW|Define the power of the 1st speed/power<br>point.|
-|5.31.1.3.4|High Point Power|6621|0 kW|Define the power of the 2nd speed/power<br>point.|
-|5.31.1.3.5|Low Speed Point|6622|25 Hz|Define the speed of the 1st speed/power<br>point. This speed must be around 50% of the<br>nominal speed of the pump.|
-|5.31.1.3.6|High Speed Point|6226|50 Hz|Define the speed of the 2nd speed/power<br>point. This speed must be around 85% of the<br>nominal speed of the pump.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.1.3.2</td><td>Correction Factor</td><td>6623</td><td>105%</td><td>Add a correction factor to the power curve. An increased power curve makes detection of no-flow easier.</td></tr>
+<tr><td>5.31.1.3.3</td><td>Low Point Power</td><td>6620</td><td>0 kW</td><td>Define the power of the 1st speed/power point.</td></tr>
+<tr><td>5.31.1.3.4</td><td>High Point Power</td><td>6621</td><td>0 kW</td><td>Define the power of the 2nd speed/power point.</td></tr>
+<tr><td>5.31.1.3.5</td><td>Low Speed Point</td><td>6622</td><td>25 Hz</td><td>Define the speed of the 1st speed/power point. This speed must be around 50% of the nominal speed of the pump.</td></tr>
+<tr><td>5.31.1.3.6</td><td>High Speed Point</td><td>6226</td><td>50 Hz</td><td>Define the speed of the 2nd speed/power point. This speed must be around 85% of the nominal speed of the pump.</td></tr>
+</table>
+</div>
 
 **–** Automatic configuration:
 
@@ -147,14 +156,13 @@ The 2 speed/power points are automatically recorded in their respective paramete
 
 To make the detection of no-flow easier, increase the 5.31.1.3.2 Correction Factor slightly.
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.1.3.1|Guided Power Curve Gen-|6077|Off|Enable a guided process to automatically|
-||eration|||acquire the needed data for a power|
-|||||curve.|
-|5.31.1.3.2|Correction Factor|6623|105%|Add a correction factor to the power|
-|||||curve. An increased power curve makes|
-|||||detection of no-flow easier.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.1.3.1</td><td>Guided Power Curve Gen-eration</td><td>6077</td><td>Off</td><td>Enable a guided process to automatically acquire the needed data for a power curve.</td></tr>
+<tr><td>5.31.1.3.2</td><td>Correction Factor</td><td>6623</td><td>105%</td><td>Add a correction factor to the power curve. An increased power curve makes detection of no-flow easier.</td></tr>
+</table>
+</div>
 
 ## Power Detection
 
@@ -170,10 +178,12 @@ A power curve must be configured, see <u>Power Curve.</u>
 
 1. Apply a delay to the detection to determine how sensitive the detection must be. Configure the following parameter:
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.1.4.5|No-Flow Delay|6004|5 s|Set the time that the speed must stay below|
-|||||5.21.1.4.3 No-Flow Speed Limitin order to<br>trigger a no-flow response.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.1.4.5</td><td>No-Flow Delay</td><td>6004</td><td>5 s</td><td>Set the time that the speed must stay below 5.21.1.4.3 No-Flow Speed Limit in order to trigger a no-flow response.</td></tr>
+</table>
+</div>
 
 ## Low-speed Detection
 
@@ -183,10 +193,13 @@ This feature works both in closed loop and in open loop process control, if an e
 
 1. Configure the following parameters:
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.1.4.3|No-Flow Speed Limit|6002|0.0 RPM/Hz|Set the minimum speed at which a no-flow<br>response is triggered. This value should be<br>the minimum speed of the pump. See also<br>5.31.1.4.5 No-Flow Delay.|
-|5.31.1.4.5|No-Flow Delay|6004|5 s|Set the time that the speed must stay below<br>5.31.1.4.3 No-Flow Speed Limitin order to<br>trigger a no-flow response.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.1.4.3</td><td>No-Flow Speed Limit</td><td>6002</td><td>0.0 RPM/Hz</td><td>Set the minimum speed at which a no-flow response is triggered. This value should be the minimum speed of the pump. See also 5.31.1.4.5 No-Flow Delay.</td></tr>
+<tr><td>5.31.1.4.5</td><td>No-Flow Delay</td><td>6004</td><td>5 s</td><td>Set the time that the speed must stay below 5.31.1.4.3 No-Flow Speed Limit in order to trigger a no-flow response.</td></tr>
+</table>
+</div>
 
 ## No-flow Detection Consequences
 
@@ -206,9 +219,12 @@ Configuration steps:
 
 1. Configure the following parameter.
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.1.4.2|No-Flow Response|6031|Sleep Mode|Select the response to a no-flow situation.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.1.4.2</td><td>No-Flow Response</td><td>6031</td><td>Sleep Mode</td><td>Select the response to a no-flow situation.</td></tr>
+</table>
+</div>
 
 ## Sleep Mode
 
@@ -230,12 +246,15 @@ Configuration steps:
 
 1. These parameters are optional. Configure the required parameters.
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.1.6.2|Minimum Run Time|5041|5 s|Set the minimum time that must pass from a<br>wake-up until sleep mode can be triggered.|
-|5.31.1.6.3|Minimum Sleep Time|5042|5 s|Set the minimum time that must pass from<br>entering sleep mode until a wake-up can be<br>triggered.|
-|5.31.1.6.4|Wake up Margin|5043|10%|Set the deviation in feedback to the current<br>reference or setpoint that triggers a wake-up.|
-|5.31.1.6.5|Wake up Reference|6199|0 Hz|Set the reference which triggers a wake-up.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.1.6.2</td><td>Minimum Run Time</td><td>5041</td><td>5 s</td><td>Set the minimum time that must pass from a wake-up until sleep mode can be triggered.</td></tr>
+<tr><td>5.31.1.6.3</td><td>Minimum Sleep Time</td><td>5042</td><td>5 s</td><td>Set the minimum time that must pass from entering sleep mode until a wake-up can be triggered.</td></tr>
+<tr><td>5.31.1.6.4</td><td>Wake up Margin</td><td>5043</td><td>10%</td><td>Set the deviation in feedback to the current reference or setpoint that triggers a wake-up.</td></tr>
+<tr><td>5.31.1.6.5</td><td>Wake up Reference</td><td>6199</td><td>0 Hz</td><td>Set the reference which triggers a wake-up.</td></tr>
+</table>
+</div>
 
 ## Dry-run Monitor
 
@@ -251,11 +270,14 @@ Configuration steps:
 
 1. Configure the following parameters.
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.1.5.1|Dry-Run|6625|Disable|Enable or disable the monitor.|
-|5.31.1.5.2|Dry-Run Response|6626|Warning|Set the desired response when the dry-run<br>conditions are met.|
-|5.31.1.5.3|Dry-Run Delay|6627|5 s.|Set the time for which the physical dry-run<br>conditions must be present before the re-<br>sponse is triggered.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.1.5.1</td><td>Dry-Run</td><td>6625</td><td>Disable</td><td>Enable or disable the monitor.</td></tr>
+<tr><td>5.31.1.5.2</td><td>Dry-Run Response</td><td>6626</td><td>Warning</td><td>Set the desired response when the dry-run conditions are met.</td></tr>
+<tr><td>5.31.1.5.3</td><td>Dry-Run Delay</td><td>6627</td><td>5 s.</td><td>Set the time for which the physical dry-run conditions must be present before the re-sponse is triggered.</td></tr>
+</table>
+</div>
 
 ## End-of-curve Monitor
 
@@ -279,12 +301,15 @@ Configuration steps:
 
 1. Enable the end-of-curve monitor with the parameter 5.31.1.7.1 End of Curve. The remaining steps are optional.
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.1.7.1|End of Curve|6109|Disabled|Enable or disable the monitor.|
-|5.31.1.7.2|End of Curve Response|6107|Warning|Set the desired response when the end-of-<br>curve conditions are met.|
-|5.31.1.7.3|End of Curve Delay|6099|10 s.|Set the time for which the physical conditions<br>of end-of-curve must be present before the<br>response is triggered.|
-|5.31.1.7.4|End of Curve Tolerance|6108|2%|The tolerance is a deviation in % of the feed-<br>back, compared to the reference or setpoint.<br>The tolerance is used to determine if the drive<br>reaches the setpoint or not.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.1.7.1</td><td>End of Curve</td><td>6109</td><td>Disabled</td><td>Enable or disable the monitor.</td></tr>
+<tr><td>5.31.1.7.2</td><td>End of Curve Response</td><td>6107</td><td>Warning</td><td>Set the desired response when the end-of-curve conditions are met.</td></tr>
+<tr><td>5.31.1.7.3</td><td>End of Curve Delay</td><td>6099</td><td>10 s.</td><td>Set the time for which the physical conditions of end-of-curve must be present before the response is triggered.</td></tr>
+<tr><td>5.31.1.7.4</td><td>End of Curve Tolerance</td><td>6108</td><td>2%</td><td>The tolerance is a deviation in % of the feed-back, compared to the reference or setpoint. The tolerance is used to determine if the drive reaches the setpoint or not.</td></tr>
+</table>
+</div>
 
 ## Flow Confirmation
 
@@ -302,12 +327,15 @@ If the signal never stabilizes, the drive issues a fault after the defined time 
 
 <span id="page-67"></span>
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.1.8.1|Flow Switch Input Terminal|4885|-|Select the digital input terminal to which the<br>flow switch is connected.|
-|5.31.1.8.2|Flow Confirmation Mode|4886|0 (Confir-<br>mation and<br>Monitoring)|Select the flow confirmation mode.|
-|5.31.1.8.3|Flow Confirmation Response|4889|9 (Fault,<br>Ramp down<br>to stop)|Select the response to no confirmed flow.|
-|5.31.1.8.4|Flow Confirmation Validation<br>Time|4887|15 s|Set the maximum time that the motor is al-<br>lowed to run without flow.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.1.8.1</td><td>Flow Switch Input Terminal</td><td>4885</td><td>-</td><td>Select the digital input terminal to which the flow switch is connected.</td></tr>
+<tr><td>5.31.1.8.2</td><td>Flow Confirmation Mode</td><td>4886</td><td>0 (Confir-mation and Monitoring)</td><td>Select the flow confirmation mode.</td></tr>
+<tr><td>5.31.1.8.3</td><td>Flow Confirmation Response</td><td>4889</td><td>9 (Fault, Ramp down to stop)</td><td>Select the response to no confirmed flow.</td></tr>
+<tr><td>5.31.1.8.4</td><td>Flow Confirmation Validation Time</td><td>4887</td><td>15 s</td><td>Set the maximum time that the motor is al-lowed to run without flow.</td></tr>
+</table>
+</div>
 
 ## Valve Fault Detection
 
@@ -345,19 +373,25 @@ Configuration steps:
 
 1. Configure the following parameters.
 
-|**Index**|**Name**|**Number**|**Default Value**|**Impact**|
-|---|---|---|---|---|
-|5.38.1|Enable Valve Fault Detection|6640|Disabled|Start or stop valve monitoring.|
-|5.38.2|Valve Fault Response|6647|Warning|Select the response level when a valve fault is<br>detected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default Value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.38.1</td><td>Enable Valve Fault Detection</td><td>6640</td><td>Disabled</td><td>Start or stop valve monitoring.</td></tr>
+<tr><td>5.38.2</td><td>Valve Fault Response</td><td>6647</td><td>Warning</td><td>Select the response level when a valve fault is detected.</td></tr>
+</table>
+</div>
 
 <span id="page-68"></span>
 
-|**Index**|**Name**|**Number**|**Default Value**|**Impact**|
-|---|---|---|---|---|
-|5.38.3|Detection Threshold|6641|5%|Set the threshold for detecting a valve fault.|
-|5.38.4|Feedback Terminal|6643|-|Select the analog input terminal used for the<br>valve position feedback signal.|
-|5.38.5|Setpoint Terminal|6644|-|Select the analog output terminal used for<br>the valve setpoint signal.|
-|5.38.7|Valve Fault Output|6646|-|Select an output for indicating that a valve<br>fault is detected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default Value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.38.3</td><td>Detection Threshold</td><td>6641</td><td>5%</td><td>Set the threshold for detecting a valve fault.</td></tr>
+<tr><td>5.38.4</td><td>Feedback Terminal</td><td>6643</td><td>-</td><td>Select the analog input terminal used for the valve position feedback signal.</td></tr>
+<tr><td>5.38.5</td><td>Setpoint Terminal</td><td>6644</td><td>-</td><td>Select the analog output terminal used for the valve setpoint signal.</td></tr>
+<tr><td>5.38.7</td><td>Valve Fault Output</td><td>6646</td><td>-</td><td>Select an output for indicating that a valve fault is detected.</td></tr>
+</table>
+</div>
 
 #### Application example: HVAC chilled water loop, warning only
 
@@ -365,14 +399,17 @@ In this setup, maintaining system operation is more important than stopping the 
 
 #### Configure the following parameters:
 
-|**Index**|**Name**|**Number**|**Value**|**Impact**|
-|---|---|---|---|---|
-|5.38.1|Enable Valve Fault Detection|6640|Enabled|Start valve monitoring.|
-|5.38.2|Valve Fault Response|6647|Warning|Drive keeps running after detection of a fault.|
-|5.38.3|Detection Threshold|6641|5%|Set the allowed mismatch range.|
-|5.38.4|Feedback Terminal|6643|Selected ana-<br>log input|Reads the actual valve position.|
-|5.38.5|Setpoint Terminal|6644|Selected ana-<br>log output|Sends the desired valve position.|
-|5.38.7|Valve Fault Output|6646|STW1 Bit 15|Reports the fault on fieldbus status word bit 15.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.38.1</td><td>Enable Valve Fault Detection</td><td>6640</td><td>Enabled</td><td>Start valve monitoring.</td></tr>
+<tr><td>5.38.2</td><td>Valve Fault Response</td><td>6647</td><td>Warning</td><td>Drive keeps running after detection of a fault.</td></tr>
+<tr><td>5.38.3</td><td>Detection Threshold</td><td>6641</td><td>5%</td><td>Set the allowed mismatch range.</td></tr>
+<tr><td>5.38.4</td><td>Feedback Terminal</td><td>6643</td><td>Selected ana-log input</td><td>Reads the actual valve position.</td></tr>
+<tr><td>5.38.5</td><td>Setpoint Terminal</td><td>6644</td><td>Selected ana-log output</td><td>Sends the desired valve position.</td></tr>
+<tr><td>5.38.7</td><td>Valve Fault Output</td><td>6646</td><td>STW1 Bit 15</td><td>Reports the fault on fieldbus status word bit 15.</td></tr>
+</table>
+</div>
 
 Result: When the mismatch between setpoint and feedback persists for longer than the configured threshold, the drive records a valve fault warning and continues running. Status word bit 15 turns on so the controller or building management system is notified, and maintenance can investigate the fault based on the event history log.
 
@@ -416,16 +453,19 @@ NOTE: If the pump cannot operate in reverse, do not enable deragging. If deraggi
 
 <span id="page-70"></span>
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.3.2.1|Enable Deragging|9107|Disabled|Enable the deragging feature.|
-|5.31.3.2.2|Derag Trigger|9106|-|Select whether the drive initiates deragging<br>upon receiving a start signal, a stop signal, or<br>either signal.|
-|5.31.3.2.3|Derag Input|9109|FALSE|Initiate an on-demand deragging sequence<br>with a control word bit or terminal input.|
-|5.31.3.2.4|Derag Forward Speed|9105|10|Set the drive speed of the forward deragging<br>pulse.|
-|5.31.3.2.5|Derag Reverse Speed|9108|10|Set the drive speed of the reverse deragging<br>pulse.|
-|5.31.3.2.6|Derag Cycles|9101|1|Set the number of deragging cycles per-<br>formed during a deragging procedure.|
-|5.31.3.2.7|Derag Run Time|9104|0|Set the duration of each deragging pulse.|
-|5.31.3.2.8|Derag Delay Time|9102|10|Set the period during which the drive remains<br>at zero speed between deragging pulses.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.3.2.1</td><td>Enable Deragging</td><td>9107</td><td>Disabled</td><td>Enable the deragging feature.</td></tr>
+<tr><td>5.31.3.2.2</td><td>Derag Trigger</td><td>9106</td><td>-</td><td>Select whether the drive initiates deragging upon receiving a start signal, a stop signal, or either signal.</td></tr>
+<tr><td>5.31.3.2.3</td><td>Derag Input</td><td>9109</td><td>FALSE</td><td>Initiate an on-demand deragging sequence with a control word bit or terminal input.</td></tr>
+<tr><td>5.31.3.2.4</td><td>Derag Forward Speed</td><td>9105</td><td>10</td><td>Set the drive speed of the forward deragging pulse.</td></tr>
+<tr><td>5.31.3.2.5</td><td>Derag Reverse Speed</td><td>9108</td><td>10</td><td>Set the drive speed of the reverse deragging pulse.</td></tr>
+<tr><td>5.31.3.2.6</td><td>Derag Cycles</td><td>9101</td><td>1</td><td>Set the number of deragging cycles per-formed during a deragging procedure.</td></tr>
+<tr><td>5.31.3.2.7</td><td>Derag Run Time</td><td>9104</td><td>0</td><td>Set the duration of each deragging pulse.</td></tr>
+<tr><td>5.31.3.2.8</td><td>Derag Delay Time</td><td>9102</td><td>10</td><td>Set the period during which the drive remains at zero speed between deragging pulses.</td></tr>
+</table>
+</div>
 
 The following status notifications are shown during deragging:
 
@@ -437,10 +477,13 @@ The following status notifications are shown during deragging:
 
 2. Configure the deragging notifications with the following parameters:
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.3.1.1|Derag Active|9100|FALSE|Shows whether deragging is active.|
-|5.31.3.1.2|Derag Output|9103|None|Select the output terminal or status word bit<br>used to indicate deragging status.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.3.1.1</td><td>Derag Active</td><td>9100</td><td>FALSE</td><td>Shows whether deragging is active.</td></tr>
+<tr><td>5.31.3.1.2</td><td>Derag Output</td><td>9103</td><td>None</td><td>Select the output terminal or status word bit used to indicate deragging status.</td></tr>
+</table>
+</div>
 
 ## Multi-pump Control
 
@@ -538,26 +581,32 @@ Multi-pump control coordinates with other pump protection features:
 
 1. Configure the following parameters.
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.2.2.1|Maximum Number Of Fixed-<br>Speed Pumps|5325|5|Set the number of available pumps (1–5).|
-|5.31.2.3.1–<br>5.31.2.3.5|Fixed Speed Pump 1–5 Termi-<br>nal|5320–5324|-|Assign each fixed-speed pump to a digital<br>output terminal.|
-|5.31.2.3.6–<br>5.31.2.3.10|Fixed-Speed Pump 1–5 Inter-<br>lock|5335–5339|-|Select the input for locking and unlocking<br>each fixed-speed pump.<br>Locking a pump takes it out of service and<br>destages it immediately. Lock a pump during<br>maintenance.|
-|5.31.2.4.2|Staging Bandwidth|5326|0.2|Configure the pressure deviation threshold.|
-|5.31.2.4.4|Staging Delay|5327|15|Configure the time delay before staging a<br>fixed-speed pump.|
-|5.31.2.4.5|Destaging Delay|5328|15|Configure the time delay before destaging a<br>fixed-speed pump.|
-|5.31.2.4.9|Override Stabilization Time|5330|10|Configure the system stabilization period.|
-|5.31.2.4.1|Staging Mode|5334|0|Select normal or rapid staging.|
-|5.31.2.4.6|Staging Threshold|5333|0.9|Set the speed at which a fixed-speed pump is<br>staged.|
-|5.31.2.4.7|Destaging Threshold|5332|0.5|Set the speed at which a fixed-speed pump is<br>destaged.|
-|5.31.2.2.3|Motor Start Type|5363|0 (Direct On<br>Line)|Select the correct motor start type depending<br>on whether a soft starter is used or not.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.2.2.1</td><td>Maximum Number Of Fixed-Speed Pumps</td><td>5325</td><td>5</td><td>Set the number of available pumps (1–5).</td></tr>
+<tr><td>5.31.2.3.1– 5.31.2.3.5</td><td>Fixed Speed Pump 1–5 Termi-nal</td><td>5320–5324</td><td>-</td><td>Assign each fixed-speed pump to a digital output terminal.</td></tr>
+<tr><td>5.31.2.3.6– 5.31.2.3.10</td><td>Fixed-Speed Pump 1–5 Inter-lock</td><td>5335–5339</td><td>-</td><td>Select the input for locking and unlocking each fixed-speed pump.<br>Locking a pump takes it out of service and destages it immediately. Lock a pump during maintenance.</td></tr>
+<tr><td>5.31.2.4.2</td><td>Staging Bandwidth</td><td>5326</td><td>0.2</td><td>Configure the pressure deviation threshold.</td></tr>
+<tr><td>5.31.2.4.4</td><td>Staging Delay</td><td>5327</td><td>15</td><td>Configure the time delay before staging a fixed-speed pump.</td></tr>
+<tr><td>5.31.2.4.5</td><td>Destaging Delay</td><td>5328</td><td>15</td><td>Configure the time delay before destaging a fixed-speed pump.</td></tr>
+<tr><td>5.31.2.4.9</td><td>Override Stabilization Time</td><td>5330</td><td>10</td><td>Configure the system stabilization period.</td></tr>
+<tr><td>5.31.2.4.1</td><td>Staging Mode</td><td>5334</td><td>0</td><td>Select normal or rapid staging.</td></tr>
+<tr><td>5.31.2.4.6</td><td>Staging Threshold</td><td>5333</td><td>0.9</td><td>Set the speed at which a fixed-speed pump is staged.</td></tr>
+<tr><td>5.31.2.4.7</td><td>Destaging Threshold</td><td>5332</td><td>0.5</td><td>Set the speed at which a fixed-speed pump is destaged.</td></tr>
+<tr><td>5.31.2.2.3</td><td>Motor Start Type</td><td>5363</td><td>0 (Direct On Line)</td><td>Select the correct motor start type depending on whether a soft starter is used or not.</td></tr>
+</table>
+</div>
 
 2. If necessary, configure the following optional parameters.
 
-|**Index**|**Name**|**Number**|**Default value**|**Impact**|
-|---|---|---|---|---|
-|5.31.2.4.3|Fault Staging Bandwidth|5355|0.4|Optional: Configure the behavior of the drive<br>in fault conditions.|
-|5.31.2.2.2|General Fault Response|5356|0 (Turn Off<br>Variable-Spee<br>d Pump)|Optional: Define the fault handling strategy.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Default value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.31.2.4.3</td><td>Fault Staging Bandwidth</td><td>5355</td><td>0.4</td><td>Optional: Configure the behavior of the drive in fault conditions.</td></tr>
+<tr><td>5.31.2.2.2</td><td>General Fault Response</td><td>5356</td><td>0 (Turn Off Variable-Spee d Pump)</td><td>Optional: Define the fault handling strategy.</td></tr>
+</table>
+</div>
 
 ## Multi-Pump Control Status
 
@@ -615,18 +664,21 @@ Analog input and output terminals have been configured (see parameter group 9 I/
 
 **Figure 64: Possible PID References**
 
-|**Index**|**Name**|**Impact**|
-|---|---|---|
-|5.34.x.2.4|Controller Input Max.|Set the maximum value used to normalize the controller ref-<br>erence and feedback signals.|
-|5.34.x.2.5|Controller Input Min.|Set the minimum value used to normalize the controller ref-<br>erence and feedback signals.|
-|5.34.x.2.6|Auxiliary PID Controller Unit|Specify the unit used for the auxiliary PID controller reference<br>and feedback values. Changing this parameter does not auto-<br>matically convert existing values.|
-|5.34.x.2.7|Auxiliary PID Controller Type|Select the Auxiliary PID controller type. This selection deter-<br>mines the list of available units for the auxiliary PID controller.|
-|5.34.x.3.1|Reference Source|Select the source of the reference.|
-|5.34.x.3.2|Preset Reference|Set the value of the preset reference.|
-|5.34.x.3.3|Analog Input Reference|Select the input or a predefined fixed value for the setpoint.|
-|5.34.x.3.4|Analog Input Reference Max.|Set the maximum reference for the analog input. This para-<br>meter defines the upper limit of the scaling of the auxiliary<br>PID analog input reference.|
-|5.34.x.3.5|Analog Input Reference Min.|Set the minimum reference for the analog input. This para-<br>meter defines the lower limit of the scaling of the auxiliary<br>PID analog input reference.|
-|5.34.x.3.6|Reference Lowpass Filter Tc|Set the time constant of the reference filter. Setting it to 0 dis-<br>ables the filter. This parameter is useful if there are unstable<br>or fluctuating signals.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.34.x.2.4</td><td>Controller Input Max.</td><td>Set the maximum value used to normalize the controller ref-erence and feedback signals.</td></tr>
+<tr><td>5.34.x.2.5</td><td>Controller Input Min.</td><td>Set the minimum value used to normalize the controller ref-erence and feedback signals.</td></tr>
+<tr><td>5.34.x.2.6</td><td>Auxiliary PID Controller Unit</td><td>Specify the unit used for the auxiliary PID controller reference and feedback values. Changing this parameter does not auto-matically convert existing values.</td></tr>
+<tr><td>5.34.x.2.7</td><td>Auxiliary PID Controller Type</td><td>Select the Auxiliary PID controller type. This selection deter-mines the list of available units for the auxiliary PID controller.</td></tr>
+<tr><td>5.34.x.3.1</td><td>Reference Source</td><td>Select the source of the reference.</td></tr>
+<tr><td>5.34.x.3.2</td><td>Preset Reference</td><td>Set the value of the preset reference.</td></tr>
+<tr><td>5.34.x.3.3</td><td>Analog Input Reference</td><td>Select the input or a predefined fixed value for the setpoint.</td></tr>
+<tr><td>5.34.x.3.4</td><td>Analog Input Reference Max.</td><td>Set the maximum reference for the analog input. This para-meter defines the upper limit of the scaling of the auxiliary PID analog input reference.</td></tr>
+<tr><td>5.34.x.3.5</td><td>Analog Input Reference Min.</td><td>Set the minimum reference for the analog input. This para-meter defines the lower limit of the scaling of the auxiliary PID analog input reference.</td></tr>
+<tr><td>5.34.x.3.6</td><td>Reference Lowpass Filter Tc</td><td>Set the time constant of the reference filter. Setting it to 0 dis-ables the filter. This parameter is useful if there are unstable or fluctuating signals.</td></tr>
+</table>
+</div>
 
 2. Follow the following diagram to decide the type of the feedback and configure the parameters accordingly.
 
@@ -634,30 +686,37 @@ Analog input and output terminals have been configured (see parameter group 9 I/
 
 **Figure 65: Possible Feedback Routes**
 
-|**Index**|**Name**|**Impact**|
-|---|---|---|
-|5.34.x.4.1|Feedback Type|Select the type of feedback.|
-|5.34.x.4.2|Analog Input Feedback|Select the input or a predefined fixed value for the feedback.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.34.x.4.1</td><td>Feedback Type</td><td>Select the type of feedback.</td></tr>
+<tr><td>5.34.x.4.2</td><td>Analog Input Feedback</td><td>Select the input or a predefined fixed value for the feedback.</td></tr>
+</table>
+</div>
 
 <span id="page-76"></span>
 
-|**Index**|**Name**|**Impact**|
-|---|---|---|
-|5.34.x.4.3|Analog Input Feedback Max.|Set the maximum scaling value of the feedback. The setting|
-|||must match the characteristics of the attached sensor.|
-|5.34.x.4.4|Analog Input Feedback Min.|Set the minimum scaling value of the feedback. The setting|
-|||must match the characteristics of the attached sensor.|
-|5.34.x.4.6|Feedback Filter Tc|Set the time constant of the feedback filter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.34.x.4.3</td><td>Analog Input Feedback Max.</td><td>Set the maximum scaling value of the feedback. The setting must match the characteristics of the attached sensor.</td></tr>
+<tr><td>5.34.x.4.4</td><td>Analog Input Feedback Min.</td><td>Set the minimum scaling value of the feedback. The setting must match the characteristics of the attached sensor.</td></tr>
+<tr><td>5.34.x.4.6</td><td>Feedback Filter Tc</td><td>Set the time constant of the feedback filter.</td></tr>
+</table>
+</div>
 
 3. Configure the following parameters to tune the individual contribution of P, I, and D.
 
-|**Index**|**Name**|**Impact**|
-|---|---|---|
-|5.34.x.5.1|Proportional Gain|Set the proportional gain of the PID controller.|
-|5.34.x.5.2|Integral Time|Set the integral time of the PID controller (in seconds).|
-|5.34.x.5.3|Derivative Time|Set the derivative time of the PID controller (in seconds). The<br>differentiator provides gain only when the error changes.<br>When set to 0, the derivative part is disabled.|
-|5.34.x.5.4|Derivative Gain|Set a limit for the differentiator gain. Limiting the gain en-<br>sures a constant differentiator gain for fast changes.|
-|5.34.x.5.5|PID Inverted|Invert the output of the PID controller (boolean).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.34.x.5.1</td><td>Proportional Gain</td><td>Set the proportional gain of the PID controller.</td></tr>
+<tr><td>5.34.x.5.2</td><td>Integral Time</td><td>Set the integral time of the PID controller (in seconds).</td></tr>
+<tr><td>5.34.x.5.3</td><td>Derivative Time</td><td>Set the derivative time of the PID controller (in seconds). The differentiator provides gain only when the error changes. When set to 0, the derivative part is disabled.</td></tr>
+<tr><td>5.34.x.5.4</td><td>Derivative Gain</td><td>Set a limit for the differentiator gain. Limiting the gain en-sures a constant differentiator gain for fast changes.</td></tr>
+<tr><td>5.34.x.5.5</td><td>PID Inverted</td><td>Invert the output of the PID controller (boolean).</td></tr>
+</table>
+</div>
 
 #### PID Auto-tuning
 
@@ -671,11 +730,14 @@ Configuration steps:
 
 1. Configure the following parameters.
 
-|**Index**|**Name**|**Number**|**Impact**|
-|---|---|---|---|
-|5.34.4.1|Auxiliary PID Controller Auto Tun-<br>ing|6194|Enable the auto-tuning procedure of the selected<br>Auxiliary PID Controller.|
-|5.34.4.2|Auto Tuning Reference|6195|Set the reference point where the auto-tuning is ex-<br>ecuted. Values are entered in process units.|
-|5.34.4.3|Closed Loop Type|6196|Select the time constant "tau" of the system.<br>Set this parameter like this:<br>l<br><10 s. - FAST PRESSURE<br>l<br>10–30 s. - SLOW PRESSURE<br>l<br>30–600 s. - FAST TEMPERATURE<br>l<br>>600 s. - SLOW TEMPERATURE|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.34.4.1</td><td>Auxiliary PID Controller Auto Tun-ing</td><td>6194</td><td>Enable the auto-tuning procedure of the selected Auxiliary PID Controller.</td></tr>
+<tr><td>5.34.4.2</td><td>Auto Tuning Reference</td><td>6195</td><td>Set the reference point where the auto-tuning is ex-ecuted. Values are entered in process units.</td></tr>
+<tr><td>5.34.4.3</td><td>Closed Loop Type</td><td>6196</td><td>Select the time constant "tau" of the system.<br>Set this parameter like this:<br>• &lt;10 s. - FAST PRESSURE<br>• 10–30 s. - SLOW PRESSURE<br>• 30–600 s. - FAST TEMPERATURE<br>• &gt;600 s. - SLOW TEMPERATURE</td></tr>
+</table>
+</div>
 
 <span id="page-77"></span>
 
@@ -727,22 +789,25 @@ The pressure in the sprinkler system must maintain 8 bar during a fire. A pressu
 
 **Table 14: Pressure Regulation Parameters**
 
-|**Index**|**Name**|**Number**|**Value**|**Impact**|
-|---|---|---|---|---|
-|5.37.2.1|Enable Emergency Mode|6811|Enabled|Enable emergency mode.|
-|5.37.2.4|Activation Input 1|6813|DI5|The fire alarm panel signal.|
-|5.37.2.5|Activation Input 2|6814|CTW bit 12|SCADA or BMS confirmation.|
-|5.37.2.6|Activation Logic|6816|AND|Both signals are required.|
-|5.37.2.12|Operation Mode|4577|Process Control|Regulate pressure.|
-|5.37.4.1|Reference Source|6827|Preset Reference|Use a preset setpoint.|
-|5.37.4.11|Preset Process Ref. 1|6819|8|Target: 8 bar.|
-|5.37.5.1|Feedback Mode|6871|FB1|Use 1 feedback sensor.|
-|5.37.5.2|Feedback 1 Type|6872|Analog Feedback Termi-<br>nal|Pressure sensor.|
-|5.37.5.3|Feedback 1 Maximum<br>Scaling|6873|20|Sensor maximum value in bar.|
-|5.37.5.4|Feedback 1 Minimum<br>Scaling|6874|0|Sensor minimum value in bar.|
-|5.37.2.13|Reference Loss Response|5125|Fixed Speed|Fallback if the sensor fails.|
-|5.37.2.14|Ref. Loss Response Fixed<br>Speed Reference|5124|40 Hz|Fallback speed.|
-|5.37.2.10|Ramp Accel. Time|6121|3 s|Response time.|
-|5.37.2.2|Fault Suppression|4635|All Faults|Suppress all faults.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th><th><strong>Number</strong></th><th><strong>Value</strong></th><th><strong>Impact</strong></th></tr>
+<tr><td>5.37.2.1</td><td>Enable Emergency Mode</td><td>6811</td><td>Enabled</td><td>Enable emergency mode.</td></tr>
+<tr><td>5.37.2.4</td><td>Activation Input 1</td><td>6813</td><td>DI5</td><td>The fire alarm panel signal.</td></tr>
+<tr><td>5.37.2.5</td><td>Activation Input 2</td><td>6814</td><td>CTW bit 12</td><td>SCADA or BMS confirmation.</td></tr>
+<tr><td>5.37.2.6</td><td>Activation Logic</td><td>6816</td><td>AND</td><td>Both signals are required.</td></tr>
+<tr><td>5.37.2.12</td><td>Operation Mode</td><td>4577</td><td>Process Control</td><td>Regulate pressure.</td></tr>
+<tr><td>5.37.4.1</td><td>Reference Source</td><td>6827</td><td>Preset Reference</td><td>Use a preset setpoint.</td></tr>
+<tr><td>5.37.4.11</td><td>Preset Process Ref. 1</td><td>6819</td><td>8</td><td>Target: 8 bar.</td></tr>
+<tr><td>5.37.5.1</td><td>Feedback Mode</td><td>6871</td><td>FB1</td><td>Use 1 feedback sensor.</td></tr>
+<tr><td>5.37.5.2</td><td>Feedback 1 Type</td><td>6872</td><td>Analog Feedback Termi-nal</td><td>Pressure sensor.</td></tr>
+<tr><td>5.37.5.3</td><td>Feedback 1 Maximum Scaling</td><td>6873</td><td>20</td><td>Sensor maximum value in bar.</td></tr>
+<tr><td>5.37.5.4</td><td>Feedback 1 Minimum Scaling</td><td>6874</td><td>0</td><td>Sensor minimum value in bar.</td></tr>
+<tr><td>5.37.2.13</td><td>Reference Loss Response</td><td>5125</td><td>Fixed Speed</td><td>Fallback if the sensor fails.</td></tr>
+<tr><td>5.37.2.14</td><td>Ref. Loss Response Fixed Speed Reference</td><td>5124</td><td>40 Hz</td><td>Fallback speed.</td></tr>
+<tr><td>5.37.2.10</td><td>Ramp Accel. Time</td><td>6121</td><td>3 s</td><td>Response time.</td></tr>
+<tr><td>5.37.2.2</td><td>Fault Suppression</td><td>4635</td><td>All Faults</td><td>Suppress all faults.</td></tr>
+</table>
+</div>
 
 -  When both DI5 and CTW bit 12 are active, the drive regulates pressure in the sprinkler system to 8 bar. If the pressure sensor fails, the drive switches to 40 Hz as a safe fallback.

@@ -80,10 +80,13 @@ The parameters in this parameter group are used for monitoring and controlling p
 
 ### 27-01 Pump Status
 
-|**Default value:**|[0] Ready|**Parameter type:**|Readout, Array [9]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Ready</td><td><strong>Parameter type:</strong></td><td>Readout, Array [9]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the status of each pump in the system.
 
@@ -116,42 +119,57 @@ This parameter shows the status of each pump in the system.
 
 ### 27-02 Manual Pump Control
 
-|**Default value:**|[0] No operation|**Parameter type:**|Option, Array [9]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No operation</td><td><strong>Parameter type:</strong></td><td>Option, Array [9]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter is a command parameter that allows manual control of individual pump states. Selecting 1 of the options executes the command in the option and then returns to option [0] No operation.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No operation|The drive does not issue any commands.|
-|[1]|Online|The pump is available to the Cascade Controller.|
-|[2]|Alternate - on|The drive forces the selected pump to be the lead pump.|
-|[3]|Offline - off|The drive turns off the pump and makes it unavailable for<br>cascading.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No operation</td><td>The drive does not issue any commands.</td></tr>
+<tr><td>[1]</td><td>Online</td><td>The pump is available to the Cascade Controller.</td></tr>
+<tr><td>[2]</td><td>Alternate - on</td><td>The drive forces the selected pump to be the lead pump.</td></tr>
+<tr><td>[3]</td><td>Offline - off</td><td>The drive turns off the pump and makes it unavailable for cascading.</td></tr>
+</table>
+</div>
 
 <span id="page-553"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[4]|Offline - on|The drive turns on the pump and makes it unavailable for<br>cascading.||
-|[5]|Offline - spin|The drive initiates a pump spin.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[4]</td><td>Offline - on</td><td>The drive turns on the pump and makes it unavailable for cascading.</td></tr>
+<tr><td>[5]</td><td>Offline - spin</td><td>The drive initiates a pump spin.</td></tr>
+</table>
+</div>
 
 ### 27-03 Current Runtime Hours
 
-|**Default value:**|0 h|**Parameter type:**|Readout, Array [9]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|74|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 h</td><td><strong>Parameter type:</strong></td><td>Readout, Array [9]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>74</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the total number of hours that each pump has run since the last reset. This value is used to balance the running hours between pumps. To reset the value to 0, use parameter 27-91 Cascade Reference.
 
 ### 27-04 Pump Total Lifetime Hours
 
-|**Default value:**|0 h|**Parameter type:**|Array [9]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|74|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 h</td><td><strong>Parameter type:</strong></td><td>Array [9]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>74</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Do not use this parameter to set a certain value for maintenance purposes.
 
@@ -163,28 +181,37 @@ Use the parameters in this group for configuring the Cascade Controller option.
 
 ### 27-10 Cascade Controller
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Select the operating mode for the Cascade Controller. To enable the cascade controller functionality, set parameter 1-00 Configuration Mode to [3] Closed loop.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Disabled|Turns off the Cascade Controller option.|
-|[1]|Master/follower|Select this option to use only variable-speed pumps connected to<br>drives. Selecting this option sets parameter8-30 Protocolto[23]<br>Modbus multi master.|
-|[2]|Mixed pumps|Select this option to use both variable and fixed-speed pumps.|
-|[3]|Basic cascade control|Turns off the Cascade Controller option and reverts to basic<br>cascade operation (see parameter group25-** Cascade Controller<br>for more information). Selecting this option increases the number<br>of pumps that the basic Cascade Controller can control. The extra<br>relays on the option can be used to extend the basic Cascade<br>Controller with 3 relays.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td>Turns off the Cascade Controller option.</td></tr>
+<tr><td>[1]</td><td>Master/follower</td><td>Select this option to use only variable-speed pumps connected to drives. Selecting this option sets parameter 8-30 Protocol to [23] Modbus multi master.</td></tr>
+<tr><td>[2]</td><td>Mixed pumps</td><td>Select this option to use both variable and fixed-speed pumps.</td></tr>
+<tr><td>[3]</td><td>Basic cascade control</td><td>Turns off the Cascade Controller option and reverts to basic cascade operation (see parameter group 25-** Cascade Controller for more information). Selecting this option increases the number of pumps that the basic Cascade Controller can control. The extra relays on the option can be used to extend the basic Cascade Controller with 3 relays.</td></tr>
+</table>
+</div>
 
 <span id="page-554"></span>
 
 ### 27-11 Number of Drives
 
-|**Default value:**|Size related|**Parameter type:**|Range, 1 - 8|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 8</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 This parameter shows how many drives the Cascade Controller controls. Depending on the option installed, the Cascade Controller can control the following number of drives:
 
@@ -196,10 +223,13 @@ This parameter shows how many drives the Cascade Controller controls. Depending 
 
 ### 27-12 Number of Pumps
 
-|**Default value:**|Size related|**Parameter type:**|Range, 2 - 8|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 2 - 8</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 This parameter shows how many pumps the Cascade Controller controls. Depending on the configuration, the Cascade Controller can control the following number of pumps:
 
@@ -211,60 +241,81 @@ This parameter shows how many pumps the Cascade Controller controls. Depending o
 
 ### 27-13 Max Number of Pumps Running
 
-|**Default value:**|Size related|**Parameter type:**|Range, 1 - 8|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 8</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the number of pumps that are currently running.
 
 ### 27-14 Pump Capacity
 
-|**Default value:**|Size related|**Parameter type:**|Array [9]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [9]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Enter the capacity of each pump in the system relative to the 1st pump. This is an indexed parameter with 1 entry per pump. The capacity of the 1st pump is 100%.
 
 ### 27-16 Runtime Balancing
 
-|**Default value:**|[0] Balanced priority 1|**Parameter type:**|Option, Array [9]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during configuration:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Balanced priority 1</td><td><strong>Parameter type:</strong></td><td>Option, Array [9]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during configuration:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the priority of each pump for balancing its running hours. Pumps with the same priority are staged/destaged based on the running hours.
 
 <span id="page-555"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]*|Balanced priority 1|Turned on first, turned off last.||
-|[1]|Balanced priority 2|Turned on if no priority 1 pumps are available. Turned off before<br>priority 1 pumps are turned off.||
-|[2]|Spare pump|Turned on last, turned off first.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Balanced priority 1</td><td>Turned on first, turned off last.</td></tr>
+<tr><td>[1]</td><td>Balanced priority 2</td><td>Turned on if no priority 1 pumps are available. Turned off before priority 1 pumps are turned off.</td></tr>
+<tr><td>[2]</td><td>Spare pump</td><td>Turned on last, turned off first.</td></tr>
+</table>
+</div>
 
 ### 27-17 Motor Starters
 
-|**Default value:**|[0] Direct online|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Direct online</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Select the type of the mains starter for the fixed-speed pumps. All fixed-speed pumps must have the same starter type.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Direct online||
-|[1]|Soft starter|This option adds a delay when staging and destaging pumps.<br>The delay is defined in parameter27-41 Ramp Down Delayand<br>parameter27-42 Ramp Up Delay.|
-|[2]|Star/delta|This option adds a delay when staging pumps. The delay is<br>defined in parameter27-42 Ramp Up Delay.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Direct online</td><td></td></tr>
+<tr><td>[1]</td><td>Soft starter</td><td>This option adds a delay when staging and destaging pumps. The delay is defined in parameter 27-41 Ramp Down Delay and parameter 27-42 Ramp Up Delay.</td></tr>
+<tr><td>[2]</td><td>Star/delta</td><td>This option adds a delay when staging pumps. The delay is defined in parameter 27-42 Ramp Up Delay.</td></tr>
+</table>
+</div>
 
 ### 27-18 Spin Time for Unused Pumps
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0=Off - 99 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0=Off - 99 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** Ensure that the value in this parameter does not cause overpressure in the system.
 
@@ -272,17 +323,23 @@ Enter the time to spin unused pumps. If a fixed-speed pump has not run in the la
 
 ### 27-19 Reset Current Runtime Hours
 
-|**Default value:**|[0] Do not reset|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Do not reset</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select [1] Do reset to reset all current run-time hours to 0. The run-time hours value is used for run-time balancing.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Do not reset||
-|[1]|Do reset||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Do not reset</td><td></td></tr>
+<tr><td>[1]</td><td>Do reset</td><td></td></tr>
+</table>
+</div>
 
 ## 5.26.8 27-2* Bandwidth Settings
 
@@ -292,10 +349,13 @@ Parameters for configuring the control response.
 
 ### 27-20 Normal Operating Range
 
-|**Default value:**|Size related|**Parameter type:**|Range,|1 - 100%|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0||
-|**Data type:**|Uint8|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the maximum offset from the setpoint before a pump may be added or removed. The value is a percentage of parameter 21-12 Ext. 1 Maximum Reference. The system must be outside the normal operating range for the time specified in parameter 27-23 Staging Delay or parameter 27-24 Destaging Delay before a cascade operation takes place. Normal operation is operation with at least 1 variable-speed pump available.
 
@@ -309,10 +369,13 @@ Enter the maximum offset from the setpoint before a pump may be added or removed
 
 ### 27-21 Override Limit
 
-|**Default value:**|100%|**Parameter type:**|Range, 0 - 100=Disabled %|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100=Disabled %</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-557"></span>
 
@@ -324,11 +387,13 @@ Enter the maximum offset from the setpoint before a pump is added or removed imm
 
 ### 27-22 Fixed Speed Only Operating Range
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 27-21|
-|---|---|---|---|
-|**Conversion index:**|0|**Data type:**|Uint8|
-|**Change during**|True|||
-|**operation:**||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 27-21</td></tr>
+<tr><td><strong>Conversion index:</strong></td><td>0</td><td><strong>Data type:</strong></td><td>Uint8</td></tr>
+<tr><td><strong>Change during operation:</strong></td><td>True</td><td></td><td></td></tr>
+</table>
+</div>
 
 Enter the allowed offset from the setpoint at which a fixed-speed pump is added or removed when there are no operational variablespeed pumps. The value is a percentage value of parameter 21-12 Ext. 1 Maximum Reference. The system must be outside this limit for the time specified in parameter 27-23 Staging Delay or parameter 27-24 Destaging Delay before a cascade operation takes place.
 
@@ -346,19 +411,25 @@ Enter the allowed offset from the setpoint at which a fixed-speed pump is added 
 
 ### 27-23 Staging Delay
 
-|**Default value:**|15 s|**Parameter type:**|Range, 0 - 3000 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>15 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 3000 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the time during which the system feedback must remain below the operating range before a fixed-speed pump is turned on. If the system is operating with at least 1 variable-speed pump available, parameter 27-20 Normal Operating Range is used. If no variable-speed pumps are available, parameter 27-22 Fixed Speed Only Operating Range is used.
 
 ### 27-24 Destaging Delay
 
-|**Default value:**|15 s|**Parameter type:**|Range, 0 - 3000 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>15 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 3000 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-559"></span>
 
@@ -366,19 +437,25 @@ Enter the time during which the system feedback must remain above the operating 
 
 ### 27-25 Override Hold Time
 
-|**Default value:**|10 s|**Parameter type:**|Range, 0 - 300 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 300 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the minimum time that must elapse after staging or destaging before another staging or destaging may take place due to the system exceeding the value in parameter 27-21 Override Limit. This value allows the system to stabilize after a pump is turned on or off. If this delay is not long enough, the transients caused by turning a pump on or off may cause the system to add or remove another pump unnecessarily.
 
 ### 27-27 Min Speed Destage Delay
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 300=Disabled s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 300=Disabled s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the time that the lead pump must run at minimum speed while the system feedback is still inside the normal operating band before a pump is turned off to save energy. Energy savings are achieved by turning off a pump if all variable-speed pumps are operating at minimum speed, but the feedback is still within the specified band. Under these conditions, a pump may be turned off and the system is still able to maintain control. The pumps that remain on operate more efficiently.
 
@@ -392,10 +469,13 @@ The parameters in this group are used for configuring the master/follower contro
 
 ### 27-30 Auto Tune Staging Speeds
 
-|**Default value:**|[1] Enabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Enabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-560"></span>
 
@@ -422,28 +502,37 @@ To be used if RPM is selected. If the lead pump is operating above Stage On Spee
 
 ### 27-32 Stage On Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Array [11]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [11]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 If the lead pump speed is exceeding the value in this parameter for the time specified in parameter 27-23 Staging Delay, and a variablespeed pump is available, the variable-speed pump is turned on.
 
 ### 27-33 Stage Off Speed [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Array [11]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [11]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 If the lead pump speed is lower than the value in this parameter for the time specified in parameter 27-24 Destaging Delay, and more than 1 variable-speed pump is on, a variable-speed pump is turned off.
 
 ### 27-34 Stage Off Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Array [11]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [11]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 If the lead pump speed is lower than the value in this parameter for the time specified in parameter 27-24 Destaging Delay, and more than 1 variable-speed pump is on, a variable-speed pump is turned off.
 
@@ -453,10 +542,13 @@ Parameters in this group are used for configuring the staging transition.
 
 ### 27-40 Auto Tune Staging Settings
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0561-16.png){width=701px}
 
@@ -464,19 +556,25 @@ Parameters in this group are used for configuring the staging transition.
 
 When this parameter is enabled, the staging and destaging thresholds are auto tuned during operation. The settings are optimized to prevent the pressure from overshooting or undershooting when staging and destaging pumps.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled||
-|[1]|Enabled||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Enabled</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0562-03.png){width=362px}
 
 ### 27-41 Ramp Down Delay
 
-|**Default value:**|10 s|**Parameter type:**|0 - 120 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 s</td><td><strong>Parameter type:</strong></td><td>0 - 120 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the delay between turning on a pump controlled by a soft starter and ramping down a pump controlled by the drive. This parameter is only used for soft starter and start/delta-controlled pumps.
 
@@ -486,10 +584,13 @@ Enter the delay between turning on a pump controlled by a soft starter and rampi
 
 ### 27-42 Ramp Up Delay
 
-|**Default value:**|2 s|**Parameter type:**|Range, 0 - 12 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>2 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 12 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the delay between turning off a pump controlled by a soft starter and ramping up a soft starter and ramping up a pump controlled by the drive. This parameter is only used for soft starter-controlled pumps, and not for star/delta-controlled pumps.
 
@@ -501,10 +602,13 @@ Enter the delay between turning off a pump controlled by a soft starter and ramp
 
 ### 27-43 Staging Threshold
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the speed in the staging ramp at which the fixed-speed pump is turned on. The value is a percentage of the maximum pump speed. If parameter 27-0 Auto Tune Staging Settings is set to [1] Enabled, parameter 27-43 Staging Threshold and parameter 27-44 Destaging Threshold are kept up to date with the new calculated values. If parameters 27-43 and 27-44 are modified via the fieldbus or the LCP, the new values are used but are continuously tuned automatically.
 
@@ -526,56 +630,73 @@ Enter the speed in the staging ramp at which the fixed-speed pump is turned off.
 
 ### 27-45 Staging Speed [RPM]
 
-|**Default value:**|0 RPM|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the actual staging speed based on the staging threshold.
 
 ### 27-46 Staging Speed [Hz]
 
-|**Default value:**|0 Hz|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 Hz</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the actual staging speed based on the staging threshold.
 
 ### 27-47 Destaging Speed [RPM]
 
-|**Default value:**|0 RPM|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the actual destaging speed based on the destaging threshold.
 
 ### 27-48 Destaging Speed [Hz]
 
-|**Default value:**|0 Hz|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 Hz</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Shows the actual destaging speed based on the destaging threshold.
 
 ### 27-49 Staging Principle
 
-|**Default value:**|[0] Normal|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Normal</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 <span id="page-565"></span>
 
 Using the Rapid Staging function is convenient in systems with rapid demand changes. When [1] Rapid staging is selected, the drive returns to closed-loop operation immediately after a pump was either staged or destaged.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Normal||
-|[1]|Rapid staging|The drive returns to closed-loop operation immediately after|
-|||staging or destaging a pump.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Normal</td><td></td></tr>
+<tr><td>[1]</td><td>Rapid staging</td><td>The drive returns to closed-loop operation immediately after staging or destaging a pump.</td></tr>
+</table>
+</div>
 
 ## 5.26.11 27-5* Alternate Settings
 
@@ -583,46 +704,64 @@ The parameters in this group are for configuring alternation.
 
 ### 27-50 Automatic Alternation
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 When this parameter is enabled, the Cascade Controller selects the best time to alternate the lead pump.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled|The Cascade Controller is not allowed to select the best time to<br>alternate the lead pump.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>The Cascade Controller is not allowed to select the best time to alternate the lead pump.</td></tr>
+</table>
+</div>
 
 ### 27-51 Alternation Event
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select if alternation at destaging should be allowed.
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]|Off|Alternation at destaging is not possible.||
-|[1]|At destage|Alternation at destaging is possible.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td>Alternation at destaging is not possible.</td></tr>
+<tr><td>[1]</td><td>At destage</td><td>Alternation at destaging is possible.</td></tr>
+</table>
+</div>
 
 ### 27-52 Alternation Time Interval
 
-|**Default value:**|0 min|**Parameter type:**|Range, 0=Disabled - 10080 min|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|70|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 min</td><td><strong>Parameter type:</strong></td><td>Range, 0=Disabled - 10080 min</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>70</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the time between alternations. Disable the alternation by entering the value 0. Parameter 27-53 Alternation Timer Value shows the time remaining until the next alternation occurs.
 
 ### 27-53 Alternation Time Value
 
-|**Default value:**|0 min|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|70|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 min</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>70</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0565-17.png){width=701px}
 
@@ -632,44 +771,59 @@ Shows the time remaining before an interval-based alternation occurs. Parameter 
 
 ### 27-54 Alternation At Time of Day
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enable alternating pumps at a specific time of day. The time is set in parameter 27-55 Alternation Predefined Time. This parameter requires a real-time clock.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled||
-|[1]|Enabled||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Enabled</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0566-06.png){width=362px}
 
 ### 27-55 Alternation Predefined Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 0|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|TimeOfDayWoDate|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 0</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>TimeOfDayWoDate</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the time of day for pump alternation. This parameter is only available if parameter 27-54 Alternation At Time of Day is set to [1] Enabled.
 
 ### 27-56 Alternate Capacity is <
 
-|**Default value:**|0%|**Parameter type:**|Range, 0=Off - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, 0=Off - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter ensures that the lead pump is operating at a speed lower than a certain value before the time-based alternation takes place. This behavior ensures that alternation only takes place when the interruption in operation does not affect the quality of the process and minimizes the system disturbance caused by alternations. The value is a percentage of the capacity of pump 1. Setting this parameter to 0% disables it.
 
 ### 27-58 Run Next Pump Delay
 
-|**Default value:**|0.1 s|**Parameter type:**|Range, 0.1 - 5 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.1 s</td><td><strong>Parameter type:</strong></td><td>Range, 0.1 - 5 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the delay between stopping the current lead pump and starting the next lead pump during alternation. This parameter gives the contactors time to switch while both pumps are stopped.
 
@@ -685,160 +839,193 @@ The parameters in this group are for configuring digital inputs. The parameters 
 
 ### 27-60 Terminal X66/1 Digital Input
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0567-07.png){width=362px}
 
 Select the function for this digital input.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|No function||
-|[1]|Reset||
-|[2]|Coast inverse||
-|[3]|Coast and reset inv||
-|[5]|DC-brake inverse||
-|[6]|Stop inverse||
-|[7]|External interlock||
-|[8]|Start||
-|[9]|Latched start||
-|[10]|Reversing||
-|[11]|Start reversing||
-|[14]|Jog||
-|[15]|Preset reference on||
-|[16]|Preset ref bit 0||
-|[17]|Preset ref bit 1||
-|[18]|Preset ref bit 2||
-|[19]|Freeze reference||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>No function</td><td></td></tr>
+<tr><td>[1]</td><td>Reset</td><td></td></tr>
+<tr><td>[2]</td><td>Coast inverse</td><td></td></tr>
+<tr><td>[3]</td><td>Coast and reset inv</td><td></td></tr>
+<tr><td>[5]</td><td>DC-brake inverse</td><td></td></tr>
+<tr><td>[6]</td><td>Stop inverse</td><td></td></tr>
+<tr><td>[7]</td><td>External interlock</td><td></td></tr>
+<tr><td>[8]</td><td>Start</td><td></td></tr>
+<tr><td>[9]</td><td>Latched start</td><td></td></tr>
+<tr><td>[10]</td><td>Reversing</td><td></td></tr>
+<tr><td>[11]</td><td>Start reversing</td><td></td></tr>
+<tr><td>[14]</td><td>Jog</td><td></td></tr>
+<tr><td>[15]</td><td>Preset reference on</td><td></td></tr>
+<tr><td>[16]</td><td>Preset ref bit 0</td><td></td></tr>
+<tr><td>[17]</td><td>Preset ref bit 1</td><td></td></tr>
+<tr><td>[18]</td><td>Preset ref bit 2</td><td></td></tr>
+<tr><td>[19]</td><td>Freeze reference</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0567-10.png){width=702px}
 
 <span id="page-568"></span>
 
-|**Option**|**Name**<br>**Description**|
-|---|---|
-|[20]|Freeze output|
-|[21]|Speed up|
-|[22]|Speed down|
-|[23]|Set-up select bit 0|
-|[24]|Set-up select bit 1|
-|[34]|Ramp bit 0|
-|[36]|Mains failure inverse|
-|[37]|Emergency mode|
-|[42]|Ref source bit 0|
-|[51]|hand/auto start|
-|[52]|Run permissive|
-|[53]|Hand start|
-|[54]|Auto start|
-|[55]|DigiPot increase|
-|[56]|DigiPot decrease|
-|[57]|DigiPot clear|
-|[62]|Reset counter A|
-|[65]|Reset counter B|
-|[66]|Sleep mode|
-|[75]|MCO specific|
-|[78]|Preset preventive maintenance word|
-|[80]|PTC card 1|
-|[85]|Latched pump derag|
-|[86]|Flow confirmation|
-|[87]|Reset flow totalized volume counter|
-|[88]|Reset flow actual volume counter|
-|[89]|Reset derag counter|
-|[120]|Lead pump start|
-|[121]|Lead pump alternation|
-|[130]|Pump 1 interlock|
-|[131]|Pump 2 interlock|
-|[132]|Pump 3 interlock|
-|[133]|Pump 4 interlock|
-|[134]|Pump 5 interlock|
-|[135]|Pump 6 interlock|
-|[136]|Pump 7 interlock|
-|[137]|Pump 8 interlock|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[20]</td><td>Freeze output</td><td></td></tr>
+<tr><td>[21]</td><td>Speed up</td><td></td></tr>
+<tr><td>[22]</td><td>Speed down</td><td></td></tr>
+<tr><td>[23]</td><td>Set-up select bit 0</td><td></td></tr>
+<tr><td>[24]</td><td>Set-up select bit 1</td><td></td></tr>
+<tr><td>[34]</td><td>Ramp bit 0</td><td></td></tr>
+<tr><td>[36]</td><td>Mains failure inverse</td><td></td></tr>
+<tr><td>[37]</td><td>Emergency mode</td><td></td></tr>
+<tr><td>[42]</td><td>Ref source bit 0</td><td></td></tr>
+<tr><td>[51]</td><td>hand/auto start</td><td></td></tr>
+<tr><td>[52]</td><td>Run permissive</td><td></td></tr>
+<tr><td>[53]</td><td>Hand start</td><td></td></tr>
+<tr><td>[54]</td><td>Auto start</td><td></td></tr>
+<tr><td>[55]</td><td>DigiPot increase</td><td></td></tr>
+<tr><td>[56]</td><td>DigiPot decrease</td><td></td></tr>
+<tr><td>[57]</td><td>DigiPot clear</td><td></td></tr>
+<tr><td>[62]</td><td>Reset counter A</td><td></td></tr>
+<tr><td>[65]</td><td>Reset counter B</td><td></td></tr>
+<tr><td>[66]</td><td>Sleep mode</td><td></td></tr>
+<tr><td>[75]</td><td>MCO specific</td><td></td></tr>
+<tr><td>[78]</td><td>Preset preventive maintenance word</td><td></td></tr>
+<tr><td>[80]</td><td>PTC card 1</td><td></td></tr>
+<tr><td>[85]</td><td>Latched pump derag</td><td></td></tr>
+<tr><td>[86]</td><td>Flow confirmation</td><td></td></tr>
+<tr><td>[87]</td><td>Reset flow totalized volume counter</td><td></td></tr>
+<tr><td>[88]</td><td>Reset flow actual volume counter</td><td></td></tr>
+<tr><td>[89]</td><td>Reset derag counter</td><td></td></tr>
+<tr><td>[120]</td><td>Lead pump start</td><td></td></tr>
+<tr><td>[121]</td><td>Lead pump alternation</td><td></td></tr>
+<tr><td>[130]</td><td>Pump 1 interlock</td><td></td></tr>
+<tr><td>[131]</td><td>Pump 2 interlock</td><td></td></tr>
+<tr><td>[132]</td><td>Pump 3 interlock</td><td></td></tr>
+<tr><td>[133]</td><td>Pump 4 interlock</td><td></td></tr>
+<tr><td>[134]</td><td>Pump 5 interlock</td><td></td></tr>
+<tr><td>[135]</td><td>Pump 6 interlock</td><td></td></tr>
+<tr><td>[136]</td><td>Pump 7 interlock</td><td></td></tr>
+<tr><td>[137]</td><td>Pump 8 interlock</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0568-02.png){width=701px}
 
 <span id="page-569"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[138]|Pump 9 interlock||
-|[139]|Pump 1 inverse interlock||
-|[140]|Pump 2 inverse interlock||
-|[141]|Pump 3 inverse interlock||
-|[142]|Pump 4 inverse interlock||
-|[143]|Pump 5 inverse interlock||
-|[144]|Pump 6 inverse interlock||
-|[145]|Pump 7 inverse interlock||
-|[146]|Pump 8 inverse interlock||
-|[147]|Pump 9 inverse interlock||
-|[190]|Emcy mode ref bit 0||
-|[191]|Emcy mode ref bit 1||
-|[192]|Emcy mode ref bit 2||
-|[193]|Emergency setup bit 0||
-|[194]|Emergency setup bit 1||
-|[195]|Test emcy mode||
-|[196]|Reset emcy mode||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[138]</td><td>Pump 9 interlock</td><td></td></tr>
+<tr><td>[139]</td><td>Pump 1 inverse interlock</td><td></td></tr>
+<tr><td>[140]</td><td>Pump 2 inverse interlock</td><td></td></tr>
+<tr><td>[141]</td><td>Pump 3 inverse interlock</td><td></td></tr>
+<tr><td>[142]</td><td>Pump 4 inverse interlock</td><td></td></tr>
+<tr><td>[143]</td><td>Pump 5 inverse interlock</td><td></td></tr>
+<tr><td>[144]</td><td>Pump 6 inverse interlock</td><td></td></tr>
+<tr><td>[145]</td><td>Pump 7 inverse interlock</td><td></td></tr>
+<tr><td>[146]</td><td>Pump 8 inverse interlock</td><td></td></tr>
+<tr><td>[147]</td><td>Pump 9 inverse interlock</td><td></td></tr>
+<tr><td>[190]</td><td>Emcy mode ref bit 0</td><td></td></tr>
+<tr><td>[191]</td><td>Emcy mode ref bit 1</td><td></td></tr>
+<tr><td>[192]</td><td>Emcy mode ref bit 2</td><td></td></tr>
+<tr><td>[193]</td><td>Emergency setup bit 0</td><td></td></tr>
+<tr><td>[194]</td><td>Emergency setup bit 1</td><td></td></tr>
+<tr><td>[195]</td><td>Test emcy mode</td><td></td></tr>
+<tr><td>[196]</td><td>Reset emcy mode</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0569-02.png){width=362px}
 
 ### 27-61 Terminal X66/3 Digital Input
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 27-60 Terminal X66/1 Digital Input.
 
 ### 27-62 Terminal X66/5 Digital Input
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 27-60 Terminal X66/1 Digital Input.
 
 ### 27-63 Terminal X66/7 Digital Input
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 27-60 Terminal X66/1 Digital Input.
 
 ### 27-64 Terminal X66/9 Digital Input
 
-|**Default value:**<br>–|**Parameter type:**<br>Option|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+</table>
+</div>
 
 <span id="page-570"></span>
 
-|**Setup:**|All setups|**Conversion index:**|–|
-|---|---|---|---|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 27-60 Terminal X66/1 Digital Input.
 
 ### 27-65 Terminal X66/11 Digital Input
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 27-60 Terminal X66/1 Digital Input.
 
 ### 27-66 Terminal X66/13 Digital Input
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The options for this parameter are the same as those listed for parameter 27-60 Terminal X66/1 Digital Input.
 
@@ -848,10 +1035,13 @@ The parameters in this group are for configuring relay connections.
 
 ### 27-70 Relay
 
-|**Default value:**|[0] Standard relay|**Parameter type:**|Option, Array [20]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Standard relay</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 This parameter is only relevant for a relay wiring configuration. Use this parameter to set up the function of the option relays. This parameter is an array. The visibility of options depends on the MCO option installed in the drive.
 
@@ -861,102 +1051,111 @@ This parameter is only relevant for a relay wiring configuration. Use this param
 
 In any case, the standard relays (Relay 1 and relay 2), and the relays in the VLT® Relay Option MCB 105 are available. To set the function of a specific relay, select the relay and then select the function. If the option [0] Standard relay is selected, the relay can be used as a general-purpose relay and the function can be set in parameter group 5-4* Relays.
 
-|**Option**|**Navn**|**Description**|
-|---|---|---|
-|[0]*|Standard relay|Enable follower drive X.|
-|[1]|Drive 2 enable||
-|[2]|Drive 3 enable||
-|[3]|Drive 4 enable||
-|[4]|Drive 5 enable||
-|[5]|Drive 6 enable||
-|[6]|Drive 7 enable||
-|[7]|Drive 8 enable||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Navn</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Standard relay</td><td>Enable follower drive X.</td></tr>
+<tr><td>[1]</td><td>Drive 2 enable</td><td></td></tr>
+<tr><td>[2]</td><td>Drive 3 enable</td><td></td></tr>
+<tr><td>[3]</td><td>Drive 4 enable</td><td></td></tr>
+<tr><td>[4]</td><td>Drive 5 enable</td><td></td></tr>
+<tr><td>[5]</td><td>Drive 6 enable</td><td></td></tr>
+<tr><td>[6]</td><td>Drive 7 enable</td><td></td></tr>
+<tr><td>[7]</td><td>Drive 8 enable</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0570-18.png){width=702px}
 
 <span id="page-571"></span>
 
-|**Option**|**Navn**|**Description**|
-|---|---|---|
-|[8]|Pump 1 to drive 1||
-|[9]|Pump 1 to drive 2||
-|[10]|Pump 1 to drive 3||
-|[11]|Pump 1 to drive 4||
-|[12]|Pump 1 to drive 5||
-|[13]|Pump 1 to drive 6||
-|[14]|Pump 1 to drive 7||
-|[15]|Pump 1 to drive 8||
-|[16]|Pump 2 to drive 1||
-|[17]|Pump 2 to drive 2||
-|[18]|Pump 2 to drive 3||
-|[19]|Pump 2 to drive 4||
-|[20]|Pump 2 to drive 5||
-|[21]|Pump 2 to drive 6||
-|[22]|Pump 2 to drive 7||
-|[23]|Pump 2 to drive 8||
-|[24]|Pump 3 to drive 1||
-|[25]|Pump 3 to drive 2||
-|[26]|Pump 3 to drive 3||
-|[27]|Pump 3 to drive 4||
-|[28]|Pump 3 to drive 5||
-|[29]|Pump 3 to drive 6||
-|[30]|Pump 3 to drive 7||
-|[31]|Pump 3 to drive 8||
-|[32]|Pump 4 to drive 1||
-|[33]|Pump 4 to drive 2||
-|[34]|Pump 4 to drive 3||
-|[35]|Pump 4 to drive 4||
-|[36]|Pump 4 to drive 5||
-|[37]|Pump 4 to drive 6||
-|[38]|Pump 4 to drive 7||
-|[39]|Pump 4 to drive 8||
-|[40]|Pump 5 to drive 1||
-|[41]|Pump 5 to drive 2||
-|[42]|Pump 5 to drive 3||
-|[43]|Pump 5 to drive 4||
-|[44]|Pump 5 to drive 5||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Navn</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[8]</td><td>Pump 1 to drive 1</td><td></td></tr>
+<tr><td>[9]</td><td>Pump 1 to drive 2</td><td></td></tr>
+<tr><td>[10]</td><td>Pump 1 to drive 3</td><td></td></tr>
+<tr><td>[11]</td><td>Pump 1 to drive 4</td><td></td></tr>
+<tr><td>[12]</td><td>Pump 1 to drive 5</td><td></td></tr>
+<tr><td>[13]</td><td>Pump 1 to drive 6</td><td></td></tr>
+<tr><td>[14]</td><td>Pump 1 to drive 7</td><td></td></tr>
+<tr><td>[15]</td><td>Pump 1 to drive 8</td><td></td></tr>
+<tr><td>[16]</td><td>Pump 2 to drive 1</td><td></td></tr>
+<tr><td>[17]</td><td>Pump 2 to drive 2</td><td></td></tr>
+<tr><td>[18]</td><td>Pump 2 to drive 3</td><td></td></tr>
+<tr><td>[19]</td><td>Pump 2 to drive 4</td><td></td></tr>
+<tr><td>[20]</td><td>Pump 2 to drive 5</td><td></td></tr>
+<tr><td>[21]</td><td>Pump 2 to drive 6</td><td></td></tr>
+<tr><td>[22]</td><td>Pump 2 to drive 7</td><td></td></tr>
+<tr><td>[23]</td><td>Pump 2 to drive 8</td><td></td></tr>
+<tr><td>[24]</td><td>Pump 3 to drive 1</td><td></td></tr>
+<tr><td>[25]</td><td>Pump 3 to drive 2</td><td></td></tr>
+<tr><td>[26]</td><td>Pump 3 to drive 3</td><td></td></tr>
+<tr><td>[27]</td><td>Pump 3 to drive 4</td><td></td></tr>
+<tr><td>[28]</td><td>Pump 3 to drive 5</td><td></td></tr>
+<tr><td>[29]</td><td>Pump 3 to drive 6</td><td></td></tr>
+<tr><td>[30]</td><td>Pump 3 to drive 7</td><td></td></tr>
+<tr><td>[31]</td><td>Pump 3 to drive 8</td><td></td></tr>
+<tr><td>[32]</td><td>Pump 4 to drive 1</td><td></td></tr>
+<tr><td>[33]</td><td>Pump 4 to drive 2</td><td></td></tr>
+<tr><td>[34]</td><td>Pump 4 to drive 3</td><td></td></tr>
+<tr><td>[35]</td><td>Pump 4 to drive 4</td><td></td></tr>
+<tr><td>[36]</td><td>Pump 4 to drive 5</td><td></td></tr>
+<tr><td>[37]</td><td>Pump 4 to drive 6</td><td></td></tr>
+<tr><td>[38]</td><td>Pump 4 to drive 7</td><td></td></tr>
+<tr><td>[39]</td><td>Pump 4 to drive 8</td><td></td></tr>
+<tr><td>[40]</td><td>Pump 5 to drive 1</td><td></td></tr>
+<tr><td>[41]</td><td>Pump 5 to drive 2</td><td></td></tr>
+<tr><td>[42]</td><td>Pump 5 to drive 3</td><td></td></tr>
+<tr><td>[43]</td><td>Pump 5 to drive 4</td><td></td></tr>
+<tr><td>[44]</td><td>Pump 5 to drive 5</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0571-02.png){width=701px}
 
 <span id="page-572"></span>
 
-|**Option**|**Navn**|**Description**|
-|---|---|---|
-|[45]|Pump 5 to drive 6||
-|[46]|Pump 5 to drive 7||
-|[47]|Pump 5 to drive 8||
-|[48]|Pump 6 to drive 1||
-|[49]|Pump 6 to drive 2||
-|[50]|Pump 6 to drive 3||
-|[51]|Pump 6 to drive 4||
-|[52]|Pump 6 to drive 5||
-|[53]|Pump 6 to drive 6||
-|[54]|Pump 6 to drive 7||
-|[55]|Pump 6 to drive 8||
-|[56]|Pump 7 to drive 1||
-|[57]|Pump 7 to drive 2||
-|[58]|Pump 7 to drive 3||
-|[59]|Pump 7 to drive 4||
-|[60]|Pump 7 to drive 5||
-|[61]|Pump 7 to drive 6||
-|[62]|Pump 7 to drive 7||
-|[63]|Pump 7 to drive 8||
-|[64]|Pump 8 to drive 1||
-|[65]|Pump 8 to drive 2||
-|[66]|Pump 8 to drive 3||
-|[67]|Pump 8 to drive 4||
-|[68]|Pump 8 to drive 5||
-|[69]|Pump 8 to drive 6||
-|[70]|Pump 8 to drive 7||
-|[71]|Pump 8 to drive 8||
-|[72]|Pump 1 to mains||
-|[73]|Pump 2 to mains||
-|[74]|Pump 3 to mains||
-|[75]|Pump 4 to mains||
-|[76]|Pump 5 to mains||
-|[77]|Pump 6 to mains||
-|[78]|Pump 7 to mains||
-|[79]|Pump 8 to mains||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Navn</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[45]</td><td>Pump 5 to drive 6</td><td></td></tr>
+<tr><td>[46]</td><td>Pump 5 to drive 7</td><td></td></tr>
+<tr><td>[47]</td><td>Pump 5 to drive 8</td><td></td></tr>
+<tr><td>[48]</td><td>Pump 6 to drive 1</td><td></td></tr>
+<tr><td>[49]</td><td>Pump 6 to drive 2</td><td></td></tr>
+<tr><td>[50]</td><td>Pump 6 to drive 3</td><td></td></tr>
+<tr><td>[51]</td><td>Pump 6 to drive 4</td><td></td></tr>
+<tr><td>[52]</td><td>Pump 6 to drive 5</td><td></td></tr>
+<tr><td>[53]</td><td>Pump 6 to drive 6</td><td></td></tr>
+<tr><td>[54]</td><td>Pump 6 to drive 7</td><td></td></tr>
+<tr><td>[55]</td><td>Pump 6 to drive 8</td><td></td></tr>
+<tr><td>[56]</td><td>Pump 7 to drive 1</td><td></td></tr>
+<tr><td>[57]</td><td>Pump 7 to drive 2</td><td></td></tr>
+<tr><td>[58]</td><td>Pump 7 to drive 3</td><td></td></tr>
+<tr><td>[59]</td><td>Pump 7 to drive 4</td><td></td></tr>
+<tr><td>[60]</td><td>Pump 7 to drive 5</td><td></td></tr>
+<tr><td>[61]</td><td>Pump 7 to drive 6</td><td></td></tr>
+<tr><td>[62]</td><td>Pump 7 to drive 7</td><td></td></tr>
+<tr><td>[63]</td><td>Pump 7 to drive 8</td><td></td></tr>
+<tr><td>[64]</td><td>Pump 8 to drive 1</td><td></td></tr>
+<tr><td>[65]</td><td>Pump 8 to drive 2</td><td></td></tr>
+<tr><td>[66]</td><td>Pump 8 to drive 3</td><td></td></tr>
+<tr><td>[67]</td><td>Pump 8 to drive 4</td><td></td></tr>
+<tr><td>[68]</td><td>Pump 8 to drive 5</td><td></td></tr>
+<tr><td>[69]</td><td>Pump 8 to drive 6</td><td></td></tr>
+<tr><td>[70]</td><td>Pump 8 to drive 7</td><td></td></tr>
+<tr><td>[71]</td><td>Pump 8 to drive 8</td><td></td></tr>
+<tr><td>[72]</td><td>Pump 1 to mains</td><td></td></tr>
+<tr><td>[73]</td><td>Pump 2 to mains</td><td></td></tr>
+<tr><td>[74]</td><td>Pump 3 to mains</td><td></td></tr>
+<tr><td>[75]</td><td>Pump 4 to mains</td><td></td></tr>
+<tr><td>[76]</td><td>Pump 5 to mains</td><td></td></tr>
+<tr><td>[77]</td><td>Pump 6 to mains</td><td></td></tr>
+<tr><td>[78]</td><td>Pump 7 to mains</td><td></td></tr>
+<tr><td>[79]</td><td>Pump 8 to mains</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-573"></span>
 
@@ -966,29 +1165,43 @@ The parameters in this group contain the advanced settings for the Cascade Contr
 
 ### 27-80 MultiMaster Primary Restore
 
-|**Default value:**|[0] Resume|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
-|**Option**|**Name**|**Description**||
-|[0]*|Resume|With this option selected, the m<br>master.|astership returns to the primary|
-|[1]|Hold|This option retains the backup m<br>the primary master is received.|aster even when a response from|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Resume</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Resume</td><td>With this option selected, the mastership returns to the primary master.</td></tr>
+<tr><td>[1]</td><td>Hold</td><td>This option retains the backup master even when a response from the primary master is received.</td></tr>
+</table>
+</div>
 
 ### 27-81 Master Setup
 
-|**Default value:**|[1] Set-up 1|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Set-up 1</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Use this parameter for configuring the setup to be used by the master when working in a multi-master system.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[1]*|Set-up 1||
-|[2]|Set-up 2||
-|[3]|Set-up 3||
-|[4]|Set-up 4||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]*</td><td>Set-up 1</td><td></td></tr>
+<tr><td>[2]</td><td>Set-up 2</td><td></td></tr>
+<tr><td>[3]</td><td>Set-up 3</td><td></td></tr>
+<tr><td>[4]</td><td>Set-up 4</td><td></td></tr>
+</table>
+</div>
 
 ## 5.26.15 27-9* Readouts
 
@@ -996,19 +1209,25 @@ This parameter group contains readout parameters for the Cascade CTL Option.
 
 ### 27-91 Cascade Reference
 
-|**Default value:**|0%|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the reference output for the follower drives. This reference is available even when the master drive is stopped. This is the speed that the drive operates at or would be operating at if it was on. The value is a percentage of parameter 4-13 Motor Speed High Limit [RPM] or parameter 4-14 Motor Speed High Limit [Hz].
 
 ### 27-92 % Of Total Capacity
 
-|**Default value:**|0%|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-574"></span>
 
@@ -1016,36 +1235,45 @@ This parameter shows the operating point as a percentage value of the total syst
 
 ### 27-93 Cascade Option Status
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the status of the cascade system.
 
-|**Index**|**Status**|**Description**|
-|---|---|---|
-|[0]*|Disabled|The cascade option is not used.|
-|[1]|Off|The cascade function is turned off.|
-|[2]|Running|The cascade function is running normally.|
-|[3]|Running at FSBW|The cascade function is running in the fixed-speed mode. No<br>variable-speed pumps are available.|
-|[4]|Jogging|The system is running at the jog speed set in parameter3-11 Jog<br>Speed [HZ].|
-|[5]|In open loop|The control principle is set to open loop.|
-|[6]|Freezed|The system is frozen in the current state. No changes take place.|
-|[7]|Coast|The system is stopped due to coasting.|
-|[8]|Alarm|The system is operating with an alarm.|
-|[9]|Staging|A staging operation is in progress.|
-|[10]|Destaging|A destaging operation is in progress.|
-|[11]|Alternating|An alternation operation is in progress.|
-|[12]|All offline||
-|[13]|Cascade CTL sleep||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Status</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>The cascade option is not used.</td></tr>
+<tr><td>[1]</td><td>Off</td><td>The cascade function is turned off.</td></tr>
+<tr><td>[2]</td><td>Running</td><td>The cascade function is running normally.</td></tr>
+<tr><td>[3]</td><td>Running at FSBW</td><td>The cascade function is running in the fixed-speed mode. No variable-speed pumps are available.</td></tr>
+<tr><td>[4]</td><td>Jogging</td><td>The system is running at the jog speed set in parameter 3-11 Jog Speed [HZ].</td></tr>
+<tr><td>[5]</td><td>In open loop</td><td>The control principle is set to open loop.</td></tr>
+<tr><td>[6]</td><td>Freezed</td><td>The system is frozen in the current state. No changes take place.</td></tr>
+<tr><td>[7]</td><td>Coast</td><td>The system is stopped due to coasting.</td></tr>
+<tr><td>[8]</td><td>Alarm</td><td>The system is operating with an alarm.</td></tr>
+<tr><td>[9]</td><td>Staging</td><td>A staging operation is in progress.</td></tr>
+<tr><td>[10]</td><td>Destaging</td><td>A destaging operation is in progress.</td></tr>
+<tr><td>[11]</td><td>Alternating</td><td>An alternation operation is in progress.</td></tr>
+<tr><td>[12]</td><td>All offline</td><td></td></tr>
+<tr><td>[13]</td><td>Cascade CTL sleep</td><td></td></tr>
+</table>
+</div>
 
 ### 27-94 Cascade System Status
 
-|**Default value:**|0|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|VisStr[25]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>VisStr[25]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the status of each individual pump. The value depends on the wiring configuration.
 
@@ -1065,18 +1293,24 @@ D: Variable-speed pump. R: Fixed-speed pump. 0: Not running. X: Interlock
 
 ### 27-95 Advanced Cascade Relay Output [bin]
 
-|**Default value:**|0|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the status of each individual relay. From left to right, the bits correspond to 13, 14, 15, 16, 17, 18, 19, 20.
 
 ### 27-96 Extended Cascade Relay Output [bin]
 
-|**Default value:**|0|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the status of the relay outputs. From left to right, the bits correspond to relay outputs 12, 11, and 10.

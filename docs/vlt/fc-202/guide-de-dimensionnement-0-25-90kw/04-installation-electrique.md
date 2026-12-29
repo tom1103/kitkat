@@ -122,12 +122,15 @@ A = analogique, D = digitale
 
 **Utiliser des câbles blindés pour le câblage de commande et du moteur et des câbles séparés pour l'alimentation, le câblage du moteur et le câblage de commande. Toute mauvaise isolation des câblages de l'alimentation, du moteur et de commande risque de provoquer une baisse de la performance ou un comportement inattendu. Au moins 200 mm (7,9 po) d'espace entre les câbles d'alimentation, du moteur et de commande sont nécessaires.**
 
-|**Boîtier**|**IP55**<br>**IP66**|
-|---|---|
-|A4/A5|2 (18)<br>2 (18)|
-|B1/B2|2,2 (19)<br>2,2 (19)|
-|C1/C2|2,2 (19)<br>2,2 (19)|
-|Aucune vis à serrer|pour A2/A3/B3/B4/C3/C4.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>IP55</strong></th><th><strong>IP66</strong></th></tr>
+<tr><td>A4/A5</td><td>2 (18)</td><td>2 (18)</td></tr>
+<tr><td>B1/B2</td><td>2,2 (19)</td><td>2,2 (19)</td></tr>
+<tr><td>C1/C2</td><td>2,2 (19)</td><td>2,2 (19)</td></tr>
+<tr><td colspan="3">Aucune vis à serrer pour A2/A3/B3/B4/C3/C4.</td></tr>
+</table>
+</div>
 
 **Tableau 4.1 Couples de serrage pour les couvercles [N** • **m (po-lb)]**
 

@@ -128,18 +128,23 @@ Use the footprint bracket to mount the brake resistor at the rear of the drive. 
 
 **Figure 18: Flat-pack Brake Resistor Mounted at the rear of the Drive**
 
-|1<br>Drive|2<br>Footprint mounting bracket|
-|---|---|
-|3<br>Flat-pack brake resistor||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Drive</td><td>2</td><td>Footprint mounting bracket</td></tr>
+<tr><td>3</td><td>Flat-pack brake resistor</td><td></td><td></td></tr>
+</table>
+</div>
 
 **Table 3: Selection of Footprint Brackets**
 
-|**Code number**|**Compatible brake resistor**|**Compatible drive enclosure size**||
-|---|---|---|---|
-|||**iC7-Automation**|**FC 102, FC 202, FC 301, FC 302**|
-|175U0085|1 x 100 W flat-pack|FA02|A2|
-||1 x 200 W flat-pack|||
-|175U0087|2 x 200 W flat-pack<br>2 x 200 W flat-pack|FA02|A2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Code number</strong></th><th rowspan="2"><strong>Compatible brake resistor</strong></th><th colspan="2"><strong>Compatible drive enclosure size</strong></th></tr>
+<tr><td><strong>iC7-Automation</strong></td><td><strong>FC 102, FC 202, FC 301, FC 302</strong></td></tr>
+<tr><td>175U0085</td><td>1 x 100 W flat-pack<br>1 x 200 W flat-pack</td><td>FA02</td><td>A2</td></tr>
+<tr><td>175U0087</td><td>2 x 200 W flat-pack<br>2 x 200 W flat-pack</td><td>FA02</td><td>A2</td></tr>
+</table>
+</div>
 
 For mechanical dimensions for footprint brackets, see <u>10.8.2 Mounting Brackets: Footprint.</u>
 
@@ -155,11 +160,13 @@ The L profile bracket is an accessory used for mounting flat-pack brake resistor
 
 **Table 4: Selection of L Profilet Brackets**
 
-|**Code number**|**Compatible brake resistor**|
-|---|---|
-|175U0009|1 x 200 W flat-pack|
-|175U0011<sup>(1)(1)</sup>|1 x 100 W flat-pack|
-||1 x 300 W flat-pack|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code number</strong></th><th><strong>Compatible brake resistor</strong></th></tr>
+<tr><td>175U0009</td><td>1 x 200 W flat-pack</td></tr>
+<tr><td>175U0011<sup>(1)(1)</sup></td><td>1 x 100 W flat-pack<br>1 x 300 W flat-pack</td></tr>
+</table>
+</div>
 
 _1) Order 2 x 175U0011 for 300 W flat-pack brake resistors._
 
@@ -197,10 +204,13 @@ All cabling must comply with national and local regulations on cable cross-secti
 
 **Table 5: Cable Temperature Ratings**
 
-|**IP class**|**Recommended cables**|
-|---|---|
-|IP54|≥90 °C (194 °F)<sup>(1)(1)</sup>|
-|IP65|≥90 °C (194 °F)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>IP class</strong></th><th><strong>Recommended cables</strong></th></tr>
+<tr><td>IP54</td><td>≥90 °C (194 °F)<sup>(1)(1)</sup></td></tr>
+<tr><td>IP65</td><td>≥90 °C (194 °F)</td></tr>
+</table>
+</div>
 
 _1) For ground connection._
 
@@ -270,10 +280,13 @@ Coast does not terminate the brake function.
 
 **Table 6: Terminals for Temperature Switch via Digital Inputs**
 
-|**VLT**|**iC7 series**|
-|---|---|
-|12|12|
-|27|18|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>VLT</strong></th><th><strong>iC7 series</strong></th></tr>
+<tr><td>12</td><td>12</td></tr>
+<tr><td>27</td><td>18</td></tr>
+</table>
+</div>
 
 The temperature switch disabling mains supply to the drive via a contactor
 
@@ -313,12 +326,14 @@ Look up the brake current setting of the thermo relay for Danfoss brake resistor
 
 **Table 7: Equivalent Parameters Across Product Brands**
 
-|**VLT**|**iC2 series**|**iC7 series**|
-|---|---|---|
-|2-12 Brake Power Limit (kW)|3.3.3 Brake Resistor Power Limit|3.3.3 Brake Resistor Power Limit|
-|2-13 Brake Power Monitoring|Handled as readout in3.1.1 Brake Energy|Handled as readout in3.1.1 Brake Power|
-|||and3.1.2 Average Brake Power|
-|2-17 Over-voltage Control|2.3.1 Overvoltage Controller Enable|2.3.2.1 Overvoltage Control|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>VLT</strong></th><th><strong>iC2 series</strong></th><th><strong>iC7 series</strong></th></tr>
+<tr><td>2-12 Brake Power Limit (kW)</td><td>3.3.3 Brake Resistor Power Limit</td><td>3.3.3 Brake Resistor Power Limit</td></tr>
+<tr><td>2-13 Brake Power Monitoring</td><td>Handled as readout in 3.1.1 Brake Energy</td><td>Handled as readout in 3.1.1 Brake Power and 3.1.2 Average Brake Power</td></tr>
+<tr><td>2-17 Over-voltage Control</td><td>2.3.1 Overvoltage Controller Enable</td><td>2.3.2.1 Overvoltage Control</td></tr>
+</table>
+</div>
 
 The brake power monitor function enables reading out the momentary power and the mean power for a selected period. The function can also monitor the braking power and make sure that it does not exceed the limit selected in parameter 2-12 Brake Power Limit (kW). In parameter 2-13 Brake Power Monitoring, select which function to carry out when the power transmitted to the brake resistor exceeds the limit set in parameter 2-12 Brake Power Limit (kW). The iC2-Micro and iC7-Automation parameters equivalent to 2-13 Brake Power Monitoring do not offer any selection of functions.
 

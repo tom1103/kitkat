@@ -4,86 +4,95 @@ The event group numbers are based on the standardized codes as stated in IEC 618
 
 **Table 47: Event Groups**
 
-|**Group number**|**Category**|
-|---|---|
-|20FFh|Short-term current injection|
-|2110h|Short circuit/earth leakage|
-|2212h|Short circuit|
-|2221h, 2222h|Overcurrent (mains side)|
-|2310h, 2311h|Overcurrent (motor side)|
-|2330h|Earth leakage (motor side)|
-|2340h|Short circuit (motor side)|
-|23FEh|Current imbalance between units|
-|23FFh|Motor disconnected|
-|3110h|Mains undervoltage|
-|3120h|Mains overvoltage|
-|3130h|Mains phase missing|
-|3140h|Mains frequency|
-|3211h, 3212h|DC-link undervoltage|
-|32FFh|DC-link imbalance|
-|4110h|Temperature - Ambient high|
-|4210h, 4220h|Temperature - Brake chopper|
-|4280h, 4281h, 42FFh|Temperature - External component|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Group number</strong></th><th><strong>Category</strong></th></tr>
+<tr><td>20FFh</td><td>Short-term current injection</td></tr>
+<tr><td>2110h</td><td>Short circuit/earth leakage</td></tr>
+<tr><td>2212h</td><td>Short circuit</td></tr>
+<tr><td>2221h, 2222h</td><td>Overcurrent (mains side)</td></tr>
+<tr><td>2310h, 2311h</td><td>Overcurrent (motor side)</td></tr>
+<tr><td>2330h</td><td>Earth leakage (motor side)</td></tr>
+<tr><td>2340h</td><td>Short circuit (motor side)</td></tr>
+<tr><td>23FEh</td><td>Current imbalance between units</td></tr>
+<tr><td>23FFh</td><td>Motor disconnected</td></tr>
+<tr><td>3110h</td><td>Mains undervoltage</td></tr>
+<tr><td>3120h</td><td>Mains overvoltage</td></tr>
+<tr><td>3130h</td><td>Mains phase missing</td></tr>
+<tr><td>3140h</td><td>Mains frequency</td></tr>
+<tr><td>3211h, 3212h</td><td>DC-link undervoltage</td></tr>
+<tr><td>32FFh</td><td>DC-link imbalance</td></tr>
+<tr><td>4110h</td><td>Temperature - Ambient high</td></tr>
+<tr><td>4210h, 4220h</td><td>Temperature - Brake chopper</td></tr>
+<tr><td>4280h, 4281h, 42FFh</td><td>Temperature - External component</td></tr>
+</table>
+</div>
 
 <span id="page-363"></span>
 
 **Table 47: Event Groups -** (continued)
 
-|**Group number**|**Category**|
-|---|---|
-|4310h|Temperature - Unit - High|
-|4320h|Temperature - Unit - Low|
-|4380h|Temperature - Cooling module|
-|43FEh|Temperature - Control board|
-|43FFh|Temperature - Imbalance|
-|4480h|Temperature - External filter|
-|5100h|External 24 V supply|
-|5112h, 5114h, 5118h|Supply voltage - Low|
-|51FEh, 51FFh|Gate driver fault|
-|5210h|Measurement circuit|
-|5400h|Power section|
-|5480h|AFE fault|
-|54FEh|STO activated or fault|
-|54FFh|DC link fault|
-|5530h|Hardware memory - EEPROM|
-|6100h|Internal software|
-|6180h|Event simulation|
-|6181h|Unknown I/O selection|
-|61F7h|Low storage space|
-|61FBh|Internal communication error|
-|61FCh|High-speed bus fault|
-|61FFh|Functional safety fault|
-|6320h|Parameter error|
-|7012h|Motor feedback|
-|7080h|Mechanical brake|
-|70FFh|Fan fault|
-|7110h|Brake chopper|
-|7113h|Brake chopper - Protection|
-|7120h|Motor|
-|7122h|Motor - Fault|
-|72FFh|Feedback option fault|
-|7310h|Sensor - Speed|
-|7500h|Communication|
-|7580h|Lost connection|
-|8100h|Fieldbus communication|
-|81FDh|Missing fieldbus connection|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Group number</strong></th><th><strong>Category</strong></th></tr>
+<tr><td>4310h</td><td>Temperature - Unit - High</td></tr>
+<tr><td>4320h</td><td>Temperature - Unit - Low</td></tr>
+<tr><td>4380h</td><td>Temperature - Cooling module</td></tr>
+<tr><td>43FEh</td><td>Temperature - Control board</td></tr>
+<tr><td>43FFh</td><td>Temperature - Imbalance</td></tr>
+<tr><td>4480h</td><td>Temperature - External filter</td></tr>
+<tr><td>5100h</td><td>External 24 V supply</td></tr>
+<tr><td>5112h, 5114h, 5118h</td><td>Supply voltage - Low</td></tr>
+<tr><td>51FEh, 51FFh</td><td>Gate driver fault</td></tr>
+<tr><td>5210h</td><td>Measurement circuit</td></tr>
+<tr><td>5400h</td><td>Power section</td></tr>
+<tr><td>5480h</td><td>AFE fault</td></tr>
+<tr><td>54FEh</td><td>STO activated or fault</td></tr>
+<tr><td>54FFh</td><td>DC link fault</td></tr>
+<tr><td>5530h</td><td>Hardware memory - EEPROM</td></tr>
+<tr><td>6100h</td><td>Internal software</td></tr>
+<tr><td>6180h</td><td>Event simulation</td></tr>
+<tr><td>6181h</td><td>Unknown I/O selection</td></tr>
+<tr><td>61F7h</td><td>Low storage space</td></tr>
+<tr><td>61FBh</td><td>Internal communication error</td></tr>
+<tr><td>61FCh</td><td>High-speed bus fault</td></tr>
+<tr><td>61FFh</td><td>Functional safety fault</td></tr>
+<tr><td>6320h</td><td>Parameter error</td></tr>
+<tr><td>7012h</td><td>Motor feedback</td></tr>
+<tr><td>7080h</td><td>Mechanical brake</td></tr>
+<tr><td>70FFh</td><td>Fan fault</td></tr>
+<tr><td>7110h</td><td>Brake chopper</td></tr>
+<tr><td>7113h</td><td>Brake chopper - Protection</td></tr>
+<tr><td>7120h</td><td>Motor</td></tr>
+<tr><td>7122h</td><td>Motor - Fault</td></tr>
+<tr><td>72FFh</td><td>Feedback option fault</td></tr>
+<tr><td>7310h</td><td>Sensor - Speed</td></tr>
+<tr><td>7500h</td><td>Communication</td></tr>
+<tr><td>7580h</td><td>Lost connection</td></tr>
+<tr><td>8100h</td><td>Fieldbus communication</td></tr>
+<tr><td>81FDh</td><td>Missing fieldbus connection</td></tr>
+</table>
+</div>
 
 <span id="page-364"></span>
 
 **Table 47: Event Groups -** (continued)
 
-|**Group number**|**Category**|
-|---|---|
-|81FEh|Fieldbus connection lost|
-|81FFh|Fieldbus process data timeout|
-|8331h|Torque fault|
-|8400h|Speed controller|
-|8611h|Positioning controller - Following error|
-|8612h|Positioning controller - Reference limit|
-|9080h|Lost load|
-|F004h|Inertia estimation|
-|FF01h|External exception|
-|FF02h|Preventive maintenance|
-|FF06h|Logic|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Group number</strong></th><th><strong>Category</strong></th></tr>
+<tr><td>81FEh</td><td>Fieldbus connection lost</td></tr>
+<tr><td>81FFh</td><td>Fieldbus process data timeout</td></tr>
+<tr><td>8331h</td><td>Torque fault</td></tr>
+<tr><td>8400h</td><td>Speed controller</td></tr>
+<tr><td>8611h</td><td>Positioning controller - Following error</td></tr>
+<tr><td>8612h</td><td>Positioning controller - Reference limit</td></tr>
+<tr><td>9080h</td><td>Lost load</td></tr>
+<tr><td>F004h</td><td>Inertia estimation</td></tr>
+<tr><td>FF01h</td><td>External exception</td></tr>
+<tr><td>FF02h</td><td>Preventive maintenance</td></tr>
+<tr><td>FF06h</td><td>Logic</td></tr>
+</table>
+</div>
 
 Multiple fault codes can be assigned in each group. The fault codes are identified with a unique number. More details on each event are found in the events summary table.

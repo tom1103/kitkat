@@ -2,103 +2,113 @@
 
 ## 14.1 Abréviations et symboles
 
-|60°AVM|Modulation vectorielle asynchrone 60°|
-|---|---|
-|A|Ampère|
-|CA|Courant alternatif|
-|AD|Rejet d'air|
-|AEO|Optimisation automatique de l'énergie|
-|AI|Entrée analogique|
-|AIC|Courant d'interruption en ampères|
-|AMA|Adaptation automatique au moteur|
-|AWG|American Wire Gauge (calibre américain des fils)|
-|°C|Degrés Celsius|
-|CB|Disjoncteur|
-|CD|Décharge constante|
-|CDM|Module d'entraînement complet : le variateur, la<br>section d'alimentation et les auxiliaires|
-|CE|Conformité européenne (normes de sécurité<br>européennes)|
-|CM|Mode commun|
-|CT|Couple constant|
-|CC|Courant continu|
-|DI|Entrée dig.|
-|DM|Mode différentiel|
-|D-TYPE|Dépend du variateur|
-|CEM|Compatibilité électromagnétique|
-|FEM|Force électromotrice|
-|ETR|Relais thermique électronique|
-|°F|Degrés Fahrenheit|
-|fJOG|Fréquence du moteur lorsque la fonction jogging<br>est activée|
-|fM|Fréquence du moteur|
-|fMAX|Fréquence de sortie maximale que le variateur<br>applique à sa sortie|
-|fMIN|Fréquence minimale du moteur du variateur|
-|fM,N|Fréquence nominale du moteur|
-|FC|Variateur de fréquence|
-|FSP|Pompe à vitesse fixe|
-|HIPERFACE<sup>®</sup>|HIPERFACE<sup>®</sup>est une marque déposée de<br>Stegmann|
-|HO|Surcharge élevée|
-|HP|Cheval-puissance|
-|HTL|Impulsions du codeur HTL (10-30 V) – Haute<br>tension logique de transistor|
-|Hz|Hertz|
-|IINV|Courant de sortie nominal onduleur|
-|ILIM|Limite de courant|
-|IM,N|Courant nominal du moteur|
-|IVLT,MAX|Courant de sortie maximal|
-|IVLT,N|Courant nominal de sortie fourni par le variateur|
-|kHz|Kilohertz|
-|LCP|Panneau de commande local|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>60° AVM</td><td>Modulation vectorielle asynchrone 60°</td></tr>
+<tr><td>A</td><td>Ampère</td></tr>
+<tr><td>CA</td><td>Courant alternatif</td></tr>
+<tr><td>AD</td><td>Rejet d'air</td></tr>
+<tr><td>AEO</td><td>Optimisation automatique de l'énergie</td></tr>
+<tr><td>AI</td><td>Entrée analogique</td></tr>
+<tr><td>AIC</td><td>Courant d'interruption en ampères</td></tr>
+<tr><td>AMA</td><td>Adaptation automatique au moteur</td></tr>
+<tr><td>AWG</td><td>American Wire Gauge (calibre américain des ﬁls)</td></tr>
+<tr><td>°C</td><td>Degrés Celsius</td></tr>
+<tr><td>CB</td><td>Disjoncteur</td></tr>
+<tr><td>CD</td><td>Décharge constante</td></tr>
+<tr><td>CDM</td><td>Module d'entraînement complet : le variateur, la section d'alimentation et les auxiliaires</td></tr>
+<tr><td>CE</td><td>Conformité européenne (normes de sécurité européennes)</td></tr>
+<tr><td>CM</td><td>Mode commun</td></tr>
+<tr><td>CT</td><td>Couple constant</td></tr>
+<tr><td>CC</td><td>Courant continu</td></tr>
+<tr><td>DI</td><td>Entrée dig.</td></tr>
+<tr><td>DM</td><td>Mode diﬀérentiel</td></tr>
+<tr><td>D-TYPE</td><td>Dépend du variateur</td></tr>
+<tr><td>CEM</td><td>Compatibilité électromagnétique</td></tr>
+<tr><td>FEM</td><td>Force électromotrice</td></tr>
+<tr><td>ETR</td><td>Relais thermique électronique</td></tr>
+<tr><td>°F</td><td>Degrés Fahrenheit</td></tr>
+<tr><td>fJOG</td><td>Fréquence du moteur lorsque la fonction jogging est activée</td></tr>
+<tr><td>fM</td><td>Fréquence du moteur</td></tr>
+<tr><td>fMAX</td><td>Fréquence de sortie maximale que le variateur applique à sa sortie</td></tr>
+<tr><td>fMIN</td><td>Fréquence minimale du moteur du variateur</td></tr>
+<tr><td>fM,N</td><td>Fréquence nominale du moteur</td></tr>
+<tr><td>FC</td><td>Variateur de fréquence</td></tr>
+<tr><td>FSP</td><td>Pompe à vitesse ﬁxe</td></tr>
+<tr><td>HIPERFACE<sup>®</sup></td><td>HIPERFACE<sup>®</sup> est une marque déposée de Stegmann</td></tr>
+<tr><td>HO</td><td>Surcharge élevée</td></tr>
+<tr><td>HP</td><td>Cheval-puissance</td></tr>
+<tr><td>HTL</td><td>Impulsions du codeur HTL (10-30 V) – Haute tension logique de transistor</td></tr>
+<tr><td>Hz</td><td>Hertz</td></tr>
+<tr><td>IINV</td><td>Courant de sortie nominal onduleur</td></tr>
+<tr><td>ILIM</td><td>Limite de courant</td></tr>
+<tr><td>IM,N</td><td>Courant nominal du moteur</td></tr>
+<tr><td>IVLT,MAX</td><td>Courant de sortie maximal</td></tr>
+<tr><td>IVLT,N</td><td>Courant nominal de sortie fourni par le variateur</td></tr>
+<tr><td>kHz</td><td>Kilohertz</td></tr>
+<tr><td>LCP</td><td>Panneau de commande local</td></tr>
+</table>
+</div>
 
-|Lsb|Bit de poids faible|
-|---|---|
-|m|Mètre|
-|mA|Milliampère|
-|MCM|Mille Circular Mil|
-|MCT|Outil de contrôle du mouvement|
-|mH|Inductance en millihenry|
-|mm|Millimètre|
-|ms|Milliseconde|
-|Msb|Bit de poids fort|
-|ηVLT|Rendement du variateur défini comme le rapport<br>entre la puissance dégagée et la puissance<br>absorbée|
-|nF|Capacitance en nanofarad|
-|NLCP|Panneau de commande local numérique|
-|Nm|Newton-mètre|
-|NO|Surcharge normale|
-|ns|Vitesse moteur synchrone|
-|Paramètres<br>en ligne/hors<br>ligne|Les modifications apportées aux paramètres en<br>ligne sont activées immédiatement après modifi-<br>cation de la valeur des données|
-|Pfr,cont.|Puissance nominale de la résistance de freinage<br>(puissance moyenne pendant le freinage continu)|
-|PCB|Carte à circuits imprimés|
-|PCD|Données de process|
-|PDS|Entraînement électrique de puissance : CDM et un<br>moteur|
-|PELV|Protective extra low voltage (très basse tension de<br>protection)|
-|Pm|Puissance de sortie nominale du variateur en<br>surcharge élevée|
-|PM,N|Puissance nominale du moteur|
-|Moteur PM|Moteur à aimant permanent|
-|Process PID|Régulateur proportionnel intégral dérivé qui<br>maintient la vitesse, la pression, la température,<br>etc.|
-|Rfr,nom|Valeur de résistance nominale qui garantit une<br>puissance de freinage sur l'arbre moteur de<br>150 %/160 % pendant une minute|
-|RCD|Relais de protection différentielle|
-|Régén.|Bornes régénératrices|
-|Rmin|Valeur de résistance de freinage minimale<br>autorisée par le variateur|
-|RMS|Valeur efficace|
-|tr/min|Tours par minute|
-|Rrec|<br>Résistance de freinage recommandée des<br>résistances de freinage Danfoss|
-|s|Seconde|
-|SCCR|Courant nominal de court-circuit|
-|SFAVM<br>STW|Modulation vectorielle asynchrone à flux<br>statorique orienté<br>Mot d'état|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Lsb</td><td>Bit de poids faible</td></tr>
+<tr><td>m</td><td>Mètre</td></tr>
+<tr><td>mA</td><td>Milliampère</td></tr>
+<tr><td>MCM</td><td>Mille Circular Mil</td></tr>
+<tr><td>MCT</td><td>Outil de contrôle du mouvement</td></tr>
+<tr><td>mH</td><td>Inductance en millihenry</td></tr>
+<tr><td>mm</td><td>Millimètre</td></tr>
+<tr><td>ms</td><td>Milliseconde</td></tr>
+<tr><td>Msb</td><td>Bit de poids fort</td></tr>
+<tr><td>ηVLT</td><td>Rendement du variateur déﬁni comme le rapport entre la puissance dégagée et la puissance absorbée</td></tr>
+<tr><td>nF</td><td>Capacitance en nanofarad</td></tr>
+<tr><td>NLCP</td><td>Panneau de commande local numérique</td></tr>
+<tr><td>Nm</td><td>Newton-mètre</td></tr>
+<tr><td>NO</td><td>Surcharge normale</td></tr>
+<tr><td>ns</td><td>Vitesse moteur synchrone</td></tr>
+<tr><td>Paramètres en ligne/hors ligne</td><td>Les modiﬁcations apportées aux paramètres en ligne sont activées immédiatement après modiﬁ-cation de la valeur des données</td></tr>
+<tr><td>Pfr,cont.</td><td>Puissance nominale de la résistance de freinage (puissance moyenne pendant le freinage continu)</td></tr>
+<tr><td>PCB</td><td>Carte à circuits imprimés</td></tr>
+<tr><td>PCD</td><td>Données de process</td></tr>
+<tr><td>PDS</td><td>Entraînement électrique de puissance : CDM et un moteur</td></tr>
+<tr><td>PELV</td><td>Protective extra low voltage (très basse tension de protection)</td></tr>
+<tr><td>Pm</td><td>Puissance de sortie nominale du variateur en surcharge élevée</td></tr>
+<tr><td>PM,N</td><td>Puissance nominale du moteur</td></tr>
+<tr><td>Moteur PM</td><td>Moteur à aimant permanent</td></tr>
+<tr><td>Process PID</td><td>Régulateur proportionnel intégral dérivé qui maintient la vitesse, la pression, la température, etc.</td></tr>
+<tr><td>Rfr,nom</td><td>Valeur de résistance nominale qui garantit une puissance de freinage sur l'arbre moteur de<br>150 %/160 % pendant une minute</td></tr>
+<tr><td>RCD</td><td>Relais de protection diﬀérentielle</td></tr>
+<tr><td>Régén.</td><td>Bornes régénératrices</td></tr>
+<tr><td>Rmin</td><td>Valeur de résistance de freinage minimale autorisée par le variateur</td></tr>
+<tr><td>RMS</td><td>Valeur eﬃcace</td></tr>
+<tr><td>tr/min</td><td>Tours par minute</td></tr>
+<tr><td>Rrec</td><td>Résistance de freinage recommandée des résistances de freinage Danfoss</td></tr>
+<tr><td>s</td><td>Seconde</td></tr>
+<tr><td>SCCR</td><td>Courant nominal de court-circuit</td></tr>
+<tr><td>SFAVM</td><td>Modulation vectorielle asynchrone à ﬂux statorique orienté</td></tr>
+<tr><td>STW</td><td>Mot d'état</td></tr>
+</table>
+</div>
 
 <span id="page-224"></span>
 
 #### Annexe
 
-|SMPS|Alimentation à découpage|
-|---|---|
-|THD|Taux d'harmoniques|
-|TLIM|Limite de couple|
-|TTL|Impulsions du codeur TTL (5 V) – Logique de<br>transistor|
-|UM,N|Tension nominale du moteur|
-|UL|Underwriters Laboratories (organisation des États-<br>Unis responsable de la certification de sécurité)|
-|V|Volts|
-|VSP|Pompe à vitesse variable|
-|VT|Couple variable|
-|VVC<sup>+</sup>|Commande vectorielle de tension plus|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>SMPS</td><td>Alimentation à découpage</td></tr>
+<tr><td>THD</td><td>Taux d'harmoniques</td></tr>
+<tr><td>TLIM</td><td>Limite de couple</td></tr>
+<tr><td>TTL</td><td>Impulsions du codeur TTL (5 V) – Logique de transistor</td></tr>
+<tr><td>UM,N</td><td>Tension nominale du moteur</td></tr>
+<tr><td>UL</td><td>Underwriters Laboratories (organisation des États-Unis responsable de la certiﬁcation de sécurité)</td></tr>
+<tr><td>V</td><td>Volts</td></tr>
+<tr><td>VSP</td><td>Pompe à vitesse variable</td></tr>
+<tr><td>VT</td><td>Couple variable</td></tr>
+<tr><td>VVC<sup>+</sup></td><td>Commande vectorielle de tension plus</td></tr>
+</table>
+</div>
 
 **Tableau 14.1 Abréviations et symboles**
 
@@ -182,12 +192,13 @@ Résistance dépendant de la température placée à l'endroit où l'on souhaite
 
 État résultant de situations de panne lorsque le variateur assure sa propre protection et nécessite une intervention physique. Une alarme verrouillée peut être annulée uniquement par coupure du secteur, résolution de l'origine de la panne et reconnexion du variateur. Le redémarrage est impossible tant que l'alarme verrouillée n'a pas été annulée en activant Reset.
 
-|Câble|Paire torsadée blindée (STP)|
-|---|---|
-|Impédance|120Ω|
-|Longueur de câble|1 200 m (3 937 pi) maximum, y compris les|
-||câbles de dérivation|
-||500 m (1 640,5 pi) maximum de poste à<br>poste|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Câble</td><td>Paire torsadée blindée (STP)</td></tr>
+<tr><td>Impédance</td><td>120 Ω</td></tr>
+<tr><td>Longueur de câble</td><td>1 200 m (3 937 pi) maximum, y compris les câbles de dérivation<br>500 m (1 640,5 pi) maximum de poste à poste</td></tr>
+</table>
+</div>
 
 **Tableau 14.2 Câble moteur**
 
@@ -255,14 +266,15 @@ La couche physique est le RS485, utilisant donc le port RS485 intégré au varia
 
 Définir les paramètres suivants pour activer le protocole FC du variateur.
 
-|**Numéro de paramètre**|**Réglage**|
-|---|---|
-|Paramétre 8-30 Protocole|FC|
-|Paramétre 8-31 Adresse|1–126|
-|Paramétre 8-32 Vit.|2400–115200|
-|Trans. port FC||
-|Paramétre 8-33 Parité/|Parité à nombre pair, 1 bit d'arrêt|
-|bits arrêt|(défaut)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>Paramétre 8-30 Protocole</td><td>FC</td></tr>
+<tr><td>Paramétre 8-31 Adresse</td><td>1–126</td></tr>
+<tr><td>Paramétre 8-32 Vit. Trans. port FC</td><td>2400–115200</td></tr>
+<tr><td>Paramétre 8-33 Parité/bits arrêt</td><td>Parité à nombre pair, 1 bit d'arrêt (défaut)</td></tr>
+</table>
+</div>
 
 **Tableau 14.3 Paramètres du protocole FC**
 
@@ -414,16 +426,19 @@ S'il est impossible d'exécuter l'ordre, l'esclave envoie la réponse « 0111 Or
 
 Les bits 12 à 15 sont utilisés pour le transfert d'ordres de paramètres du maître à l'esclave ainsi que pour la réponse traitée par l'esclave et renvoyée au maître.
 
-|**Numéro bit**||||**Ordre de paramètre**|
-|---|---|---|---|---|
-|**15**|**14**|**13**|**12**||
-|0|0|0|0|Pas d'ordre.|
-|0|0|0|1|Lire la valeur du paramètre.|
-|0|0|1|0|Écrire la valeur du paramètre en RAM<br>(mot).|
-|0|0|1|1|Écrire la valeur du paramètre en RAM<br>(mot double).|
-|1|1|0|1|Écrire la valeur du paramètre en RAM et<br>EEPROM (mot double).|
-|1|1|1|0|Écrire la valeur du paramètre en RAM et<br>EEPROM (mot).|
-|1|1|1|1|Lire/écrire du texte.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Numéro bit</strong></th><th><strong>Ordre de paramètre</strong></th></tr>
+<tr><td><strong>15</strong></td><td><strong>14</strong></td><td><strong>13</strong></td><td><strong>12</strong></td><td></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>Pas d'ordre.</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>Lire la valeur du paramètre.</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>Écrire la valeur du paramètre en RAM (mot).</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>Écrire la valeur du paramètre en RAM (mot double).</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>Écrire la valeur du paramètre en RAM et EEPROM (mot double).</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>Écrire la valeur du paramètre en RAM et EEPROM (mot).</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>Lire/écrire du texte.</td></tr>
+</table>
+</div>
 
 ### 14.5.8 Numéro de paramètre (PNU)
 
@@ -439,15 +454,17 @@ Seul l'octet de poids faible est utilisé comme un indice.
 
 ### 14.5.10 Valeur du paramètre (PWE)
 
-|**Numéro bit**||||**Réponse**|
-|---|---|---|---|---|
-|**15**|**14**|**13**|**12**||
-|0|0|0|0|Pas de réponse.|
-|0|0|0|1|Valeur du paramètre transmise (mot).|
-|0|0|1|0|Valeur du paramètre transmise (mot|
-|||||double).|
-|0|1|1|1|Ordre impossible à exécuter.|
-|1|1|1|1|Texte transmis|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Numéro bit</strong></th><th><strong>Réponse</strong></th></tr>
+<tr><td><strong>15</strong></td><td><strong>14</strong></td><td><strong>13</strong></td><td><strong>12</strong></td><td></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>Pas de réponse.</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>Valeur du paramètre transmise (mot).</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>Valeur du paramètre transmise (mot double).</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>Ordre impossible à exécuter.</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>Texte transmis</td></tr>
+</table>
+</div>
 
 **Tableau 14.5 Réponse esclave** ⇒ **maître**
 
@@ -485,43 +502,49 @@ Certains paramètres contiennent du texte qui peut être écrit via le bus de te
 
 Non signé signifie que le télégramme ne comporte pas de signe.
 
-|**Types de données**|**Description**|
-|---|---|
-|3|Nombre entier 16 bits|
-|4|Nombre entier 32 bits|
-|5|Non signé 8 bits|
-|6|Non signé 16 bits|
-|7|Non signé 32 bits|
-|9|Séquence de texte|
-|10|Chaîne d'octets|
-|13|Différence de temps|
-|33|Réservé|
-|35|Séquence de bits|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Types de données</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3</td><td>Nombre entier 16 bits</td></tr>
+<tr><td>4</td><td>Nombre entier 32 bits</td></tr>
+<tr><td>5</td><td>Non signé 8 bits</td></tr>
+<tr><td>6</td><td>Non signé 16 bits</td></tr>
+<tr><td>7</td><td>Non signé 32 bits</td></tr>
+<tr><td>9</td><td>Séquence de texte</td></tr>
+<tr><td>10</td><td>Chaîne d'octets</td></tr>
+<tr><td>13</td><td>Diﬀérence de temps</td></tr>
+<tr><td>33</td><td>Réservé</td></tr>
+<tr><td>35</td><td>Séquence de bits</td></tr>
+</table>
+</div>
 
 0 M/S ⇒ indice de conversion -3
 
 0,00 M/S ⇒ indice de conversion -5
 
-|**Indice de conversion**|**Facteur de conversion**|
-|---|---|
-|100||
-|75||
-|74||
-|67||
-|6|1000000|
-|5|100000|
-|4|10000|
-|3|1000|
-|2|100|
-|1|10|
-|0|1|
-|-1|0,1|
-|-2|0,01|
-|-3|0,001|
-|-4|0,0001|
-|-5|0,00001|
-|-6|0,000001|
-|-7|0,0000001|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de conversion</strong></th><th><strong>Facteur de conversion</strong></th></tr>
+<tr><td>100</td><td></td></tr>
+<tr><td>75</td><td></td></tr>
+<tr><td>74</td><td></td></tr>
+<tr><td>67</td><td></td></tr>
+<tr><td>6</td><td>1000000</td></tr>
+<tr><td>5</td><td>100000</td></tr>
+<tr><td>4</td><td>10000</td></tr>
+<tr><td>3</td><td>1000</td></tr>
+<tr><td>2</td><td>100</td></tr>
+<tr><td>1</td><td>10</td></tr>
+<tr><td>0</td><td>1</td></tr>
+<tr><td>-1</td><td>0,1</td></tr>
+<tr><td>-2</td><td>0,01</td></tr>
+<tr><td>-3</td><td>0,001</td></tr>
+<tr><td>-4</td><td>0,0001</td></tr>
+<tr><td>-5</td><td>0,00001</td></tr>
+<tr><td>-6</td><td>0,000001</td></tr>
+<tr><td>-7</td><td>0,0000001</td></tr>
+</table>
+</div>
 
 **Tableau 14.8 Tableau de conversion**
 
@@ -533,12 +556,13 @@ Le bloc de mots de process est divisé en deux blocs, chacun de 16 bits, qui app
 
 <span id="page-231"></span>
 
-|**PCD 1**|**PCD 2**|
-|---|---|
-|Télégramme de contrôle (mot de contrôle|Référence-valeur|
-|maître⇒esclave)||
-|Télégramme de contrôle (esclave⇒maître)|Fréquence de|
-|Mot d'état|sortie actuelle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>PCD 1</strong></th><th><strong>PCD 2</strong></th></tr>
+<tr><td>Télégramme de contrôle (mot de contrôle maître ⇒ esclave)</td><td>Référence-valeur</td></tr>
+<tr><td>Télégramme de contrôle (esclave ⇒ maître) Mot d'état</td><td>Fréquence de sortie actuelle</td></tr>
+</table>
+</div>
 
 ![](_img/p0231-04.png){width=305px}
 
@@ -640,29 +664,36 @@ consigne du variateur lorsque son régulateur PI interne est utilisé.
 
 Pour activer le Modbus RTU sur le variateur, régler les paramètres suivants :
 
-|**Paramètre**|**Réglage**|
-|---|---|
-|Paramétre 8-30 Protocol|Modbus RTU|
-|Paramétre 8-31 Address|1–247|
-|Paramétre 8-32 Baud Rate|2400–115200|
-|Paramétre 8-33 Parity /|Parité à nombre pair, 1 bit d'arrêt|
-|Stop Bits|(défaut)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>Paramétre 8-30 Protocol</td><td>Modbus RTU</td></tr>
+<tr><td>Paramétre 8-31 Address</td><td>1–247</td></tr>
+<tr><td>Paramétre 8-32 Baud Rate</td><td>2400–115200</td></tr>
+<tr><td>Paramétre 8-33 Parity /Stop Bits</td><td>Parité à nombre pair, 1 bit d'arrêt (défaut)</td></tr>
+</table>
+</div>
 
 ### 14.7.6 FC avec Modbus RTU
 
 Les contrôleurs sont configurés pour communiquer sur le réseau Modbus à l'aide du mode RTU ; chaque octet d'un message contient 2 caractères de-4 bits hexadécimaux. Le format de chaque octet est indiqué dans le Tableau 14.10.
 
-|**Bit de**|**Octet de données**|**Arrêt/**|**Arrêt**|
-|---|---|---|---|
-|**démar**||**parité**||
-|**rage**||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit de démar rage</strong></th><th colspan="8"><strong>Octet de données</strong></th><th><strong>Arrêt/parité</strong></th><th><strong>Arrêt</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 **Tableau 14.10 Exemple de format**
 
-|Système de<br>codage|Binaire 8 bits, hexadécimal 0-9, A-F.<br>2 caractères hexadécimaux contenus dans<br>chaque champ à 8 bits du message.|
-|---|---|
-|Bits par octet|1 bit de démarrage.<br>8 bits de données, bit de plus faible poids<br>envoyé en premier.<br>1 bit pour parité paire/impaire ; pas de bit<br>en l'absence de parité.<br>1 bit d'arrêt si la parité est utilisée ; 2 bits<br>en l'absence de parité.|
-|Champ de contrôle<br>d'erreur|Contrôle de redondance cyclique (CRC)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Système de codage</td><td>Binaire 8 bits, hexadécimal 0-9, A-F.<br>2 caractères hexadécimaux contenus dans chaque champ à 8 bits du message.</td></tr>
+<tr><td>Bits par octet</td><td>1 bit de démarrage.<br>8 bits de données, bit de plus faible poids envoyé en premier.<br>1 bit pour parité paire/impaire ; pas de bit en l'absence de parité.<br>1 bit d'arrêt si la parité est utilisée ; 2 bits en l'absence de parité.</td></tr>
+<tr><td>Champ de contrôle d'erreur</td><td>Contrôle de redondance cyclique (CRC)</td></tr>
+</table>
+</div>
 
 **Tableau 14.11 Détail de bit**
 
@@ -682,11 +713,12 @@ Le dispositif de transmission place un message Modbus RTU dans un cadre avec un 
 
 reconnaître la fin du message. Les messages partiaux sont détectés et des erreurs apparaissent. Les caractères pour la transmission doivent être au format hexadécimal 00 à FF dans chaque champ. Le variateur surveille en permanence le bus du réseau, même pendant les intervalles silencieux. Lorsqu'un variateur ou un dispositif reçoit le premier champ (le champ d'adresse), il le décode pour déterminer à quel dispositif le message s'adresse. Les messages du Modbus RTU adressés à 0 sont les messages à diffusion générale. Aucune réponse n'est permise pour les messages à diffusion générale. Une structure de message typique est présentée dans le Tableau 14.12.
 
-|**Démarra**|**Adresse**|**Fonction**|**Données**|**Contrôle**|**Fin**|
-|---|---|---|---|---|---|
-|**ge**||||**CRC**||
-|T1-T2-T3-|8 bits|8 bits|N x 8 bits|16 bits|T1-T2-T3-|
-|T4|||||T4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Démarra ge</strong></th><th><strong>Adresse</strong></th><th><strong>Fonction</strong></th><th><strong>Données</strong></th><th><strong>Contrôle CRC</strong></th><th><strong>Fin</strong></th></tr>
+<tr><td>T1-T2-T3-T4</td><td>8 bits</td><td>8 bits</td><td>N x 8 bits</td><td>16 bits</td><td>T1-T2-T3-T4</td></tr>
+</table>
+</div>
 
 **Tableau 14.12 Structure des télégrammes Modbus RTU**
 
@@ -720,16 +752,19 @@ programmable est adressée comme bobine 0000 dans le champ d'adresse de données
 
 Le registre de maintien 40001 est adressé comme registre 0000 dans le champ d'adresse de données du message. Le champ de code de fonction spécifie déjà une exploitation « registre de maintien ». La référence 4XXXX est donc implicite. Le registre de maintien 40108 est adressé comme registre 006BHEX (107 décimal).
 
-|**Numéro de bobine **|**Description**|**Sens du signal**|
-|---|---|---|
-|1–16|Mot de contrôle du variateur (voirTableau 14.14).|Maître vers esclave|
-|17–32|Plage de référence de vitesse ou de consigne du variateur 0x0-0xFFFF (-200 % ...<br>~200 %).|Maître vers esclave|
-|33–48|Mot d'état du variateur (voirTableau 14.14).|Maître vers esclave|
-|49–64|Mode boucle ouverte : fréquence de sortie du variateur.<br>Mode boucle fermée : signal de retour du variateur.|Esclave vers maître|
-|65|Contrôle d'écriture du paramètre (maître vers esclave).||
-||0 = Les modifications de paramètres sont écrites dans la RAM du variateur.|Mîtr r l|
-||1 = Les modifications de paramètres sont écrites dans la RAM et l'EEPROM du<br>variateur.|ae ves escave|
-|66–65536|Réservé.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de bobine</strong></th><th><strong>Description</strong></th><th><strong>Sens du signal</strong></th></tr>
+<tr><td>1–16</td><td>Mot de contrôle du variateur (voir Tableau 14.14).</td><td>Maître vers esclave</td></tr>
+<tr><td>17–32</td><td>Plage de référence de vitesse ou de consigne du variateur 0x0-0xFFFF (-200 % ... ~200 %).</td><td>Maître vers esclave</td></tr>
+<tr><td>33–48</td><td>Mot d'état du variateur (voir Tableau 14.14).</td><td>Maître vers esclave</td></tr>
+<tr><td>49–64</td><td>Mode boucle ouverte : fréquence de sortie du variateur.<br>Mode boucle fermée : signal de retour du variateur.</td><td>Esclave vers maître</td></tr>
+<tr><td rowspan="3">65</td><td>Contrôle d'écriture du paramètre (maître vers esclave).</td><td rowspan="3">Maître vers esclave</td></tr>
+<tr><td>0 = Les modiﬁcations de paramètres sont écrites dans la RAM du variateur.</td></tr>
+<tr><td>1 = Les modiﬁcations de paramètres sont écrites dans la RAM et l'EEPROM du variateur.</td></tr>
+<tr><td>66–65536</td><td>Réservé.</td><td></td></tr>
+</table>
+</div>
 
 **Tableau 14.13 Bobines et registres de maintien**
 
@@ -754,47 +789,53 @@ Le registre de maintien 40001 est adressé comme registre 0000 dans le champ d'a
 
 **Tableau 14.14 Mot de contrôle du variateur (profil FC)**
 
-|**Bobine**|**0**|**1**|
-|---|---|---|
-|33|Commande non prête|Commande prête|
-|34|Variateur pas prêt|Variateur prêt|
-|35|Arrêt en roue libre|Arrêt de sécurité|
-|36|Pas d'alarme|Alarme|
-|37|Inutilisé|Inutilisé|
-|38|Inutilisé|Inutilisé|
-|39|Inutilisé|Inutilisé|
-|40|Absence d'avertissement|Avertissement|
-|41|Pas à référence|À référence|
-|42|Mode manuel|Mode Auto|
-|43|Hors plage fréq.|Dans plage de fréq.|
-|44|Arrêté|MOTEUR TOURNE|
-|45|Inutilisé|Inutilisé|
-|46|Pas d'avertissement de<br>tension|Avertissement de tension|
-|47|Pas dans limite de courant|Limite de courant|
-|48|Sans avertissement<br>thermique|Avertissement thermique|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bobine</strong></th><th><strong>0</strong></th><th><strong>1</strong></th></tr>
+<tr><td>33</td><td>Commande non prête</td><td>Commande prête</td></tr>
+<tr><td>34</td><td>Variateur pas prêt</td><td>Variateur prêt</td></tr>
+<tr><td>35</td><td>Arrêt en roue libre</td><td>Arrêt de sécurité</td></tr>
+<tr><td>36</td><td>Pas d'alarme</td><td>Alarme</td></tr>
+<tr><td>37</td><td>Inutilisé</td><td>Inutilisé</td></tr>
+<tr><td>38</td><td>Inutilisé</td><td>Inutilisé</td></tr>
+<tr><td>39</td><td>Inutilisé</td><td>Inutilisé</td></tr>
+<tr><td>40</td><td>Absence d'avertissement</td><td>Avertissement</td></tr>
+<tr><td>41</td><td>Pas à référence</td><td>À référence</td></tr>
+<tr><td>42</td><td>Mode manuel</td><td>Mode Auto</td></tr>
+<tr><td>43</td><td>Hors plage fréq.</td><td>Dans plage de fréq.</td></tr>
+<tr><td>44</td><td>Arrêté</td><td>MOTEUR TOURNE</td></tr>
+<tr><td>45</td><td>Inutilisé</td><td>Inutilisé</td></tr>
+<tr><td>46</td><td>Pas d'avertissement de tension</td><td>Avertissement de tension</td></tr>
+<tr><td>47</td><td>Pas dans limite de courant</td><td>Limite de courant</td></tr>
+<tr><td>48</td><td>Sans avertissement thermique</td><td>Avertissement thermique</td></tr>
+</table>
+</div>
 
 **Tableau 14.15 Mot d'état du variateur (profil FC)**
 
 <span id="page-235"></span>
 
-|**Numéro**<br>**de registre**|**Description**|
-|---|---|
-|00001–00006|Réservé.|
-|00007|Dernier code de défaut depuis une interface d'objet de données FC.|
-|00008|Réservé.|
-|00009|Indice de paramètres<sup>1)</sup>.|
-|00010–00990|Groupe de paramètres 000 (paramètres 001-099).|
-|01000–01990|Groupe de paramètres 100 (paramètres 100-199).|
-|02000–02990|Groupe de paramètres 200 (paramètres 200-299).|
-|03000–03990|Groupe de paramètres 300 (paramètres 300-399).|
-|04000–04990|Groupe de paramètres 400 (paramètres 400-499).|
-|...|...|
-|49000–49990|Groupe de paramètres 4900 (paramètres 4900-4999).|
-|50000|Données d'entrée : registre du mot de contrôle du variateur (CTW).|
-|50010|Données d'entrée : registre de référence du bus (REF)|
-|...|...|
-|50200|Données de sortie : registre du mot d'état du variateur (STW).|
-|50210|Données de sortie : registre de la valeur effective principale du variateur (MAV).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro</strong><br><strong>de registre</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>00001–00006</td><td>Réservé.</td></tr>
+<tr><td>00007</td><td>Dernier code de défaut depuis une interface d'objet de données FC.</td></tr>
+<tr><td>00008</td><td>Réservé.</td></tr>
+<tr><td>00009</td><td>Indice de paramètres<sup>1)</sup>.</td></tr>
+<tr><td>00010–00990</td><td>Groupe de paramètres 000 (paramètres 001-099).</td></tr>
+<tr><td>01000–01990</td><td>Groupe de paramètres 100 (paramètres 100-199).</td></tr>
+<tr><td>02000–02990</td><td>Groupe de paramètres 200 (paramètres 200-299).</td></tr>
+<tr><td>03000–03990</td><td>Groupe de paramètres 300 (paramètres 300-399).</td></tr>
+<tr><td>04000–04990</td><td>Groupe de paramètres 400 (paramètres 400-499).</td></tr>
+<tr><td>...</td><td>...</td></tr>
+<tr><td>49000–49990</td><td>Groupe de paramètres 4900 (paramètres 4900-4999).</td></tr>
+<tr><td>50000</td><td>Données d'entrée : registre du mot de contrôle du variateur (CTW).</td></tr>
+<tr><td>50010</td><td>Données d'entrée : registre de référence du bus (REF)</td></tr>
+<tr><td>...</td><td>...</td></tr>
+<tr><td>50200</td><td>Données de sortie : registre du mot d'état du variateur (STW).</td></tr>
+<tr><td>50210</td><td>Données de sortie : registre de la valeur eﬀective principale du variateur (MAV).</td></tr>
+</table>
+</div>
 
 **Tableau 14.16 Registres de stockage**
 
@@ -806,17 +847,19 @@ Le registre de maintien 40001 est adressé comme registre 0000 dans le champ d'a
 
 Le Modbus RTU prend en charge l'utilisation des codes de fonction du Tableau 14.17 dans le champ de fonction d'un message.
 
-|**Fonction**|**Code de fonction**|
-|---|---|
-|Lecture bobines|1 hex|
-|Lecture registres de maintien|3 hex|
-|Écriture bobine unique|5 hex|
-|Écriture registre unique|6 hex|
-|Écriture bobines multiples|F hex|
-|Écriture registres multiples|10 hex|
-|Obtention compteur événement|B hex|
-|comm.||
-|Rapport ID esclave|11 hex|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Code de fonction</strong></th></tr>
+<tr><td>Lecture bobines</td><td>1 hex</td></tr>
+<tr><td>Lecture registres de maintien</td><td>3 hex</td></tr>
+<tr><td>Écriture bobine unique</td><td>5 hex</td></tr>
+<tr><td>Écriture registre unique</td><td>6 hex</td></tr>
+<tr><td>Écriture bobines multiples</td><td>F hex</td></tr>
+<tr><td>Écriture registres multiples</td><td>10 hex</td></tr>
+<tr><td>Obtention compteur événement comm.</td><td>B hex</td></tr>
+<tr><td>Rapport ID esclave</td><td>11 hex</td></tr>
+</table>
+</div>
 
 **Tableau 14.17 Codes de fonction**
 
@@ -840,9 +883,9 @@ Pour plus d'informations sur la structure d'une réponse d'exception, se reporte
 
 Les types de données standard sont int16, int32, uint8, uint16 et uint32. Ils sont stockés comme 4x registres (40001-4FFFF). Les paramètres sont lus à l'aide de la fonction 03 Hex Lecture registres de maintien. Ils sont écrits à l'aide de la fonction 6 HEX Prédéfinir registre unique pour un registre (16 bits) et de la fonction 10 HEX Prédéfinir registres multiples pour deux registres (32 bits). Les tailles lisibles vont d'un registre (16 bits) à 10 registres (20 caractères).
 
-|||dans un registre particulier.||
-|---|---|---|---|
-|4|Échec du<br>dispositif<br>esclave|Une erreur irréparable s'est produite alors<br>que le serveur (ou esclave) tentait<br>d'eﬀectuer l'action demandée.||
+|||dans un registre particulier.|
+|---|---|---|
+|4|Échec du<br>dispositif<br>esclave|Une erreur irréparable s'est produite alors<br>que le serveur (ou esclave) tentait<br>d'eﬀectuer l'action demandée.|
 
 **Tableau 14.19 Codes d'exceptions Modbus**
 
@@ -876,35 +919,41 @@ Bit 02 = 0 entraîne le freinage CC et l'arrêt. Le courant de freinage et la du
 
 ### Bit 03, Roue libre
 
-|**Bit**|**Valeur de bit = 0**|**Valeur de bit = 1**|
-|---|---|---|
-|00|Valeur de référence|Sélection externe lsb|
-|01|Valeur de référence|Sélection externe msb|
-|02|Freinage CC|Rampe|
-|03|Roue libre|Pas de roue libre|
-|04|Arrêt rapide|Rampe|
-|05|Maintien fréquence de<br>sortie|Utiliser rampe|
-|06|Arrêt rampe|Démarrage|
-|07|Pas de fonction|Reset|
-|08|Pas de fonction|Jogging|
-|09|Rampe 1|Rampe 2|
-|10|Données non valides|Données valides|
-|11|Pas de fonction|Relais 01 actif|
-|12|Pas de fonction|Relais 02 actif|
-|13|Configuration des<br>paramètres|Sélection lsb|
-|14|Configuration des<br>paramètres|Sélection msb|
-|15|Pas de fonction|Inversion|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Valeur de bit = 0</strong></th><th><strong>Valeur de bit = 1</strong></th></tr>
+<tr><td>00</td><td>Valeur de référence</td><td>Sélection externe lsb</td></tr>
+<tr><td>01</td><td>Valeur de référence</td><td>Sélection externe msb</td></tr>
+<tr><td>02</td><td>Freinage CC</td><td>Rampe</td></tr>
+<tr><td>03</td><td>Roue libre</td><td>Pas de roue libre</td></tr>
+<tr><td>04</td><td>Arrêt rapide</td><td>Rampe</td></tr>
+<tr><td>05</td><td>Maintien fréquence de sortie</td><td>Utiliser rampe</td></tr>
+<tr><td>06</td><td>Arrêt rampe</td><td>Démarrage</td></tr>
+<tr><td>07</td><td>Pas de fonction</td><td>Reset</td></tr>
+<tr><td>08</td><td>Pas de fonction</td><td>Jogging</td></tr>
+<tr><td>09</td><td>Rampe 1</td><td>Rampe 2</td></tr>
+<tr><td>10</td><td>Données non valides</td><td>Données valides</td></tr>
+<tr><td>11</td><td>Pas de fonction</td><td>Relais 01 actif</td></tr>
+<tr><td>12</td><td>Pas de fonction</td><td>Relais 02 actif</td></tr>
+<tr><td>13</td><td>Conﬁguration des paramètres</td><td>Sélection lsb</td></tr>
+<tr><td>14</td><td>Conﬁguration des paramètres</td><td>Sélection msb</td></tr>
+<tr><td>15</td><td>Pas de fonction</td><td>Inversion</td></tr>
+</table>
+</div>
 
 ### Signification des bits de contrôle Bits 00/01
 
 Utiliser les bits 00 et 01 pour choisir entre les quatre valeurs de référence préprogrammées au paramétre 3-10 Preset Reference selon le Tableau 14.20 :
 
-|**Valeur de**<br>**référence**<br>**programmée**|**Paramètre**|**Bit 01**|**Bit 00**|
-|---|---|---|---|
-|1|[0]<br>paramétre 3-10<br>Preset Reference|0|0|
-|2|[1]<br>paramétre 3-10<br>Preset Reference|0|1|
-|3|[2]<br>paramétre 3-10<br>Preset Reference|1|0|
-|4|[3]<br>paramétre 3-10<br>Preset Reference|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Valeur de référence programmée</strong></th><th><strong>Paramètre</strong></th><th><strong>Bit 01</strong></th><th><strong>Bit 00</strong></th></tr>
+<tr><td>1</td><td>[0]<br>paramétre 3-10 Preset Reference</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>[1]<br>paramétre 3-10 Preset Reference</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>[2]<br>paramétre 3-10 Preset Reference</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>[3]<br>paramétre 3-10 Preset Reference</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 **Tableau 14.20 Bits de contrôle**
 
@@ -1009,24 +1058,27 @@ Bit 15 = 1 : Inversion. Dans le réglage par défaut, l'inversion est réglée s
 
 **Illustration 14.17 STW esclave vers maître**
 
-|**Bit**|**Bit = 0**|**Bit = 1**|
-|---|---|---|
-|00|Commande non prête|Commande prête|
-|01|Variateur pas prêt|Variateur prêt|
-|02|Roue libre|Activer|
-|03|Pas d'erreur|Alarme|
-|04|Pas d'erreur|Erreur (pas de déclen-<br>chement)|
-|05|Réservé|–|
-|06|Pas d'erreur|Alarme verrouillée|
-|07|Absence d'avertissement|Avertissement|
-|08|Vitesse≠référence|Vitesse = référence|
-|09|Commande locale|Contrôle par bus|
-|10|Hors limite fréquence|Limite de fréquence OK|
-|11|Inactif|Fonctionne|
-|12|Variateur OK|Arrêté, démarrage<br>automatique|
-|13|Tension OK|Tension dépassée|
-|14|Couple OK|Couple dépassé|
-|15|Temporisation OK|Temporisation dépassée|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit = 0</strong></th><th><strong>Bit = 1</strong></th></tr>
+<tr><td>00</td><td>Commande non prête</td><td>Commande prête</td></tr>
+<tr><td>01</td><td>Variateur pas prêt</td><td>Variateur prêt</td></tr>
+<tr><td>02</td><td>Roue libre</td><td>Activer</td></tr>
+<tr><td>03</td><td>Pas d'erreur</td><td>Alarme</td></tr>
+<tr><td>04</td><td>Pas d'erreur</td><td>Erreur (pas de déclen-chement)</td></tr>
+<tr><td>05</td><td>Réservé</td><td>–</td></tr>
+<tr><td>06</td><td>Pas d'erreur</td><td>Alarme verrouillée</td></tr>
+<tr><td>07</td><td>Absence d'avertissement</td><td>Avertissement</td></tr>
+<tr><td>08</td><td>Vitesse ≠ référence</td><td>Vitesse = référence</td></tr>
+<tr><td>09</td><td>Commande locale</td><td>Contrôle par bus</td></tr>
+<tr><td>10</td><td>Hors limite fréquence</td><td>Limite de fréquence OK</td></tr>
+<tr><td>11</td><td>Inactif</td><td>Fonctionne</td></tr>
+<tr><td>12</td><td>Variateur OK</td><td>Arrêté, démarrage automatique</td></tr>
+<tr><td>13</td><td>Tension OK</td><td>Tension dépassée</td></tr>
+<tr><td>14</td><td>Couple OK</td><td>Couple dépassé</td></tr>
+<tr><td>15</td><td>Temporisation OK</td><td>Temporisation dépassée</td></tr>
+</table>
+</div>
 
 ### Bit 00, Commande non prête/prête
 
@@ -1134,24 +1186,27 @@ Bit 02 = 1 signifie que le variateur est en État 1 : Commutation inhibée.
 
 Le mot de contrôle est utilisé pour envoyer des commandes à un esclave à partir d'un maître (p. ex. un PC).
 
-|**Bit**|**Bit = 0**|**Bit = 1**|
-|---|---|---|
-|00|OFF 1|ON 1|
-|01|OFF 2|ON 2|
-|02|OFF 3|ON 3|
-|03|Roue libre|Pas de roue libre|
-|04|Arrêt rapide|Rampe|
-|05|Maintien fréquence de sortie|Utiliser rampe|
-|06|Arrêt rampe|Démarrage|
-|07|Pas de fonction|Reset|
-|08|Jog 1 OFF|Jog 1 ON|
-|09|Jog 2 OFF|Jog 2 ON|
-|10|Données non valides|Données valides|
-|11|Pas de fonction|Ralentis.|
-|12|Pas de fonction|Rattrapage|
-|13|Configuration des<br>paramètres|Sélection lsb|
-|14|Configuration des<br>paramètres|Sélection msb|
-|15|Pas de fonction|Inversion|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit = 0</strong></th><th><strong>Bit = 1</strong></th></tr>
+<tr><td>00</td><td>OFF 1</td><td>ON 1</td></tr>
+<tr><td>01</td><td>OFF 2</td><td>ON 2</td></tr>
+<tr><td>02</td><td>OFF 3</td><td>ON 3</td></tr>
+<tr><td>03</td><td>Roue libre</td><td>Pas de roue libre</td></tr>
+<tr><td>04</td><td>Arrêt rapide</td><td>Rampe</td></tr>
+<tr><td>05</td><td>Maintien fréquence de sortie</td><td>Utiliser rampe</td></tr>
+<tr><td>06</td><td>Arrêt rampe</td><td>Démarrage</td></tr>
+<tr><td>07</td><td>Pas de fonction</td><td>Reset</td></tr>
+<tr><td>08</td><td>Jog 1 OFF</td><td>Jog 1 ON</td></tr>
+<tr><td>09</td><td>Jog 2 OFF</td><td>Jog 2 ON</td></tr>
+<tr><td>10</td><td>Données non valides</td><td>Données valides</td></tr>
+<tr><td>11</td><td>Pas de fonction</td><td>Ralentis.</td></tr>
+<tr><td>12</td><td>Pas de fonction</td><td>Rattrapage</td></tr>
+<tr><td>13</td><td>Conﬁguration des paramètres</td><td>Sélection lsb</td></tr>
+<tr><td>14</td><td>Conﬁguration des paramètres</td><td>Sélection msb</td></tr>
+<tr><td>15</td><td>Pas de fonction</td><td>Inversion</td></tr>
+</table>
+</div>
 
 **Tableau 14.22 Valeurs de bit pour mot de contrôle, profil PROFIdrive**
 
@@ -1270,24 +1325,27 @@ Bit 15 = 0 implique une absence d'inversion. Bit 15 = 1 implique une inversion. 
 
 Le mot d'état signale à un maître l'état d'un esclave.
 
-|**Bit**|**Bit = 0**|**Bit = 1**|
-|---|---|---|
-|00|Commande non prête|Commande prête|
-|01|Variateur pas prêt|Variateur prêt|
-|02|Roue libre|Activer|
-|03|Pas d'erreur|Alarme|
-|04|OFF 2|ON 2|
-|05|OFF 3|ON 3|
-|06|Démarrage possible|Démarrage impossible|
-|07|Absence d'avertis-<br>sement|Avertissement|
-|08|Vitesse≠référence|Vitesse = référence|
-|09|Commande locale|Contrôle par bus|
-|10|Hors limite fréquence|Limite de fréquence OK|
-|11|Inactif|Fonctionne|
-|12|Variateur OK|Arrêté, démarrage<br>automatique|
-|13|Tension OK|Tension dépassée|
-|14|Couple OK|Couple dépassé|
-|15|Temporisation OK|Temporisation dépassée|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit = 0</strong></th><th><strong>Bit = 1</strong></th></tr>
+<tr><td>00</td><td>Commande non prête</td><td>Commande prête</td></tr>
+<tr><td>01</td><td>Variateur pas prêt</td><td>Variateur prêt</td></tr>
+<tr><td>02</td><td>Roue libre</td><td>Activer</td></tr>
+<tr><td>03</td><td>Pas d'erreur</td><td>Alarme</td></tr>
+<tr><td>04</td><td>OFF 2</td><td>ON 2</td></tr>
+<tr><td>05</td><td>OFF 3</td><td>ON 3</td></tr>
+<tr><td>06</td><td>Démarrage possible</td><td>Démarrage impossible</td></tr>
+<tr><td>07</td><td>Absence d'avertis-sement</td><td>Avertissement</td></tr>
+<tr><td>08</td><td>Vitesse ≠ référence</td><td>Vitesse = référence</td></tr>
+<tr><td>09</td><td>Commande locale</td><td>Contrôle par bus</td></tr>
+<tr><td>10</td><td>Hors limite fréquence</td><td>Limite de fréquence OK</td></tr>
+<tr><td>11</td><td>Inactif</td><td>Fonctionne</td></tr>
+<tr><td>12</td><td>Variateur OK</td><td>Arrêté, démarrage automatique</td></tr>
+<tr><td>13</td><td>Tension OK</td><td>Tension dépassée</td></tr>
+<tr><td>14</td><td>Couple OK</td><td>Couple dépassé</td></tr>
+<tr><td>15</td><td>Temporisation OK</td><td>Temporisation dépassée</td></tr>
+</table>
+</div>
 
 **Tableau 14.24 Valeurs de bit pour mot d'état, profil PROFIdrive**
 
@@ -2059,8 +2117,8 @@ Modulation automatique de la fréquence de commutation ...... 21
 
 ## U
 
-|UL|Marque d'homologation.................................................................. 9<br>Protection nominale des boîtiers............................................... 10||
-|---|---|---|
+|UL|Marque d'homologation.................................................................. 9<br>Protection nominale des boîtiers............................................... 10|
+|---|---|
 
 ## V
 

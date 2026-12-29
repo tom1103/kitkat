@@ -4,68 +4,82 @@ Use the SLC settings to activate, deactivate, and reset the smart logic control 
 
 ## 13-00 SL Controller Mode
 
-|**Default value:**|–|**Parameter type:**|Option, Array [4]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 An array with 4 elements [0]–[3] is shown in the display.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Off|Disables the smart logic controller.|
-|[1]|On|Enables the smart logic controller.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td>Disables the smart logic controller.</td></tr>
+<tr><td>[1]</td><td>On</td><td>Enables the smart logic controller.</td></tr>
+</table>
+</div>
 
 ## 13-01 Start Event
 
-|**Default value:**|–|**Parameter type:**|Option, Array [4]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the boolean (true or false) input to activate smart logic control.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|False|Select the boolean (true or false) input to activate smart logic<br>control. Enters the fixed value_False_.|
-|[1]|True|Enters the fixed value_True_.|
-|[2]|Running|The motor runs.|
-|[3]|In range|The motor runs within the programmed current and speed ranges<br>set in parameter4-50 Warning Current Lowto parameter4-53<br>Warning Speed High.|
-|[4]|On reference|The motor runs on reference.|
-|[5]|Torque limit|The torque limit set in parameter4-16 Torque Limit Motor Modeor<br>parameter4-17 Torque Limit Generator Modeis exceeded.|
-|[6]|Current limit|The motor current limit set in parameter4-18 Current Limitis<br>exceeded.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>False</td><td>Select the boolean (true or false) input to activate smart logic control. Enters the fixed value False.</td></tr>
+<tr><td>[1]</td><td>True</td><td>Enters the fixed value True.</td></tr>
+<tr><td>[2]</td><td>Running</td><td>The motor runs.</td></tr>
+<tr><td>[3]</td><td>In range</td><td>The motor runs within the programmed current and speed ranges set in parameter 4-50 Warning Current Low to parameter 4-53 Warning Speed High.</td></tr>
+<tr><td>[4]</td><td>On reference</td><td>The motor runs on reference.</td></tr>
+<tr><td>[5]</td><td>Torque limit</td><td>The torque limit set in parameter 4-16 Torque Limit Motor Mode or parameter 4-17 Torque Limit Generator Mode is exceeded.</td></tr>
+<tr><td>[6]</td><td>Current limit</td><td>The motor current limit set in parameter 4-18 Current Limit is exceeded.</td></tr>
+</table>
+</div>
 
 <span id="page-418"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[7]|Out of current range|The motor current is outside the range set in parameter4-18<br>Current Limit.|
-|[8]|Below Ilow|The motor current is lower than set in parameter4-50 Warning<br>Current Low.|
-|[9]|Above Ihigh|The motor current is higher than set in parameter4-51 Warning<br>Current High.|
-|[10]|Out of speed range|The speed is outside the range set in parameter4-52 Warning<br>Speed Lowand parameter4-53 Warning Speed High.|
-|[11]|Below speed low|The output speed is lower than the setting in parameter4-52<br>Warning Speed Low.|
-|[12]|Above speed high|The output speed is higher than the setting in parameter4-53<br>Warning Speed High.|
-|[13]|Out of feedb. range|The feedback is outside the range set in parameter4-56 Warning<br>Feedback Lowand parameter4-57 Warning Feedback High.|
-|[14]|Below feedb. low|The feedback is below the limit set in parameter4-56 Warning<br>Feedback Low.|
-|[15]|Above feedb. high|The feedback is above the limit set in parameter4-57 Warning<br>Feedback High.|
-|[16]|Thermal warning|The thermal warning turns on when the temperature exceeds the<br>limit in the motor, the drive, the brake resistor, or the thermistor.|
-|[17]|Mains out of range|The mains voltage is outside the specified voltage range.|
-|[18]|Reversing|The output is high when the drive is running counterclockwise<br>(the logical product of the status bits running AND reverse).|
-|[19]|Warning|A warning is active.|
-|[20]|Alarm (trip)|A (trip) alarm is active.|
-|[21]|Alarm (trip lock)|A (trip lock) alarm is active.|
-|[22]|Comparator 0|Use the result of comparator 0.|
-|[23]|Comparator 1|Use the result of comparator 1.|
-|[24]|Comparator 2|Use the result of comparator 2.|
-|[25]|Comparator 3|Use the result of comparator 3.|
-|[26]|Logic rule 0|Use the result of logic rule 0.|
-|[27]|Logic rule 1|Use the result of logic rule 1.|
-|[28]|Logic rule 2|Use the result of logic rule 2.|
-|[29]|Logic rule 3|Use the result of logic rule 3.|
-|[33]|Digital input DI18|Use the result of digital input 18.|
-|[34]|Digital input DI19|Use the result of digital input 19.|
-|[35]|Digital input DI27|Use the result of digital input 27.|
-|[36]|Digital input DI29||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[7]</td><td>Out of current range</td><td>The motor current is outside the range set in parameter 4-18 Current Limit.</td></tr>
+<tr><td>[8]</td><td>Below Ilow</td><td>The motor current is lower than set in parameter 4-50 Warning Current Low.</td></tr>
+<tr><td>[9]</td><td>Above Ihigh</td><td>The motor current is higher than set in parameter 4-51 Warning Current High.</td></tr>
+<tr><td>[10]</td><td>Out of speed range</td><td>The speed is outside the range set in parameter 4-52 Warning Speed Low and parameter 4-53 Warning Speed High.</td></tr>
+<tr><td>[11]</td><td>Below speed low</td><td>The output speed is lower than the setting in parameter 4-52 Warning Speed Low.</td></tr>
+<tr><td>[12]</td><td>Above speed high</td><td>The output speed is higher than the setting in parameter 4-53 Warning Speed High.</td></tr>
+<tr><td>[13]</td><td>Out of feedb. range</td><td>The feedback is outside the range set in parameter 4-56 Warning Feedback Low and parameter 4-57 Warning Feedback High.</td></tr>
+<tr><td>[14]</td><td>Below feedb. low</td><td>The feedback is below the limit set in parameter 4-56 Warning Feedback Low.</td></tr>
+<tr><td>[15]</td><td>Above feedb. high</td><td>The feedback is above the limit set in parameter 4-57 Warning Feedback High.</td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td>The thermal warning turns on when the temperature exceeds the limit in the motor, the drive, the brake resistor, or the thermistor.</td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td>The mains voltage is outside the specified voltage range.</td></tr>
+<tr><td>[18]</td><td>Reversing</td><td>The output is high when the drive is running counterclockwise (the logical product of the status bits running AND reverse).</td></tr>
+<tr><td>[19]</td><td>Warning</td><td>A warning is active.</td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td>A (trip) alarm is active.</td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td>A (trip lock) alarm is active.</td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td>Use the result of comparator 0.</td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td>Use the result of comparator 1.</td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td>Use the result of comparator 2.</td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td>Use the result of comparator 3.</td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td>Use the result of logic rule 0.</td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td>Use the result of logic rule 1.</td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td>Use the result of logic rule 2.</td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td>Use the result of logic rule 3.</td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td>Use the result of digital input 18.</td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td>Use the result of digital input 19.</td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td>Use the result of digital input 27.</td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td>NOTE: This option is only available in FC 302.<br>Use the result of digital input 29.</td></tr>
+</table>
+</div>
 
 NOTE: This option is only available in FC 302. Use the result of digital input 29.
 
@@ -73,230 +87,255 @@ NOTE: This option is only available in FC 302. Use the result of digital input 2
 
 <span id="page-419"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[37]|Digital input DI32|Use the result of digital input 32.|
-|[38]|Digital input DI33|Use the result of digital input 33.|
-|[39]|Start command|A start command is issued. This is the default option.|
-|[40]|Drive stopped|A stop command (jog, stop, quick stop, coast) is issued - and not<br>from SLC itself.|
-|[41]|Reset trip|A reset is issued.|
-|[42]|Auto-reset trip|An auto reset is performed.|
-|[43]|OK key|[_OK_] is pressed. Only available on the graphical LCP.|
-|[44]|Reset key|[_Reset_] is pressed. Only available on the graphical LCP.|
-|[45]|Left key|[◄] is pressed. Only available on the graphical LCP.|
-|[46]|Right key|[►] is pressed. Only available on the graphical LCP.|
-|[47]|Up key|[▲] is pressed. Only available on the graphical LCP.|
-|[48]|Down key|[▼] is pressed. Only available on the graphical LCP.|
-|[50]|Comparator 4|Use the result of comparator 4.|
-|[51]|Comparator 5|Use the result of comparator 5.|
-|[60]|Logic rule 4|Use the result of logic rule 4.|
-|[61]|Logic rule 5|Use the result of logic rule 5.|
-|[76]|Digital input X30/2|Use the value of X30/2 (VLT® General Purpose I/O MCB 101).|
-|[77]|Digital input X30/3|Use the value of X30/3 (VLT® General Purpose I/O MCB 101).|
-|[78]|Digital input X30/4|Use the value of X30/4 (VLT® General Purpose I/O MCB 101).|
-|[79]|Digital input X46/1|Use the value of X46/1 (VLT® Extended Relay Card MCB 113).|
-|[80]|Digital input X46/3|Use the value of X46/3 (VLT® Extended Relay Card MCB 113).|
-|[81]|Digital input X46/5|Use the value of X46/5 (VLT® Extended Relay Card MCB 113).|
-|[82]|Digital input X46/7|Use the value of X46/7 (VLT® Extended Relay Card MCB 113).|
-|[83]|Digital input X46/9|Use the value of X46/9 (VLT® Extended Relay Card MCB 113).|
-|[84]|Digital input X46/11|Use the value of X46/11 (VLT® Extended Relay Card MCB 113).|
-|[85]|Digital input X46/13|Use the value of X46/13 (VLT® Extended Relay Card MCB 113).|
-|[94]|RS Flipflop 0|See parameter group13-1* Comparators.|
-|[95]|RS Flipflop 1|See parameter group13-1* Comparators.|
-|[96]|RS Flipflop 2|See parameter group13-1* Comparators.|
-|[97]|RS Flipflop 3|See parameter group13-1* Comparators.|
-|[98]|RS Flipflop 4|See parameter group13-1* Comparators.|
-|[99]|RS Flipflop 5|See parameter group13-1* Comparators.|
-|[100]|RS Flipflop 6|See parameter group13-1* Comparators.|
-|[101]|RS Flipflop 7|See parameter group13-1* Comparators.|
-|[212]|Emergency mode||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[37]</td><td>Digital input DI32</td><td>Use the result of digital input 32.</td></tr>
+<tr><td>[38]</td><td>Digital input DI33</td><td>Use the result of digital input 33.</td></tr>
+<tr><td>[39]</td><td>Start command</td><td>A start command is issued. This is the default option.</td></tr>
+<tr><td>[40]</td><td>Drive stopped</td><td>A stop command (jog, stop, quick stop, coast) is issued - and not from SLC itself.</td></tr>
+<tr><td>[41]</td><td>Reset trip</td><td>A reset is issued.</td></tr>
+<tr><td>[42]</td><td>Auto-reset trip</td><td>An auto reset is performed.</td></tr>
+<tr><td>[43]</td><td>OK key</td><td>[OK] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[44]</td><td>Reset key</td><td>[Reset] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[45]</td><td>Left key</td><td>[◄] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[46]</td><td>Right key</td><td>[►] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[47]</td><td>Up key</td><td>[▲] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[48]</td><td>Down key</td><td>[▼] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[50]</td><td>Comparator 4</td><td>Use the result of comparator 4.</td></tr>
+<tr><td>[51]</td><td>Comparator 5</td><td>Use the result of comparator 5.</td></tr>
+<tr><td>[60]</td><td>Logic rule 4</td><td>Use the result of logic rule 4.</td></tr>
+<tr><td>[61]</td><td>Logic rule 5</td><td>Use the result of logic rule 5.</td></tr>
+<tr><td>[76]</td><td>Digital input X30/2</td><td>Use the value of X30/2 (VLT® General Purpose I/O MCB 101).</td></tr>
+<tr><td>[77]</td><td>Digital input X30/3</td><td>Use the value of X30/3 (VLT® General Purpose I/O MCB 101).</td></tr>
+<tr><td>[78]</td><td>Digital input X30/4</td><td>Use the value of X30/4 (VLT® General Purpose I/O MCB 101).</td></tr>
+<tr><td>[79]</td><td>Digital input X46/1</td><td>Use the value of X46/1 (VLT® Extended Relay Card MCB 113).</td></tr>
+<tr><td>[80]</td><td>Digital input X46/3</td><td>Use the value of X46/3 (VLT® Extended Relay Card MCB 113).</td></tr>
+<tr><td>[81]</td><td>Digital input X46/5</td><td>Use the value of X46/5 (VLT® Extended Relay Card MCB 113).</td></tr>
+<tr><td>[82]</td><td>Digital input X46/7</td><td>Use the value of X46/7 (VLT® Extended Relay Card MCB 113).</td></tr>
+<tr><td>[83]</td><td>Digital input X46/9</td><td>Use the value of X46/9 (VLT® Extended Relay Card MCB 113).</td></tr>
+<tr><td>[84]</td><td>Digital input X46/11</td><td>Use the value of X46/11 (VLT® Extended Relay Card MCB 113).</td></tr>
+<tr><td>[85]</td><td>Digital input X46/13</td><td>Use the value of X46/13 (VLT® Extended Relay Card MCB 113).</td></tr>
+<tr><td>[94]</td><td>RS Flipflop 0</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[95]</td><td>RS Flipflop 1</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[96]</td><td>RS Flipflop 2</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[97]</td><td>RS Flipflop 3</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[98]</td><td>RS Flipflop 4</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[99]</td><td>RS Flipflop 5</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[100]</td><td>RS Flipflop 6</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[101]</td><td>RS Flipflop 7</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[212]</td><td>Emergency mode</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-420"></span>
 
-|**Option**|**Name**|**Description**|||
-|---|---|---|---|---|
-|[222]|Homing OK|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
-|[223]|On target|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
-|[224]|Position error|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
-|[225]|Position limit|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
-|[226]|Touch on target|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
-|[227]|Touch activated.|version 48.2X.|NOTE: This option is only available in FC 302 with IMC software||
-|[228]|Comparator 6|Use the result of comparator 6.|||
-|[229]|Comparator 7|Use the result of comparator 7.|||
-|[230]|Comparator 8|Use the result of comparator 8.|||
-|[231]|Comparator 9|Use the result of comparator 9.|||
-|[232]|Logic rule 6|Use the result of logic rule 6.|||
-|[233]|Logic rule 7|Use the result of logic rule 7.|||
-|[234]|Logic rule 8|Use the result of logic rule 8.|||
-|[235]|Logic rule 9|Use the result of logic rule 9.|||
-|[238]|RS flipflop 8|See parameter group 13-1* Comparators .|||
-|[239]|RS flipflop 9|See parameter group 13-1* Comparators .|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[222]</td><td>Homing OK</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X.</td></tr>
+<tr><td>[223]</td><td>On target</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X.</td></tr>
+<tr><td>[224]</td><td>Position error</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X.</td></tr>
+<tr><td>[225]</td><td>Position limit</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X.</td></tr>
+<tr><td>[226]</td><td>Touch on target</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X.</td></tr>
+<tr><td>[227]</td><td>Touch activated.</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X.</td></tr>
+<tr><td>[228]</td><td>Comparator 6</td><td>Use the result of comparator 6.</td></tr>
+<tr><td>[229]</td><td>Comparator 7</td><td>Use the result of comparator 7.</td></tr>
+<tr><td>[230]</td><td>Comparator 8</td><td>Use the result of comparator 8.</td></tr>
+<tr><td>[231]</td><td>Comparator 9</td><td>Use the result of comparator 9.</td></tr>
+<tr><td>[232]</td><td>Logic rule 6</td><td>Use the result of logic rule 6.</td></tr>
+<tr><td>[233]</td><td>Logic rule 7</td><td>Use the result of logic rule 7.</td></tr>
+<tr><td>[234]</td><td>Logic rule 8</td><td>Use the result of logic rule 8.</td></tr>
+<tr><td>[235]</td><td>Logic rule 9</td><td>Use the result of logic rule 9.</td></tr>
+<tr><td>[238]</td><td>RS flipflop 8</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[239]</td><td>RS flipflop 9</td><td>See parameter group 13-1* Comparators.</td></tr>
+</table>
+</div>
 
 ## 13-02 Stop Event
 
-|**Default value:**|–|**Parameter type:**||Option, Array [4]|
-|---|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**||–|
-|**Data type:**|Uint8|**Change during operation:**||True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the boolean (true or false) input to deactivate smart logic control.
 
-|**Option**|**Name**|**Description**|||
-|---|---|---|---|---|
-|[0]|False|For descriptions of options [0] False – [61] Logic rule 5 , see<br>parameter 13-01 Start Event .|||
-|[1]|True||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>False</td><td>For descriptions of options [0] False–[61] Logic rule 5, see parameter 13-01 Start Event.</td></tr>
+<tr><td>[1]</td><td>True</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0420-04.png){width=701px}
 
 <span id="page-421"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Running||
-|[3]|In range||
-|[4]|On reference||
-|[5]|Torque limit||
-|[6]|Current limit||
-|[7]|Out of current range||
-|[8]|Below Ilow||
-|[9]|Above Ihigh||
-|[10]|Out of speed range||
-|[11]|Below speed low||
-|[12]|Above speed high||
-|[13]|Out of feedb. range||
-|[14]|Below feedb. low||
-|[15]|Above feedb. high||
-|[16]|Thermal warning||
-|[17]|Mains out of range||
-|[18]|Reversing||
-|[19]|Warning||
-|[20]|Alarm (trip)||
-|[21]|Alarm (trip lock)||
-|[22]|Comparator 0||
-|[23]|Comparator 1||
-|[24]|Comparator 2||
-|[25]|Comparator 3||
-|[26]|Logic rule 0||
-|[27]|Logic rule 1||
-|[28]|Logic rule 2||
-|[29]|Logic rule 3||
-|[30]|SL time-out 0||
-|[31]|SL time-out 1||
-|[32]|SL timeout 2||
-|[33]|Digital input DI18||
-|[34]|Digital input DI19||
-|[35]|Digital input DI27||
-|[36]|Digital input DI29||
-|[37]|Digital input DI32|NOTE:|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[2]</td><td>Running</td><td></td></tr>
+<tr><td>[3]</td><td>In range</td><td></td></tr>
+<tr><td>[4]</td><td>On reference</td><td></td></tr>
+<tr><td>[5]</td><td>Torque limit</td><td></td></tr>
+<tr><td>[6]</td><td>Current limit</td><td></td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td></td></tr>
+<tr><td>[8]</td><td>Below Ilow</td><td></td></tr>
+<tr><td>[9]</td><td>Above Ihigh</td><td></td></tr>
+<tr><td>[10]</td><td>Out of speed range</td><td></td></tr>
+<tr><td>[11]</td><td>Below speed low</td><td></td></tr>
+<tr><td>[12]</td><td>Above speed high</td><td></td></tr>
+<tr><td>[13]</td><td>Out of feedb. range</td><td></td></tr>
+<tr><td>[14]</td><td>Below feedb. low</td><td></td></tr>
+<tr><td>[15]</td><td>Above feedb. high</td><td></td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td></td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td></td></tr>
+<tr><td>[18]</td><td>Reversing</td><td></td></tr>
+<tr><td>[19]</td><td>Warning</td><td></td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td></td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td></td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td></td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td></td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td></td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td></td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td></td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td></td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td></td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td></td></tr>
+<tr><td>[30]</td><td>SL time-out 0</td><td></td></tr>
+<tr><td>[31]</td><td>SL time-out 1</td><td></td></tr>
+<tr><td>[32]</td><td>SL timeout 2</td><td></td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td></td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td></td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td></td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td>NOTE: This option is only available in FC 302.</td></tr>
+<tr><td>[37]</td><td>Digital input DI32</td><td></td></tr>
+</table>
+</div>
 
 NOTE: This option is only available in FC 302.
 
 <span id="page-422"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[38]|Digital input DI33||
-|[39]|Start command||
-|[40]|Drive stopped||
-|[41]|Reset trip||
-|[42]|Auto-reset trip||
-|[43]|OK key||
-|[44]|Reset key||
-|[45]|Left key||
-|[46]|Right key||
-|[47]|Up key||
-|[48]|Down key||
-|[50]|Comparator 4||
-|[51]|Comparator 5||
-|[60]|Logic rule 4||
-|[61]|Logic rule 5||
-|[70]|SL time-out 3|Smart logic controller time 3 is timed out.|
-|[71]|SL time-out 4|Smart logic controller time 4 is timed out.|
-|[72]|SL time-out 5|Smart logic controller time 5 is timed out.|
-|[73]|SL time-out 6|Smart logic controller time 6 is timed out.|
-|[74]|SL time-out 7|Smart logic controller time 7 is timed out.|
-|[75]|Start command given||
-|[76]|Digital input X30/2||
-|[77]|Digital input X30/3||
-|[78]|Digital input X30/4||
-|[79]|Digital input X46/1||
-|[80]|Digital input X46/3||
-|[81]|Digital input X46/5||
-|[82]|Digital input X46/7||
-|[83]|Digital input X46/9||
-|[84]|Digital input X46/11||
-|[85]|Digital input X46/13||
-|[90]|ATEX ETR cur. warning|Available if parameter1-90 Motor Thermal Protectionis set to<br>[20] ATEX ETRor[21] Advanced ETR. If the_alarm 164, ATEX ETR_<br>_cur.lim.alarm_is active, the output is 1.|
-|[91]|ATEX ETR cur. alarm|Available if parameter1-90 Motor Thermal Protectionis set<br>to[20] ATEX ETRor[21] Advanced ETR. If_alarm 166, ATEX ETR_<br>_freq.lim.alarm_is active, the output is 1.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[38]</td><td>Digital input DI33</td><td></td></tr>
+<tr><td>[39]</td><td>Start command</td><td></td></tr>
+<tr><td>[40]</td><td>Drive stopped</td><td></td></tr>
+<tr><td>[41]</td><td>Reset trip</td><td></td></tr>
+<tr><td>[42]</td><td>Auto-reset trip</td><td></td></tr>
+<tr><td>[43]</td><td>OK key</td><td></td></tr>
+<tr><td>[44]</td><td>Reset key</td><td></td></tr>
+<tr><td>[45]</td><td>Left key</td><td></td></tr>
+<tr><td>[46]</td><td>Right key</td><td></td></tr>
+<tr><td>[47]</td><td>Up key</td><td></td></tr>
+<tr><td>[48]</td><td>Down key</td><td></td></tr>
+<tr><td>[50]</td><td>Comparator 4</td><td></td></tr>
+<tr><td>[51]</td><td>Comparator 5</td><td></td></tr>
+<tr><td>[60]</td><td>Logic rule 4</td><td></td></tr>
+<tr><td>[61]</td><td>Logic rule 5</td><td></td></tr>
+<tr><td>[70]</td><td>SL time-out 3</td><td>Smart logic controller time 3 is timed out.</td></tr>
+<tr><td>[71]</td><td>SL time-out 4</td><td>Smart logic controller time 4 is timed out.</td></tr>
+<tr><td>[72]</td><td>SL time-out 5</td><td>Smart logic controller time 5 is timed out.</td></tr>
+<tr><td>[73]</td><td>SL time-out 6</td><td>Smart logic controller time 6 is timed out.</td></tr>
+<tr><td>[74]</td><td>SL time-out 7</td><td>Smart logic controller time 7 is timed out.</td></tr>
+<tr><td>[75]</td><td>Start command given</td><td></td></tr>
+<tr><td>[76]</td><td>Digital input X30/2</td><td></td></tr>
+<tr><td>[77]</td><td>Digital input X30/3</td><td></td></tr>
+<tr><td>[78]</td><td>Digital input X30/4</td><td></td></tr>
+<tr><td>[79]</td><td>Digital input X46/1</td><td></td></tr>
+<tr><td>[80]</td><td>Digital input X46/3</td><td></td></tr>
+<tr><td>[81]</td><td>Digital input X46/5</td><td></td></tr>
+<tr><td>[82]</td><td>Digital input X46/7</td><td></td></tr>
+<tr><td>[83]</td><td>Digital input X46/9</td><td></td></tr>
+<tr><td>[84]</td><td>Digital input X46/11</td><td></td></tr>
+<tr><td>[85]</td><td>Digital input X46/13</td><td></td></tr>
+<tr><td>[90]</td><td>ATEX ETR cur. warning</td><td>Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If the alarm 164, ATEX ETR cur.lim.alarm is active, the output is 1.</td></tr>
+<tr><td>[91]</td><td>ATEX ETR cur. alarm</td><td>Available if parameter 1-90 Motor Thermal Protection is set<br>to [20] ATEX ETR or [21] Advanced ETR. If alarm 166, ATEX ETR freq.lim.alarm is active, the output is 1.</td></tr>
+</table>
+</div>
 
 <span id="page-423"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[92]|ATEX ETR freq. warning|Available if parameter1-90 Motor Thermal Protectionis set<br>to[20] ATEX ETRor[21] Advanced ETR. If_alarm 163, ATEX ETR_<br>_cur.lim.warning_is active, the output is 1.|
-|[93]|ATEX ETR freq. alarm|Available if parameter1-90 Motor Thermal Protectionis set to<br>[20] ATEX ETRor[21] Advanced ETR. If_warning 165, ATEX ETR_<br>_freq.lim.warning_is active, the output is 1.|
-|[94]|RS flipflop 0|See parameter group13-1* Comparators.|
-|[95]|RS flipflop 1|See parameter group13-1* Comparators.|
-|[96]|RS flipflop 2|See parameter group13-1* Comparators.|
-|[97]|RS flipflop 3|See parameter group13-1* Comparators.|
-|[98]|RS flipflop 4|See parameter group13-1* Comparators.|
-|[99]|RS flipflop 5|See parameter group13-1* Comparators.|
-|[100]|RS flipflop 6|See parameter group13-1* Comparators.|
-|[101]|RS flipflop 7|See parameter group13-1* Comparators.|
-|[102]|Relay 1||
-|[103]|Relay 2||
-|[104]|Relay 3|X47/VLT® Extended Relay Card MCB 113.|
-|[105]|Relay 4|X47/VLT® Extended Relay Card MCB 113.|
-|[106]|Relay 5|X47/VLT® Extended Relay Card MCB 113.|
-|[107]|Relay 6|X47/VLT® Extended Relay Card MCB 113.|
-|[108]|Relay 7|X34/VLT® Relay Card MCB 105.|
-|[109]|Relay 8|X34/VLT® Relay Card MCB 105.|
-|[110]|Relay 9|X34/VLT® Relay Card MCB 105.|
-|[212]|Emergency mode||
-|[222]|Homing OK||
-|||NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X or newer.|
-|[223]|On target||
-|||NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X or newer.|
-|[224]|Position error||
-|||NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X or newer.|
-|[225]|Position limit|NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X or newer.|
-|[226]|Touch on target||
-|||NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X or newer.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[92]</td><td>ATEX ETR freq. warning</td><td>Available if parameter 1-90 Motor Thermal Protection is set<br>to [20] ATEX ETR or [21] Advanced ETR. If alarm 163, ATEX ETR cur.lim.warning is active, the output is 1.</td></tr>
+<tr><td>[93]</td><td>ATEX ETR freq. alarm</td><td>Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If warning 165, ATEX ETR freq.lim.warning is active, the output is 1.</td></tr>
+<tr><td>[94]</td><td>RS flipflop 0</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[95]</td><td>RS flipflop 1</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[96]</td><td>RS flipflop 2</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[97]</td><td>RS flipflop 3</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[98]</td><td>RS flipflop 4</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[99]</td><td>RS flipflop 5</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[100]</td><td>RS flipflop 6</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[101]</td><td>RS flipflop 7</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[102]</td><td>Relay 1</td><td></td></tr>
+<tr><td>[103]</td><td>Relay 2</td><td></td></tr>
+<tr><td>[104]</td><td>Relay 3</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[105]</td><td>Relay 4</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[106]</td><td>Relay 5</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[107]</td><td>Relay 6</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[108]</td><td>Relay 7</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[109]</td><td>Relay 8</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[110]</td><td>Relay 9</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[212]</td><td>Emergency mode</td><td></td></tr>
+<tr><td>[222]</td><td>Homing OK</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X or newer.</td></tr>
+<tr><td>[223]</td><td>On target</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X or newer.</td></tr>
+<tr><td>[224]</td><td>Position error</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X or newer.</td></tr>
+<tr><td>[225]</td><td>Position limit</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X or newer.</td></tr>
+<tr><td>[226]</td><td>Touch on target</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X or newer.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0423-02.png){width=720px}
 
 <span id="page-424"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[227]|Touch activated||
-|||NOTE:This option is only available in FC 302 with IMC software<br>version 48.2X or newer.|
-|[228]|Comparator 6||
-|[229]|Comparator 7||
-|[230]|Comarator 8||
-|[231]|Comparator 9||
-|[232]|Logic rule 6||
-|[233]|Logic rule 7||
-|[234]|Logic rule 8||
-|[235]|Logic rule 9||
-|[236]|SL time-out 8||
-|[237]|SL time-out 9||
-|[238]|RS flipflop 8||
-|[239]|RS flipflop 9||
-|[240]|SL digital output A||
-|[241]|SL digital output B||
-|[242]|SL digital output C||
-|[243]|SL digital output D||
-|[244]|SL digital output E||
-|[245]|SL digital output F||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[227]</td><td>Touch activated</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.2X or newer.</td></tr>
+<tr><td>[228]</td><td>Comparator 6</td><td></td></tr>
+<tr><td>[229]</td><td>Comparator 7</td><td></td></tr>
+<tr><td>[230]</td><td>Comarator 8</td><td></td></tr>
+<tr><td>[231]</td><td>Comparator 9</td><td></td></tr>
+<tr><td>[232]</td><td>Logic rule 6</td><td></td></tr>
+<tr><td>[233]</td><td>Logic rule 7</td><td></td></tr>
+<tr><td>[234]</td><td>Logic rule 8</td><td></td></tr>
+<tr><td>[235]</td><td>Logic rule 9</td><td></td></tr>
+<tr><td>[236]</td><td>SL time-out 8</td><td></td></tr>
+<tr><td>[237]</td><td>SL time-out 9</td><td></td></tr>
+<tr><td>[238]</td><td>RS flipflop 8</td><td></td></tr>
+<tr><td>[239]</td><td>RS flipflop 9</td><td></td></tr>
+<tr><td>[240]</td><td>SL digital output A</td><td></td></tr>
+<tr><td>[241]</td><td>SL digital output B</td><td></td></tr>
+<tr><td>[242]</td><td>SL digital output C</td><td></td></tr>
+<tr><td>[243]</td><td>SL digital output D</td><td></td></tr>
+<tr><td>[244]</td><td>SL digital output E</td><td></td></tr>
+<tr><td>[245]</td><td>SL digital output F</td><td></td></tr>
+</table>
+</div>
 
 ## 13-03 Reset SLC
 
-|**Default value:**|[0] Do not reset SLC|**Parameter type:**<br>Option|
-|---|---|---|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]*|Do not reset SLC|Retain programmed settings in parameter group13-** Smart|
-|||Logic.|
-|[1]|Reset SLC|Reset all parameters in parameter group13-** Smart Logic.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Do not reset SLC</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Do not reset SLC</td><td>Retain programmed settings in parameter group 13-** Smart Logic.</td></tr>
+<tr><td>[1]</td><td>Reset SLC</td><td>Reset all parameters in parameter group 13-** Smart Logic.</td></tr>
+</table>
+</div>

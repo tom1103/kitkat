@@ -48,11 +48,14 @@ Square brackets indicate optional segments in the URL.
 
 **Table 10: Reverse Connect URL Elements**
 
-|**Element**|**Description**|
-|---|---|
-|opc_scheme|opc_scheme allows opc.tcp.|
-|port_no|port_no allows values 1–65535.|
-|path|path is any valid path starting with and constructed using slashes (/). Backslash (\) is not sup-<br>ported.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Element</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>opc_scheme</td><td>opc_scheme allows opc.tcp.</td></tr>
+<tr><td>port_no</td><td>port_no allows values 1–65535.</td></tr>
+<tr><td>path</td><td>path is any valid path starting with and constructed using slashes (/). Backslash (\) is not sup-ported.</td></tr>
+</table>
+</div>
 
 Examples of valid URLs:
 
@@ -377,13 +380,16 @@ The status of the devices can be monitored using the alarms and conditions featu
 
 **Table 11: Device Health Statuses**
 
-|**Name**|**Value**|**Description**|
-|---|---|---|
-|NORMAL|0|No fault or warning occurrences active|
-|FAILURE|1|Fault active|
-|CHECK_FUNCTION|2|Not implemented|
-|OFF_SPEC|3|Not implemented|
-|MAINTENANCE_REQUIRED|4|Warning active (and no faults)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Name</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>NORMAL</td><td>0</td><td>No fault or warning occurrences active</td></tr>
+<tr><td>FAILURE</td><td>1</td><td>Fault active</td></tr>
+<tr><td>CHECK_FUNCTION</td><td>2</td><td>Not implemented</td></tr>
+<tr><td>OFF_SPEC</td><td>3</td><td>Not implemented</td></tr>
+<tr><td>MAINTENANCE_REQUIRED</td><td>4</td><td>Warning active (and no faults)</td></tr>
+</table>
+</div>
 
 <span id="page-33"></span>
 
@@ -391,13 +397,16 @@ Alarms have a severity and attributes. The higher the number, the more severe th
 
 **Table 12: Alarm Severity**
 
-|**Level**|**Type**|**Severity**|**Urgency**|
-|---|---|---|---|
-|Info|Any|50|LOW|
-|Warning|Any|450|MEDIUM|
-|Warning|Requires a reset|500|MEDIUM|
-|Fault|Requires a reset|800|HIGH|
-|Fault|Protected|1000|HIGH|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Level</strong></th><th><strong>Type</strong></th><th><strong>Severity</strong></th><th><strong>Urgency</strong></th></tr>
+<tr><td>Info</td><td>Any</td><td>50</td><td>LOW</td></tr>
+<tr><td>Warning</td><td>Any</td><td>450</td><td>MEDIUM</td></tr>
+<tr><td>Warning</td><td>Requires a reset</td><td>500</td><td>MEDIUM</td></tr>
+<tr><td>Fault</td><td>Requires a reset</td><td>800</td><td>HIGH</td></tr>
+<tr><td>Fault</td><td>Protected</td><td>1000</td><td>HIGH</td></tr>
+</table>
+</div>
 
 When alarms are reset on the drive, they are no longer active on OPC UA. The condition name contains the event number from the event log in MyDrive® Insight and the option slot number where the event originates from.
 

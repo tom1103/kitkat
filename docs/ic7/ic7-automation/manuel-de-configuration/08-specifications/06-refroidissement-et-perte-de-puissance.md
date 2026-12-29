@@ -18,51 +18,57 @@ Les pertes de puissance du variateur de fréquence sont répertoriées au <u>Tab
 
 **Tableau 43: Perte de puissance par unité**
 
-|**Code produit**<sup>(1)(1)</sup>|**Surcharge faible**||**Surcharge élevée**||**Surcharge éle**<br>**sif**|**vée avec usage inten-**|
-|---|---|---|---|---|---|---|
-||**Ptyp**<br>(2)(2)**[W]**|**Pmax**<br>(3)(3)**[W]**|**Ptyp**<br>(2)**[W]**|**Pmax**<br>(3)**[W]**|**Ptyp**<br>(2)**[W]**|**Pmax**<br>(3)**[W]**|
-|05-01A3|26|31|26|31|24|27|
-|05-01A8|29|36|29|36|26|31|
-|05-02A4|31|44|31|44|29|36|
-|05-03A0|35|52|35|52|32|45|
-|05-04A0|40|67|40|67|37|58|
-|05-05A6|50|83|50|83|43|66|
-|05-07A2|59|105|59|105|49|82|
-|05-09A2|69|126|69|126|63|109|
-|05-12A5|76|175|76|175|71|130|
-|05-16A0|92|221|92|221|77|171|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Code produit</strong><sup>(1)(1)</sup></th><th colspan="2"><strong>Surcharge faible</strong></th><th colspan="2"><strong>Surcharge élevée</strong></th><th colspan="2"><strong>Surcharge élevée avec usage inten-sif</strong></th></tr>
+<tr><td><strong>Ptyp</strong>(2)(2) <strong>[W]</strong></td><td><strong>Pmax</strong>(3)(3) <strong>[W]</strong></td><td><strong>Ptyp</strong>(2) <strong>[W]</strong></td><td><strong>Pmax</strong>(3) <strong>[W]</strong></td><td><strong>Ptyp</strong>(2) <strong>[W]</strong></td><td><strong>Pmax</strong>(3) <strong>[W]</strong></td></tr>
+<tr><td>05-01A3</td><td>26</td><td>31</td><td>26</td><td>31</td><td>24</td><td>27</td></tr>
+<tr><td>05-01A8</td><td>29</td><td>36</td><td>29</td><td>36</td><td>26</td><td>31</td></tr>
+<tr><td>05-02A4</td><td>31</td><td>44</td><td>31</td><td>44</td><td>29</td><td>36</td></tr>
+<tr><td>05-03A0</td><td>35</td><td>52</td><td>35</td><td>52</td><td>32</td><td>45</td></tr>
+<tr><td>05-04A0</td><td>40</td><td>67</td><td>40</td><td>67</td><td>37</td><td>58</td></tr>
+<tr><td>05-05A6</td><td>50</td><td>83</td><td>50</td><td>83</td><td>43</td><td>66</td></tr>
+<tr><td>05-07A2</td><td>59</td><td>105</td><td>59</td><td>105</td><td>49</td><td>82</td></tr>
+<tr><td>05-09A2</td><td>69</td><td>126</td><td>69</td><td>126</td><td>63</td><td>109</td></tr>
+<tr><td>05-12A5</td><td>76</td><td>175</td><td>76</td><td>175</td><td>71</td><td>130</td></tr>
+<tr><td>05-16A0</td><td>92</td><td>221</td><td>92</td><td>221</td><td>77</td><td>171</td></tr>
+</table>
+</div>
 
 <span id="page-74"></span>
 
 **Tableau 43: Perte de puissance par unité - (suite)**
 
-|**Code produit**<sup>(1)(1)</sup>|**Surcharge faible**||**Surcharge élevée**||**Surcharge éle**<br>**sif**|**vée avec usage inten-**|
-|---|---|---|---|---|---|---|
-||**Ptyp**<br>(2)(2)**[W]**|**Pmax**<br>(3)(3)**[W]**|**Ptyp**<br>(2)**[W]**|**Pmax**<br>(3)**[W]**|**Ptyp**<br>(2)**[W]**|**Pmax**<br>(3)**[W]**|
-|05-24A0|128|315|128|315|95|207|
-|05-31A0|162|397|162|397|133|305|
-|05-38A0|197|484|197|484|169|391|
-|05-43A0|220|541|220|541|195|462|
-|05-61A0|269|650|269|650|207|460|
-|05-73A0|320|817|320|817|269|647|
-|05-90A0|406|992|406|992|344|766|
-|05-106A|461|1204|461|1204|395|977|
-|05-147A|659|1682|659|1682|499|1155|
-|05-170A|708|1845|708|1845|620|1546|
-|05-206A|976|2316|827|1867|738|1604|
-|05-245A|1114|2651|955|2172|817|1771|
-|05-302A|1369|3438|1118|2658|959|2180|
-|05-385A|1648|4053|1357|3041|1139|2434|
-|05-395A|1764|4061|1445|3029|1233|2468|
-|05-480A|2117|5123|1732|3969|1453|3052|
-|05-588A|2570|6348|2111|4975|1733|3889|
-|05-658A|3235|7576|2940|6698|2500|5433|
-|05-736A|3578|8553|3242|7539|2948|6676|
-|05-799A|3854|9339|3400|7962|3242|7495|
-|05-893A|4438|10547|4045|9321|3788|8538|
-|05-1 000|4869|11823|4357|10207|4022|9179|
-|05-1 120|5152|13354|4622|11638|4164|10197|
-|05-1 260|5772|15402|5042|12981|4602|11564|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Code produit</strong><sup>(1)(1)</sup></th><th colspan="2"><strong>Surcharge faible</strong></th><th colspan="2"><strong>Surcharge élevée</strong></th><th colspan="2"><strong>Surcharge élevée avec usage inten-sif</strong></th></tr>
+<tr><td><strong>Ptyp</strong>(2)(2) <strong>[W]</strong></td><td><strong>Pmax</strong>(3)(3) <strong>[W]</strong></td><td><strong>Ptyp</strong>(2) <strong>[W]</strong></td><td><strong>Pmax</strong>(3) <strong>[W]</strong></td><td><strong>Ptyp</strong>(2) <strong>[W]</strong></td><td><strong>Pmax</strong>(3) <strong>[W]</strong></td></tr>
+<tr><td>05-24A0</td><td>128</td><td>315</td><td>128</td><td>315</td><td>95</td><td>207</td></tr>
+<tr><td>05-31A0</td><td>162</td><td>397</td><td>162</td><td>397</td><td>133</td><td>305</td></tr>
+<tr><td>05-38A0</td><td>197</td><td>484</td><td>197</td><td>484</td><td>169</td><td>391</td></tr>
+<tr><td>05-43A0</td><td>220</td><td>541</td><td>220</td><td>541</td><td>195</td><td>462</td></tr>
+<tr><td>05-61A0</td><td>269</td><td>650</td><td>269</td><td>650</td><td>207</td><td>460</td></tr>
+<tr><td>05-73A0</td><td>320</td><td>817</td><td>320</td><td>817</td><td>269</td><td>647</td></tr>
+<tr><td>05-90A0</td><td>406</td><td>992</td><td>406</td><td>992</td><td>344</td><td>766</td></tr>
+<tr><td>05-106A</td><td>461</td><td>1204</td><td>461</td><td>1204</td><td>395</td><td>977</td></tr>
+<tr><td>05-147A</td><td>659</td><td>1682</td><td>659</td><td>1682</td><td>499</td><td>1155</td></tr>
+<tr><td>05-170A</td><td>708</td><td>1845</td><td>708</td><td>1845</td><td>620</td><td>1546</td></tr>
+<tr><td>05-206A</td><td>976</td><td>2316</td><td>827</td><td>1867</td><td>738</td><td>1604</td></tr>
+<tr><td>05-245A</td><td>1114</td><td>2651</td><td>955</td><td>2172</td><td>817</td><td>1771</td></tr>
+<tr><td>05-302A</td><td>1369</td><td>3438</td><td>1118</td><td>2658</td><td>959</td><td>2180</td></tr>
+<tr><td>05-385A</td><td>1648</td><td>4053</td><td>1357</td><td>3041</td><td>1139</td><td>2434</td></tr>
+<tr><td>05-395A</td><td>1764</td><td>4061</td><td>1445</td><td>3029</td><td>1233</td><td>2468</td></tr>
+<tr><td>05-480A</td><td>2117</td><td>5123</td><td>1732</td><td>3969</td><td>1453</td><td>3052</td></tr>
+<tr><td>05-588A</td><td>2570</td><td>6348</td><td>2111</td><td>4975</td><td>1733</td><td>3889</td></tr>
+<tr><td>05-658A</td><td>3235</td><td>7576</td><td>2940</td><td>6698</td><td>2500</td><td>5433</td></tr>
+<tr><td>05-736A</td><td>3578</td><td>8553</td><td>3242</td><td>7539</td><td>2948</td><td>6676</td></tr>
+<tr><td>05-799A</td><td>3854</td><td>9339</td><td>3400</td><td>7962</td><td>3242</td><td>7495</td></tr>
+<tr><td>05-893A</td><td>4438</td><td>10547</td><td>4045</td><td>9321</td><td>3788</td><td>8538</td></tr>
+<tr><td>05-1 000</td><td>4869</td><td>11823</td><td>4357</td><td>10207</td><td>4022</td><td>9179</td></tr>
+<tr><td>05-1 120</td><td>5152</td><td>13354</td><td>4622</td><td>11638</td><td>4164</td><td>10197</td></tr>
+<tr><td>05-1 260</td><td>5772</td><td>15402</td><td>5042</td><td>12981</td><td>4602</td><td>11564</td></tr>
+</table>
+</div>
 
 _1) Le code produit se compose du code de tension réseau et du code de courant nominal du code du modèle. Pour plus d’informations, voir 12.2.1 Vue d’ensemble._
 
@@ -82,42 +88,51 @@ Respecter les réglementations locales relatives à l’environnement de travail
 
 **Tableau 44: Débit d’air et niveaux sonores pour châssis IP20/UL type ouvert (FA02-FA12)**
 
-|**Châssis**|**Débit d’air (m**<sup>**3**</sup>**/h [**|**cfm])**|**Niveau sonore dB(A)**|||
-|---|---|---|---|---|---|
-||**Ventilateur du**<br>**radiateur**|**Ventilateur**<br>**supérieur/de porte**|**Vitesse du ventila-**<br>**teur à 40 %**|**Vitesse du ventila-**<br>**teur à 80 %**|**Vitesse du ventila-**<br>**teur à 100 %**|
-|FA02|50 (29)|–|41|49|52|
-|FA03|100 (59)|–|35|50|56|
-|FA04|165 (97)|–|40|55|59|
-|FA05|280 (165)|–|46|61|65|
-|FA06|280 (165)|–|46|57|62|
-|FA07|280 (165)|–|50|64|71|
-|FA08|370 (218)|–|54|65|71|
-|FA09|638 (375)|150 (88)|63|75|78|
-|FA10|638 (375)|150 (88)|57|72|79|
-|FA11|994 (585)|660 (390)|61|71|76|
-|FA12|1 206 (710)|660 (390)|62|74|78|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Châssis</strong></th><th colspan="2"><strong>Débit d’air (m<sup>3</sup>/h [cfm])</strong></th><th colspan="3"><strong>Niveau sonore dB(A)</strong></th></tr>
+<tr><td><strong>Ventilateur du radiateur</strong></td><td><strong>Ventilateur supérieur/de porte</strong></td><td><strong>Vitesse du ventila-teur à 40 %</strong></td><td><strong>Vitesse du ventila-teur à 80 %</strong></td><td><strong>Vitesse du ventila-teur à 100 %</strong></td></tr>
+<tr><td>FA02</td><td>50 (29)</td><td>–</td><td>41</td><td>49</td><td>52</td></tr>
+<tr><td>FA03</td><td>100 (59)</td><td>–</td><td>35</td><td>50</td><td>56</td></tr>
+<tr><td>FA04</td><td>165 (97)</td><td>–</td><td>40</td><td>55</td><td>59</td></tr>
+<tr><td>FA05</td><td>280 (165)</td><td>–</td><td>46</td><td>61</td><td>65</td></tr>
+<tr><td>FA06</td><td>280 (165)</td><td>–</td><td>46</td><td>57</td><td>62</td></tr>
+<tr><td>FA07</td><td>280 (165)</td><td>–</td><td>50</td><td>64</td><td>71</td></tr>
+<tr><td>FA08</td><td>370 (218)</td><td>–</td><td>54</td><td>65</td><td>71</td></tr>
+<tr><td>FA09</td><td>638 (375)</td><td>150 (88)</td><td>63</td><td>75</td><td>78</td></tr>
+<tr><td>FA10</td><td>638 (375)</td><td>150 (88)</td><td>57</td><td>72</td><td>79</td></tr>
+<tr><td>FA11</td><td>994 (585)</td><td>660 (390)</td><td>61</td><td>71</td><td>76</td></tr>
+<tr><td>FA12</td><td>1 206 (710)</td><td>660 (390)</td><td>62</td><td>74</td><td>78</td></tr>
+</table>
+</div>
 
 **Tableau 45: Débit d’air et niveaux sonores pour châssis IP21/type 1 (FK06-FK12)**
 
-|**Châssis**|**Débit d’air (m**<sup>**3**</sup>**/h [**|**cfm])**|**Niveau sonore dB(A)**|||
-|---|---|---|---|---|---|
-||**Ventilateur du**<br>**radiateur**|**Ventilateur**<br>**supérieur/de porte**|**Vitesse du ventila-**<br>**teur à 40 %**|**Vitesse du ventila-**<br>**teur à 80 %**|**Vitesse du ventila-**<br>**teur à 100 %**|
-|FK06|280 (165)|–|46|57|62|
-|FK07|280 (165)|–|50|64|71|
-|FK08|370 (218)|–|54|65|71|
-|FK09|638 (375)|144 (85)|57|73|77|
-|FK10|638 (375)|204 (120)|57|72|79|
-|FK11|994 (585)|595 (350)|63|73|79|
-|FK12|1 206 (710)|1 020 (600)|71|75|79|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Châssis</strong></th><th colspan="2"><strong>Débit d’air (m<sup>3</sup>/h [cfm])</strong></th><th colspan="3"><strong>Niveau sonore dB(A)</strong></th></tr>
+<tr><td><strong>Ventilateur du radiateur</strong></td><td><strong>Ventilateur supérieur/de porte</strong></td><td><strong>Vitesse du ventila-teur à 40 %</strong></td><td><strong>Vitesse du ventila-teur à 80 %</strong></td><td><strong>Vitesse du ventila-teur à 100 %</strong></td></tr>
+<tr><td>FK06</td><td>280 (165)</td><td>–</td><td>46</td><td>57</td><td>62</td></tr>
+<tr><td>FK07</td><td>280 (165)</td><td>–</td><td>50</td><td>64</td><td>71</td></tr>
+<tr><td>FK08</td><td>370 (218)</td><td>–</td><td>54</td><td>65</td><td>71</td></tr>
+<tr><td>FK09</td><td>638 (375)</td><td>144 (85)</td><td>57</td><td>73</td><td>77</td></tr>
+<tr><td>FK10</td><td>638 (375)</td><td>204 (120)</td><td>57</td><td>72</td><td>79</td></tr>
+<tr><td>FK11</td><td>994 (585)</td><td>595 (350)</td><td>63</td><td>73</td><td>79</td></tr>
+<tr><td>FK12</td><td>1 206 (710)</td><td>1 020 (600)</td><td>71</td><td>75</td><td>79</td></tr>
+</table>
+</div>
 
 **Tableau 46: Débit d’air et niveaux sonores pour châssis IP54/UL type 12 (FB09-FB12)**
 
-|**Châssis**|**Débit d’air (m**<sup>**3**</sup>**/h [**|**cfm])**|**Niveau sonore dB(A)**|||
-|---|---|---|---|---|---|
-||**Ventilateur du**<br>**radiateur**|**Ventilateur**<br>**supérieur/de porte**|**Vitesse du ventila-**<br>**teur à 40 %**|**Vitesse du ventila-**<br>**teur à 80 %**|**Vitesse du ventila-**<br>**teur à 100 %**|
-|FB09|638 (375)|144 (85)|57|73|77|
-|FB10|638 (375)|204 (120)|57|72|79|
-|FB11|994 (585)|595 (350)|63|73|79|
-|FB12|1 206 (710)|1 020 (600)|71|75|79|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Châssis</strong></th><th colspan="2"><strong>Débit d’air (m<sup>3</sup>/h [cfm])</strong></th><th colspan="3"><strong>Niveau sonore dB(A)</strong></th></tr>
+<tr><td><strong>Ventilateur du radiateur</strong></td><td><strong>Ventilateur supérieur/de porte</strong></td><td><strong>Vitesse du ventila-teur à 40 %</strong></td><td><strong>Vitesse du ventila-teur à 80 %</strong></td><td><strong>Vitesse du ventila-teur à 100 %</strong></td></tr>
+<tr><td>FB09</td><td>638 (375)</td><td>144 (85)</td><td>57</td><td>73</td><td>77</td></tr>
+<tr><td>FB10</td><td>638 (375)</td><td>204 (120)</td><td>57</td><td>72</td><td>79</td></tr>
+<tr><td>FB11</td><td>994 (585)</td><td>595 (350)</td><td>63</td><td>73</td><td>79</td></tr>
+<tr><td>FB12</td><td>1 206 (710)</td><td>1 020 (600)</td><td>71</td><td>75</td><td>79</td></tr>
+</table>
+</div>
 
 <span id="page-76"></span>

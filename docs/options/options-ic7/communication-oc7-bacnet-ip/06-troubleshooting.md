@@ -26,15 +26,18 @@ There are 2 LEDs (X1/X2 and ST) on the top right corner of the control panel. Th
 
 **Table 41: Fieldbus Indicator LED Functions**
 
-|**LED indication**||**Description**|
-|---|---|---|
-|**Network status (X1/X2)**|**BACnet protocol status**<br>**(ST)**||
-|Off|Off|No cable connected.|
-|Green blink|Off|Cable is connected at the drive end.|
-|Green|Off|Cable is connected at the drive and PLC end.|
-|Red|Red blink|Address conflict|
-|Green|Green blink|The master is not polling at the specified rate.|
-|Green|Green|The device is communicating successfully.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>LED indication</strong></th><th rowspan="2"><strong>Description</strong></th></tr>
+<tr><td><strong>Network status (X1/X2)</strong></td><td><strong>BACnet protocol status (ST)</strong></td></tr>
+<tr><td>Off</td><td>Off</td><td>No cable connected.</td></tr>
+<tr><td>Green blink</td><td>Off</td><td>Cable is connected at the drive end.</td></tr>
+<tr><td>Green</td><td>Off</td><td>Cable is connected at the drive and PLC end.</td></tr>
+<tr><td>Red</td><td>Red blink</td><td>Address conflict</td></tr>
+<tr><td>Green</td><td>Green blink</td><td>The master is not polling at the specified rate.</td></tr>
+<tr><td>Green</td><td>Green</td><td>The device is communicating successfully.</td></tr>
+</table>
+</div>
 
 ## 6.3 Occurrences
 
@@ -46,19 +49,25 @@ The occurrences for iC7 BACnet devices are listed in Table 42.
 
 **Table 42: Occurrences in iC7 drives with BACnet/IP**
 
-|**Number**|**Occurrence**|**Configurable**|**Value**|
-|---|---|---|---|
-|1|BACnet Timeout|Yes|l<br>No Response: The event is ignored.<br>l<br>Info: The event is logged in the event log.<br>l<br>Warning: The drive issues a warning.<br>l<br>Warning - Change Control Place: The drive issues a warning,<br>and the control place changes to the selected alternative<br>while the timeout warning is active. The control place changes<br>back to the original control place when the fieldbus process<br>data returns.<br>l<br>Warning - Change Control Place – Persistent: The drive issues<br>a warning, and the control place changes to the selected<br>alternative while the timeout warning is active. The control<br>place requires a reset command to change back to the original<br>control place after the fieldbus process data returns.<br>l<br>Fault, ramp to coast: The drive issues a fault, ramps down, and<br>coasts.<br>l<br>Fault: The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>Occurrence</strong></th><th><strong>Configurable</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>1</td><td>BACnet Timeout</td><td>Yes</td><td>• No Response: The event is ignored.<br>• Info: The event is logged in the event log.<br>• Warning: The drive issues a warning.<br>• Warning - Change Control Place: The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place changes back to the original control place when the fieldbus process data returns.<br>• Warning - Change Control Place – Persistent: The drive issues a warning, and the control place changes to the selected alternative while the timeout warning is active. The control place requires a reset command to change back to the original control place after the fieldbus process data returns.<br>• Fault, ramp to coast: The drive issues a fault, ramps down, and coasts.<br>• Fault: The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 <span id="page-51"></span>
 
 **Table 43: BACnet Timeout Function Parameters**
 
-|**Parameter**<br>**index**|**Parameter name**|**Default**<br>**value**|**Minimum**<br>**value**|**Maximum**<br>**value**|**Description**|
-|---|---|---|---|---|---|
-|10.3.7.2.14|BACnet Connection Timeout|60.00 s|10.00 s|18000.00 s|Set the BACnet timeout value.|
-|10.3.7.2.15|BACnet Timeout Control<br>Place|1|1|4|Select the alternative control place to be<br>used in case of a BACnet timeout.<br>1.<br>Local control<br>2.<br>Fieldbus control<br>3.<br>I/O control<br>4.<br>Advanced control|
-|10.3.7.2.16|BACnet Timeout Response|0|0|6|Select the response to BACnet data time-<br>out.<br>1.<br>Info<br>2.<br>Warning<br>3.<br>Warning - Change Control Place<br>4.<br>Warning - Change Control Place –<br>Persistent<br>5.<br>Fault, ramp to coast<br>6.<br>Fault|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Default value</strong></th><th><strong>Minimum value</strong></th><th><strong>Maximum value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>10.3.7.2.14</td><td>BACnet Connection Timeout</td><td>60.00 s</td><td>10.00 s</td><td>18000.00 s</td><td>Set the BACnet timeout value.</td></tr>
+<tr><td>10.3.7.2.15</td><td>BACnet Timeout Control Place</td><td>1</td><td>1</td><td>4</td><td>Select the alternative control place to be used in case of a BACnet timeout.<br>1. Local control<br>2. Fieldbus control<br>3. I/O control<br>4. Advanced control</td></tr>
+<tr><td>10.3.7.2.16</td><td>BACnet Timeout Response</td><td>0</td><td>0</td><td>6</td><td>Select the response to BACnet data time-out.<br>1. Info<br>2. Warning<br>3. Warning - Change Control Place 4. Warning - Change Control Place – Persistent<br>5. Fault, ramp to coast<br>6. Fault</td></tr>
+</table>
+</div>
 
 ## 6.4 Error Codes
 
@@ -70,40 +79,46 @@ BACnet communication also fails if bus termination is not done properly. Ensure 
 
 **Table 44: BACnet Error Codes**
 
-|**Number**|**BACnet error code**|**Error class category**|**Error code reason**|
-|---|---|---|---|
-|1.|UNKNOWN_OBJECT|Object Class Error Code|Specified objects do not exist in the<br>database.|
-|2.|INVALID_ARRAY_INDEX|Property Class Error Code|Array index is out of range.|
-|3.|INVALID_DATATYPE|Property Class Error Code|Property value datatype does not<br>match the expected type.|
-|4.|PROPERTY_IS_NOT_AN_ARRAY|Property Class Error Code|Attempt to access a property as an ar-<br>ray, but it is not an array.|
-|5.|UNKNOWN_PROPERTY|Property Class Error Code|Property identifier is unknown or un-<br>supported.|
-|6.|VALUE_OUT_OF_RANGE|Property Class Error Code|Value outside the valid range for the<br>property.|
-|7.|WRITE_ACCESS_DENIED|Property Class Error Code|Write access denied for the property.|
-|8.|OUT_OF_MEMORY|Resource Class Error Code|Failed to allocate memory during inter-<br>nal operations.|
-|9.|PASSWORD_FAILURE|Security Class Error Code|The operator’s name and password did<br>not match correctly.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>BACnet error code</strong></th><th><strong>Error class category</strong></th><th><strong>Error code reason</strong></th></tr>
+<tr><td>1.</td><td>UNKNOWN_OBJECT</td><td>Object Class Error Code</td><td>Specified objects do not exist in the database.</td></tr>
+<tr><td>2.</td><td>INVALID_ARRAY_INDEX</td><td>Property Class Error Code</td><td>Array index is out of range.</td></tr>
+<tr><td>3.</td><td>INVALID_DATATYPE</td><td>Property Class Error Code</td><td>Property value datatype does not match the expected type.</td></tr>
+<tr><td>4.</td><td>PROPERTY_IS_NOT_AN_ARRAY</td><td>Property Class Error Code</td><td>Attempt to access a property as an ar-ray, but it is not an array.</td></tr>
+<tr><td>5.</td><td>UNKNOWN_PROPERTY</td><td>Property Class Error Code</td><td>Property identifier is unknown or un-supported.</td></tr>
+<tr><td>6.</td><td>VALUE_OUT_OF_RANGE</td><td>Property Class Error Code</td><td>Value outside the valid range for the property.</td></tr>
+<tr><td>7.</td><td>WRITE_ACCESS_DENIED</td><td>Property Class Error Code</td><td>Write access denied for the property.</td></tr>
+<tr><td>8.</td><td>OUT_OF_MEMORY</td><td>Resource Class Error Code</td><td>Failed to allocate memory during inter-nal operations.</td></tr>
+<tr><td>9.</td><td>PASSWORD_FAILURE</td><td>Security Class Error Code</td><td>The operator’s name and password did not match correctly.</td></tr>
+</table>
+</div>
 
 <span id="page-52"></span>
 
 **Table 44: BACnet Error Codes -** (continued)
 
-|**Number**|**BACnet error code**|**Error class category**|**Error code reason**|
-|---|---|---|---|
-|10.|CONFIGURATION_IN_PROGRESS|Device Class Error Code|Device is being configured; requests<br>temporarily declined.|
-|11.|OPTIONAL_FUNCTIONALITY_NOT_SUP<br>PORTED|Object Class Error Code,<br>Property Class Error Code,<br>Service Class Error Code|Optional functionality required is not<br>supported.|
-|12.|NO_SPACE_TO_WRITE_PROPERTY|Resource Class Error Code|Not enough memory space to write<br>the property.|
-|13.|MISSING_REQUIRED_PARAMETER|Service Class Error Code,<br>Reject Reason Error Code|Missing required parameter for the ex-<br>ecution of the service request.|
-|14.|PARAMETER_OUT_OF_RANGE|Service Class Error Code,<br>Reject Reason Error Code|Parameter value is outside the allow-<br>able range for the service.|
-|15.|ABORT_APPLICATION_EXCEEDED_REP<br>LY_TIME|Abort Reason Error Code|Device failed to respond within the<br>APDU Timeout period.|
-|16.|ABORT_BUFFER_OVERFLOW|Communication Class Error Code,<br>Abort Reason Error Code|Input buffer exceeded capacity either<br>locally or remotely.|
-|17.|ABORT_SEGMENTATION_NOT_SUPPO<br>RTED|Communication Class Error Code|Abort due to unsupported segmenta-<br>tion in PDU.|
-|18.|ABORT_WINDOW_SIZE_OUT_OF_RAN<br>GE|Communication Class Error Code|Window size in segmented request ex-<br>ceeds the acceptable range.|
-|19.|REJECT_UNDEFINED_ENUMERATION|Communication Class Error Code|Reject due to an undefined enumera-<br>tion in the remote device.|
-|20.|CHARACTER_SET_NOT_SUPPORTED|Property Class Error Code, Service Class<br>Error Code|Unsupported character string encoun-<br>tered.|
-|21.|DATATYPE_NOT_SUPPORTED|Property Class Error Code|Data contains an unsupported<br>datatype.|
-|22.|INVALID_TAG|Service Class Error Code, Reject Reason<br>Error Code, Communication Class Error<br>Code|Syntax error encountered in the ser-<br>vice request.|
-|23.|ABORT_INVALID_APDU_IN_THIS_STAT<br>E|Communication Class Error Code|APDU is not expected in the current<br>transaction state.|
-|24.|ABORT_PREEMPTED_BY_HIGHER_PRIO<br>RITY_TASK|Abort Reason Error Code|Transaction aborted to allow higher<br>priority tasks to process.|
-|25.|OTHER|All Class Error Code|This error code is returned for a rea-<br>son other than any of those previously<br>enumerated for this Error Class.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>BACnet error code</strong></th><th><strong>Error class category</strong></th><th><strong>Error code reason</strong></th></tr>
+<tr><td>10.</td><td>CONFIGURATION_IN_PROGRESS</td><td>Device Class Error Code</td><td>Device is being configured; requests temporarily declined.</td></tr>
+<tr><td>11.</td><td>OPTIONAL_FUNCTIONALITY_NOT_SUP PORTED</td><td>Object Class Error Code,<br>Property Class Error Code,<br>Service Class Error Code</td><td>Optional functionality required is not supported.</td></tr>
+<tr><td>12.</td><td>NO_SPACE_TO_WRITE_PROPERTY</td><td>Resource Class Error Code</td><td>Not enough memory space to write the property.</td></tr>
+<tr><td>13.</td><td>MISSING_REQUIRED_PARAMETER</td><td>Service Class Error Code,<br>Reject Reason Error Code</td><td>Missing required parameter for the ex-ecution of the service request.</td></tr>
+<tr><td>14.</td><td>PARAMETER_OUT_OF_RANGE</td><td>Service Class Error Code,<br>Reject Reason Error Code</td><td>Parameter value is outside the allow-able range for the service.</td></tr>
+<tr><td>15.</td><td>ABORT_APPLICATION_EXCEEDED_REP LY_TIME</td><td>Abort Reason Error Code</td><td>Device failed to respond within the APDU Timeout period.</td></tr>
+<tr><td>16.</td><td>ABORT_BUFFER_OVERFLOW</td><td>Communication Class Error Code, Abort Reason Error Code</td><td>Input buffer exceeded capacity either locally or remotely.</td></tr>
+<tr><td>17.</td><td>ABORT_SEGMENTATION_NOT_SUPPO RTED</td><td>Communication Class Error Code</td><td>Abort due to unsupported segmenta-tion in PDU.</td></tr>
+<tr><td>18.</td><td>ABORT_WINDOW_SIZE_OUT_OF_RAN GE</td><td>Communication Class Error Code</td><td>Window size in segmented request ex-ceeds the acceptable range.</td></tr>
+<tr><td>19.</td><td>REJECT_UNDEFINED_ENUMERATION</td><td>Communication Class Error Code</td><td>Reject due to an undefined enumera-tion in the remote device.</td></tr>
+<tr><td>20.</td><td>CHARACTER_SET_NOT_SUPPORTED</td><td>Property Class Error Code, Service Class Error Code</td><td>Unsupported character string encoun-tered.</td></tr>
+<tr><td>21.</td><td>DATATYPE_NOT_SUPPORTED</td><td>Property Class Error Code</td><td>Data contains an unsupported datatype.</td></tr>
+<tr><td>22.</td><td>INVALID_TAG</td><td>Service Class Error Code, Reject Reason Error Code, Communication Class Error Code</td><td>Syntax error encountered in the ser-vice request.</td></tr>
+<tr><td>23.</td><td>ABORT_INVALID_APDU_IN_THIS_STAT E</td><td>Communication Class Error Code</td><td>APDU is not expected in the current transaction state.</td></tr>
+<tr><td>24.</td><td>ABORT_PREEMPTED_BY_HIGHER_PRIO RITY_TASK</td><td>Abort Reason Error Code</td><td>Transaction aborted to allow higher priority tasks to process.</td></tr>
+<tr><td>25.</td><td>OTHER</td><td>All Class Error Code</td><td>This error code is returned for a rea-son other than any of those previously enumerated for this Error Class.</td></tr>
+</table>
+</div>
 
 ## 6.5 Diagnostic Counters
 
@@ -119,13 +134,16 @@ iC7 Series BACnet/IP > Operating Guide > Troubleshooting
 
 **Table 45: BACnet Diagnostic Counters**
 
-|**Parameter index**<br>**number**|**Parameter name**|**Minimum value**|**Maximum value**|**Description**|
-|---|---|---|---|---|
-|10.3.7.1.1|Total Messages|0|4.29E+09|Total count of all messages processed (Rx<br>+ Tx). This counter increases by 1 for every<br>message, whether it is transmitted or re-<br>ceived.|
-|10.3.7.1.2|Transmitted<br>Messages|0|4.29E+09|Total count of all transmitted messages.<br>This counter increases by 1 for every trans-<br>mitted message.|
-|10.3.7.1.3|Received Messages|0|4.29E+09|Total count of all received messages. This<br>counter increases by 1 for every received<br>message.|
-|10.3.7.1.4|Valid Received<br>Messages|0|4.29E+09|Count of received messages that passed<br>validation. This counter increases if the re-<br>ceived message is valid.|
-|10.3.7.1.5|Invalid Received<br>Messages|0|4.29E+09|Count of received messages that failed vali-<br>dation. This counter increases by 1 if the re-<br>ceived message is invalid.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter index number</strong></th><th><strong>Parameter name</strong></th><th><strong>Minimum value</strong></th><th><strong>Maximum value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>10.3.7.1.1</td><td>Total Messages</td><td>0</td><td>4.29E+09</td><td>Total count of all messages processed (Rx + Tx). This counter increases by 1 for every message, whether it is transmitted or re-ceived.</td></tr>
+<tr><td>10.3.7.1.2</td><td>Transmitted Messages</td><td>0</td><td>4.29E+09</td><td>Total count of all transmitted messages. This counter increases by 1 for every trans-mitted message.</td></tr>
+<tr><td>10.3.7.1.3</td><td>Received Messages</td><td>0</td><td>4.29E+09</td><td>Total count of all received messages. This counter increases by 1 for every received message.</td></tr>
+<tr><td>10.3.7.1.4</td><td>Valid Received Messages</td><td>0</td><td>4.29E+09</td><td>Count of received messages that passed validation. This counter increases if the re-ceived message is valid.</td></tr>
+<tr><td>10.3.7.1.5</td><td>Invalid Received Messages</td><td>0</td><td>4.29E+09</td><td>Count of received messages that failed vali-dation. This counter increases by 1 if the re-ceived message is invalid.</td></tr>
+</table>
+</div>
 
 <span id="page-54"></span>
 

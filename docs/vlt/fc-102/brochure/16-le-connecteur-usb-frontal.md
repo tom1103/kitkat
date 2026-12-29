@@ -508,25 +508,29 @@ Le variateur de fréquence est protégé contre les défauts de mise à la terre
 
 ## [T2] 3 x 200-240 V AC
 
-|||**Surcharge normale (1**||**10 % 1 min/**|**10 min)**|||**Taille d f**|**e coffret**||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Code**<br>|**Courant**<br>|**de sortie**<br>|**Puissance**<br>**’**|**de sortie**<br>|**Courant**<br>**’**|**Perte de**<br>**puissance**|**Indice de protection [CEI/U**|||**L]**|
-|**de type**|**(3 x 20**|**-240 V)**|**darbre**|**ypique**|**dentrée continu**|<br>**estimée**|**IP20**|**IP21**|**IP55**|**IP66**|
-|**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**208 V**|**Hp à**<br>**230 V**|**[A]**|**[W]**|**Châssis**|**Type 1**|**Type 12**|**Type 4X**|
-|**P1K1**|6,6|7,3|1,1|1,5|5,9|63|**A2**|**A2***|**A4/A5****|**A4/A5****|
-|**P1K5**|7,5|8,3|1,5|2|6,8|82|**A2**|**A2***|**A4/A5****|**A4/A5****|
-|**P2K2**|10,6|11,7|2,2|3|9,5|116|**A2**|**A2***|**A4/A5****|**A4/A5****|
-|**P3K0**|12,5|13,8|3|4|11,3|155|**A3**|**A3***|**A5**|**A5**|
-|**P3K7**|16,7|18,4|3,7|5|15,0|185|**A3**|**A3***|**A5**|**A5**|
-|**P5K5**|24,2|26,6|5,5|7,5|22,0|310|**B3**|**B1**|**B1**|**B1**|
-|**P7K5**|30,8|33,9|7,5|10|28,0|310|**B3**|**B1**|**B1**|**B1**|
-|**P11K**|46,2|50,8|11|15|42,0|514|**B3**|**B1**|**B1**|**B1**|
-|**P15K**|59,4|65,3|15|20|54,0|602|**B4**|**B2**|**B2**|**B2**|
-|**P18K**|74,8|82,3|18,5|25|68,0|737|**B4**|**C1**|**C1**|**C1**|
-|**P22K**|88|96,8|22|30|80,0|845|**C3**|**C1**|**C1**|**C1**|
-|**P30K**|115|127|30|40|104,0|1140|**C3**|**C1**|**C1**|**C1**|
-|**P37K**|143|157|37|50|130,0|1353|**C4**|**C2**|**C2**|**C2**|
-|**P45K**|170|187|45|60|154,0|1636|**C4**|**C2**|**C2**|**C2**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="11"><strong>[T2] 3 x 200-240 V AC</strong></th></tr>
+<tr><td colspan="7"><strong>Surcharge normale (110 % 1 min/10 min)</strong></td><td colspan="4"><strong>Taille de coﬀret</strong></td></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td rowspan="2" colspan="2"><strong>Courant de sortie</strong><br><strong>(3 x 200-240 V)</strong></td><td rowspan="2" colspan="2"><strong>Puissance de sortie d’arbre typique</strong></td><td rowspan="2"><strong>Courant d’entrée continu</strong></td><td rowspan="2"><strong>Perte de puissance estimée</strong></td><td colspan="4"><strong>Indice de protection [CEI/UL]</strong></td></tr>
+<tr><td><strong>IP20</strong></td><td><strong>IP21</strong></td><td><strong>IP55</strong></td><td><strong>IP66</strong></td></tr>
+<tr><td><strong>FC-102</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>kW à 208 V</strong></td><td><strong>Hp à 230 V</strong></td><td><strong>[A]</strong></td><td><strong>[W]</strong></td><td><strong>Châssis</strong></td><td><strong>Type 1</strong></td><td><strong>Type 12</strong></td><td><strong>Type 4X</strong></td></tr>
+<tr><td><strong>P1K1</strong></td><td>6,6</td><td>7,3</td><td>1,1</td><td>1,5</td><td>5,9</td><td>63</td><td><strong>A2</strong></td><td><strong>A2*</strong></td><td><strong>A4/A5**</strong></td><td><strong>A4/A5**</strong></td></tr>
+<tr><td><strong>P1K5</strong></td><td>7,5</td><td>8,3</td><td>1,5</td><td>2</td><td>6,8</td><td>82</td><td><strong>A2</strong></td><td><strong>A2*</strong></td><td><strong>A4/A5**</strong></td><td><strong>A4/A5**</strong></td></tr>
+<tr><td><strong>P2K2</strong></td><td>10,6</td><td>11,7</td><td>2,2</td><td>3</td><td>9,5</td><td>116</td><td><strong>A2</strong></td><td><strong>A2*</strong></td><td><strong>A4/A5**</strong></td><td><strong>A4/A5**</strong></td></tr>
+<tr><td><strong>P3K0</strong></td><td>12,5</td><td>13,8</td><td>3</td><td>4</td><td>11,3</td><td>155</td><td><strong>A3</strong></td><td><strong>A3*</strong></td><td><strong>A5</strong></td><td><strong>A5</strong></td></tr>
+<tr><td><strong>P3K7</strong></td><td>16,7</td><td>18,4</td><td>3,7</td><td>5</td><td>15,0</td><td>185</td><td><strong>A3</strong></td><td><strong>A3*</strong></td><td><strong>A5</strong></td><td><strong>A5</strong></td></tr>
+<tr><td><strong>P5K5</strong></td><td>24,2</td><td>26,6</td><td>5,5</td><td>7,5</td><td>22,0</td><td>310</td><td><strong>B3</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td></tr>
+<tr><td><strong>P7K5</strong></td><td>30,8</td><td>33,9</td><td>7,5</td><td>10</td><td>28,0</td><td>310</td><td><strong>B3</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td></tr>
+<tr><td><strong>P11K</strong></td><td>46,2</td><td>50,8</td><td>11</td><td>15</td><td>42,0</td><td>514</td><td><strong>B3</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td></tr>
+<tr><td><strong>P15K</strong></td><td>59,4</td><td>65,3</td><td>15</td><td>20</td><td>54,0</td><td>602</td><td><strong>B4</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td></tr>
+<tr><td><strong>P18K</strong></td><td>74,8</td><td>82,3</td><td>18,5</td><td>25</td><td>68,0</td><td>737</td><td><strong>B4</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td></tr>
+<tr><td><strong>P22K</strong></td><td>88</td><td>96,8</td><td>22</td><td>30</td><td>80,0</td><td>845</td><td><strong>C3</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td></tr>
+<tr><td><strong>P30K</strong></td><td>115</td><td>127</td><td>30</td><td>40</td><td>104,0</td><td>1140</td><td><strong>C3</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td></tr>
+<tr><td><strong>P37K</strong></td><td>143</td><td>157</td><td>37</td><td>50</td><td>130,0</td><td>1353</td><td><strong>C4</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td></tr>
+<tr><td><strong>P45K</strong></td><td>170</td><td>187</td><td>45</td><td>60</td><td>154,0</td><td>1636</td><td><strong>C4</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td></tr>
+</table>
+</div>
 
 * Nécessite un kit IP21/de type 1. Disponible en Amérique du Nord uniquement.
 
@@ -534,102 +538,122 @@ Le variateur de fréquence est protégé contre les défauts de mise à la terre
 
 ## [T4] 3 x 380-480 V AC
 
-|**Code**<br>**d**||**S**<br>**Courant**<br>|**urcharge n**<br>**de sortie**<br>|**ormale (110**<br>|**% 1 min/10**<br>**Puissance**<br>**d’b**|**min)**<br>**de sortie**<br>**i**|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**In**<br>|**Taille d f**<br>**dice de prot**<br>|**e coffret**<br>**ection [CEI/U**<br>|**L]**<br>|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**e type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-480 V)**|**arre**|**ypque**|**continu**|**estimée**|**IP20**|**IP21**|**IP55**|**IP66**|
-|**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**400 V**|**Hp à**<br>**460 V**|**[A] à**<br>**400 V**|**[W]**|**Châssis**|**Type 1**|**Type 12**|**Type 4X**|
-|**P1K1**|3|3,3|2,7|3|1,1|1,5|2,7|58|**A2**|**A2**|**A4/A5**|**A4/A5**|
-|**P1K5**|4,1|4,5|3,4|3,7|1,5|2|3,7|62|**A2**|**A2**|**A4/A5**|**A4/A5**|
-|**P2K2**|5,6|6,2|4,8|5,3|2,2|3|5,0|88|**A2**|**A2**|**A4/A5**|**A4/A5**|
-|**P3K0**|7,2|7,9|6,3|6,9|3|4|6,5|116|**A2**|**A2**|**A4/A5**|**A4/A5**|
-|**P4K0**|10|11|8,2|9|4|5|9,0|124|**A2**|**A2**|**A4/A5**|**A4/A5**|
-|**P5K5**|13|14,3|11|12,1|5,5|7,5|11,7|187|**A3**|**A3**|**A5**|**A5**|
-|**P7K5**|16|17,6|14,5|16|7,5|10|14,4|225|**A3**|**A3**|**A5**|**A5**|
-|**P11K**|24|26,4|21|23,1|11|15|22,0|392|**B3**|**B1**|**B1**|**B1**|
-|**P15K**|32|35,2|27|29,7|15|20|29,0|392|**B3**|**B1**|**B1**|**B1**|
-|**P18K**|37,5|41,3|34|37,4|18,5|25|34,0|465|**B3**|**B1**|**B1**|**B1**|
-|**P22K**|44|48,4|40|44|22|30|40,0|525|**B4**|**B2**|**B2**|**B2**|
-|**P30K**|61|67,1|52|61,6|30|40|55,0|739|**B4**|**B2**|**B2**|**B2**|
-|**P37K**|73|80,3|65|71,5|37|50|66,0|698|**B4**|**C1**|**C1**|**C1**|
-|**P45K**|90|99|80|88|45|60|82,0|843|**C3**|**C1**|**C1**|**C1**|
-|**P55K**|106|117|105|116|55|75|96,0|1083|**C3**|**C1**|**C1**|**C1**|
-|**P75K**|147|162|130|143|75|100|133|1384|**C4**|**C2**|**C2**|**C2**|
-|**P90K**|177|195|160|176|90|125|161|1474|**C4**|**C2**|**C2**|**C2**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="9"><strong>Surcharge normale (110 % 1 min/10 min)</strong></th><th colspan="4"><strong>Taille de coﬀret</strong></th></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td colspan="4"><strong>Courant de sortie</strong></td><td rowspan="2" colspan="2"><strong>Puissance de sortie d’arbre typique</strong></td><td rowspan="2"><strong>Courant d’entrée continu</strong></td><td rowspan="2"><strong>Perte de puissance estimée</strong></td><td colspan="4"><strong>Indice de protection [CEI/UL]</strong></td></tr>
+<tr><td colspan="2"><strong>(3 x 380-440 V)</strong></td><td colspan="2"><strong>(3 x 441-480 V)</strong></td><td><strong>IP20</strong></td><td><strong>IP21</strong></td><td><strong>IP55</strong></td><td><strong>IP66</strong></td></tr>
+<tr><td><strong>FC-102</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>kW à 400 V</strong></td><td><strong>Hp à 460 V</strong></td><td><strong>[A] à 400 V</strong></td><td><strong>[W]</strong></td><td><strong>Châssis</strong></td><td><strong>Type 1</strong></td><td><strong>Type 12</strong></td><td><strong>Type 4X</strong></td></tr>
+<tr><td><strong>P1K1</strong></td><td>3</td><td>3,3</td><td>2,7</td><td>3</td><td>1,1</td><td>1,5</td><td>2,7</td><td>58</td><td><strong>A2</strong></td><td><strong>A2</strong></td><td><strong>A4/A5</strong></td><td><strong>A4/A5</strong></td></tr>
+<tr><td><strong>P1K5</strong></td><td>4,1</td><td>4,5</td><td>3,4</td><td>3,7</td><td>1,5</td><td>2</td><td>3,7</td><td>62</td><td><strong>A2</strong></td><td><strong>A2</strong></td><td><strong>A4/A5</strong></td><td><strong>A4/A5</strong></td></tr>
+<tr><td><strong>P2K2</strong></td><td>5,6</td><td>6,2</td><td>4,8</td><td>5,3</td><td>2,2</td><td>3</td><td>5,0</td><td>88</td><td><strong>A2</strong></td><td><strong>A2</strong></td><td><strong>A4/A5</strong></td><td><strong>A4/A5</strong></td></tr>
+<tr><td><strong>P3K0</strong></td><td>7,2</td><td>7,9</td><td>6,3</td><td>6,9</td><td>3</td><td>4</td><td>6,5</td><td>116</td><td><strong>A2</strong></td><td><strong>A2</strong></td><td><strong>A4/A5</strong></td><td><strong>A4/A5</strong></td></tr>
+<tr><td><strong>P4K0</strong></td><td>10</td><td>11</td><td>8,2</td><td>9</td><td>4</td><td>5</td><td>9,0</td><td>124</td><td><strong>A2</strong></td><td><strong>A2</strong></td><td><strong>A4/A5</strong></td><td><strong>A4/A5</strong></td></tr>
+<tr><td><strong>P5K5</strong></td><td>13</td><td>14,3</td><td>11</td><td>12,1</td><td>5,5</td><td>7,5</td><td>11,7</td><td>187</td><td><strong>A3</strong></td><td><strong>A3</strong></td><td><strong>A5</strong></td><td><strong>A5</strong></td></tr>
+<tr><td><strong>P7K5</strong></td><td>16</td><td>17,6</td><td>14,5</td><td>16</td><td>7,5</td><td>10</td><td>14,4</td><td>225</td><td><strong>A3</strong></td><td><strong>A3</strong></td><td><strong>A5</strong></td><td><strong>A5</strong></td></tr>
+<tr><td><strong>P11K</strong></td><td>24</td><td>26,4</td><td>21</td><td>23,1</td><td>11</td><td>15</td><td>22,0</td><td>392</td><td><strong>B3</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td></tr>
+<tr><td><strong>P15K</strong></td><td>32</td><td>35,2</td><td>27</td><td>29,7</td><td>15</td><td>20</td><td>29,0</td><td>392</td><td><strong>B3</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td></tr>
+<tr><td><strong>P18K</strong></td><td>37,5</td><td>41,3</td><td>34</td><td>37,4</td><td>18,5</td><td>25</td><td>34,0</td><td>465</td><td><strong>B3</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td></tr>
+<tr><td><strong>P22K</strong></td><td>44</td><td>48,4</td><td>40</td><td>44</td><td>22</td><td>30</td><td>40,0</td><td>525</td><td><strong>B4</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td></tr>
+<tr><td><strong>P30K</strong></td><td>61</td><td>67,1</td><td>52</td><td>61,6</td><td>30</td><td>40</td><td>55,0</td><td>739</td><td><strong>B4</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td></tr>
+<tr><td><strong>P37K</strong></td><td>73</td><td>80,3</td><td>65</td><td>71,5</td><td>37</td><td>50</td><td>66,0</td><td>698</td><td><strong>B4</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td></tr>
+<tr><td><strong>P45K</strong></td><td>90</td><td>99</td><td>80</td><td>88</td><td>45</td><td>60</td><td>82,0</td><td>843</td><td><strong>C3</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td></tr>
+<tr><td><strong>P55K</strong></td><td>106</td><td>117</td><td>105</td><td>116</td><td>55</td><td>75</td><td>96,0</td><td>1083</td><td><strong>C3</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td></tr>
+<tr><td><strong>P75K</strong></td><td>147</td><td>162</td><td>130</td><td>143</td><td>75</td><td>100</td><td>133</td><td>1384</td><td><strong>C4</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td></tr>
+<tr><td><strong>P90K</strong></td><td>177</td><td>195</td><td>160</td><td>176</td><td>90</td><td>125</td><td>161</td><td>1474</td><td><strong>C4</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td></tr>
+</table>
+</div>
 
 <span id="page-50"></span>
 
 ## [T6] 3 x 525-600 V CA
 
-|||**Surcharge normale (1**||**10 % 1 min/**|**10 min)**|||**Taille d f**|**e coffret**||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Code**<br>|**Courant**<br>|**de sortie**<br>|**Puissance**<br>|**de sortie**<br>|**Courant**<br>|**Perte de**<br>**uissance**|**Indice de protection [CEI/U**|||**L]**|
-|**de type**|**(3 x 52**|**5-600 V)**|**d’arbre typique**||**d’entrée continu**|**p**<br>**estimée**|**IP20**|**IP21**|**IP55**|**IP66**|
-|**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**575 V**|**Hp à**<br>**575 V**|**[A]**|**[W]**|**Châssis**|**Type 1**|**Type 12**|**Type 4X**|
-|**P1K1**|2,4|2,6|1,1|1,5|2,4|50|**A3**|**A3**|**A5**|**A5**|
-|**P1K5**|2,7|3|1,5|2|2,7|65|**A3**|**A3**|**A5**|**A5**|
-|**P2K2**|3,9|4,3|2,2|3|4,1|92|**A3**|**A3**|**A5**|**A5**|
-|**P3K0**|4,9|5,4|3|4|5,2|122|**A3**|**A3**|**A5**|**A5**|
-|**P4K0**|6,1|6,7|4|5|5,8|145|**A3**|**A3**|**A5**|**A5**|
-|**P5K5**|9|9,9|5,5|7,5|8,6|195|**A3**|**A3**|**A5**|**A5**|
-|**P7K5**|11|12,1|7,5|10|10,4|261|**A3**|**A3**|**A5**|**A5**|
-|**P11K**|18|20|11|15|17,2|300|**B3**|**B1**|**B1**|**B1**|
-|**P15K**|22|24|15|20|20,9|300|**B3**|**B1**|**B1**|**B1**|
-|**P18K**|27|30|18,5|25|25,4|370|**B3**|**B1**|**B1**|**B1**|
-|**P22K**|34|37|22|30|32,7|440|**B4**|**B2**|**B2**|**B2**|
-|**P30K**|41|45|30|40|39,0|600|**B4**|**B2**|**B2**|**B2**|
-|**P37K**|52|57|37|50|49,0|740|**B4**|**C1**|**C1**|**C1**|
-|**P45K**|62|68|45|60|59,0|900|**C3**|**C1**|**C1**|**C1**|
-|**P55K**|83|91|55|75|78,9|1100|**C3**|**C1**|**C1**|**C1**|
-|**P75K**|100|110|75|100|95,3|1500|**C4**|**C2**|**C2**|**C2**|
-|**P90K**|131|144|90|125|124,3|1800|**C4**|**C2**|**C2**|**C2**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="7"><strong>Surcharge normale (110 % 1 min/10 min)</strong></th><th colspan="4"><strong>Taille de coﬀret</strong></th></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td rowspan="2" colspan="2"><strong>Courant de sortie</strong><br><strong>(3 x 525-600 V)</strong></td><td rowspan="2" colspan="2"><strong>Puissance de sortie d’arbre typique</strong></td><td rowspan="2"><strong>Courant d’entrée continu</strong></td><td rowspan="2"><strong>Perte de puissance estimée</strong></td><td colspan="4"><strong>Indice de protection [CEI/UL]</strong></td></tr>
+<tr><td><strong>IP20</strong></td><td><strong>IP21</strong></td><td><strong>IP55</strong></td><td><strong>IP66</strong></td></tr>
+<tr><td><strong>FC-102</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>kW à 575 V</strong></td><td><strong>Hp à 575 V</strong></td><td><strong>[A]</strong></td><td><strong>[W]</strong></td><td><strong>Châssis</strong></td><td><strong>Type 1</strong></td><td><strong>Type 12</strong></td><td><strong>Type 4X</strong></td></tr>
+<tr><td><strong>P1K1</strong></td><td>2,4</td><td>2,6</td><td>1,1</td><td>1,5</td><td>2,4</td><td>50</td><td><strong>A3</strong></td><td><strong>A3</strong></td><td><strong>A5</strong></td><td><strong>A5</strong></td></tr>
+<tr><td><strong>P1K5</strong></td><td>2,7</td><td>3</td><td>1,5</td><td>2</td><td>2,7</td><td>65</td><td><strong>A3</strong></td><td><strong>A3</strong></td><td><strong>A5</strong></td><td><strong>A5</strong></td></tr>
+<tr><td><strong>P2K2</strong></td><td>3,9</td><td>4,3</td><td>2,2</td><td>3</td><td>4,1</td><td>92</td><td><strong>A3</strong></td><td><strong>A3</strong></td><td><strong>A5</strong></td><td><strong>A5</strong></td></tr>
+<tr><td><strong>P3K0</strong></td><td>4,9</td><td>5,4</td><td>3</td><td>4</td><td>5,2</td><td>122</td><td><strong>A3</strong></td><td><strong>A3</strong></td><td><strong>A5</strong></td><td><strong>A5</strong></td></tr>
+<tr><td><strong>P4K0</strong></td><td>6,1</td><td>6,7</td><td>4</td><td>5</td><td>5,8</td><td>145</td><td><strong>A3</strong></td><td><strong>A3</strong></td><td><strong>A5</strong></td><td><strong>A5</strong></td></tr>
+<tr><td><strong>P5K5</strong></td><td>9</td><td>9,9</td><td>5,5</td><td>7,5</td><td>8,6</td><td>195</td><td><strong>A3</strong></td><td><strong>A3</strong></td><td><strong>A5</strong></td><td><strong>A5</strong></td></tr>
+<tr><td><strong>P7K5</strong></td><td>11</td><td>12,1</td><td>7,5</td><td>10</td><td>10,4</td><td>261</td><td><strong>A3</strong></td><td><strong>A3</strong></td><td><strong>A5</strong></td><td><strong>A5</strong></td></tr>
+<tr><td><strong>P11K</strong></td><td>18</td><td>20</td><td>11</td><td>15</td><td>17,2</td><td>300</td><td><strong>B3</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td></tr>
+<tr><td><strong>P15K</strong></td><td>22</td><td>24</td><td>15</td><td>20</td><td>20,9</td><td>300</td><td><strong>B3</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td></tr>
+<tr><td><strong>P18K</strong></td><td>27</td><td>30</td><td>18,5</td><td>25</td><td>25,4</td><td>370</td><td><strong>B3</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td><td><strong>B1</strong></td></tr>
+<tr><td><strong>P22K</strong></td><td>34</td><td>37</td><td>22</td><td>30</td><td>32,7</td><td>440</td><td><strong>B4</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td></tr>
+<tr><td><strong>P30K</strong></td><td>41</td><td>45</td><td>30</td><td>40</td><td>39,0</td><td>600</td><td><strong>B4</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td></tr>
+<tr><td><strong>P37K</strong></td><td>52</td><td>57</td><td>37</td><td>50</td><td>49,0</td><td>740</td><td><strong>B4</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td></tr>
+<tr><td><strong>P45K</strong></td><td>62</td><td>68</td><td>45</td><td>60</td><td>59,0</td><td>900</td><td><strong>C3</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td></tr>
+<tr><td><strong>P55K</strong></td><td>83</td><td>91</td><td>55</td><td>75</td><td>78,9</td><td>1100</td><td><strong>C3</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td><td><strong>C1</strong></td></tr>
+<tr><td><strong>P75K</strong></td><td>100</td><td>110</td><td>75</td><td>100</td><td>95,3</td><td>1500</td><td><strong>C4</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td></tr>
+<tr><td><strong>P90K</strong></td><td>131</td><td>144</td><td>90</td><td>125</td><td>124,3</td><td>1800</td><td><strong>C4</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td></tr>
+</table>
+</div>
 
 ## [T7] 3 x 525-690 V CA
 
-|**Code**<br>**d**||**Courant**<br>|**Surch**<br>**de sortie**<br>|**arge normale**<br>|**(110 % 1 m**<br>**Puissance**<br>**d’b**|**in/10 min)**<br>**de sortie**<br>**i**|**Courant**<br>**d’é i**|**Perte de**<br>**puissance**|**T  f**<br>**Indice d**<br>|**aille de coffr**<br>**e protection**<br>|**fet**<br>**[CEI/UL]**<br>|
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|**e type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**arre**|**ypque**|**entre contnu**|<br>**estimée**|**IP20**|**IP21**|**IP55**|
-|**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**690 V**|**Hp à**<br>**575 V**|**[A] à 690 V**|**[W]**|**Châssis**|**Type 1**|**Type 12**|
-|**P1K1**|2,1|2,3|1,6|1,8|1,1|1,5|1,4|44|**A3**|**-**|**-**|
-|**P1K5**|2,7|3|2,2|2,4|1,5|2|2,0|60|**A3**|**-**|**-**|
-|**P2K2**|3,9|4,3|3,2|3,5|2,2|3|2,9|88|**A3**|**-**|**-**|
-|**P3K0**|4,9|5,4|4,5|5|3|4|4,0|120|**A3**|**-**|**-**|
-|**P4K0**|6,1|6,7|5,5|6,1|4|5|4,9|160|**A3**|**-**|**-**|
-|**P5K5**|9|9,9|7,5|8,3|5,5|7,5|6,7|220|**A3**|**-**|**-**|
-|**P7K5**|11|12,1|10|11|7,5|10|9,0|300|**A3**|**-**|**-**|
-|**P11K**|14|15,4|13|14,3|11|15|15,0|220|**B4**|**B2**|**B2**|
-|**P15K**|19|20,9|18|19,8|15|20|19,5|220|**B4**|**B2**|**B2**|
-|**P18K**|23|25,3|22|24,2|18,5|25|24,0|300|**B4**|**B2**|**B2**|
-|**P22K**|28|30,8|27|29,7|22|30|29,0|370|**B4**|**B2**|**B2**|
-|**P30K**|36|39,6|34|37,4|30|40|36,0|440|**B4**|**B2**|**B2**|
-|**P37K**|43|47,3|41|45,1|37|50|49,0|740|**B4**|**C2**|**C2**|
-|**P45K**|54|59,4|52|57,2|45|60|59,0|900|**C3**|**C2**|**C2**|
-|**P55K**|65|71,5|62|68,2|55|75|71,0|1100|**C3**|**C2**|**C2**|
-|**P75K**|87|95,7|83|91,3|75|100|87,0|1500|**–**|**C2**|**C2**|
-|**P90K**|105|115,5|100|110|90|125|99,0|1800|**–**|**C2**|**C2**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="9"><strong>Surcharge normale (110 % 1 min/10 min)</strong></th><th colspan="3"><strong>Taille de coﬀret</strong></th></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td colspan="4"><strong>Courant de sortie</strong></td><td rowspan="2" colspan="2"><strong>Puissance de sortie d’arbre typique</strong></td><td rowspan="2"><strong>Courant d’entrée continu</strong></td><td rowspan="2"><strong>Perte de puissance estimée</strong></td><td colspan="3"><strong>Indice de protection [CEI/UL]</strong></td></tr>
+<tr><td colspan="2"><strong>(3 x 525-550 V)</strong></td><td colspan="2"><strong>(3 x 551-690 V)</strong></td><td><strong>IP20</strong></td><td><strong>IP21</strong></td><td><strong>IP55</strong></td></tr>
+<tr><td><strong>FC-102</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>kW à 690 V</strong></td><td><strong>Hp à 575 V</strong></td><td><strong>[A] à 690 V</strong></td><td><strong>[W]</strong></td><td><strong>Châssis</strong></td><td><strong>Type 1</strong></td><td><strong>Type 12</strong></td></tr>
+<tr><td><strong>P1K1</strong></td><td>2,1</td><td>2,3</td><td>1,6</td><td>1,8</td><td>1,1</td><td>1,5</td><td>1,4</td><td>44</td><td><strong>A3</strong></td><td><strong>-</strong></td><td><strong>-</strong></td></tr>
+<tr><td><strong>P1K5</strong></td><td>2,7</td><td>3</td><td>2,2</td><td>2,4</td><td>1,5</td><td>2</td><td>2,0</td><td>60</td><td><strong>A3</strong></td><td><strong>-</strong></td><td><strong>-</strong></td></tr>
+<tr><td><strong>P2K2</strong></td><td>3,9</td><td>4,3</td><td>3,2</td><td>3,5</td><td>2,2</td><td>3</td><td>2,9</td><td>88</td><td><strong>A3</strong></td><td><strong>-</strong></td><td><strong>-</strong></td></tr>
+<tr><td><strong>P3K0</strong></td><td>4,9</td><td>5,4</td><td>4,5</td><td>5</td><td>3</td><td>4</td><td>4,0</td><td>120</td><td><strong>A3</strong></td><td><strong>-</strong></td><td><strong>-</strong></td></tr>
+<tr><td><strong>P4K0</strong></td><td>6,1</td><td>6,7</td><td>5,5</td><td>6,1</td><td>4</td><td>5</td><td>4,9</td><td>160</td><td><strong>A3</strong></td><td><strong>-</strong></td><td><strong>-</strong></td></tr>
+<tr><td><strong>P5K5</strong></td><td>9</td><td>9,9</td><td>7,5</td><td>8,3</td><td>5,5</td><td>7,5</td><td>6,7</td><td>220</td><td><strong>A3</strong></td><td><strong>-</strong></td><td><strong>-</strong></td></tr>
+<tr><td><strong>P7K5</strong></td><td>11</td><td>12,1</td><td>10</td><td>11</td><td>7,5</td><td>10</td><td>9,0</td><td>300</td><td><strong>A3</strong></td><td><strong>-</strong></td><td><strong>-</strong></td></tr>
+<tr><td><strong>P11K</strong></td><td>14</td><td>15,4</td><td>13</td><td>14,3</td><td>11</td><td>15</td><td>15,0</td><td>220</td><td><strong>B4</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td></tr>
+<tr><td><strong>P15K</strong></td><td>19</td><td>20,9</td><td>18</td><td>19,8</td><td>15</td><td>20</td><td>19,5</td><td>220</td><td><strong>B4</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td></tr>
+<tr><td><strong>P18K</strong></td><td>23</td><td>25,3</td><td>22</td><td>24,2</td><td>18,5</td><td>25</td><td>24,0</td><td>300</td><td><strong>B4</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td></tr>
+<tr><td><strong>P22K</strong></td><td>28</td><td>30,8</td><td>27</td><td>29,7</td><td>22</td><td>30</td><td>29,0</td><td>370</td><td><strong>B4</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td></tr>
+<tr><td><strong>P30K</strong></td><td>36</td><td>39,6</td><td>34</td><td>37,4</td><td>30</td><td>40</td><td>36,0</td><td>440</td><td><strong>B4</strong></td><td><strong>B2</strong></td><td><strong>B2</strong></td></tr>
+<tr><td><strong>P37K</strong></td><td>43</td><td>47,3</td><td>41</td><td>45,1</td><td>37</td><td>50</td><td>49,0</td><td>740</td><td><strong>B4</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td></tr>
+<tr><td><strong>P45K</strong></td><td>54</td><td>59,4</td><td>52</td><td>57,2</td><td>45</td><td>60</td><td>59,0</td><td>900</td><td><strong>C3</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td></tr>
+<tr><td><strong>P55K</strong></td><td>65</td><td>71,5</td><td>62</td><td>68,2</td><td>55</td><td>75</td><td>71,0</td><td>1100</td><td><strong>C3</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td></tr>
+<tr><td><strong>P75K</strong></td><td>87</td><td>95,7</td><td>83</td><td>91,3</td><td>75</td><td>100</td><td>87,0</td><td>1500</td><td><strong>–</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td></tr>
+<tr><td><strong>P90K</strong></td><td>105</td><td>115,5</td><td>100</td><td>110</td><td>90</td><td>125</td><td>99,0</td><td>1800</td><td><strong>–</strong></td><td><strong>C2</strong></td><td><strong>C2</strong></td></tr>
+</table>
+</div>
 
 <span id="page-51"></span>
 
 ## Encombrement des boîtiers de tailles A, B et C
 
-|**Taille de f**|**coffret**|**A**|**2**|**A**|**3**|**A4**|**A5**|**VLT® HV**<br>**B1**|**AC Drive**<br>**B2**|**B3**|**B4**|**C1**|**C2**|**C3**|**C4**|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Indice de**|**protection [CEI/UL]**|**IP20**<br>**Châssis**|**IP21**<br>**Type 1**|**IP20**<br>**Châssis**|**IP21**<br>**Type 1**|**IP55 / T<br>IP66 / Type 12<br>ype 4X**||**IP21 /**<br>**IP55 / T**<br>**IP66 / T**|**Type 1**<br>**ype 12**<br>**ype 4X**|**IP20 / Châssis**||**IP21 /**<br>**IP55 / T**<br>**IP66 / T**|**Type 1**<br>**ype 12**<br>**ype 4X**|**IP20 / Châssis**||
-||**Hauteur**|268|375|268|375|390|420|480|650|399|520|680|770|550|660|
-||**Hauteur avec plaque de connexion**<br>**à la terre**|374|–|374|–|–|–|–|–|420|595|–|–|630|800|
-||**Largeur**|90|90|130|130|200|242|242|242|165|230|308|370|308|370|
-|**[mm]**|**Largeur avec une option C**|130|130|170|170|–|242|242|242|205|230|308|370|308|370|
-||**Profondeur**|205|207|205|207|175|200|260|260|249|242|310|335|333|333|
-||**Profondeur avec A, option B**|220|222|220|222|175|200|260|260|262|242|310|335|333|333|
-||**Profondeur avec sectionneur secteur**|–|–|–|–|206|224|289|290|–|–|344|378|–|–|
-|**[kg]**|**Poids**|4,9|5,3|6|7|9,7|14,2|23|27|12|23,5|45|64|35|50|
-||**Hauteur**|10,6|14,8|10,6|14,8|15,4|16,6|18,9|25,6|15,8|20,5|26,8|30,4|21,7|26|
-||**Hauteur avec plaque de connexion**<br>**à la terre**|14,8|–|14,8|–|–|–|–|–|16,6|23,5|–|–|24,8|31,5|
-||**Largeur**|3,6|3,6|5,2|5,2|7,9|9,6|9,6|9,6|6,5|9,1|12,2|14,6|12,2|14,6|
-|**[in]**|**Largeur avec une option C**|5,2|5,2|6,7|6,7|–|9,6|9,6|9,6|8,1|9,1|12,2|14,6|12,2|14,6|
-||**Profondeur**|8,1|18,2|8,1|8,2|6,9|7,9|10,3|10,3|9,8|9,6|12,3|13,2|13|13|
-||**Profondeur avec sectionneur secteur**|–|–|–|–|8,2|8,9|11,4|11,5|–|–|13,6|14,9|–|–|
-||**Profondeur avec A, option B**|8,7|8,8|8,7|8,8|6,9|7,9|10,3|10,3|10,4|9,6|12,3|13,2|13|13|
-|**[lb]**|**Poids**|10,8|11,7|14,6|15,5|21,5|31,5|50,7|59,6|26,5|52|99,3|143,3|77,2|110,2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="14"><strong>VLT® HVAC Drive</strong></th></tr>
+<tr><td><strong>Taille de coﬀret</strong></td><td colspan="2"><strong>A2</strong></td><td colspan="2"><strong>A3</strong></td><td><strong>A4</strong></td><td><strong>A5</strong></td><td><strong>B1</strong></td><td><strong>B2</strong></td><td><strong>B3</strong></td><td><strong>B4</strong></td><td><strong>C1</strong></td><td><strong>C2</strong></td><td><strong>C3</strong></td><td><strong>C4</strong></td></tr>
+<tr><td><strong>Indice de protection [CEI/UL]</strong></td><td><strong>IP20 Châssis</strong></td><td><strong>IP21 Type 1</strong></td><td><strong>IP20 Châssis</strong></td><td><strong>IP21 Type 1</strong></td><td colspan="2"><strong>IP55 / Type 12 IP66 / Type 4X</strong></td><td colspan="2"><strong>IP21 / Type 1 IP55 / Type 12 IP66 / Type 4X</strong></td><td colspan="2"><strong>IP20 / Châssis</strong></td><td colspan="2"><strong>IP21 / Type 1 IP55 / Type 12 IP66 / Type 4X</strong></td><td colspan="2"><strong>IP20 / Châssis</strong></td></tr>
+<tr><td><strong>Hauteur</strong></td><td>268</td><td>375</td><td>268</td><td>375</td><td>390</td><td>420</td><td>480</td><td>650</td><td>399</td><td>520</td><td>680</td><td>770</td><td>550</td><td>660</td></tr>
+<tr><td><strong>Hauteur avec plaque de connexion à la terre</strong></td><td>374</td><td>–</td><td>374</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>420</td><td>595</td><td>–</td><td>–</td><td>630</td><td>800</td></tr>
+<tr><td><strong>Largeur</strong></td><td>90</td><td>90</td><td>130</td><td>130</td><td>200</td><td>242</td><td>242</td><td>242</td><td>165</td><td>230</td><td>308</td><td>370</td><td>308</td><td>370</td></tr>
+<tr><td><strong>[mm]</strong><br><strong>Largeur avec une option C</strong></td><td>130</td><td>130</td><td>170</td><td>170</td><td>–</td><td>242</td><td>242</td><td>242</td><td>205</td><td>230</td><td>308</td><td>370</td><td>308</td><td>370</td></tr>
+<tr><td><strong>Profondeur</strong></td><td>205</td><td>207</td><td>205</td><td>207</td><td>175</td><td>200</td><td>260</td><td>260</td><td>249</td><td>242</td><td>310</td><td>335</td><td>333</td><td>333</td></tr>
+<tr><td><strong>Profondeur avec A, option B</strong></td><td>220</td><td>222</td><td>220</td><td>222</td><td>175</td><td>200</td><td>260</td><td>260</td><td>262</td><td>242</td><td>310</td><td>335</td><td>333</td><td>333</td></tr>
+<tr><td><strong>Profondeur avec sectionneur secteur</strong></td><td>–</td><td>–</td><td>–</td><td>–</td><td>206</td><td>224</td><td>289</td><td>290</td><td>–</td><td>–</td><td>344</td><td>378</td><td>–</td><td>–</td></tr>
+<tr><td><strong>[kg] Poids</strong></td><td>4,9</td><td>5,3</td><td>6</td><td>7</td><td>9,7</td><td>14,2</td><td>23</td><td>27</td><td>12</td><td>23,5</td><td>45</td><td>64</td><td>35</td><td>50</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Hauteur</strong></td><td>10,6</td><td>14,8</td><td>10,6</td><td>14,8</td><td>15,4</td><td>16,6</td><td>18,9</td><td>25,6</td><td>15,8</td><td>20,5</td><td>26,8</td><td>30,4</td><td>21,7</td><td>26</td></tr>
+<tr><td><strong>Hauteur avec plaque de connexion</strong><br><strong>à la terre</strong></td><td>14,8</td><td>–</td><td>14,8</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>16,6</td><td>23,5</td><td>–</td><td>–</td><td>24,8</td><td>31,5</td></tr>
+<tr><td><strong>Largeur</strong></td><td>3,6</td><td>3,6</td><td>5,2</td><td>5,2</td><td>7,9</td><td>9,6</td><td>9,6</td><td>9,6</td><td>6,5</td><td>9,1</td><td>12,2</td><td>14,6</td><td>12,2</td><td>14,6</td></tr>
+<tr><td><strong>[in]</strong><br><strong>Largeur avec une option C</strong></td><td>5,2</td><td>5,2</td><td>6,7</td><td>6,7</td><td>–</td><td>9,6</td><td>9,6</td><td>9,6</td><td>8,1</td><td>9,1</td><td>12,2</td><td>14,6</td><td>12,2</td><td>14,6</td></tr>
+<tr><td><strong>Profondeur</strong></td><td>8,1</td><td>18,2</td><td>8,1</td><td>8,2</td><td>6,9</td><td>7,9</td><td>10,3</td><td>10,3</td><td>9,8</td><td>9,6</td><td>12,3</td><td>13,2</td><td>13</td><td>13</td></tr>
+<tr><td><strong>Profondeur avec sectionneur secteur</strong></td><td>–</td><td>–</td><td>–</td><td>–</td><td>8,2</td><td>8,9</td><td>11,4</td><td>11,5</td><td>–</td><td>–</td><td>13,6</td><td>14,9</td><td>–</td><td>–</td></tr>
+<tr><td><strong>Profondeur avec A, option B</strong></td><td>8,7</td><td>8,8</td><td>8,7</td><td>8,8</td><td>6,9</td><td>7,9</td><td>10,3</td><td>10,3</td><td>10,4</td><td>9,6</td><td>12,3</td><td>13,2</td><td>13</td><td>13</td></tr>
+<tr><td><strong>[lb] Poids</strong></td><td>10,8</td><td>11,7</td><td>14,6</td><td>15,5</td><td>21,5</td><td>31,5</td><td>50,7</td><td>59,6</td><td>26,5</td><td>52</td><td>99,3</td><td>143,3</td><td>77,2</td><td>110,2</td></tr>
+</table>
+</div>
 
 ![](_img/p0051-02.png){width=69px}
 
@@ -767,87 +791,108 @@ N’oubliez pas que toutes les combinaisons ne sont pas possibles. Vous obtiendr
 
 ## [T2] 3 x 200-240 V CA
 
-|||**Surcharge normale (1**||**10 % 1 min/10**|**min)**||**T  f**|**aille de coffret**||
-|---|---|---|---|---|---|---|---|---|---|
-|**Code de**<br>**type**|**Courant**<br>**(3 x 20**|**de sortie**<br>**0-240 V)**|**Puissance**<br>**d’arbre t**|**de sortie**<br>**ypique**|**Courant d’entrée**<br>**continu**|**Perte de**<br>**puissance estimée**|**Indice d**<br>**IP20**|**e protection [C**<br>**IP21**|**EI/UL]**<br>**IP54**|
-|**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 208 V**|**HP à 230 V**|**[A]**|**[W]**|**Châssis**|**Type 1**|**Type 12**|
-|**N55K**|190|209|55|75|183|1505|**D3h**|**D1**|**h**|
-|**N75K**|240|264|75|100|231|2398|**D3h**|**D1**|**h**|
-|**N90K**|302|332|90|120|291|2623|**D4h**|**D2**|**h**|
-|**N110**|361|397|110|150|348|3284|**D4h**|**D2**|**h**|
-|**N150**|443|487|150|200|427|4117|**D4h**|**D2**|**h**|
-|**N160**|535|589|160|215|516|5209|**D4h**|**D2**|**h**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="7"><strong>Surcharge normale (110 % 1 min/10 min)</strong></th><th colspan="3"><strong>Taille de coﬀret</strong></th></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td rowspan="2" colspan="2"><strong>Courant de sortie</strong><br><strong>(3 x 200-240 V)</strong></td><td rowspan="2" colspan="2"><strong>Puissance de sortie d’arbre typique</strong></td><td rowspan="2"><strong>Courant d’entrée continu</strong></td><td rowspan="2"><strong>Perte de puissance estimée</strong></td><td colspan="3"><strong>Indice de protection [CEI/UL]</strong></td></tr>
+<tr><td><strong>IP20</strong></td><td><strong>IP21</strong></td><td><strong>IP54</strong></td></tr>
+<tr><td><strong>FC-102</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>kW à 208 V</strong></td><td><strong>HP à 230 V</strong></td><td><strong>[A]</strong></td><td><strong>[W]</strong></td><td><strong>Châssis</strong></td><td><strong>Type 1</strong></td><td><strong>Type 12</strong></td></tr>
+<tr><td><strong>N55K</strong></td><td>190</td><td>209</td><td>55</td><td>75</td><td>183</td><td>1505</td><td><strong>D3h</strong></td><td colspan="2"><strong>D1h</strong></td></tr>
+<tr><td><strong>N75K</strong></td><td>240</td><td>264</td><td>75</td><td>100</td><td>231</td><td>2398</td><td><strong>D3h</strong></td><td colspan="2"><strong>D1h</strong></td></tr>
+<tr><td><strong>N90K</strong></td><td>302</td><td>332</td><td>90</td><td>120</td><td>291</td><td>2623</td><td><strong>D4h</strong></td><td colspan="2"><strong>D2h</strong></td></tr>
+<tr><td><strong>N110</strong></td><td>361</td><td>397</td><td>110</td><td>150</td><td>348</td><td>3284</td><td><strong>D4h</strong></td><td colspan="2"><strong>D2h</strong></td></tr>
+<tr><td><strong>N150</strong></td><td>443</td><td>487</td><td>150</td><td>200</td><td>427</td><td>4117</td><td><strong>D4h</strong></td><td colspan="2"><strong>D2h</strong></td></tr>
+<tr><td><strong>N160</strong></td><td>535</td><td>589</td><td>160</td><td>215</td><td>516</td><td>5209</td><td><strong>D4h</strong></td><td colspan="2"><strong>D2h</strong></td></tr>
+</table>
+</div>
 
 ## [T4] 3 x 380-480 V AC
 
-|**Code**<br>**d t**||**Courant**<br>|**Surch**<br>**de sortie**<br>|**arge normale**<br>|**(110 % 1 min/10**<br>**Puissance**<br>**d’b**|**min)**<br>**de sortie**<br>**i**|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**Ta  f**<br>**Indice d**<br>|**ille de coffr**<br>**e protection**<br>|**fet**<br>**[CEI/UL]**<br>|
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|**e ype**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-480 V)**|**arre**|**ypque**|**continu**|**estimée**|**IP20**|**IP21**|**IP54**|
-|**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 400 V**|**Hp à 460 V**|**[A] à 400 V**|**[W]**|**Châssis**|**Type 1**|**Type 12**|
-|**N110**|212|233|190|209|110|150|204|2559|**D3h**|**D1h/D**|**5h/D6h**|
-|**N132**|260|286|240|264|132|200|251|2954|**D3h**|**D1h/D**|**5h/D6h**|
-|**N160**|315|347|302|332|160|250|304|3770|**D3h**|**D1h/D**|**5h/D6h**|
-|**N200**|395|435|361|397|200|300|381|4116|**D4h**|**D2h/D**|**7h/D8h**|
-|**N250**|480|528|443|487|250|350|463|5137|**D4h**|**D2h/D**|**7h/D8h**|
-|**N315**|588|647|535|588|315|450|567|6674|**D4h**|**D2h/D**|**7h/D8h**|
-|**N355**|658|724|590|649|355|500|634|6928|**E3h**|**E1h**|**E1h**|
-|**N400**|745|820|678|746|400|550|718|8036|**E3h**|**E1h**|**E1h**|
-|**N450**|800|880|730|803|450|600|771|8783|**E3h**|**E1h**|**E1h**|
-|**N500**|880|968|780|858|500|650|848|9473|**E4h**|**E2h**|**E2h**|
-|**N560**|990|1089|890|979|560|750|954|11102|**E4h**|**E2h**|**E2h**|
-|**P500**|880|968|780|858|500|650|848|10162|**–**|**F1/F3**|**F1/F3**|
-|**P560**|990|1089|890|979|560|750|954|11822|**–**|**F1/F3**|**F1/F3**|
-|**P630**|1120|1232|1050|1155|630|900|1079|12512|**–**|**F1/F3**|**F1/F3**|
-|**P710**|1260|1386|1160|1276|710|1000|1214|14674|**–**|**F1/F3**|**F1/F3**|
-|**P800**|1460|1606|1380|1518|800|1200|1407|17293|**–**|**F2/F4**|**F2/F4**|
-|**P1M0**|1720|1892|1530|1683|1000|1350|1658|19278|**–**|**F2/F4**|**F2/F4**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="12"><strong>[T4] 3 x 380-480 V AC</strong></th></tr>
+<tr><td colspan="9"><strong>Surcharge normale (110 % 1 min/10 min)</strong></td><td colspan="3"><strong>Taille de coﬀret</strong></td></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td colspan="4"><strong>Courant de sortie</strong></td><td rowspan="2" colspan="2"><strong>Puissance de sortie d’arbre typique</strong></td><td rowspan="2"><strong>Courant d’entrée continu</strong></td><td rowspan="2"><strong>Perte de puissance estimée</strong></td><td colspan="3"><strong>Indice de protection [CEI/UL]</strong></td></tr>
+<tr><td colspan="2"><strong>(3 x 380-440 V)</strong></td><td colspan="2"><strong>(3 x 441-480 V)</strong></td><td><strong>IP20</strong></td><td><strong>IP21</strong></td><td><strong>IP54</strong></td></tr>
+<tr><td><strong>FC-102</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>kW à 400 V</strong></td><td><strong>Hp à 460 V</strong></td><td><strong>[A] à 400 V</strong></td><td><strong>[W]</strong></td><td><strong>Châssis</strong></td><td><strong>Type 1</strong></td><td><strong>Type 12</strong></td></tr>
+<tr><td><strong>N110</strong></td><td>212</td><td>233</td><td>190</td><td>209</td><td>110</td><td>150</td><td>204</td><td>2559</td><td><strong>D3h</strong></td><td colspan="2"><strong>D1h/D5h/D6h</strong></td></tr>
+<tr><td><strong>N132</strong></td><td>260</td><td>286</td><td>240</td><td>264</td><td>132</td><td>200</td><td>251</td><td>2954</td><td><strong>D3h</strong></td><td colspan="2"><strong>D1h/D5h/D6h</strong></td></tr>
+<tr><td><strong>N160</strong></td><td>315</td><td>347</td><td>302</td><td>332</td><td>160</td><td>250</td><td>304</td><td>3770</td><td><strong>D3h</strong></td><td colspan="2"><strong>D1h/D5h/D6h</strong></td></tr>
+<tr><td><strong>N200</strong></td><td>395</td><td>435</td><td>361</td><td>397</td><td>200</td><td>300</td><td>381</td><td>4116</td><td><strong>D4h</strong></td><td colspan="2"><strong>D2h/D7h/D8h</strong></td></tr>
+<tr><td><strong>N250</strong></td><td>480</td><td>528</td><td>443</td><td>487</td><td>250</td><td>350</td><td>463</td><td>5137</td><td><strong>D4h</strong></td><td colspan="2"><strong>D2h/D7h/D8h</strong></td></tr>
+<tr><td><strong>N315</strong></td><td>588</td><td>647</td><td>535</td><td>588</td><td>315</td><td>450</td><td>567</td><td>6674</td><td><strong>D4h</strong></td><td colspan="2"><strong>D2h/D7h/D8h</strong></td></tr>
+<tr><td><strong>N355</strong></td><td>658</td><td>724</td><td>590</td><td>649</td><td>355</td><td>500</td><td>634</td><td>6928</td><td><strong>E3h</strong></td><td><strong>E1h</strong></td><td><strong>E1h</strong></td></tr>
+<tr><td><strong>N400</strong></td><td>745</td><td>820</td><td>678</td><td>746</td><td>400</td><td>550</td><td>718</td><td>8036</td><td><strong>E3h</strong></td><td><strong>E1h</strong></td><td><strong>E1h</strong></td></tr>
+<tr><td><strong>N450</strong></td><td>800</td><td>880</td><td>730</td><td>803</td><td>450</td><td>600</td><td>771</td><td>8783</td><td><strong>E3h</strong></td><td><strong>E1h</strong></td><td><strong>E1h</strong></td></tr>
+<tr><td><strong>N500</strong></td><td>880</td><td>968</td><td>780</td><td>858</td><td>500</td><td>650</td><td>848</td><td>9473</td><td><strong>E4h</strong></td><td><strong>E2h</strong></td><td><strong>E2h</strong></td></tr>
+<tr><td><strong>N560</strong></td><td>990</td><td>1089</td><td>890</td><td>979</td><td>560</td><td>750</td><td>954</td><td>11102</td><td><strong>E4h</strong></td><td><strong>E2h</strong></td><td><strong>E2h</strong></td></tr>
+<tr><td><strong>P500</strong></td><td>880</td><td>968</td><td>780</td><td>858</td><td>500</td><td>650</td><td>848</td><td>10162</td><td><strong>–</strong></td><td><strong>F1/F3</strong></td><td><strong>F1/F3</strong></td></tr>
+<tr><td><strong>P560</strong></td><td>990</td><td>1089</td><td>890</td><td>979</td><td>560</td><td>750</td><td>954</td><td>11822</td><td><strong>–</strong></td><td><strong>F1/F3</strong></td><td><strong>F1/F3</strong></td></tr>
+<tr><td><strong>P630</strong></td><td>1120</td><td>1232</td><td>1050</td><td>1155</td><td>630</td><td>900</td><td>1079</td><td>12512</td><td><strong>–</strong></td><td><strong>F1/F3</strong></td><td><strong>F1/F3</strong></td></tr>
+<tr><td><strong>P710</strong></td><td>1260</td><td>1386</td><td>1160</td><td>1276</td><td>710</td><td>1000</td><td>1214</td><td>14674</td><td><strong>–</strong></td><td><strong>F1/F3</strong></td><td><strong>F1/F3</strong></td></tr>
+<tr><td><strong>P800</strong></td><td>1460</td><td>1606</td><td>1380</td><td>1518</td><td>800</td><td>1200</td><td>1407</td><td>17293</td><td><strong>–</strong></td><td><strong>F2/F4</strong></td><td><strong>F2/F4</strong></td></tr>
+<tr><td><strong>P1M0</strong></td><td>1720</td><td>1892</td><td>1530</td><td>1683</td><td>1000</td><td>1350</td><td>1658</td><td>19278</td><td><strong>–</strong></td><td><strong>F2/F4</strong></td><td><strong>F2/F4</strong></td></tr>
+</table>
+</div>
 
 <span id="page-55"></span>
 
 ## [T7] 3 x 525-690 V CA
 
-|**Code**<br>||**Courant**|**Surch**<br>**de sortie**|**arge normale**|**(110 % 1 min/10**<br>**Puissance**<br>**’**|**min)**<br>**de sortie**<br>|**Courant**<br>**d’entrée**|**Perte de**<br>**puissance**|**T  f**<br>**Indice d**|**aille de coffr**<br>**e protection**|**fet**<br>**[CEI/UL]**|
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|**de type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**darbre**|**typique**|<br>**continu**|**estimée**|**IP20**|**IP21**|**IP54**|
-|**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 690 V**|**Hp à 575 V**|**[A]**|**[W]**|**Châssis**|**Type 1**|**Type 12**|
-|**N75K**|90|99|86|95|75|75|83|1162|**D3h**|**D1h/D**|**5h/D6h**|
-|**N90K**|113|124|108|119|90|100|104|1428|**D3h**|**D1h/D**|**5h/D6h**|
-|**N110**|137|151|131|144|110|125|126|1740|**D3h**|**D1h/D**|**5h/D6h**|
-|**N132**|162|178|155|171|132|150|149|2101|**D3h**|**D1h/D**|**5h/D6h**|
-|**N160**|201|221|192|211|160|200|185|2649|**D3h**|**D1h/D**|**5h/D6h**|
-|**N200**|253|278|242|266|200|250|233|3074|**D4h**|**D2h/D**|**7h/D8h**|
-|**N250**|303|333|290|319|250|300|279|3723|**D4h**|**D2h/D**|**7h/D8h**|
-|**N315**|360|396|344|378|315|350|332|4465|**D4h**|**D2h/D**|**7h/D8h**|
-|**N400**|418|460|400|440|400|400|385|5028|**D4h**|**D2h/D**|**7h/D8h**|
-|**N450**|470|517|450|495|450|450|434|6062|**E3h**|**E1h**|**E1h**|
-|**N500**|523|575|500|550|500|500|482|6879|**E3h**|**E1h**|**E1h**|
-|**N560**|596|656|570|627|560|600|549|8076|**E3h**|**E1h**|**E1h**|
-|**N630**|630|693|630|693|630|650|607|9208|**E3h**|**E1h**|**E1h**|
-|**N710**|763|839|730|803|710|750|704|10346|**E4h**|**E2h**|**E2h**|
-|**N800**|889|978|850|935|800|950|819|12723|**E4h**|**E2h**|**E2h**|
-|**P710**|763|839|730|803|710|750|704|9212|**–**|**F1/F3**|**F1/F3**|
-|**P800**|889|978|850|935|800|950|819|10659|**–**|**F1/F3**|**F1/F3**|
-|**P900**|988|1087|945|1040|900|1050|911|12080|**–**|**F1/F3**|**F1/F3**|
-|**P1M0**|1108|1219|1060|1166|1000|1150|1022|13305|**–**|**F2/F4**|**F2/F4**|
-|**P1M2**|1317|1449|1260|1386|1200|1350|1214|15865|**–**|**F2/F4**|**F2/F4**|
-|**P1M4**|1479|1627|1415|1557|1400|1550|1364|18173|**–**|**F2/F4**|**F2/F4**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="9"><strong>Surcharge normale (110 % 1 min/10 min)</strong></th><th colspan="3"><strong>Taille de coﬀret</strong></th></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td colspan="4"><strong>Courant de sortie</strong></td><td rowspan="2" colspan="2"><strong>Puissance de sortie d’arbre typique</strong></td><td rowspan="2"><strong>Courant d’entrée continu</strong></td><td rowspan="2"><strong>Perte de puissance estimée</strong></td><td colspan="3"><strong>Indice de protection [CEI/UL]</strong></td></tr>
+<tr><td colspan="2"><strong>(3 x 525-550 V)</strong></td><td colspan="2"><strong>(3 x 551-690 V)</strong></td><td><strong>IP20</strong></td><td><strong>IP21</strong></td><td><strong>IP54</strong></td></tr>
+<tr><td><strong>FC-102</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>kW à 690 V</strong></td><td><strong>Hp à 575 V</strong></td><td><strong>[A]</strong></td><td><strong>[W]</strong></td><td><strong>Châssis</strong></td><td><strong>Type 1</strong></td><td><strong>Type 12</strong></td></tr>
+<tr><td><strong>N75K</strong></td><td>90</td><td>99</td><td>86</td><td>95</td><td>75</td><td>75</td><td>83</td><td>1162</td><td><strong>D3h</strong></td><td colspan="2"><strong>D1h/D5h/D6h</strong></td></tr>
+<tr><td><strong>N90K</strong></td><td>113</td><td>124</td><td>108</td><td>119</td><td>90</td><td>100</td><td>104</td><td>1428</td><td><strong>D3h</strong></td><td colspan="2"><strong>D1h/D5h/D6h</strong></td></tr>
+<tr><td><strong>N110</strong></td><td>137</td><td>151</td><td>131</td><td>144</td><td>110</td><td>125</td><td>126</td><td>1740</td><td><strong>D3h</strong></td><td colspan="2"><strong>D1h/D5h/D6h</strong></td></tr>
+<tr><td><strong>N132</strong></td><td>162</td><td>178</td><td>155</td><td>171</td><td>132</td><td>150</td><td>149</td><td>2101</td><td><strong>D3h</strong></td><td colspan="2"><strong>D1h/D5h/D6h</strong></td></tr>
+<tr><td><strong>N160</strong></td><td>201</td><td>221</td><td>192</td><td>211</td><td>160</td><td>200</td><td>185</td><td>2649</td><td><strong>D3h</strong></td><td colspan="2"><strong>D1h/D5h/D6h</strong></td></tr>
+<tr><td><strong>N200</strong></td><td>253</td><td>278</td><td>242</td><td>266</td><td>200</td><td>250</td><td>233</td><td>3074</td><td><strong>D4h</strong></td><td colspan="2"><strong>D2h/D7h/D8h</strong></td></tr>
+<tr><td><strong>N250</strong></td><td>303</td><td>333</td><td>290</td><td>319</td><td>250</td><td>300</td><td>279</td><td>3723</td><td><strong>D4h</strong></td><td colspan="2"><strong>D2h/D7h/D8h</strong></td></tr>
+<tr><td><strong>N315</strong></td><td>360</td><td>396</td><td>344</td><td>378</td><td>315</td><td>350</td><td>332</td><td>4465</td><td><strong>D4h</strong></td><td colspan="2"><strong>D2h/D7h/D8h</strong></td></tr>
+<tr><td><strong>N400</strong></td><td>418</td><td>460</td><td>400</td><td>440</td><td>400</td><td>400</td><td>385</td><td>5028</td><td><strong>D4h</strong></td><td colspan="2"><strong>D2h/D7h/D8h</strong></td></tr>
+<tr><td><strong>N450</strong></td><td>470</td><td>517</td><td>450</td><td>495</td><td>450</td><td>450</td><td>434</td><td>6062</td><td><strong>E3h</strong></td><td><strong>E1h</strong></td><td><strong>E1h</strong></td></tr>
+<tr><td><strong>N500</strong></td><td>523</td><td>575</td><td>500</td><td>550</td><td>500</td><td>500</td><td>482</td><td>6879</td><td><strong>E3h</strong></td><td><strong>E1h</strong></td><td><strong>E1h</strong></td></tr>
+<tr><td><strong>N560</strong></td><td>596</td><td>656</td><td>570</td><td>627</td><td>560</td><td>600</td><td>549</td><td>8076</td><td><strong>E3h</strong></td><td><strong>E1h</strong></td><td><strong>E1h</strong></td></tr>
+<tr><td><strong>N630</strong></td><td>630</td><td>693</td><td>630</td><td>693</td><td>630</td><td>650</td><td>607</td><td>9208</td><td><strong>E3h</strong></td><td><strong>E1h</strong></td><td><strong>E1h</strong></td></tr>
+<tr><td><strong>N710</strong></td><td>763</td><td>839</td><td>730</td><td>803</td><td>710</td><td>750</td><td>704</td><td>10346</td><td><strong>E4h</strong></td><td><strong>E2h</strong></td><td><strong>E2h</strong></td></tr>
+<tr><td><strong>N800</strong></td><td>889</td><td>978</td><td>850</td><td>935</td><td>800</td><td>950</td><td>819</td><td>12723</td><td><strong>E4h</strong></td><td><strong>E2h</strong></td><td><strong>E2h</strong></td></tr>
+<tr><td><strong>P710</strong></td><td>763</td><td>839</td><td>730</td><td>803</td><td>710</td><td>750</td><td>704</td><td>9212</td><td><strong>–</strong></td><td><strong>F1/F3</strong></td><td><strong>F1/F3</strong></td></tr>
+<tr><td><strong>P800</strong></td><td>889</td><td>978</td><td>850</td><td>935</td><td>800</td><td>950</td><td>819</td><td>10659</td><td><strong>–</strong></td><td><strong>F1/F3</strong></td><td><strong>F1/F3</strong></td></tr>
+<tr><td><strong>P900</strong></td><td>988</td><td>1087</td><td>945</td><td>1040</td><td>900</td><td>1050</td><td>911</td><td>12080</td><td><strong>–</strong></td><td><strong>F1/F3</strong></td><td><strong>F1/F3</strong></td></tr>
+<tr><td><strong>P1M0</strong></td><td>1108</td><td>1219</td><td>1060</td><td>1166</td><td>1000</td><td>1150</td><td>1022</td><td>13305</td><td><strong>–</strong></td><td><strong>F2/F4</strong></td><td><strong>F2/F4</strong></td></tr>
+<tr><td><strong>P1M2</strong></td><td>1317</td><td>1449</td><td>1260</td><td>1386</td><td>1200</td><td>1350</td><td>1214</td><td>15865</td><td><strong>–</strong></td><td><strong>F2/F4</strong></td><td><strong>F2/F4</strong></td></tr>
+<tr><td><strong>P1M4</strong></td><td>1479</td><td>1627</td><td>1415</td><td>1557</td><td>1400</td><td>1550</td><td>1364</td><td>18173</td><td><strong>–</strong></td><td><strong>F2/F4</strong></td><td><strong>F2/F4</strong></td></tr>
+</table>
+</div>
 
 <span id="page-56"></span>
 
 ## Dimensions, boîtier de taille D
 
-|||||||**VLT® HVAC Drive**||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Taille d f**|**e coffret**|**D1h**|**D2h**|**D3h**|**D3h**<sup>**(1)**</sup>|**D4h**|**D4h**<sup>**(1)**</sup>|**D5h**<sup>**(2)**</sup>|**D6h**<sup>**(3)**</sup>|**D7h**<sup>**(4)**</sup>|**D8h**<sup>**(5)**</sup>|
-|**Indice**|**de protection [CEI/UL]**|**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||**IP20 / Châssis**||||**IP21 /**<br>**IP54 / T**|**Type 1**<br>**ype 12**||
-||**Hauteur**|901,0|1107,0|909,0|1027|1122,0|1294|1324,0|1663,0|1978,0|2284,0|
-|**[mm]**|**Largeur**|325,0|420,0|250,0|250,0|350,0|350,0|325,0|325,0|420,0|420,0|
-||**Profondeur**|378,4|378,4|375,0|375,0|375,0|375,0|381,0|381,0|386,0|406,0|
-|**[kg]**|**Poids**|62,0|125,0|62,0|108,0|125,0|179,0|99,0|128,0|185,0|232,0|
-||**Hauteur**|35,5|43,6|35,8|39,6|44,2|50,0|52,1|65,5|77,9|89,9|
-|**[in]**|**Largeur**|12,8|12,8|19,8|9,9|14,8|13,8|12,8|12,8|16,5|16,5|
-||**Profondeur**|14,9|14,9|14,8|14,8|14,8|14,8|15,0|15,0|15,2|16,0|
-|**[lb]**|**Poids**|136,7|275,6|136,7|238,1|275,6|394,6|218,3|282,2|407,9|511,5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"></th><th></th><th colspan="10"><strong>VLT® HVAC Drive</strong></th></tr>
+<tr><td colspan="2"><strong>Taille de coﬀret</strong></td><td></td><td><strong>D1h</strong></td><td><strong>D2h</strong></td><td><strong>D3h</strong></td><td><strong>D3h<sup>(1)</sup></strong></td><td><strong>D4h</strong></td><td><strong>D4h<sup>(1)</sup></strong></td><td><strong>D5h<sup>(2)</sup></strong></td><td><strong>D6h<sup>(3)</sup></strong></td><td><strong>D7h<sup>(4)</sup></strong></td><td><strong>D8h<sup>(5)</sup></strong></td></tr>
+<tr><td colspan="2"><strong>Indice de protection [CEI/UL]</strong></td><td></td><td colspan="2"><strong>IP21 / Type 1 IP54 / Type 12</strong></td><td colspan="4"><strong>IP20 / Châssis</strong></td><td colspan="4"><strong>IP21 / Type 1</strong><br><strong>IP54 / Type 12</strong></td></tr>
+<tr><td rowspan="3"><strong>[mm]</strong></td><td><strong>Hauteur</strong></td><td rowspan="3" colspan="2">901,0 325,0 378,4</td><td rowspan="3">1107,0 420,0 378,4</td><td rowspan="3">909,0 250,0 375,0</td><td rowspan="3">1027 250,0 375,0</td><td rowspan="3">1122,0 350,0 375,0</td><td rowspan="3">1294 350,0 375,0</td><td rowspan="3">1324,0 325,0 381,0</td><td rowspan="3">1663,0 325,0 381,0</td><td rowspan="3">1978,0 420,0 386,0</td><td rowspan="3">2284,0 420,0 406,0</td></tr>
+<tr><td><strong>Largeur</strong></td></tr>
+<tr><td><strong>Profondeur</strong></td></tr>
+<tr><td><strong>[kg]</strong></td><td><strong>Poids</strong></td><td colspan="2">62,0</td><td>125,0</td><td>62,0</td><td>108,0</td><td>125,0</td><td>179,0</td><td>99,0</td><td>128,0</td><td>185,0</td><td>232,0</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td rowspan="3"><strong>[in]</strong></td><td><strong>Hauteur</strong> 35,5</td><td rowspan="3">43,6 12,8 14,9</td><td rowspan="3">35,8 19,8 14,8</td><td rowspan="3">39,6 9,9 14,8</td><td rowspan="3">44,2 14,8 14,8</td><td rowspan="3">50,0 13,8 14,8</td><td rowspan="3">52,1 12,8 15,0</td><td rowspan="3">65,5 12,8 15,0</td><td rowspan="3">77,9 16,5 15,2</td><td rowspan="3">89,9 16,5 16,0</td></tr>
+<tr><td><strong>Largeur</strong> 12,8</td></tr>
+<tr><td><strong>Profondeur</strong> 14,9</td></tr>
+<tr><td><strong>[lb]</strong></td><td><strong>Poids</strong> 136,7</td><td>275,6</td><td>136,7</td><td>238,1</td><td>275,6</td><td>394,6</td><td>218,3</td><td>282,2</td><td>407,9</td><td>511,5</td></tr>
+</table>
+</div>
 
 (1) Dimensions avec bornes régénératrices et de répartition de la charge D5h-D8h peuvent également être configurés avec des bornes régénératrices
 
@@ -863,18 +908,26 @@ D6h et D8h peuvent également accepter un sectionneur secteur
 
 ## Encombrement, boîtiers de tailles E et F
 
-||||||**VLT® HVAC Drive**|||||
-|---|---|---|---|---|---|---|---|---|---|
-|**Châssis**||**E1h**|**E2h**|**E3h**|**E4h**|**F1**|**F2**|**F3**|**F4**|
-|**Indice d**|**e protection [CEI/UL]**|**IP21 / T<br>IP54 / Type 1<br>ype 12**||**IP20 / Châssis**|||**IP21 / T<br>IP54 / Type 1<br>ype 12**|||
-||**Hauteur**|2043,0|2043,0|1578,0|1578,0|2204,0|2204,0|2204,0|2204,0|
-|**[mm]**|**Largeur**|602,0|698,0|506,0|604,0|1400,0|1800,0|2000,0|2400,0|
-||**Profondeur**|513,0|513,0|482,0|482,0|606,0|606,0|606,0|606,0|
-|**[kg]**|**Poids**|295,0|318,0|272,0|295,0|1017,0|1260,0|1318,0|1561,0|
-||**Hauteur**|80,4|80,4|62,1|62,1|86,8|86,8|86,8|86,8|
-|**[in]**|**Largeur**|23,7|27,5|19,9|23,9|55,2|70,9|78,8|94,5|
-||**Profondeur**|20,2|20,2|19,0|19,0|23,9|23,9|23,9|23,9|
-|**[lb]**|**Poids**|650,0|700,0|600,0|650,0|2242,1|2777,9|2905,7|3441,5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"></th><th></th><th colspan="8"><strong>VLT® HVAC Drive</strong></th></tr>
+<tr><td colspan="2"><strong>Châssis</strong></td><td></td><td><strong>E1h</strong></td><td><strong>E2h</strong></td><td><strong>E3h</strong></td><td><strong>E4h</strong></td><td><strong>F1</strong></td><td><strong>F2</strong></td><td><strong>F3</strong></td><td><strong>F4</strong></td></tr>
+<tr><td colspan="2"><strong>Indice de protection [CEI/UL]</strong></td><td></td><td colspan="2"><strong>IP21 / Type 1</strong><br><strong>IP54 / Type 12</strong></td><td colspan="2"><strong>IP20 / Châssis</strong></td><td colspan="4"><strong>IP21 / Type 1</strong><br><strong>IP54 / Type 12</strong></td></tr>
+<tr><td rowspan="3"><strong>[mm]</strong></td><td><strong>Hauteur</strong></td><td rowspan="3" colspan="2">2043,0 602,0 513,0</td><td rowspan="3">2043,0 698,0 513,0</td><td rowspan="3">1578,0 506,0 482,0</td><td rowspan="3">1578,0 604,0 482,0</td><td rowspan="3">2204,0 1400,0 606,0</td><td rowspan="3">2204,0 1800,0 606,0</td><td rowspan="3">2204,0 2000,0 606,0</td><td rowspan="3">2204,0 2400,0 606,0</td></tr>
+<tr><td><strong>Largeur</strong></td></tr>
+<tr><td><strong>Profondeur</strong></td></tr>
+<tr><td><strong>[kg]</strong></td><td><strong>Poids</strong></td><td colspan="2">295,0</td><td>318,0</td><td>272,0</td><td>295,0</td><td>1017,0</td><td>1260,0</td><td>1318,0</td><td>1561,0</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td rowspan="3"><strong>[in]</strong></td><td><strong>Hauteur</strong> 80,4</td><td rowspan="3">80,4 27,5 20,2</td><td rowspan="3">62,1 19,9 19,0</td><td rowspan="3">62,1 23,9 19,0</td><td rowspan="3">86,8 55,2 23,9</td><td rowspan="3">86,8 70,9 23,9</td><td rowspan="3">86,8 78,8 23,9</td><td rowspan="3">86,8 94,5 23,9</td></tr>
+<tr><td><strong>Largeur</strong> 23,7</td></tr>
+<tr><td><strong>Profondeur</strong> 20,2</td></tr>
+<tr><td><strong>[lb]</strong></td><td><strong>Poids</strong> 650,0</td><td>700,0</td><td>600,0</td><td>650,0</td><td>2242,1</td><td>2777,9</td><td>2905,7</td><td>3441,5</td></tr>
+</table>
+</div>
 
 D3h/D4h
 
@@ -892,21 +945,24 @@ F
 
 ## [T4] 6 x 380-480 V CA
 
-||||**Surcharge normale (11**||**0 % 1 min/10 min)**|||||**Taille d f**|**e coffret**||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|||**Courant**|**de sortie**|||||**Perte**<br>|**Indice de protection [CEI/**|||**UL]**|
-|**Code**<br>**de type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-480 V)**|**Puissance**<br>**d’arbre**|**de sortie**<br>**typique**|**Courant**<br>**d’entrée**<br>**continu**|**de**<br>**puis-**<br>**sance**<br>**estimée**|**IP21/Type 1**||**IP54/Type 12**||
-|**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 400 V**|**Hp à 460 V**|**[A] à**<br>**400 V**|**[W]**|**Sans**<br>**options.**|**Avec**<br>**options**|**Sans**<br>**options.**|**Avec**<br>**options**|
-|**P315**|600|660|540|594|315|450|590|6790|**F8**|**F9**|**F8**|**F9**|
-|**P355**|658|724|590|649|355|500|647|7701|**F8**|**F9**|**F8**|**F9**|
-|**P400**|745|820|678|746|400|600|733|8879|**F8**|**F9**|**F8**|**F9**|
-|**P450**|800|880|730|803|450|600|787|9670|**F8**|**F9**|**F8**|**F9**|
-|**P500**|880|968|780|858|500|650|857|10647|**F10**|**F11**|**F10**|**F11**|
-|**P560**|990|1089|890|979|560|750|964|12338|**F10**|**F11**|**F10**|**F11**|
-|**P630**|1120|1232|1050|1155|630|900|1090|13201|**F10**|**F11**|**F10**|**F11**|
-|**P710**|1260|1386|1160|1276|710|1000|1227|15436|**F10**|**F11**|**F10**|**F11**|
-|**P800**|1460|1606|1380|1518|800|1200|1422|18084|**F12**|**F13**|**F12**|**F13**|
-|**P1M0**|1720|1892|1530|1683|1000|1350|1675|20358|**F12**|**F13**|**F12**|**F13**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="9"><strong>Surcharge normale (110 % 1 min/10 min)</strong></th><th colspan="4"><strong>Taille de coﬀret</strong></th></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td colspan="4"><strong>Courant de sortie</strong></td><td rowspan="2" colspan="2"><strong>Puissance de sortie d’arbre typique</strong></td><td rowspan="2"><strong>Courant d’entrée continu</strong></td><td rowspan="2"><strong>Perte de puis-sance estimée</strong></td><td colspan="4"><strong>Indice de protection [CEI/UL]</strong></td></tr>
+<tr><td colspan="2"><strong>(3 x 380-440 V)</strong></td><td colspan="2"><strong>(3 x 441-480 V)</strong></td><td colspan="2"><strong>IP21/Type 1</strong></td><td colspan="2"><strong>IP54/Type 12</strong></td></tr>
+<tr><td><strong>FC-102</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>kW à 400 V</strong></td><td><strong>Hp à 460 V</strong></td><td><strong>[A] à 400 V</strong></td><td><strong>[W]</strong></td><td><strong>Sans options.</strong></td><td><strong>Avec options</strong></td><td><strong>Sans options.</strong></td><td><strong>Avec options</strong></td></tr>
+<tr><td><strong>P315</strong></td><td>600</td><td>660</td><td>540</td><td>594</td><td>315</td><td>450</td><td>590</td><td>6790</td><td><strong>F8</strong></td><td><strong>F9</strong></td><td><strong>F8</strong></td><td><strong>F9</strong></td></tr>
+<tr><td><strong>P355</strong></td><td>658</td><td>724</td><td>590</td><td>649</td><td>355</td><td>500</td><td>647</td><td>7701</td><td><strong>F8</strong></td><td><strong>F9</strong></td><td><strong>F8</strong></td><td><strong>F9</strong></td></tr>
+<tr><td><strong>P400</strong></td><td>745</td><td>820</td><td>678</td><td>746</td><td>400</td><td>600</td><td>733</td><td>8879</td><td><strong>F8</strong></td><td><strong>F9</strong></td><td><strong>F8</strong></td><td><strong>F9</strong></td></tr>
+<tr><td><strong>P450</strong></td><td>800</td><td>880</td><td>730</td><td>803</td><td>450</td><td>600</td><td>787</td><td>9670</td><td><strong>F8</strong></td><td><strong>F9</strong></td><td><strong>F8</strong></td><td><strong>F9</strong></td></tr>
+<tr><td><strong>P500</strong></td><td>880</td><td>968</td><td>780</td><td>858</td><td>500</td><td>650</td><td>857</td><td>10647</td><td><strong>F10</strong></td><td><strong>F11</strong></td><td><strong>F10</strong></td><td><strong>F11</strong></td></tr>
+<tr><td><strong>P560</strong></td><td>990</td><td>1089</td><td>890</td><td>979</td><td>560</td><td>750</td><td>964</td><td>12338</td><td><strong>F10</strong></td><td><strong>F11</strong></td><td><strong>F10</strong></td><td><strong>F11</strong></td></tr>
+<tr><td><strong>P630</strong></td><td>1120</td><td>1232</td><td>1050</td><td>1155</td><td>630</td><td>900</td><td>1090</td><td>13201</td><td><strong>F10</strong></td><td><strong>F11</strong></td><td><strong>F10</strong></td><td><strong>F11</strong></td></tr>
+<tr><td><strong>P710</strong></td><td>1260</td><td>1386</td><td>1160</td><td>1276</td><td>710</td><td>1000</td><td>1227</td><td>15436</td><td><strong>F10</strong></td><td><strong>F11</strong></td><td><strong>F10</strong></td><td><strong>F11</strong></td></tr>
+<tr><td><strong>P800</strong></td><td>1460</td><td>1606</td><td>1380</td><td>1518</td><td>800</td><td>1200</td><td>1422</td><td>18084</td><td><strong>F12</strong></td><td><strong>F13</strong></td><td><strong>F12</strong></td><td><strong>F13</strong></td></tr>
+<tr><td><strong>P1M0</strong></td><td>1720</td><td>1892</td><td>1530</td><td>1683</td><td>1000</td><td>1350</td><td>1675</td><td>20358</td><td><strong>F12</strong></td><td><strong>F13</strong></td><td><strong>F12</strong></td><td><strong>F13</strong></td></tr>
+</table>
+</div>
 
 ## [T7] 6 x 525-690 V CA
 
@@ -1050,47 +1106,59 @@ Données électriques et dimensions – VLT® Low Harmonic Drive et VLT® Advanc
 
 ## [T4] 3 x 380 - 480 V CA – VLT® Low Harmonic Drive
 
-||||**Surcharge normale (110 % 1 min**|||**/10 min)**|||**Taille d f**|**e coffret**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Code**||**Courant**|**de sortie**||**Puissance**|**de sortie**|**Courant d’en-**|**Perte de**<br>|**Indice de protection [CEI/UL]**||
-|**de type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-480 V)**|**d’arbre**|**typique**|**trée continu**|**puissance**<br>**estimée**|**IP21**|**IP54**|
-|**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à 400 V**|**Hp à 460 V**|**[A] à 400 V**|**[W]**|**Type 1**|**Type 12**|
-|**N160**|315|347|302|332|160|250|304|8725|**D1n**|**D1n**|
-|**N200**|395|435|361|397|200|300|381|9831|**D2n**|**D2n**|
-|**N250**|480|528|443|487|250|350|463|11371|**D2n**|**D2n**|
-|**P315**|600|660|540|594|315|450|590|14051|**E9**|**E9**|
-|**P355**|658|724|590|649|355|500|647|15320|**E9**|**E9**|
-|**P400**|745|820|678|746|400|600|733|17180|**E9**|**E9**|
-|**P450**|800|880|730|803|450|600|787|18447|**E9**|**E9**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="9"><strong>Surcharge normale (110 % 1 min/10 min)</strong></th><th colspan="2"><strong>Taille de coﬀret</strong></th></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td colspan="4"><strong>Courant de sortie</strong></td><td rowspan="2" colspan="2"><strong>Puissance de sortie d’arbre typique</strong></td><td rowspan="2"><strong>Courant d’en-trée continu</strong></td><td rowspan="2"><strong>Perte de puissance estimée</strong></td><td colspan="2"><strong>Indice de protection [CEI/UL]</strong></td></tr>
+<tr><td colspan="2"><strong>(3 x 380-440 V)</strong></td><td colspan="2"><strong>(3 x 441-480 V)</strong></td><td><strong>IP21</strong></td><td><strong>IP54</strong></td></tr>
+<tr><td><strong>FC-102</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>kW à 400 V</strong></td><td><strong>Hp à 460 V</strong></td><td><strong>[A] à 400 V</strong></td><td><strong>[W]</strong></td><td><strong>Type 1</strong></td><td><strong>Type 12</strong></td></tr>
+<tr><td><strong>N160</strong></td><td>315</td><td>347</td><td>302</td><td>332</td><td>160</td><td>250</td><td>304</td><td>8725</td><td><strong>D1n</strong></td><td><strong>D1n</strong></td></tr>
+<tr><td><strong>N200</strong></td><td>395</td><td>435</td><td>361</td><td>397</td><td>200</td><td>300</td><td>381</td><td>9831</td><td><strong>D2n</strong></td><td><strong>D2n</strong></td></tr>
+<tr><td><strong>N250</strong></td><td>480</td><td>528</td><td>443</td><td>487</td><td>250</td><td>350</td><td>463</td><td>11371</td><td><strong>D2n</strong></td><td><strong>D2n</strong></td></tr>
+<tr><td><strong>P315</strong></td><td>600</td><td>660</td><td>540</td><td>594</td><td>315</td><td>450</td><td>590</td><td>14051</td><td><strong>E9</strong></td><td><strong>E9</strong></td></tr>
+<tr><td><strong>P355</strong></td><td>658</td><td>724</td><td>590</td><td>649</td><td>355</td><td>500</td><td>647</td><td>15320</td><td><strong>E9</strong></td><td><strong>E9</strong></td></tr>
+<tr><td><strong>P400</strong></td><td>745</td><td>820</td><td>678</td><td>746</td><td>400</td><td>600</td><td>733</td><td>17180</td><td><strong>E9</strong></td><td><strong>E9</strong></td></tr>
+<tr><td><strong>P450</strong></td><td>800</td><td>880</td><td>730</td><td>803</td><td>450</td><td>600</td><td>787</td><td>18447</td><td><strong>E9</strong></td><td><strong>E9</strong></td></tr>
+</table>
+</div>
 
 ## [T4] 3 x 380-480 V CA VLT® Advanced Active Filter
 
-|||**Surcharge normale (1**|||**10 % 1 min/10 min**||**à régulation automatique)**||||**Taille d f**|**e coffret**|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Code**||||**Courant corrigé**|||||**Fusible**<br>|**Perte de**<br>|**Indice de protection [CEI/UL]**||
-|<br>**de type**|**à 4**|**00 V**|**à 4**|**60 V**|**à 48**|**0 V**|**à 5**|**00 V**|**recommandé et**<br>**sectionneur***|**puissance**<br>**estimée**|**IP21**|**IP54**|
-|**AAF006**|**Cont.**|**Port**|**Cont.**|**Port**|**Cont.**|**Port**|**Cont.**|**Port**|**[A]**|**[W]**|**Type 1**|**Type 12**|
-|**A190**|260|390|240|360|260|390|240|360|350|5000|**D14**|**D14**|
-|**A250**|315|473|302|453|315|473|302|453|630|7000|**E1**|**E1**|
-|**A310**|395|593|361|542|395|593|361|542|630|9000|**E1**|**E1**|
-|**A400**|480|720|443|665|480|720|443|665|900|11100|**E1**|**E1**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="11"><strong>Surcharge normale (110 % 1 min/10 min à régulation automatique)</strong></th><th colspan="2"><strong>Taille de coﬀret</strong></th></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td colspan="8"><strong>Courant corrigé</strong></td><td rowspan="2"><strong>Fusible recommandé et sectionneur*</strong></td><td rowspan="2"><strong>Perte de puissance estimée</strong></td><td colspan="2"><strong>Indice de protection [CEI/UL]</strong></td></tr>
+<tr><td colspan="2"><strong>à 400 V</strong></td><td colspan="2"><strong>à 460 V</strong></td><td colspan="2"><strong>à 480 V</strong></td><td colspan="2"><strong>à 500 V</strong></td><td><strong>IP21</strong></td><td><strong>IP54</strong></td></tr>
+<tr><td><strong>AAF006</strong></td><td><strong>Cont.</strong></td><td><strong>Port</strong></td><td><strong>Cont.</strong></td><td><strong>Port</strong></td><td><strong>Cont.</strong></td><td><strong>Port</strong></td><td><strong>Cont.</strong></td><td><strong>Port</strong></td><td><strong>[A]</strong></td><td><strong>[W]</strong></td><td><strong>Type 1</strong></td><td><strong>Type 12</strong></td></tr>
+<tr><td><strong>A190</strong></td><td>260</td><td>390</td><td>240</td><td>360</td><td>260</td><td>390</td><td>240</td><td>360</td><td>350</td><td>5000</td><td><strong>D14</strong></td><td><strong>D14</strong></td></tr>
+<tr><td><strong>A250</strong></td><td>315</td><td>473</td><td>302</td><td>453</td><td>315</td><td>473</td><td>302</td><td>453</td><td>630</td><td>7000</td><td><strong>E1</strong></td><td><strong>E1</strong></td></tr>
+<tr><td><strong>A310</strong></td><td>395</td><td>593</td><td>361</td><td>542</td><td>395</td><td>593</td><td>361</td><td>542</td><td>630</td><td>9000</td><td><strong>E1</strong></td><td><strong>E1</strong></td></tr>
+<tr><td><strong>A400</strong></td><td>480</td><td>720</td><td>443</td><td>665</td><td>480</td><td>720</td><td>443</td><td>665</td><td>900</td><td>11100</td><td><strong>E1</strong></td><td><strong>E1</strong></td></tr>
+</table>
+</div>
 
 * Options intégrées pour fusibles et sectionneur recommandées
 
 ## Dimensions – VLT® Low Harmonic Drive et VLT® Advanced Active Filter
 
-||||**VLT® Low Harmonic Drive**||**VLT® Advanced**|**Active Filter**|
-|---|---|---|---|---|---|---|
-|**Taille d f**|**e coffret**|**D1n**|**D2n**|**E9**|**D14**|**E1**|
-|**Indice**|**de protection [CEI/UL]**||**IP21 / Type 1**<br>**IP54 / Type 12**||**IP21 / Ty<br>IP54 / Type 1<br>pe 12**||
-||**Hauteur**|1780|1780|2000,7|1780,0|2000,0|
-|**[mm]**|**Largeur**|929,2|1024,2|1200,0|600,0|600,0|
-||**Profondeur**|418,4|418,4|538,0|418,4|538,0|
-|**[kg]**|**Poids**|353,0|413,0|676,0|238,0|453,0|
-||**Hauteur**|70|70|78,8|70,0|78,7|
-|**[in]**|**Largeur**|36,6|40,3|47,2|23,6|23,6|
-||**Profondeur**|16,5|16,5|21,0|16,5|21,0|
-|**[lb]**|**Poids**|777,0|910,0|1490,0|524,7|998,7|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"></th><th colspan="3"><strong>VLT® Low Harmonic Drive</strong></th><th colspan="2"><strong>VLT® Advanced Active Filter</strong></th></tr>
+<tr><td colspan="2"><strong>Taille de coﬀret</strong></td><td><strong>D1n</strong></td><td><strong>D2n</strong></td><td><strong>E9</strong></td><td><strong>D14</strong></td><td><strong>E1</strong></td></tr>
+<tr><td colspan="2"><strong>Indice de protection [CEI/UL]</strong></td><td colspan="3"><strong>IP21 / Type 1</strong><br><strong>IP54 / Type 12</strong></td><td colspan="2"><strong>IP21 / Type 1</strong><br><strong>IP54 / Type 12</strong></td></tr>
+<tr><td rowspan="3"><strong>[mm]</strong></td><td><strong>Hauteur</strong></td><td rowspan="3">1780<br>929,2<br>418,4</td><td rowspan="3">1780<br>1024,2<br>418,4</td><td rowspan="3">2000,7<br>1200,0<br>538,0</td><td rowspan="3">1780,0<br>600,0<br>418,4</td><td rowspan="3">2000,0<br>600,0<br>538,0</td></tr>
+<tr><td><strong>Largeur</strong></td></tr>
+<tr><td><strong>Profondeur</strong></td></tr>
+<tr><td><strong>[kg]</strong></td><td><strong>Poids</strong></td><td>353,0</td><td>413,0</td><td>676,0</td><td>238,0</td><td>453,0</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>[in]</strong></td><td><strong>Hauteur</strong> 70 <strong>Largeur</strong> 36,6 <strong>Profondeur</strong> 16,5</td><td>70<br>40,3<br>16,5</td><td>78,8<br>47,2<br>21,0</td><td>70,0<br>23,6<br>16,5</td><td>78,7<br>23,6<br>21,0</td></tr>
+<tr><td><strong>[lb]</strong></td><td><strong>Poids</strong> 777,0</td><td>910,0</td><td>1490,0</td><td>524,7</td><td>998,7</td></tr>
+</table>
+</div>
 
 <span id="page-61"></span>
 
@@ -1146,44 +1214,49 @@ Les différents VLT® Active Filters peuvent être configurés facilement confor
 
 ## [T4] 3 x 380-480 V CA – surcharge normale
 
-||||**Surcharge**|**normale (110 %**|**1 min/10 min)**||||**Taille d f**|**e coffret**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Code**||**Courant de sortie**|||**Puissance**|**de sortie**|**Perte de**<br>**i**|**Courant**<br>**d’é**|**Protection nominale**||
-||||||**’**||**ussance**|**entre**|||
-|**de type**|**(3 x 38**|**0-440 V)**|**(3 x 44**|**1-480 V)**|**darbre**|**typique**|<br>**estimée**|<br>**continu**|**IP21**|**IP54**|
-|**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**400 V**|**Hp à**<br>**460 V**|**[W]**|**[A]**|**NEMA 1**|**NEMA 12**|
-|**N110**|212|233|190|209|110|150|2559|204|**D9h**|**D9h**|
-|**N132**|260|286|240|264|132|200|2954|251|**D9h**|**D9h**|
-|**N160**|315|347|302|332|160|250|3770|304|**D9h**|**D9h**|
-|**N200**|395|435|361|397|200|300|4116|381|**D10h**|**D10h**|
-|**N250**|480|528|443|487|250|350|5137|463|**D10h**|**D10h**|
-|**N315**|588|647|535|588|315|450|6674|578|**D10h**|**D10h**|
-|**N355**|658|724|590|649|355|500|6928|634|**E5h**|**E5h**|
-|**N400**|745|820|678|746|400|600|8036|718|**E5h**|**E5h**|
-|**N450**|800|880|730|803|450|600|8783|771|**E5h**|**E5h**|
-|**N500**|880|968|780|858|500|650|9473|848|**E6h**|**E6h**|
-|**N560**|990|1089|890|979|560|750|11102|954|**E6h**|**E6h**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="9"><strong>Surcharge normale (110 % 1 min/10 min)</strong></th><th colspan="2"><strong>Taille de coﬀret</strong></th></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td colspan="4"><strong>Courant de sortie</strong></td><td rowspan="2" colspan="2"><strong>Puissance de sortie d’arbre typique</strong></td><td rowspan="2"><strong>Perte de puissance estimée</strong></td><td rowspan="2"><strong>Courant d’entrée continu</strong></td><td colspan="2"><strong>Protection nominale</strong></td></tr>
+<tr><td colspan="2"><strong>(3 x 380-440 V)</strong></td><td colspan="2"><strong>(3 x 441-480 V)</strong></td><td><strong>IP21</strong></td><td><strong>IP54</strong></td></tr>
+<tr><td><strong>FC-102</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>kW à 400 V</strong></td><td><strong>Hp à 460 V</strong></td><td><strong>[W]</strong></td><td><strong>[A]</strong></td><td><strong>NEMA 1</strong></td><td><strong>NEMA 12</strong></td></tr>
+<tr><td><strong>N110</strong></td><td>212</td><td>233</td><td>190</td><td>209</td><td>110</td><td>150</td><td>2559</td><td>204</td><td><strong>D9h</strong></td><td><strong>D9h</strong></td></tr>
+<tr><td><strong>N132</strong></td><td>260</td><td>286</td><td>240</td><td>264</td><td>132</td><td>200</td><td>2954</td><td>251</td><td><strong>D9h</strong></td><td><strong>D9h</strong></td></tr>
+<tr><td><strong>N160</strong></td><td>315</td><td>347</td><td>302</td><td>332</td><td>160</td><td>250</td><td>3770</td><td>304</td><td><strong>D9h</strong></td><td><strong>D9h</strong></td></tr>
+<tr><td><strong>N200</strong></td><td>395</td><td>435</td><td>361</td><td>397</td><td>200</td><td>300</td><td>4116</td><td>381</td><td><strong>D10h</strong></td><td><strong>D10h</strong></td></tr>
+<tr><td><strong>N250</strong></td><td>480</td><td>528</td><td>443</td><td>487</td><td>250</td><td>350</td><td>5137</td><td>463</td><td><strong>D10h</strong></td><td><strong>D10h</strong></td></tr>
+<tr><td><strong>N315</strong></td><td>588</td><td>647</td><td>535</td><td>588</td><td>315</td><td>450</td><td>6674</td><td>578</td><td><strong>D10h</strong></td><td><strong>D10h</strong></td></tr>
+<tr><td><strong>N355</strong></td><td>658</td><td>724</td><td>590</td><td>649</td><td>355</td><td>500</td><td>6928</td><td>634</td><td><strong>E5h</strong></td><td><strong>E5h</strong></td></tr>
+<tr><td><strong>N400</strong></td><td>745</td><td>820</td><td>678</td><td>746</td><td>400</td><td>600</td><td>8036</td><td>718</td><td><strong>E5h</strong></td><td><strong>E5h</strong></td></tr>
+<tr><td><strong>N450</strong></td><td>800</td><td>880</td><td>730</td><td>803</td><td>450</td><td>600</td><td>8783</td><td>771</td><td><strong>E5h</strong></td><td><strong>E5h</strong></td></tr>
+<tr><td><strong>N500</strong></td><td>880</td><td>968</td><td>780</td><td>858</td><td>500</td><td>650</td><td>9473</td><td>848</td><td><strong>E6h</strong></td><td><strong>E6h</strong></td></tr>
+<tr><td><strong>N560</strong></td><td>990</td><td>1089</td><td>890</td><td>979</td><td>560</td><td>750</td><td>11102</td><td>954</td><td><strong>E6h</strong></td><td><strong>E6h</strong></td></tr>
+</table>
+</div>
 
 ## [T7] 3 x 525-690 V CA – surcharge normale
 
-||||**Surcharge**|**normale (110 %**|**1 min/10 min)**||||**Taille d f**|**e coffret**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Code**<br>||**Courant de sortie**|||**Puissance**<br>**’**|**de sortie**<br>|**Perte de**<br>**puissance**|**Courant**<br>**d’entrée**|**Protection nominale**||
-|**de type**|**(3 x 52**|**5-550 V)**|**(3 x 55**|**1-690 V)**|**darbre**|**ypique**|<br>**estimée**|**continu**|**IP21**|**IP54**|
-|**FC-102**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**Con. IN**|**Inter. IMAX**<br>**(60 s)**|**kW à**<br>**690 V**|**Hp à**<br>**575 V**|**[W]**|**[A]**|**NEMA 1**|**NEMA 12**|
-|**N110**|137|151|131|144|110|125|1796|132|**D9h**|**D9h**|
-|**N132**|162|178|155|171|132|150|2165|156|**D9h**|**D9h**|
-|**N160**|201|221|192|211|160|200|2738|193|**D9h**|**D9h**|
-|**N200**|253|278|242|266|200|250|3172|244|**D10h**|**D10h**|
-|**N250**|303|333|290|319|250|300|3848|292|**D10h**|**D10h**|
-|**N315**|360|396|344|378|315|350|4610|347|**D10h**|**D10h**|
-|**N355**|418|460|400|440|400|400|5150|381|**D10h**|**D10h**|
-|**N400**|470|517|450|495|450|450|6062|413|**E5h**|**E5h**|
-|**N500**|523|575|500|550|500|500|6879|504|**E5h**|**E5h**|
-|**N560**|596|656|570|627|560|600|8076|574|**E5h**|**E5h**|
-|**N630**|630|693|630|693|630|650|9208|635|**E5h**|**E5h**|
-|**N710**|763|839|730|803|710|750|10346|735|**E6h**|**E6h**|
-|**N800**|889|978|850|935|800|950|12723|857|**E6h**|**E6h**|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="9"><strong>Surcharge normale (110 % 1 min/10 min)</strong></th><th colspan="2"><strong>Taille de coﬀret</strong></th></tr>
+<tr><td rowspan="2"><strong>Code de type</strong></td><td colspan="4"><strong>Courant de sortie</strong></td><td rowspan="2" colspan="2"><strong>Puissance de sortie d’arbre typique</strong></td><td rowspan="2"><strong>Perte de puissance estimée</strong></td><td rowspan="2"><strong>Courant d’entrée continu</strong></td><td colspan="2"><strong>Protection nominale</strong></td></tr>
+<tr><td colspan="2"><strong>(3 x 525-550 V)</strong></td><td colspan="2"><strong>(3 x 551-690 V)</strong></td><td><strong>IP21</strong></td><td><strong>IP54</strong></td></tr>
+<tr><td><strong>FC-102</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>Con. IN</strong></td><td><strong>Inter. IMAX (60 s)</strong></td><td><strong>kW à 690 V</strong></td><td><strong>Hp à 575 V</strong></td><td><strong>[W]</strong></td><td><strong>[A]</strong></td><td><strong>NEMA 1</strong></td><td><strong>NEMA 12</strong></td></tr>
+<tr><td><strong>N110</strong></td><td>137</td><td>151</td><td>131</td><td>144</td><td>110</td><td>125</td><td>1796</td><td>132</td><td><strong>D9h</strong></td><td><strong>D9h</strong></td></tr>
+<tr><td><strong>N132</strong></td><td>162</td><td>178</td><td>155</td><td>171</td><td>132</td><td>150</td><td>2165</td><td>156</td><td><strong>D9h</strong></td><td><strong>D9h</strong></td></tr>
+<tr><td><strong>N160</strong></td><td>201</td><td>221</td><td>192</td><td>211</td><td>160</td><td>200</td><td>2738</td><td>193</td><td><strong>D9h</strong></td><td><strong>D9h</strong></td></tr>
+<tr><td><strong>N200</strong></td><td>253</td><td>278</td><td>242</td><td>266</td><td>200</td><td>250</td><td>3172</td><td>244</td><td><strong>D10h</strong></td><td><strong>D10h</strong></td></tr>
+<tr><td><strong>N250</strong></td><td>303</td><td>333</td><td>290</td><td>319</td><td>250</td><td>300</td><td>3848</td><td>292</td><td><strong>D10h</strong></td><td><strong>D10h</strong></td></tr>
+<tr><td><strong>N315</strong></td><td>360</td><td>396</td><td>344</td><td>378</td><td>315</td><td>350</td><td>4610</td><td>347</td><td><strong>D10h</strong></td><td><strong>D10h</strong></td></tr>
+<tr><td><strong>N355</strong></td><td>418</td><td>460</td><td>400</td><td>440</td><td>400</td><td>400</td><td>5150</td><td>381</td><td><strong>D10h</strong></td><td><strong>D10h</strong></td></tr>
+<tr><td><strong>N400</strong></td><td>470</td><td>517</td><td>450</td><td>495</td><td>450</td><td>450</td><td>6062</td><td>413</td><td><strong>E5h</strong></td><td><strong>E5h</strong></td></tr>
+<tr><td><strong>N500</strong></td><td>523</td><td>575</td><td>500</td><td>550</td><td>500</td><td>500</td><td>6879</td><td>504</td><td><strong>E5h</strong></td><td><strong>E5h</strong></td></tr>
+<tr><td><strong>N560</strong></td><td>596</td><td>656</td><td>570</td><td>627</td><td>560</td><td>600</td><td>8076</td><td>574</td><td><strong>E5h</strong></td><td><strong>E5h</strong></td></tr>
+<tr><td><strong>N630</strong></td><td>630</td><td>693</td><td>630</td><td>693</td><td>630</td><td>650</td><td>9208</td><td>635</td><td><strong>E5h</strong></td><td><strong>E5h</strong></td></tr>
+<tr><td><strong>N710</strong></td><td>763</td><td>839</td><td>730</td><td>803</td><td>710</td><td>750</td><td>10346</td><td>735</td><td><strong>E6h</strong></td><td><strong>E6h</strong></td></tr>
+<tr><td><strong>N800</strong></td><td>889</td><td>978</td><td>850</td><td>935</td><td>800</td><td>950</td><td>12723</td><td>857</td><td><strong>E6h</strong></td><td><strong>E6h</strong></td></tr>
+</table>
+</div>
 
 <span id="page-63"></span>
 
@@ -1742,37 +1815,39 @@ VLT® transmetteur de pression PTU 025 **Référence :** 134B5925
 
 ## Compatibilité des accessoires avec la taille du boîtier Aperçu des boîtiers de tailles D, E et F uniquement
 
-|**Taille de coffret**|**Position**<br>**du code**|**D1h/**<br>|**D3h/**<br>|**D5h/**<br>|**D6h/**<br>|**D1n/**<br>|**E1h/**<br>|**E3h/**<br>|**E9**|**F1/F2**|**F3/F4 (avec**<br>**armoire**|**F8**|**F9 (avec**<br>**armoire**|**F10/**<br>|**F11/F13**<br>**(avec armoire**|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|**f**|<br>**de type**|**D2h**|**D4h**|**D7h**|**D8h**|**D2n**|**E2h**|**E4h**|||<br>**d’options)**||<br>**d’options)**|**F12**|<br>**d’options)**|
-|Boîtier avec canal arrière résistant à la cor-<br>rosion<br>arrière en acier inoxydable|**4**|–||–|–|–|||–|||–|–|–|–|
-|Blindage secteur|**4**||–|||||–||||||||
-|Appareils de chauffage et thermostat|**4**||–|||–||–|–|||–|–|||
-|Éclairage de l’armoire avec prise|**4**|–|–|–|–|–|–|–|–|||–|–|||
-|Filtres RFI<sup>(+)</sup>|**5**|||||||||–||–||–||
-|IRM (dispositif de surveillance de la résis-<br>tance d’isolation)|**5**|–|–|–|–|–|–|–|–|–||–||–||
-|Relais de protection différentielle (RCD)|**5**|–|–|–|–|–|–|–|–|–||–||–||
-|Hacheur de freinage (IGBT)|**6**|–||||||||||||||
-|Safe Torque Off avec relais de sécurité Pilz|**6**|||||||||||||||
-|Bornes régénératrices|**6**|||||||||||||||
-|Bornes communes du moteur|**6**|||||||||||||||
-|Arrêt d’urgence avec relais de sécurité Pilz|**6**|–|–|–|–|–|–|–|–|–||–|–|–|–|
-|Safe Torque Off + relais de sécurité Pilz|**6**|–|–|–|–|–|–|–|–|||||||
-|Sans LCP|**7**|||||–|||–|–|–|–|–|–|–|
-|VLT® Control Panel LCP 101 (numérique)|**7**|||||–|–|–|–|–|–|–|–|–|–|
-|VLT® Control Panel LCP 102 (graphique)|**7**|||||||||||||||
-|Fusibles|**9**|||||||||||||||
-|Bornes de répartition de la charge|**9**|–||–|–|–|–||–|||–|–|–|–|
-|Fusibles + bornes de répartition<br>de la charge|**9**|–||–|–|–|–||–|||–|–|–|–|
-|Sectionneur|**9**<sup>**(1)**</sup>|–|–|||||||–||–||–||
-|Disjoncteurs|**9**<sup>**(1)**</sup>|–|–|–||–|–|–|–|–||–|–|–|–|
-|Contacteur|**9**<sup>**(1)**</sup>|–|–|–||–|–|–|–|–||–|–|–|–|
-|Démarreurs manuels|**10**|–|–|–|–|–|–|–|–|||–|–|||
-|Bornes protégées par fusible 30 A|**10**|–|–|–|–|–|–|–|–|||–|–|||
-|Alimentation 24 V DC|**11**|–|–|–|–|–|–|–|–|||–|–|||
-|Surveillance de la température extérieure|**11**|–|–|–|–|–|–|–|–|||–|–|||
-|Panneau d’accès au radiateur|**11**|||||–|||–|–|–|–|–|–|–|
-|Variateur NEMA 3R prêt|**11**||–|–|–|–|–|–|–|–|–|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de coﬀret</strong></th><th><strong>Position du code de type</strong></th><th><strong>D1h/D2h</strong></th><th><strong>D3h/D4h</strong></th><th><strong>D5h/D7h</strong></th><th><strong>D6h/D8h</strong></th><th><strong>D1n/D2n</strong></th><th><strong>E1h/E2h</strong></th><th><strong>E3h/E4h</strong></th><th><strong>E9</strong></th><th><strong>F1/F2</strong></th><th><strong>F3/F4 (avec armoire d’options)</strong></th><th><strong>F8</strong></th><th><strong>F9 (avec armoire d’options)</strong></th><th><strong>F10/F12</strong></th><th><strong>F11/F13 (avec armoire d’options)</strong></th></tr>
+<tr><td>Boîtier avec canal arrière résistant à la cor-rosion<br>arrière en acier inoxydable</td><td><strong>4</strong></td><td rowspan="28">–<br>•<br>•<br>–<br>•<br>–<br>–<br>–<br>•<br>•<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–<br>–<br>–<br>–<br>–<br>–<br>–<br>–<br>•<br>•</td><td rowspan="28">•<br>–<br>–<br>–<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>•<br>•<br>–<br>–<br>–<br>–<br>–<br>–<br>–<br>•<br>–</td><td rowspan="28">–<br>•<br>•<br>–<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–<br>•<br>–<br>–<br>–<br>–<br>–<br>–<br>•<br>–</td><td rowspan="28">–<br>•<br>•<br>–<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–<br>•<br>•<br>•<br>–<br>–<br>–<br>–<br>•<br>–</td><td rowspan="28">–<br>•<br>–<br>–<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–<br>–<br>–<br>•<br>•<br>–<br>–<br>•<br>–<br>–<br>–<br>–<br>–<br>–<br>–<br>–</td><td rowspan="28">•<br>•<br>•<br>–<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–<br>•<br>–<br>•<br>•<br>–<br>–<br>•<br>–<br>–<br>–<br>–<br>–<br>–<br>•<br>–</td><td rowspan="28">•<br>–<br>–<br>–<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–<br>•<br>–<br>•<br>•<br>•<br>•<br>•<br>–<br>–<br>–<br>–<br>–<br>–<br>•<br>–</td><td rowspan="28">–<br>•<br>–<br>–<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–<br>–<br>–<br>•<br>•<br>–<br>–<br>•<br>–<br>–<br>–<br>–<br>–<br>–<br>–<br>–</td><td rowspan="28">•<br>•<br>•<br>•<br>–<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–</td><td rowspan="28">•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>–<br>–</td><td rowspan="28">–<br>•<br>–<br>–<br>–<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>•<br>–<br>–<br>•<br>•<br>–<br>–<br>–<br>–<br>–<br>–<br>–<br>–<br>–<br>–<br>–</td><td rowspan="28">–<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>–<br>•<br>–<br>–<br>•<br>•<br>–<br>–<br>•<br>–<br>–<br>–<br>–<br>–<br>–<br>–<br>–</td><td rowspan="28">–<br>•<br>•<br>•<br>–<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>•<br>–<br>–<br>•<br>•<br>–<br>–<br>–<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–</td><td rowspan="28">–<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>•<br>–<br>•<br>–<br>–<br>•<br>•<br>–<br>–<br>•<br>–<br>–<br>•<br>•<br>•<br>•<br>–<br>–</td></tr>
+<tr><td>Blindage secteur</td><td><strong>4</strong></td></tr>
+<tr><td>Appareils de chauﬀage et thermostat</td><td><strong>4</strong></td></tr>
+<tr><td>Éclairage de l’armoire avec prise</td><td><strong>4</strong></td></tr>
+<tr><td>Filtres RFI <sup>(+)</sup></td><td><strong>5</strong></td></tr>
+<tr><td>IRM (dispositif de surveillance de la résis-tance d’isolation)</td><td><strong>5</strong></td></tr>
+<tr><td>Relais de protection diﬀérentielle (RCD)</td><td><strong>5</strong></td></tr>
+<tr><td>Hacheur de freinage (IGBT)</td><td><strong>6</strong></td></tr>
+<tr><td>Safe Torque Oﬀ avec relais de sécurité Pilz</td><td><strong>6</strong></td></tr>
+<tr><td>Bornes régénératrices</td><td><strong>6</strong></td></tr>
+<tr><td>Bornes communes du moteur</td><td><strong>6</strong></td></tr>
+<tr><td>Arrêt d’urgence avec relais de sécurité Pilz</td><td><strong>6</strong></td></tr>
+<tr><td>Safe Torque Oﬀ + relais de sécurité Pilz</td><td><strong>6</strong></td></tr>
+<tr><td>Sans LCP</td><td><strong>7</strong></td></tr>
+<tr><td>VLT® Control Panel LCP 101 (numérique)</td><td><strong>7</strong></td></tr>
+<tr><td>VLT® Control Panel LCP 102 (graphique)</td><td><strong>7</strong></td></tr>
+<tr><td>Fusibles</td><td><strong>9</strong></td></tr>
+<tr><td>Bornes de répartition de la charge</td><td><strong>9</strong></td></tr>
+<tr><td>Fusibles + bornes de répartition<br>de la charge</td><td><strong>9</strong></td></tr>
+<tr><td>Sectionneur</td><td><strong>9<sup>(1)</sup></strong></td></tr>
+<tr><td>Disjoncteurs</td><td><strong>9<sup>(1)</sup></strong></td></tr>
+<tr><td>Contacteur</td><td><strong>9<sup>(1)</sup></strong></td></tr>
+<tr><td>Démarreurs manuels</td><td><strong>10</strong></td></tr>
+<tr><td>Bornes protégées par fusible 30 A</td><td><strong>10</strong></td></tr>
+<tr><td>Alimentation 24 V DC</td><td><strong>11</strong></td></tr>
+<tr><td>Surveillance de la température extérieure</td><td><strong>11</strong></td></tr>
+<tr><td>Panneau d’accès au radiateur</td><td><strong>11</strong></td></tr>
+<tr><td>Variateur NEMA 3R prêt</td><td><strong>11</strong></td></tr>
+</table>
+</div>
 
 (1) Options fournies avec les fusibles
 

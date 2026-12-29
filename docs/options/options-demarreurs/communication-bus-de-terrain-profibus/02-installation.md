@@ -32,31 +32,40 @@ La carte d'extension doit être installée dans le démarreur progressif.
 
 **Tableau 1: Connecteur DB9**
 
-|**N**<sup>**o**</sup>**de broche**|**Attribution**|
-|---|---|
-|1|Blindage|
-|2|Négative 24 V DC (en option)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N<sup>o</sup> de broche</strong></th><th><strong>Attribution</strong></th></tr>
+<tr><td>1</td><td>Blindage</td></tr>
+<tr><td>2</td><td>Négative 24 V DC (en option)</td></tr>
+</table>
+</div>
 
 <span id="page-6"></span>
 
 ![](_img/p0006-02.png){width=68px}
 
-|**N**<sup>**o**</sup>**de broche**|**Attribution**|
-|---|---|
-|3|RxD/TxD-P|
-|4|Inutilisée|
-|5|DGND|
-|6|VP (extrémité de bus esclave uniquement)|
-|7|Positive 24 V DC (en option)|
-|8|RxD/TxD/-N|
-|9|DGND|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N<sup>o</sup> de broche</strong></th><th><strong>Attribution</strong></th></tr>
+<tr><td>3</td><td>RxD/TxD-P</td></tr>
+<tr><td>4</td><td>Inutilisée</td></tr>
+<tr><td>5</td><td>DGND</td></tr>
+<tr><td>6</td><td>VP (extrémité de bus esclave uniquement)</td></tr>
+<tr><td>7</td><td>Positive 24 V DC (en option)</td></tr>
+<tr><td>8</td><td>RxD/TxD/-N</td></tr>
+<tr><td>9</td><td>DGND</td></tr>
+</table>
+</div>
 
 ## 2.3 Voyants indicateurs
 
-||**Éteint**|**Allumé**|
-|---|---|---|
-|Alimentation (rouge)|Le dispositif n'est pas sous tension.|Le dispositif est sous tension et prêt à aller en ligne.|
-|Réseau (vert)|Aucune connexion, hors ligne ou échec<br>d'échange de données.|Le dispositif est en ligne et en état d'échanger des données.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Éteint</strong></th><th><strong>Allumé</strong></th></tr>
+<tr><td>Alimentation (rouge)</td><td>Le dispositif n'est pas sous tension.</td><td>Le dispositif est sous tension et prêt à aller en ligne.</td></tr>
+<tr><td>Réseau (vert)</td><td>Aucune connexion, hors ligne ou échec d'échange de données.</td><td>Le dispositif est en ligne et en état d'échanger des données.</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 

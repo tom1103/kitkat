@@ -40,10 +40,13 @@
 
 **8 8**
 
-|1|Bornes d’alimentation|4|Bornier TB6 pour le contacteur|
-|---|---|---|---|
-|2|Bornes de freinage|5|Bornes du moteur|
-|3|Bornes de mise à la terre|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Bornes d’alimentation</td><td>4</td><td>Bornier TB6 pour le contacteur</td></tr>
+<tr><td>2</td><td>Bornes de freinage</td><td>5</td><td>Bornes du moteur</td></tr>
+<tr><td>3</td><td>Bornes de mise à la terre</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Illustration 8.64 Dimensions des bornes de D8h avec option de contacteur (vue frontale)**
 

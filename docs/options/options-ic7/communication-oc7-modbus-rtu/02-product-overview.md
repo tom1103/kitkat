@@ -46,21 +46,27 @@ Fieldbus options for iC7 are integrated in the control board. Modbus RTU can be 
 
 **Table 3: Modbus Model Codes**
 
-|**Model code**|**Description**|
-|---|---|
-|+BAMR|Modbus RTU|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Model code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>+BAMR</td><td>Modbus RTU</td></tr>
+</table>
+</div>
 
 <span id="page-10"></span>
 
 **Table 4: Modbus RTU Features**
 
-|**Feature**|**Technical data**|
-|---|---|
-|Cyclic response|5 ms response time per variable (read/write non-persistent storage)|
-|Supported Modbus objects|Coils (1 bit): Read-write|
-||Input register (16 bits): Read-only|
-||Holding register (16 bits): Read-write|
-|Configuration|MyDrive® Insight|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Feature</strong></th><th><strong>Technical data</strong></th></tr>
+<tr><td>Cyclic response</td><td>5 ms response time per variable (read/write non-persistent storage)</td></tr>
+<tr><td rowspan="3">Supported Modbus objects</td><td>Coils (1 bit): Read-write</td></tr>
+<tr><td>Input register (16 bits): Read-only</td></tr>
+<tr><td>Holding register (16 bits): Read-write</td></tr>
+<tr><td>Configuration</td><td>MyDrive® Insight</td></tr>
+</table>
+</div>
 
 ## 2.2 Communication Profiles and Objects
 
@@ -89,30 +95,36 @@ The iC Speed profile is used with the iC7 series motor applications. The iC Spee
 
 **Table 6: iC Speed Profile Control Word Bits**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0+1|Preset reference selector|00: Preset reference 1<br>01: Preset reference 2<br>10: Preset reference 3<br>11: Preset reference 4|
-|2|Reserved|Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to ensure<br>compatibility with future extensions of the control word.|
-|3|No coast/Coast|0: Causes the drive to immediately coast the motor.<br>1: No function.|
-|4|No quick stop/Quick stop|0: Quick stops the drive and ramps down the motor speed to stop as de-<br>fined with the quick stop ramp parameter.<br>1: No function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0+1</td><td>Preset reference selector</td><td>00: Preset reference 1<br>01: Preset reference 2<br>10: Preset reference 3<br>11: Preset reference 4</td></tr>
+<tr><td>2</td><td>Reserved</td><td>Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to ensure compatibility with future extensions of the control word.</td></tr>
+<tr><td>3</td><td>No coast/Coast</td><td>0: Causes the drive to immediately coast the motor.<br>1: No function.</td></tr>
+<tr><td>4</td><td>No quick stop/Quick stop</td><td>0: Quick stops the drive and ramps down the motor speed to stop as de-fined with the quick stop ramp parameter.<br>1: No function.</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>
 
 **Table 6: iC Speed Profile Control Word Bits -** (continued)
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|5|No hold/Hold output frequency|0: Hold the present output frequency (in Hz).<br>1: No function.|
-|6|Start/No start|0: Stops the drive and ramps down the motor speed as defined with the<br>ramp-down parameter.<br>1: If the other starting conditions are fulfilled, this selection allows the<br>drive to start the motor.|
-|7|Reset|0: No function.<br>0⇒1: Reset faults.<sup>(1)</sup>|
-|8|Jog/No jog|0: No function.<br>1: Sets the output frequency to the jog speed defined with the jog speed<br>parameter.|
-|9|Ramp select|0: Ramp 1 is active.<br>1: Ramp 2 is active.|
-|10|Data valid|0: Ignore the current process data. This is linked to the submodule where<br>the CTW is present. If signals are to be covered, the CTW/STW profile (for<br>example, the iC Speed profile) must be part of the signals list.<br>1: Use process data (controlled by PLC).<br>Use the previously processed data when the data valid bit was true (no<br>control by PLC).|
-|11|Reserved|Reserved for future use.|
-|12|User-defined|These bits are reserved for application-specific advanced control. Select|
-|13|User-defined|the valueCTW bit xfor any input parameter to use this signal for the acti-<br>vation of a selected function. For more information, refer to the_Parameter_|
-|14|User-defined|_Descriptions_chapter in the application guide.|
-|15|User-defined||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>5</td><td>No hold/Hold output frequency</td><td>0: Hold the present output frequency (in Hz).<br>1: No function.</td></tr>
+<tr><td>6</td><td>Start/No start</td><td>0: Stops the drive and ramps down the motor speed as defined with the ramp-down parameter.<br>1: If the other starting conditions are fulfilled, this selection allows the drive to start the motor.</td></tr>
+<tr><td>7</td><td>Reset</td><td>0: No function.<br>0 ⇒ 1: Reset faults.<sup>(1)</sup></td></tr>
+<tr><td>8</td><td>Jog/No jog</td><td>0: No function.<br>1: Sets the output frequency to the jog speed defined with the jog speed parameter.</td></tr>
+<tr><td>9</td><td>Ramp select</td><td>0: Ramp 1 is active.<br>1: Ramp 2 is active.</td></tr>
+<tr><td>10</td><td>Data valid</td><td>0: Ignore the current process data. This is linked to the submodule where the CTW is present. If signals are to be covered, the CTW/STW profile (for example, the iC Speed profile) must be part of the signals list.<br>1: Use process data (controlled by PLC).<br>Use the previously processed data when the data valid bit was true (no control by PLC).</td></tr>
+<tr><td>11</td><td>Reserved</td><td>Reserved for future use.</td></tr>
+<tr><td>12</td><td>User-defined</td><td rowspan="4">These bits are reserved for application-specific advanced control. Select the value CTW bit xfor any input parameter to use this signal for the acti-vation of a selected function. For more information, refer to the Parameter Descriptions chapter in the application guide.</td></tr>
+<tr><td>13</td><td>User-defined</td></tr>
+<tr><td>14</td><td>User-defined</td></tr>
+<tr><td>15</td><td>User-defined</td></tr>
+</table>
+</div>
 
 _1) Edge-triggered from 0 to 1 to reset the fault._
 
@@ -120,31 +132,37 @@ _1) Edge-triggered from 0 to 1 to reset the fault._
 
 **Table 7: iC Speed Profile Status Word Bits**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0|Control ready|0 = The device controls are not ready and do not react to process data.<br>1 = The device controls are ready and react to process data.|
-|1|Frequency converter ready|0 = The frequency converter is not ready for operation. This status does<br>not involve faults and warnings as they are indicated in their respective<br>bits elsewhere.<br>1 = The frequency converter is ready for operation.|
-|2|Coast|0 = The frequency converter has an active coast signal and has released<br>the motor.<br>1 = There are no active coast signals, and the motor can start when a start<br>signal is given.|
-|3|Fault|0 = There are no faults.<br>1 = A fault has occurred, and an acknowledge signal is required to re-es-<br>tablish operation.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Control ready</td><td>0 = The device controls are not ready and do not react to process data.<br>1 = The device controls are ready and react to process data.</td></tr>
+<tr><td>1</td><td>Frequency converter ready</td><td>0 = The frequency converter is not ready for operation. This status does not involve faults and warnings as they are indicated in their respective bits elsewhere.<br>1 = The frequency converter is ready for operation.</td></tr>
+<tr><td>2</td><td>Coast</td><td>0 = The frequency converter has an active coast signal and has released the motor.<br>1 = There are no active coast signals, and the motor can start when a start signal is given.</td></tr>
+<tr><td>3</td><td>Fault</td><td>0 = There are no faults.<br>1 = A fault has occurred, and an acknowledge signal is required to re-es-tablish operation.</td></tr>
+</table>
+</div>
 
 <span id="page-12"></span>
 
 **Table 7: iC Speed Profile Status Word Bits -** (continued)
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|4|Reserved|Reserved.|
-|5|Reserved|Reserved.|
-|6|Reserved|Reserved.|
-|7|Warning|0 = There are no warnings.<br>1 = A warning is active.|
-|8|Speed=reference|0 = The motor runs, but the current speed is different from the current<br>speed reference, for example, while the speed ramps up or down during<br>start or stop.<br>1 = The current motor speed matches the current speed reference within<br>a given tolerance. The tolerance is product-specific.|
-|9|Bus control/Local operation|0 = The device does not react on commands from the fieldbus, for 1 of the<br>following reasons:<br>l<br>CTW bit 10 = 0.<br>l<br>HMI is in local mode.<br>l<br>MyDrive® Insight has taken control.<br>l<br>Control places do not include fieldbus.<br>1 = The device is controlled and reacting to I/O and process data.|
-|10|Frequency limit|0 = The output frequency has exceeded the defined motor limits.<br>1 = The output frequency is within the defined motor limits.<br>The speed limits are set with the parameters in parameter group5.8.3<br>Speed Limits and Monitors.|
-|11|Operation|0 = There are no active start requests, and the process does not run. The<br>motor is coasted and is not started.<br>1 = The process is running, and the motor can be running or start at any<br>time.|
-|12|Reserved|Reserved.|
-|13|Reserved|Reserved.|
-|14|User-defined|These bits are reserved for application-specific advanced control. For|
-|15|User-defined|more information, refer to the_Parameter Descriptions_chapter in the appli-<br>cation guide.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>4</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>5</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>6</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>7</td><td>Warning</td><td>0 = There are no warnings.<br>1 = A warning is active.</td></tr>
+<tr><td>8</td><td>Speed=reference</td><td>0 = The motor runs, but the current speed is different from the current speed reference, for example, while the speed ramps up or down during start or stop.<br>1 = The current motor speed matches the current speed reference within a given tolerance. The tolerance is product-specific.</td></tr>
+<tr><td>9</td><td>Bus control/Local operation</td><td>0 = The device does not react on commands from the fieldbus, for 1 of the following reasons:<br>• CTW bit 10 = 0.<br>• HMI is in local mode.<br>• MyDrive® Insight has taken control.<br>• Control places do not include fieldbus.<br>1 = The device is controlled and reacting to I/O and process data.</td></tr>
+<tr><td>10</td><td>Frequency limit</td><td>0 = The output frequency has exceeded the defined motor limits.<br>1 = The output frequency is within the defined motor limits.<br>The speed limits are set with the parameters in parameter group 5.8.3 Speed Limits and Monitors.</td></tr>
+<tr><td>11</td><td>Operation</td><td>0 = There are no active start requests, and the process does not run. The motor is coasted and is not started.<br>1 = The process is running, and the motor can be running or start at any time.</td></tr>
+<tr><td>12</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>13</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>14</td><td>User-defined</td><td rowspan="2">These bits are reserved for application-specific advanced control. For more information, refer to the Parameter Descriptions chapter in the appli-cation guide.</td></tr>
+<tr><td>15</td><td>User-defined</td></tr>
+</table>
+</div>
 
 ### 2.2.3 PROFIdrive - Standard Telegram 1
 
@@ -158,23 +176,27 @@ Standard telegram 1 is implemented according to PROFIdrive Application Class 1 p
 
 **Table 8: Control Word Bits in PROFIdrive Standard Telegram 1**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0|On-Off|0: Off.<br>1: On.|
-|1|Coast stop|0: Coast stop.<br>1: No coast stop.|
-|2|Quick stop|0: Quick stop.<br>1: No quick stop.|
-|3|Operation|0: Disable operation.<br>1: Enable operation.|
-|4|Ramp generator|0: Reset ramp generator. The output of the RFG is set to 0. The drive decel-<br>erates along the current limit or along the voltage limit of the DC link.<br>1: Enable ramp generator (RFG).|
-|5|Freeze|0: Freeze ramp generator. Freezes the present output frequency (in Hz).<br>1: Unfreeze ramp generator.|
-|6|Enable setpoint|0: Disable setpoint.<br>1: Enable setpoint.|
-|7|Fault acknowledge|0: No function.<br>0⇒1: Acknowledge faults.<sup>(1)</sup>|
-|8|Jog 1|0: Jog 1 off.<br>1: Jog 1 on.<br>Operation is enabled, drive is at standstill, and STW1 bit 4, 5, 6: 0. The<br>drive runs up along the ramp to jogging setpoint 1.|
-|9|Jog 2|0: Jog 2 off.<br>1: Jog 2 on.<br>Operation is enabled, drive is at standstill, and STW1 bit 4, 5, 6: 0. The<br>drive runs up along the ramp to jogging setpoint 2.|
-|10|Control by PLC|0: Ignores the current process data. This is linked to a submodule where<br>the CTW is present. If signals are to be covered, the CTW/STW profile (for<br>example, the iC Speed Profile) must be part of the signals list.<br>1: Uses process data (controlled by PLC).|
-|11|–|Reserved|
-|12|User-defined|These bits are reserved for application-specific advanced control. For|
-|13|User-defined|more information, refer to the_Parameter Descriptions_chapter in the appli-<br>cation guide.|
-|14<br>15|User-defined<br>User-defined||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>On-Off</td><td>0: Off.<br>1: On.</td></tr>
+<tr><td>1</td><td>Coast stop</td><td>0: Coast stop.<br>1: No coast stop.</td></tr>
+<tr><td>2</td><td>Quick stop</td><td>0: Quick stop.<br>1: No quick stop.</td></tr>
+<tr><td>3</td><td>Operation</td><td>0: Disable operation.<br>1: Enable operation.</td></tr>
+<tr><td>4</td><td>Ramp generator</td><td>0: Reset ramp generator. The output of the RFG is set to 0. The drive decel-erates along the current limit or along the voltage limit of the DC link.<br>1: Enable ramp generator (RFG).</td></tr>
+<tr><td>5</td><td>Freeze</td><td>0: Freeze ramp generator. Freezes the present output frequency (in Hz). 1: Unfreeze ramp generator.</td></tr>
+<tr><td>6</td><td>Enable setpoint</td><td>0: Disable setpoint.<br>1: Enable setpoint.</td></tr>
+<tr><td>7</td><td>Fault acknowledge</td><td>0: No function.<br>0 ⇒ 1: Acknowledge faults.<sup>(1)</sup></td></tr>
+<tr><td>8</td><td>Jog 1</td><td>0: Jog 1 off.<br>1: Jog 1 on.<br>Operation is enabled, drive is at standstill, and STW1 bit 4, 5, 6: 0. The drive runs up along the ramp to jogging setpoint 1.</td></tr>
+<tr><td>9</td><td>Jog 2</td><td>0: Jog 2 off.<br>1: Jog 2 on.<br>Operation is enabled, drive is at standstill, and STW1 bit 4, 5, 6: 0. The drive runs up along the ramp to jogging setpoint 2.</td></tr>
+<tr><td>10</td><td>Control by PLC</td><td>0: Ignores the current process data. This is linked to a submodule where the CTW is present. If signals are to be covered, the CTW/STW profile (for example, the iC Speed Profile) must be part of the signals list.<br>1: Uses process data (controlled by PLC).</td></tr>
+<tr><td>11</td><td>–</td><td>Reserved</td></tr>
+<tr><td>12</td><td>User-defined</td><td rowspan="4">These bits are reserved for application-specific advanced control. For more information, refer to the Parameter Descriptions chapter in the appli-cation guide.</td></tr>
+<tr><td>13</td><td>User-defined</td></tr>
+<tr><td>14</td><td>User-defined</td></tr>
+<tr><td>15</td><td>User-defined</td></tr>
+</table>
+</div>
 
 _1) Acknowledging is edge-triggered, when changing from logic 0 to logic 1._
 
@@ -184,24 +206,27 @@ _1) Acknowledging is edge-triggered, when changing from logic 0 to logic 1._
 
 **Table 9: Status Word Bits in PROFIdrive Standard Telegram 1**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0|Ready to switch on|0 = Not ready to switch on.<br>1 = Ready to switch on.|
-|1|Ready to operate|0 = Not ready to operate.<br>1 = Ready to operate.|
-|2|Operation enabled|0 = Operation disabled.<br>1 = Operation enabled.|
-|3|Operation fault|0 = No fault.<br>1 = Fault present.|
-|4|Coast stop|0 = Coast stop activated (OFF2).<br>1 = Coast stop not activated (No OFF2).|
-|5|Quick stop|0 = Quick stop activated (OFF3).<br>1 = Quick stop not activated (No OFF3).|
-|6|Switching on inhibited|0 = Switching on not inhibited.<br>1 = Switching on inhibited.|
-|7|Warning|0 = There are no warnings.<br>1 = A warning has occurred.|
-|8|Speed=reference/Speed<>reference|0 = The motor runs, but the current speed is different from the current<br>speed reference. This can happen, for example, when the speed ramps up<br>or down during start or stop.<br>1 = The current motor speed matches the current speed reference within<br>a given tolerance. The tolerance is product specific.|
-|9|Bus control/Local operation|0 = The device does not react on commands from fieldbus, because of<br>one of the following reasons:<br>l<br>CTW bit 10 = 0.<br>l<br>HMI is in local mode.<br>l<br>MyDrive® Insight has taken control.<br>l<br>Control places do not include fieldbus.<br>1 = The device is controlled and reacting to I/O and process data.|
-|10|Frequency limit ok/Out of frequency limit|0 = The output frequency has exceeded the defined motor limits given by<br>parameters.<br>1 = The output frequency is within the defined motor limits.<br>The speed limits are set with the parameters in parameter group5.8.3<br>Speed Limits and Monitors.|
-|11|User-defined|These bits enable the mapping of application functionality of the drive to|
-|12|User-defined|the status word. Mapping is done through parameters. For more informa-<br>i f  h_P Dii_h i h lii id|
-|13|User-defined|ton, reer to te_arameter escrptons_capter n te appcaton gue.|
-|14|User-defined||
-|15|User-defined||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Ready to switch on</td><td>0 = Not ready to switch on.<br>1 = Ready to switch on.</td></tr>
+<tr><td>1</td><td>Ready to operate</td><td>0 = Not ready to operate.<br>1 = Ready to operate.</td></tr>
+<tr><td>2</td><td>Operation enabled</td><td>0 = Operation disabled.<br>1 = Operation enabled.</td></tr>
+<tr><td>3</td><td>Operation fault</td><td>0 = No fault.<br>1 = Fault present.</td></tr>
+<tr><td>4</td><td>Coast stop</td><td>0 = Coast stop activated (OFF2).<br>1 = Coast stop not activated (No OFF2).</td></tr>
+<tr><td>5</td><td>Quick stop</td><td>0 = Quick stop activated (OFF3).<br>1 = Quick stop not activated (No OFF3).</td></tr>
+<tr><td>6</td><td>Switching on inhibited</td><td>0 = Switching on not inhibited.<br>1 = Switching on inhibited.</td></tr>
+<tr><td>7</td><td>Warning</td><td>0 = There are no warnings.<br>1 = A warning has occurred.</td></tr>
+<tr><td>8</td><td>Speed=reference/Speed&lt;&gt;reference</td><td>0 = The motor runs, but the current speed is different from the current speed reference. This can happen, for example, when the speed ramps up or down during start or stop.<br>1 = The current motor speed matches the current speed reference within a given tolerance. The tolerance is product specific.</td></tr>
+<tr><td>9</td><td>Bus control/Local operation</td><td>0 = The device does not react on commands from fieldbus, because of one of the following reasons:<br>• CTW bit 10 = 0.<br>• HMI is in local mode.<br>• MyDrive® Insight has taken control.<br>• Control places do not include fieldbus.<br>1 = The device is controlled and reacting to I/O and process data.</td></tr>
+<tr><td>10</td><td>Frequency limit ok/Out of frequency limit</td><td>0 = The output frequency has exceeded the defined motor limits given by parameters.<br>1 = The output frequency is within the defined motor limits.<br>The speed limits are set with the parameters in parameter group 5.8.3 Speed Limits and Monitors.</td></tr>
+<tr><td>11</td><td>User-defined</td><td rowspan="5">These bits enable the mapping of application functionality of the drive to the status word. Mapping is done through parameters. For more informa-tion, refer to the Parameter Descriptions chapter in the application guide.</td></tr>
+<tr><td>12</td><td>User-defined</td></tr>
+<tr><td>13</td><td>User-defined</td></tr>
+<tr><td>14</td><td>User-defined</td></tr>
+<tr><td>15</td><td>User-defined</td></tr>
+</table>
+</div>
 
 <span id="page-15"></span>
 
@@ -249,9 +274,12 @@ The transmitting device places a Modbus RTU telegram into a frame with a known b
 
 **Table 10: Typical Modbus RTU Telegram Structure**
 
-|**Start**|**Address**|**Function**|**Data**|**CRC check**|**End**|
-|---|---|---|---|---|---|
-|T1-T2-T3- T4|8 bits|8 bits|N x 8 bits|16 bits|T1-T2-T3- T4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Start</strong></th><th><strong>Address</strong></th><th><strong>Function</strong></th><th><strong>Data</strong></th><th><strong>CRC check</strong></th><th><strong>End</strong></th></tr>
+<tr><td>T1-T2-T3- T4</td><td>8 bits</td><td>8 bits</td><td>N x 8 bits</td><td>16 bits</td><td>T1-T2-T3- T4</td></tr>
+</table>
+</div>
 
 ### 2.4.2 Start/Stop Field
 
@@ -293,20 +321,26 @@ Telegrams include an error-checking field, operating based on a cyclic redundanc
 
 **Table 11: Supported Object Types**
 
-|**Object type**|**Access**|**Size**|
-|---|---|---|
-|Coil|Read/write|1 bit|
-|Input register|Read only|16 bits|
-|Holding register|Read/write|16 bits|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Object type</strong></th><th><strong>Access</strong></th><th><strong>Size</strong></th></tr>
+<tr><td>Coil</td><td>Read/write</td><td>1 bit</td></tr>
+<tr><td>Input register</td><td>Read only</td><td>16 bits</td></tr>
+<tr><td>Holding register</td><td>Read/write</td><td>16 bits</td></tr>
+</table>
+</div>
 
 **Table 12: Modbus RTU Frame Components**
 
-|**Component**|**Size (bytes)**|**Description**|
-|---|---|---|
-|Follower Address|1|Identifies the target device.|
-|Function Code|1|Specifies the operation, for example, read/write.|
-|Data Field|0–252|Variable length depending on function and data.|
-|CRC|2|Cyclic Redundancy Check for error detection.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Component</strong></th><th><strong>Size (bytes)</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Follower Address</td><td>1</td><td>Identifies the target device.</td></tr>
+<tr><td>Function Code</td><td>1</td><td>Specifies the operation, for example, read/write.</td></tr>
+<tr><td>Data Field</td><td>0–252</td><td>Variable length depending on function and data.</td></tr>
+<tr><td>CRC</td><td>2</td><td>Cyclic Redundancy Check for error detection.</td></tr>
+</table>
+</div>
 
 - Minimum frame size: 4 bytes, for example, a simple read with no data.
 
@@ -326,18 +360,21 @@ The function code of a message frame contains 8 bits. Valid codes are in the ran
 
 **Table 13: Supported Function Codes**
 
-|**Function**|**code**|**Object type**|**Access type**|**Address range**|
-|---|---|---|---|---|
-|**Dec**|**Hex**||||
-|1|1|Read coils|Discrete (1 bit)|00001–09999|
-|3|3|Read multiple holding registers|Register (16 bit)|40001–49999|
-|4|4|Read input registers|Register (16 bit)|30001–39999|
-|5|5|Write single coils|Discrete (1 bit)|00001–09999|
-|6|6|Write single holding register|Register (16 bit)|40001–49999|
-|15|F|Write multiple coils|Discrete (1 bit)|00001–09999|
-|16|10|Write multiple holding registers|Register (16 bit)|40001–49999|
-|23|17|Read/write multiple registers|Register (16 bit)|40001–49999|
-|43|28|Read device ident|MEI|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Function code</strong></th><th rowspan="2"><strong>Object type</strong></th><th rowspan="2"><strong>Access type</strong></th><th rowspan="2"><strong>Address range</strong></th></tr>
+<tr><td><strong>Dec</strong></td><td><strong>Hex</strong></td></tr>
+<tr><td>1</td><td>1</td><td>Read coils</td><td>Discrete (1 bit)</td><td>00001–09999</td></tr>
+<tr><td>3</td><td>3</td><td>Read multiple holding registers</td><td>Register (16 bit)</td><td>40001–49999</td></tr>
+<tr><td>4</td><td>4</td><td>Read input registers</td><td>Register (16 bit)</td><td>30001–39999</td></tr>
+<tr><td>5</td><td>5</td><td>Write single coils</td><td>Discrete (1 bit)</td><td>00001–09999</td></tr>
+<tr><td>6</td><td>6</td><td>Write single holding register</td><td>Register (16 bit)</td><td>40001–49999</td></tr>
+<tr><td>15</td><td>F</td><td>Write multiple coils</td><td>Discrete (1 bit)</td><td>00001–09999</td></tr>
+<tr><td>16</td><td>10</td><td>Write multiple holding registers</td><td>Register (16 bit)</td><td>40001–49999</td></tr>
+<tr><td>23</td><td>17</td><td>Read/write multiple registers</td><td>Register (16 bit)</td><td>40001–49999</td></tr>
+<tr><td>43</td><td>28</td><td>Read device ident</td><td>MEI</td><td>–</td></tr>
+</table>
+</div>
 
 #### 2.5.3.2 Read Coil Status (01 hex)
 
@@ -353,15 +390,18 @@ Example: request to read coils 33–48 (status word) from follower device 01.
 
 **Table 14: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01 (drive address)|
-|Function|01 (read coils)|
-|Starting address HI|00|
-|Starting address LO|20 (32 decimals) coil 33|
-|Number of points HI|00|
-|Number of points LO|10 (16 decimals)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01 (drive address)</td></tr>
+<tr><td>Function</td><td>01 (read coils)</td></tr>
+<tr><td>Starting address HI</td><td>00</td></tr>
+<tr><td>Starting address LO</td><td>20 (32 decimals) coil 33</td></tr>
+<tr><td>Number of points HI</td><td>00</td></tr>
+<tr><td>Number of points LO</td><td>10 (16 decimals)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 Response
 
@@ -375,14 +415,17 @@ If the returned coil quantity is not a multiple of 8, the remaining bits in the 
 
 **Table 15: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01 (drive address)|
-|Function|01 (read coils)|
-|Byte count|02 (2 bytes of data)|
-|Data (coils 40–33)|07|
-|Data (coils 48–41)|06 (STW = 0607hex)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01 (drive address)</td></tr>
+<tr><td>Function</td><td>01 (read coils)</td></tr>
+<tr><td>Byte count</td><td>02 (2 bytes of data)</td></tr>
+<tr><td>Data (coils 40–33)</td><td>07</td></tr>
+<tr><td>Data (coils 48–41)</td><td>06 (STW = 0607hex)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 NOTE: Coils and registers are addressed explicitly with an offset of -1 in Modbus. For example, coil 33 is addressed as coil 32.
 
@@ -400,15 +443,18 @@ Example: read parameter 5.8.3.3 Maximum Speed Limit (parameter number 1722), map
 
 **Table 16: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|03 (Read holding registers)|
-|Starting address HI|0B (Register address 3029)|
-|Starting address LO|D5 (Register address 3029)|
-|Number of points HI|00|
-|Number of points LO|02 – (5.8.3.3 Maximum Speed Limitis 32 bits long, that is, 2 regis-<br>ters.)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>03 (Read holding registers)</td></tr>
+<tr><td>Starting address HI</td><td>0B (Register address 3029)</td></tr>
+<tr><td>Starting address LO</td><td>D5 (Register address 3029)</td></tr>
+<tr><td>Number of points HI</td><td>00</td></tr>
+<tr><td>Number of points LO</td><td>02 – (5.8.3.3 Maximum Speed Limit is 32 bits long, that is, 2 regis-ters.)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ##### Response
 
@@ -420,16 +466,19 @@ Example: 00004248 = 50 Hz as 32-bit floating point with little-endian byte swap.
 
 **Table 17: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|03|
-|Byte count|04|
-|Data HI (register 3030)|00|
-|Data LO (register 3030)|00|
-|Data HI (register 3031)|42|
-|Data LO (register 3031)|48|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>03</td></tr>
+<tr><td>Byte count</td><td>04</td></tr>
+<tr><td>Data HI (register 3030)</td><td>00</td></tr>
+<tr><td>Data LO (register 3030)</td><td>00</td></tr>
+<tr><td>Data HI (register 3031)</td><td>42</td></tr>
+<tr><td>Data LO (register 3031)</td><td>48</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### 2.5.3.4 Read Input Registers (04 hex)
 
@@ -445,15 +494,18 @@ Example: read parameter 5.8.3.3 Maximum Speed Limit (parameter number 1722), map
 
 **Table 18: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|1|
-|Function|04 (read input registers)|
-|Starting address HI|0B (register address 3029)|
-|Starting address LO|D5 (register address 3029)|
-|Number of points HI|0|
-|Number of points LO|Parameter5.8.3.3 Maximum Speed Limit(parameter number<br>1722), mapped as 2 consecutive floating points to holding regis-<br>ters 20 and 21.|
-|Error check (CRC)|-–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>1</td></tr>
+<tr><td>Function</td><td>04 (read input registers)</td></tr>
+<tr><td>Starting address HI</td><td>0B (register address 3029)</td></tr>
+<tr><td>Starting address LO</td><td>D5 (register address 3029)</td></tr>
+<tr><td>Number of points HI</td><td>0</td></tr>
+<tr><td>Number of points LO</td><td>Parameter 5.8.3.3 Maximum Speed Limit (parameter number 1722), mapped as 2 consecutive floating points to holding regis-ters 20 and 21.</td></tr>
+<tr><td>Error check (CRC)</td><td>-–</td></tr>
+</table>
+</div>
 
 ##### Response
 
@@ -463,23 +515,29 @@ Example: hex 00004248 = 50 Hz as 32-bit floating point with little-endian byte s
 
 **Table 19: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|1|
-|Function|4|
-|Byte count|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>1</td></tr>
+<tr><td>Function</td><td>4</td></tr>
+<tr><td>Byte count</td><td>4</td></tr>
+</table>
+</div>
 
 <span id="page-21"></span>
 
 **Table 19: Response -** (continued)
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Data HI (register 3030)|0|
-|Data LO (register 3030)|0|
-|Data HI (register 3031)|42|
-|Data LO (register 3031)|48|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Data HI (register 3030)</td><td>0</td></tr>
+<tr><td>Data LO (register 3030)</td><td>0</td></tr>
+<tr><td>Data HI (register 3031)</td><td>42</td></tr>
+<tr><td>Data LO (register 3031)</td><td>48</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### 2.5.3.5 Write Single Coil (05 hex)
 
@@ -493,15 +551,18 @@ The query telegram specifies the coil 65 (parameter write control) to be written
 
 **Table 20: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01 (drive address)|
-|Function|05 (write single coil)|
-|Coil address HI|00|
-|Coil address LO|40 (64 decimal) Coil 65|
-|Write data HI|FF|
-|Write data LO|00 (FF 00 = ON)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01 (drive address)</td></tr>
+<tr><td>Function</td><td>05 (write single coil)</td></tr>
+<tr><td>Coil address HI</td><td>00</td></tr>
+<tr><td>Coil address LO</td><td>40 (64 decimal) Coil 65</td></tr>
+<tr><td>Write data HI</td><td>FF</td></tr>
+<tr><td>Write data LO</td><td>00 (FF 00 = ON)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ##### Response
 
@@ -509,15 +570,18 @@ The normal response is an echo of the query, returned after the coil state has b
 
 **Table 21: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|05|
-|Write data HI|FF|
-|Write data LO|00|
-|Quantity of coils HI|00|
-|Quantity of coils LO|01|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>05</td></tr>
+<tr><td>Write data HI</td><td>FF</td></tr>
+<tr><td>Write data LO</td><td>00</td></tr>
+<tr><td>Quantity of coils HI</td><td>00</td></tr>
+<tr><td>Quantity of coils LO</td><td>01</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### 2.5.3.6 Write Single Holding Register (06 hex)
 
@@ -535,15 +599,18 @@ Example: set parameter 5.4.2.16 Operation Mode (parameter number 2500), mapped a
 
 **Table 22: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|06|
-|Starting address HI|03 (register address 999)|
-|Starting address LO|E7 (register address 999)|
-|Preset data HI|00|
-|Preset data LO|15|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>06</td></tr>
+<tr><td>Starting address HI</td><td>03 (register address 999)</td></tr>
+<tr><td>Starting address LO</td><td>E7 (register address 999)</td></tr>
+<tr><td>Preset data HI</td><td>00</td></tr>
+<tr><td>Preset data LO</td><td>15</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ##### Response
 
@@ -551,15 +618,18 @@ The normal response is an echo of the query, returned after the register content
 
 **Table 23: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|06|
-|Register address HI|03|
-|Register address LO|E7|
-|Preset data HI|00|
-|Preset data LO|15|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>06</td></tr>
+<tr><td>Register address HI</td><td>03</td></tr>
+<tr><td>Register address LO</td><td>E7</td></tr>
+<tr><td>Preset data HI</td><td>00</td></tr>
+<tr><td>Preset data LO</td><td>15</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### 2.5.3.7 Write Multiple Coils (0F hex)
 
@@ -575,23 +645,29 @@ NOTE: Coil addresses start at 0, that is, coil 17 is addressed as 16.
 
 **Table 24: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01 (drive address)|
-|Function|0F (write multiple coils)|
-|Coil address HI|00|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01 (drive address)</td></tr>
+<tr><td>Function</td><td>0F (write multiple coils)</td></tr>
+<tr><td>Coil address HI</td><td>00</td></tr>
+</table>
+</div>
 
 <span id="page-23"></span>
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Coil address LO|10 (coil address 17)|
-|Quantity of coils HI|00|
-|Quantity of coils LO|10 (16 coils)|
-|Byte count|02|
-|Write data HI (Coils 8–1)|20|
-|Write data LO (Coils 16–9)|00 (reference = 2000 hex)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Coil address LO</td><td>10 (coil address 17)</td></tr>
+<tr><td>Quantity of coils HI</td><td>00</td></tr>
+<tr><td>Quantity of coils LO</td><td>10 (16 coils)</td></tr>
+<tr><td>Byte count</td><td>02</td></tr>
+<tr><td>Write data HI (Coils 8–1)</td><td>20</td></tr>
+<tr><td>Write data LO (Coils 16–9)</td><td>00 (reference = 2000 hex)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ##### Response
 
@@ -599,15 +675,18 @@ The normal response returns the follower address, function code, starting addres
 
 **Table 25: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01 (drive address)|
-|Function|0F (write multiple coils)|
-|Coil address HI|00|
-|Coil address LO|10 (coil address 17)|
-|Quantity of coils HI|00|
-|Quantity of coils LO|10 (16 coils)|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01 (drive address)</td></tr>
+<tr><td>Function</td><td>0F (write multiple coils)</td></tr>
+<tr><td>Coil address HI</td><td>00</td></tr>
+<tr><td>Coil address LO</td><td>10 (coil address 17)</td></tr>
+<tr><td>Quantity of coils HI</td><td>00</td></tr>
+<tr><td>Quantity of coils LO</td><td>10 (16 coils)</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### 2.5.3.8 Write Multiple Holding Registers (10 hex)
 
@@ -623,25 +702,31 @@ Example: set parameter 4.2.2.3 Nominal Current (parameter number 400), mapped as
 
 **Table 26: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|10|
-|Starting address HI|05|
-|Starting address LO|DB|
-|Number of registers HI|00|
-|Number of registers LO|02|
-|Byte count|04|
-|Write data HI (Register 4: 1049)|28|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>10</td></tr>
+<tr><td>Starting address HI</td><td>05</td></tr>
+<tr><td>Starting address LO</td><td>DB</td></tr>
+<tr><td>Number of registers HI</td><td>00</td></tr>
+<tr><td>Number of registers LO</td><td>02</td></tr>
+<tr><td>Byte count</td><td>04</td></tr>
+<tr><td>Write data HI (Register 4: 1049)</td><td>28</td></tr>
+</table>
+</div>
 
 <span id="page-24"></span>
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Write data LO (Register 4: 1049)|F6|
-|Write data HI (Register 4: 1050)|40|
-|Write data LO (Register 4: 1050)|40|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Write data LO (Register 4: 1049)</td><td>F6</td></tr>
+<tr><td>Write data HI (Register 4: 1050)</td><td>40</td></tr>
+<tr><td>Write data LO (Register 4: 1050)</td><td>40</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ##### Response
 
@@ -649,15 +734,18 @@ The normal response returns the follower address, function code, starting addres
 
 **Table 27: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|10|
-|Starting address HI|05|
-|Starting address LO|DB|
-|Number of registers HI|00|
-|Number of registers LO|02|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>10</td></tr>
+<tr><td>Starting address HI</td><td>05</td></tr>
+<tr><td>Starting address LO</td><td>DB</td></tr>
+<tr><td>Number of registers HI</td><td>00</td></tr>
+<tr><td>Number of registers LO</td><td>02</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### 2.5.3.9 Read/Write Multiple Registers (17 hex)
 
@@ -673,29 +761,35 @@ Example: request to set parameter 4.2.2.2 Motor Current to 738 (7.38 A) and read
 
 **Table 28: Query**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|17|
-|Reading starting address HI|0B (Register 3030)|
-|Reading starting address LO|D5 (Register 3030)|
-|Quantity to read HI|00|
-|Quantity to read LO|02 (Parameter5.8.3.1 Maximum Speed Limitis 32 bits long, that is,<br>2 registers.)|
-|Write starting address HI|05 (Register 1500)|
-|Write starting address LO|DB (Regster1500)|
-|Quantity to write HI|00|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>17</td></tr>
+<tr><td>Reading starting address HI</td><td>0B (Register 3030)</td></tr>
+<tr><td>Reading starting address LO</td><td>D5 (Register 3030)</td></tr>
+<tr><td>Quantity to read HI</td><td>00</td></tr>
+<tr><td>Quantity to read LO</td><td>02 (Parameter 5.8.3.1 Maximum Speed Limit is 32 bits long, that is, 2 registers.)</td></tr>
+<tr><td>Write starting address HI</td><td>05 (Register 1500)</td></tr>
+<tr><td>Write starting address LO</td><td>DB (Regster1500)</td></tr>
+<tr><td>Quantity to write HI</td><td>00</td></tr>
+</table>
+</div>
 
 <span id="page-25"></span>
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Quantity to write LO|02|
-|Write byte count|04|
-|Write registers value HI|04|
-|Write registers value LO|28|
-|Write registers value HI|F6|
-|Write registers value LO|40|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Quantity to write LO</td><td>02</td></tr>
+<tr><td>Write byte count</td><td>04</td></tr>
+<tr><td>Write registers value HI</td><td>04</td></tr>
+<tr><td>Write registers value LO</td><td>28</td></tr>
+<tr><td>Write registers value HI</td><td>F6</td></tr>
+<tr><td>Write registers value LO</td><td>40</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ##### Response
 
@@ -703,16 +797,19 @@ The normal response contains the data from the group of registers that were read
 
 **Table 29: Response**
 
-|**Field name**|**Example (hex)**|
-|---|---|
-|Follower address|01|
-|Function|17|
-|Byte count|04|
-|Read registers value HI|00|
-|Read registers value LO|00|
-|Read registers value HI|42|
-|Read registers value LO|48|
-|Error check (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Example (hex)</strong></th></tr>
+<tr><td>Follower address</td><td>01</td></tr>
+<tr><td>Function</td><td>17</td></tr>
+<tr><td>Byte count</td><td>04</td></tr>
+<tr><td>Read registers value HI</td><td>00</td></tr>
+<tr><td>Read registers value LO</td><td>00</td></tr>
+<tr><td>Read registers value HI</td><td>42</td></tr>
+<tr><td>Read registers value LO</td><td>48</td></tr>
+<tr><td>Error check (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### 2.5.3.10 Read Device Identity (2B HEX)
 
@@ -720,32 +817,40 @@ The Read Device Identity function code is for tunneling service requests through
 
 **Table 30: Request Structure**
 
-|Function code|0x2B|
-|---|---|
-|MEI type|0x0E|
-|MEI type specific data|Object ID|
-||SeeTable<br>31<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Function code</td><td>0x2B</td></tr>
+<tr><td>MEI type</td><td>0x0E</td></tr>
+<tr><td>MEI type specific data</td><td>Object ID<br>See Table 31.</td></tr>
+</table>
+</div>
 
 **Table 31: Object IDs**
 
-|**Object ID**|**Object name/description**|**Type**|**M/O**|**Category**|
-|---|---|---|---|---|
-|0x00|VendorName|ASCII String|Mandatory|Basic|
-|0x01|ProductCode|ASCII String|Mandatory||
-|0x02|MajorMinorRevision|ASCII String|Mandatory||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Object ID</strong></th><th><strong>Object name/description</strong></th><th><strong>Type</strong></th><th><strong>M/O</strong></th><th><strong>Category</strong></th></tr>
+<tr><td>0x00</td><td>VendorName</td><td>ASCII String</td><td>Mandatory</td><td rowspan="3">Basic</td></tr>
+<tr><td>0x01</td><td>ProductCode</td><td>ASCII String</td><td>Mandatory</td></tr>
+<tr><td>0x02</td><td>MajorMinorRevision</td><td>ASCII String</td><td>Mandatory</td></tr>
+</table>
+</div>
 
 <span id="page-26"></span>
 
 **Table 31: Object IDs -** (continued)
 
-|**Object ID**|**Object name/description**|**Type**|**M/O**|**Category**|
-|---|---|---|---|---|
-|0x03|VendoreUrl|ASCII String|Optional|Regular|
-|0x04|ProductName|ASCII String|Optional||
-|0x05|ModelName|ASCII String|Optional||
-|0x06|UserApplicationName|ASCII String|Optional||
-|0x07–0x7F|Reserved|–|Optional|Extended|
-|0x80–0xFF|Private objects can be defined op-<br>tionally. The range 0x80–0xFF is<br>product-dependent.|Device-dependent|Optional||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Object ID</strong></th><th><strong>Object name/description</strong></th><th><strong>Type</strong></th><th><strong>M/O</strong></th><th><strong>Category</strong></th></tr>
+<tr><td>0x03</td><td>VendoreUrl</td><td>ASCII String</td><td>Optional</td><td rowspan="4">Regular</td></tr>
+<tr><td>0x04</td><td>ProductName</td><td>ASCII String</td><td>Optional</td></tr>
+<tr><td>0x05</td><td>ModelName</td><td>ASCII String</td><td>Optional</td></tr>
+<tr><td>0x06</td><td>UserApplicationName</td><td>ASCII String</td><td>Optional</td></tr>
+<tr><td>0x07–0x7F</td><td>Reserved</td><td>–</td><td>Optional</td><td rowspan="2">Extended</td></tr>
+<tr><td>0x80–0xFF</td><td>Private objects can be defined op-tionally. The range 0x80–0xFF is product-dependent.</td><td>Device-dependent</td><td>Optional</td></tr>
+</table>
+</div>
 
 ### 2.5.4 Data Field
 
@@ -791,12 +896,15 @@ For more information about the exception codes, see <u>Table 32.</u>
 
 **Table 32: Modbus Exception Codes**
 
-|**Code**|**Name**|**Meaning**|
-|---|---|---|
-|01|Illegal function|The function code received in the query is not an allowable action for the server (or follower). This may<br>be because the function code is only applicable to newer devices and was not implemented in the unit<br>selected. It could also indicate that the server (or follower) is in the wrong state to process a request of<br>this type, for example, because it is not configured and is being asked to return register values.|
-|02|Illegal data ad-<br>dress|The data address received in the query is not an allowable address for the server (or follower). More<br>specifically, the combination of reference number and transfer length is invalid. For a controller with<br>100 registers, a request with offset 96 and length 4 succeeds, while a request with offset 96 and length<br>5 generates exception 02.|
-|03|Illegal data value|A value contained in the query data field is not an allowable value for the server (or follower). This indi-<br>cates a fault in the structure of the remainder of a complex request, such as that the implied length is<br>incorrect. It does not mean that a data item submitted for storage in a register has a value outside the<br>expectation of the application program, since the Modbus protocol is unaware of the significance of<br>any value of any register.|
-|04|Follower device<br>failure|An unrecoverable error occurred while the server (or follower) was attempting to perform the re-<br>quested action. If the code occurs while accessing the parameter values in the drive, detailed informa-<br>tion about the latest exception can be read from Holding Register 0007. This register may contain 1 of<br>the detailed error codes regarding the latest Modbus exception.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Name</strong></th><th><strong>Meaning</strong></th></tr>
+<tr><td>01</td><td>Illegal function</td><td>The function code received in the query is not an allowable action for the server (or follower). This may be because the function code is only applicable to newer devices and was not implemented in the unit selected. It could also indicate that the server (or follower) is in the wrong state to process a request of this type, for example, because it is not configured and is being asked to return register values.</td></tr>
+<tr><td>02</td><td>Illegal data ad-dress</td><td>The data address received in the query is not an allowable address for the server (or follower). More specifically, the combination of reference number and transfer length is invalid. For a controller with 100 registers, a request with offset 96 and length 4 succeeds, while a request with offset 96 and length 5 generates exception 02.</td></tr>
+<tr><td>03</td><td>Illegal data value</td><td>A value contained in the query data field is not an allowable value for the server (or follower). This indi-cates a fault in the structure of the remainder of a complex request, such as that the implied length is incorrect. It does not mean that a data item submitted for storage in a register has a value outside the expectation of the application program, since the Modbus protocol is unaware of the significance of any value of any register.</td></tr>
+<tr><td>04</td><td>Follower device failure</td><td>An unrecoverable error occurred while the server (or follower) was attempting to perform the re-quested action. If the code occurs while accessing the parameter values in the drive, detailed informa-tion about the latest exception can be read from Holding Register 0007. This register may contain 1 of the detailed error codes regarding the latest Modbus exception.</td></tr>
+</table>
+</div>
 
 #### 2.5.6.2 Error Handling and CRC Calculation
 

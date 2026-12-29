@@ -2,10 +2,13 @@
 
 ## 8-90 Bus Jog 1 Speed
 
-|**Default value:**|100 RPM<sup>(1)(1)</sup>|**Parameter type:**|Range, 0 - Par. 4-13 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100 RPM<sup>(1)(1)</sup></td><td><strong>Parameter type:</strong></td><td>Range, 0 - Par. 4-13 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 _1) VLT® AutomationDrive FC 301/FC 302 has not default value._
 
@@ -13,10 +16,13 @@ Enter the jog speed. This is a fixed jog speed activated via the serial port or 
 
 ## 8-91 Bus Jog 2 Speed
 
-|**Default value:**|Size related<sup>(1)(1)</sup>|**Parameter type:**|Range, 0 - par. 4-13 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related<sup>(1)(1)</sup></td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-13 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 _1) For VLT® HVAC Drive FC 102, the default value is 200 RPM._
 

@@ -101,21 +101,24 @@ Pour saisir les informations de base du système dans le variateur, suivre les �
 
 7. Modifier les réglages de paramètres suivants répertoriés dans le Tableau 7.2 si nécessaire. Les données du moteur se trouvent sur la plaque signalétique du moteur.
 
-|**Paramètre**|**Réglage par défaut**|
-|---|---|
-|Paramétre 0-01 Language|Anglais|
-|Paramétre 1-20 Motor Power [kW]|4,00 kW|
-|Paramétre 1-22 Motor Voltage|400 V|
-|Paramétre 1-23 Motor Frequency|50 Hz|
-|Paramétre 1-24 Motor Current|9,00 A|
-|Paramétre 1-25 Motor Nominal Speed|1 420 tr/min|
-|Paramétre 5-12 Terminal 27 Digital Input|Lâchage|
-|Paramétre 3-02 Minimum Reference|0,000 tr/min|
-|Paramétre 3-03 Maximum Reference|1 500,000 tr/min|
-|Paramétre 3-41 Ramp 1 Ramp Up Time|3,00 s|
-|Paramétre 3-42 Ramp 1 Ramp Down Time|3,00 s|
-|Paramétre 3-13 Reference Site|Mode hand/auto|
-|Paramétre 1-29 Automatic Motor Adaptation<br>(AMA)|Inactif|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th></tr>
+<tr><td>Paramétre 0-01 Language</td><td>Anglais</td></tr>
+<tr><td>Paramétre 1-20 Motor Power [kW]</td><td>4,00 kW</td></tr>
+<tr><td>Paramétre 1-22 Motor Voltage</td><td>400 V</td></tr>
+<tr><td>Paramétre 1-23 Motor Frequency</td><td>50 Hz</td></tr>
+<tr><td>Paramétre 1-24 Motor Current</td><td>9,00 A</td></tr>
+<tr><td>Paramétre 1-25 Motor Nominal Speed</td><td>1 420 tr/min</td></tr>
+<tr><td>Paramétre 5-12 Terminal 27 Digital Input</td><td>Lâchage</td></tr>
+<tr><td>Paramétre 3-02 Minimum Reference</td><td>0,000 tr/min</td></tr>
+<tr><td>Paramétre 3-03 Maximum Reference</td><td>1 500,000 tr/min</td></tr>
+<tr><td>Paramétre 3-41 Ramp 1 Ramp Up Time</td><td>3,00 s</td></tr>
+<tr><td>Paramétre 3-42 Ramp 1 Ramp Down Time</td><td>3,00 s</td></tr>
+<tr><td>Paramétre 3-13 Reference Site</td><td>Mode hand/auto</td></tr>
+<tr><td>Paramétre 1-29 Automatic Motor Adaptation (AMA)</td><td>Inactif</td></tr>
+</table>
+</div>
 
 **Tableau 7.2 Réglages de la configuration rapide**
 

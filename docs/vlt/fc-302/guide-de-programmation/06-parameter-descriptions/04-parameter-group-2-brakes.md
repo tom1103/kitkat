@@ -6,10 +6,13 @@ Parameter group for configuring the DC brake and DC hold functions.
 
 #### 2-00 DC Hold Current
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 160%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 160%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: The maximum value depends on the rated motor current. Avoid 100% current for too long. It may damage the motor. In VVC+ control core, low values (<20%) of DC hold may result in wrong currents with larger motor sizes (>90 kW) and should be avoided. In cases when low DC hold currents with larger motors are required, select Flux control core to ensure the right currents.
 
@@ -17,10 +20,13 @@ Enter a value for the holding current as a percentage of the rated motor current
 
 #### 2-01 DC Brake Current
 
-|**Default value:**|50%|**Parameter type:**|Range, 0 - 1000%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>50%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 1000%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 - NOTE: The maximum value depends on the rated motor current. Avoid 100% current for too long. It may damage the motor.
 
@@ -28,32 +34,44 @@ Enter a value for current as a percentage of the rated motor current IM,N, see p
 
 #### 2-02 DC Braking Time
 
-|**Default value:**<br>10 s<br>**Parameter type:**|Range, 0 - 60 s|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60 s</td></tr>
+</table>
+</div>
 
 <span id="page-129"></span>
 
-|**Setup:**|All setups|**Conversion index:**|-1|
-|---|---|---|---|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the duration of the DC brake current set in parameter 2-01 DC Brake Current, once activated.
 
 #### 2-03 DC Brake Cut In Speed [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-13 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-13 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the DC brake cut-in speed for activation of the DC brake current set in parameter 2-01 DC Brake Current, upon a stop command.
 
 #### 2-04 DC Brake Cut In Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-14 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-14 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Parameter 2-04 DC Brake Cut In Speed [Hz] is not effective when parameter 1-10 Motor Construction = [1] PM, nonsalient SPM.
 
@@ -61,29 +79,37 @@ Set the DC brake cut-in speed for activation of the DC brake current set in para
 
 #### 2-05 Maximum Reference
 
-|**Default value:**|Par. 3-03 ReferenceFeedbackUnit|**Parameter type:**|Range, par. 3-02 - 999999.999|
-|---|---|---|---|
-||||ReferenceFeedbackUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Par. 3-03 ReferenceFeedbackUnit</td><td><strong>Parameter type:</strong></td><td>Range, par. 3-02 - 999999.999 ReferenceFeedbackUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This is an access parameter to parameter 3-03 Maximum Reference for legacy products. The maximum reference is the highest value obtainable by summing all references. The maximum reference unit matches the option selected in parameter 1-00 Configuration Mode and the unit in parameter 3-01 Reference/Feedback Unit.
 
 #### 2-06 Parking Current
 
-|**Default value:**|50%|**Parameter type:**|Range, 0 - 1000%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>50%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 1000%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set current as percentage of rated motor current, parameter 1-24 Motor Current. Is used when enabled in parameter 1-70 Start Mode.
 
 #### 2-07 Parking Time
 
-|**Default value:**|3 s|**Parameter type:**|Range, 0.1 - 60 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>3 s</td><td><strong>Parameter type:</strong></td><td>Range, 0.1 - 60 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0129-18.png){width=720px}
 
@@ -97,32 +123,45 @@ Parameter group for selecting dynamic brake parameters. Only valid for drives wi
 
 #### 2-10 Brake Function
 
-|**Default value:**|–|**Parameter type**<br>Option|
-|---|---|---|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]|Off|No brake resistor installed.|
-|[1]|Resistor brake|A brake resistor is incorporated in the system for dissipation of<br>surplus brake energy as heat. Connecting a brake resistor allows<br>a higher DC-link voltage during braking (generating operation).<br>The resistor brake function is only active in drives with an integral<br>dynamic brake.|
-|[2]|AC brake|Improves braking without using a brake resistor. This parameter<br>controls an overmagnetization of the motor when running with<br>a generatoric load. This function can improve the OVC function.<br>Increasing the electrical losses in the motor allows the OVC<br>function to increase the braking torque without exceeding the<br>overvoltage limit.|
-|||NOTE:The AC brake is not as efficient as dynamic braking with<br>resistor. AC brake is for VVC+ mode in both open and closed loop.|
-|[3]|Forced AC brake|This option applies AC brake current at ramp down as defined in<br>parameter2-16 AC Brake Max. Current.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td>No brake resistor installed.</td></tr>
+<tr><td>[1]</td><td>Resistor brake</td><td>A brake resistor is incorporated in the system for dissipation of surplus brake energy as heat. Connecting a brake resistor allows a higher DC-link voltage during braking (generating operation). The resistor brake function is only active in drives with an integral dynamic brake.</td></tr>
+<tr><td>[2]</td><td>AC brake</td><td>Improves braking without using a brake resistor. This parameter controls an overmagnetization of the motor when running with<br>a generatoric load. This function can improve the OVC function. Increasing the electrical losses in the motor allows the OVC function to increase the braking torque without exceeding the overvoltage limit.<br>NOTE: The AC brake is not as efficient as dynamic braking with resistor. AC brake is for VVC+ mode in both open and closed loop.</td></tr>
+<tr><td>[3]</td><td>Forced AC brake</td><td>This option applies AC brake current at ramp down as defined in parameter 2-16 AC Brake Max. Current.</td></tr>
+</table>
+</div>
 
 #### 2-11 Brake Resistor (ohm)
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 65535 Ohm|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 65535 Ohm</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the brake resistor value in Ω. This value is used for monitoring the power to the brake resistor in parameter 2-13 Brake Power Monitoring. This parameter is only active in drives with an integral dynamic brake. Use this parameter for values without decimals. For a selection with 2 decimals, use parameter 30-81 Brake Resistor (ohm).
 
 #### 2-12 Brake Power Limit (kW)
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.001 - 2000.000 kW|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.001 - 2000.000 kW</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-131"></span>
 
@@ -142,54 +181,69 @@ NOTE: If Rbr is not known, or if Tbr is different from 120 s, the practical appr
 
 #### 2-13 Brake Power Monitoring
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter is only active in drives with a brake. This parameter enables monitoring of the power to the brake resistor. The power is calculated based on the resistance (parameter 2-11 Brake Resistor (ohm)), the DC-link voltage, and the resistor duty time. If power monitoring is set to [0] Off or [1] Warning, the brake function remains active, even if the monitoring limit is exceeded. This may lead to thermal overload of the resistor. It is also possible to generate a warning via a relay/digital output. The measuring accuracy of the power monitoring depends on the accuracy of the resistance of the resistor (better than ±20%).
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off|No brake power monitoring required.|
-|[1]|Warning 120s|Activates a warning on the display when the power transmitted<br>during the duty time exceeds 100% of the monitoring limit<br>(parameter2-12 Brake Power Limit (kW)). The warning disappears<br>when the transmitted power drops below 80% of the monitoring<br>limit.|
-|[2]|Trip 120s|Trips the drive and shows an alarm when the calculated power<br>exceeds 100% of the monitoring limit.|
-|[3]|Warning & Trip 120s|Activates both of the above, including warning and alarm.|
-|[4]|Warning 30s|Activates a warning on the display when the power transmitted<br>during the duty time exceeds 100% of the monitoring limit<br>(parameter2-12 Brake Power Limit (kW)). The warning disappears<br>when the transmitted power drops below 80% of the monitoring<br>limit.|
-|[5]|Trip 30s|Trips the drive and shows an alarm when the calculated power<br>exceeds 100% of the monitoring limit.|
-|[6]|Warning & trip 30s|Activates both of the above, including warning and alarm.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td>No brake power monitoring required.</td></tr>
+<tr><td>[1]</td><td>Warning 120s</td><td>Activates a warning on the display when the power transmitted during the duty time exceeds 100% of the monitoring limit (parameter 2-12 Brake Power Limit (kW)). The warning disappears when the transmitted power drops below 80% of the monitoring limit.</td></tr>
+<tr><td>[2]</td><td>Trip 120s</td><td>Trips the drive and shows an alarm when the calculated power exceeds 100% of the monitoring limit.</td></tr>
+<tr><td>[3]</td><td>Warning &amp; Trip 120s</td><td>Activates both of the above, including warning and alarm.</td></tr>
+<tr><td>[4]</td><td>Warning 30s</td><td>Activates a warning on the display when the power transmitted during the duty time exceeds 100% of the monitoring limit (parameter 2-12 Brake Power Limit (kW)). The warning disappears when the transmitted power drops below 80% of the monitoring limit.</td></tr>
+<tr><td>[5]</td><td>Trip 30s</td><td>Trips the drive and shows an alarm when the calculated power exceeds 100% of the monitoring limit.</td></tr>
+<tr><td>[6]</td><td>Warning &amp; trip 30s</td><td>Activates both of the above, including warning and alarm.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0131-12.png){width=720px}
 
 <span id="page-132"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[7]|Warning 60s|Activates a warning on the display when the power transmitted<br>during the duty time exceeds 100% of the monitoring limit<br>(parameter2-12 Brake Power Limit (kW)). The warning disappears<br>when the transmitted power drops below 80% of the monitoring<br>limit.|
-|[8]|Trip 60s|Trips the drive and shows an alarm when the calculated power<br>exceeds 100% of the monitoring limit.|
-|[9]|Warning & trip 60s|Activates both of the above, including warning and alarm.|
-|[10]|Warning 300s|Activates a warning on the display when the power transmitted<br>during the duty time exceeds 100% of the monitoring limit<br>(parameter2-12 Brake Power Limit (kW)). The warning disappears<br>when the transmitted power drops below 80% of the monitoring<br>limit.|
-|[11]|Trip 300s|Trips the drive and shows an alarm when the calculated power<br>exceeds 100% of the monitoring limit.|
-|[12]|Warning & trip 300s|Activates both of the above, including warning and alarm.|
-|[13]|Warning 600s|Activates a warning on the display when the power transmitted<br>during the duty time exceeds 100% of the monitoring limit<br>(parameter2-12 Brake Power Limit (kW)). The warning disappears<br>when the transmitted power drops below 80% of the monitoring<br>limit.|
-|[14]|Trip 600s|Trips the drive and shows an alarm when the calculated power<br>exceeds 100% of the monitoring limit.|
-|[15]|Warning & trip 600s|Activates both of the above, including warning and alarm.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[7]</td><td>Warning 60s</td><td>Activates a warning on the display when the power transmitted during the duty time exceeds 100% of the monitoring limit (parameter 2-12 Brake Power Limit (kW)). The warning disappears when the transmitted power drops below 80% of the monitoring limit.</td></tr>
+<tr><td>[8]</td><td>Trip 60s</td><td>Trips the drive and shows an alarm when the calculated power exceeds 100% of the monitoring limit.</td></tr>
+<tr><td>[9]</td><td>Warning &amp; trip 60s</td><td>Activates both of the above, including warning and alarm.</td></tr>
+<tr><td>[10]</td><td>Warning 300s</td><td>Activates a warning on the display when the power transmitted during the duty time exceeds 100% of the monitoring limit (parameter 2-12 Brake Power Limit (kW)). The warning disappears when the transmitted power drops below 80% of the monitoring limit.</td></tr>
+<tr><td>[11]</td><td>Trip 300s</td><td>Trips the drive and shows an alarm when the calculated power exceeds 100% of the monitoring limit.</td></tr>
+<tr><td>[12]</td><td>Warning &amp; trip 300s</td><td>Activates both of the above, including warning and alarm.</td></tr>
+<tr><td>[13]</td><td>Warning 600s</td><td>Activates a warning on the display when the power transmitted during the duty time exceeds 100% of the monitoring limit (parameter 2-12 Brake Power Limit (kW)). The warning disappears when the transmitted power drops below 80% of the monitoring limit.</td></tr>
+<tr><td>[14]</td><td>Trip 600s</td><td>Trips the drive and shows an alarm when the calculated power exceeds 100% of the monitoring limit.</td></tr>
+<tr><td>[15]</td><td>Warning &amp; trip 600s</td><td>Activates both of the above, including warning and alarm.</td></tr>
+</table>
+</div>
 
 #### 2-14 Brake Voltage Reduce
 
-|**Default value:**|0 V|**Parameter type:**|Range, 0 - 200 V|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 V</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 200 V</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter can reduce the DC voltage where the brake resistor is active. It is only valid for T4 units. Setting this parameter may change the brake resistor (parameter 2-11 Brake Resistor (ohm)).
 
 #### 2-15 Brake Check
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Parameter 2-15 Brake Check is only active in drives with an integral dynamic brake. Select type of test and monitoring function to check the connection to the brake resistor, or whether a brake resistor is present, and then show a warning or an alarm in the event of a fault.
 
@@ -209,22 +263,27 @@ The testing sequence is as follows:
 
 NOTE: Remove a warning arising with [0] Off or [1] Warning by cycling the mains supply. The fault must be corrected first. For [0] Off or [1] Warning, the drive keeps running even if a fault is located.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off|Monitors brake resistor and brake IGBT for a short circuit during<br>operation. If a short circuit occurs,_Warning 25 Brake resistor_<br>_shortcircuited_appears.|
-|[1]|Warning|Monitors brake resistor and brake IGBT for a short circuit and runs<br>a test for brake resistor disconnection during power-up.|
-|[2]|Trip|Monitors for a short circuit or disconnection of the brake resistor,<br>or a short circuit of the brake IGBT. If a fault occurs, the drive cuts<br>out while showing an alarm (trip lock).|
-|[3]|Stop and trip|Monitors for a short circuit or disconnection of the brake resistor,<br>or a short circuit of the brake IGBT. If a fault occurs, the drive<br>ramps down to coast and then trips. A trip lock alarm is shown (for<br>example, warnings 25, 27, or 28).|
-|[4]|AC brake|NOTE:This option is only available in FC 302.|
-|||Monitors for a short circuit or disconnection of the brake resistor,<br>or a short circuit of the brake IGBT. If a fault occurs, the drive<br>performs a controlled ramp-down.|
-|[5]|Trip lock||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td>Monitors brake resistor and brake IGBT for a short circuit during operation. If a short circuit occurs, Warning 25 Brake resistor shortcircuited appears.</td></tr>
+<tr><td>[1]</td><td>Warning</td><td>Monitors brake resistor and brake IGBT for a short circuit and runs a test for brake resistor disconnection during power-up.</td></tr>
+<tr><td>[2]</td><td>Trip</td><td>Monitors for a short circuit or disconnection of the brake resistor, or a short circuit of the brake IGBT. If a fault occurs, the drive cuts out while showing an alarm (trip lock).</td></tr>
+<tr><td>[3]</td><td>Stop and trip</td><td>Monitors for a short circuit or disconnection of the brake resistor, or a short circuit of the brake IGBT. If a fault occurs, the drive ramps down to coast and then trips. A trip lock alarm is shown (for example, warnings 25, 27, or 28).</td></tr>
+<tr><td>[4]</td><td>AC brake</td><td>NOTE: This option is only available in FC 302.<br>Monitors for a short circuit or disconnection of the brake resistor, or a short circuit of the brake IGBT. If a fault occurs, the drive performs a controlled ramp-down.</td></tr>
+<tr><td>[5]</td><td>Trip lock</td><td></td></tr>
+</table>
+</div>
 
 #### 2-16 AC Brake Max. Current
 
-|**Default value:**|100%|**Parameter type:**|Range, 0 - 1000.0%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 1000.0%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the maximum allowed current when using AC braking to avoid overheating of motor windings.
 
@@ -232,43 +291,63 @@ NOTE: Parameter 2-16 AC brake Max. Current has no effect when parameter 1-10 Mot
 
 #### 2-17 Over-voltage Control
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0133-14.png){width=720px}
 
 <span id="page-134"></span>
 
-|**Data type:**<br>Uint8|**Change during operation:**<br>True|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Overvoltage control (OVC) reduces the risk of the drive tripping due to an overvoltage on the DC-link caused by generative power from the load.
 
 NOTE: Do not enable OVC in hoisting applications.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled|No OVC required.|
-|[1]|Enabled (not at stop)|Activates OVC except when using a stop signal to stop the drive.|
-|[2]|Enabled|Activates OVC.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>No OVC required.</td></tr>
+<tr><td>[1]</td><td>Enabled (not at stop)</td><td>Activates OVC except when using a stop signal to stop the drive.</td></tr>
+<tr><td>[2]</td><td>Enabled</td><td>Activates OVC.</td></tr>
+</table>
+</div>
 
 #### 2-18 Brake Check Condition
 
-|**Default value:**|[0] At power up|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|At power up|Brake check at power-up.||
-|[1]|After coast situations|Brake check is performed after|coast situations.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] At power up</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>At power up</td><td>Brake check at power-up.</td></tr>
+<tr><td>[1]</td><td>After coast situations</td><td>Brake check is performed after coast situations.</td></tr>
+</table>
+</div>
 
 #### 2-19 Over-voltage Gain
 
-|**Default value:**|100%|**Parameter type:**|Range, 10 - 200%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 10 - 200%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter for adjusting the overvoltage gain for parameter 2-17 Over-voltage Controlin the low-speed area.
 
@@ -292,10 +371,13 @@ NOTE: Protection mode and trip delay features (parameter 14-25 Trip Delay at Tor
 
 #### 2-20 Release Brake Current
 
-|**Default value:**|Par. 16-37 A|**Parameter type:**|Range, 0 - par. 16-37 A|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Par. 16-37 A</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 16-37 A</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the motor current for release of the mechanical braking when a start condition is present. The default value is the maximum current the inverter can provide for the particular power size. The upper limit is specified in parameter 16-37 Inv. Max. Current.
 
@@ -303,20 +385,25 @@ NOTE: When mechanical brake control output is selected, but no mechanical brakin
 
 #### 2-21 Activate Brake Speed [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-13 RPM|
-|---|---|---|---|
-|**Conversion index:**|67|**Data type:**|Uint16|
-|**Change during**|True|||
-|**operation:**||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-13 RPM</td></tr>
+<tr><td><strong>Conversion index:</strong></td><td>67</td><td><strong>Data type:</strong></td><td>Uint16</td></tr>
+<tr><td><strong>Change during operation:</strong></td><td>True</td><td></td><td></td></tr>
+</table>
+</div>
 
 Set the motor speed for activation of the mechanical braking when a stop condition is present.
 
 #### 2-22 Activate Brake Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-14|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-14</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0135-13.png){width=720px}
 
@@ -326,46 +413,61 @@ Set the motor frequency for activation of the mechanical braking when a stop con
 
 #### 2-23 Activate Brake Delay
 
-|**Default value:**|0 s|**Parameter type:**|Range, 0 - 5 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 5 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the brake delay time of the coast after ramp-down time. The shaft is held at 0 speed with full holding torque. Ensure that the mechanical braking has locked the load before the motor enters coast mode. To adjust transition of the load to the mechanical braking, set parameter 2-23 Activate Brake Delay and parameter 2-24 Stop Delay. Setting of brake delay parameters does not affect the torque. The drive does not register that mechanical braking is holding the load. After setting parameter 2-23 Activate Brake Delay, the torque drops to 0 after a few minutes. The sudden torque change leads to movement and noise.
 
 #### 2-24 Stop Delay
 
-|**Default value:**|0 s|**Parameter type:**|Range, 0 - 5 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 5 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the time interval from the moment when the motor is stopped until the brake closes. To adjust transition of the load to the mechanical braking, set parameter 2-23 Activate Brake Delay and parameter 2-24 Stop Delay. This parameter is a part of the stop function.
 
 #### 2-25 Brake Release Time
 
-|**Default value:**|0.20 s|**Parameter type:**|Range, 0 - 20 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.20 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 20 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This value defines the time it takes for the mechanical brake to open. This parameter must act as a timeout when brake feedback is activated.
 
 #### 2-26 Torque Ref
 
-|**Default value:**|0%|**Parameter type:**|Range, -300 - 300%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, -300 - 300%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The value defines the torque applied against the closed mechanical brake before release. The torque/load on a crane is positive and is 10–160%. To obtain the best starting point, set parameter 2-26 Torque Ref to approximately 70%. The torque/load on a lift can be both positive and negative and between -160% and +160%. To obtain the best starting point, set parameter 2-26 Torque Ref to 0%. The higher the torque error is (parameter 2-26 Torque Ref vs. actual torque), the more movement during load takeover.
 
 #### 2-27 Torque Ramp Up Time
 
-|**Default value:**|0.2 s|**Parameter type:**|Range, 0 - 5 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.2 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 5 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0136-16.png){width=701px}
 
@@ -375,19 +477,25 @@ The value defines the duration of the torque ramp in clockwise direction. Value 
 
 #### 2-28 Gain Boost Factor
 
-|**Default value:**|1|**Parameter type:**|Range, 0 - 4|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 4</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Only active in flux closed loop. The function ensures a smooth transition from torque control mode to speed control mode when the motor takes over the load from the brake. Increase to minimize the movement. Activate the advanced mechanical braking (parameter group 2-3* Adv. Mech Brake) by setting parameter 2-28 Gain Boost Factor to 0.
 
 #### 2-29 Torque Ramp Down Time
 
-|**Default value:**|0 s|**Parameter type:**|Range, 0 - 5 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 5 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Torque ramp-down time.
 
@@ -421,19 +529,25 @@ Parameter 2-30 Position P Start Proportional Gain to parameter 2-33 Speed PID St
 
 #### 2-30 Position P Start Proportional Gain
 
-|**Default value:**|0.0000|**Parameter type:**|Range, 0.0000 - 1.0000|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-4|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.0000</td><td><strong>Parameter type:</strong></td><td>Range, 0.0000 - 1.0000</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the position controller during start proportional gain. Quick control is obtained at high amplification. However, if the amplification is too high, the process may become unstable.
 
 #### 2-31 Speed PID Start Proportional Gain
 
-|**Default value:**|0.0150|**Parameter type:**|Range, 0.0000 - 1.0000|
-|---|---|---|---|
-|**Seutp:**|All setups|**Conversion index:**|-4|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.0150</td><td><strong>Parameter type:</strong></td><td>Range, 0.0000 - 1.0000</td></tr>
+<tr><td><strong>Seutp:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-139"></span>
 
@@ -441,28 +555,37 @@ Enter the speed controller proportional gain during start. Quick control is obta
 
 #### 2-32 Speed PID Start Integral Time
 
-|**Default value:**|200.0 ms|**Parameter type:**|Range, 1.0 - 20000.0 ms|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-4|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>200.0 ms</td><td><strong>Parameter type:</strong></td><td>Range, 1.0 - 20000.0 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the speed controller integral time. Obtain quick control through a short integral time, though if the integral time is too short, the process becomes unstable. An excessively long integral time disables the integral action.
 
 #### 2-33 Speed PID Start Lowpass Filter Time
 
-|**Default value:**|10.0 ms|**Parameter type:**|Range, 0.1 - 100.0 ms|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-4|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10.0 ms</td><td><strong>Parameter type:</strong></td><td>Range, 0.1 - 100.0 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set a time constant for the speed control low-pass filter. The low-pass filter improves steady-state performance and dampens oscillations on the feedback signal. However, severe filtering can be detrimental to dynamic performance.
 
 #### 2-34 Zero Speed Position P Proportional Gain
 
-|**Default value:**|0.0000|**Parameter type:**|Range, 0.0000 - 1.000|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-4|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.0000</td><td><strong>Parameter type:</strong></td><td>Range, 0.0000 - 1.000</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.1X and newer.
 

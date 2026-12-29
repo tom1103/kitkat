@@ -22,10 +22,12 @@ The original language of this guide is English.
 
 **Table 1: Document Version**
 
-|**Edition**|**Remarks**|
-|---|---|
-|AJ361178736335, version 0301|Selection tables added for iC2-Micro and iC7-Automation.|
-||VLT® Micro FC 51 and VLT® 2800 removed due to phase-out of the products.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Edition</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AJ361178736335, version 0301</td><td>Selection tables added for iC2-Micro and iC7-Automation.<br>VLT® Micro FC 51 and VLT® 2800 removed due to phase-out of the products.</td></tr>
+</table>
+</div>
 
 ## 1.3 Additional Resources
 

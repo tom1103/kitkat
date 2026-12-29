@@ -14,11 +14,13 @@ Ce groupe de paramètres contient des paramètres indépendants de la sécurité
 
 Affiche le mot d’état de la sécurité fonctionnelle.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|4024|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|WORD|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4024</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>WORD</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ## 6.8.3 Réglages de base (indice de menu 7.2)
 
@@ -26,21 +28,25 @@ Affiche le mot d’état de la sécurité fonctionnelle.
 
 Sélectionner l’entrée pour acquitter un démarrage sécurisé.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|9922|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>9922</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 #### P 7.2.2 Entrée d’acquittement de panne E/S
 
 Sélectionner l’entrée pour acquitter une panne d’E/S de sécurité.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|9921|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>9921</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ![](../_img/p0282-21.png){width=701px}
 
@@ -66,43 +72,54 @@ Selon les réglages par défaut, le variateur émet un défaut, disjoncte l’un
 
 Sélectionner la réaction et le comportement au redémarrage du variateur lorsque la fonction Arrêt sécurisé du couple (STO) est activée. Dans tous les cas, le moteur tournera en roue libre et un redémarrage involontaire est empêché pendant la demande STO.
 
-|**Valeur par défaut :**|14 (Défaut)|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|9910|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>14 (Défaut)</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>9910</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|15|Avertissement|Le variateur émet un avertissement.|
-|14|Défaut|Le variateur émet un défaut et met le moteur en roue libre.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>15</td><td>Avertissement</td><td>Le variateur émet un avertissement.</td></tr>
+<tr><td>14</td><td>Défaut</td><td>Le variateur émet un défaut et met le moteur en roue libre.</td></tr>
+</table>
+</div>
 
 #### P 7.3.2 Sortie STO (Arrêt sécurisé du couple)
 
 Sélectionner une sortie pour signaler l’activation de la fonction STO.
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Sélection|
-|---|---|---|
-|**Numéro de**<br>9911|**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**<br>UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>9911</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 #### P 7.3.3 Entrée acquittement STO
 
 Sélectionner l’entrée d’acquittement STO (Arrêt sécurisé du couple).
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Sélection|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+</table>
+</div>
 
 <span id="page-284"></span>
 
-|**Numéro de**|9920|**Unité :**|–|
-|---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Numéro de paramètre :</strong></td><td>9920</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## 6.8.6 Arrêt de la fonction STO et reprise du fonctionnement normal
 
@@ -118,26 +135,32 @@ Régler la fonction STO sur redémarrage automatique en réglant la valeur du pa
 
 Sélectionner la réponse en cas d’événement Arrêt de sécurité 1 (uniquement disponible avec le module de sécurité).
 
-|**Valeur par défaut :**|0 (Pas de réponse)|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|9901|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0 (Pas de réponse)</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>9901</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Pas de réponse|Le variateur détecte que l’arrêt sécurisé est activé, mais il dépend<br>d’une action externe pour s’arrêter. Si aucune action n’est<br>entreprise, un défaut est généré.|
-|1|Arrêt avec rampe de sécurité|Le variateur détecte l’activation de l’arrêt de sécurité et décélère<br>en utilisant la rampe configurée. En cas d’échec, un défaut est<br>généré.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Pas de réponse</td><td>Le variateur détecte que l’arrêt sécurisé est activé, mais il dépend d’une action externe pour s’arrêter. Si aucune action n’est entreprise, un défaut est généré.</td></tr>
+<tr><td>1</td><td>Arrêt avec rampe de sécurité</td><td>Le variateur détecte l’activation de l’arrêt de sécurité et décélère en utilisant la rampe configurée. En cas d’échec, un défaut est généré.</td></tr>
+</table>
+</div>
 
 #### P 7.4.3 Rampe de décélération sécurisée
 
 Configurer la rampe de décélération en cas d’événement d’arrêt de sécurité (uniquement disponible avec le module de sécurité).
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 10000)|
-|---|---|---|---|
-|**Numéro de**|9900|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 10000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>9900</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>

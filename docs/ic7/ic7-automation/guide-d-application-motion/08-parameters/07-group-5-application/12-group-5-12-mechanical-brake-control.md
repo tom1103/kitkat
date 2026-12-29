@@ -84,37 +84,45 @@ NOTE: Mechanical brake control requires operation in FVC+.
 
 Shows the mechanical brake status word.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (\* — \*)|
-|---|---|---|---|
-|**Parameter Number:**|3016|**Unit:**|–|
-|**Data Type:**|WORD|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3016</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>WORD</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 **Table 98: Status Word Description**
 
-|**Bit Num-**|**Bit Name**|**Description**|
-|---|---|---|
-|**ber**|||
-|0|Enabled|Mechanical brake is enabled by a parameter.|
-|1|Start|A start signal is provided to mechanical brake control.|
-|2|Brake open feedback signal|Brake feedback is enabled and brake open is active.|
-|3|Brake close feedback|Brake feedback is enabled and brake closed is active.|
-|4–8|N/A||
-|9|Brake slip error|A higher slip than the defined limit has been detected in the mechanical brake.|
-|10|Brake feedback state error|Brake feedback is in the wrong state.|
-|11|Priming|The required release torque could not be generated.|
-|12|Brake release timeout|Feedback is enabled but brake open feedback was not provided during brake<br>release time.|
-|13|Brake close timeout|Feedback is enabled but brake close feedback was not provided during brake<br>close time.|
-|14|BrakeCtrl active|Brake control is either in progress of opening or closing brake.|
-|15|Brake open|Brake control has activated digital output.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit Num-ber</strong></th><th><strong>Bit Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Enabled</td><td>Mechanical brake is enabled by a parameter.</td></tr>
+<tr><td>1</td><td>Start</td><td>A start signal is provided to mechanical brake control.</td></tr>
+<tr><td>2</td><td>Brake open feedback signal</td><td>Brake feedback is enabled and brake open is active.</td></tr>
+<tr><td>3</td><td>Brake close feedback</td><td>Brake feedback is enabled and brake closed is active.</td></tr>
+<tr><td>4–8</td><td>N/A</td><td></td></tr>
+<tr><td>9</td><td>Brake slip error</td><td>A higher slip than the defined limit has been detected in the mechanical brake.</td></tr>
+<tr><td>10</td><td>Brake feedback state error</td><td>Brake feedback is in the wrong state.</td></tr>
+<tr><td>11</td><td>Priming</td><td>The required release torque could not be generated.</td></tr>
+<tr><td>12</td><td>Brake release timeout</td><td>Feedback is enabled but brake open feedback was not provided during brake release time.</td></tr>
+<tr><td>13</td><td>Brake close timeout</td><td>Feedback is enabled but brake close feedback was not provided during brake close time.</td></tr>
+<tr><td>14</td><td>BrakeCtrl active</td><td>Brake control is either in progress of opening or closing brake.</td></tr>
+<tr><td>15</td><td>Brake open</td><td>Brake control has activated digital output.</td></tr>
+</table>
+</div>
 
 ### P 5.12.1.2 Mechanical Brake State
 
 Shows the state of the mechanical brake controller.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 32767)|
-|---|---|---|---|
-|**Parameter Number:**|3017|**Unit:**|–|
-|**Data Type:**|INT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 32767)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3017</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>INT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.12.1.3 Brake Release Time Detected
 
@@ -122,10 +130,13 @@ Shows the time from brake release until load change is detected, where motor tak
 
 <span id="page-268"></span>
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|3041|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3041</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ## 8.7.12.3 Mechanical Brake Slip Control
 
@@ -141,10 +152,13 @@ Mechanical brake slip control is configured with the brake settings parameters 5
 
 Select the output terminal for controlling the mechanical brake.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|3007|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3007</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -158,10 +172,13 @@ Additional selections appear based on the hardware of the options connected to t
 
 Set the torque to be build up against the mechanical brake during priming before releasing the brake.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 200)|
-|---|---|---|---|
-|**Parameter Number:**|3012|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 200)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3012</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.2 Brake Priming Torque
 
@@ -171,29 +188,38 @@ The value is set as percent of nominal torque. The value defines the torque appl
 
 Select the direction of the applied torque during priming before releasing the brake.
 
-|**Default Value:**|0 (Clockwise)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|3001|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Clockwise)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3001</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0268-22.png){width=701px}
 
 <span id="page-269"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Clockwise|Holding torque is applied in clockwise direction prior to opening<br>the brake.|
-|1|Counter clockwise|Holding torque is applied in counter clockwise direction prior to<br>opening the brake.|
-|2|Reference Direction|Holding torque is applied in same direction as the reference prior<br>to opening the brake.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Clockwise</td><td>Holding torque is applied in clockwise direction prior to opening the brake.</td></tr>
+<tr><td>1</td><td>Counter clockwise</td><td>Holding torque is applied in counter clockwise direction prior to opening the brake.</td></tr>
+<tr><td>2</td><td>Reference Direction</td><td>Holding torque is applied in same direction as the reference prior to opening the brake.</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.4 Brake Priming Ramp
 
 Set the priming torque ramp up time. The value refers to the time it takes to ramp up to 100% of torque against the mechanical brake.
 
-|**Default Value:**|0.2|**Parameter Type:**|Range (0 — 5)|
-|---|---|---|---|
-|**Parameter Number:**|3000|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.2</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 5)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3000</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.4 Brake Priming Time
 
@@ -203,19 +229,25 @@ The value in the parameter defines the duration of the torque ramp up in clockwi
 
 Set the time after which a warning is generated if priming cannot be finalized.
 
-|**Default Value:**|5|**Parameter Type:**|Range (2 — 10)|
-|---|---|---|---|
-|**Parameter Number:**|3006|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (2 — 10)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3006</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.6 Brake Release Time
 
 Set the time it takes for the mechanical brake to open and to release the load.
 
-|**Default Value:**|0.5|**Parameter Type:**|Range (0.1 — 30)|
-|---|---|---|---|
-|**Parameter Number:**|3003|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.5</td><td><strong>Parameter Type:</strong></td><td>Range (0.1 — 30)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3003</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.6 Brake Release Time
 
@@ -225,10 +257,13 @@ The value of the parameter defines the time taken for the mechanical brake to op
 
 Select the input terminal for an open indication signal from the mechanical brake.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>3010|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3010</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-270"></span>
 
@@ -236,10 +271,13 @@ Select the input terminal for an open indication signal from the mechanical brak
 
 Set the hover time. Hover time is the duration where the drive holds the load before the mechanical brake closes to allow an instant restart.
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 60)|
-|---|---|---|
-|**Parameter Number:**<br>3013|**Unit:**|s|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 60)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3013</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.8 Brake Hover Time
 
@@ -249,19 +287,25 @@ Defines the time at 0 speed. The value of the parameter defines the time interva
 
 Set the speed at which the brake gets active (control terminal goes low).
 
-|**Default Value:**|5|**Parameter Type:**|Range (0 — 25)|
-|---|---|---|---|
-|**Parameter Number:**|3002|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 25)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3002</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.10 Brake Close Time
 
 Set the time it takes for the mechanical brake to close and to hold the load.
 
-|**Default Value:**|0.5|**Parameter Type:**|Range (0.1 — 30)|
-|---|---|---|---|
-|**Parameter Number:**|3004|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.5</td><td><strong>Parameter Type:</strong></td><td>Range (0.1 — 30)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3004</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.10 Brake Close Time
 
@@ -271,10 +315,13 @@ Defines the delay from the electrical closing of the brake to when the brake phy
 
 Select the input terminal for a closed signal from the mechanical brake.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>3011|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3011</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.12 Brake Disengaging Ramp
 
@@ -282,10 +329,13 @@ Select the input terminal for a closed signal from the mechanical brake.
 
 Set the ramp down time for the torque after the brake is closed. The value refers to the time it takes to ramp down from 100% of torque.
 
-|**Default Value:**|0.2|**Parameter Type:**|Range (0 — 5)|
-|---|---|---|---|
-|**Parameter Number:**|3005|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.2</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 5)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3005</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.12 Brake Disengaging Time
 
@@ -295,58 +345,79 @@ The value of this parameter defines the torque ramp down time to gradually trans
 
 Set the release control bandwidth.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|3015|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3015</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.15 Brake Close Immediately On Fault
 
 Enables immediate brake closure in case of a fault. Some faults will ramp to zero - if not set brake will wait for speed to be low enough.
 
-|**Default Value:**|1 (Enabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|3040|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Enabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3040</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.20 Brake Feedback Error Time
 
 Set the monitoring time for the brake feedback error. The error is triggered if brake open or close feedback(s) differ from the command signal for the set time. The monitoring is started when the brake open or close command is sent or the feedback signal(s) change status.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 30)|
-|---|---|---|---|
-|**Parameter Number:**|3043|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 30)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3043</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.21 Brake Slip Detection Response
 
 Select the response to a detected brake slip.
 
-|**Default Value:**|1 (Warning)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|3031|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Warning)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3031</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-272"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Off|The feature is disabled.|
-|1|Warning|The drive issues a warning.|
-|2|Catch Mode|Catch Mode holds the load in place when a brake slip error is<br>detected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Off</td><td>The feature is disabled.</td></tr>
+<tr><td>1</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>2</td><td>Catch Mode</td><td>Catch Mode holds the load in place when a brake slip error is detected.</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.22 Brake Slip Limit
 
 Set the angle for maximum allowed brake slip.
 
-|**Default Value:**|60|**Parameter Type:**|Range (0 — 3600)|
-|---|---|---|---|
-|**Parameter Number:**|3030|**Unit:**|°|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>60</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 3600)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>3030</td><td><strong>Unit:</strong></td><td>°</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>

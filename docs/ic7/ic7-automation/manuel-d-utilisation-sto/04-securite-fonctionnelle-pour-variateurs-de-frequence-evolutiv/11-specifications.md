@@ -6,41 +6,46 @@ Toutes les fonctions de sécurité des variateurs de fréquence iC7 répondent a
 
 **Tableau 40: Normes et performances en matière de sécurité fonctionnelle**
 
-|**Directive ou norme**||**Version**|
-|---|---|---|
-|**Directives européennes**|Directive Machines (2006/42/CE)|EN ISO 13849-1:2015, EN ISO 13849-2:2012|
-|||EN CEI 61800-5-2:2007|
-||Directive CEM (2014/30/UE)|EN CEI 61800-3:2018 – second environne-|
-|||ment|
-|||EN CEI 61326-3-1:2017|
-||Directive basse tension (2014/35/UE)|EN CEI 61800-5-1:2017|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Directive ou norme</strong></th><th><strong>Version</strong></th></tr>
+<tr><td rowspan="5"><strong>Directives européennes</strong></td><td rowspan="2">Directive Machines (2006/42/CE)</td><td>EN ISO 13849-1:2015, EN ISO 13849-2:2012</td></tr>
+<tr><td>EN CEI 61800-5-2:2007</td></tr>
+<tr><td rowspan="2">Directive CEM (2014/30/UE)</td><td>EN CEI 61800-3:2018 – second environne-ment</td></tr>
+<tr><td>EN CEI 61326-3-1:2017</td></tr>
+<tr><td>Directive basse tension (2014/35/UE)</td><td>EN CEI 61800-5-1:2017</td></tr>
+</table>
+</div>
 
 <span id="page-56"></span>
 
 **Tableau 40: Normes et performances en matière de sécurité fonctionnelle -** (suite)
 
-|**Directive ou norme**||**Version**|
-|---|---|---|
-|**Normes de sécurité**|Sécurité des machines|EN ISO 13849-1:2015, CEI 60204-1:2018|
-||Sécurité fonctionnelle|CEI 61508-1:2010, CEI 61508-2:2010,<br>CEI 61508-3:2010, EN CEI 61800-5-2:2017|
-|**Fonction de sécurité**||EN CEI 61800-5-2:2017 Safe Torque<br>Off (STO), Arrêt de sécurité 1 (SS1-t)|
-|||CEI 60204-1:2018 Catégorie d’arrêt 0, Caté-<br>gorie d’arrêt 1|
-|**Performance de sécurité**|**CEI 61508:2010**||
-||Niveau d’intégrité de sécurité|SIL 3|
-||Tolérance aux défauts du matériel (HFT)|1|
-||Classement du sous-système|Type B|
-||Probabilité moyenne de pannes dange-<br>reuses sur demande (PFDavg)<sup>(1)(1)(2)(2)</sup>|< 1,5*10<sup>-4</sup>|
-||Fréquence moyenne de pannes dange-<br>reuses par heure (1/h) (PFH)<sup>(1)(2)</sup>|< 7,5*10<sup>-9</sup>|
-||Intervalle des essais de validité (T1)|20 ans|
-||Durée de mission (TM)|20 ans|
-||**ISO 13849-1:2015**||
-||Catégorie|Cat. 3|
-||Niveau de performance (PL)|PL e|
-||Durée moyenne de fonctionnement avant<br>défaillance (MTTFD)|Élevée (> 100 ans)|
-||Couverture du diagnostic (DCavg)|>90 %|
-|**Temps de réaction**|Temps de réaction en cas de défaut (FRT)|<40 ms|
-|**Temps de réponse**|Temps de réponse (de l’entrée à l’état de sé-<br>curité)|<30 ms<sup>(3)</sup>|
-|**Mode de fonctionnement**||Demande élevée, demande faible|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Directive ou norme</strong></th><th><strong>Version</strong></th></tr>
+<tr><td rowspan="2"><strong>Normes de sécurité</strong></td><td>Sécurité des machines</td><td>EN ISO 13849-1:2015, CEI 60204-1:2018</td></tr>
+<tr><td>Sécurité fonctionnelle</td><td>CEI 61508-1:2010, CEI 61508-2:2010,<br>CEI 61508-3:2010, EN CEI 61800-5-2:2017</td></tr>
+<tr><td rowspan="2" colspan="2"><strong>Fonction de sécurité</strong></td><td>EN CEI 61800-5-2:2017 Safe Torque<br>Off (STO), Arrêt de sécurité 1 (SS1-t)</td></tr>
+<tr><td>CEI 60204-1:2018 Catégorie d’arrêt 0, Caté-gorie d’arrêt 1</td></tr>
+<tr><td rowspan="13"><strong>Performance de sécurité</strong></td><td colspan="2"><strong>CEI 61508:2010</strong></td></tr>
+<tr><td>Niveau d’intégrité de sécurité</td><td>SIL 3</td></tr>
+<tr><td>Tolérance aux défauts du matériel (HFT)</td><td>1</td></tr>
+<tr><td>Classement du sous-système</td><td>Type B</td></tr>
+<tr><td>Probabilité moyenne de pannes dange-reuses sur demande (PFDavg)<sup>(1)(1)(2)(2)</sup></td><td>&lt; 1,5*10<sup>-4</sup></td></tr>
+<tr><td>Fréquence moyenne de pannes dange-reuses par heure (1/h) (PFH)<sup>(1)(2)</sup></td><td>&lt; 7,5*10<sup>-9</sup></td></tr>
+<tr><td>Intervalle des essais de validité (T1)</td><td>20 ans</td></tr>
+<tr><td>Durée de mission (TM)</td><td>20 ans</td></tr>
+<tr><td colspan="2"><strong>ISO 13849-1:2015</strong></td></tr>
+<tr><td>Catégorie</td><td>Cat. 3</td></tr>
+<tr><td>Niveau de performance (PL)</td><td>PL e</td></tr>
+<tr><td>Durée moyenne de fonctionnement avant défaillance (MTTFD)</td><td>Élevée (&gt; 100 ans)</td></tr>
+<tr><td>Couverture du diagnostic (DCavg)</td><td>&gt;90 %</td></tr>
+<tr><td><strong>Temps de réaction</strong></td><td>Temps de réaction en cas de défaut (FRT)</td><td>&lt;40 ms</td></tr>
+<tr><td><strong>Temps de réponse</strong></td><td>Temps de réponse (de l’entrée à l’état de sé-curité)</td><td>&lt;30 ms<sup>(3)</sup></td></tr>
+<tr><td colspan="2"><strong>Mode de fonctionnement</strong></td><td>Demande élevée, demande faible</td></tr>
+</table>
+</div>
 
 _1) Au niveau de la mer_
 
@@ -52,60 +57,74 @@ _3) Temps de réponse entre l’entrée et la sortie avec des câbles blindés. 
 
 **Tableau 41: Entrée digitale 24 V pour les variateurs de fréquence avec STO, SS1-t et prise en charge du bus de terrain de sécurité (+BEF2)**
 
-|**Fonction**|**Données**|
-|---|---|
-|Type d’entrée|À une seule extrémité/flottante|
-|Logique|PNP|
-|Niveau de tension|0-24 V CC|
-|Niveau de tension, logique 0 PNP|<5 V|
-|Niveau de tension, logique 1 PNP|>11 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Données</strong></th></tr>
+<tr><td>Type d’entrée</td><td>À une seule extrémité/flottante</td></tr>
+<tr><td>Logique</td><td>PNP</td></tr>
+<tr><td>Niveau de tension</td><td>0-24 V CC</td></tr>
+<tr><td>Niveau de tension, logique 0 PNP</td><td>&lt;5 V</td></tr>
+<tr><td>Niveau de tension, logique 1 PNP</td><td>&gt;11 V</td></tr>
+</table>
+</div>
 
 <span id="page-57"></span>
 
 **Tableau 41: Entrée digitale 24 V pour les variateurs de fréquence avec STO, SS1-t et prise en charge du bus de terrain de sécurité (+BEF2) -** (suite)
 
-|**Fonction**|**Données**|
-|---|---|
-|Tension maximale sur l’entrée au niveau de l’état fonctionnel|30 V|
-|Tension maximale sur l’entrée au niveau de l’état de sécurité|60 V|
-|Courant d’entrée|8 mA > Ic> 5 mA à 24 V|
-|Résistance interne équivalente|3 kΩ < Ri < 4,7 kΩ à 24 V|
-|Isolation|Fonctionnel|
-|Protection contre l’inversion de polarité|Oui|
-|Courant d’entrée maximal à l’état désactivé|< 2 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Données</strong></th></tr>
+<tr><td>Tension maximale sur l’entrée au niveau de l’état fonctionnel</td><td>30 V</td></tr>
+<tr><td>Tension maximale sur l’entrée au niveau de l’état de sécurité</td><td>60 V</td></tr>
+<tr><td>Courant d’entrée</td><td>8 mA &gt; Ic &gt; 5 mA à 24 V</td></tr>
+<tr><td>Résistance interne équivalente</td><td>3 kΩ &lt; Ri &lt; 4,7 kΩ à 24 V</td></tr>
+<tr><td>Isolation</td><td>Fonctionnel</td></tr>
+<tr><td>Protection contre l’inversion de polarité</td><td>Oui</td></tr>
+<tr><td>Courant d’entrée maximal à l’état désactivé</td><td>&lt; 2 mA</td></tr>
+</table>
+</div>
 
 **Tableau 42: Sorties digitales 24 V pour retour STO**
 
-|**Fonction**|**Données**|
-|---|---|
-|Type de sortie|Radiateur/source|
-|Tension nominale|Collecteur ouvert 24 V CC/60 V maximum|
-|Courant nominal|50 mA|
-|Isolation|Oui|
-|Protection surcharge|Oui|
-|Protection contre l’inversion de polarité|Oui|
-|Tension à l’état ON|>17,4 V|
-|Courant de fuite dans l’état désactivé|0,1 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Données</strong></th></tr>
+<tr><td>Type de sortie</td><td>Radiateur/source</td></tr>
+<tr><td>Tension nominale</td><td>Collecteur ouvert 24 V CC/60 V maximum</td></tr>
+<tr><td>Courant nominal</td><td>50 mA</td></tr>
+<tr><td>Isolation</td><td>Oui</td></tr>
+<tr><td>Protection surcharge</td><td>Oui</td></tr>
+<tr><td>Protection contre l’inversion de polarité</td><td>Oui</td></tr>
+<tr><td>Tension à l’état ON</td><td>&gt;17,4 V</td></tr>
+<tr><td>Courant de fuite dans l’état désactivé</td><td>0,1 mA</td></tr>
+</table>
+</div>
 
 **Tableau 43: Tensions auxiliaires**
 
-|**Fonction**||**Données**|
-|---|---|---|
-|Sortie 24 V, sécurité fonctionnelle (X33)|Tension de sortie|24 V ±15 %|
-||Charge maximale|100 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Fonction</strong></th><th><strong>Données</strong></th></tr>
+<tr><td rowspan="2">Sortie 24 V, sécurité fonctionnelle (X33)</td><td>Tension de sortie</td><td>24 V ±15 %</td></tr>
+<tr><td>Charge maximale</td><td>100 mA</td></tr>
+</table>
+</div>
 
 ## 4.11.3 Conditions de fonctionnement
 
 **Tableau 44: Conditions de fonctionnement pour la sécurité fonctionnelle**
 
-|**Fonction**|**Données**|
-|---|---|
-|Température de fonctionnement|Selon les spécifications du variateur de fréquence.|
-|Température de stockage|-40 °C...+70 °C (-40 °F...+158 °F)|
-|Humidité relative de l’air|Selon les spécifications du variateur de fréquence (sans condensation).|
-|Altitude de fonctionnement|Selon les spécifications du variateur de fréquence.|
-|Conditions environnementales|Le produit doit être installé dans un environnement conforme à la norme<br>EN CEI 61800-5-1:2017 Degré de pollution 2 – sans condensation.|
-||Pour les environnements de degré de pollution 2 avec condensation, le pro-<br>duit doit être installé dans une armoire IP54/NEMA 12 conformément à la norme<br>EN CEI 60529 AMD 2:2013 ou équivalente.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Données</strong></th></tr>
+<tr><td>Température de fonctionnement</td><td>Selon les spécifications du variateur de fréquence.</td></tr>
+<tr><td>Température de stockage</td><td>-40 °C...+70 °C (-40 °F...+158 °F)</td></tr>
+<tr><td>Humidité relative de l’air</td><td>Selon les spécifications du variateur de fréquence (sans condensation).</td></tr>
+<tr><td>Altitude de fonctionnement</td><td>Selon les spécifications du variateur de fréquence.</td></tr>
+<tr><td>Conditions environnementales</td><td>Le produit doit être installé dans un environnement conforme à la norme<br>EN CEI 61800-5-1:2017 Degré de pollution 2 – sans condensation.<br>Pour les environnements de degré de pollution 2 avec condensation, le pro-<br>duit doit être installé dans une armoire IP54/NEMA 12 conformément à la norme<br>EN CEI 60529 AMD 2:2013 ou équivalente.</td></tr>
+</table>
+</div>
 
 <span id="page-58"></span>
 
@@ -115,14 +134,15 @@ Vérifier les conditions de fonctionnement de chaque variateur dans le manuel de
 
 **Tableau 45: Dimensionnement des câbles pour les connecteurs X31, X32**
 
-|**Type de fil**|**Section [mm**<sup>**2**</sup>**(AWG)]**|**Longueur de dénudage [mm (po)]**|
-|---|---|---|
-|Solide|0,5-1,5 (24-16)|10 (0,4)|
-|Flexible|0,5-1,5 (24-16)|10 (0,4)|
-|Flexible avec embout sans manchon en|0,5-1,5 (24-16)|10 (0,4)|
-|plastique|||
-|Flexible avec embout et manchon en plas-|0,5 (24)|10 (0,4)|
-|tique|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de fil</strong></th><th><strong>Section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Longueur de dénudage [mm (po)]</strong></th></tr>
+<tr><td>Solide</td><td>0,5-1,5 (24-16)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible</td><td>0,5-1,5 (24-16)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible avec embout sans manchon en plastique</td><td>0,5-1,5 (24-16)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible avec embout et manchon en plas-tique</td><td>0,5 (24)</td><td>10 (0,4)</td></tr>
+</table>
+</div>
 
 <span id="page-59"></span>
 

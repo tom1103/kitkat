@@ -94,73 +94,91 @@ NOTE: The errors are listed numerically.
 
 <span id="page-240"></span>
 
-|**Error number**|**Description**|**LED indicators**||||
-|---|---|---|---|---|---|
-|||||**LED1**<br>**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**|||
-|1|Diagnostic in<br>progress|||Status of LED 1 and LED2 depends<br>on safety sub-function state as-<br>|Green constant|
-|67|Int Fail tolerance<br>error exceeded:<br>Reaction STO|l<br>Check that<br>data for<br>feedback<br>(PPR, type<br>of feedback,|l<br>Make a<br>recustomizati<br>on with<br>correct data if<br>needed.|signed to DI1 and DI2.|Red constant|
-|||and gear<br>ratio) is<br>entered<br>correctly.<br>l<br>Direction of<br>feedback is<br>wrong.|l<br>Set<br>parameter<br>42-12<br>Encoder<br>Directionto<br>the opposite<br>value.|||
-|||l<br>Due to use<br>of feedback<br>filter the|l<br>Decrease the<br>ramping time<br>on the drive.|||
-|||dynamic of<br>the system<br>does not<br>match with<br>dynamic of<br>feedback<br>filter<br>(parameter<br>42-15<br>Feedback<br>Filter).<br>System is<br>ramping too<br>fast.<br>l<br>Feedback<br>signals are<br>not received<br>at all.<br>l<br>No proper<br>shielding<br>of feedback<br>cables.|l<br>Try to run the<br>system at,<br>for example,<br>60 RPM. If<br>_error 99, Int_<br>_Fail Feedback_<br>_error_occurs,<br>this is the<br>reason.<br>l<br>Improve<br>shielding<br>of feedback<br>cables and<br>motor cables.|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>1</td><td>Diagnostic in progress</td><td></td><td></td><td rowspan="2" colspan="2">Status of LED 1 and LED2 depends on safety sub-function state as-signed to DI1 and DI2.</td><td>Green constant</td></tr>
+<tr><td>67</td><td>Int Fail tolerance error exceeded: Reaction STO</td><td>• Check that data for feedback (PPR, type<br>of feedback, and gear ratio) is entered correctly.<br>• Direction of feedback is wrong.<br>• Due to use of feedback filter the dynamic of the system does not match with dynamic of feedback filter (parameter 42-15 Feedback Filter). System is ramping too fast.<br>• Feedback signals are not received at all.<br>• No proper shielding<br>of feedback cables.</td><td>• Make a recustomizati on with correct data if needed.<br>• Set parameter 42-12 Encoder Direction to the opposite value.<br>• Decrease the ramping time on the drive.<br>• Try to run the system at, for example, 60 RPM. If error 99, Int Fail Feedback error occurs, this is the reason.<br>• Improve shielding<br>of feedback cables and motor cables.</td><td>Red constant</td></tr>
+</table>
+</div>
 
 <span id="page-241"></span>
 
-|**Error number**|**Description**|**LED indicators**||||
-|---|---|---|---|---|---|
-|||||**LED1**<br>**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**|||
-|68|Int fail Speed<br>limit SS1a Ramp:<br>Reaction STO|l<br>The value<br>of Delta V<br>is too small.<br>For closed-<br>loop system,<br>it must often<br>be larger<br>than the<br>recommende<br>d value.<br>l<br>Due to use<br>of feedback<br>filter the<br>dynamic of<br>the system<br>does not<br>match with<br>dynamic of<br>feedback<br>filter<br>(parameter<br>42-15<br>Feedback<br>Filter).<br>l<br>Load change<br>takes place<br>during<br>ramping.|l<br>If running in<br>closed loop,<br>try to adjust<br>PID setting<br>and if needed<br>increase SS1<br>ramping<br>time.<br>l<br>Try to<br>increase<br>parameter<br>42-15<br>Feedback<br>Filter, but this<br>might cause<br>_error 67, Int_<br>_Fail tolerance_<br>_error_<br>_exceeded:_<br>_Reaction STO_<br>to occur.<br>l<br>Otherwise<br>increase<br>parameter<br>42-45 Delta<br>V.|Status of LED 1 and LED2 depends<br>on safety sub-function state as-<br>signed to DI1 and DI2.|Red constant|
-|69|Int fail Speed<br>limit SS1b Ramp:<br>Reaction STO|See 68.|See 68.||Red constant|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>68</td><td>Int fail Speed limit SS1a Ramp: Reaction STO</td><td>• The value<br>of Delta V<br>is too small. For closed-loop system, it must often be larger than the recommende d value.<br>• Due to use of feedback filter the dynamic of the system does not match with dynamic of feedback filter (parameter 42-15 Feedback Filter).<br>• Load change takes place during ramping.</td><td>• If running in closed loop, try to adjust PID setting and if needed increase SS1 ramping time.<br>• Try to increase parameter 42-15 Feedback Filter, but this might cause error 67, Int Fail tolerance error exceeded: Reaction STO to occur.<br>• Otherwise increase parameter 42-45 Delta V.</td><td rowspan="2" colspan="2">Status of LED 1 and LED2 depends on safety sub-function state as-signed to DI1 and DI2.</td><td>Red constant</td></tr>
+<tr><td>69</td><td>Int fail Speed limit SS1b Ramp: Reaction STO</td><td>See 68.</td><td>See 68.</td><td>Red constant</td></tr>
+</table>
+</div>
 
 <span id="page-242"></span>
 
-|**Error number**|**Description**|**LED indicators**|||||
-|---|---|---|---|---|---|---|
-|||||**LED1**|**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**||||
-|70|Int fail speed<br>limit SLSa: Reac-<br>tion STO|Happens during<br>ramping to SLS<br>limit, see 68.<br>Happens during<br>speed below SLS<br>limit:<br>l<br>If speed is<br>above cut-<br>off speed at<br>activation<br>point and<br>parameter<br>42-53 Start<br>Rampis set<br>to[0] No, this<br>error occurs.<br>l<br>Noise on the<br>feedback<br>signal (incl.<br>quantization<br>noise) is<br>larger than<br>expected.<br>l<br>Load change<br>takes place,<br>do as in<br>above point.|l<br>Change<br>parameter<br>42-53 Start<br>Rampto[1]<br>Yesand set<br>parameter<br>42-54 Ramp<br>Down<br>Timeaccordi<br>ngly.<br>l<br>Increase<br>parameter<br>42-50 Cut<br>Off Speed<br>or decrease<br>parameter<br>42-51 Speed<br>Limitto<br>get a larger<br>tolerance.|Status of LED 1<br>and LED 2 de-<br>pends on safety<br>sub-function<br>state assigned to<br>DI1 and DI2.||Red constant|
-|71|Int fail speed<br>limit SLSb: Reac-<br>tion STO|See 70.|See 70.|||Red constant|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>70</td><td>Int fail speed limit SLSa: Reac-tion STO</td><td>Happens during ramping to SLS limit, see 68. Happens during speed below SLS limit:<br>• If speed is above cut-off speed at activation point and parameter 42-53 Start Ramp is set to [0] No, this error occurs.<br>• Noise on the feedback signal (incl. quantization noise) is larger than expected.<br>• Load change takes place, do as in above point.</td><td>• Change parameter 42-53 Start Rampto [1] Yes and set parameter 42-54 Ramp Down<br>Time accordi ngly.<br>• Increase parameter 42-50 Cut Off Speed<br>or decrease parameter 42-51 Speed Limit to<br>get a larger tolerance.</td><td>Status of LED 1 and LED 2 de-pends on safety sub-function state assigned to DI1 and DI2.</td><td></td><td>Red constant</td></tr>
+<tr><td>71</td><td>Int fail speed limit SLSb: Reac-tion STO</td><td>See 70.</td><td>See 70.</td><td></td><td></td><td>Red constant</td></tr>
+</table>
+</div>
 
 <span id="page-243"></span>
 
-|**Error number**|**Description**|**LED indicators**|||||
-|---|---|---|---|---|---|---|
-|||||**LED1**|**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**||||
-|72|Internal failure<br>MCB 150/151||l<br>First, power<br>cycle the<br>drive or<br>restart the<br>safety option<br>via parameter<br>42-90 Restart<br>Safe Option.<br>Second, try<br>to make<br>a general<br>reset of the<br>safety option<br>with the<br>_Administratio_<br>_n_button<br>(safety option<br>goes back to<br>blank initial<br>state).<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.|||Red constant|
-|73|Internal failure<br>MCB 150/151||l<br>First, power<br>cycle the<br>drive or<br>restart the<br>safety option<br>via parameter<br>42-90 Restart<br>Safe Option.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.|||Red constant|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>72</td><td>Internal failure MCB 150/151</td><td></td><td>• First, power cycle the drive or restart the safety option via parameter 42-90 Restart Safe Option. Second, try to make<br>a general reset of the safety option with the Administratio n button (safety option goes back to blank initial state).<br>• If the problem persists, contact Danfoss.</td><td></td><td></td><td>Red constant</td></tr>
+<tr><td>73</td><td>Internal failure MCB 150/151</td><td></td><td>• First, power cycle the drive or restart the safety option via parameter 42-90 Restart Safe Option.<br>• If the problem persists, contact Danfoss.</td><td></td><td></td><td>Red constant</td></tr>
+</table>
+</div>
 
 <span id="page-244"></span>
 
-|**Error number**|**Description**|**LED indicators**||||
-|---|---|---|---|---|---|
-|||||**LED1**<br>**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**|||
-|74|Internal failure<br>MCB 150/151||l<br>First, power<br>cycle the<br>drive or<br>restart the<br>safety option<br>via parameter<br>42-90 Restart<br>Safe Option.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.|Status of LED 1 and LED 2 depends<br>on safety sub-function state as-<br>signed to DI1 and DI2.|Red constant|
-|75|Int Fail DI2 in<br>PUST: Reaction<br>STO|l<br>Safety input<br>connected<br>to DI2 has<br>illegal signal<br>level.<br>l<br>Sensor is<br>broken.|l<br>Check<br>that the<br>configuration<br>of DI2<br>parameter<br>42-21 Typeis<br>set correctly<br>or that the<br>connected<br>sensor is<br>installed<br>according to<br>specification.<br>l<br>Extend<br>discrepancy<br>time on the<br>safe input tab<br>in the MCT 10<br>Safe Plug-in<br>via parameter<br>14-22<br>Operation<br>Mode.||Red constant|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>74</td><td>Internal failure MCB 150/151</td><td></td><td>• First, power cycle the drive or restart the safety option via parameter 42-90 Restart Safe Option.<br>• If the problem persists, contact Danfoss.</td><td rowspan="2" colspan="2">Status of LED 1 and LED 2 depends on safety sub-function state as-signed to DI1 and DI2.</td><td>Red constant</td></tr>
+<tr><td>75</td><td>Int Fail DI2 in PUST: Reaction STO</td><td>• Safety input connected to DI2 has illegal signal level.<br>• Sensor is broken.</td><td>• Check<br>that the configuration of DI2 parameter 42-21 Type is set correctly or that the connected sensor is installed according to specification.<br>• Extend discrepancy time on the safe input tab in the MCT 10 Safe Plug-in via parameter 14-22 Operation Mode.</td><td>Red constant</td></tr>
+</table>
+</div>
 
 <span id="page-245"></span>
 
-|**Error number**|**Description**|**LED indicators**|||||
-|---|---|---|---|---|---|---|
-|||||**LED1**|**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**||||
-|76|Int Fail DI1 in<br>PUST: Reaction<br>STO|l<br>Safety input<br>connected<br>to DI1 has<br>illegal signal<br>level.<br>l<br>Sensor is<br>broken.|l<br>Check<br>that the<br>configuration<br>of DI1<br>parameter<br>42-21 Type,<br>sub-index<br>[0], is set<br>correctly<br>or that the<br>connected<br>sensor is<br>installed<br>according to<br>specification.<br>l<br>Extend<br>discrepancy<br>time on the<br>safe input tab<br>in the MCT 10<br>Safe Plug-in<br>via parameter<br>14-22<br>Operation<br>Mode.|Status of LED<br>on safety su<br>signed to DI|1 and LED 2 depends<br>b-function state as-<br>1 and DI2.|Red constant|
-|77|Int Fail failsafe<br>data CRC mis-<br>match: Reaction<br>STO|The CRC of the<br>safety option<br>does not match<br>the stored CRC<br>value on the<br>drive.|Configure the<br>safety option<br>with MCT 10 Safe<br>Plug-in or by CRC<br>select/LCP copy.|||Red constant|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>76</td><td>Int Fail DI1 in PUST: Reaction STO</td><td>• Safety input connected to DI1 has illegal signal level.<br>• Sensor is broken.</td><td>• Check<br>that the configuration of DI1 parameter 42-21 Type, sub-index [0], is set correctly<br>or that the connected sensor is installed according to specification.<br>• Extend discrepancy time on the safe input tab in the MCT 10 Safe Plug-in via parameter 14-22 Operation Mode.</td><td rowspan="2" colspan="2">Status of LED 1 and LED 2 depends on safety sub-function state as-signed to DI1 and DI2.</td><td>Red constant</td></tr>
+<tr><td>77</td><td>Int Fail failsafe data CRC mis-match: Reaction STO</td><td>The CRC of the safety option does not match the stored CRC value on the drive.</td><td>Configure the safety option with MCT 10 Safe Plug-in or by CRC select/LCP copy.</td><td>Red constant</td></tr>
+</table>
+</div>
 
 <span id="page-246"></span>
 
-|**Error number**|**Description**|**LED indicators**||||
-|---|---|---|---|---|---|
-|||||**LED1**<br>**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**|||
-|78|Internal failure<br>safety option||l<br>First, power<br>cycle the<br>drive or<br>restart the<br>safety option<br>via parameter<br>42-90 Restart<br>Safe Option.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.|Status of LED 1 and LED 2 depends<br>on safety sub-function state as-<br>signed to DI1 and DI2.|Red constant|
-|79|Internal failure<br>safety option||Contact Danfoss.||Red constant|
-|80|Internal failure<br>safety option||Contact Danfoss.||Red constant|
-|81|Internal failure<br>safety option||l<br>First, power<br>cycle the<br>drive.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.||Red constant|
-|82|Internal failure<br>safety option||l<br>First, power<br>cycle the<br>drive.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.||Red constant|
-|83|Internal failure<br>safety option||l<br>First, power<br>cycle the<br>drive.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.||Red constant|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>78</td><td>Internal failure safety option</td><td></td><td>• First, power cycle the drive or restart the safety option via parameter 42-90 Restart Safe Option.<br>• If the problem persists, contact Danfoss.</td><td rowspan="6" colspan="2">Status of LED 1 and LED 2 depends on safety sub-function state as-signed to DI1 and DI2.</td><td>Red constant</td></tr>
+<tr><td>79</td><td>Internal failure safety option</td><td></td><td>Contact Danfoss.</td><td>Red constant</td></tr>
+<tr><td>80</td><td>Internal failure safety option</td><td></td><td>Contact Danfoss.</td><td>Red constant</td></tr>
+<tr><td>81</td><td>Internal failure safety option</td><td></td><td>• First, power cycle the drive.<br>• If the problem persists, contact Danfoss.</td><td>Red constant</td></tr>
+<tr><td>82</td><td>Internal failure safety option</td><td></td><td>• First, power cycle the drive.<br>• If the problem persists, contact Danfoss.</td><td>Red constant</td></tr>
+<tr><td>83</td><td>Internal failure safety option</td><td></td><td>• First, power cycle the drive.<br>• If the problem persists, contact Danfoss.</td><td>Red constant</td></tr>
+</table>
+</div>
 
 <span id="page-247"></span>
 
@@ -176,74 +194,92 @@ NOTE: The errors are listed numerically.
 
 <span id="page-248"></span>
 
-|**Error number**|**Description**|**LED indicators**||||
-|---|---|---|---|---|---|
-|||||**LED1**<br>**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**|||
-|89|Internal failure<br>safety option||l<br>Perform<br>a general<br>reset of the<br>safety option<br>with the<br>_Administratio_<br>_n_button.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.|Status of LED 1 and LED 2 depends<br>on safety sub-function state as-<br>signed to DI1 and DI2.|Red constant|
-|90|Internal failure<br>safety option||l<br>Perform<br>a general<br>reset of the<br>safety option<br>with the<br>_Administratio_<br>_n_button.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.||Red constant|
-|91|Internal failure<br>safety option||l<br>Perform<br>a general<br>reset of the<br>safety option<br>with the<br>_Administratio_<br>_n_button.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.||Red constant|
-|92|Internal failure<br>safety option||l<br>First, power<br>cycle the<br>drive.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.||Red constant|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>89</td><td>Internal failure safety option</td><td></td><td>• Perform<br>a general reset of the safety option with the Administratio nbutton.<br>• If the problem persists, contact Danfoss.</td><td rowspan="4" colspan="2">Status of LED 1 and LED 2 depends on safety sub-function state as-signed to DI1 and DI2.</td><td>Red constant</td></tr>
+<tr><td>90</td><td>Internal failure safety option</td><td></td><td>• Perform<br>a general reset of the safety option with the Administratio nbutton.<br>• If the problem persists, contact Danfoss.</td><td>Red constant</td></tr>
+<tr><td>91</td><td>Internal failure safety option</td><td></td><td>• Perform<br>a general reset of the safety option with the Administratio nbutton.<br>• If the problem persists, contact Danfoss.</td><td>Red constant</td></tr>
+<tr><td>92</td><td>Internal failure safety option</td><td></td><td>• First, power cycle the drive.<br>• If the problem persists, contact Danfoss.</td><td>Red constant</td></tr>
+</table>
+</div>
 
 <span id="page-249"></span>
 
-|**Error number**|**Description**|**LED indicators**||||
-|---|---|---|---|---|---|
-|||||**LED1**<br>**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**|||
-|93|Internal failure<br>safety option||l<br>First, power<br>cycle the<br>drive.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.|Status of LED 1 and LED 2 depends<br>on safety sub-function state as-<br>signed to DI1 and DI2.|Red constant|
-|94|Internal failure<br>safety option||l<br>First, power<br>cycle the<br>drive.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.||Red constant|
-|95|Internal failure<br>safety option||l<br>First, power<br>cycle the<br>drive.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.||Red constant|
-|96|Internal failure<br>safety option||l<br>First, power<br>cycle the<br>drive.<br>l<br>If the<br>problem<br>persists,<br>contact<br>Danfoss.||Red constant|
-|97|Internal failure<br>safety option||Contact Danfoss.||Red constant|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>93</td><td>Internal failure safety option</td><td></td><td>• First, power cycle the drive.<br>• If the problem persists, contact Danfoss.</td><td rowspan="5" colspan="2">Status of LED 1 and LED 2 depends on safety sub-function state as-signed to DI1 and DI2.</td><td>Red constant</td></tr>
+<tr><td>94</td><td>Internal failure safety option</td><td></td><td>• First, power cycle the drive.<br>• If the problem persists, contact Danfoss.</td><td>Red constant</td></tr>
+<tr><td>95</td><td>Internal failure safety option</td><td></td><td>• First, power cycle the drive.<br>• If the problem persists, contact Danfoss.</td><td>Red constant</td></tr>
+<tr><td>96</td><td>Internal failure safety option</td><td></td><td>• First, power cycle the drive.<br>• If the problem persists, contact Danfoss.</td><td>Red constant</td></tr>
+<tr><td>97</td><td>Internal failure safety option</td><td></td><td>Contact Danfoss.</td><td>Red constant</td></tr>
+</table>
+</div>
 
 <span id="page-250"></span>
 
-|**Error number**|**Description**|**LED indicators**|||||
-|---|---|---|---|---|---|---|
-|||||**LED1**|**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**||||
-|98|Int fail invalid<br>customer file ver-<br>sion|Version of cus-<br>tomization file<br>of safety option<br>stored in EEP-<br>ROM does not<br>match the cus-<br>tomization file<br>supported by the<br>SW version of<br>safety option.|Do a new config-<br>uration with VLT®<br>Motion Control<br>ToolMCT 10 Safe<br>Plug-in, which<br>supports the SW<br>version of safety<br>option.|Status of LED 1 a<br>on safety sub-fu<br>signed to DI1 an|nd LED 2 depends<br>nction state as-<br>d DI2.||
-|99|Int Fail Feedback<br>error|The connected<br>feedback source<br>does not give<br>any signal.|Check that the<br>connection is<br>done according<br>to the specifi-<br>cation or if the<br>feedback source<br>is broken.|||Red|
-|102|Int Fail Speed<br>Limit SMS: Reac-<br>tion STO|l<br>Speed is<br>above cut-off<br>speed.<br>l<br>Noise on the<br>feedback<br>signal (incl.<br>quantization<br>noise) is<br>larger than<br>expected.|Check the value<br>of parameter<br>42-71 Cut Off<br>Speed.|||Red constant|
-|113|Ext Fail DI1: Reac-<br>tion STO|l<br>Safety input<br>connected<br>to DI1 has<br>illegal signal<br>level.<br>l<br>Sensor is<br>broken.|l<br>Check that<br>configuration<br>of DI1<br>parameter<br>42-21 Typeis<br>set correctly<br>or the<br>connected<br>sensor is<br>installed<br>according<br>to the<br>specification.|Red constant|Status depends<br>on safety sub-<br>function state as-<br>signed to DI2.|Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>98</td><td>Int fail invalid customer file ver-sion</td><td>Version of cus-tomization file of safety option stored in EEP-ROM does not match the cus-tomization file supported by the SW version of safety option.</td><td>Do a new config-uration with VLT® Motion Control ToolMCT 10 Safe Plug-in, which supports the SW version of safety option.</td><td rowspan="3" colspan="2">Status of LED 1 and LED 2 depends on safety sub-function state as-signed to DI1 and DI2.</td><td></td></tr>
+<tr><td>99</td><td>Int Fail Feedback error</td><td>The connected feedback source does not give any signal.</td><td>Check that the connection is done according to the specifi-cation or if the feedback source is broken.</td><td>Red</td></tr>
+<tr><td>102</td><td>Int Fail Speed Limit SMS: Reac-tion STO</td><td>• Speed is above cut-off speed.<br>• Noise on the feedback signal (incl. quantization noise) is larger than expected.</td><td>Check the value of parameter 42-71 Cut Off Speed.</td><td>Red constant</td></tr>
+<tr><td>113</td><td>Ext Fail DI1: Reac-tion STO</td><td>• Safety input connected to DI1 has illegal signal level.<br>• Sensor is broken.</td><td>• Check that configuration of DI1 parameter 42-21 Type is set correctly or the connected sensor is installed according<br>to the specification.</td><td>Red constant</td><td>Status depends on safety sub-function state as-signed to DI2.</td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+</table>
+</div>
 
 <span id="page-251"></span>
 
-|**Error number**|**Description**|**LED indicators**|||||
-|---|---|---|---|---|---|---|
-|||||**LED1**|**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**||||
-|114|Ext Fail DI2: Reac-<br>tion STO|l<br>Safety input<br>connected<br>to DI2 has<br>illegal signal<br>level.<br>l<br>Sensor is<br>broken.|l<br>Check that<br>configuration<br>of DI2<br>parameter<br>42-21 Typeis<br>set correctly<br>or the<br>connected<br>sensor is<br>installed<br>according<br>to the<br>specification.<br>l<br>Extend<br>discrepancy<br>time on safe<br>input tab<br>in MCT 10<br>Safe Plug-in<br>parameter<br>14-22<br>Operation<br>Mode.|Status depends<br>on safety sub-<br>function state as-<br>signed to DI1.|Red constant.|Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
-|115|Ext Fail Prec<br>Thresh Timer<br>Elapsed: Reaction<br>STO|The drive has<br>been running be-<br>low 120 RPM for<br>more than the<br>time entered in<br>parameter42-18<br>Zero Speed Timer<br>with safe func-<br>tion SLS active.|Increase speed to<br>above 120 RPM.|Status of LED 1 an<br>on safety sub-func<br>signed to DI1 and|d LED 2 depends<br>tion state as-<br>DI2.|Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
-|116|Ext Fail SF activa-<br>tion Speed Sus-<br>pension: Reac-<br>tion STO|The drive has<br>been running<br>below 120 RPM<br>for more that 1<br>year and a safety<br>sub-function<br>that needs speed<br>feedback is acti-<br>vated.|Increase speed to<br>above 120 RPM.|||Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>114</td><td>Ext Fail DI2: Reac-tion STO</td><td>• Safety input connected to DI2 has illegal signal level.<br>• Sensor is broken.</td><td>• Check that configuration of DI2 parameter 42-21 Type is set correctly or the connected sensor is installed according<br>to the specification.<br>• Extend discrepancy time on safe input tab<br>in MCT 10 Safe Plug-in parameter 14-22 Operation Mode.</td><td>Status depends on safety sub-function state as-signed to DI1.</td><td>Red constant.</td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+<tr><td>115</td><td>Ext Fail Prec Thresh Timer Elapsed: Reaction STO</td><td>The drive has been running be-low 120 RPM for more than the time entered in parameter 42-18 Zero Speed Timer with safe func-tion SLS active.</td><td>Increase speed to above 120 RPM.</td><td rowspan="2" colspan="2">Status of LED 1 and LED 2 depends on safety sub-function state as-signed to DI1 and DI2.</td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+<tr><td>116</td><td>Ext Fail SF activa-tion Speed Sus-pension: Reac-tion STO</td><td>The drive has been running below 120 RPM for more that 1 year and a safety sub-function that needs speed feedback is acti-vated.</td><td>Increase speed to above 120 RPM.</td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+</table>
+</div>
 
 <span id="page-252"></span>
 
-|**Error number**|**Description**|**LED indicators**|||||
-|---|---|---|---|---|---|---|
-|||||**LED1**|**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**||||
-|134|Int fail speed<br>limit SLSa: Reac-<br>tion SS1a|See 70.|See 70.|Status of LED 1 an<br>on safety sub-func<br>signed to DI1 and|d LED 2 depends<br>tion state as-<br>DI2.|Red constant|
-|135|Int fail speed<br>limit SLSb: Reac-<br>tion SS1a|See 70.|See 70.|||Red constant|
-|177|Ext Fail DI1: Reac-<br>tion SS1a|See 113.|See 113.|Red constant.|Status depends<br>on safety sub-<br>function state as-<br>signed to DI2.|Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
-|178|Ext Fail DI2: Reac-<br>tion SS1a|See 114.|See 114.|Status depends<br>on safety sub-<br>function state as-<br>signed to DI1.|Red constant.|Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
-|179|Ext Fail Prec<br>Thresh Timer<br>Elapsed: Reaction<br>SS1a|See 115.|See 115.|Status of LED 1 an<br>on safety sub-func<br>signed to DI1 and|d LED 2 depends<br>tion state as-<br>DI2.|Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
-|180|Ext Fail SF activa-<br>tion Speed Sus-<br>pension: Reac-<br>tion SS1a|See 116.|See 116.|||Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
-|198|Int fail speed<br>limit SLSa: Reac-<br>tion SS1b|See 70.|See 70.|||Red constant|
-|199|Int fail speed<br>limit SLSb: Reac-<br>tion SS1b|See 70.|See 70.|||Red constant|
-|241|Ext Fail DI1: Reac-<br>tion SS1b|See 113.|See 113.|Red constant.|Status depends<br>on safety sub-<br>function state as-<br>signed to DI2.|Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
-|242|Ext Fail DI2: Reac-<br>tion SS1b|See 114.|See 114.|Status depends<br>on safety sub-<br>function state as-<br>signed to DI1.|Red constant.|Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>134</td><td>Int fail speed limit SLSa: Reac-tion SS1a</td><td>See 70.</td><td>See 70.</td><td rowspan="2" colspan="2">Status of LED 1 and LED 2 depends on safety sub-function state as-signed to DI1 and DI2.</td><td>Red constant</td></tr>
+<tr><td>135</td><td>Int fail speed limit SLSb: Reac-tion SS1a</td><td>See 70.</td><td>See 70.</td><td>Red constant</td></tr>
+<tr><td>177</td><td>Ext Fail DI1: Reac-tion SS1a</td><td>See 113.</td><td>See 113.</td><td>Red constant.</td><td>Status depends on safety sub-function state as-signed to DI2.</td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+<tr><td>178</td><td>Ext Fail DI2: Reac-tion SS1a</td><td>See 114.</td><td>See 114.</td><td>Status depends on safety sub-function state as-signed to DI1.</td><td>Red constant.</td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+<tr><td>179</td><td>Ext Fail Prec Thresh Timer Elapsed: Reaction SS1a</td><td>See 115.</td><td>See 115.</td><td rowspan="4" colspan="2">Status of LED 1 and LED 2 depends on safety sub-function state as-signed to DI1 and DI2.</td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+<tr><td>180</td><td>Ext Fail SF activa-tion Speed Sus-pension: Reac-tion SS1a</td><td>See 116.</td><td>See 116.</td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+<tr><td>198</td><td>Int fail speed limit SLSa: Reac-tion SS1b</td><td>See 70.</td><td>See 70.</td><td>Red constant</td></tr>
+<tr><td>199</td><td>Int fail speed limit SLSb: Reac-tion SS1b</td><td>See 70.</td><td>See 70.</td><td>Red constant</td></tr>
+<tr><td>241</td><td>Ext Fail DI1: Reac-tion SS1b</td><td>See 113.</td><td>See 113.</td><td>Red constant.</td><td>Status depends on safety sub-function state as-signed to DI2.</td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+<tr><td>242</td><td>Ext Fail DI2: Reac-tion SS1b</td><td>See 114.</td><td>See 114.</td><td>Status depends on safety sub-function state as-signed to DI1.</td><td>Red constant.</td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+</table>
+</div>
 
 <span id="page-253"></span>
 
-|**Error number**|**Description**|**LED indicators**|||||
-|---|---|---|---|---|---|---|
-|||||**LED1**|**LED2**|**LED4**|
-||**Internal failure**|**Reason**|**Action**||||
-|243|Ext Fail Prec<br>Thresh Timer<br>Elapsed: Reaction<br>SS1b|See 115.|See 115.|||Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
-|244|Ext Fail SF activa-<br>tion Speed Sus-<br>pension: Reac-<br>tion SS1b|See 116.|See 116.|||Red flashing, cy-<br>cle (on 500 ms,<br>off 500 ms)|
-|252|Internal failure<br>safety option||Power cycle the<br>drive. If the prob-<br>lem persists, con-<br>tact Danfoss.||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error number</strong></th><th><strong>Description</strong></th><th colspan="5"><strong>LED indicators</strong></th></tr>
+<tr><td rowspan="2"></td><td></td><td></td><td></td><td><strong>LED1</strong></td><td><strong>LED2</strong></td><td><strong>LED4</strong></td></tr>
+<tr><td><strong>Internal failure</strong></td><td><strong>Reason</strong></td><td><strong>Action</strong></td><td colspan="2"></td><td></td></tr>
+<tr><td>243</td><td>Ext Fail Prec Thresh Timer Elapsed: Reaction SS1b</td><td>See 115.</td><td>See 115.</td><td rowspan="3" colspan="2"></td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+<tr><td>244</td><td>Ext Fail SF activa-tion Speed Sus-pension: Reac-tion SS1b</td><td>See 116.</td><td>See 116.</td><td>Red flashing, cy-cle (on 500 ms, off 500 ms)</td></tr>
+<tr><td>252</td><td>Internal failure safety option</td><td></td><td>Power cycle the drive. If the prob-lem persists, con-tact Danfoss.</td><td></td></tr>
+</table>
+</div>
 
 ### 13.3.4 Safety Option Warning
 
@@ -263,22 +299,19 @@ For some messages, the safety option requires an acknowledgment of an ongoing ac
 
 ## Table 54: LCP Reset Messages - (continued)
 
-|**LCP message**|**Description**|
-|---|---|
-|e30bd128.11<br>S tatus<br>SF pending<br>!1(1~~)~~<br>0 R PM        None         0.00       KW<br>!Safe S top [W68]|A safety subfunction is pending at the start-up, if the drive was<br>powered down while a safety function was active. It is also pend-<br>ing when the drive was powered down while the safety option<br>had detected a failure during an active safety subfunction.|
-|e30bd129.11<br>SafeOpt. initialised<br>!1(1~~)~~<br>Status<br>0 RPM<br>None<br>0.00KW|The safety option requests a Restart and Failure Acknowledge sig-<br>nal. This signal is always required after a PUST, and when a safety<br>subfunction gets released and is configured to be confirmed that<br>|
-|!Safe Stop [W68]<br>Off Remote SO Req.REST|the motor is able to run.|
-|e30bd130.11<br>SO General Reset<br>!1(1)<br>Status<br>0 RPM<br>None<br>0.00KW|Occurs only if a general reset is performed from MCT 10. It is an in-<br>dication to the user. The safety option is set to blank initial state<br>and safe parameters are set to default.|
-|!Safe Stop [W68]<br>Off Remote SO Req.REST||
-|e30bd131.11<br>SO Suspend-SpeedMon<br>!1(1)<br>Status<br>0 RPM<br>None<br>0.00KW|The zero speed timer contains the remaining time until the fail<br>prec thresh timer elapsed after the monitoring time expires. The<br>safety option signals Warning.|
-|!Safe Stop [W68]<br>Off Remote SO Req.REST||
-|e30bd132.11<br>Status<br>SO Warning PUST<br>!1(1)<br>0 RPM<br>None<br>0.00KW|PUST warning has occurred. Warning cause: Expiry of PUST timer.<br>Memory test required, perform power cycle.|
-|!Safe Stop [W68]<br>Off Remote SO Req.REST||
-|30bd133.11<br>Status<br>SO Warning DI1<br>!1(1)<br>0 RPM<br>None<br>0.00KW|DI1 offline warning has occurred. Warning cause: Expiry of offline<br>timer for DI1.|
-|e<br>!Safe Stop [W68]<br>Off Remote SO Req.REST||
-|e30bd134.11<br>SO Warning DI2<br>!1(1)<br>Status<br>0 RPM<br>None<br>0.00KW|DI2 offline warning has occurred. Warning cause: Expiry of offline<br>timer for DI2.|
-|!Safe Stop [W68]<br>Off Remote SO Req.REST||
-|e30bd131.11<br>SO Suspend-SpeedMon<br>!1(1)<br>Status<br>0 RPM<br>None<br>0.00KW<br>!Safe Stop [W68]<br>Off Remote SO Req.REST|A speed monitoring suspension warning has occurred. Warning<br>cause: Suspension of speed monitoring for a certain duration.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LCP message</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>S0 tRa PtuMs SNFo pneen d i n g0.00 ! 1 K(1W) e30bd128.11<br>!Safe S top [W68]</td><td>A safety subfunction is pending at the start-up, if the drive was powered down while a safety function was active. It is also pend-ing when the drive was powered down while the safety option had detected a failure during an active safety subfunction.</td></tr>
+<tr><td>S0t RaPtuMs SafeONpto. nineitialise0d.00!1K(W1) e30bd129.11<br>!Safe Stop [W68]<br>Off Remote SO Req.REST</td><td>The safety option requests a Restart and Failure Acknowledge sig-nal. This signal is always required after a PUST, and when a safety subfunction gets released and is configured to be confirmed that the motor is able to run.</td></tr>
+<tr><td>S0t RaPtuMs SO GeNnoernael Reset0.00!1K(W1) e30bd130.11<br>!Safe Stop [W68]<br>Off Remote SO Req.REST</td><td>Occurs only if a general reset is performed from MCT 10. It is an in-dication to the user. The safety option is set to blank initial state and safe parameters are set to default.</td></tr>
+<tr><td>S0t RaPtuMsSO SuspNeonnde-Spee0d.0M0!o1Kn(W1) e30bd131.11<br>!Safe Stop [W68]<br>Off Remote SO Req.REST</td><td>The zero speed timer contains the remaining time until the fail prec thresh timer elapsed after the monitoring time expires. The safety option signals Warning.</td></tr>
+<tr><td>S0t RaPtuMsSO WarNnoinnge PUST0.00!1K(W1) e30bd132.11<br>!Safe Stop [W68]<br>Off Remote SO Req.REST</td><td>PUST warning has occurred. Warning cause: Expiry of PUST timer. Memory test required, perform power cycle.</td></tr>
+<tr><td>S0t RaPtuMsSO WarNnoinnge DI1 0.00!1K(W1) e30bd133.11<br>!Safe Stop [W68]<br>Off Remote SO Req.REST</td><td>DI1 offline warning has occurred. Warning cause: Expiry of offline timer for DI1.</td></tr>
+<tr><td>S0t RaPtuMsSO WarNnoinnge DI2 0.00!1K(W1) e30bd134.11<br>!Safe Stop [W68]<br>Off Remote SO Req.REST</td><td>DI2 offline warning has occurred. Warning cause: Expiry of offline timer for DI2.</td></tr>
+<tr><td>S0t RaPtuMsSO SuspNeonnde-Spee0d.0M0!o1Kn(W1) e30bd131.11<br>!Safe Stop [W68]<br>Off Remote SO Req.REST</td><td>A speed monitoring suspension warning has occurred. Warning cause: Suspension of speed monitoring for a certain duration.</td></tr>
+</table>
+</div>
 
 <span id="page-255"></span>
 

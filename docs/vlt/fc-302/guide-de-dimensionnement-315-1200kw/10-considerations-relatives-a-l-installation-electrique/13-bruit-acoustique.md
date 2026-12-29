@@ -20,11 +20,14 @@ Le bruit acoustique du variateur a 3 sources :
 
 Le Tableau 10.38 répertorie les valeurs de bruit acoustique typiques mesurées à une distance d'1 m (9 pi) de l'unité.
 
-|**Taille de boîtier**|**dBA à vitesse maximale du**<br>**ventilateur**|
-|---|---|
-|E1-E2<sup>1)</sup>|74|
-|E1-E2<sup>2)</sup>|83|
-|F1-F4 et F8-F13|80|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier</strong></th><th><strong>dBA à vitesse maximale du ventilateur</strong></th></tr>
+<tr><td>E1-E2<sup>1)</sup></td><td>74</td></tr>
+<tr><td>E1-E2<sup>2)</sup></td><td>83</td></tr>
+<tr><td>F1-F4 et F8-F13</td><td>80</td></tr>
+</table>
+</div>
 
 **Tableau 10.38 Bruit acoustique**
 

@@ -4,11 +4,14 @@
 
 Le fichier GSD contient 3 modes d'exploitation, prenant en charge les structures d'E/S de données suivantes :
 
-|**Structure de données**|**Mode de base**|**Mode élargi**|**Mode de chargement/**<br>**téléchargement de**<br>**paramètres**|
-|---|---|---|---|
-|Structure de données d'E/S de commande du démarreur progressif|✓|✓|✓|
-|Structure de données d'E/S de surveillance du démarreur progressif|✗|✓|✓|
-|Structure de données d'E/S de programmation du démarreur<br>progressif|✗|✗|✓|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Structure de données</strong></th><th><strong>Mode de base</strong></th><th><strong>Mode élargi</strong></th><th><strong>Mode de chargement/téléchargement de paramètres</strong></th></tr>
+<tr><td>Structure de données d'E/S de commande du démarreur progressif</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Structure de données d'E/S de surveillance du démarreur progressif</td><td>✗</td><td>✓</td><td>✓</td></tr>
+<tr><td>Structure de données d'E/S de programmation du démarreur progressif</td><td>✗</td><td>✗</td><td>✓</td></tr>
+</table>
+</div>
 
 Le mode de base permet le démarrage et l'arrêt du démarreur progressif, ainsi que la lecture d'informations limitées concernant l'état d'exploitation.
 
@@ -20,21 +23,19 @@ Le mode de chargement/téléchargement de paramètres permet de lire et d'écrir
 
 **Tableau 2: Structure du mot de contrôle maître/esclave**
 
-|**Octet**|**Bits**|**Détails**|
-|---|---|---|
-|0|0–1|Réservé|
-||2–3|0=Utiliser l'entrée distante du démarreur progressif pour sélectionner le réglage de moteur|
-|||1=Utiliser un réglage de moteur primaire au démarrage|
-|||2=Utiliser un réglage de moteur secondaire au démarrage|
-|||4=Réservé|
-||4|0=L'action d'arrêt est un arrêt progressif (comme sélectionné sur le démarreur progressif)|
-|||1=L'action d'arrêt est un arrêt rapide (arrêt en roue libre)|
-||5–7|Réservé|
-|1|0|0=Arrêt|
-|||1=Démarrage|
-||1–2|Réservé|
-||3|1=Reset|
-||4–7|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
+<tr><td rowspan="4">0</td><td>0–1</td><td>Réservé</td></tr>
+<tr><td>2–3</td><td>0=Utiliser l'entrée distante du démarreur progressif pour sélectionner le réglage de moteur<br>1=Utiliser un réglage de moteur primaire au démarrage<br>2=Utiliser un réglage de moteur secondaire au démarrage<br>4=Réservé</td></tr>
+<tr><td>4</td><td>0=L'action d'arrêt est un arrêt progressif (comme sélectionné sur le démarreur progressif)<br>1=L'action d'arrêt est un arrêt rapide (arrêt en roue libre)</td></tr>
+<tr><td>5–7</td><td>Réservé</td></tr>
+<tr><td rowspan="4">1</td><td>0</td><td>0=Arrêt<br>1=Démarrage</td></tr>
+<tr><td>1–2</td><td>Réservé</td></tr>
+<tr><td>3</td><td>1=Reset</td></tr>
+<tr><td>4–7</td><td>Réservé</td></tr>
+</table>
+</div>
 
 <span id="page-9"></span>
 
@@ -46,18 +47,19 @@ Le bit 4 de l'octet 0 doit être réglé sur 0 pour que le démarreur progressif
 
 **Tableau 3: Structure du mot d'état maître/esclave**
 
-|**Octet**|**Bits**|**Détails**|
-|---|---|---|
-|0|0–5|Motor current (%FLC) (Courant du moteur (% FLC)<sup>_(1)_</sup>|
-||6|Source de l'ordre|
-|||0=LCP à distance, entrée digitale, horloge|
-|||1=Réseau|
-||7|1=Rampe (démarrage ou arrêt en cours)|
-|1|0|1=Prêt|
-||1|1=Démarrage, fonctionnement ou arrêt en cours|
-||2|1=Arrêté|
-||3|1=Avertissement|
-||4–7|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
+<tr><td rowspan="3">0</td><td>0–5</td><td>Motor current (%FLC) (Courant du moteur (% FLC) <sup>(1)</sup></td></tr>
+<tr><td>6</td><td>Source de l'ordre<br>0=LCP à distance, entrée digitale, horloge<br>1=Réseau</td></tr>
+<tr><td>7</td><td>1=Rampe (démarrage ou arrêt en cours)</td></tr>
+<tr><td rowspan="5">1</td><td>0</td><td>1=Prêt</td></tr>
+<tr><td>1</td><td>1=Démarrage, fonctionnement ou arrêt en cours</td></tr>
+<tr><td>2</td><td>1=Arrêté</td></tr>
+<tr><td>3</td><td>1=Avertissement</td></tr>
+<tr><td>4–7</td><td>Réservé</td></tr>
+</table>
+</div>
 
 **1** _Motor current (%FLC) (Courant du moteur (% FLC) montre le courant sous forme de pourcentage du courant de pleine charge réglé du moteur. Une valeur de 63 représente 200 % du courant de pleine charge. Pour convertir cette valeur en un pourcentage lisible, diviser par 0,315. Pour les modèles MCD6-0063B et plus petits, cette valeur est 10 fois plus grande que la valeur affichée sur le LCP._
 
@@ -71,16 +73,19 @@ Le bit 4 de l'octet 0 doit être réglé sur 0 pour que le démarreur progressif
 
 **Tableau 5: Structure d'octets d'entrée maître/esclave en réponse à une demande de variables d'exploitation**
 
-|**Octet**<br>**Bit**|
-|---|
-|**Octet 2**|
-|Numéro de demande de données d'écho|
-|**Octet 3**|
-|Bits 7–1 Réservés<br>Bit 0=1 : Numéro de demande de données non valide|
-|**Octet 4**|
-|Valeur de données (octet de poids fort)|
-|**Octet 5**|
-|Valeur de données (octet de poids faible)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Bit</strong></th></tr>
+<tr><td colspan="2"><strong>Octet 2</strong></td></tr>
+<tr><td colspan="2">Numéro de demande de données d'écho</td></tr>
+<tr><td colspan="2"><strong>Octet 3</strong></td></tr>
+<tr><td>Bits 7–1 Réservés</td><td>Bit 0=1 : Numéro de demande de données non valide</td></tr>
+<tr><td colspan="2"><strong>Octet 4</strong></td></tr>
+<tr><td colspan="2">Valeur de données (octet de poids fort)</td></tr>
+<tr><td colspan="2"><strong>Octet 5</strong></td></tr>
+<tr><td colspan="2">Valeur de données (octet de poids faible)</td></tr>
+</table>
+</div>
 
 <span id="page-10"></span>
 
@@ -92,77 +97,73 @@ Un numéro de demande de données non valide entraîne le réglage du bit de num
 
 **Tableau 6: Définition des valeurs de données**
 
-|**Numéro de**<br>**demande de**<br>**données**|**Description**|**Bits**|**Détails**|
-|---|---|---|---|
-|0|Réservé|||
-|1|Informations de production|0–7|Réservé|
-|||8–15|Code type de produit :|
-||||15=MCD 600|
-|2|État du démarreur|0–3|1=Prêt|
-||||2=Démarrage en cours|
-||||3=Fonctionne|
-||||4=Arrêt en cours (y compris freinage)|
-||||5=Pas prêt (temporisation de redémarrage, vérification de température<br>de redémarrage, simulation de fonctionnement, entrée Reset ouverte).|
-||||6=Arrêté|
-||||7=Mode de programmation|
-||||8=Jogging vers l'avant|
-||||9=Jogging inverse|
-|||4|0=Séquence de phase négative|
-||||1=Séquence de phase positive (uniquement valide si le bit 6 = 1)|
-|||5|1=Courant dépasse FLC|
-|||6|0=Non initialisé|
-||||1=Initialisé|
-|||7|1=Erreur de communication entre le dispositif et le démarreur progressif|
-|||8–15|Voir les<br>4.5<br>Codes d'arrêt|
-|3|Courant du moteur|0–7|Courant efficace moyen sur toutes les phases (octet de poids faible)|
-|||8–15|Courant efficace moyen sur les 3 phases (octet de poids fort)|
-|4|Température du moteur|0–7<br>8–15|Modèle thermique du moteur (%)<br>Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de demande de données</strong></th><th><strong>Description</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
+<tr><td>0</td><td>Réservé</td><td></td><td></td></tr>
+<tr><td rowspan="2">1</td><td rowspan="2">Informations de production</td><td>0–7</td><td>Réservé</td></tr>
+<tr><td>8–15</td><td>Code type de produit :<br>15=MCD 600</td></tr>
+<tr><td rowspan="6">2</td><td rowspan="6">État du démarreur</td><td>0–3</td><td>1=Prêt<br>2=Démarrage en cours<br>3=Fonctionne<br>4=Arrêt en cours (y compris freinage)<br>5=Pas prêt (temporisation de redémarrage, vérification de température de redémarrage, simulation de fonctionnement, entrée Reset ouverte). 6=Arrêté<br>7=Mode de programmation<br>8=Jogging vers l'avant<br>9=Jogging inverse</td></tr>
+<tr><td>4</td><td>0=Séquence de phase négative<br>1=Séquence de phase positive (uniquement valide si le bit 6 = 1)</td></tr>
+<tr><td>5</td><td>1=Courant dépasse FLC</td></tr>
+<tr><td>6</td><td>0=Non initialisé<br>1=Initialisé</td></tr>
+<tr><td>7</td><td>1=Erreur de communication entre le dispositif et le démarreur progressif</td></tr>
+<tr><td>8–15</td><td>Voir les 4.5 Codes d'arrêt</td></tr>
+<tr><td rowspan="2">3</td><td rowspan="2">Courant du moteur</td><td>0–7</td><td>Courant efficace moyen sur toutes les phases (octet de poids faible)</td></tr>
+<tr><td>8–15</td><td>Courant efficace moyen sur les 3 phases (octet de poids fort)</td></tr>
+<tr><td rowspan="2">4</td><td rowspan="2">Température du moteur</td><td>0–7</td><td>Modèle thermique du moteur (%)</td></tr>
+<tr><td>8–15</td><td>Réservé</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>
 
 ![](_img/p0011-02.png){width=68px}
 
-|**Numéro de**<br>**demande de**<br>**données**|**Description**|**Bits**|**Détails**|
-|---|---|---|---|
-|5|Facteur de puissance %|0–7|100 % = facteur de puissance de 1|
-|||8–15|Réservé|
-|6|Puissance (kW)|0–11|Puissance|
-|||12–15|Échelle de puissance|
-||||0=Multiplier la puissance par 10 pour obtenir W<br>1=Multiplier la puissance par 100 pour obtenir W<br>2=Puissance (kW)|
-||||3=Multiplier la puissance par 10 pour obtenir kW|
-|7|Puissance (kVA)|0–11|Puissance|
-|||12–15|Échelle de puissance<br>0=Multiplier la puissance par 10 pour obtenir VA<br>1=Multiplier la puissance par 100 pour obtenir VA<br>2=Puissance (kVA)<br>3=Multiplier la puissance par 10 pour obtenir kVA|
-|8|Tension|0–13|Tension efficace moyenne sur les 3 phases|
-|||14–15|Réservé|
-|9|Courant|0–13|Courant de phase 1 (efficace)|
-|||14–15|Réservé|
-|10|Courant|0–13|Courant de phase 2 (efficace)|
-|||14–15|Réservé|
-|11|Courant|0–13|Courant de phase 3 (efficace)|
-|||14–15|Réservé|
-|12|Tension|0–13|Tension de phase 1|
-|||14–15|Réservé|
-|13|Tension|0–13|Tension de phase 2|
-|||14–15|Réservé|
-|14|Tension|0–13|Tension de phase 3|
-|||14–15|Réservé|
-|15|Version|0–7|Numéro de version logicielle mineure|
-|||8–15|Numéro de version logicielle majeure|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de demande de données</strong></th><th><strong>Description</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
+<tr><td rowspan="2">5</td><td rowspan="2">Facteur de puissance %</td><td>0–7</td><td>100 % = facteur de puissance de 1</td></tr>
+<tr><td>8–15</td><td>Réservé</td></tr>
+<tr><td rowspan="2">6</td><td rowspan="2">Puissance (kW)</td><td>0–11</td><td>Puissance</td></tr>
+<tr><td>12–15</td><td>Échelle de puissance<br>0=Multiplier la puissance par 10 pour obtenir W<br>1=Multiplier la puissance par 100 pour obtenir W<br>2=Puissance (kW)<br>3=Multiplier la puissance par 10 pour obtenir kW</td></tr>
+<tr><td rowspan="2">7</td><td rowspan="2">Puissance (kVA)</td><td>0–11</td><td>Puissance</td></tr>
+<tr><td>12–15</td><td>Échelle de puissance<br>0=Multiplier la puissance par 10 pour obtenir VA<br>1=Multiplier la puissance par 100 pour obtenir VA<br>2=Puissance (kVA)<br>3=Multiplier la puissance par 10 pour obtenir kVA</td></tr>
+<tr><td rowspan="2">8</td><td rowspan="2">Tension</td><td>0–13</td><td>Tension efficace moyenne sur les 3 phases</td></tr>
+<tr><td>14–15</td><td>Réservé</td></tr>
+<tr><td rowspan="2">9</td><td rowspan="2">Courant</td><td>0–13</td><td>Courant de phase 1 (efficace)</td></tr>
+<tr><td>14–15</td><td>Réservé</td></tr>
+<tr><td rowspan="2">10</td><td rowspan="2">Courant</td><td>0–13</td><td>Courant de phase 2 (efficace)</td></tr>
+<tr><td>14–15</td><td>Réservé</td></tr>
+<tr><td rowspan="2">11</td><td rowspan="2">Courant</td><td>0–13</td><td>Courant de phase 3 (efficace)</td></tr>
+<tr><td>14–15</td><td>Réservé</td></tr>
+<tr><td rowspan="2">12</td><td rowspan="2">Tension</td><td>0–13</td><td>Tension de phase 1</td></tr>
+<tr><td>14–15</td><td>Réservé</td></tr>
+<tr><td rowspan="2">13</td><td rowspan="2">Tension</td><td>0–13</td><td>Tension de phase 2</td></tr>
+<tr><td>14–15</td><td>Réservé</td></tr>
+<tr><td rowspan="2">14</td><td rowspan="2">Tension</td><td>0–13</td><td>Tension de phase 3</td></tr>
+<tr><td>14–15</td><td>Réservé</td></tr>
+<tr><td rowspan="2">15</td><td rowspan="2">Version</td><td>0–7</td><td>Numéro de version logicielle mineure</td></tr>
+<tr><td>8–15</td><td>Numéro de version logicielle majeure</td></tr>
+</table>
+</div>
 
 <span id="page-12"></span>
 
 ![](_img/p0012-02.png){width=68px}
 
-|**Numéro de**|**Description**|**Bits**|**Détails**|
-|---|---|---|---|
-|**demande de**<br>**données**||||
-|16|État d'entrée digitale||Pour toutes les entrées, 0=ouverte, 1=fermée (en court-circuit)|
-|||0|Marche/arrêt|
-|||1|Réservé|
-|||2|Reset|
-|||3|Entrée A|
-|||4|Entrée B|
-|||5–15|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de demande de données</strong></th><th><strong>Description</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
+<tr><td rowspan="7">16</td><td rowspan="7">État d'entrée digitale</td><td></td><td>Pour toutes les entrées, 0=ouverte, 1=fermée (en court-circuit)</td></tr>
+<tr><td>0</td><td>Marche/arrêt</td></tr>
+<tr><td>1</td><td>Réservé</td></tr>
+<tr><td>2</td><td>Reset</td></tr>
+<tr><td>3</td><td>Entrée A</td></tr>
+<tr><td>4</td><td>Entrée B</td></tr>
+<tr><td>5–15</td><td>Réservé</td></tr>
+</table>
+</div>
 
 ## 4.4 Structure de données d'E/S de programmation du démarreur progressif
 
@@ -176,35 +177,44 @@ Ne pas modifier les valeurs par défaut des paramètres avancés ( _groupe de pa
 
 **Tableau 7: Structure des octets de sortie maître/esclave**
 
-|**Octet**|**Bits**|**Détails**|
-|---|---|---|
-|3|0–7|Numéro de paramètre à lire/écrire|
-|4|0|Réservé|
-||1|1=Lire le paramètre|
-||2|1=Écrire le paramètre|
-||3–7|Réservé|
-|5|0–7|Valeur de paramètre d'octet de poids fort à écrire dans le démarreur progressif/0 valeur de données à lire|
-|6|0–7|Valeur de paramètre d'octet de poids faible à écrire dans le démarreur progressif/0 valeur de données à lire|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
+<tr><td>3</td><td>0–7</td><td>Numéro de paramètre à lire/écrire</td></tr>
+<tr><td rowspan="4">4</td><td>0</td><td>Réservé</td></tr>
+<tr><td>1</td><td>1=Lire le paramètre</td></tr>
+<tr><td>2</td><td>1=Écrire le paramètre</td></tr>
+<tr><td>3–7</td><td>Réservé</td></tr>
+<tr><td>5</td><td>0–7</td><td>Valeur de paramètre d'octet de poids fort à écrire dans le démarreur progressif/0 valeur de données à lire</td></tr>
+<tr><td>6</td><td>0–7</td><td>Valeur de paramètre d'octet de poids faible à écrire dans le démarreur progressif/0 valeur de données à lire</td></tr>
+</table>
+</div>
 
 ### 4.4.2 Entrées
 
 **Tableau 8: Structure des octets d'entrée maître/esclave**
 
-|**Octet**|**Bits**|**Détails**|
-|---|---|---|
-|6|0–7|Numéro de paramètre d'écho|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
+<tr><td>6</td><td>0–7</td><td>Numéro de paramètre d'écho</td></tr>
+</table>
+</div>
 
 <span id="page-13"></span>
 
 ![](_img/p0013-02.png){width=68px}
 
-|**Octet**|**Bits**|**Détails**|
-|---|---|---|
-|7|0|1=Numéro de paramètre non valide|
-||1|1=Valeur de paramètre non valide|
-||2–7|Réservé|
-|8|0–7|Valeur de paramètre d'octet de poids fort lue dans le démarreur progressif|
-|9|0–7|Valeur de paramètre d'octet de poids faible lue dans le démarreur progressif|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
+<tr><td rowspan="3">7</td><td>0</td><td>1=Numéro de paramètre non valide</td></tr>
+<tr><td>1</td><td>1=Valeur de paramètre non valide</td></tr>
+<tr><td>2–7</td><td>Réservé</td></tr>
+<tr><td>8</td><td>0–7</td><td>Valeur de paramètre d'octet de poids fort lue dans le démarreur progressif</td></tr>
+<tr><td>9</td><td>0–7</td><td>Valeur de paramètre d'octet de poids faible lue dans le démarreur progressif</td></tr>
+</table>
+</div>
 
 <span id="page-14"></span>
 
@@ -212,69 +222,75 @@ Ne pas modifier les valeurs par défaut des paramètres avancés ( _groupe de pa
 
 ## 4.5 Codes d'arrêt
 
-|**Code**|**Description**|
-|---|---|
-|0|Pas d'arrêt|
-|1|Temps de démarrage excessif|
-|2|Surcharge moteur|
-|3|Thermistance moteur|
-|4|Déséquilibre du courant|
-|5|Fréquence|
-|6|Séquence de phase|
-|7|Surcourant instantané|
-|8|Perte de puissance|
-|9|Sous-courant|
-|10|Surtempérature du dissipateur de chaleur|
-|11|Raccordement du moteur|
-|12|Déclenchement de l'entrée A|
-|13|FLC trop élevé|
-|14|Option non prise en charge (fonction non disponible en triangle intérieur)|
-|15|Panne de carte de communication|
-|16|Arrêt de réseau forcé|
-|17|Erreur interne|
-|18|Surtension|
-|19|Sous-tension|
-|23|Paramètre hors gamme|
-|24|Déclenchement de l'entrée B|
-|26|Perte de phase L1|
-|27|Perte de phase L2|
-|28|Perte de phase L3|
-|29|L1-T1 en court-circuit|
-|30|L2-T2 en court-circuit|
-|31|L3-T3 en court-circuit|
-|33|Temps - surcourant (surcharge bipasse)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Pas d'arrêt</td></tr>
+<tr><td>1</td><td>Temps de démarrage excessif</td></tr>
+<tr><td>2</td><td>Surcharge moteur</td></tr>
+<tr><td>3</td><td>Thermistance moteur</td></tr>
+<tr><td>4</td><td>Déséquilibre du courant</td></tr>
+<tr><td>5</td><td>Fréquence</td></tr>
+<tr><td>6</td><td>Séquence de phase</td></tr>
+<tr><td>7</td><td>Surcourant instantané</td></tr>
+<tr><td>8</td><td>Perte de puissance</td></tr>
+<tr><td>9</td><td>Sous-courant</td></tr>
+<tr><td>10</td><td>Surtempérature du dissipateur de chaleur</td></tr>
+<tr><td>11</td><td>Raccordement du moteur</td></tr>
+<tr><td>12</td><td>Déclenchement de l'entrée A</td></tr>
+<tr><td>13</td><td>FLC trop élevé</td></tr>
+<tr><td>14</td><td>Option non prise en charge (fonction non disponible en triangle intérieur)</td></tr>
+<tr><td>15</td><td>Panne de carte de communication</td></tr>
+<tr><td>16</td><td>Arrêt de réseau forcé</td></tr>
+<tr><td>17</td><td>Erreur interne</td></tr>
+<tr><td>18</td><td>Surtension</td></tr>
+<tr><td>19</td><td>Sous-tension</td></tr>
+<tr><td>23</td><td>Paramètre hors gamme</td></tr>
+<tr><td>24</td><td>Déclenchement de l'entrée B</td></tr>
+<tr><td>26</td><td>Perte de phase L1</td></tr>
+<tr><td>27</td><td>Perte de phase L2</td></tr>
+<tr><td>28</td><td>Perte de phase L3</td></tr>
+<tr><td>29</td><td>L1-T1 en court-circuit</td></tr>
+<tr><td>30</td><td>L2-T2 en court-circuit</td></tr>
+<tr><td>31</td><td>L3-T3 en court-circuit</td></tr>
+<tr><td>33</td><td>Temps - surcourant (surcharge bipasse)</td></tr>
+</table>
+</div>
 
 <span id="page-15"></span>
 
 ![](_img/p0015-02.png){width=68px}
 
-|**Code**|**Description**|
-|---|---|
-|34|Surtempérature thyristor|
-|35|Batterie/horloge|
-|36|Circuit de thermistance|
-|47|Surpuissance|
-|48|Sous-puissance|
-|56|LCP débranché|
-|57|Détection de vitesse nulle|
-|58|ITSM thyristor|
-|59|Surcourant instantané|
-|60|Capacité nominale|
-|70|Erreur lecture courant L1|
-|71|Erreur lecture courant L2|
-|72|Erreur lecture courant L3|
-|73|Couper tension secteur (tension secteur branchée en simulation de fonctionnement)|
-|74|Raccordement du moteur T1|
-|75|Raccordement du moteur T2|
-|76|Raccordement du moteur T3|
-|77|Échec d'allumage P1|
-|78|Échec d'allumage P2|
-|79|Échec d'allumage P3|
-|80|Échec VZC P1|
-|81|Échec VZC P2|
-|82|Échec VZC P3|
-|83|Tension de commande faible|
-|84–96|Erreur interne x. Contacter le fournisseur local en lui indiquant le code de défaut (x).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>34</td><td>Surtempérature thyristor</td></tr>
+<tr><td>35</td><td>Batterie/horloge</td></tr>
+<tr><td>36</td><td>Circuit de thermistance</td></tr>
+<tr><td>47</td><td>Surpuissance</td></tr>
+<tr><td>48</td><td>Sous-puissance</td></tr>
+<tr><td>56</td><td>LCP débranché</td></tr>
+<tr><td>57</td><td>Détection de vitesse nulle</td></tr>
+<tr><td>58</td><td>ITSM thyristor</td></tr>
+<tr><td>59</td><td>Surcourant instantané</td></tr>
+<tr><td>60</td><td>Capacité nominale</td></tr>
+<tr><td>70</td><td>Erreur lecture courant L1</td></tr>
+<tr><td>71</td><td>Erreur lecture courant L2</td></tr>
+<tr><td>72</td><td>Erreur lecture courant L3</td></tr>
+<tr><td>73</td><td>Couper tension secteur (tension secteur branchée en simulation de fonctionnement)</td></tr>
+<tr><td>74</td><td>Raccordement du moteur T1</td></tr>
+<tr><td>75</td><td>Raccordement du moteur T2</td></tr>
+<tr><td>76</td><td>Raccordement du moteur T3</td></tr>
+<tr><td>77</td><td>Échec d'allumage P1</td></tr>
+<tr><td>78</td><td>Échec d'allumage P2</td></tr>
+<tr><td>79</td><td>Échec d'allumage P3</td></tr>
+<tr><td>80</td><td>Échec VZC P1</td></tr>
+<tr><td>81</td><td>Échec VZC P2</td></tr>
+<tr><td>82</td><td>Échec VZC P3</td></tr>
+<tr><td>83</td><td>Tension de commande faible</td></tr>
+<tr><td>84–96</td><td>Erreur interne x. Contacter le fournisseur local en lui indiquant le code de défaut (x).</td></tr>
+</table>
+</div>
 
 <span id="page-16"></span>
 

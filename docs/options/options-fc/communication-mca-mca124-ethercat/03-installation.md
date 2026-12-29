@@ -76,11 +76,14 @@ Tableau 3.1 Spécifications de câbles EtherCAT
 
 L'option dispose de trois voyants bicolores qui permettent un diagnostic rapide et détaillé. Les trois LED sont chacune reliée à une partie unique de l'option EtherCAT :
 
-|Nom du voyant|Description|
-|---|---|
-|Status|Module Status, l'état du module, reflète<br>l'activité sur l'esclave EtherCAT|
-|Link/Act In|Link/status In, liaison/état d'entrée, reflète<br>l'activité sur leport d'entrée|
-|Link/Act Out|Link/status In, liaison/état d'entrée, reflète<br>l'activité sur leport de sortie|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Nom du voyant</td><td>Description</td></tr>
+<tr><td>Status</td><td>Module Status, l'état du module, reflète l'activité sur l'esclave EtherCAT</td></tr>
+<tr><td>Link/Act In</td><td>Link/status In, liaison/état d'entrée, reflète l'activité sur le port d'entrée</td></tr>
+<tr><td>Link/Act Out</td><td>Link/status In, liaison/état d'entrée, reflète l'activité sur le port de sortie</td></tr>
+</table>
+</div>
 
 Tableau 3.2
 

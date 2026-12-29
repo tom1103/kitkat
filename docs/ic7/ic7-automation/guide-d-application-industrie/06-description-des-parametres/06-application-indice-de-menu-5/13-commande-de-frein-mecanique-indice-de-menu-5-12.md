@@ -84,31 +84,37 @@ Les caractéristiques suivantes font partie de la commande de frein mécanique :
 
 Affiche le mot d’état du frein mécanique.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|3016|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|WORD|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3016</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>WORD</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ### P 5.12.1.2 État du frein mécanique
 
 Indique l’état du contrôleur de frein mécanique.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 32767)|
-|---|---|---|---|
-|**Numéro de**|3017|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|INT|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 32767)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3017</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>INT</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ### P 5.12.1.3 Temps d'ouverture du frein détecté
 
 Indique le temps écoulé entre le relâchement du frein et la détection du changement de charge, lorsque le moteur reprend la charge du frein mécanique.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0 à 10000)|
-|---|---|---|---|
-|**Numéro de**|3041|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 10000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3041</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ## 6.6.13.3 Commande de glissement du frein mécanique
 
@@ -126,50 +132,60 @@ La commande de glissement du frein mécanique est configurée avec les paramètr
 
 Sélectionner la borne de sortie destinée au contrôle du frein mécanique.
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Sélection|
-|---|---|---|
-|**Numéro de**<br>3007|**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**<br>UINT|**Type d’accès :**|Lecture/Écriture conditionnelle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3007</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/Écriture conditionnelle</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.2 Couple d’amorçage du frein
 
 Configurer le couple à appliquer contre le frein mécanique pendant l'amorçage avant d'ouvrir le frein.
 
-|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (0 à 200)|
-|---|---|---|---|
-|**Numéro de**|3012|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>100</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 200)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3012</td><td><strong>Unité :</strong></td><td>%</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.3 Sens d’amorçage du frein
 
 Sélectionner le sens du couple appliqué pendant l'amorçage avant d'ouvrir le frein.
 
-|**Valeur par défaut :**|0 (Sens horaire)|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|3001|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0 (Sens horaire)</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3001</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Clockwise|Le couple de maintien est appliqué dans le sens horaire avant<br>l’ouverture du frein.|
-|1|Sens antihoraire|Le couple de maintien est appliqué dans le sens inverse des<br>aiguilles d’une montre avant d’ouvrir le frein.|
-|2|Sens de référence|Le couple de maintien est appliqué dans la même direction que la<br>référence avant l’ouverture du frein.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Clockwise</td><td>Le couple de maintien est appliqué dans le sens horaire avant l’ouverture du frein.</td></tr>
+<tr><td>1</td><td>Sens antihoraire</td><td>Le couple de maintien est appliqué dans le sens inverse des aiguilles d’une montre avant d’ouvrir le frein.</td></tr>
+<tr><td>2</td><td>Sens de référence</td><td>Le couple de maintien est appliqué dans la même direction que la référence avant l’ouverture du frein.</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.4 Temps d’amorçage du frein
 
 Configurer le temps d'amorçage.
 
-|**Valeur par défaut :**|0,2|**Type de paramètre :**|Plage (0 à 5)|
-|---|---|---|---|
-|**Numéro de**|3000|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0,2</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 5)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3000</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.5 Délai temps amorçage du frein
 
@@ -177,61 +193,73 @@ Configurer le délai à respecter avant de générer un avertissement si l’amo
 
 <span id="page-246"></span>
 
-|**Valeur par défaut :**|5|**Type de paramètre :**|Plage (2 à 10)|
-|---|---|---|---|
-|**Numéro de**|3006|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>5</td><td><strong>Type de paramètre :</strong></td><td>Plage (2 à 10)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3006</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.6 Temps d’ouverture du frein
 
 Configurer le temps nécessaire du frein mécanique pour l’ouverture et le relâchement de la charge.
 
-|**Valeur par défaut :**|0,5|**Type de paramètre :**|Plage (0.1 à 30)|
-|---|---|---|---|
-|**Numéro de**|3003|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0,5</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.1 à 30)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3003</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.7 Entrée frein ouvert
 
 Sélectionner la borne d’entrée pour un signal d’indication d’ouverture du frein mécanique.
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Sélection|
-|---|---|---|
-|**Numéro de**<br>3010|**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**<br>UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3010</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.8 Temps de maintien
 
 Configurer le temps de maintien. Le temps de maintien correspond à la durée pendant laquelle le variateur maintient la charge avant la fermeture du frein mécanique pour permettre un redémarrage instantané.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 60)|
-|---|---|---|---|
-|**Numéro de**|3013|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 60)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3013</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.9 Vit. fermeture frein
 
 Configurer la vitesse d’activation du frein (borne de commande basse).
 
-|**Valeur par défaut :**|5|**Type de paramètre :**|Plage (0 à 25)|
-|---|---|---|---|
-|**Numéro de**|3002|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>5</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 25)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3002</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.10 Temporisation de fermeture frein
 
 Configurer le temps nécessaire à la fermeture et au maintien de la charge du frein mécanique.
 
-|**Valeur par défaut :**|0,5|**Type de paramètre :**|Plage (0.1 à 30)|
-|---|---|---|---|
-|**Numéro de**|3004|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0,5</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.1 à 30)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3004</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.11 Entrée frein fermé
 
@@ -239,61 +267,73 @@ Configurer le temps nécessaire à la fermeture et au maintien de la charge du f
 
 Sélectionner la borne d’entrée pour un signal de fermeture du frein mécanique.
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Sélection|
-|---|---|---|
-|**Numéro de**<br>3011|**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**<br>UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3011</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.12 Temps de désengagement du frein
 
 Configurer la durée entre la fermeture du frein et le relâchement du couple de maintien.
 
-|**Valeur par défaut :**|0,2|**Type de paramètre :**|Plage (0 à 5)|
-|---|---|---|---|
-|**Numéro de**|3005|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0,2</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 5)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3005</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.13 Largeur de bande ouverture du frein
 
 Configurer la largeur de bande du contrôle d'ouverture.
 
-|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (0 à 10000)|
-|---|---|---|---|
-|**Numéro de**|3015|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>100</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 10000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3015</td><td><strong>Unité :</strong></td><td>%</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.15 Fermeture immédiate du frein en cas de défaut
 
 Permet la fermeture immédiate du frein en cas de défaut. Certains défauts provoquent la décélération jusqu’à zéro. Si ce n’est pas le cas, le frein attend que la vitesse soit suffisamment basse.
 
-|**Valeur par défaut :**|1 (Activé)|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|3040|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>1 (Activé)</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3040</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0247-13.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Désactivé|Désactive la fonction.|
-|1|Activée|Active cette fonction.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Désactivé</td><td>Désactive la fonction.</td></tr>
+<tr><td>1</td><td>Activée</td><td>Active cette fonction.</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.20 Temps d’erreur de retour état du frein
 
 Configurer le temps de surveillance de l’erreur de retour de freinage. L’erreur est déclenchée si le(s) retour(s) d’ouverture ou de fermeture du frein diffère(nt) du signal de commande pendant le temps défini. La surveillance démarre lorsque la commande d’ouverture ou de fermeture du frein est envoyée ou lorsqu’au moins un signal de retour change d’état.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 30)|
-|---|---|---|---|
-|**Numéro de**|3043|**Unité :**|s|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 30)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3043</td><td><strong>Unité :</strong></td><td>s</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0247-19.png){width=701px}
 
@@ -303,27 +343,33 @@ Configurer le temps de surveillance de l’erreur de retour de freinage. L’err
 
 Sélectionner la réponse à un glissement de frein détecté.
 
-|**Valeur par défaut :**|1 (Avertissement)|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|3031|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>1 (Avertissement)</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3031</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Off|Cette caractéristique est désactivée.|
-|1|Avertissement|Le variateur émet un avertissement.|
-|2|Mode de rattrapage|Le mode de rattrapage maintient la charge en place lorsqu’une<br>erreur de glissement du frein est détectée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Off</td><td>Cette caractéristique est désactivée.</td></tr>
+<tr><td>1</td><td>Avertissement</td><td>Le variateur émet un avertissement.</td></tr>
+<tr><td>2</td><td>Mode de rattrapage</td><td>Le mode de rattrapage maintient la charge en place lorsqu’une erreur de glissement du frein est détectée.</td></tr>
+</table>
+</div>
 
 ### P 5.12.2.22 Limite de glissement du frein
 
 Configurer l’angle du glissement de frein maximal autorisé.
 
-|**Valeur par défaut :**|60|**Type de paramètre :**|Plage (0 à 3600)|
-|---|---|---|---|
-|**Numéro de**|3030|**Unité :**|°|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>60</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 3600)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3030</td><td><strong>Unité :</strong></td><td>°</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>

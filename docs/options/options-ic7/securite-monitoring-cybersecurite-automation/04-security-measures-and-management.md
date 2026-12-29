@@ -218,11 +218,14 @@ Additional functional extensions can be added to the modular control unit.
 
 <span id="page-20"></span>
 
-|1|Mounting plate|2|Base grounding plate|
-|---|---|---|---|
-|3|Grounding plate extension|4|I/O and relay option|
-|5|Control board|6|Option board|
-|7|Option connectors|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Mounting plate</td><td>2</td><td>Base grounding plate</td></tr>
+<tr><td>3</td><td>Grounding plate extension</td><td>4</td><td>I/O and relay option</td></tr>
+<tr><td>5</td><td>Control board</td><td>6</td><td>Option board</td></tr>
+<tr><td>7</td><td>Option connectors</td><td></td><td></td></tr>
+</table>
+</div>
 
 Examples of functional extensions:
 

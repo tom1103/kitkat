@@ -2,10 +2,13 @@
 
 ### 1-90 Motor Thermal Protection
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Motor thermal protection can be implemented using a range of techniques:
 
@@ -37,26 +40,20 @@ For the North American market: The ETR functions provide class 20 motor overload
 
 <span id="page-110"></span>
 
-|**Setup:**|All setups|**Conversion index:**<br>–||
-|---|---|---|---|
-|**Data type:**|Uint8|**Change during operation:**<br>True||
-|**Option**|**Name**|**Description**||
-|[0]*|No|No external fan is required, that is the mo<br>speed.|tor is derated at low|
-|[1]|Yes|Applies an external motor fan (external v<br>derating of the motor is required at low s<br>in the illustration below (fout= 1 x fM,N) is|entilation), so no<br>peed. The upper curve<br>followed if the motor|
-|||current is lower than nominal motor current (see parameter1-24||
-|||Motor Current). If the motor current exce<br>operation time still decreases as if no fan|eds nominal current, the<br>was installed.|
-|||t [s]|052.13|
-|||2000|e75za|
-|||1000<br>||
-|||600||
-|||500||
-|||400<br>300||
-|||100<br>60<br>200|fOUT = 2 x fM,N(parameter 1-23)<br>fOUT = 1 x fM,N|
-|||50|fOUT = 0.2 x f M,N|
-|||40||
-|||30||
-|||20|IM|
-|||1.2<br>1.0<br>1.4<br>10<br>1.8<br>1.6<br>2.0|IM,N(parameter 1-24)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No</td><td>No external fan is required, that is the motor is derated at low speed.</td></tr>
+<tr><td>[1]</td><td>Yes</td><td>Applies an external motor fan (external ventilation), so no derating of the motor is required at low speed. The upper curve in the illustration below (fout = 1 x fM,N) is followed if the motor current is lower than nominal motor current (see parameter 1-24 Motor Current). If the motor current exceeds nominal current, the operation time still decreases as if no fan was installed.<br>2000 t [s] e75za052.13 1000<br>600<br>500<br>400<br>300<br>200<br>fOUT = 2 x f M,N (parameter 1-23) 100<br>60 fOUT = 1 x f M,N<br>50 fOUT = 0.2 x f M,N<br>40<br>30<br>20 IM<br>10<br>1.0 1.2 1.4 1.6 1.8 2.0 IM,N (parameter 1-24) <strong>Figure 38: ETR Profile</strong></td></tr>
+</table>
+</div>
 
 **Figure 38: ETR Profile**
 
@@ -74,53 +71,66 @@ Select the input to which the thermistor (PTC sensor) should be connected. An an
 
 <span id="page-111"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]*|None|||
-|[1]|Analog input 53|||
-|[2]|Analog input 54|||
-|[3]|Digital input 18|||
-|[4]|Digital input 19|||
-|[5]|Digital input 32|||
-|[6]|Digital input 33|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>None</td><td></td></tr>
+<tr><td>[1]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[2]</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[3]</td><td>Digital input 18</td><td></td></tr>
+<tr><td>[4]</td><td>Digital input 19</td><td></td></tr>
+<tr><td>[5]</td><td>Digital input 32</td><td></td></tr>
+<tr><td>[6]</td><td>Digital input 33</td><td></td></tr>
+</table>
+</div>
 
 ### 1-94 ATEX ETR Cur. Lim. Speed Reduction
 
-|**Default value:**|0%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Only visible if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR.
 
 ### 1-95 Thermistor Sensor Type
 
-|**Default value:**|[0] KTY Sensor 1|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] KTY Sensor 1</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0111-05.png){width=362px}
 
 Select the used type of thermistor sensor.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|KTY sensor 1|1 kΩ at 100 °C (212 °F).|
-|[1]|KTY sensor 2|1 kΩ at 25 °C (77 °F).|
-|[2]|KTY sensor 3|2 kΩ at 25 °C (77 °F).|
-|[3]|Pt1000|1 kΩ at 0 °C (32 °F).|
-|[4]|Ni1000 (6178 ppm/K)|1 kΩ at 0 °C (32 °F).|
-|[5]|Ni1000-LG (TC5)|Examples:|
-|||l<br>Siemens LG-Ni1000|
-|||l<br>Tasseron RTD Ni1000-TC5 1000 Ohm|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>KTY sensor 1</td><td>1 kΩ at 100 °C (212 °F).</td></tr>
+<tr><td>[1]</td><td>KTY sensor 2</td><td>1 kΩ at 25 °C (77 °F).</td></tr>
+<tr><td>[2]</td><td>KTY sensor 3</td><td>2 kΩ at 25 °C (77 °F).</td></tr>
+<tr><td>[3]</td><td>Pt1000</td><td>1 kΩ at 0 °C (32 °F).</td></tr>
+<tr><td>[4]</td><td>Ni1000 (6178 ppm/K)</td><td>1 kΩ at 0 °C (32 °F).</td></tr>
+<tr><td>[5]</td><td>Ni1000-LG (TC5)</td><td>Examples:<br>• Siemens LG-Ni1000<br>• Tasseron RTD Ni1000-TC5 1000 Ohm</td></tr>
+</table>
+</div>
 
 ### 1-96 Thermistor Sensor Resource
 
-|**Default value:**|[0] None|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] None</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select analog input terminal 54 to be used for connection of KTY/Pt1000/Ni1000 thermistor sensor. Terminal 54 cannot be selected as thermistor source if otherwise used as reference (see parameter 3-15 Reference Resource 1 to parameter 3-17 Reference Resource 3).
 
@@ -128,23 +138,29 @@ Select analog input terminal 54 to be used for connection of KTY/Pt1000/Ni1000 t
 
 <span id="page-112"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]*|None|||
-|[2]|Analog input 54|||
-|**1-97 Thermistor Threshold Level**||||
-|**Default value:**|80 °C|**Parameter type:**|Range, -40...220 °C|
-|**Setup:**|1 setup|**Conversion index:**|100|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option Name</strong></th><th><strong>Description</strong></th><th></th></tr>
+<tr><td>[0]* None</td><td></td><td></td></tr>
+<tr><td>[2] Analog input 54</td><td></td><td></td></tr>
+<tr><td><strong>1-97 Thermistor Threshold Level</strong></td><td></td><td></td></tr>
+<tr><td><strong>Default value:</strong> 80 °C</td><td><strong>Parameter type:</strong></td><td>Range, -40...220 °C</td></tr>
+<tr><td><strong>Setup:</strong> 1 setup</td><td><strong>Conversion index:</strong></td><td>100</td></tr>
+<tr><td><strong>Data type:</strong> Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the thermistor sensor threshold level for motor thermal protection.
 
 ### 1-98 ATEX ETR Interpol. Points Freq.
 
-|**Default value:**|Size related|**Parameter type:**|Array [4]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Only visible if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR.
 
@@ -194,10 +210,13 @@ Parameter setup:
 
 **Table 18: Threshold Cutout Values**
 
-|**Input digital/analog**|**Supply voltage**|**Threshold cutout values**|
-|---|---|---|
-|Digital|10 V|<800 Ω⇨2.7 kΩ|
-|Analog|10 V|<3.0 kΩ⇨3.0 kΩ|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Input digital/analog</strong></th><th><strong>Supply voltage</strong></th><th><strong>Threshold cutout values</strong></th></tr>
+<tr><td>Digital</td><td>10 V</td><td>&lt;800 Ω⇨2.7 kΩ</td></tr>
+<tr><td>Analog</td><td>10 V</td><td>&lt;3.0 kΩ⇨3.0 kΩ</td></tr>
+</table>
+</div>
 
 **NOTE:** Check that the selected supply voltage follows the specification of the used thermistor element.
 
@@ -221,19 +240,22 @@ When controlling an Ex-e motor with increased safety, it is important to ensure 
 
 **Table 19: Parameters**
 
-|**Function**|**Setting**|
-|---|---|
-|Parameter1-90 Motor Thermal Protection|[20] ATEX ETR|
-|Parameter1-94 ATEX ETR cur.lim. speed reduction|20%|
-|Parameter1-98 ATEX ETR interpol. points freq.|Motor nameplate.|
-|Parameter1-99 ATEX ETR interpol points current||
-|Parameter1-23 Motor Frequency|Enter the same value as for parameter4-19 Max Output<br>Frequency.|
-|Parameter4-19 Max Output Frequency|Motor nameplate, possibly reduced for long motor cables, sine-<br>wave filter, or reduced supply voltage.|
-|Parameter4-18 Current Limit|Forced to 150% by 1-90 [20]|
-|Parameter5-15 Terminal 33 Digital Input|[80] PTC Card 1|
-|Parameter5-19 Terminal 37 Safe Stop|[4] PTC 1 Alarm|
-|Parameter14-01 Switching Frequency|Check that the default value fulfills the requirement from the mo-<br>tor nameplate. If not, use a sine-wave filter.|
-|Parameter14-26 Trip Delay at Inverter Fault|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>Parameter 1-90 Motor Thermal Protection</td><td>[20] ATEX ETR</td></tr>
+<tr><td>Parameter 1-94 ATEX ETR cur.lim. speed reduction</td><td>20%</td></tr>
+<tr><td>Parameter 1-98 ATEX ETR interpol. points freq.</td><td>Motor nameplate.</td></tr>
+<tr><td>Parameter 1-99 ATEX ETR interpol points current</td><td></td></tr>
+<tr><td>Parameter 1-23 Motor Frequency</td><td>Enter the same value as for parameter 4-19 Max Output Frequency.</td></tr>
+<tr><td>Parameter 4-19 Max Output Frequency</td><td>Motor nameplate, possibly reduced for long motor cables, sine-wave filter, or reduced supply voltage.</td></tr>
+<tr><td>Parameter 4-18 Current Limit</td><td>Forced to 150% by 1-90 [20]</td></tr>
+<tr><td>Parameter 5-15 Terminal 33 Digital Input</td><td>[80] PTC Card 1</td></tr>
+<tr><td>Parameter 5-19 Terminal 37 Safe Stop</td><td>[4] PTC 1 Alarm</td></tr>
+<tr><td>Parameter 14-01 Switching Frequency</td><td>Check that the default value fulfills the requirement from the mo-tor nameplate. If not, use a sine-wave filter.</td></tr>
+<tr><td>Parameter 14-26 Trip Delay at Inverter Fault</td><td>0</td></tr>
+</table>
+</div>
 
 **NOTE:** Compare the minimum switching frequency requirement stated by the motor manufacturer to the minimum switching frequency of the drive, the default value in parameter 14-01 Switching Frequency. If the drive does not meet this requirement, use a sine-wave filter.
 

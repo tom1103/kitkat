@@ -38,90 +38,98 @@ Contacter un fournisseur Danfoss ou consulter le site [www.danfoss.com pour obte
 
 - nom de paramètre, nom de groupe de paramètres, option de paramètre
 
-|60°AVM|Modulation vectorielle asynchrone 60°|
-|---|---|
-|A|Ampère|
-|CA|Courant alternatif|
-|AD|Rejet d'air|
-|AI|Entrée analogique|
-|AMA|Adaptation automatique au moteur|
-|AWG|Calibre américain des fils|
-|°C|Degrés Celsius|
-|CD|Décharge constante|
-|CM|Mode commun|
-|TC|Couple constant|
-|CC|Courant continu|
-|DI|Entrée digitale|
-|DM|Mode différentiel|
-|D-TYPE|Dépend du variateur|
-|CEM|Compatibilité électromagnétique|
-|ETR|Relais thermique électronique|
-|fJOG|Fréquence du moteur lorsque la fonction<br>joggingest activée|
-|fM|Fréquence du moteur|
-|fMAX|Fréquence de sortie maximum que le variateur<br>de fréquence applique à sa sortie|
-|fMIN|Fréquence moteur minimale du variateur de<br>fréquence|
-|fM,N|Fréquence nominale du moteur|
-|FC|Variateur de fréquence|
-|g|Gramme|
-|Hiperface<sup>®</sup>|Hiperface<sup>®</sup>est une marque déposée de<br>Stegmann|
-|HP|Cheval-puissance|
-|HTL|Impulsions du codeur HTL (10-30 V) - Haute<br>tension logique de transistor|
-|Hz|Hertz|
-|IINV|Courant de sortie nominal onduleur|
-|ILIM|Limite de courant|
-|IM,N|Courant nominal du moteur|
-|IVLT,MAX|Courant de sortie maximal|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>60° AVM</td><td>Modulation vectorielle asynchrone 60°</td></tr>
+<tr><td>A</td><td>Ampère</td></tr>
+<tr><td>CA</td><td>Courant alternatif</td></tr>
+<tr><td>AD</td><td>Rejet d'air</td></tr>
+<tr><td>AI</td><td>Entrée analogique</td></tr>
+<tr><td>AMA</td><td>Adaptation automatique au moteur</td></tr>
+<tr><td>AWG</td><td>Calibre américain des fils</td></tr>
+<tr><td>°C</td><td>Degrés Celsius</td></tr>
+<tr><td>CD</td><td>Décharge constante</td></tr>
+<tr><td>CM</td><td>Mode commun</td></tr>
+<tr><td>TC</td><td>Couple constant</td></tr>
+<tr><td>CC</td><td>Courant continu</td></tr>
+<tr><td>DI</td><td>Entrée digitale</td></tr>
+<tr><td>DM</td><td>Mode différentiel</td></tr>
+<tr><td>D-TYPE</td><td>Dépend du variateur</td></tr>
+<tr><td>CEM</td><td>Compatibilité électromagnétique</td></tr>
+<tr><td>ETR</td><td>Relais thermique électronique</td></tr>
+<tr><td>fJOG</td><td>Fréquence du moteur lorsque la fonction jogging est activée</td></tr>
+<tr><td>fM</td><td>Fréquence du moteur</td></tr>
+<tr><td>fMAX</td><td>Fréquence de sortie maximum que le variateur de fréquence applique à sa sortie</td></tr>
+<tr><td>fMIN</td><td>Fréquence moteur minimale du variateur de fréquence</td></tr>
+<tr><td>fM,N</td><td>Fréquence nominale du moteur</td></tr>
+<tr><td>FC</td><td>Variateur de fréquence</td></tr>
+<tr><td>g</td><td>Gramme</td></tr>
+<tr><td>Hiperface<sup>®</sup></td><td>Hiperface<sup>®</sup> est une marque déposée de Stegmann</td></tr>
+<tr><td>HP</td><td>Cheval-puissance</td></tr>
+<tr><td>HTL</td><td>Impulsions du codeur HTL (10-30 V) - Haute tension logique de transistor</td></tr>
+<tr><td>Hz</td><td>Hertz</td></tr>
+<tr><td>IINV</td><td>Courant de sortie nominal onduleur</td></tr>
+<tr><td>ILIM</td><td>Limite de courant</td></tr>
+<tr><td>IM,N</td><td>Courant nominal du moteur</td></tr>
+<tr><td>IVLT,MAX</td><td>Courant de sortie maximal</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>
 
-|IVLT,N|Courant nominal de sortie fourni par le<br>variateur de fréquence|
-|---|---|
-|kHz|KiloHertz|
-|LCP|Panneau de commande local|
-|lsb|Bit depoids faible|
-|m|Mètre|
-|mA|Milliampère|
-|MCM|Mille Circular Mil|
-|MCT|Outil de contrôle du mouvement|
-|mH|Inductance en millihenry|
-|min|Minute|
-|ms|Milliseconde|
-|msb|Bit depoids fort|
-|ηVLT|Le rendement du variateur de vitesse est<br>défini comme le rapport entre la puissance<br>dégagée et lapuissance absorbée|
-|nF|Nanofarad|
-|NLCP|Panneau de commande local numérique|
-|Nm|Newton-mètres|
-|ns|Vitesse du moteur synchrone|
-|Paramètres en<br>ligne/hors ligne|Les modifications apportées aux paramètres<br>en ligne sont activées directement après<br>modification de la valeur des données.|
-|Prf,cont.|Puissance nominale de la résistance de<br>freinage (puissance moyenne pendant le<br>freinage continu)|
-|PCB|Carte à circuits imprimés|
-|PCD|Données de process|
-|PELV|Très basse tension deprotection|
-|Pm|Puissance de sortie nominale du variateur de<br>fréquence SE|
-|PM,N|Puissance nominale du moteur|
-|Moteur PM|Moteur à magnétisation permanente|
-|Process PID|Le régulateur PID maintient les vitesse,<br>pression, température, etc.|
-|Rfr,nom|Valeur de résistance nominale qui garantit une<br>puissance de freinage sur l'arbre moteur de<br>150 %/160 %pendant une minute|
-|RCD|Relais deprotection différentielle|
-|Régén|Bornes régénératives|
-|Rmin|Valeur de la résistance de freinage minimale<br>autoriséepar variateur de fréquence|
-|RMS|Valeur quadratique moyenne|
-|tr/min|Tours par minute|
-|Rrec|Valeur de résistance et résistance de la<br>résistance de freinage|
-|s|Seconde|
-|SFAVM|Type de modulation appelé Stator Flux<br>oriented Asynchronous Vector Modulation<br>(modulation vectorielle asynchrone à flux<br>statorique orienté).|
-|STW|Mot d'état|
-|SMPS|Alimentation en mode commutation|
-|THD|Distorsion harmonique totale|
-|TLIM|Limite de couple|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>IVLT,N</td><td>Courant nominal de sortie fourni par le variateur de fréquence</td></tr>
+<tr><td>kHz</td><td>KiloHertz</td></tr>
+<tr><td>LCP</td><td>Panneau de commande local</td></tr>
+<tr><td>lsb</td><td>Bit de poids faible</td></tr>
+<tr><td>m</td><td>Mètre</td></tr>
+<tr><td>mA</td><td>Milliampère</td></tr>
+<tr><td>MCM</td><td>Mille Circular Mil</td></tr>
+<tr><td>MCT</td><td>Outil de contrôle du mouvement</td></tr>
+<tr><td>mH</td><td>Inductance en millihenry</td></tr>
+<tr><td>min</td><td>Minute</td></tr>
+<tr><td>ms</td><td>Milliseconde</td></tr>
+<tr><td>msb</td><td>Bit de poids fort</td></tr>
+<tr><td>ηVLT</td><td>Le rendement du variateur de vitesse est défini comme le rapport entre la puissance dégagée et la puissance absorbée</td></tr>
+<tr><td>nF</td><td>Nanofarad</td></tr>
+<tr><td>NLCP</td><td>Panneau de commande local numérique</td></tr>
+<tr><td>Nm</td><td>Newton-mètres</td></tr>
+<tr><td>ns</td><td>Vitesse du moteur synchrone</td></tr>
+<tr><td>Paramètres en ligne/hors ligne</td><td>Les modifications apportées aux paramètres en ligne sont activées directement après modification de la valeur des données.</td></tr>
+<tr><td>Prf,cont.</td><td>Puissance nominale de la résistance de freinage (puissance moyenne pendant le freinage continu)</td></tr>
+<tr><td>PCB</td><td>Carte à circuits imprimés</td></tr>
+<tr><td>PCD</td><td>Données de process</td></tr>
+<tr><td>PELV</td><td>Très basse tension de protection</td></tr>
+<tr><td>Pm</td><td>Puissance de sortie nominale du variateur de fréquence SE</td></tr>
+<tr><td>PM,N</td><td>Puissance nominale du moteur</td></tr>
+<tr><td>Moteur PM</td><td>Moteur à magnétisation permanente</td></tr>
+<tr><td>Process PID</td><td>Le régulateur PID maintient les vitesse, pression, température, etc.</td></tr>
+<tr><td>Rfr,nom</td><td>Valeur de résistance nominale qui garantit une puissance de freinage sur l'arbre moteur de 150 %/160 % pendant une minute</td></tr>
+<tr><td>RCD</td><td>Relais de protection différentielle</td></tr>
+<tr><td>Régén</td><td>Bornes régénératives</td></tr>
+<tr><td>Rmin</td><td>Valeur de la résistance de freinage minimale autorisée par variateur de fréquence</td></tr>
+<tr><td>RMS</td><td>Valeur quadratique moyenne</td></tr>
+<tr><td>tr/min</td><td>Tours par minute</td></tr>
+<tr><td>Rrec</td><td>Valeur de résistance et résistance de la résistance de freinage</td></tr>
+<tr><td>s</td><td>Seconde</td></tr>
+<tr><td>SFAVM</td><td>Type de modulation appelé Stator Flux oriented Asynchronous Vector Modulation (modulation vectorielle asynchrone à flux statorique orienté).</td></tr>
+<tr><td>STW</td><td>Mot d'état</td></tr>
+<tr><td>SMPS</td><td>Alimentation en mode commutation</td></tr>
+<tr><td>THD</td><td>Distorsion harmonique totale</td></tr>
+<tr><td>TLIM</td><td>Limite de couple</td></tr>
+</table>
+</div>
 
-|TTL|Impulsions du codeur TTL (5 V) - Logique de|
-|---|---|
-||transistor|
-|UM,N|Tension nominale du moteur|
-|V|Volts|
-|VT|Couple variable|
-|VVC<sup>plus</sup>|Commande vectorielle de tension|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>TTL</td><td>Impulsions du codeur TTL (5 V) - Logique de transistor</td></tr>
+<tr><td>UM,N</td><td>Tension nominale du moteur</td></tr>
+<tr><td>V</td><td>Volts</td></tr>
+<tr><td>VT</td><td>Couple variable</td></tr>
+<tr><td>VVC<sup>plus</sup></td><td>Commande vectorielle de tension</td></tr>
+</table>
+</div>
 
 **Tableau 1.1 Abréviations**
 
@@ -187,9 +195,12 @@ En outre, un facteur de puissance élevé indique que les différents harmonique
 
 Ce manuel est régulièrement révisé et mis à jour. Toutes les suggestions d'amélioration sont les bienvenues. Le Tableau 1.2 indique la version du document et la version logicielle correspondante.
 
-|**Édition**|**Remarques**|**Version logiciel**|
-|---|---|---|
-|MG33BFxx|Remplace MG33BExx|6.72|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Édition</strong></th><th><strong>Remarques</strong></th><th><strong>Version logiciel</strong></th></tr>
+<tr><td>MG33BFxx</td><td>Remplace MG33BExx</td><td>6.72</td></tr>
+</table>
+</div>
 
 #### Alarme verrouillée
 

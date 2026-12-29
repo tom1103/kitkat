@@ -40,33 +40,39 @@ The following objects are supported by VLT® BACnet/IP MCA 125:
 
 **Table 6: AI Objects**
 
-|**ID**|**Object**<br>**name**|**R/W**|**Command-**<br>**able**|**COV**|**Parameter**|**Unit**|**Unit**<br>**change-**<br>**able**|**Available**<br>**from**|**Drive**<br>**series**|
-|---|---|---|---|---|---|---|---|---|---|
-|AI:0|Analog in-<br>put 53|R|Yes|Yes|1662|%|No|Control<br>card|FC 102/FC<br>202|
-|AI:1|Analog in-<br>put 54|R|Yes|Yes|1664|%|No|Control<br>card|FC 102/FC<br>202|
-|AI:2|Analog in<br>X30/11|R|Yes|No|1675|%|No|MCB 101|FC 102/FC<br>202|
-|AI:3|Analog in<br>X30/12|R|Yes|No|1676|%|No|MCB 101|FC 102/FC<br>202|
-|AI:4|Analog in<br>X42/1|R|Yes|No|1830|V<sup>(1)(1)</sup>|No|MCB 109|FC 102/FC<br>202|
-|AI:5|Analog in<br>X42/3|R|Yes|No|1831|V<sup>(1)</sup>|No|MCB 109|FC 102/FC<br>202|
-|AI:6|Analog in<br>X42/5|R|Yes|No|1832|V<sup>(1)</sup>|No|MCB 109|FC 102/FC<br>202|
-|AI:7|Analog in-<br>put X48/2|R|Yes|No|1836|%|No|MCB 114|FC 102/FC<br>202|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>Command-able</strong></th><th><strong>COV</strong></th><th><strong>Parameter</strong></th><th><strong>Unit</strong></th><th><strong>Unit change-able</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>AI:0</td><td>Analog in-put 53</td><td>R</td><td>Yes</td><td>Yes</td><td>1662</td><td>%</td><td>No</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:1</td><td>Analog in-put 54</td><td>R</td><td>Yes</td><td>Yes</td><td>1664</td><td>%</td><td>No</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:2</td><td>Analog in X30/11</td><td>R</td><td>Yes</td><td>No</td><td>1675</td><td>%</td><td>No</td><td>MCB 101</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:3</td><td>Analog in X30/12</td><td>R</td><td>Yes</td><td>No</td><td>1676</td><td>%</td><td>No</td><td>MCB 101</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:4</td><td>Analog in X42/1</td><td>R</td><td>Yes</td><td>No</td><td>1830</td><td>V<sup>(1)(1)</sup></td><td>No</td><td>MCB 109</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:5</td><td>Analog in X42/3</td><td>R</td><td>Yes</td><td>No</td><td>1831</td><td>V<sup>(1)</sup></td><td>No</td><td>MCB 109</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:6</td><td>Analog in X42/5</td><td>R</td><td>Yes</td><td>No</td><td>1832</td><td>V<sup>(1)</sup></td><td>No</td><td>MCB 109</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:7</td><td>Analog in-put X48/2</td><td>R</td><td>Yes</td><td>No</td><td>1836</td><td>%</td><td>No</td><td>MCB 114</td><td>FC 102/FC 202</td></tr>
+</table>
+</div>
 
 <span id="page-19"></span>
 
 **Table 6: AI Objects -** (continued)
 
-|**ID**|**Object**<br>**name**|**R/W**|**Command-**<br>**able**|**COV**|**Parameter**|**Unit**|**Unit**<br>**change-**<br>**able**|**Available**<br>**from**|**Drive**<br>**series**|
-|---|---|---|---|---|---|---|---|---|---|
-|AI:8|Analog in-<br>put X48/4|R|Yes|No|1837|°C|Yes|MCB 114|FC 102/FC<br>202|
-|AI:9|Analog in-<br>put X48/7|R|Yes|No|1838|°C|Yes|MCB 114|FC 102/FC<br>202|
-|AI:10|Analog in-<br>put X48/10|R|Yes|No|1839|°C|Yes|MCB 114|FC 102/FC<br>202|
-|AI:11|Analog in-<br>put X49/1|R|Yes|Yes|1840|V/A/T|Yes|MCB 115|FC 102/FC<br>202|
-|AI:12|Analog in-<br>put X49/3|R|Yes|Yes|1841|V/A/T|Yes|MCB 115|FC 102/FC<br>202|
-|AI:13|Analog in-<br>put X49/5|R|Yes|Yes|1842|V/A/T|Yes|MCB 115|FC 102/FC<br>202|
-|AI:14|Pressure<br>sensor 1|R|–|No|3126|Pascal|No|Control<br>card|FC 102|
-|AI:15|Pressure<br>sensor 2|R|–|No|3127|Pascal|No|Control<br>card|FC 102|
-|AI:16|Pressure<br>sensor 3|R|–|No|3128|Pascal|No|Control<br>card|FC 102|
-|AI:17|Pressure<br>sensor 4|R|–|No|3129|Pascal|No|Control<br>card|FC 102|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>Command-able</strong></th><th><strong>COV</strong></th><th><strong>Parameter</strong></th><th><strong>Unit</strong></th><th><strong>Unit change-able</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>AI:8</td><td>Analog in-put X48/4</td><td>R</td><td>Yes</td><td>No</td><td>1837</td><td>°C</td><td>Yes</td><td>MCB 114</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:9</td><td>Analog in-put X48/7</td><td>R</td><td>Yes</td><td>No</td><td>1838</td><td>°C</td><td>Yes</td><td>MCB 114</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:10</td><td>Analog in-put X48/10</td><td>R</td><td>Yes</td><td>No</td><td>1839</td><td>°C</td><td>Yes</td><td>MCB 114</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:11</td><td>Analog in-put X49/1</td><td>R</td><td>Yes</td><td>Yes</td><td>1840</td><td>V/A/T</td><td>Yes</td><td>MCB 115</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:12</td><td>Analog in-put X49/3</td><td>R</td><td>Yes</td><td>Yes</td><td>1841</td><td>V/A/T</td><td>Yes</td><td>MCB 115</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:13</td><td>Analog in-put X49/5</td><td>R</td><td>Yes</td><td>Yes</td><td>1842</td><td>V/A/T</td><td>Yes</td><td>MCB 115</td><td>FC 102/FC 202</td></tr>
+<tr><td>AI:14</td><td>Pressure sensor 1</td><td>R</td><td>–</td><td>No</td><td>3126</td><td>Pascal</td><td>No</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AI:15</td><td>Pressure sensor 2</td><td>R</td><td>–</td><td>No</td><td>3127</td><td>Pascal</td><td>No</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AI:16</td><td>Pressure sensor 3</td><td>R</td><td>–</td><td>No</td><td>3128</td><td>Pascal</td><td>No</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AI:17</td><td>Pressure sensor 4</td><td>R</td><td>–</td><td>No</td><td>3129</td><td>Pascal</td><td>No</td><td>Control card</td><td>FC 102</td></tr>
+</table>
+</div>
 
 _1) This unit is defined in parameters_ 26-00 Terminal X42/1 Mode _,_ 26-01 Terminal X42/3 Mode _, and_ 26-02 Terminal X42/5 Mode _. The unit cannot be changed from the BACnet._
 
@@ -74,13 +80,16 @@ _1) This unit is defined in parameters_ 26-00 Terminal X42/1 Mode _,_ 26-01 Term
 
 **Table 7: AO Objects**
 
-|**ID**|**Object**<br>**name**|**Unit**|**Changeable**<br>**units**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter**|**Available**<br>**from**|
-|---|---|---|---|---|---|---|---|---|
-|AO:0|Terminal 42<br>output bus<br>control|%|No|R/W|No|Yes|653|Control card|
-|AO:1|Pulse out<br>#27 bus con-<br>trol|%|No|R/W|No|Yes|593|Control card|
-|AO:2|Pulse out<br>#29 bus con-<br>trol|%|No|R/W|No|Yes|595|Control card|
-|AO:3|Terminal<br>X30/8 out-<br>put bus con-<br>trol|%|No|R/W|No|Yes|663|MCB 101|
-|AO:4|Analog out-<br>put X42/7|V|Yes|R/W|No|Yes|2643|MCB 109|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>Changeable units</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>AO:0</td><td>Terminal 42 output bus control</td><td>%</td><td>No</td><td>R/W</td><td>No</td><td>Yes</td><td>653</td><td>Control card</td></tr>
+<tr><td>AO:1</td><td>Pulse out #27 bus con-trol</td><td>%</td><td>No</td><td>R/W</td><td>No</td><td>Yes</td><td>593</td><td>Control card</td></tr>
+<tr><td>AO:2</td><td>Pulse out #29 bus con-trol</td><td>%</td><td>No</td><td>R/W</td><td>No</td><td>Yes</td><td>595</td><td>Control card</td></tr>
+<tr><td>AO:3</td><td>Terminal X30/8 out-put bus con-trol</td><td>%</td><td>No</td><td>R/W</td><td>No</td><td>Yes</td><td>663</td><td>MCB 101</td></tr>
+<tr><td>AO:4</td><td>Analog out-put X42/7</td><td>V</td><td>Yes</td><td>R/W</td><td>No</td><td>Yes</td><td>2643</td><td>MCB 109</td></tr>
+</table>
+</div>
 
 ![](_img/p0019-07.png){width=720px}
 
@@ -88,227 +97,266 @@ _1) This unit is defined in parameters_ 26-00 Terminal X42/1 Mode _,_ 26-01 Term
 
 **Table 7: AO Objects -** (continued)
 
-|**ID**|**Object**<br>**name**|**Unit**|**Changeable**<br>**units**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter**|**Available**<br>**from**|
-|---|---|---|---|---|---|---|---|---|
-|AO:5|Analog out-<br>put X42/9|V|Yes|R/W|No|Yes|2653|MCB 109|
-|AO:6|Analog out-<br>put X42/11|V|Yes|R/W|No|Yes|2663|MCB 109|
-|AO:7|Analog out-<br>put X49/7|V|Yes|R/W|No|Yes|3644|MCB 115|
-|AO:8|Analog out-<br>put X49/9|V|Yes|R/W|No|Yes|3654|MCB 115|
-|AO:9|Analog out-<br>put X49/11|V|Yes|R/W|No|Yes|3664|MCB 115|
-|AO:10|Analog out-<br>put X45/1|V|Yes|R|No|Yes|1678|MCB 113|
-|AO:11|Analog out-<br>put X45/3|V|Yes|R|No|Yes|1679|MCB 113|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>Changeable units</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>AO:5</td><td>Analog out-put X42/9</td><td>V</td><td>Yes</td><td>R/W</td><td>No</td><td>Yes</td><td>2653</td><td>MCB 109</td></tr>
+<tr><td>AO:6</td><td>Analog out-put X42/11</td><td>V</td><td>Yes</td><td>R/W</td><td>No</td><td>Yes</td><td>2663</td><td>MCB 109</td></tr>
+<tr><td>AO:7</td><td>Analog out-put X49/7</td><td>V</td><td>Yes</td><td>R/W</td><td>No</td><td>Yes</td><td>3644</td><td>MCB 115</td></tr>
+<tr><td>AO:8</td><td>Analog out-put X49/9</td><td>V</td><td>Yes</td><td>R/W</td><td>No</td><td>Yes</td><td>3654</td><td>MCB 115</td></tr>
+<tr><td>AO:9</td><td>Analog out-put X49/11</td><td>V</td><td>Yes</td><td>R/W</td><td>No</td><td>Yes</td><td>3664</td><td>MCB 115</td></tr>
+<tr><td>AO:10</td><td>Analog out-put X45/1</td><td>V</td><td>Yes</td><td>R</td><td>No</td><td>Yes</td><td>1678</td><td>MCB 113</td></tr>
+<tr><td>AO:11</td><td>Analog out-put X45/3</td><td>V</td><td>Yes</td><td>R</td><td>No</td><td>Yes</td><td>1679</td><td>MCB 113</td></tr>
+</table>
+</div>
 
 ### 4.1.3 BACnet AV Objects
 
 **Table 8: AV Objects**
 
-|**ID**|**Object**<br>**name**|**Unit**|**Change-**<br>**able Unit**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter**|**Available**<br>**from**|**Drive**<br>**series**|
-|---|---|---|---|---|---|---|---|---|---|
-|AV:0|Speed act<br>value|%|No|R|Yes|No|1682|Control<br>card|FC 102/FC<br>202|
-|AV:1|Input refer-<br>ence 1|%|No|R/W|No|Yes|1682|Control<br>card|FC 102/FC<br>202|
-|AV:2|Input refer-<br>ence 2|%|No|R/W|No|Yes|1682|Control<br>card|FC 102/FC<br>202|
-|AV:3|Output<br>speed|%|Yes|R|No|No|–|Control<br>card|FC 102/FC<br>202|
-|AV:4|PID feed-<br>back|%|No|R|No|No|–|Control<br>card|FC 102/FC<br>202|
-|AV:5|Motor cur-<br>rent|Amps|Yes|R|Yes|No|1614|Control<br>card|FC 102/FC<br>202|
-|AV:6|Power|KW|Yes|R|Yes|No|1610|Control<br>card|FC 102/FC<br>202|
-|AV:15|Motor ther-<br>mal|%|No|R|Yes|No|1618|Control<br>card|FC 102/FC<br>202|
-|AV:21|Operating<br>hours|Hours|No|R|No|No|1500|Control<br>card|FC 102/FC<br>202|
-|AV:22|Running<br>hours|Hours|No|R|No|No|1501|Control<br>card|FC 102/FC<br>202|
-|AV:23|kWh<br>counter|kWh|Yes|R|No|No|1502|Control<br>card|FC 102/FC<br>202|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>Change-able Unit</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>AV:0</td><td>Speed act value</td><td>%</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>1682</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:1</td><td>Input refer-ence 1</td><td>%</td><td>No</td><td>R/W</td><td>No</td><td>Yes</td><td>1682</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:2</td><td>Input refer-ence 2</td><td>%</td><td>No</td><td>R/W</td><td>No</td><td>Yes</td><td>1682</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:3</td><td>Output speed</td><td>%</td><td>Yes</td><td>R</td><td>No</td><td>No</td><td>–</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:4</td><td>PID feed-back</td><td>%</td><td>No</td><td>R</td><td>No</td><td>No</td><td>–</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:5</td><td>Motor cur-rent</td><td>Amps</td><td>Yes</td><td>R</td><td>Yes</td><td>No</td><td>1614</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:6</td><td>Power</td><td>KW</td><td>Yes</td><td>R</td><td>Yes</td><td>No</td><td>1610</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:15</td><td>Motor ther-mal</td><td>%</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>1618</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:21</td><td>Operating hours</td><td>Hours</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1500</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:22</td><td>Running hours</td><td>Hours</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1501</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:23</td><td>kWh counter</td><td>kWh</td><td>Yes</td><td>R</td><td>No</td><td>No</td><td>1502</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+</table>
+</div>
 
 <span id="page-21"></span>
 
-|**ID**|**Object**<br>**name**|**Unit**|**Change-**<br>**able Unit**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter**|**Available**<br>**from**|**Drive**<br>**series**|
-|---|---|---|---|---|---|---|---|---|---|
-|AV:24|Motor volt-<br>age|V|Yes|R|No|No|1612|Control<br>card|FC 102/FC<br>202|
-|AV:25|Frequency|Hz|No|R|Yes|No|1613|Control<br>card|FC 102/FC<br>202|
-|AV:26|Torque|%|No|R|Yes|No|1622|Control<br>card|FC 102/FC<br>202|
-|AV:27|DC link<br>voltage|V|Yes|R|No|No|1630|Control<br>card|FC 102/FC<br>202|
-|AV:28|Heatsink<br>temp.|°Deg|Yes|R|No|No|1634|Control<br>card|FC 102/FC<br>202|
-|AV:29|Inverter<br>thermal|%|No|R|No|No|1635|Control<br>card|FC 102/FC<br>202|
-|AV:30|Setpoint 1|%|No|R/W|No|No|2021|Control<br>card|FC 102/FC<br>202|
-|AV:31|Bus feed-<br>back 1|%|No|R/W|No|No|894|Control<br>card|FC 102/FC<br>202|
-|AV:58|Sensorless<br>readout|None|No|R|Yes|No|1850|Control<br>card|FC 102/FC<br>202|
-|AV:59|PID output|%|No|R|No|No|1658|Control<br>card|FC 102/FC<br>202|
-|AV:60|PID set-<br>point|Same as<br>feedback<br>unit|No|R|No|No|1659|Control<br>card|FC 102/FC<br>202|
-|AV:61|Alarm word<br>1|None|No|R|No|No|1690|Control<br>card|FC 102/FC<br>202|
-|AV:62|Alarm word<br>2|None|No|R|No|No|1691|Control<br>card|FC 102/FC<br>202|
-|AV:63|Alarm word<br>3|None|No|R|No|No|1697|Control<br>card|FC 102/FC<br>202|
-|AV:65|External<br>reference|None|No|R|No|No|1650|Control<br>card|FC 102/FC<br>202|
-|AV:66|Warning<br>word 1|None|No|R|No|No|1692|Control<br>card|FC 102/FC<br>202|
-|AV:67|Warning<br>word 2|None|No|R|No|No|1693|Control<br>card|FC 102/FC<br>202|
-|AV:68|Warning<br>word 3|None|No|R|No|No|1698|Control<br>card|FC 102/FC<br>202|
-|AV:70|Feedback<br>[unit]|Same as<br>feedback<br>unit|No|R|Yes|No|1652|Control<br>card|FC 102/FC<br>202|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>Change-able Unit</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>AV:24</td><td>Motor volt-age</td><td>V</td><td>Yes</td><td>R</td><td>No</td><td>No</td><td>1612</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:25</td><td>Frequency</td><td>Hz</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>1613</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:26</td><td>Torque</td><td>%</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>1622</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:27</td><td>DC link voltage</td><td>V</td><td>Yes</td><td>R</td><td>No</td><td>No</td><td>1630</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:28</td><td>Heatsink temp.</td><td>°Deg</td><td>Yes</td><td>R</td><td>No</td><td>No</td><td>1634</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:29</td><td>Inverter thermal</td><td>%</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1635</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:30</td><td>Setpoint 1</td><td>%</td><td>No</td><td>R/W</td><td>No</td><td>No</td><td>2021</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:31</td><td>Bus feed-back 1</td><td>%</td><td>No</td><td>R/W</td><td>No</td><td>No</td><td>894</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:58</td><td>Sensorless readout</td><td>None</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>1850</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:59</td><td>PID output</td><td>%</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1658</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:60</td><td>PID set-point</td><td>Same as feedback unit</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1659</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:61</td><td>Alarm word 1</td><td>None</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1690</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:62</td><td>Alarm word 2</td><td>None</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1691</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:63</td><td>Alarm word 3</td><td>None</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1697</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:65</td><td>External reference</td><td>None</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1650</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:66</td><td>Warning word 1</td><td>None</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1692</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:67</td><td>Warning word 2</td><td>None</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1693</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:68</td><td>Warning word 3</td><td>None</td><td>No</td><td>R</td><td>No</td><td>No</td><td>1698</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:70</td><td>Feedback [unit]</td><td>Same as feedback unit</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>1652</td><td>Control card</td><td>FC 102/FC 202</td></tr>
+</table>
+</div>
 
 <span id="page-22"></span>
 
-|**ID**|**Object**<br>**name**|**Unit**|**Change-**<br>**able Unit**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter**|**Available**<br>**from**|**Drive**<br>**series**|
-|---|---|---|---|---|---|---|---|---|---|
-|AV:71|AirPressure<br>To Air Flow<br>2|M<sup>2</sup>/H|–|–|–|–|1857|Control<br>card|FC 102|
-|AV:72|Flow|M<sup>2</sup>/H|–|–|–|–|2969|–|FC 202|
-|AV:73|Cascade %<br>of total ca-<br>pacity|%|–|–|–|–|2792|MCO 102|FC 202|
-|AV:74|Ext. status<br>word|None|–|–|–|–|1694|–|FC 102/FC<br>202|
-|AV:75|Ext. status<br>word 2|None|–|–|–|–|1695|–|FC 102/FC<br>202|
-|AV:80|Below level<br>threshold<br>[0]|Pascal|–|R/W|–|–|3121[0]|Control<br>card|FC 102|
-|AV:81|Below level<br>threshold<br>[1]|Pascal|–|R/W|–|–|3121[1]|Control<br>card|FC 102|
-|AV:82|Below level<br>threshold<br>[2]|Pascal|–|R/W|–|–|3121[2]|Control<br>card|FC 102|
-|AV:83|Below level<br>threshold<br>[3]|Pascal|–|R/W|–|–|3121[3]|Control<br>card|FC 102|
-|AV:84|Above level<br>threshold<br>[0]|Pascal|–|R/W|–|–|3122[0]|Control<br>card|FC 102|
-|AV:85|Above level<br>threshold<br>[1]|Pascal|–|R/W|–|–|3122[1]|Control<br>card|FC 102|
-|AV:86|Above level<br>threshold<br>[2]|Pascal|–|R/W|–|–|3122[2]|Control<br>card|FC 102|
-|AV:87|Above level<br>threshold<br>[3]|Pascal|–|R/W|–|–|3122[3]|Control<br>card|FC 102|
-|AV:88|On delay<br>time [0]|Sec.|–|R/W|–|–|3123[0]|Control<br>card|FC 102|
-|AV:89|On delay<br>time [1]|Sec.|–|R/W|–|–|3123[1]|Control<br>card|FC 102|
-|AV:90|On delay<br>time [2]|Sec.|–|R/W|–|–|3123[2]|Control<br>card|FC 102|
-|AV:91|On delay<br>time [3]|Sec.|–|R/W|–|–|3123[3]|Control<br>card|FC 102|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>Change-able Unit</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>AV:71</td><td>AirPressure To Air Flow 2</td><td>M<sup>2</sup>/H</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1857</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:72</td><td>Flow</td><td>M<sup>2</sup>/H</td><td>–</td><td>–</td><td>–</td><td>–</td><td>2969</td><td>–</td><td>FC 202</td></tr>
+<tr><td>AV:73</td><td>Cascade % of total ca-pacity</td><td>%</td><td>–</td><td>–</td><td>–</td><td>–</td><td>2792</td><td>MCO 102</td><td>FC 202</td></tr>
+<tr><td>AV:74</td><td>Ext. status word</td><td>None</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1694</td><td>–</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:75</td><td>Ext. status word 2</td><td>None</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1695</td><td>–</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:80</td><td>Below level threshold [0]</td><td>Pascal</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3121[0]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:81</td><td>Below level threshold [1]</td><td>Pascal</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3121[1]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:82</td><td>Below level threshold [2]</td><td>Pascal</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3121[2]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:83</td><td>Below level threshold [3]</td><td>Pascal</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3121[3]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:84</td><td>Above level threshold [0]</td><td>Pascal</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3122[0]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:85</td><td>Above level threshold [1]</td><td>Pascal</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3122[1]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:86</td><td>Above level threshold [2]</td><td>Pascal</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3122[2]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:87</td><td>Above level threshold [3]</td><td>Pascal</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3122[3]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:88</td><td>On delay time [0]</td><td>Sec.</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3123[0]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:89</td><td>On delay time [1]</td><td>Sec.</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3123[1]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:90</td><td>On delay time [2]</td><td>Sec.</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3123[2]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:91</td><td>On delay time [3]</td><td>Sec.</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3123[3]</td><td>Control card</td><td>FC 102</td></tr>
+</table>
+</div>
 
 <span id="page-23"></span>
 
-|**ID**|**Object**<br>**name**|**Unit**|**Change-**<br>**able Unit**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter**|**Available**<br>**from**|**Drive**<br>**series**|
-|---|---|---|---|---|---|---|---|---|---|
-|AV:92|Reset delay<br>time [0]|Sec.|–|R/W|–|–|3124[0]|Control<br>card|FC 102|
-|AV:93|Reset delay<br>time [1]|Sec.|–|R/W|–|–|3124[1]|Control<br>card|FC 102|
-|AV:94|Reset delay<br>Time [2]|Sec.|–|R/W|–|–|3124[2]|Control<br>card|FC 102|
-|AV:95|Reset delay<br>time [3]|Sec.|–|R/W|–|–|3124[3]|Control<br>card|FC 102|
-|AV:96|CBM Stator<br>[%]|%|No|R|Yes|No|4590|CBM li-<br>cense re-<br>quired|FC 102/FC<br>202|
-|AV:97|CBM Load<br>[%]|%|No|R|Yes|No|4591|CBM li-<br>cense re-<br>quired|FC 102/FC<br>202|
-|AV:98|CBM Sen-<br>sor 1 [%]|%|No|R|Yes|No|4592|CBM li-<br>cense re-<br>quired|FC 102/FC<br>202|
-|AV:99|CBM Sen-<br>sor 2 [%]|%|No|R|Yes|No|4594|CBM li-<br>cense re-<br>quired|FC 102/FC<br>202|
-|AV:100|CBM Sen-<br>sor 3 [%]|%|No|R|Yes|No|4596|CBM li-<br>cense re-<br>quired|FC 102/FC<br>202|
-|AV:101|CBM Sen-<br>sor 4 [%]|%|No|R|Yes|No|4598|CBM li-<br>cense re-<br>quired|FC 102/FC<br>202|
-|AV:102|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[0]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:103|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[1]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:104|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[2]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:105|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[3]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:106|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[4]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>Change-able Unit</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>AV:92</td><td>Reset delay time [0]</td><td>Sec.</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3124[0]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:93</td><td>Reset delay time [1]</td><td>Sec.</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3124[1]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:94</td><td>Reset delay Time [2]</td><td>Sec.</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3124[2]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:95</td><td>Reset delay time [3]</td><td>Sec.</td><td>–</td><td>R/W</td><td>–</td><td>–</td><td>3124[3]</td><td>Control card</td><td>FC 102</td></tr>
+<tr><td>AV:96</td><td>CBM Stator [%]</td><td>%</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>4590</td><td>CBM li-cense re-quired</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:97</td><td>CBM Load [%]</td><td>%</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>4591</td><td>CBM li-cense re-quired</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:98</td><td>CBM Sen-sor 1 [%]</td><td>%</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>4592</td><td>CBM li-cense re-quired</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:99</td><td>CBM Sen-sor 2 [%]</td><td>%</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>4594</td><td>CBM li-cense re-quired</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:100</td><td>CBM Sen-sor 3 [%]</td><td>%</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>4596</td><td>CBM li-cense re-quired</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:101</td><td>CBM Sen-sor 4 [%]</td><td>%</td><td>No</td><td>R</td><td>Yes</td><td>No</td><td>4598</td><td>CBM li-cense re-quired</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:102</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[0]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:103</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[1]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:104</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[2]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:105</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[3]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:106</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[4]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+</table>
+</div>
 
 <span id="page-24"></span>
 
-|**ID**|**Object**<br>**name**|**Unit**|**Change-**<br>**able Unit**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter**|**Available**<br>**from**|**Drive**<br>**series**|
-|---|---|---|---|---|---|---|---|---|---|
-|AV:107|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[5]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:108|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[6]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:109|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[7]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:110|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[8]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:111|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[9]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:112|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[10]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:113|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[11]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:114|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[12]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:115|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[13]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:116|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[14]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:117|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[15]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:118|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[16]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:119|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[17]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:120|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[18]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>Change-able Unit</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>AV:107</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[5]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:108</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[6]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:109</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[7]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:110</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[8]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:111</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[9]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:112</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[10]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:113</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[11]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:114</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[12]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:115</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[13]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:116</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[14]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:117</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[15]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:118</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[16]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:119</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[17]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:120</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[18]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+</table>
+</div>
 
 <span id="page-25"></span>
 
-|**ID**|**Object**<br>**name**|**Unit**|**Change-**<br>**able Unit**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter**|**Available**<br>**from**|**Drive**<br>**series**|
-|---|---|---|---|---|---|---|---|---|---|
-|AV:121|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[19]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:122|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[20]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:123|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[21]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:124|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[22]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:125|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[23]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:126|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[24]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:127|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[25]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:128|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[26]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:129|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[27]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:130|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[28]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:131|Custom ob-<br>ject|User de-<br>fined|Yes|R/W|No|No|877[29]|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:132|Freeze fault<br>log for<br>download|–|Yes|R/W|No|No|–|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:133|Amount of<br>faults|–|No|R|No|No|–|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:134|Fault index|–|Yes|R/W|No|No|–|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>Change-able Unit</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>AV:121</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[19]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:122</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[20]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:123</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[21]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:124</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[22]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:125</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[23]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:126</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[24]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:127</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[25]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:128</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[26]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:129</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[27]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:130</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[28]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:131</td><td>Custom ob-ject</td><td>User de-fined</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>877[29]</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:132</td><td>Freeze fault log for download</td><td>–</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>–</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:133</td><td>Amount of faults</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>–</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:134</td><td>Fault index</td><td>–</td><td>Yes</td><td>R/W</td><td>No</td><td>No</td><td>–</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+</table>
+</div>
 
 <span id="page-26"></span>
 
-|**ID**|**Object**<br>**name**|**Unit**|**Change-**<br>**able Unit**|**R/W**|**COV**|**Comma**<br>**able**|**nd-**<br>**Parameter**|**Available**<br>**from**|**Drive**<br>**series**|
-|---|---|---|---|---|---|---|---|---|---|
-|AV:135|Fault num-<br>ber|–|No|R|No|No|4330/1530|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:136|Fault sub-<br>code|–|No|R|No|No|4331/1531|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:137|Fault time|–|No|R|No|No|4332/1532|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:138|Fault date|–|No|R|No|No|4333/1533|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:139|Fault set-<br>point|–|No|R|No|No|4334/1534|Soft-<br>ware for<br>MCA125|FC202|
-|AV:140|Fault feed-<br>back|–|No|R|No|No|4335/1535|Soft-<br>ware for<br>MCA125|FC202|
-|AV:141|Fault de-<br>mand|–|No|R|No|No|4336/1536|Soft-<br>ware for<br>MCA125|FC202|
-|AV:142|Fault speed|–|No|R|No|No|4338/1538|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:143|Fault dura-<br>tion|–|No|R|No|No|4339|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:144|Fault ext.<br>ref|–|No|R|No|No|4340/4040|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:145|Fault fre-<br>quency|–|No|R|No|No|4341/4041|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:146|Fault cur-<br>rent|–|No|R|No|No|4342/4042|Soft-<br>ware for<br>MCA125|FC 102/ FC<br>202|
-|AV:147|Fault volt-<br>age|–|No|R|No|No|4343/4043|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:148|Fault DC<br>link voltage|–|No|R|No|No|4344/4044|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>Change-able Unit</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>AV:135</td><td>Fault num-ber</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4330/1530</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:136</td><td>Fault sub-code</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4331/1531</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:137</td><td>Fault time</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4332/1532</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:138</td><td>Fault date</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4333/1533</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:139</td><td>Fault set-point</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4334/1534</td><td>Soft-<br>ware for MCA125</td><td>FC202</td></tr>
+<tr><td>AV:140</td><td>Fault feed-back</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4335/1535</td><td>Soft-<br>ware for MCA125</td><td>FC202</td></tr>
+<tr><td>AV:141</td><td>Fault de-mand</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4336/1536</td><td>Soft-<br>ware for MCA125</td><td>FC202</td></tr>
+<tr><td>AV:142</td><td>Fault speed</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4338/1538</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:143</td><td>Fault dura-tion</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4339</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:144</td><td>Fault ext. ref</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4340/4040</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:145</td><td>Fault fre-quency</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4341/4041</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:146</td><td>Fault cur-rent</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4342/4042</td><td>Soft-<br>ware for MCA125</td><td>FC 102/ FC 202</td></tr>
+<tr><td>AV:147</td><td>Fault volt-age</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4343/4043</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:148</td><td>Fault DC link voltage</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4344/4044</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+</table>
+</div>
 
 <span id="page-27"></span>
 
-|**ID**|**Object**<br>**name**|**Unit**|**Change-**<br>**able Unit**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter**|**Available**<br>**from**|**Drive**<br>**series**|
-|---|---|---|---|---|---|---|---|---|---|
-|AV:149|Fault con-<br>trol word|–|No|R|No|No|4345/4045|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:150|Fault status<br>word|–|No|R|No|No|4346/4046|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:151|Fault<br>torque|–|No|R|No|No|4347/4047|Soft-<br>ware for<br>MCA125|FC 102/FC<br>202|
-|AV:152|Fault CBM<br>value|–|No|R|No|No|4348/4048|Software<br>AND CBM<br>license for<br>MCA125|FC 102/FC<br>202|
-|AV:153|Fault CBM<br>threshold|–|No|R|No|No|4349/4049|Software<br>AND CBM<br>license for<br>MCA125|FC 102/FC<br>202|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>Change-able Unit</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>AV:149</td><td>Fault con-trol word</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4345/4045</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:150</td><td>Fault status word</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4346/4046</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:151</td><td>Fault torque</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4347/4047</td><td>Soft-<br>ware for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:152</td><td>Fault CBM value</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4348/4048</td><td>Software AND CBM license for MCA125</td><td>FC 102/FC 202</td></tr>
+<tr><td>AV:153</td><td>Fault CBM threshold</td><td>–</td><td>No</td><td>R</td><td>No</td><td>No</td><td>4349/4049</td><td>Software AND CBM license for MCA125</td><td>FC 102/FC 202</td></tr>
+</table>
+</div>
 
 ### 4.1.4 BACnet BI Objects
 
 **Table 9: BI Objects**
 
-|**ID**|**Object name**|**Unit**|**R/W**|**Commandable**|**Parameter**|**Available from**|
-|---|---|---|---|---|---|---|
-|BI:0|Digital input<br>term 33|On/Off|R|Yes|1660, bit 0|Control card|
-|BI:1|Digital input<br>term 32|On/Off|R|Yes|1660, bit 1|Control card|
-|BI:2|Digital input<br>term 29|On/Off|R|Yes|1660, bit 2|Control card|
-|BI:3|Digital input<br>term 27|On/Off|R|Yes|1660, bit 3|Control card|
-|BI:4|Digital input<br>term 19|On/Off|R|Yes|1660, bit 4|Control card|
-|BI:5|Digital input<br>term 18|On/Off|R|Yes|1660, bit 5|Control card|
-|BI:6|Digital input<br>term 37|On/Off|R|Yes|1660, bit 6|Control card|
-|BI:7|Digital input<br>GPIO term X30/4|On/Off|R|Yes|1660, bit 7|MCB 101|
-|BI:8|Digital input<br>GPIO term X30/3|On/Off|R|Yes|1660, bit 8|MCB 101|
-|BI:9|Digital input<br>GPIO term X30/2|On/Off|R|Yes|1660, bit 9|MCB 101|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>R/W</strong></th><th><strong>Commandable</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>BI:0</td><td>Digital input term 33</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 0</td><td>Control card</td></tr>
+<tr><td>BI:1</td><td>Digital input term 32</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 1</td><td>Control card</td></tr>
+<tr><td>BI:2</td><td>Digital input term 29</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 2</td><td>Control card</td></tr>
+<tr><td>BI:3</td><td>Digital input term 27</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 3</td><td>Control card</td></tr>
+<tr><td>BI:4</td><td>Digital input term 19</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 4</td><td>Control card</td></tr>
+<tr><td>BI:5</td><td>Digital input term 18</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 5</td><td>Control card</td></tr>
+<tr><td>BI:6</td><td>Digital input term 37</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 6</td><td>Control card</td></tr>
+<tr><td>BI:7</td><td>Digital input GPIO term X30/4</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 7</td><td>MCB 101</td></tr>
+<tr><td>BI:8</td><td>Digital input GPIO term X30/3</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 8</td><td>MCB 101</td></tr>
+<tr><td>BI:9</td><td>Digital input GPIO term X30/2</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 9</td><td>MCB 101</td></tr>
+</table>
+</div>
 
 <span id="page-28"></span>
 
 **Table 9: BI Objects -** (continued)
 
-|**ID**|**Object name**|**Unit**|**R/W**|**Commandable**|**Parameter**|**Available from**|
-|---|---|---|---|---|---|---|
-|BI:10|Digital input ext.<br>relay card X46/13|On/Off|R|Yes|1660, bit 10|MCB 113|
-|BI:11|Digital input ext.<br>relay card X46/11|On/Off|R|Yes|1660, bit 11|MCB 113|
-|BI:12|Digital input ext.<br>relay card X46/09|On/Off|R|Yes|1660, bit 12|MCB 113|
-|BI:13|Digital input ext.<br>relay card X46/07|On/Off|R|Yes|1660, bit 13|MCB 113|
-|BI:14|Digital input ext.<br>relay card X46/05|On/Off|R|Yes|1660, bit 14|MCB 113|
-|BI:15|Digital input ext.<br>relay card X46/03|On/Off|R|Yes|1660, bit 15|MCB 113|
-|BI:16|Digital input ext.<br>relay card X46/01|On/Off|R|Yes|1660, bit 16|MCB 113|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>R/W</strong></th><th><strong>Commandable</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>BI:10</td><td>Digital input ext. relay card X46/13</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 10</td><td>MCB 113</td></tr>
+<tr><td>BI:11</td><td>Digital input ext. relay card X46/11</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 11</td><td>MCB 113</td></tr>
+<tr><td>BI:12</td><td>Digital input ext. relay card X46/09</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 12</td><td>MCB 113</td></tr>
+<tr><td>BI:13</td><td>Digital input ext. relay card X46/07</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 13</td><td>MCB 113</td></tr>
+<tr><td>BI:14</td><td>Digital input ext. relay card X46/05</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 14</td><td>MCB 113</td></tr>
+<tr><td>BI:15</td><td>Digital input ext. relay card X46/03</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 15</td><td>MCB 113</td></tr>
+<tr><td>BI:16</td><td>Digital input ext. relay card X46/01</td><td>On/Off</td><td>R</td><td>Yes</td><td>1660, bit 16</td><td>MCB 113</td></tr>
+</table>
+</div>
 
 ### 4.1.5 BACnet BO Objects
 
 **Table 10: BO Objects**
 
-|**ID**|**Object name**|**Unit**|**R/W**|**Commandable**|**Parameter**|**Available from**|
-|---|---|---|---|---|---|---|
-|BO:0|Digital output<br>term 27|On/Off|R/W|Yes|5-90, bit 0|Control card|
-|BO:1|Digital output<br>term 29|On/Off|R/W|Yes|5-90, bit 1|Control card|
-|BO:2|GPIO output<br>term X30/6|On/Off|R/W|Yes|5-90, bit 2|MCB 101|
-|BO:3|GPIO output<br>term X30/7|On/Off|R/W|Yes|5-90, bit 3|MCB 101|
-|BO:4|Relay 1|On/Off|R/W|Yes|5-90, bit 4|Control card|
-|BO:5|Relay 2|On/Off|R/W|Yes|5-90, bit 5|Control card|
-|BO:6|Option B relay 1<br>output|On/Off|R/W|Yes|5-90, bit 6|MCB 105|
-|BO:7|Option B relay 2<br>output|On/Off|R/W|Yes|5-90, bit 7|MCB 105|
-|BO:8|Option B relay 3<br>output|On/Off|R/W|Yes|5-90, bit 8|MCB 105|
-|BO:9|Digital input pro-<br>grammable op.<br>term X49/7|On/Off|R/W<sup>(1)(1)</sup>|Yes|5-90, bit 24|MCB 115|
-|BO:10|Digital input pro-<br>grammable op.<br>term X49/9|On/Off|R/W<sup>(1)</sup>|Yes|5-90, bit 25|MCB 115|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>R/W</strong></th><th><strong>Commandable</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>BO:0</td><td>Digital output term 27</td><td>On/Off</td><td>R/W</td><td>Yes</td><td>5-90, bit 0</td><td>Control card</td></tr>
+<tr><td>BO:1</td><td>Digital output term 29</td><td>On/Off</td><td>R/W</td><td>Yes</td><td>5-90, bit 1</td><td>Control card</td></tr>
+<tr><td>BO:2</td><td>GPIO output term X30/6</td><td>On/Off</td><td>R/W</td><td>Yes</td><td>5-90, bit 2</td><td>MCB 101</td></tr>
+<tr><td>BO:3</td><td>GPIO output term X30/7</td><td>On/Off</td><td>R/W</td><td>Yes</td><td>5-90, bit 3</td><td>MCB 101</td></tr>
+<tr><td>BO:4</td><td>Relay 1</td><td>On/Off</td><td>R/W</td><td>Yes</td><td>5-90, bit 4</td><td>Control card</td></tr>
+<tr><td>BO:5</td><td>Relay 2</td><td>On/Off</td><td>R/W</td><td>Yes</td><td>5-90, bit 5</td><td>Control card</td></tr>
+<tr><td>BO:6</td><td>Option B relay 1 output</td><td>On/Off</td><td>R/W</td><td>Yes</td><td>5-90, bit 6</td><td>MCB 105</td></tr>
+<tr><td>BO:7</td><td>Option B relay 2 output</td><td>On/Off</td><td>R/W</td><td>Yes</td><td>5-90, bit 7</td><td>MCB 105</td></tr>
+<tr><td>BO:8</td><td>Option B relay 3 output</td><td>On/Off</td><td>R/W</td><td>Yes</td><td>5-90, bit 8</td><td>MCB 105</td></tr>
+<tr><td>BO:9</td><td>Digital input pro-grammable op. term X49/7</td><td>On/Off</td><td>R/W<sup>(1)(1)</sup></td><td>Yes</td><td>5-90, bit 24</td><td>MCB 115</td></tr>
+<tr><td>BO:10</td><td>Digital input pro-grammable op. term X49/9</td><td>On/Off</td><td>R/W<sup>(1)</sup></td><td>Yes</td><td>5-90, bit 25</td><td>MCB 115</td></tr>
+</table>
+</div>
 
 <span id="page-29"></span>
 
 **Table 10: BO Objects -** (continued)
 
-|**ID**|**Object name**|**Unit**|**R/W**|**Commandable**|**Parameter**|**Available from**|
-|---|---|---|---|---|---|---|
-|BO:11|Digital input pro-<br>grammable op.<br>term X49/11|On/Off|R/W<sup>(1)</sup>|Yes|5-90, bit 26|MCB 115|
-|BO:12|Extended relay<br>card 1 output|On/Off|R/W<sup>(1)</sup>|Yes|16-71, bit 4|MCB 113|
-|BO:13|Extended relay<br>card 2 output|On/Off|R/W<sup>(1)</sup>|Yes|16-71, bit 3|MCB 113|
-|BO:14|Extended relay<br>card 3 output|On/Off|R/W<sup>(1)</sup>|Yes|16-71, bit 2|MCB 113|
-|BO:15|Extended relay<br>card 4 output|On/Off|R/W<sup>(1)</sup>|Yes|16-71, bit 7|MCB 113|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>Unit</strong></th><th><strong>R/W</strong></th><th><strong>Commandable</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>BO:11</td><td>Digital input pro-grammable op. term X49/11</td><td>On/Off</td><td>R/W<sup>(1)</sup></td><td>Yes</td><td>5-90, bit 26</td><td>MCB 115</td></tr>
+<tr><td>BO:12</td><td>Extended relay card 1 output</td><td>On/Off</td><td>R/W<sup>(1)</sup></td><td>Yes</td><td>16-71, bit 4</td><td>MCB 113</td></tr>
+<tr><td>BO:13</td><td>Extended relay card 2 output</td><td>On/Off</td><td>R/W<sup>(1)</sup></td><td>Yes</td><td>16-71, bit 3</td><td>MCB 113</td></tr>
+<tr><td>BO:14</td><td>Extended relay card 3 output</td><td>On/Off</td><td>R/W<sup>(1)</sup></td><td>Yes</td><td>16-71, bit 2</td><td>MCB 113</td></tr>
+<tr><td>BO:15</td><td>Extended relay card 4 output</td><td>On/Off</td><td>R/W<sup>(1)</sup></td><td>Yes</td><td>16-71, bit 7</td><td>MCB 113</td></tr>
+</table>
+</div>
 
 _1) Write can only be done if parameters_ 36-41 Terminal X49/7 Digital Output _,_ 36-51 Terminal X49/9 Digital Output _,_ 36-61 Terminal X49/11 Digital Output _are set to_ [45] Bus ctrl _,_ [46] Bus ctrl, 1 if timeout _,_ [47] Bus ctrl, 0 if timeout _._
 
@@ -316,190 +364,229 @@ _1) Write can only be done if parameters_ 36-41 Terminal X49/7 Digital Output _,
 
 **Table 11: BV Objects**
 
-|**ID**|**Object name**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter +**<br>**Bit #**|**Available from**|**Drive series**|
-|---|---|---|---|---|---|---|---|
-|BV:1|RUN/STOP<br>command|R/W|No|Yes|CTW=047c +<br>bit 15|Control card|–|
-|BV:2|REF 1/REF 2 se-<br>lect|R/W|No|Yes|Note 1|Control card|–|
-|BV:3|Fault reset<br>command|R/W|No|No|CTW bit 7|Control card|–|
-|BV:4|RUN/STOP<br>monitor|R|No|No|STW bit 1|Control card|–|
-|BV:5|OK/FAULT<br>monitor|R|No|No|STW bits 3, 6,<br>and 7|Control card|–|
-|BV:6|HAND/AUTO<br>reference|R|No|No|16-95 bit 1|Control card|–|
-|BV:21|Warning|R|No|No|STW bit 7|Control card|–|
-|BV:22|Trip|R|No|No|STW bit 3|Control card|–|
-|BV:23|Triplock|R|No|No|STW bit 6|Control card|–|
-|BV:24|Coasting|R/W|No|Yes|CTW bit 3|Control card|–|
-|BV:25|CW/CCW|R/W|No|Yes|CTW bit 15|Control card|–|
-|BV:26|Jog|R/W|No|Yes|CTW bit 8|Control card|–|
-|BV:27|Reset|R/W|No|Yes|CTW bit 7|Control card|–|
-|BV:28|Reset KWh<br>counter|R/W|No|Yes|1506|Control card|–|
-|BV:29|Reset running<br>hours counter|R/W|No|No|1507|Control card|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter + Bit #</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>BV:1</td><td>RUN/STOP command</td><td>R/W</td><td>No</td><td>Yes</td><td>CTW=047c + bit 15</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:2</td><td>REF 1/REF 2 se-lect</td><td>R/W</td><td>No</td><td>Yes</td><td>Note 1</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:3</td><td>Fault reset command</td><td>R/W</td><td>No</td><td>No</td><td>CTW bit 7</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:4</td><td>RUN/STOP monitor</td><td>R</td><td>No</td><td>No</td><td>STW bit 1</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:5</td><td>OK/FAULT monitor</td><td>R</td><td>No</td><td>No</td><td>STW bits 3, 6, and 7</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:6</td><td>HAND/AUTO reference</td><td>R</td><td>No</td><td>No</td><td>16-95 bit 1</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:21</td><td>Warning</td><td>R</td><td>No</td><td>No</td><td>STW bit 7</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:22</td><td>Trip</td><td>R</td><td>No</td><td>No</td><td>STW bit 3</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:23</td><td>Triplock</td><td>R</td><td>No</td><td>No</td><td>STW bit 6</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:24</td><td>Coasting</td><td>R/W</td><td>No</td><td>Yes</td><td>CTW bit 3</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:25</td><td>CW/CCW</td><td>R/W</td><td>No</td><td>Yes</td><td>CTW bit 15</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:26</td><td>Jog</td><td>R/W</td><td>No</td><td>Yes</td><td>CTW bit 8</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:27</td><td>Reset</td><td>R/W</td><td>No</td><td>Yes</td><td>CTW bit 7</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:28</td><td>Reset KWh counter</td><td>R/W</td><td>No</td><td>Yes</td><td>1506</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:29</td><td>Reset running hours counter</td><td>R/W</td><td>No</td><td>No</td><td>1507</td><td>Control card</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-30"></span>
 
 **Table 11: BV Objects -** (continued)
 
-|**ID**|**Object name**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter +**<br>**Bit #**|**Available from**|<br>**Drive series**|
-|---|---|---|---|---|---|---|---|
-|BV:30|Reverse|R/W|No|No|CTW bit 15|Control card|–|
-|BV:31|Speed = refer-<br>ence|R|No|No|STW bit 8|Control card|–|
-|BV:32|Bus control|R|No|No|STW bit 9|Control card|–|
-|BV:33|Running|R|No|No|STW bit 11|Control card|–|
-|BV:34|Ramp 1/Ramp<br>2|R/W|No|Yes|CTW bit 9|Control card|–|
-|BV:35|ECB test mode|R|No|No|3110 bit 0|MCO 104|–|
-|BV:36|ECB drive<br>mode|R|No|No|3110 bit 1|MCO 104|–|
-|BV:37|ECB auto. by-<br>pass enable|R|No|No|3110 bit 2|MCO 104|–|
-|BV:38|ECB bypass<br>mode|R|No|No|3110 bit 3|MCO 104|–|
-|BV:39|Deragging sta-<br>tus|–|No|–|1694 bit 23|–|FC 202|
-|BV:40|Pre/post lube|–|No|–|1699 bit 3|–|FC 202|
-|BV:41|Sleep mode<br>status|–|No|–|1695 bit 21|–|FC 202|
-|BV:42|Sleep mode<br>command|R/W|No|–|592 bit 0|–|FC 202|
-|BV:43|Pipe filling|–|No|–|1695 bit 23|–|FC 202|
-|BV:44|External inter-<br>lock|–|No|–|0592 bit 1|–|FC 202|
-|BV:45|Latched pump<br>derag|–|No|–|0592 bit 2|–|FC 202|
-|BV:46|Flow confirma-<br>tion|–|No|–|0592 bit 3|–|FC 202|
-|BV:47|End of curve|–|No|–|1691 bit7 ||<br>1693 bit 7|–|FC 202|
-|BV:48|Broken belt|–|No|–|1691 bit 8 ||<br>1693 bit 8|–|FC 202|
-|BV:49|No flow|–|No|–|1691 bit 5 ||<br>1693 bit 5|–|FC 202|
-|BV:50|Dry pump|–|No|–|1691 bit 6 ||<br>1693 bit 6|–|FC 202|
-|BV:51|User defined<br>alerts|–|No|–|1699 bit 4|–|FC 202|
-|BV:52|Emergency<br>mode (fire<br>mode) active|–|No|–|1695 bit 25|–|FC 202|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter + Bit #</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>BV:30</td><td>Reverse</td><td>R/W</td><td>No</td><td>No</td><td>CTW bit 15</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:31</td><td>Speed = refer-ence</td><td>R</td><td>No</td><td>No</td><td>STW bit 8</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:32</td><td>Bus control</td><td>R</td><td>No</td><td>No</td><td>STW bit 9</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:33</td><td>Running</td><td>R</td><td>No</td><td>No</td><td>STW bit 11</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:34</td><td>Ramp 1/Ramp 2</td><td>R/W</td><td>No</td><td>Yes</td><td>CTW bit 9</td><td>Control card</td><td>–</td></tr>
+<tr><td>BV:35</td><td>ECB test mode</td><td>R</td><td>No</td><td>No</td><td>3110 bit 0</td><td>MCO 104</td><td>–</td></tr>
+<tr><td>BV:36</td><td>ECB drive mode</td><td>R</td><td>No</td><td>No</td><td>3110 bit 1</td><td>MCO 104</td><td>–</td></tr>
+<tr><td>BV:37</td><td>ECB auto. by-pass enable</td><td>R</td><td>No</td><td>No</td><td>3110 bit 2</td><td>MCO 104</td><td>–</td></tr>
+<tr><td>BV:38</td><td>ECB bypass mode</td><td>R</td><td>No</td><td>No</td><td>3110 bit 3</td><td>MCO 104</td><td>–</td></tr>
+<tr><td>BV:39</td><td>Deragging sta-tus</td><td>–</td><td>No</td><td>–</td><td>1694 bit 23</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:40</td><td>Pre/post lube</td><td>–</td><td>No</td><td>–</td><td>1699 bit 3</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:41</td><td>Sleep mode status</td><td>–</td><td>No</td><td>–</td><td>1695 bit 21</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:42</td><td>Sleep mode command</td><td>R/W</td><td>No</td><td>–</td><td>592 bit 0</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:43</td><td>Pipe filling</td><td>–</td><td>No</td><td>–</td><td>1695 bit 23</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:44</td><td>External inter-lock</td><td>–</td><td>No</td><td>–</td><td>0592 bit 1</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:45</td><td>Latched pump derag</td><td>–</td><td>No</td><td>–</td><td>0592 bit 2</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:46</td><td>Flow confirma-tion</td><td>–</td><td>No</td><td>–</td><td>0592 bit 3</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:47</td><td>End of curve</td><td>–</td><td>No</td><td>–</td><td>1691 bit7 || 1693 bit 7</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:48</td><td>Broken belt</td><td>–</td><td>No</td><td>–</td><td>1691 bit 8 || 1693 bit 8</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:49</td><td>No flow</td><td>–</td><td>No</td><td>–</td><td>1691 bit 5 || 1693 bit 5</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:50</td><td>Dry pump</td><td>–</td><td>No</td><td>–</td><td>1691 bit 6 || 1693 bit 6</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:51</td><td>User defined alerts</td><td>–</td><td>No</td><td>–</td><td>1699 bit 4</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:52</td><td>Emergency mode (fire mode) active</td><td>–</td><td>No</td><td>–</td><td>1695 bit 25</td><td>–</td><td>FC 202</td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 
 **Table 11: BV Objects -** (continued)
 
-|**ID**|**Object name**|**R/W**|**COV**|**Command-**<br>**able**|**Parameter +**<br>**Bit #**|**Available from**|**Drive series**|
-|---|---|---|---|---|---|---|---|
-|BV:53|Emergency<br>mode (fire<br>mode) was ac-<br>tive|–|No|–|1693 bit 3|–|FC 202|
-|BV:54|CBM motor<br>overload warn-<br>ing|–|No|–|1698 bits 18,<br>19, 28, 29, 30,<br>or 31|CBM license<br>required|FC 102/FC 202|
-|BV:55|CBM motor<br>overload alarm|–|No|–|1697 bits 25,<br>30, or 31|CBM license<br>required|FC 102/FC 202|
-|BV:56|CBM sensor<br>warning|–|No|–|1698 bits 20 to<br>27|CBM license<br>required|FC 102/FC 202|
-|BV:57|CBM sensor<br>alarm|–|No|–|1697 bits 26 to<br>29|CBM license<br>required|FC 102/FC 202|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Command-able</strong></th><th><strong>Parameter + Bit #</strong></th><th><strong>Available from</strong></th><th><strong>Drive series</strong></th></tr>
+<tr><td>BV:53</td><td>Emergency mode (fire mode) was ac-tive</td><td>–</td><td>No</td><td>–</td><td>1693 bit 3</td><td>–</td><td>FC 202</td></tr>
+<tr><td>BV:54</td><td>CBM motor overload warn-ing</td><td>–</td><td>No</td><td>–</td><td>1698 bits 18, 19, 28, 29, 30, or 31</td><td>CBM license required</td><td>FC 102/FC 202</td></tr>
+<tr><td>BV:55</td><td>CBM motor overload alarm</td><td>–</td><td>No</td><td>–</td><td>1697 bits 25, 30, or 31</td><td>CBM license required</td><td>FC 102/FC 202</td></tr>
+<tr><td>BV:56</td><td>CBM sensor warning</td><td>–</td><td>No</td><td>–</td><td>1698 bits 20 to 27</td><td>CBM license required</td><td>FC 102/FC 202</td></tr>
+<tr><td>BV:57</td><td>CBM sensor alarm</td><td>–</td><td>No</td><td>–</td><td>1697 bits 26 to 29</td><td>CBM license required</td><td>FC 102/FC 202</td></tr>
+</table>
+</div>
 
 ### 4.1.7 BACnet Multistate
 
 **Table 12: Multistate**
 
-|**ID**|**Object name**|**R/W**|**COV**|**Commandable**|**Parameter + Bit**<br>**#**|**Available from**|
-|---|---|---|---|---|---|---|
-|MSV:0|Smart logic con-<br>troller state|R|No|No|1638|Control card|
-|MSV:1|Active setup|R/W|No|Yes|CTW bit 13 and<br>14|Control card|
-|MSV:3|Configuration<br>mode|R/W|No|No|100|Control card|
-|MSV:4|Pressure sensor 1<br>cmp states|R|Yes|–|3130|Control card|
-|MSV:5|Pressure sensor 2<br>cmp states|R|Yes|–|3130|Control card|
-|MSV:6|Pressure sensor 3<br>cmp states|R|Yes|–|3130|Control card|
-|MSV:7|Pressure sensor 4<br>cmp states|R|Yes|–|3130|Control card|
-|MSV:8|CBM stator wind-<br>ing|R|Yes|–|45-01 [0]|CBM license re-<br>quired|
-|MSV:9|CBM load enve-<br>lope|R|Yes|–|45-01 [1]|CBM license re-<br>quired|
-|MSV:10|CBM sensor 1|R|Yes|–|45-01 [2]|CBM license re-<br>quired|
-|MSV:11|CBM sensor 2|R|Yes|–|45-01 [3]|CBM license re-<br>quired|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Commandable</strong></th><th><strong>Parameter + Bit #</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>MSV:0</td><td>Smart logic con-troller state</td><td>R</td><td>No</td><td>No</td><td>1638</td><td>Control card</td></tr>
+<tr><td>MSV:1</td><td>Active setup</td><td>R/W</td><td>No</td><td>Yes</td><td>CTW bit 13 and 14</td><td>Control card</td></tr>
+<tr><td>MSV:3</td><td>Configuration mode</td><td>R/W</td><td>No</td><td>No</td><td>100</td><td>Control card</td></tr>
+<tr><td>MSV:4</td><td>Pressure sensor 1 cmp states</td><td>R</td><td>Yes</td><td>–</td><td>3130</td><td>Control card</td></tr>
+<tr><td>MSV:5</td><td>Pressure sensor 2 cmp states</td><td>R</td><td>Yes</td><td>–</td><td>3130</td><td>Control card</td></tr>
+<tr><td>MSV:6</td><td>Pressure sensor 3 cmp states</td><td>R</td><td>Yes</td><td>–</td><td>3130</td><td>Control card</td></tr>
+<tr><td>MSV:7</td><td>Pressure sensor 4 cmp states</td><td>R</td><td>Yes</td><td>–</td><td>3130</td><td>Control card</td></tr>
+<tr><td>MSV:8</td><td>CBM stator wind-ing</td><td>R</td><td>Yes</td><td>–</td><td>45-01 [0]</td><td>CBM license re-quired</td></tr>
+<tr><td>MSV:9</td><td>CBM load enve-lope</td><td>R</td><td>Yes</td><td>–</td><td>45-01 [1]</td><td>CBM license re-quired</td></tr>
+<tr><td>MSV:10</td><td>CBM sensor 1</td><td>R</td><td>Yes</td><td>–</td><td>45-01 [2]</td><td>CBM license re-quired</td></tr>
+<tr><td>MSV:11</td><td>CBM sensor 2</td><td>R</td><td>Yes</td><td>–</td><td>45-01 [3]</td><td>CBM license re-quired</td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
 **Table 12: Multistate -** (continued)
 
-|**ID**|**Object name**|**R/W**|**COV**|**Commandable**|**Parameter + Bit**<br>**#**|**Available from**|
-|---|---|---|---|---|---|---|
-|MSV:12|CBM sensor 3|R|Yes|–|45-01 [4]|CBM license re-<br>quired|
-|MSV:13|CBM sensor 4|R|Yes|–|45-01 [5]|CBM license re-<br>quired|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>COV</strong></th><th><strong>Commandable</strong></th><th><strong>Parameter + Bit #</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>MSV:12</td><td>CBM sensor 3</td><td>R</td><td>Yes</td><td>–</td><td>45-01 [4]</td><td>CBM license re-quired</td></tr>
+<tr><td>MSV:13</td><td>CBM sensor 4</td><td>R</td><td>Yes</td><td>–</td><td>45-01 [5]</td><td>CBM license re-quired</td></tr>
+</table>
+</div>
 
 ### 4.1.8 BACnet Notification Class
 
 **Table 13: Notification Class**
 
-|**ID**|**Object name**|**R/W**|**Parameter**|**Available from**|
-|---|---|---|---|---|
-|NC:0|Warning notifier|R/W|None, MCA 125|MCA 125|
-|NC:1|Trip notifier|R/W|None, MCA 125|MCA 125|
-|NC:3|Triplock notifier|R/W|None, MCA 125|MCA 125|
-|NC:100|NC 100|R/W|None, MCA 125|MCA 125|
-|NC:200|NC 200|R/W|None, MCA 125|MCA 125|
-|NC:300|NC 300|R/W|None, MCA 125|MCA 125|
-|NC:400|NC 400|R/W|None, MCA 125|MCA 125|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>NC:0</td><td>Warning notifier</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>NC:1</td><td>Trip notifier</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>NC:3</td><td>Triplock notifier</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>NC:100</td><td>NC 100</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>NC:200</td><td>NC 200</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>NC:300</td><td>NC 300</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>NC:400</td><td>NC 400</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+</table>
+</div>
 
 ### 4.1.9 BACnet Trend Log
 
 **Table 14: Trend Log**
 
-|**ID**|**Object name**|**R/W**|**Parameter**|**Available from**|
-|---|---|---|---|---|
-|TL:0|Trend log 0|R/W|–|MCA 125|
-|TL:1|Trend log 1|R/W|–|MCA 125|
-|TL:2|Trend log 2|R/W|–|MCA 125|
-|TL:3|Trend log 3|R/W|–|MCA 125|
-|TL:4|Trend log 4|R/W|–|MCA 125|
-|TL:5|Trend log 5|R/W|–|MCA 125|
-|TL:6|Trend log 6|R/W|–|MCA 125|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>TL:0</td><td>Trend log 0</td><td>R/W</td><td>–</td><td>MCA 125</td></tr>
+<tr><td>TL:1</td><td>Trend log 1</td><td>R/W</td><td>–</td><td>MCA 125</td></tr>
+<tr><td>TL:2</td><td>Trend log 2</td><td>R/W</td><td>–</td><td>MCA 125</td></tr>
+<tr><td>TL:3</td><td>Trend log 3</td><td>R/W</td><td>–</td><td>MCA 125</td></tr>
+<tr><td>TL:4</td><td>Trend log 4</td><td>R/W</td><td>–</td><td>MCA 125</td></tr>
+<tr><td>TL:5</td><td>Trend log 5</td><td>R/W</td><td>–</td><td>MCA 125</td></tr>
+<tr><td>TL:6</td><td>Trend log 6</td><td>R/W</td><td>–</td><td>MCA 125</td></tr>
+</table>
+</div>
 
 ### 4.1.10 BACnet Loop Object
 
 **Table 15: Loop Object**
 
-|**ID**|**Object name**|**R/W**|**Parameter**|**Available from**|
-|---|---|---|---|---|
-|Loop:0|Drive close loop|R/W|2093, 2094, 2095|MCA 125|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>Loop:0</td><td>Drive close loop</td><td>R/W</td><td>2093, 2094, 2095</td><td>MCA 125</td></tr>
+</table>
+</div>
 
 ### 4.1.11 BACnet Event Enrollment
 
 **Table 16: Event Enrollment**
 
-|**ID**|**Object name**|**R/W**|**Parameter**|**Available from**|
-|---|---|---|---|---|
-|EE:0|Event enrollment 0|R/W|None, MCA 125|MCA 125|
-|EE:1|Event enrollment 1|R/W|None, MCA 125|MCA 125|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>EE:0</td><td>Event enrollment 0</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:1</td><td>Event enrollment 1</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+</table>
+</div>
 
 <span id="page-33"></span>
 
 **Table 16: Event Enrollment -** (continued)
 
-|**ID**|**Object name**|**R/W**|**Parameter**|**Available from**|
-|---|---|---|---|---|
-|EE:2|Event enrollment 2|R/W|None, MCA 125|MCA 125|
-|EE:3|Event enrollment 3|R/W|None, MCA 125|MCA 125|
-|EE:4|Event enrollment 4|R/W|None, MCA 125|MCA 125|
-|EE:5|Event enrollment 5|R/W|None, MCA 125|MCA 125|
-|EE:6|Event enrollment 6|R/W|None, MCA 125|MCA 125|
-|EE:7|Event enrollment 7|R/W|None, MCA 125|MCA 125|
-|EE:8|Event enrollment 8|R/W|None, MCA 125|MCA 125|
-|EE:9|Event enrollment 9|R/W|None, MCA 125|MCA 125|
-|EE:10|Event enrollment 10|R/W|None, MCA 125|MCA 125|
-|EE:11|Event enrollment 11|R/W|None, MCA 125|MCA 125|
-|EE:12|Event enrollment 12|R/W|None, MCA 125|MCA 125|
-|EE:13|Event enrollment 13|R/W|None, MCA 125|MCA 125|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>EE:2</td><td>Event enrollment 2</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:3</td><td>Event enrollment 3</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:4</td><td>Event enrollment 4</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:5</td><td>Event enrollment 5</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:6</td><td>Event enrollment 6</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:7</td><td>Event enrollment 7</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:8</td><td>Event enrollment 8</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:9</td><td>Event enrollment 9</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:10</td><td>Event enrollment 10</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:11</td><td>Event enrollment 11</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:12</td><td>Event enrollment 12</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>EE:13</td><td>Event enrollment 13</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+</table>
+</div>
 
 ### 4.1.12 BACnet CharacterString Value
 
 **Table 17: CharacterString Value**
 
-|**ID**|**Object name**|**R/W**|**Parameter**|**Available from**|**Drive**|
-|---|---|---|---|---|---|
-|CSV:1|Pump status|R|None, MCA 125|MCA 125|FC 202|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th><th><strong>Drive</strong></th></tr>
+<tr><td>CSV:1</td><td>Pump status</td><td>R</td><td>None, MCA 125</td><td>MCA 125</td><td>FC 202</td></tr>
+</table>
+</div>
 
 ### 4.1.13 BACnet Schedule Object
 
 **Table 18: Schedule Object**
 
-|**ID**|**Object name**|**R/W**|**Parameter**|**Available from**|
-|---|---|---|---|---|
-|SO:0|Drive schedule 0|R/W|None, MCA 125|MCA 125|
-|SO:1|Drive schedule 1|R/W|None, MCA 125|MCA 125|
-|SO:2|Drive schedule 2|R/W|None, MCA 125|MCA 125|
-|SO:3|Drive schedule 3|R/W|None, MCA 125|MCA 125|
-|SO:4|Drive schedule 4|R/W|None, MCA 125|MCA 125|
-|SO:5|Drive schedule 5|R/W|None, MCA 125|MCA 125|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>SO:0</td><td>Drive schedule 0</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>SO:1</td><td>Drive schedule 1</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>SO:2</td><td>Drive schedule 2</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>SO:3</td><td>Drive schedule 3</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>SO:4</td><td>Drive schedule 4</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>SO:5</td><td>Drive schedule 5</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+</table>
+</div>
 
 ### 4.1.14 BACnet Exception Calendar
 
 **Table 19: Exception Calendar**
 
-|**ID**|**Object name**|**R/W**|**Parameter**|**Available from**|
-|---|---|---|---|---|
-|CO:0|Exception calendar|R/W|None, MCA 125|MCA 125|
-|CO:1|Exception calendar|R/W|None, MCA 125|MCA 125|
-|CO:2|Exception calendar|R/W|None, MCA 125|MCA 125|
-|CO:3|Exception calendar|R/W|None, MCA 125|MCA 125|
-|CO:4|Exception calendar|R/W|None, MCA 125|MCA 125|
-|CO:5|Exception calendar|R/W|None, MCA 125|MCA 125|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>CO:0</td><td>Exception calendar</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>CO:1</td><td>Exception calendar</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>CO:2</td><td>Exception calendar</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>CO:3</td><td>Exception calendar</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>CO:4</td><td>Exception calendar</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+<tr><td>CO:5</td><td>Exception calendar</td><td>R/W</td><td>None, MCA 125</td><td>MCA 125</td></tr>
+</table>
+</div>
 
 <span id="page-34"></span>
 
@@ -507,8 +594,11 @@ _1) Write can only be done if parameters_ 36-41 Terminal X49/7 Digital Output _,
 
 **Table 20: Event Log**
 
-|**ID**|**Object name**|**R/W**|**Parameter**|**Available from**|
-|---|---|---|---|---|
-|EO:0|Event log|R|None, MCA125|MCA125|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Object name</strong></th><th><strong>R/W</strong></th><th><strong>Parameter</strong></th><th><strong>Available from</strong></th></tr>
+<tr><td>EO:0</td><td>Event log</td><td>R</td><td>None, MCA125</td><td>MCA125</td></tr>
+</table>
+</div>
 
 <span id="page-35"></span>

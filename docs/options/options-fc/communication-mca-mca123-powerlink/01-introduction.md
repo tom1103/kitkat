@@ -78,34 +78,38 @@ Des documents techniques Danfoss sont aussi disponibles [en ligne sur www.danfos
 
 ### 1.1.6 Abréviations
 
-|Abré-<br>viation|Définition|
-|---|---|
-|API|Actual Packet Interval (intervalle effectif entre les<br>paquets)|
-|ASnd|AsynchronousSend (envoi asynchrone)|
-|CC|Carte de commande|
-|CTW|Mot de contrôle|
-|DCP|Protocole de découverte et de configuration|
-|DHCP|Dynamic Host Configuration Protocol (protocole de<br>configuration dynamique d'hôte)|
-|CEM|Compatibilité électromagnétique|
-|E/S|Entrées et sorties|
-|IP|Internet Protocol (protocole Internet)|
-|PDO|Process Data Object (objet de donnéesprocess)|
-|LCP|Panneau de commande local|
-|LED|Diode électroluminescente|
-|LSB|Least Significant Bit (bit depoids faible)|
-|MAV|Main Actual Value (valeur effective principale – sortie<br>réelle)|
-|MN|ManagingNode (nœudgestionnaire)|
-|MSB|Most Significant Bit (bit depoids fort)|
-|MRV|Main Reference Value (valeur de référenceprincipale)|
-|N/A|Non applicable|
-|PC|Ordinateurpersonnel|
-|PCD|Données de contrôle deprocess|
-|PLC|Contrôleur logiqueprogrammable|
-|PNU|Numéro duparamètre|
-|REF|Référence (= MRV)|
-|SDO|Service Data Object (objet de données service)|
-|SoC|Start of Cycle (trame Début de cycle)|
-|SoA<br>STW|Start Of Asynchronous (Début depériode asynchrone)<br>Mot d'état|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Abré-viation</td><td>Définition</td></tr>
+<tr><td>API</td><td>Actual Packet Interval (intervalle effectif entre les paquets)</td></tr>
+<tr><td>ASnd</td><td>AsynchronousSend (envoi asynchrone)</td></tr>
+<tr><td>CC</td><td>Carte de commande</td></tr>
+<tr><td>CTW</td><td>Mot de contrôle</td></tr>
+<tr><td>DCP</td><td>Protocole de découverte et de configuration</td></tr>
+<tr><td>DHCP</td><td>Dynamic Host Configuration Protocol (protocole de configuration dynamique d'hôte)</td></tr>
+<tr><td>CEM</td><td>Compatibilité électromagnétique</td></tr>
+<tr><td>E/S</td><td>Entrées et sorties</td></tr>
+<tr><td>IP</td><td>Internet Protocol (protocole Internet)</td></tr>
+<tr><td>PDO</td><td>Process Data Object (objet de données process)</td></tr>
+<tr><td>LCP</td><td>Panneau de commande local</td></tr>
+<tr><td>LED</td><td>Diode électroluminescente</td></tr>
+<tr><td>LSB</td><td>Least Significant Bit (bit de poids faible)</td></tr>
+<tr><td>MAV</td><td>Main Actual Value (valeur effective principale – sortie réelle)</td></tr>
+<tr><td>MN</td><td>Managing Node (nœud gestionnaire)</td></tr>
+<tr><td>MSB</td><td>Most Significant Bit (bit de poids fort)</td></tr>
+<tr><td>MRV</td><td>Main Reference Value (valeur de référence principale)</td></tr>
+<tr><td>N/A</td><td>Non applicable</td></tr>
+<tr><td>PC</td><td>Ordinateur personnel</td></tr>
+<tr><td>PCD</td><td>Données de contrôle de process</td></tr>
+<tr><td>PLC</td><td>Contrôleur logique programmable</td></tr>
+<tr><td>PNU</td><td>Numéro du paramètre</td></tr>
+<tr><td>REF</td><td>Référence (= MRV)</td></tr>
+<tr><td>SDO</td><td>Service Data Object (objet de données service)</td></tr>
+<tr><td>SoC</td><td>Start of Cycle (trame Début de cycle)</td></tr>
+<tr><td>SoA</td><td>Start Of Asynchronous (Début de période asynchrone)</td></tr>
+<tr><td>STW</td><td>Mot d'état</td></tr>
+</table>
+</div>
 
 Tableau 1.1 Aperçu des abréviations
 

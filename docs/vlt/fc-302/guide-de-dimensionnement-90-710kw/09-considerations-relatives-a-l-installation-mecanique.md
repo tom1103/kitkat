@@ -138,20 +138,23 @@ Le Tableau 9.1 indique les configurations de montage disponibles pour chaque bo�
 
 ##### Toute mauvaise installation peut entraîner une
 
-|**Boîtier**|**Montage mural/sur**<br>**armoire**|**Montage sur socle**<br>**(autonome)**|
-|---|---|---|
-|D1h|X|X|
-|D2h|X|X|
-|D3h|X<sup>1)</sup>|–|
-|D4h|X<sup>1)</sup>|–|
-|D5h|–|X|
-|D6h|–|X|
-|D7h|–|X|
-|D8h|–|X|
-|E1h|–|X|
-|E2h|–|X|
-|E3h|X<sup>2)</sup>|–|
-|E4h|X<sup>2)</sup>|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>Montage mural/sur armoire</strong></th><th><strong>Montage sur socle (autonome)</strong></th></tr>
+<tr><td>D1h</td><td>X</td><td>X</td></tr>
+<tr><td>D2h</td><td>X</td><td>X</td></tr>
+<tr><td>D3h</td><td>X<sup>1)</sup></td><td>–</td></tr>
+<tr><td>D4h</td><td>X<sup>1)</sup></td><td>–</td></tr>
+<tr><td>D5h</td><td>–</td><td>X</td></tr>
+<tr><td>D6h</td><td>–</td><td>X</td></tr>
+<tr><td>D7h</td><td>–</td><td>X</td></tr>
+<tr><td>D8h</td><td>–</td><td>X</td></tr>
+<tr><td>E1h</td><td>–</td><td>X</td></tr>
+<tr><td>E2h</td><td>–</td><td>X</td></tr>
+<tr><td>E3h</td><td>X<sup>2)</sup></td><td>–</td></tr>
+<tr><td>E4h</td><td>X<sup>2)</sup></td><td>–</td></tr>
+</table>
+</div>
 
 **Tableau 9.1 Considérations relatives au montage**
 
@@ -213,16 +216,19 @@ Lorsque les conditions suivantes sont réunies, Danfoss recommande de choisir un
 
 - câbles de moteur longs ;
 
-|**Châssis**|**Ventilateur de porte/**<br>**ventilateur supérieur**<br>**[m³/h (cfm)]**|**Ventilateur de radiateur**<br>**[m³/h (cfm)]**|
-|---|---|---|
-|D1h|102 (60)|420 (250)|
-|D2h|204 (120)|840 (500)|
-|D3h|102 (60)|420 (250)|
-|D4h|204 (120)|840 (500)|
-|D5h|102 (60)|420 (250)|
-|D6h|102 (60)|420 (250)|
-|D7h|204 (120)|840 (500)|
-|D8h|204 (120)|840 (500)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Ventilateur de porte/ventilateur supérieur [m³/h (cfm)]</strong></th><th><strong>Ventilateur de radiateur [m³/h (cfm)]</strong></th></tr>
+<tr><td>D1h</td><td>102 (60)</td><td>420 (250)</td></tr>
+<tr><td>D2h</td><td>204 (120)</td><td>840 (500)</td></tr>
+<tr><td>D3h</td><td>102 (60)</td><td>420 (250)</td></tr>
+<tr><td>D4h</td><td>204 (120)</td><td>840 (500)</td></tr>
+<tr><td>D5h</td><td>102 (60)</td><td>420 (250)</td></tr>
+<tr><td>D6h</td><td>102 (60)</td><td>420 (250)</td></tr>
+<tr><td>D7h</td><td>204 (120)</td><td>840 (500)</td></tr>
+<tr><td>D8h</td><td>204 (120)</td><td>840 (500)</td></tr>
+</table>
+</div>
 
 - câbles présentant une section large.
 
@@ -238,12 +244,15 @@ Si les conditions de fonctionnement suivantes sont réunies, le variateur modifi
 
 - haute tension du circuit intermédiaire.
 
-|**Châssis**|**Ventilateur de porte/**<br>**ventilateur supérieur**<br>**[m³/h (cfm)]**|**Ventilateur de radiateur**<br>**[m³/h (cfm)]**|
-|---|---|---|
-|E1h|510 (300)|994 (585)|
-|E2h|552 (325)|1053–1206 (620–710)|
-|E3h|595 (350)|994 (585)|
-|E4h|629 (370)|1053–1206 (620–710)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Ventilateur de porte/ventilateur supérieur [m³/h (cfm)]</strong></th><th><strong>Ventilateur de radiateur [m³/h (cfm)]</strong></th></tr>
+<tr><td>E1h</td><td>510 (300)</td><td>994 (585)</td></tr>
+<tr><td>E2h</td><td>552 (325)</td><td>1053–1206 (620–710)</td></tr>
+<tr><td>E3h</td><td>595 (350)</td><td>994 (585)</td></tr>
+<tr><td>E4h</td><td>629 (370)</td><td>1053–1206 (620–710)</td></tr>
+</table>
+</div>
 
 **AVIS!**
 

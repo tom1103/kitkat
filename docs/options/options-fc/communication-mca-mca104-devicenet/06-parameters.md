@@ -123,59 +123,61 @@
 |[1500]<br>|Operating hours||
 |[1501]<br> <br>[1502]<br>|Running Hours<br>kWh Counter||
 
-|**10-12  Pr  i**|**ocess Data Config Read**||
-|---|---|---|
-|Select the<br>Elements [2<br>and [1] of t   i|process read data for I/O assembly insta<br>] and [3] of this array can be selected.<br>he array are fixed.|nces 101/151.<br>Elements [0]|
-|**Option:**||**Function:**|
-|[1600]|Control Word||
-|[1601]<br>|Reference [Unit]<br>||
-|[1602]|Reference %||
-|[1603]|Status Word||
-|[1605]|Main Actual Value [%]||
-|[1606]|Absolute Position||
-|[1609]|Custom Readout||
-|[1610]|Power [kW]||
-|[1611]|Power [hp]||
-|[1612]|Motor Voltage||
-|[1613]|Frequency||
-|[1614]|Motor current||
-|[1615]|Frequency [%]||
-|[1616]|Torque [Nm]||
-|[1617]|Speed [RPM]||
-|[1618]|Motor Thermal||
-|[1619]|KTY sensor temperature||
-|[1620]|Motor Angle||
-|[1621]|Torque [%] High Res.||
-|[1622]|Torque [%]||
-|[1623]|Motor Shaft Power [kW]||
-|[1624]|Calibrated Stator Resistance||
-|[1625]|Torque [Nm] High||
-|[1630]|DC Link Voltage||
-|[1632]|Brake Energy /s||
-|[1633]|Brake Energy Average||
-|[1634]|Heatsink Temp.||
-|[1635]|Inverter Thermal||
-|[1638]|SL Controller State||
-|[1639]|Control Card Temp.||
-|[1645]|Motor Phase U Current||
-|[1646]|Motor Phase V Current||
-|[1647]|Motor Phase W Current||
-|[1648]|Speed Ref. After Ramp [RPM]||
-|[1650]|External Reference||
-|[1651]|Pulse Reference||
-|[1652]|Feedback[Unit]||
-|[1653]|Digi Pot Reference||
-|[1657]|Feedback [RPM]||
-|[1660]|Digital Input||
-|[1661]|<br>Terminal 53 Switch Setting||
-|[1662]|Analog Input 53||
-|[1663]|Terminal 54 Switch Setting||
-|[1664]|Analog Input 54||
-|[1665]|Analog Output 42 [mA]||
-|[1666]|Digital Output [bin]||
-|[1667]|Freq. Input #29 [Hz]||
-|[1668]|Freq. Input #33 [Hz]||
-|[1669]|<br>Pulse Output #27 [Hz]||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>10-12 Process Data Conﬁg Read</strong></th></tr>
+<tr><td colspan="3">Select the process read data for I/O assembly instances 101/151. Elements [2] and [3] of this array can be selected. Elements [0] and [1] of the array are ﬁxed.<br><strong>Option: Function:</strong></td></tr>
+<tr><td>[1600]</td><td>Control Word</td><td></td></tr>
+<tr><td>[1601]</td><td>Reference [Unit]</td><td></td></tr>
+<tr><td>[1602]</td><td>Reference %</td><td></td></tr>
+<tr><td>[1603]</td><td>Status Word</td><td></td></tr>
+<tr><td>[1605]</td><td>Main Actual Value [%]</td><td></td></tr>
+<tr><td>[1606]</td><td>Absolute Position</td><td></td></tr>
+<tr><td>[1609]</td><td>Custom Readout</td><td></td></tr>
+<tr><td>[1610]</td><td>Power [kW]</td><td></td></tr>
+<tr><td>[1611]</td><td>Power [hp]</td><td></td></tr>
+<tr><td>[1612]</td><td>Motor Voltage</td><td></td></tr>
+<tr><td>[1613]</td><td>Frequency</td><td></td></tr>
+<tr><td>[1614]</td><td>Motor current</td><td></td></tr>
+<tr><td>[1615]</td><td>Frequency [%]</td><td></td></tr>
+<tr><td>[1616]</td><td>Torque [Nm]</td><td></td></tr>
+<tr><td>[1617]</td><td>Speed [RPM]</td><td></td></tr>
+<tr><td>[1618]</td><td>Motor Thermal</td><td></td></tr>
+<tr><td>[1619]</td><td>KTY sensor temperature</td><td></td></tr>
+<tr><td>[1620]</td><td>Motor Angle</td><td></td></tr>
+<tr><td>[1621]</td><td>Torque [%] High Res.</td><td></td></tr>
+<tr><td>[1622]</td><td>Torque [%]</td><td></td></tr>
+<tr><td>[1623]</td><td>Motor Shaft Power [kW]</td><td></td></tr>
+<tr><td>[1624]</td><td>Calibrated Stator Resistance</td><td></td></tr>
+<tr><td>[1625]</td><td>Torque [Nm] High</td><td></td></tr>
+<tr><td>[1630]</td><td>DC Link Voltage</td><td></td></tr>
+<tr><td>[1632]</td><td>Brake Energy /s</td><td></td></tr>
+<tr><td>[1633]</td><td>Brake Energy Average</td><td></td></tr>
+<tr><td>[1634]</td><td>Heatsink Temp.</td><td></td></tr>
+<tr><td>[1635]</td><td>Inverter Thermal</td><td></td></tr>
+<tr><td>[1638]</td><td>SL Controller State</td><td></td></tr>
+<tr><td>[1639]</td><td>Control Card Temp.</td><td></td></tr>
+<tr><td>[1645]</td><td>Motor Phase U Current</td><td></td></tr>
+<tr><td>[1646]</td><td>Motor Phase V Current</td><td></td></tr>
+<tr><td>[1647]</td><td>Motor Phase W Current</td><td></td></tr>
+<tr><td>[1648]</td><td>Speed Ref. After Ramp [RPM]</td><td></td></tr>
+<tr><td>[1650]</td><td>External Reference</td><td></td></tr>
+<tr><td>[1651]</td><td>Pulse Reference</td><td></td></tr>
+<tr><td>[1652]</td><td>Feedback[Unit]</td><td></td></tr>
+<tr><td>[1653]</td><td>Digi Pot Reference</td><td></td></tr>
+<tr><td>[1657]</td><td>Feedback [RPM]</td><td></td></tr>
+<tr><td>[1660]</td><td>Digital Input</td><td></td></tr>
+<tr><td>[1661]</td><td>Terminal 53 Switch Setting</td><td></td></tr>
+<tr><td>[1662]</td><td>Analog Input 53</td><td></td></tr>
+<tr><td>[1663]</td><td>Terminal 54 Switch Setting</td><td></td></tr>
+<tr><td>[1664]</td><td>Analog Input 54</td><td></td></tr>
+<tr><td>[1665]</td><td>Analog Output 42 [mA]</td><td></td></tr>
+<tr><td>[1666]</td><td>Digital Output [bin]</td><td></td></tr>
+<tr><td>[1667]</td><td>Freq. Input #29 [Hz]</td><td></td></tr>
+<tr><td>[1668]</td><td>Freq. Input #33 [Hz]</td><td></td></tr>
+<tr><td>[1669]</td><td>Pulse Output #27 [Hz]</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-36"></span>
 
@@ -242,47 +244,49 @@
 
 ## 6.2 Parameter List
 
-|**Parameter**|**Default value**|**Range**|**Conversion**|**Data type**|
-|---|---|---|---|---|
-||||**index**||
-|Parameter 8-01 Control Site|[0] Dig. & ctrl. word|[0–2]|–|5|
-|Parameter 8-02 Control Word Source|[0] FC RS485|[0–4]|–|5|
-|Parameter 8-03 Control Word Timeout Time|1 s|0.1–18000|-1|7|
-|Parameter 8-04 Control Word Timeout Function|[0] Off|[0–10]|-1|5|
-|Parameter 8-05 End-of-Timeout Function|[0] Hold set-up|[0–1]|–|5|
-|Parameter 8-06 Reset Control Word Timeout|[0] Do not reset|[0–1]|–|5|
-|Parameter 8-07 Diagnosis Trigger|[0] Disable|[0–3]|–|5|
-|Parameter 8-10 Control Word Profile|[0] FC profile|[0–x]|–|5|
-|Parameter 8-50 Coasting Select|[3] Logic OR|[0–3]|–|5|
-|Parameter 8-51 Quick Stop Select|[3] Logic OR|[0–3]|–|5|
-|Parameter 8-52 DC Brake Select|[3] Logic OR|[0–3]|–|5|
-|Parameter 8-53 Start Select|[3] Logic OR|[0–3]|–|5|
-|Parameter 8-54 Reversing Select|[3] Logic OR|[0–3]|–|5|
-|Parameter 8-55 Set-up Select|[3] Logic OR|[0–3]|–|5|
-|Parameter 8-56 Preset Reference Select|[3] Logic OR|[0–3]|–|5|
-|Parameter 8-90 Bus Jog 1 Speed|100 RPM|0–parameter 4-13 Motor<br>Speed High Limit [RPM]|67|6|
-|Parameter 8-91 Bus Jog 2 Speed|200 RPM|0–parameter 4-13 Motor<br>Speed High Limit [RPM]|67|6|
-|Parameter 10-00 CAN Protocol|[1] DeviceNet|[0–1]|–|5|
-|Parameter 10-01 Baud Rate Select|[20] 125 Kbps|[20–22]|–|5|
-|Parameter 10-02 MAC ID|63|0–63|0|5|
-|Parameter 10-05 Readout Transmit Error<br>Counter|0|0–255|0|5|
-|Parameter 10-06 Readout Receive Error Counter|0|0–255|0|6|
-|Parameter 10-07 Readout Bus Off Counter|0|0–1000|0||
-|Parameter 10-10 Process Data Type Selection|[0]/[2]|[0–3]|0|5|
-|Parameter 10-11 Process Data Config Write|0|list|0|5|
-|Parameter 10-12 Process Data Config Read|0|list|0|5|
-|Parameter 10-13 Warning Parameter|0|0–FFFF|0|5|
-|Parameter 10-14 Net Reference|[0] Off|[0–1]|–|5|
-|Parameter 10-15 Net Control|[0] Off|[0–1]|–|5|
-|Parameter 10-20 COS Filter 1|0|0–FFFF|0|6|
-|Parameter 10-21 COS Filter 2|0|0–FFFF|0|6|
-|Parameter 10-22 COS Filter 3|0|0–FFFF|0|6|
-|Parameter 10-23 COS Filter 4|0|0–FFFF|0|6|
-|Parameter 10-31 Store Data Values|[0] Off|[0–2]|–|5|
-|Parameter 10-32 Devicenet Revision|–|–|–|6|
-|Parameter 10-33 Store Always|[0] Off|[0–1]|–|5|
-|Parameter 16-90 Alarm Word|0|0–FFFF|0|7|
-|Parameter 16-92 Warning Word|0|0–FFFF|0|7|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Default value</strong></th><th><strong>Range</strong></th><th><strong>Conversion</strong><br><strong>index</strong></th><th><strong>Data type</strong></th></tr>
+<tr><td>Parameter 8-01 Control Site</td><td>[0] Dig. &amp; ctrl. word</td><td>[0–2]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-02 Control Word Source</td><td>[0] FC RS485</td><td>[0–4]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-03 Control Word Timeout Time</td><td>1 s</td><td>0.1–18000</td><td>-1</td><td>7</td></tr>
+<tr><td>Parameter 8-04 Control Word Timeout Function</td><td>[0] Oﬀ</td><td>[0–10]</td><td>-1</td><td>5</td></tr>
+<tr><td>Parameter 8-05 End-of-Timeout Function</td><td>[0] Hold set-up</td><td>[0–1]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-06 Reset Control Word Timeout</td><td>[0] Do not reset</td><td>[0–1]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-07 Diagnosis Trigger</td><td>[0] Disable</td><td>[0–3]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-10 Control Word Proﬁle</td><td>[0] FC proﬁle</td><td>[0–x]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-50 Coasting Select</td><td>[3] Logic OR</td><td>[0–3]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-51 Quick Stop Select</td><td>[3] Logic OR</td><td>[0–3]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-52 DC Brake Select</td><td>[3] Logic OR</td><td>[0–3]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-53 Start Select</td><td>[3] Logic OR</td><td>[0–3]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-54 Reversing Select</td><td>[3] Logic OR</td><td>[0–3]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-55 Set-up Select</td><td>[3] Logic OR</td><td>[0–3]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-56 Preset Reference Select</td><td>[3] Logic OR</td><td>[0–3]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 8-90 Bus Jog 1 Speed</td><td>100 RPM</td><td>0–parameter 4-13 Motor Speed High Limit [RPM]</td><td>67</td><td>6</td></tr>
+<tr><td>Parameter 8-91 Bus Jog 2 Speed</td><td>200 RPM</td><td>0–parameter 4-13 Motor Speed High Limit [RPM]</td><td>67</td><td>6</td></tr>
+<tr><td>Parameter 10-00 CAN Protocol</td><td>[1] DeviceNet</td><td>[0–1]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 10-01 Baud Rate Select</td><td>[20] 125 Kbps</td><td>[20–22]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 10-02 MAC ID</td><td>63</td><td>0–63</td><td>0</td><td>5</td></tr>
+<tr><td>Parameter 10-05 Readout Transmit Error Counter</td><td>0</td><td>0–255</td><td>0</td><td>5</td></tr>
+<tr><td>Parameter 10-06 Readout Receive Error Counter</td><td>0</td><td>0–255</td><td>0</td><td>6</td></tr>
+<tr><td>Parameter 10-07 Readout Bus Oﬀ Counter</td><td>0</td><td>0–1000</td><td>0</td><td></td></tr>
+<tr><td>Parameter 10-10 Process Data Type Selection</td><td>[0]/[2]</td><td>[0–3]</td><td>0</td><td>5</td></tr>
+<tr><td>Parameter 10-11 Process Data Conﬁg Write</td><td>0</td><td>list</td><td>0</td><td>5</td></tr>
+<tr><td>Parameter 10-12 Process Data Conﬁg Read</td><td>0</td><td>list</td><td>0</td><td>5</td></tr>
+<tr><td>Parameter 10-13 Warning Parameter</td><td>0</td><td>0–FFFF</td><td>0</td><td>5</td></tr>
+<tr><td>Parameter 10-14 Net Reference</td><td>[0] Oﬀ</td><td>[0–1]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 10-15 Net Control</td><td>[0] Oﬀ</td><td>[0–1]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 10-20 COS Filter 1</td><td>0</td><td>0–FFFF</td><td>0</td><td>6</td></tr>
+<tr><td>Parameter 10-21 COS Filter 2</td><td>0</td><td>0–FFFF</td><td>0</td><td>6</td></tr>
+<tr><td>Parameter 10-22 COS Filter 3</td><td>0</td><td>0–FFFF</td><td>0</td><td>6</td></tr>
+<tr><td>Parameter 10-23 COS Filter 4</td><td>0</td><td>0–FFFF</td><td>0</td><td>6</td></tr>
+<tr><td>Parameter 10-31 Store Data Values</td><td>[0] Oﬀ</td><td>[0–2]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 10-32 Devicenet Revision</td><td>–</td><td>–</td><td>–</td><td>6</td></tr>
+<tr><td>Parameter 10-33 Store Always</td><td>[0] Oﬀ</td><td>[0–1]</td><td>–</td><td>5</td></tr>
+<tr><td>Parameter 16-90 Alarm Word</td><td>0</td><td>0–FFFF</td><td>0</td><td>7</td></tr>
+<tr><td>Parameter 16-92 Warning Word</td><td>0</td><td>0–FFFF</td><td>0</td><td>7</td></tr>
+</table>
+</div>
 
 **Table 6.2 Parameter List**
 
@@ -292,19 +296,22 @@
 
 ### 6.3.1 Object and Data Types Supported
 
-|**Data type**|**Description**|
-|---|---|
-|3|Integer 16|
-|4|Integer 32|
-|5|Unsigned 8|
-|6|Unsigned 16|
-|7|Unsigned 32|
-|9|Visible string|
-|10|Byte string|
-|33|Standardized value (16 bit)|
-|35|Bit sequence|
-|41|Byte|
-|42|Word|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Data type</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3</td><td>Integer 16</td></tr>
+<tr><td>4</td><td>Integer 32</td></tr>
+<tr><td>5</td><td>Unsigned 8</td></tr>
+<tr><td>6</td><td>Unsigned 16</td></tr>
+<tr><td>7</td><td>Unsigned 32</td></tr>
+<tr><td>9</td><td>Visible string</td></tr>
+<tr><td>10</td><td>Byte string</td></tr>
+<tr><td>33</td><td>Standardized value (16 bit)</td></tr>
+<tr><td>35</td><td>Bit sequence</td></tr>
+<tr><td>41</td><td>Byte</td></tr>
+<tr><td>42</td><td>Word</td></tr>
+</table>
+</div>
 
 **Table 6.3 Data Types Supported**
 
@@ -312,24 +319,26 @@
 
 Conversion index refers to a conversion figure used when writing or reading to parameters.
 
-|**Conversion**|**Conversion**|
-|---|---|
-|**index**|**factor**|
-|100|1|
-|67|1/60|
-|6|1000000|
-|5|100000|
-|4|10000|
-|3|1000|
-|2|100|
-|1|10|
-|0|1|
-|-1|0.1|
-|-2|0.01|
-|-3|0.001|
-|-4|0.0001|
-|-5|0.00001|
-|-6|0.000001|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Conversion</strong><br><strong>index</strong></th><th><strong>Conversion</strong><br><strong>factor</strong></th></tr>
+<tr><td>100</td><td>1</td></tr>
+<tr><td>67</td><td>1/60</td></tr>
+<tr><td>6</td><td>1000000</td></tr>
+<tr><td>5</td><td>100000</td></tr>
+<tr><td>4</td><td>10000</td></tr>
+<tr><td>3</td><td>1000</td></tr>
+<tr><td>2</td><td>100</td></tr>
+<tr><td>1</td><td>10</td></tr>
+<tr><td>0</td><td>1</td></tr>
+<tr><td>-1</td><td>0.1</td></tr>
+<tr><td>-2</td><td>0.01</td></tr>
+<tr><td>-3</td><td>0.001</td></tr>
+<tr><td>-4</td><td>0.0001</td></tr>
+<tr><td>-5</td><td>0.00001</td></tr>
+<tr><td>-6</td><td>0.000001</td></tr>
+</table>
+</div>
 
 **Table 6.4 Conversion Index**
 

@@ -60,10 +60,13 @@ Pour définir le relais de sortie, voir le groupe de paramètre 5-4* Relais.
 
 *Illustration 9.40 Influence de la fréquence de coupure du RCD*
 
-|**No.**|01-02|Établissement (normalement ouvert)|
-|---|---|---|
-||01-03|Interruption (normalement fermé)|
-||04-05|Établissement (normalement ouvert)|
-||04-06|Interruption (normalement fermé)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>No.</strong></td><td>01-02</td><td>Établissement (normalement ouvert)</td></tr>
+<tr><td rowspan="3"></td><td>01-03</td><td>Interruption (normalement fermé)</td></tr>
+<tr><td>04-05</td><td>Établissement (normalement ouvert)</td></tr>
+<tr><td>04-06</td><td>Interruption (normalement fermé)</td></tr>
+</table>
+</div>
 
 **Tableau 9.18 Description des relais**

@@ -163,7 +163,7 @@ categories:
             versions:
               - { lang: FR, url: "https://assets.danfoss.com/documents/latest/583623/document.pdf" }
               - { lang: EN, url: "https://assets.danfoss.com/documents/latest/583621/document.pdf" }
-          - name: "Guide d'installation"
+          - name: "Guide d'installation ULH 147-302A"
             type: guide
             versions:
               - { lang: EN, url: "https://assets.danfoss.com/documents/latest/595464/document.pdf" }
@@ -236,7 +236,7 @@ categories:
             versions:
               - { lang: FR, url: "https://assets.danfoss.com/documents/latest/583600/document.pdf" }
               - { lang: EN, url: "https://assets.danfoss.com/documents/latest/583597/document.pdf" }
-          - name: "Guide d'installation"
+          - name: "Guide d'installation horizontal FB12h 893-1260A"
             type: guide
             versions:
               - { lang: EN, url: "https://assets.danfoss.com/documents/latest/582842/document.pdf" }

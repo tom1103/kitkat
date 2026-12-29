@@ -16,55 +16,65 @@ L’unité sans capteur et les informations sans capteur doivent être configur�
 
 ### 20-60 Unité ss capteur
 
-|Valeur par défaut :|–|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>–</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’unité à utiliser avec le paramètre 18-50 Affichage ss capt. [unité].
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[20]|l/s||
-|[21]|l/min||
-|[22]|l/h||
-|[23]|m<sup>3</sup>/s||
-|[24]|m<sup>3</sup>/min||
-|[25]|m<sup>3</sup>/h||
-|[70]|mbar||
-|[71]|bar||
-|[72]|Pa||
-|[73]|kPa||
-|[74]|m WG||
-|[75]|mm Hg||
-|[120]|GPM||
-|[121]|gal/s||
-|[122]|gal/min||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[20]</td><td>l/s</td><td></td></tr>
+<tr><td>[21]</td><td>l/min</td><td></td></tr>
+<tr><td>[22]</td><td>l/h</td><td></td></tr>
+<tr><td>[23]</td><td>m<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[24]</td><td>m<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[25]</td><td>m<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[70]</td><td>mbar</td><td></td></tr>
+<tr><td>[71]</td><td>bar</td><td></td></tr>
+<tr><td>[72]</td><td>Pa</td><td></td></tr>
+<tr><td>[73]</td><td>kPa</td><td></td></tr>
+<tr><td>[74]</td><td>m WG</td><td></td></tr>
+<tr><td>[75]</td><td>mm Hg</td><td></td></tr>
+<tr><td>[120]</td><td>GPM</td><td></td></tr>
+<tr><td>[121]</td><td>gal/s</td><td></td></tr>
+<tr><td>[122]</td><td>gal/min</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0461-15.png){width=720px}
 
 <span id="page-462"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[123]|gal/h||
-|[124]|CFM||
-|[125]|ft<sup>3</sup>/s||
-|[126]|ft<sup>3</sup>/min||
-|[127]|ft<sup>3</sup>/h||
-|[170]|psi||
-|[171]|lb/po<sup>2</sup>||
-|[172]|po WG||
-|[173]|pi WG||
-|[174]|in Hg||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[123]</td><td>gal/h</td><td></td></tr>
+<tr><td>[124]</td><td>CFM</td><td></td></tr>
+<tr><td>[125]</td><td>ft<sup>3</sup>/s</td><td></td></tr>
+<tr><td>[126]</td><td>ft<sup>3</sup>/min</td><td></td></tr>
+<tr><td>[127]</td><td>ft<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[170]</td><td>psi</td><td></td></tr>
+<tr><td>[171]</td><td>lb/po<sup>2</sup></td><td></td></tr>
+<tr><td>[172]</td><td>po WG</td><td></td></tr>
+<tr><td>[173]</td><td>pi WG</td><td></td></tr>
+<tr><td>[174]</td><td>in Hg</td><td></td></tr>
+</table>
+</div>
 
 ### 20-69 Informations ss capteur
 
-|Valeur par défaut :|0|Type de paramètre :|0-25, tableau [8]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[25]|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>0-25, tableau [8]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[25]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Afficher les informations concernant les données sans capteur.

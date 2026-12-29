@@ -164,15 +164,18 @@ The feedback signal is not designed to be a part of the safety function, and it 
 
 **Table 3: Instances of STO Feedback for Systems with Modular Control**
 
-|**State**|**Feedback state**<sup>(1)</sup>|**Additional information**|
-|---|---|---|
-|Standard function|De-energized|The motor is running and no safety function is active.<br>STO feedback is de-energized.|
-|STO state is reached|Energized|STO is requested, and a safe state is reached.<br>STO state is reached and connection to all power units is<br>established. STO output is de-energized.|
-|Configuration needed|De-energized|Safe inputs must have a validated configuration to en-<br>sure that all power units have reached a safe input state.<br>The connected power units are a part of the configura-<br>tion, and without a validated configuration, the safe in-<br>put cannot assume to have a connection to all power<br>units established.|
-|Software update|De-energized|During software update, the state of the safe output is<br>not reliable. STO output is de-energized.|
-|Bootloader and startup|De-energized|The bootloader does not communicate and does not<br>know the state of the STO output on the power units.<br>At startup, the communication is not yet established and<br>the safe input card does not know the state of the safe<br>output on the power units.|
-|Internal failure|De-energized|Indicates a severe issue, for example, in the STO circuitry.<br>It cannot be assumed that the Safety I/O knows that all<br>STO outputs are de-energized.|
-|Internal fatal failure|De-energized|Triggered when a fatal internal issue has occurred, for<br>example, a CPU or RAM fault. The operation cannot be<br>guaranteed, and it cannot be assumed that the safe out-<br>puts can be de-energized.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th><strong>Feedback state</strong><sup>(1)</sup></th><th><strong>Additional information</strong></th></tr>
+<tr><td>Standard function</td><td>De-energized</td><td>The motor is running and no safety function is active. STO feedback is de-energized.</td></tr>
+<tr><td>STO state is reached</td><td>Energized</td><td>STO is requested, and a safe state is reached.<br>STO state is reached and connection to all power units is established. STO output is de-energized.</td></tr>
+<tr><td>Configuration needed</td><td>De-energized</td><td>Safe inputs must have a validated configuration to en-sure that all power units have reached a safe input state. The connected power units are a part of the configura-tion, and without a validated configuration, the safe in-put cannot assume to have a connection to all power units established.</td></tr>
+<tr><td>Software update</td><td>De-energized</td><td>During software update, the state of the safe output is not reliable. STO output is de-energized.</td></tr>
+<tr><td>Bootloader and startup</td><td>De-energized</td><td>The bootloader does not communicate and does not know the state of the STO output on the power units.<br>At startup, the communication is not yet established and the safe input card does not know the state of the safe output on the power units.</td></tr>
+<tr><td>Internal failure</td><td>De-energized</td><td>Indicates a severe issue, for example, in the STO circuitry. It cannot be assumed that the Safety I/O knows that all STO outputs are de-energized.</td></tr>
+<tr><td>Internal fatal failure</td><td>De-energized</td><td>Triggered when a fatal internal issue has occurred, for example, a CPU or RAM fault. The operation cannot be guaranteed, and it cannot be assumed that the safe out-puts can be de-energized.</td></tr>
+</table>
+</div>
 
 _1)_ Energized _: STO_FB+_ ⇨ _STO_FB- circuit closed = current flow = logical "0" with low side driver configuration._ De-energized _: STO_FB+_ ⇨ _STO_FB- circuit open = no current flow = logical "1" with low side driver configuration._
 
@@ -182,8 +185,11 @@ _1)_ Energized _: STO_FB+_ ⇨ _STO_FB- circuit closed = current flow = logical 
 
 <span id="page-18"></span>
 
-|A<br>External safety device<br>B<br>Supply|
-|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>External safety device</td><td>B</td><td>Supply</td></tr>
+</table>
+</div>
 
 It can also be used as a digital output for providing a status signal. In this case, the load could be a digital input of a PLC.
 

@@ -18,25 +18,31 @@ The detailed structure and hierarchy within the parameter groups can vary, depen
 
 **Table 22: Parameter Groups (First 2 Levels)**
 
-|**Index**|**Parameter group name**|**Description**|
-|---|---|---|
-|1|Grid|Contains parameters for configuring and monitoring the energy<br>source of the drive system. Typically, the energy source is the grid.<br>The menu is also used for configuring grid protection settings and<br>viewing the condition of the grid.|
-|2|Power Conversion and DC Link|Contains parameters to configure, monitor, and control the power<br>conversion of the drive. Use the menu for configuring protection<br>settings of the power unit and settings for the rectifier, DC link,<br>and inverter.|
-|3|Filters|Contains parameters to configure, monitor, and control the input<br>filters and output filters.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter group name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Grid</td><td>Contains parameters for configuring and monitoring the energy source of the drive system. Typically, the energy source is the grid. The menu is also used for configuring grid protection settings and viewing the condition of the grid.</td></tr>
+<tr><td>2</td><td>Power Conversion and DC Link</td><td>Contains parameters to configure, monitor, and control the power conversion of the drive. Use the menu for configuring protection settings of the power unit and settings for the rectifier, DC link, and inverter.</td></tr>
+<tr><td>3</td><td>Filters</td><td>Contains parameters to configure, monitor, and control the input filters and output filters.</td></tr>
+</table>
+</div>
 
 <span id="page-94"></span>
 
 **Table 22: Parameter Groups (First 2 Levels) -** (continued)
 
-|**Index**|**Parameter group name**|**Description**|
-|---|---|---|
-|4|Motor|Contains parameters to configure motor, motor control, and mo-<br>tor protection.|
-|5|Application|Contains parameters for application specific features such as<br>process control, speed control, water features, and many more.|
-|6|Maintenance and Service|Contains parameters exclusively related to status, events, and<br>backup and restore.|
-|7|Functional Safety|Contains non-safety-related parameters for configuring Safe<br>Torque Off and other safety features.|
-|8|Customization|Contains parameters to customize and adapt the behavior of the<br>drive and user interface design.|
-|9|I/O|Contains hardware-related parameters to configure I/Os and their<br>options.|
-|10|Connectivity|Contains parameters to configure the built-in and optional com-<br>munications of the drive system.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter group name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>4</td><td>Motor</td><td>Contains parameters to configure motor, motor control, and mo-tor protection.</td></tr>
+<tr><td>5</td><td>Application</td><td>Contains parameters for application specific features such as process control, speed control, water features, and many more.</td></tr>
+<tr><td>6</td><td>Maintenance and Service</td><td>Contains parameters exclusively related to status, events, and backup and restore.</td></tr>
+<tr><td>7</td><td>Functional Safety</td><td>Contains non-safety-related parameters for configuring Safe Torque Off and other safety features.</td></tr>
+<tr><td>8</td><td>Customization</td><td>Contains parameters to customize and adapt the behavior of the drive and user interface design.</td></tr>
+<tr><td>9</td><td>I/O</td><td>Contains hardware-related parameters to configure I/Os and their options.</td></tr>
+<tr><td>10</td><td>Connectivity</td><td>Contains parameters to configure the built-in and optional com-munications of the drive system.</td></tr>
+</table>
+</div>
 
 <span id="page-95"></span>
 

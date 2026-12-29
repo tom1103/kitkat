@@ -58,11 +58,14 @@ The reference handling is an advanced mechanism that sums up references from dif
 
 Process control data (PCD) is the process data sent from the PLC to the frequency converter.
 
-|**Master**|**/slave**||||
-|---|---|---|---|---|
-|1|2|3|.......|10|
-|CTW|MRV|PCD|.......|PCD|
-||||PCD write||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Master/slave</strong></th><th></th><th></th><th></th></tr>
+<tr><td>1</td><td>2</td><td>3</td><td>.......</td><td>10</td></tr>
+<tr><td>CTW</td><td>MRV</td><td>PCD</td><td>.......</td><td>PCD</td></tr>
+<tr><td></td><td></td><td colspan="3">PCD write</td></tr>
+</table>
+</div>
 
 **Table 4.1 Process Control Data**
 
@@ -82,11 +85,14 @@ The settings in parameter 9-15 PCD Write Configuration and parameter 9-16 PCD Re
 
 Process status data is the process data sent from the frequency converter and contains information about the current state.
 
-|**Slave/m**|**aster**||||
-|---|---|---|---|---|
-|1|2|3|......|10|
-|STW|MAV|PCD|......|PCD|
-||||PCD read||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Slave/master</strong></th><th></th><th></th><th></th></tr>
+<tr><td>1</td><td>2</td><td>3</td><td>......</td><td>10</td></tr>
+<tr><td>STW</td><td>MAV</td><td>PCD</td><td>......</td><td>PCD</td></tr>
+<tr><td></td><td></td><td colspan="3">PCD read</td></tr>
+</table>
+</div>
 
 **Table 4.2 Process Status Data**
 
@@ -120,17 +126,20 @@ The final speed limit is set in parameter 4-19 Max Output Frequency.
 
 Table 4.3 lists the reference (MRV) and the feedback (MAV) formats.
 
-|**MRV/MAV**|**Integer in hex**|**Integer in decimal**|
-|---|---|---|
-|100%|4000|16384|
-|75%|3000|12288|
-|50%|2000|8192|
-|25%|1000|4096|
-|0%|0|0|
-|-25%|F000|-4096|
-|-50%|E000|-8192|
-|-75%|D000|-12288|
-|-100%|C000|-16384|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>MRV/MAV</strong></th><th><strong>Integer in hex</strong></th><th><strong>Integer in decimal</strong></th></tr>
+<tr><td>100%</td><td>4000</td><td>16384</td></tr>
+<tr><td>75%</td><td>3000</td><td>12288</td></tr>
+<tr><td>50%</td><td>2000</td><td>8192</td></tr>
+<tr><td>25%</td><td>1000</td><td>4096</td></tr>
+<tr><td>0%</td><td>0</td><td>0</td></tr>
+<tr><td>-25%</td><td>F000</td><td>-4096</td></tr>
+<tr><td>-50%</td><td>E000</td><td>-8192</td></tr>
+<tr><td>-75%</td><td>D000</td><td>-12288</td></tr>
+<tr><td>-100%</td><td>C000</td><td>-16384</td></tr>
+</table>
+</div>
 
 **Table 4.3 Reference/Feedback (MRV/MAV) Format**
 
@@ -154,13 +163,16 @@ The following settings determine the speed, as shown in Table 4.4:
 
 - Parameter 3-03 Maximum Reference set to 3000 RPM.
 
-|**MRV/MAV**||**Actual speed [RPM]**|
-|---|---|---|
-|0%|0 hex|100|
-|25%|1000 hex|825|
-|50%|2000 hex|1550|
-|75%|3000 hex|2275|
-|100%|4000 hex|3000|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>MRV/MAV</strong></th><th><strong>Actual speed [RPM]</strong></th></tr>
+<tr><td>0%</td><td>0 hex</td><td>100</td></tr>
+<tr><td>25%</td><td>1000 hex</td><td>825</td></tr>
+<tr><td>50%</td><td>2000 hex</td><td>1550</td></tr>
+<tr><td>75%</td><td>3000 hex</td><td>2275</td></tr>
+<tr><td>100%</td><td>4000 hex</td><td>3000</td></tr>
+</table>
+</div>
 
 **Table 4.4 Actual Speed for MRV/MAV**
 
@@ -216,24 +228,27 @@ This section describes the functionality of the control word and status word in 
 
 The control word is used to send commands from a master (for example a PC) to a slave.
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|00|OFF 1|ON 1|
-|01|OFF 2|ON 2|
-|02|OFF 3|ON 3|
-|03|Coasting|No coasting|
-|04|Quick stop|Ramp|
-|05|Hold frequency output|Use ramp|
-|06|Ramp stop|Start|
-|07|No function|Reset|
-|08|Jog 1 OFF|Jog 1 ON|
-|09|Jog 2 OFF|Jog 2 ON|
-|10|Data invalid|Data valid|
-|11|No function|Slow down|
-|12|No function|Catch up|
-|13|Parameter set-up|Selection lsb|
-|14|Parameter set-up|Selection msb|
-|15|No function|Reverse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>00</td><td>OFF 1</td><td>ON 1</td></tr>
+<tr><td>01</td><td>OFF 2</td><td>ON 2</td></tr>
+<tr><td>02</td><td>OFF 3</td><td>ON 3</td></tr>
+<tr><td>03</td><td>Coasting</td><td>No coasting</td></tr>
+<tr><td>04</td><td>Quick stop</td><td>Ramp</td></tr>
+<tr><td>05</td><td>Hold frequency output</td><td>Use ramp</td></tr>
+<tr><td>06</td><td>Ramp stop</td><td>Start</td></tr>
+<tr><td>07</td><td>No function</td><td>Reset</td></tr>
+<tr><td>08</td><td>Jog 1 OFF</td><td>Jog 1 ON</td></tr>
+<tr><td>09</td><td>Jog 2 OFF</td><td>Jog 2 ON</td></tr>
+<tr><td>10</td><td>Data invalid</td><td>Data valid</td></tr>
+<tr><td>11</td><td>No function</td><td>Slow down</td></tr>
+<tr><td>12</td><td>No function</td><td>Catch up</td></tr>
+<tr><td>13</td><td>Parameter set-up</td><td>Selection lsb</td></tr>
+<tr><td>14</td><td>Parameter set-up</td><td>Selection msb</td></tr>
+<tr><td>15</td><td>No function</td><td>Reverse</td></tr>
+</table>
+</div>
 
 ### Refer to Illustration 4.4.
 
@@ -335,24 +350,27 @@ The function is only possible if [9] Multi Set-up has been selected in parameter
 
 The status word is used to notify a master (for example a PC) about the status of a slave.
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|00|Control not ready|Control ready|
-|01|Drive not ready|Drive ready|
-|02|Coasting|Enable|
-|03|No error|Trip|
-|04|OFF 2|ON 2|
-|05|OFF 3|ON 3|
-|06|Start possible|Start not possible|
-|07|No warning|Warning|
-|08|Speed≠reference|Speed = reference|
-|09|Local operation|Bus control|
-|10|Out of frequency limit|Frequency limit ok|
-|11|No operation|In operation|
-|12|Drive OK|Stopped, auto start|
-|13|Voltage OK|Voltage exceeded|
-|14|Torque OK|Torque exceeded|
-|15|Timer OK|Timer exceeded|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>00</td><td>Control not ready</td><td>Control ready</td></tr>
+<tr><td>01</td><td>Drive not ready</td><td>Drive ready</td></tr>
+<tr><td>02</td><td>Coasting</td><td>Enable</td></tr>
+<tr><td>03</td><td>No error</td><td>Trip</td></tr>
+<tr><td>04</td><td>OFF 2</td><td>ON 2</td></tr>
+<tr><td>05</td><td>OFF 3</td><td>ON 3</td></tr>
+<tr><td>06</td><td>Start possible</td><td>Start not possible</td></tr>
+<tr><td>07</td><td>No warning</td><td>Warning</td></tr>
+<tr><td>08</td><td>Speed ≠ reference</td><td>Speed = reference</td></tr>
+<tr><td>09</td><td>Local operation</td><td>Bus control</td></tr>
+<tr><td>10</td><td>Out of frequency limit</td><td>Frequency limit ok</td></tr>
+<tr><td>11</td><td>No operation</td><td>In operation</td></tr>
+<tr><td>12</td><td>Drive OK</td><td>Stopped, auto start</td></tr>
+<tr><td>13</td><td>Voltage OK</td><td>Voltage exceeded</td></tr>
+<tr><td>14</td><td>Torque OK</td><td>Torque exceeded</td></tr>
+<tr><td>15</td><td>Timer OK</td><td>Timer exceeded</td></tr>
+</table>
+</div>
 
 **Table 4.7 Status Word Bits**
 
@@ -366,12 +384,15 @@ When bit 00=1, the frequency converter control is ready, but power is not necess
 
 ### Bit 01, VLT not ready/ready
 
-|**Set-up**|**Bit 13**|**Bit 14**|
-|---|---|---|
-|1|0|0|
-|2|1|0|
-|3|0|1|
-|4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Set-up</strong></th><th><strong>Bit 13</strong></th><th><strong>Bit 14</strong></th></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>1</td><td>0</td></tr>
+<tr><td>3</td><td>0</td><td>1</td></tr>
+<tr><td>4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 **Table 4.6 Parameter Set-ups**
 
@@ -479,24 +500,27 @@ Illustration 4.4 shows the basic state transition diagram, where control bits 0�
 
 To select Danfoss FC protocol in the control word, set parameter 8-10 Control Word Profile to [0] Frequency converter profile. Use the control word to send commands from a master (PLC or PC) to a slave (frequency converter).
 
-|**Bit**|**Bit value=0**|**Bit value=1**|
-|---|---|---|
-|00|Reference value|External selection lsb|
-|01|Reference value|External selection msb|
-|02|DC brake|Ramp|
-|03|Coasting|No coasting|
-|04|Quick stop|Ramp|
-|05|Hold output frequency|Use ramp|
-|06|Ramp stop|Start|
-|07|No function|Reset|
-|08|No function|Jog|
-|09|Ramp 1|Ramp 2|
-|10|Data invalid|Data valid|
-|11|No function|Relay 01 active|
-|12|No function|Relay 04 active|
-|13|Parameter set-up|Selection lsb|
-|14|Parameter set-up|Selection msb|
-|15|No function|Reverse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value=0</strong></th><th><strong>Bit value=1</strong></th></tr>
+<tr><td>00</td><td>Reference value</td><td>External selection lsb</td></tr>
+<tr><td>01</td><td>Reference value</td><td>External selection msb</td></tr>
+<tr><td>02</td><td>DC brake</td><td>Ramp</td></tr>
+<tr><td>03</td><td>Coasting</td><td>No coasting</td></tr>
+<tr><td>04</td><td>Quick stop</td><td>Ramp</td></tr>
+<tr><td>05</td><td>Hold output frequency</td><td>Use ramp</td></tr>
+<tr><td>06</td><td>Ramp stop</td><td>Start</td></tr>
+<tr><td>07</td><td>No function</td><td>Reset</td></tr>
+<tr><td>08</td><td>No function</td><td>Jog</td></tr>
+<tr><td>09</td><td>Ramp 1</td><td>Ramp 2</td></tr>
+<tr><td>10</td><td>Data invalid</td><td>Data valid</td></tr>
+<tr><td>11</td><td>No function</td><td>Relay 01 active</td></tr>
+<tr><td>12</td><td>No function</td><td>Relay 04 active</td></tr>
+<tr><td>13</td><td>Parameter set-up</td><td>Selection lsb</td></tr>
+<tr><td>14</td><td>Parameter set-up</td><td>Selection msb</td></tr>
+<tr><td>15</td><td>No function</td><td>Reverse</td></tr>
+</table>
+</div>
 
 **Table 4.8 Bit Values for FC Control Word**
 
@@ -558,12 +582,15 @@ Bit 06=0 stops the frequency converter and the motor speed ramps down to stop vi
 
 Bit 06=1 allows the frequency converter to start the motor if the other starting conditions have been fulfilled.
 
-|**Set-up**|**Bit 14**|**Bit 13**|
-|---|---|---|
-|1|0|0|
-|2|0|1|
-|3|1|0|
-|4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Set-up</strong></th><th><strong>Bit 14</strong></th><th><strong>Bit 13</strong></th></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 **Table 4.10 Set-up selection**
 
@@ -613,24 +640,27 @@ Bit 11=0, relay 01 is not activated. Bit 11=1, relay 01 is activated, provided c
 
 Bit 12=0, relay 04 is not activated. Bit 12=1, relay 04 is activated, provided [37] Control word bit 12 is selected in parameter 5-40 Function Relay.
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|00|Control not ready|Control ready|
-|01|Frequency converter not<br>ready|Frequency converter ready|
-|02|Coasting|Enable|
-|03|No error|Trip|
-|04|No error|Error (no trip)|
-|05|Reserved|–|
-|06|No error|Trip lock|
-|07|No warning|Warning|
-|08|Speed reference|Speed=reference|
-|09|Local operation|Bus control|
-|10|Out of frequency limit|Frequency limit ok|
-|11|No operation|In operation|
-|12|Frequency converter OK|Stopped, auto start|
-|13|Voltage OK|Voltage exceeded|
-|14|Torque OK|Torque exceeded|
-|15|Timer OK|Timer exceeded|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>00</td><td>Control not ready</td><td>Control ready</td></tr>
+<tr><td>01</td><td>Frequency converter not ready</td><td>Frequency converter ready</td></tr>
+<tr><td>02</td><td>Coasting</td><td>Enable</td></tr>
+<tr><td>03</td><td>No error</td><td>Trip</td></tr>
+<tr><td>04</td><td>No error</td><td>Error (no trip)</td></tr>
+<tr><td>05</td><td>Reserved</td><td>–</td></tr>
+<tr><td>06</td><td>No error</td><td>Trip lock</td></tr>
+<tr><td>07</td><td>No warning</td><td>Warning</td></tr>
+<tr><td>08</td><td>Speed reference</td><td>Speed=reference</td></tr>
+<tr><td>09</td><td>Local operation</td><td>Bus control</td></tr>
+<tr><td>10</td><td>Out of frequency limit</td><td>Frequency limit ok</td></tr>
+<tr><td>11</td><td>No operation</td><td>In operation</td></tr>
+<tr><td>12</td><td>Frequency converter OK</td><td>Stopped, auto start</td></tr>
+<tr><td>13</td><td>Voltage OK</td><td>Voltage exceeded</td></tr>
+<tr><td>14</td><td>Torque OK</td><td>Torque exceeded</td></tr>
+<tr><td>15</td><td>Timer OK</td><td>Timer exceeded</td></tr>
+</table>
+</div>
 
 **Table 4.11 Definition of Status Bits**
 

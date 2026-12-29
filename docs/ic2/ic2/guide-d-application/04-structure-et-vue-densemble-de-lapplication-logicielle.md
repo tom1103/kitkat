@@ -24,24 +24,28 @@ Le principe de conception de base de la structure de l’application logicielle 
 
 Le tableau suivant fournit des informations sur les groupes de paramètres.
 
-|**Indice de menu/groupe de**|**Nom du groupe de**|**Description**|
-|---|---|---|
-|**paramètres**|**paramètres**||
-|1|Réseau|Contient les paramètres de configuration, de surveillance et<br>de commande de la source d’énergie du système de variateur.<br>Généralement, la source d’énergie est le réseau. Le menu permet<br>également de configurer les réglages de protection du réseau et de<br>visualiser l’état du réseau.|
-|2|Conversion de puissance|Contient les paramètres de configuration, de surveillance et de<br>commande de la conversion de puissance du variateur. Le menu<br>permet de configurer les réglages de protection du module de<br>puissance et les réglages du redresseur, du bus CC et de l’onduleur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de menu/groupe de paramètres</strong></th><th><strong>Nom du groupe de paramètres</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Réseau</td><td>Contient les paramètres de configuration, de surveillance et<br>de commande de la source d’énergie du système de variateur. Généralement, la source d’énergie est le réseau. Le menu permet également de configurer les réglages de protection du réseau et de visualiser l’état du réseau.</td></tr>
+<tr><td>2</td><td>Conversion de puissance</td><td>Contient les paramètres de configuration, de surveillance et de commande de la conversion de puissance du variateur. Le menu permet de configurer les réglages de protection du module de puissance et les réglages du redresseur, du bus CC et de l’onduleur.</td></tr>
+</table>
+</div>
 
 <span id="page-47"></span>
 
-|**Indice de menu/groupe de**|**Nom du groupe de**|**Description**|
-|---|---|---|
-|**paramètres**|**paramètres**||
-|3|Filtres et hacheur de<br>freinage|Contient les paramètres de configuration, de surveillance et de<br>commande des filtres, du hacheur de freinage et des résistances de<br>freinage.|
-|4|Moteur|Contient les paramètres de configuration du moteur, du contrôle<br>moteur et de la protection du moteur.|
-|5|Application|Contient les paramètres des fonctions spécifiques à l’application,<br>notamment le contrôle de process, la commande de vitesse, la<br>commande de couple, la commande de frein mécanique.|
-|6|Maintenance et Entretien|Contient les paramètres relatifs exclusivement à l’état, aux<br>événements et aux fonctions d’entretien.|
-|8|Personnalisation|Contient les paramètres de personnalisation des affichages.|
-|9|E/S|Contient les paramètres de configuration des E/S digitales ou<br>analogiques.|
-|10|Connectivité|Paramètres de configuration de la communication du système de<br>variateur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de menu/groupe de paramètres</strong></th><th><strong>Nom du groupe de paramètres</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3</td><td>Filtres et hacheur de freinage</td><td>Contient les paramètres de configuration, de surveillance et de commande des filtres, du hacheur de freinage et des résistances de freinage.</td></tr>
+<tr><td>4</td><td>Moteur</td><td>Contient les paramètres de configuration du moteur, du contrôle moteur et de la protection du moteur.</td></tr>
+<tr><td>5</td><td>Application</td><td>Contient les paramètres des fonctions spécifiques à l’application, notamment le contrôle de process, la commande de vitesse, la commande de couple, la commande de frein mécanique.</td></tr>
+<tr><td>6</td><td>Maintenance et Entretien</td><td>Contient les paramètres relatifs exclusivement à l’état, aux événements et aux fonctions d’entretien.</td></tr>
+<tr><td>8</td><td>Personnalisation</td><td>Contient les paramètres de personnalisation des affichages.</td></tr>
+<tr><td>9</td><td>E/S</td><td>Contient les paramètres de configuration des E/S digitales ou analogiques.</td></tr>
+<tr><td>10</td><td>Connectivité</td><td>Paramètres de configuration de la communication du système de variateur.</td></tr>
+</table>
+</div>
 
 <span id="page-48"></span>
 

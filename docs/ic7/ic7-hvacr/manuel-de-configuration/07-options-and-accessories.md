@@ -54,22 +54,25 @@ More I/O functions can be added to the frequency converters to match the specifi
 
 **Table 5: Functional Extension Options for iC7-HVACR**
 
-|**Option**|**Description**|
-|---|---|
-|General Purpose I/O OC7C0|The General Purpose I/O option adds 3 digital inputs, 2 digital outputs, 2 analog inputs, 1 analog out-|
-||put, and temperature measurement support (Pt1000, Ni1000, and KTY81).|
-|Relay Option OC7R0|The Relay option offers 3 more relays: 2 NO/NC and 1 NO rated for up to 250 V AC/2 A.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>General Purpose I/O OC7C0</td><td>The General Purpose I/O option adds 3 digital inputs, 2 digital outputs, 2 analog inputs, 1 analog out-put, and temperature measurement support (Pt1000, Ni1000, and KTY81).</td></tr>
+<tr><td>Relay Option OC7R0</td><td>The Relay option offers 3 more relays: 2 NO/NC and 1 NO rated for up to 250 V AC/2 A.</td></tr>
+</table>
+</div>
 
 <span id="page-36"></span>
 
 **Table 5: Functional Extension Options for iC7-HVACR -** (continued)
 
-|**Option**|**Description**|
-|---|---|
-|Temperature Measurement|The Temperature Measurement option adds 5 temperature sensor inputs with compensation input.|
-|OC7T0|Supported sensors are Pt100, Pt1000, Ni1000, and KTY81.|
-|Temperature & Analog I/O|The Temperature & Analog I/O option adds 3 analog inputs, 3 analog output, and support for 3 tem-|
-|OC7T2|perature measurements. Supported sensors are 3K, 10K, and PT1000.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Temperature Measurement OC7T0</td><td>The Temperature Measurement option adds 5 temperature sensor inputs with compensation input. Supported sensors are Pt100, Pt1000, Ni1000, and KTY81.</td></tr>
+<tr><td>Temperature &amp; Analog I/O OC7T2</td><td>The Temperature &amp; Analog I/O option adds 3 analog inputs, 3 analog output, and support for 3 tem-perature measurements. Supported sensors are 3K, 10K, and PT1000.</td></tr>
+</table>
+</div>
 
 ### 7.3.2 Option Slots
 
@@ -103,22 +106,25 @@ As the connections to some option positions are established via other options, t
 
 **Table 6: Number of Functional Extensions per Frame**
 
-|**Frame**||**Standard co**<br>**(B5S, B5E)**|**ntrol board**|**Advanced control board (A5S, A5E)**||||||
-|---|---|---|---|---|---|---|---|---|---|
-|||**Number of**<br>**options**|**Slot A**|**Number of**<br>**options**|**Slot A**|**Slot B**|**Slot C**|**Slot D**|**Slot E**|
-|IP20/UL|FA02a|1|O|–|–|–|–|–|–|
-|Open Type|FA02b|–|–|2|O|O|–|–|–|
-||FA03a|1|O|–|–|–|–|–|–|
-||FA03b|–|–|3|O|O|O|–|–|
-||FA04a|1|O|–|–|–|–|–|–|
-||FA04b|–|–|3|O|O|O|–|–|
-||FA05a|1|O|–|–|–|–|–|–|
-||FA05b|–|–|4|O|O|O|O|–|
-||FA06–FA12|1|O|4|O|–|O|O|O|
-|IP21/UL|FK03|1|O|3|O|–|O|O|–|
-|Type 1|FK05–FK12|1|O|4|O|–|O|O|O|
-|IP54/IP55/|FB03|1|O|3|O|–|O|O|–|
-|UL Type 12|FB05–FB12|1|O|4|O|–|O|O|O|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2" colspan="2"><strong>Frame</strong></th><th colspan="2"><strong>Standard control board (B5S, B5E)</strong></th><th colspan="6"><strong>Advanced control board (A5S, A5E)</strong></th></tr>
+<tr><td><strong>Number of options</strong></td><td><strong>Slot A</strong></td><td><strong>Number of options</strong></td><td><strong>Slot A</strong></td><td><strong>Slot B</strong></td><td><strong>Slot C</strong></td><td><strong>Slot D</strong></td><td><strong>Slot E</strong></td></tr>
+<tr><td rowspan="9">IP20/UL Open Type</td><td>FA02a</td><td>1</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FA02b</td><td>–</td><td>–</td><td>2</td><td>O</td><td>O</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FA03a</td><td>1</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FA03b</td><td>–</td><td>–</td><td>3</td><td>O</td><td>O</td><td>O</td><td>–</td><td>–</td></tr>
+<tr><td>FA04a</td><td>1</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FA04b</td><td>–</td><td>–</td><td>3</td><td>O</td><td>O</td><td>O</td><td>–</td><td>–</td></tr>
+<tr><td>FA05a</td><td>1</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FA05b</td><td>–</td><td>–</td><td>4</td><td>O</td><td>O</td><td>O</td><td>O</td><td>–</td></tr>
+<tr><td>FA06–FA12</td><td>1</td><td>O</td><td>4</td><td>O</td><td>–</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td rowspan="2">IP21/UL Type 1</td><td>FK03</td><td>1</td><td>O</td><td>3</td><td>O</td><td>–</td><td>O</td><td>O</td><td>–</td></tr>
+<tr><td>FK05–FK12</td><td>1</td><td>O</td><td>4</td><td>O</td><td>–</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td rowspan="2">IP54/IP55/UL Type 12</td><td>FB03</td><td>1</td><td>O</td><td>3</td><td>O</td><td>–</td><td>O</td><td>O</td><td>–</td></tr>
+<tr><td>FB05–FB12</td><td>1</td><td>O</td><td>4</td><td>O</td><td>–</td><td>O</td><td>O</td><td>O</td></tr>
+</table>
+</div>
 
 ![](_img/p0037-03.png){width=682px}
 

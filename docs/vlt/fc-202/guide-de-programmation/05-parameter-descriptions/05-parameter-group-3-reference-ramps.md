@@ -4,12 +4,13 @@
 
 #### 3-02 Minimum Reference
 
-|**Default value:**|Size related|**Parameter type:**|Range, -999999.999|
-|---|---|---|---|
-||||ReferenceFeedbackUnit - par.|
-||||3-03 Maximum Reference|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 ReferenceFeedbackUnit - par. 3-03 Maximum Reference</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the minimum reference. The minimum reference is the lowest value obtainable by summing all references. Minimum reference is active only when parameter 3-00 Reference Range is set to [0] Min.- Max. The minimum reference unit matches:
 
@@ -21,12 +22,13 @@ If option [10] Synchronization is selected in parameter 1-00 Configuration Mode,
 
 #### 3-03 Maximum Reference
 
-|**Default value:**|Size related|**Parameter type:**|Range, par. 3-02 Minimum|
-|---|---|---|---|
-||||Reference - 999999.999|
-||||ReferenceFeedbackUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, par. 3-02 Minimum Reference - 999999.999 ReferenceFeedbackUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the maximum reference. The maximum reference is the highest value obtainable by summing all references. The maximum reference unit matches:
 
@@ -40,21 +42,31 @@ If [9] Positioning is selected in parameter 1-00 Configuration Mode, this parame
 
 #### 3-04 Reference Function
 
-|**Default value:**|[0] Sum|**Parameter type:**<br>Option|
-|---|---|---|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]*|Sum|Sums both external and preset reference sources.|
-|[1]|External/Preset|Use either the preset or the external reference source. Shift<br>between external and preset via a command or a digital input.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Sum</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Sum</td><td>Sums both external and preset reference sources.</td></tr>
+<tr><td>[1]</td><td>External/Preset</td><td>Use either the preset or the external reference source. Shift between external and preset via a command or a digital input.</td></tr>
+</table>
+</div>
 
 #### 3-05 On Reference Window
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 999999.999|
-|---|---|---|---|
-||||ReferenceFeedbackUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 999999.999 ReferenceFeedbackUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the tolerance window for on-reference status. Depending on the option selected in parameter 1-00 Configuration Mode, this parameter defines the following:
 
@@ -68,10 +80,13 @@ Select the preset references. Select [16] Preset ref bit 0, [17] Preset ref bit 
 
 #### 3-10 Preset Reference
 
-|**Default value:**|0%|**Parameter type:**|Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter up to 8 different preset references (0–7) in this parameter, using array programming. The preset reference is stated as a percentage of the value RefMAX (parameter 3-03 Maximum Reference). If a RefMIN different from 0 (parameter 3-02 Minimum Reference) is programmed, the preset reference is calculated as a percentage of the full reference range, that is on the basis of the difference between RefMAX and RefMIN. Afterwards, the value is added to RefMIN. When using preset references, select preset reference bit 0/1/2 [16], [17] or [18] for the corresponding digital inputs in parameter group 5-1* Digital Inputs.
 
@@ -87,51 +102,65 @@ Enter up to 8 different preset references (0–7) in this parameter, using array
 
 **Table 20: Preset Referenece Bits**
 
-|**Preset ref. bit**|**2**|**1**|**0**|
-|---|---|---|---|
-|Preset ref. 0|0|0|0|
-|Preset ref. 1|0|0|1|
-|Preset ref. 2|0|1|0|
-|Preset ref. 3|0|1|1|
-|Preset ref. 4|1|0|0|
-|Preset ref. 5|1|0|1|
-|Preset ref. 6|1|1|0|
-|Preset ref. 7|1|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Preset ref. bit</strong></th><th><strong>2</strong></th><th><strong>1</strong></th><th><strong>0</strong></th></tr>
+<tr><td>Preset ref. 0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Preset ref. 1</td><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>Preset ref. 2</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>Preset ref. 3</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>Preset ref. 4</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>Preset ref. 5</td><td>1</td><td>0</td><td>1</td></tr>
+<tr><td>Preset ref. 6</td><td>1</td><td>1</td><td>0</td></tr>
+<tr><td>Preset ref. 7</td><td>1</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 <span id="page-124"></span>
 
 #### 3-11 Jog Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-14 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-14 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The jog speed is a fixed output speed at which the drive is running when the jog function is activated. See also parameter 3-80 Jog/ Homing Ramp Time.
 
 #### 3-13 Reference Site
 
-|**Default value:**|[0] Linked to hand/auto|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Linked to hand/auto</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select which reference site to activate.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Linked to hand/auto|Use local reference when in hand-on mode, or remote reference<br>when in auto-on mode.|
-|[1]|Remote|Use remote reference in both hand-on mode and auto-on mode.|
-|[2]|Local|Use local reference in both hand-on and auto-on mode.|
-|||**NOTE:**When set to[2] Local, the drive starts with this setting<br>again after a power-down.|
-|[3]|Linked to H/A MCO|Select this option to enable the FFACC factor in parameter32-66<br>Acceleration Feed-Forward. Enabling FFACC reduces jitter and<br>makes the transmission from the motion controller to the control<br>card of the drive faster. This leads to faster response times for<br>dynamic applications and position control. For more information<br>about FFACC, see VLT® Motion Control MCO 305 Operating<br>Instructions.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Linked to hand/auto</td><td>Use local reference when in hand-on mode, or remote reference when in auto-on mode.</td></tr>
+<tr><td>[1]</td><td>Remote</td><td>Use remote reference in both hand-on mode and auto-on mode.</td></tr>
+<tr><td>[2]</td><td>Local</td><td>Use local reference in both hand-on and auto-on mode.<br><strong>NOTE:</strong> When set to [2] Local, the drive starts with this setting again after a power-down.</td></tr>
+<tr><td>[3]</td><td>Linked to H/A MCO</td><td>Select this option to enable the FFACC factor in parameter 32-66 Acceleration Feed-Forward. Enabling FFACC reduces jitter and makes the transmission from the motion controller to the control card of the drive faster. This leads to faster response times for dynamic applications and position control. For more information about FFACC, see VLT® Motion Control MCO 305 Operating Instructions.</td></tr>
+</table>
+</div>
 
 #### 3-14 Preset Relative Reference
 
-|**Default value:**|0%|**Parameter type:**|Range, -100 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, -100 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The actual reference, X, is increased or decreased with percentage Y, which gives the resulting actual reference, Z. The actual reference (X) is the sum of the inputs selected in:
 
@@ -153,31 +182,37 @@ The actual reference, X, is increased or decreased with percentage Y, which give
 
 #### 3-15 Reference Resource 1
 
-|**Default value:**|[1] Analog input 53|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Analog input 53</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the reference input to be used for the 1st reference signal. Parameter 3-15 Resource Reference 1, parameter 3-16 Resource Reference 2, and parameter 3-17 Resource Reference 3 define up to 3 different reference signals. The sum of these reference signals defines the actual reference.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|No function||
-|[1]*|Analog Input 53||
-|[2]|Analog Input 54||
-|[7]|Frequency Input 29||
-|[8]|Frequency Input 33||
-|[11]|Local Bus Reference|Reference from terminals 68 and 69.|
-|[20]|Digital Potmeter||
-|[21]|Analog Input X30/11|VLT® General Purpose I/O MCB 101|
-|[22]|Analog Input X30/12|VLT® General Purpose I/O MCB 101|
-|[23]|Analog Input X42/1||
-|[24]|Analog Input X42/3||
-|[25]|Analog Input X42/5||
-|[29]|Analog Input X48/2||
-|[30]|Ext. closed loop 1||
-|[31]|Ext. closed loop 2||
-|[32]|Ext. closed loop 3||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>No function</td><td></td></tr>
+<tr><td>[1]*</td><td>Analog Input 53</td><td></td></tr>
+<tr><td>[2]</td><td>Analog Input 54</td><td></td></tr>
+<tr><td>[7]</td><td>Frequency Input 29</td><td></td></tr>
+<tr><td>[8]</td><td>Frequency Input 33</td><td></td></tr>
+<tr><td>[11]</td><td>Local Bus Reference</td><td>Reference from terminals 68 and 69.</td></tr>
+<tr><td>[20]</td><td>Digital Potmeter</td><td></td></tr>
+<tr><td>[21]</td><td>Analog Input X30/11</td><td>VLT® General Purpose I/O MCB 101</td></tr>
+<tr><td>[22]</td><td>Analog Input X30/12</td><td>VLT® General Purpose I/O MCB 101</td></tr>
+<tr><td>[23]</td><td>Analog Input X42/1</td><td></td></tr>
+<tr><td>[24]</td><td>Analog Input X42/3</td><td></td></tr>
+<tr><td>[25]</td><td>Analog Input X42/5</td><td></td></tr>
+<tr><td>[29]</td><td>Analog Input X48/2</td><td></td></tr>
+<tr><td>[30]</td><td>Ext. closed loop 1</td><td></td></tr>
+<tr><td>[31]</td><td>Ext. closed loop 2</td><td></td></tr>
+<tr><td>[32]</td><td>Ext. closed loop 3</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-126"></span>
 
@@ -195,83 +230,92 @@ Select the reference input to be used for the 1st reference signal. Parameter 3-
 
 Select the reference input to be used for the 2nd reference signal. Parameter 3-15 Resource Reference 1, parameter 3-16 Resource Reference 2, and parameter 3-17 Resource Reference 3 define up to 3 different reference signals. The sum of these reference signals defines the actual reference.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function||
-|[1]|Analog Input 53||
-|[2]|Analog Input 54||
-|[7]|Frequency Input 29||
-|[8]|Frequency Input 33||
-|[11]|Local Bus Reference|Reference from terminals 68 and 69.|
-|[15]|MCO Encoder 1 X56||
-|[20]|Digital Potmeter||
-|[21]|Analog Input X30/11|VLT® General Purpose I/O MCB 101|
-|[22]|Analog Input X30/12|VLT® General Purpose I/O MCB 101|
-|[23]|Analog Input X42/1||
-|[24]|Analog Input X42/3||
-|[25]|Analog Input X42/5||
-|[29]|Analog Input X48/2||
-|[30]|Ext. closed loop 1||
-|[31]|Ext. closed loop 2||
-|[32]|Ext. closed loop 3||
-|[35]|Digital input select|The drive selects AI53 or AI54 as the reference source based on|
-|||the input signal defined in option[42] Ref source bit 0as 1 of the|
-|||digital inputs. For more information, see parameter group5-1*|
-|||Digital Inputs, option[42] Ref source bit 0.|
-|[37]|Analog Input X49/1||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td></td></tr>
+<tr><td>[1]</td><td>Analog Input 53</td><td></td></tr>
+<tr><td>[2]</td><td>Analog Input 54</td><td></td></tr>
+<tr><td>[7]</td><td>Frequency Input 29</td><td></td></tr>
+<tr><td>[8]</td><td>Frequency Input 33</td><td></td></tr>
+<tr><td>[11]</td><td>Local Bus Reference</td><td>Reference from terminals 68 and 69.</td></tr>
+<tr><td>[15]</td><td>MCO Encoder 1 X56</td><td></td></tr>
+<tr><td>[20]</td><td>Digital Potmeter</td><td></td></tr>
+<tr><td>[21]</td><td>Analog Input X30/11</td><td>VLT® General Purpose I/O MCB 101</td></tr>
+<tr><td>[22]</td><td>Analog Input X30/12</td><td>VLT® General Purpose I/O MCB 101</td></tr>
+<tr><td>[23]</td><td>Analog Input X42/1</td><td></td></tr>
+<tr><td>[24]</td><td>Analog Input X42/3</td><td></td></tr>
+<tr><td>[25]</td><td>Analog Input X42/5</td><td></td></tr>
+<tr><td>[29]</td><td>Analog Input X48/2</td><td></td></tr>
+<tr><td>[30]</td><td>Ext. closed loop 1</td><td></td></tr>
+<tr><td>[31]</td><td>Ext. closed loop 2</td><td></td></tr>
+<tr><td>[32]</td><td>Ext. closed loop 3</td><td></td></tr>
+<tr><td>[35]</td><td>Digital input select</td><td>The drive selects AI53 or AI54 as the reference source based on the input signal defined in option [42] Ref source bit 0 as 1 of the digital inputs. For more information, see parameter group 5-1* Digital Inputs, option [42] Ref source bit 0.</td></tr>
+<tr><td>[37]</td><td>Analog Input X49/1</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-127"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[38]|Analog Input X49/3|||
-|[39]|Analog Input X49/5|||
-|[133]|Fieldbus REF 1|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[38]</td><td>Analog Input X49/3</td><td></td></tr>
+<tr><td>[39]</td><td>Analog Input X49/5</td><td></td></tr>
+<tr><td>[133]</td><td>Fieldbus REF 1</td><td></td></tr>
+</table>
+</div>
 
 ### 3-17 Reference Resource 3
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the reference input to be used for the 3rd reference signal. Parameter 3-15 Resource Reference 1, parameter 3-16 Resource Reference 2, and parameter 3-17 Resource Reference 3 define up to 3 different reference signals. The sum of these reference signals defines the actual reference.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function||
-|[1]|Analog Input 53||
-|[2]|Analog Input 54||
-|[7]|Frequency Input 29||
-|[8]|Frequency Input 33||
-|[11]|Local Bus Reference|Reference from terminals 68 and 69.|
-|[20]|Digital Potmeter||
-|[21]|Analog Input X30/11||
-|[22]|Analog Input X30/12||
-|[23]|Analog Input X42/1||
-|[24]|Analog Input X42/3||
-|[25]|Analog Input X42/5||
-|[29]|Analog Input X48/2||
-|[30]|Ext. closed loop 1||
-|[31]|Ext. closed loop 2||
-|[32]|Ext. closed loop 3||
-|[35]|Digital input select|The drive selects AI53 or AI54 as the reference source based on|
-|||the input signal defined in option[42] Ref source bit 0as 1 of the|
-|||digital inputs. For more information, see parameter group5-1*|
-|||Digital inputs,[42] Ref source bit 0.|
-|[37]|Analog Input X49/1||
-|[38]|Analog Input X49/3||
-|[39]|Analog Input X49/5||
-|[133]|Fieldbus REF 1||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td></td></tr>
+<tr><td>[1]</td><td>Analog Input 53</td><td></td></tr>
+<tr><td>[2]</td><td>Analog Input 54</td><td></td></tr>
+<tr><td>[7]</td><td>Frequency Input 29</td><td></td></tr>
+<tr><td>[8]</td><td>Frequency Input 33</td><td></td></tr>
+<tr><td>[11]</td><td>Local Bus Reference</td><td>Reference from terminals 68 and 69.</td></tr>
+<tr><td>[20]</td><td>Digital Potmeter</td><td></td></tr>
+<tr><td>[21]</td><td>Analog Input X30/11</td><td></td></tr>
+<tr><td>[22]</td><td>Analog Input X30/12</td><td></td></tr>
+<tr><td>[23]</td><td>Analog Input X42/1</td><td></td></tr>
+<tr><td>[24]</td><td>Analog Input X42/3</td><td></td></tr>
+<tr><td>[25]</td><td>Analog Input X42/5</td><td></td></tr>
+<tr><td>[29]</td><td>Analog Input X48/2</td><td></td></tr>
+<tr><td>[30]</td><td>Ext. closed loop 1</td><td></td></tr>
+<tr><td>[31]</td><td>Ext. closed loop 2</td><td></td></tr>
+<tr><td>[32]</td><td>Ext. closed loop 3</td><td></td></tr>
+<tr><td>[35]</td><td>Digital input select</td><td>The drive selects AI53 or AI54 as the reference source based on the input signal defined in option [42] Ref source bit 0 as 1 of the digital inputs. For more information, see parameter group 5-1* Digital inputs, [42] Ref source bit 0.</td></tr>
+<tr><td>[37]</td><td>Analog Input X49/1</td><td></td></tr>
+<tr><td>[38]</td><td>Analog Input X49/3</td><td></td></tr>
+<tr><td>[39]</td><td>Analog Input X49/5</td><td></td></tr>
+<tr><td>[133]</td><td>Fieldbus REF 1</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-128"></span>
 
 ### 3-19 Jog Speed [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-13 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-13 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter a value for the jog speed nJOG, which is a fixed output speed. The drive runs at this speed when the jog function is activated. The maximum limit is defined in parameter 4-13 Motor Speed High Limit [RPM]. See also parameter 3-80 Jog/Homing Ramp Time.
 
@@ -285,19 +329,25 @@ Configure the ramp times for each of the 2 ramps (parameter group 3-4* Ramp 1 an
 
 ### 3-41 Ramp 1 Ramp Up Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.10 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.10 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the ramp-up time, that is the acceleration time from 0 RPM to parameter 1-25 Motor Nominal Speed. Select a ramp-up time such that the output current does not exceed the current limit in parameter 4-18 Current Limit during ramping. See ramp-down time in parameter 3-42 Ramp 1 Ramp Down Time.
 
 ### 3-42 Ramp 1 Ramp Down Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.10 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.10 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the ramp-down time, that is the deceleration time from parameter 1-25 Motor Nominal Speed–0 RPM. Select a ramp-down time preventing overvoltage from arising in the inverter due to regeneratibe operation of the motor. The ramp-down time should also be long enough to prevent that the generated current exceeds the current limit set in parameter 4-18 Current Limit See ramp-up time in parameter 3-41 Ramp 1 Ramp Up Time.
 
@@ -311,19 +361,25 @@ To select ramp parameters, see parameter group 3-4* Ramp 1.
 
 ### 3-51 Ramp 2 Ramp Up Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.10 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.10 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the ramp-up time, that is the acceleration time from 0 RPM to parameter 1-25 Motor Nominal Speed. Select a ramp-up time such that the output current does not exceed the current limit in parameter 4-18 Current Limit during ramping. See ramp-down time in parameter 3-52 Ramp 2 Ramp Down Time.
 
 ### 3-52 Ramp 2 Ramp Down Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.10 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.10 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the ramp-down time, that is the deceleration time from parameter 1-25 Motor Nominal Speed–0 RPM. Select a ramp-down time preventing overvoltage from arising in the inverter due to regeneratibe operation of the motor. The ramp-down time should also be long enough to prevent that the generated current exceeds the current limit set in parameter 4-18 Current Limit See ramp-up time in parameter 3-51 Ramp 2 Ramp Up Time.
 
@@ -331,10 +387,13 @@ Enter the ramp-down time, that is the deceleration time from parameter 1-25 Moto
 
 ### 3-80 Jog Ramp Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.1 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.1 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the jog ramp time, that is the acceleration/deceleration time between 0 RPM and the nominal motor speed (nM,N) (set in parameter 1-25 Motor Nominal Speed). Ensure that the resulting output current required for the given jog ramp time does not exceed the current limit in parameter 4-18 Current Limit. The jog ramp time starts after activating a jog signal via the control panel, a selected digital input, or the serial communication port.
 
@@ -348,10 +407,13 @@ Enter the jog ramp time, that is the acceleration/deceleration time between 0 RP
 
 ### 3-81 Quick Stop Ramp Time
 
-|**Default value:**|Size related|**Parameter type:**|Range,|1 - 3600 s|
-|---|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|-2||
-|**Data type:**|Uint32|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the quick–stop ramp-down time, that is the deceleration time from the synchronous motor speed to 0 RPM. Ensure that no resulting overvoltage occurs in the inverter due to regenerative operation of the motor required to achieve the given ramp-down time. Ensure also that the generated current required to achieve the given ramp-down time does not exceed the current limit (set in parameter 4-18 Current Limit). Quick stop is activated with a signal on a selected digital input, or via the serial communication port.
 
@@ -361,16 +423,22 @@ Enter the quick–stop ramp-down time, that is the deceleration time from the sy
 
 ### 3-84 Initial Ramp Time
 
-|**Default value:**|0 s|**Parameter type:**|Range, 0 - 60 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+</table>
+</div>
 
 ![](../_img/p0130-11.png){width=701px}
 
 <span id="page-131"></span>
 
-|**Data type:**<br>Uint16|**Change during operation:**|True|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the initial ramp-up time from 0 speed to motor speed low limit (parameter 4-11 Motor Speed Low Limit [RPM] or parameter 4-12 Motor Speed Low Limit [Hz]). Submersible deep-well pumps can be damaged by running below minimum speed. A fast ramp time below minimum pump speed is recommended. This parameter may be applied as a fast ramp rate from 0 speed to motor low speed limit, see the figure below.
 
@@ -380,10 +448,13 @@ Enter the initial ramp-up time from 0 speed to motor speed low limit (parameter 
 
 ### 3-85 Check Valve Ramp
 
-|**Default value:**|0 s|**Parameter type:**|Range, 0 - 650 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 650 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 To protect ball check valves in a stop situation, the check valve ramp can be utilized as a slow ramp rate from parameter 4-11 Motor Speed Low Limit [RPM] or parameter 4-12 Motor Speed Low Limit [Hz] to check valve ramp and speed, which is set in parameter 3-86 Check Valve Ramp End Speed [RPM] or parameter 3-87 Check Valve Ramp End Speed [hz]. When parameter 3-85 Check Valve Ramp Time is different from 0 s, the check valve ramp time is effectuated and is used to ramp down the speed from motor speed low limit to the check valve end speed in parameter 3-86 Check Valve Ramp End Speed [RPM] or parameter 3-87 Check Valve Ramp End Speed [Hz]. See the figure below.
 
@@ -393,10 +464,13 @@ To protect ball check valves in a stop situation, the check valve ramp can be ut
 
 ### 3-86 Check Valve Ramp End Speed [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-11 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-11 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the speed in [RPM] below motor speed low limit where the check valve is expected to be closed. Check that the valve is no longer active.
 
@@ -404,19 +478,25 @@ Set the speed in [RPM] below motor speed low limit where the check valve is expe
 
 ### 3-87 Check Valve Ramp End Speed [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-12|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-12</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the speed in [Hz] below motor speed low limit where the check valve ramp is no longer active.
 
 ### 3-88 Final Ramp Time
 
-|**Default value:**|0 s|**Parameter type:**|Range, 0 - 60 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the final ramp time to be used when ramping down from parameter 4-11 Motor Speed Low Limit [RPM] or parameter 4-12 Motor Speed Low Limit [Hz] to 0 speed.
 
@@ -428,28 +508,37 @@ Use the digital potentiometer function to increase or decrease the actual refere
 
 ### 3-90 Step Size
 
-|**Default value:**|0.10%|**Parameter type:**|Range, 0.01 - 200%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.10%</td><td><strong>Parameter type:</strong></td><td>Range, 0.01 - 200%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the increment size required for increase/decrease as a percentage of the synchronous motor speed, ns. If increase/decrease is activated, the resulting reference is increased or decreased by the value set in this parameter.
 
 ### 3-91 Ramp Time
 
-|**Default value:**|1 s|**Parameter type:**|Range, 0 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the ramp time, that is the time for adjustment of the reference 0–100% of the specified digital potentiometer function (increase, decrease, or clear). If increase/decrease is activated for longer than the ramp delay period specified in parameter 3-95 Ramp Delay, the actual reference is ramped up/down according to this ramp time. The ramp time is defined as the time used to adjust the reference by the step size specified in parameter 3-90 Step Size.
 
 ### 3-92 Power Restore
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-133"></span>
 
@@ -467,19 +556,25 @@ Set the maximum allowed value for the resulting reference. This is recommended i
 
 ### 3-94 Minimum Limit
 
-|**Default value:**|0%|**Parameter type:**|Range, -200 - 200%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Range, -200 - 200%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the minimum allowed value for the resulting reference. This is recommended if the digital potentiometer is used for fine-tuning of the resulting reference.
 
 ### 3-95 Ramp Delay
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 0|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|TimD|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 0</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>TimD</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the delay required from activation of the digital potentiometer function until the drive starts to ramp the reference. With a delay of 0 ms, the reference starts to ramp when increase/decrease is activated. See also parameter 3-91 Ramp Time.
 

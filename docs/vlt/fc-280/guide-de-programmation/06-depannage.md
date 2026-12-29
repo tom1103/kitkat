@@ -26,9 +26,12 @@ l'envoi vers les bornes du moteur. La ligne 1 identifie l'avertissement en langa
 
 Les voyants à l'avant du variateur de fréquence et un code sur l'affichage signalent un avertissement ou une alarme.
 
-|Avertissement|Jaune|
-|---|---|
-|Alarme|Rouge clignotant|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Avertissement</td><td>Jaune</td></tr>
+<tr><td>Alarme</td><td>Rouge clignotant</td></tr>
+</table>
+</div>
 
 **Tableau 6.1 Indication LED**
 
@@ -64,74 +67,83 @@ Les mots d'alarme, d'avertissement et d'état élargi peuvent être lus à des f
 
 Un (X) dans le Tableau 6.2 indique que l'avertissement ou l'alarme se sont produits.
 
-|**N°**|**Description**|**Avertis-**<br>**sement**|**Alarme**|**Alarme**<br>**verrouillée**|**Cause**|
-|---|---|---|---|---|---|
-|2|Déf zéro signal|X|X|–|Le signal sur la borne 53 ou 54 équivaut à moins de<br>50 % de la valeur définie auxparamétre 6-10 Terminal 53<br>Low Voltage,paramétre 6-20 Terminal 54 Low Voltageet<br>paramétre 6-22 Terminal 54 Low Current.|
-|3|Pas de moteur|X|–|–|Aucun moteur n'a été connecté à la sortie du variateur<br>de fréquence.|
-|4|Perte phase secteur<sup>1)</sup>|X|X|X|Absence de l'une des phases secteur ou fluctuations trop<br>importantes de la tension. Vérifier la tension d'alimen-<br>tation.|
-|7|Surtension CC<sup>1)</sup>|X|X|–|La tension du circuit intermédiaire dépasse la limite.|
-|8|Sous-tension CC<sup>1)</sup>|X|X|–|La tension du circuit intermédiaire est inférieure à la<br>limite d'avertissement basse tension.|
-|9|Surcharge var.|X|X|–|Durée trop longue de charge supérieure à 100 %.|
-|10|Surchauffe ETR mot.|X|X|–|Le moteur est trop chaud en raison d'une charge de plus<br>de 100 % trop longue.|
-|11|Surchauffe therm. mot.|X|X|–|La thermistance ou la liaison de la thermistance sont<br>interrompues, ou le moteur est trop chaud.|
-|12|Limite de couple|X|X|–|Le couple dépasse la valeur définie au<br>paramétre 4-16 Torque Limit Motor Modeou au<br>paramétre 4-17 Torque Limit Generator Mode.|
-|13|Surcourant|X|X|X|La limite de courant de pointe de l'onduleur est<br>dépassée. Si cette alarme survient lors de la mise sous<br>tension, vérifier si les câbles de puissance ne sont pas<br>connectés par erreur aux bornes du moteur.|
-|14|Défaut terre|–|X|X|Présence fuite à la masse d'une phase de sortie.|
-|16|Court-circuit|–|X|X|Court-circuit dans le moteur ou aux bornes du moteur.|
-|17|Dépas. tps mot de contrôle|X|X|–|Absence de communication avec le variateur de<br>fréquence.|
-|25|Résist. frein.|–|X|X|Résistance de freinage court-circuitée et fonction de<br>freinage déconnectée.|
-|26|Frein surcharge|X|X|–|La puissance transmise à la résistance de freinage lors<br>des 120 dernières s dépasse la limite. Corrections<br>possibles : Réduire l'énergie de freinage en diminuant la<br>vitesse ou en allongeant le temps de rampe.|
-|27|Court-circuit IGBT frein/hacheur<br>de frein|–|X|X|Transistor de freinage court-circuité et fonction de<br>freinage déconnectée.|
-|28|Test frein|–|X|–|La résistance de freinage n'est pas connectée/ne marche<br>pas.|
-|30|Phase U abs.|–|X|X|Phase U moteur absente. Vérifier la phase.|
-|31|Phase V abs.|–|X|X|Phase V moteur absente. Vérifier la phase.|
-|32|Phase W abs.|–|X|X|Phase W moteur absente. Vérifier la phase.|
-|34|Défaut com.bus|X|X|–|Des erreurs de communication PROFIBUS ont eu lieu.|
-|35|Erreur option|–|X|–|Le bus de terrain détecte des erreurs internes.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N°</strong></th><th><strong>Description</strong></th><th><strong>Avertis-sement</strong></th><th><strong>Alarme</strong></th><th><strong>Alarme verrouillée</strong></th><th><strong>Cause</strong></th></tr>
+<tr><td>2</td><td>Déf zéro signal</td><td>X</td><td>X</td><td>–</td><td>Le signal sur la borne 53 ou 54 équivaut à moins de<br>50 % de la valeur déﬁnie aux paramétre 6-10 Terminal 53 Low Voltage, paramétre 6-20 Terminal 54 Low Voltage et paramétre 6-22 Terminal 54 Low Current.</td></tr>
+<tr><td>3</td><td>Pas de moteur</td><td>X</td><td>–</td><td>–</td><td>Aucun moteur n'a été connecté à la sortie du variateur de fréquence.</td></tr>
+<tr><td>4</td><td>Perte phase secteur<sup>1)</sup></td><td>X</td><td>X</td><td>X</td><td>Absence de l'une des phases secteur ou ﬂuctuations trop importantes de la tension. Vériﬁer la tension d'alimen-tation.</td></tr>
+<tr><td>7</td><td>Surtension CC<sup>1)</sup></td><td>X</td><td>X</td><td>–</td><td>La tension du circuit intermédiaire dépasse la limite.</td></tr>
+<tr><td>8</td><td>Sous-tension CC<sup>1)</sup></td><td>X</td><td>X</td><td>–</td><td>La tension du circuit intermédiaire est inférieure à la limite d'avertissement basse tension.</td></tr>
+<tr><td>9</td><td>Surcharge var.</td><td>X</td><td>X</td><td>–</td><td>Durée trop longue de charge supérieure à 100 %.</td></tr>
+<tr><td>10</td><td>Surchauﬀe ETR mot.</td><td>X</td><td>X</td><td>–</td><td>Le moteur est trop chaud en raison d'une charge de plus de 100 % trop longue.</td></tr>
+<tr><td>11</td><td>Surchauﬀe therm. mot.</td><td>X</td><td>X</td><td>–</td><td>La thermistance ou la liaison de la thermistance sont interrompues, ou le moteur est trop chaud.</td></tr>
+<tr><td>12</td><td>Limite de couple</td><td>X</td><td>X</td><td>–</td><td>Le couple dépasse la valeur déﬁnie au<br>paramétre 4-16 Torque Limit Motor Mode ou au<br>paramétre 4-17 Torque Limit Generator Mode.</td></tr>
+<tr><td>13</td><td>Surcourant</td><td>X</td><td>X</td><td>X</td><td>La limite de courant de pointe de l'onduleur est dépassée. Si cette alarme survient lors de la mise sous tension, vériﬁer si les câbles de puissance ne sont pas connectés par erreur aux bornes du moteur.</td></tr>
+<tr><td>14</td><td>Défaut terre</td><td>–</td><td>X</td><td>X</td><td>Présence fuite à la masse d'une phase de sortie.</td></tr>
+<tr><td>16</td><td>Court-circuit</td><td>–</td><td>X</td><td>X</td><td>Court-circuit dans le moteur ou aux bornes du moteur.</td></tr>
+<tr><td>17</td><td>Dépas. tps mot de contrôle</td><td>X</td><td>X</td><td>–</td><td>Absence de communication avec le variateur de fréquence.</td></tr>
+<tr><td>25</td><td>Résist. frein.</td><td>–</td><td>X</td><td>X</td><td>Résistance de freinage court-circuitée et fonction de freinage déconnectée.</td></tr>
+<tr><td>26</td><td>Frein surcharge</td><td>X</td><td>X</td><td>–</td><td>La puissance transmise à la résistance de freinage lors des 120 dernières s dépasse la limite. Corrections possibles : Réduire l'énergie de freinage en diminuant la vitesse ou en allongeant le temps de rampe.</td></tr>
+<tr><td>27</td><td>Court-circuit IGBT frein/hacheur de frein</td><td>–</td><td>X</td><td>X</td><td>Transistor de freinage court-circuité et fonction de freinage déconnectée.</td></tr>
+<tr><td>28</td><td>Test frein</td><td>–</td><td>X</td><td>–</td><td>La résistance de freinage n'est pas connectée/ne marche pas.</td></tr>
+<tr><td>30</td><td>Phase U abs.</td><td>–</td><td>X</td><td>X</td><td>Phase U moteur absente. Vériﬁer la phase.</td></tr>
+<tr><td>31</td><td>Phase V abs.</td><td>–</td><td>X</td><td>X</td><td>Phase V moteur absente. Vériﬁer la phase.</td></tr>
+<tr><td>32</td><td>Phase W abs.</td><td>–</td><td>X</td><td>X</td><td>Phase W moteur absente. Vériﬁer la phase.</td></tr>
+<tr><td>34</td><td>Défaut com.bus</td><td>X</td><td>X</td><td>–</td><td>Des erreurs de communication PROFIBUS ont eu lieu.</td></tr>
+<tr><td>35</td><td>Erreur option</td><td>–</td><td>X</td><td>–</td><td>Le bus de terrain détecte des erreurs internes.</td></tr>
+</table>
+</div>
 
 <span id="page-136"></span>
 
-|**N°**|**Description**|**Avertis-**<br>**sement**|**Alarme**|**Alarme**<br>**verrouillée**|**Cause**|
-|---|---|---|---|---|---|
-|36|Défaut secteur|X|X|–|Cet avertissement/alarme n'est actif que si la tension<br>d'alimentation du variateur de fréquence est inférieure à<br>la valeur duparamétre 14-11 Mains Fault Voltage Levelet<br>si leparamétre 14-10 Mains FailureN'est PAS réglé sur[0]<br>Pas de fonction.|
-|38|Erreur interne|–|X|X|Contacter le fournisseur Danfoss local.|
-|40|Surcharge T27|X|–|–|Vérifier la charge connectée à la borne 27 ou supprimer<br>le raccordement en court-circuit.|
-|46|Panne tension commande de<br>grille|–|X|X|–|
-|47|Alim. 24 V bas|X|X|X|L'alimentation 24 V CC peut être surchargée.|
-|49|Vitesse limite|–|X|–|La vitesse du moteur est inférieure à la limite spécifiée au<br>paramétre 1-87 Arrêt vit. basse [Hz].|
-|50|AMA calibrage échoué|–|X|–|Une erreur s'est produite.|
-|51|AMA U et Inom|–|X|–|Configuration erronée pour tension et/ou courant du<br>moteur.|
-|52|AMA I nom. bas|–|X|–|Le courant moteur est trop bas. Vérifier les réglages.|
-|53|AMAgrosmoteur|–|X|–|La puissance du moteur est trop importante pour que<br>l'AMA puisse fonctionner.|
-|54|AMA-petit mot|–|X|–|La puissance du moteur est trop faible pour que l'AMA<br>puisse fonctionner.|
-|55|AMA hors gam.|–|X|–|Les valeurs des paramètres du moteur sont hors de la<br>plage admissible. L'AMA ne fonctionne pas.|
-|56|AMA interromp.|–|X|–|L'AMA est interrompue.|
-|57|Dépas. tps AMA|–|X|–|–|
-|58|AMA déf. Int.|–|X|–|Contacter Danfoss.|
-|59|Limite de courant|X|X|–|Variateur de fréquence en surcharge.|
-|60|Verrouillage ext.|–|X|–|Fonction de blocage externe activée.|
-|61|Perte codeur|X|X|–|–|
-|63|Frein mécanique bas|–|X|–|Le courant moteur effectif n'a pas dépassé le courant<br>d'activation du frein au cours de la temporisation du<br>démarrage.|
-|65|Temp. carte ctrl|X|X|X|La température de déclenchement de la carte de<br>commande a dépassé la limite supérieure.|
-|67|Modif. option|–|X|–|Une nouvelle option est détectée ou une option installée<br>est enlevée.|
-|68|Safe Torque Off<sup>2)</sup>|X|X|–|La fonction STO est activée. Si la fonction STO est en<br>mode de redémarrage manuel (par défaut), pour<br>reprendre le fonctionnement normal, appliquer 24 V CC<br>aux bornes 37 et 38, puis créer un signal de reset (via le<br>bus de terrain, une E/S digitale ou la touche [Reset]/[Off/<br>Reset]). Si la fonction STO est en mode de redémarrage<br>automatique, l'application de 24 V CC aux bornes 37 et<br>38 ramène automatiquement le variateur de fréquence<br>en fonctionnement normal.|
-|69|T° carte puis.|X|X|X|La température de déclenchement de la carte de<br>puissance a dépassé la limite supérieure.|
-|80|Variateur initialisé à val. défaut|–|X|–|Tous les réglages des paramètres sont initialisés aux<br>réglages d'usine par défaut.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N°</strong></th><th><strong>Description</strong></th><th><strong>Avertis-sement</strong></th><th><strong>Alarme</strong></th><th><strong>Alarme verrouillée</strong></th><th><strong>Cause</strong></th></tr>
+<tr><td>36</td><td>Défaut secteur</td><td>X</td><td>X</td><td>–</td><td>Cet avertissement/alarme n'est actif que si la tension d'alimentation du variateur de fréquence est inférieure à la valeur du paramétre 14-11 Mains Fault Voltage Level et si le paramétre 14-10 Mains Failure N'est PAS réglé sur [0] Pas de fonction.</td></tr>
+<tr><td>38</td><td>Erreur interne</td><td>–</td><td>X</td><td>X</td><td>Contacter le fournisseur Danfoss local.</td></tr>
+<tr><td>40</td><td>Surcharge T27</td><td>X</td><td>–</td><td>–</td><td>Vériﬁer la charge connectée à la borne 27 ou supprimer le raccordement en court-circuit.</td></tr>
+<tr><td>46</td><td>Panne tension commande de grille</td><td>–</td><td>X</td><td>X</td><td>–</td></tr>
+<tr><td>47</td><td>Alim. 24 V bas</td><td>X</td><td>X</td><td>X</td><td>L'alimentation 24 V CC peut être surchargée.</td></tr>
+<tr><td>49</td><td>Vitesse limite</td><td>–</td><td>X</td><td>–</td><td>La vitesse du moteur est inférieure à la limite spéciﬁée au paramétre 1-87 Arrêt vit. basse [Hz].</td></tr>
+<tr><td>50</td><td>AMA calibrage échoué</td><td>–</td><td>X</td><td>–</td><td>Une erreur s'est produite.</td></tr>
+<tr><td>51</td><td>AMA U et Inom</td><td>–</td><td>X</td><td>–</td><td>Conﬁguration erronée pour tension et/ou courant du moteur.</td></tr>
+<tr><td>52</td><td>AMA I nom. bas</td><td>–</td><td>X</td><td>–</td><td>Le courant moteur est trop bas. Vériﬁer les réglages.</td></tr>
+<tr><td>53</td><td>AMAgrosmoteur</td><td>–</td><td>X</td><td>–</td><td>La puissance du moteur est trop importante pour que l'AMA puisse fonctionner.</td></tr>
+<tr><td>54</td><td>AMA-petit mot</td><td>–</td><td>X</td><td>–</td><td>La puissance du moteur est trop faible pour que l'AMA puisse fonctionner.</td></tr>
+<tr><td>55</td><td>AMA hors gam.</td><td>–</td><td>X</td><td>–</td><td>Les valeurs des paramètres du moteur sont hors de la plage admissible. L'AMA ne fonctionne pas.</td></tr>
+<tr><td>56</td><td>AMA interromp.</td><td>–</td><td>X</td><td>–</td><td>L'AMA est interrompue.</td></tr>
+<tr><td>57</td><td>Dépas. tps AMA</td><td>–</td><td>X</td><td>–</td><td>–</td></tr>
+<tr><td>58</td><td>AMA déf. Int.</td><td>–</td><td>X</td><td>–</td><td>Contacter Danfoss.</td></tr>
+<tr><td>59</td><td>Limite de courant</td><td>X</td><td>X</td><td>–</td><td>Variateur de fréquence en surcharge.</td></tr>
+<tr><td>60</td><td>Verrouillage ext.</td><td>–</td><td>X</td><td>–</td><td>Fonction de blocage externe activée.</td></tr>
+<tr><td>61</td><td>Perte codeur</td><td>X</td><td>X</td><td>–</td><td>–</td></tr>
+<tr><td>63</td><td>Frein mécanique bas</td><td>–</td><td>X</td><td>–</td><td>Le courant moteur eﬀectif n'a pas dépassé le courant d'activation du frein au cours de la temporisation du démarrage.</td></tr>
+<tr><td>65</td><td>Temp. carte ctrl</td><td>X</td><td>X</td><td>X</td><td>La température de déclenchement de la carte de commande a dépassé la limite supérieure.</td></tr>
+<tr><td>67</td><td>Modif. option</td><td>–</td><td>X</td><td>–</td><td>Une nouvelle option est détectée ou une option installée est enlevée.</td></tr>
+<tr><td>68</td><td>Safe Torque Oﬀ<sup>2)</sup></td><td>X</td><td>X</td><td>–</td><td>La fonction STO est activée. Si la fonction STO est en mode de redémarrage manuel (par défaut), pour reprendre le fonctionnement normal, appliquer 24 V CC aux bornes 37 et 38, puis créer un signal de reset (via le bus de terrain, une E/S digitale ou la touche [Reset]/[Oﬀ/Reset]). Si la fonction STO est en mode de redémarrage automatique, l'application de 24 V CC aux bornes 37 et 38 ramène automatiquement le variateur de fréquence en fonctionnement normal.</td></tr>
+<tr><td>69</td><td>T° carte puis.</td><td>X</td><td>X</td><td>X</td><td>La température de déclenchement de la carte de puissance a dépassé la limite supérieure.</td></tr>
+<tr><td>80</td><td>Variateur initialisé à val. défaut</td><td>–</td><td>X</td><td>–</td><td>Tous les réglages des paramètres sont initialisés aux réglages d'usine par défaut.</td></tr>
+</table>
+</div>
 
 <span id="page-137"></span>
 
-|**N°**|**Description**|**Avertis-**<br>**sement**|**Alarme**|**Alarme**<br>**verrouillée**|**Cause**|
-|---|---|---|---|---|---|
-|87|Freinage CC auto|X|–|–|Se produit sur le secteur IT lorsque le variateur de<br>fréquence lâche le moteur et que la tension CC est<br>supérieure à 830 V sur les unités 400 V ou à 425 V sur les<br>unités 200 V. Le moteur consomme de l'énergie sur le<br>circuit intermédiaire. Cette fonction peut être activée ou<br>désactivée auparamétre 0-07 Auto DC Braking.|
-|88|Détection option|–|X|X|L'option est retirée avec succès.|
-|95|Courroie cassée|X|X|–|–|
-|99|Rotor verrouillé|–|X|–|Le rotor est bloqué.|
-|120|Défait de contrôle de position|–|X|–|–|
-|126|Moteur en rotation|–|X|–|Le moteur PM tourne lors de l'AMA.|
-|127|Tension FCEM trop élevée|X|–|–|La FCEM du moteur PM est trop élevée avant le<br>démarrage.|
-|188|STO défaut interne<sup>2)</sup>|–|X|–|L'alimentation 24 V CC est connectée à une seule des 2<br>bornes STO (37 et 38) ou une panne est détectée dans<br>les canaux STO. S'assurer que les deux bornes sont<br>alimentées par l'alimentation 24 V CC et que l'écart entre<br>les signaux aux 2 bornes est inférieur à 12 ms. Si la<br>panne a toujours lieu, contacter le fournisseur local<br>Danfoss.|
-|nw<br>run|Pas en fonction.|–|–|–|Les paramètres ne peuvent être modifiés qu'avec le<br>moteur à l'arrêt.|
-|Err.|Saisie d'un mot de passe erroné|–|–|–|Se produit lors de l'utilisation d'un mot de passe erroné<br>pour modifier un paramètre protégé par mot de passe.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N°</strong></th><th><strong>Description</strong></th><th><strong>Avertis-sement</strong></th><th><strong>Alarme</strong></th><th><strong>Alarme verrouillée</strong></th><th><strong>Cause</strong></th></tr>
+<tr><td>87</td><td>Freinage CC auto</td><td>X</td><td>–</td><td>–</td><td>Se produit sur le secteur IT lorsque le variateur de fréquence lâche le moteur et que la tension CC est supérieure à 830 V sur les unités 400 V ou à 425 V sur les unités 200 V. Le moteur consomme de l'énergie sur le circuit intermédiaire. Cette fonction peut être activée ou désactivée au paramétre 0-07 Auto DC Braking.</td></tr>
+<tr><td>88</td><td>Détection option</td><td>–</td><td>X</td><td>X</td><td>L'option est retirée avec succès.</td></tr>
+<tr><td>95</td><td>Courroie cassée</td><td>X</td><td>X</td><td>–</td><td>–</td></tr>
+<tr><td>99</td><td>Rotor verrouillé</td><td>–</td><td>X</td><td>–</td><td>Le rotor est bloqué.</td></tr>
+<tr><td>120</td><td>Défait de contrôle de position</td><td>–</td><td>X</td><td>–</td><td>–</td></tr>
+<tr><td>126</td><td>Moteur en rotation</td><td>–</td><td>X</td><td>–</td><td>Le moteur PM tourne lors de l'AMA.</td></tr>
+<tr><td>127</td><td>Tension FCEM trop élevée</td><td>X</td><td>–</td><td>–</td><td>La FCEM du moteur PM est trop élevée avant le démarrage.</td></tr>
+<tr><td>188</td><td>STO défaut interne<sup>2)</sup></td><td>–</td><td>X</td><td>–</td><td>L'alimentation 24 V CC est connectée à une seule des 2 bornes STO (37 et 38) ou une panne est détectée dans les canaux STO. S'assurer que les deux bornes sont alimentées par l'alimentation 24 V CC et que l'écart entre les signaux aux 2 bornes est inférieur à 12 ms. Si la panne a toujours lieu, contacter le fournisseur local Danfoss.</td></tr>
+<tr><td>nw run</td><td>Pas en fonction.</td><td>–</td><td>–</td><td>–</td><td>Les paramètres ne peuvent être modiﬁés qu'avec le moteur à l'arrêt.</td></tr>
+<tr><td>Err.</td><td>Saisie d'un mot de passe erroné</td><td>–</td><td>–</td><td>–</td><td>Se produit lors de l'utilisation d'un mot de passe erroné pour modiﬁer un paramètre protégé par mot de passe.</td></tr>
+</table>
+</div>
 
 **Tableau 6.2 Liste des codes d'avertissements et alarmes**
 
@@ -141,50 +153,59 @@ Un (X) dans le Tableau 6.2 indique que l'avertissement ou l'alarme se sont produ
 
 Pour le diagnostic, afficher les mots d'alarme, d'avertissement et d'état élargi.
 
-|**prédéfinie**|**Hex**|**Déc**|**Mot**<br>**d'alarme**<br>**(paramétre 1**<br>**6-90 Alarm**<br>**Word)**|**Mot**<br>**d'alarme 2**<br>**(paramétre 1**<br>**6-91 Alarm**<br>**Word 2)**|**Mot**<br>**d'alarme 3**<br>**(paramétre**<br>**16-97 Alarm**<br>**Word 3)**|**Mot d'aver-**<br>**tissement**<br>**(paramétre 1**<br>**6-92 Warning**<br>**Word)**|**Mot d'aver-**<br>**tissement 2**<br>**(paramétre 1**<br>**6-93 Warnin**<br>**g Word 2)**|**Mot d'état**<br>**élargi**<br>**(paramétre 1**<br>**6-94 Ext.**<br>**Status Word)**|**Mot d'état**<br>**élargi 2**<br>**(paramétre 16-95**<br>**Ext. Status Word**<br>**2)**|
-|---|---|---|---|---|---|---|---|---|---|
-|0|00000001|1|Test frein|Réservé|STO<br>function<br>fault|Réservé|Réservé|Marche<br>rampe|Inactif|
-|1|00000002|2|T° carte puis.|Panne<br>tension<br>commande<br>de grille|MM alarm|T° carte puis.|Réservé|Adaptation<br>AMA|Mode manuel/<br>automatique|
-|2|00000004|4|Défaut de<br>mise à la<br>terre|Réservé|Réservé|Réservé|Réservé|Démarrage<br>SH/SAH|Profibus OFF1 actif|
-|3|00000008|8|Ctrl T° carte|Réservé|Réservé|Ctrl T° carte|Réservé|Ralentis-<br>sement|Profibus OFF2 actif|
-|4|00000010|16|Dép.tps.mot<br>ctrl|Réservé|Réservé|Dép.tps.mot<br>ctrl|Réservé|Rattrapage|Profibus OFF3 actif|
-|5|00000020|32|Surcourant|Réservé|Réservé|Surcourant|Réservé|Sign.retour ht|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>prédéﬁnie</strong></th><th><strong>Hex</strong></th><th><strong>Déc</strong></th><th><strong>Mot d'alarme (paramétre 1 6-90 Alarm Word)</strong></th><th><strong>Mot d'alarme 2 (paramétre 1 6-91 Alarm Word 2)</strong></th><th><strong>Mot d'alarme 3 (paramétre 16-97 Alarm Word 3)</strong></th><th><strong>Mot d'aver-tissement (paramétre 1 6-92 Warning Word)</strong></th><th><strong>Mot d'aver-tissement 2 (paramétre 1 6-93 Warnin g Word 2)</strong></th><th><strong>Mot d'état élargi (paramétre 1 6-94 Ext. Status Word)</strong></th><th><strong>Mot d'état élargi 2 (paramétre 16-95 Ext. Status Word 2)</strong></th></tr>
+<tr><td>0</td><td>00000001</td><td>1</td><td>Test frein</td><td>Réservé</td><td>STO function fault</td><td>Réservé</td><td>Réservé</td><td>Marche rampe</td><td>Inactif</td></tr>
+<tr><td>1</td><td>00000002</td><td>2</td><td>T° carte puis.</td><td>Panne tension commande de grille</td><td>MM alarm</td><td>T° carte puis.</td><td>Réservé</td><td>Adaptation AMA</td><td>Mode manuel/automatique</td></tr>
+<tr><td>2</td><td>00000004</td><td>4</td><td>Défaut de mise à la terre</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Démarrage SH/SAH</td><td>Proﬁbus OFF1 actif</td></tr>
+<tr><td>3</td><td>00000008</td><td>8</td><td>Ctrl T° carte</td><td>Réservé</td><td>Réservé</td><td>Ctrl T° carte</td><td>Réservé</td><td>Ralentis-sement</td><td>Proﬁbus OFF2 actif</td></tr>
+<tr><td>4</td><td>00000010</td><td>16</td><td>Dép.tps.mot ctrl</td><td>Réservé</td><td>Réservé</td><td>Dép.tps.mot ctrl</td><td>Réservé</td><td>Rattrapage</td><td>Proﬁbus OFF3 actif</td></tr>
+<tr><td>5</td><td>00000020</td><td>32</td><td>Surcourant</td><td>Réservé</td><td>Réservé</td><td>Surcourant</td><td>Réservé</td><td>Sign.retour ht</td><td>Réservé</td></tr>
+</table>
+</div>
 
 <span id="page-138"></span>
 
-|**prédéfinie**|**Hex**|**Déc**|**Mot**<br>**d'alarme**<br>**(paramétre 1**<br>**6-90 Alarm**<br>**Word)**|**Mot**<br>**d'alarme 2**<br>**(paramétre 1**<br>**6-91 Alarm**<br>**Word 2)**|**Mot**<br>**d'alarme 3**<br>**(paramétre**<br>**16-97 Alarm**<br>**Word 3)**|**Mot d'aver-**<br>**tissement**<br>**(paramétre 1**<br>**6-92 Warning**<br>**Word)**|**Mot d'aver-**<br>**tissement 2**<br>**(paramétre 1**<br>**6-93 Warnin**<br>**g Word 2)**|**Mot d'état**<br>**élargi**<br>**(paramétre 1**<br>**6-94 Ext.**<br>**Status Word)**|**Mot d'état**<br>**élargi 2**<br>**(paramétre 16-95**<br>**Ext. Status Word**<br>**2)**|
-|---|---|---|---|---|---|---|---|---|---|
-|6|00000040|64|Limite de<br>couple|Réservé|Réservé|Limite de<br>couple|Réservé|Sign.retour<br>bs|Réservé|
-|7|00000080|128|Surt.therm.m<br>ot.|Réservé|Réservé|Surt.therm.m<br>ot.|Réservé|Courant de<br>sortie haut|Commande prête|
-|8|00000100|256|Surch.ETR<br>mot.|Courroie<br>cassée|Réservé|Surch.ETR<br>mot.|Courroie<br>cassée|Courant de<br>sortie bas|Variateur de<br>fréquence prêt|
-|9|00000200|512|Surch.ondule<br>ur|Réservé|Réservé|Surch.ondule<br>ur|Réservé|Fréq. sortie<br>haute|Arrêt rapide|
-|10|00000400|1024|Sous-tension<br>CC|Échec au<br>démar.|Réservé|Sous-tension<br>CC|Réservé|Fréq. sortie<br>basse|Freinage CC|
-|11|00000800|2048|Surtension<br>CC|Vitesse<br>limite|Réservé|Surtension<br>CC|Réservé|Contrôle<br>freinage OK|Arrêt|
-|12|00001000|4096|Court-circuit|Verrouillage<br>ext.|Réservé|Réservé|Réservé|Freinage<br>max.|Réservé|
-|13|00002000|8192|Réservé|Réservé|Réservé|Réservé|Réservé|Freinage|Demande de gel|
-|14|00004000|1638<br>4|Perte phase<br>s.|Réservé|Réservé|Perte phase<br>s.|Réservé|Réservé|Gel sortie|
-|15|00008000|3276<br>8|AMA pas OK|Réservé|Réservé|Pas de<br>moteur|Freinage CC<br>auto|OVC active|Demande de<br>jogging|
-|16|00010000|6553<br>6|Déf zéro<br>signal|Réservé|Réservé|Déf zéro<br>signal|Réservé|Frein CA|Jogging|
-|17|00020000|1310<br>72|Erreur<br>interne|Réservé|Réservé|Réservé|Réservé|Réservé|Démarr. demandé|
-|18|00040000|2621<br>44|Frein<br>surcharge|Réservé|Réservé|Limite<br>puissance<br>résistance<br>freinage|Réservé|Réservé|Démarrage|
-|19|00080000|5242<br>88|Phase U abs.|Réservé|Réservé|Réservé|Réservé|Référence<br>élevée|Réservé|
-|20|00100000|1048<br>576|Phase V abs.|Détection<br>option|Réservé|Réservé|Surcharge<br>T27|Référence<br>basse|Retard démar.|
-|21|00200000|2097<br>152|Phase W<br>abs.|Erreur<br>option|Réservé|Réservé|Réservé|Réservé|Veille|
-|22|00400000|4194<br>304|Défaut<br>com.bus|Rotor<br>verrouillé|Réservé|Défaut<br>com.bus|Module<br>mémoire|Réservé|Augment. de veille|
-|23|00800000|8388<br>608|Alim. 24 V<br>bas|Défaut de<br>contrôle de<br>position|Réservé|Alim. 24 V<br>bas|Réservé|Réservé|Fonctionne|
-|24|01000000|1677<br>7216|Défaut<br>secteur|Réservé|Réservé|Défaut<br>secteur|Réservé|Réservé|Bipasse|
-|25|02000000|3355<br>4432|Réservé|Limite de<br>courant|Réservé|Limite de<br>courant|Réservé|Réservé|Réservé|
-|26|04000000|6710<br>8864|Résistance<br>de freinage|Réservé|Réservé|Réservé|Réservé|Réservé|Verrouillage ext.|
-|27|08000000|1342<br>1772<br>8|Frein IGBT|Réservé|Réservé|Réservé|Réservé|Réservé|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>prédéﬁnie</strong></th><th><strong>Hex</strong></th><th><strong>Déc</strong></th><th><strong>Mot d'alarme (paramétre 1 6-90 Alarm Word)</strong></th><th><strong>Mot d'alarme 2 (paramétre 1 6-91 Alarm Word 2)</strong></th><th><strong>Mot d'alarme 3 (paramétre 16-97 Alarm Word 3)</strong></th><th><strong>Mot d'aver-tissement (paramétre 1 6-92 Warning Word)</strong></th><th><strong>Mot d'aver-tissement 2 (paramétre 1 6-93 Warnin g Word 2)</strong></th><th><strong>Mot d'état élargi (paramétre 1 6-94 Ext. Status Word)</strong></th><th><strong>Mot d'état élargi 2 (paramétre 16-95 Ext. Status Word 2)</strong></th></tr>
+<tr><td>6</td><td>00000040</td><td>64</td><td>Limite de couple</td><td>Réservé</td><td>Réservé</td><td>Limite de couple</td><td>Réservé</td><td>Sign.retour bs</td><td>Réservé</td></tr>
+<tr><td>7</td><td>00000080</td><td>128</td><td>Surt.therm.m ot.</td><td>Réservé</td><td>Réservé</td><td>Surt.therm.m ot.</td><td>Réservé</td><td>Courant de sortie haut</td><td>Commande prête</td></tr>
+<tr><td>8</td><td>00000100</td><td>256</td><td>Surch.ETR mot.</td><td>Courroie cassée</td><td>Réservé</td><td>Surch.ETR mot.</td><td>Courroie cassée</td><td>Courant de sortie bas</td><td>Variateur de fréquence prêt</td></tr>
+<tr><td>9</td><td>00000200</td><td>512</td><td>Surch.ondule ur</td><td>Réservé</td><td>Réservé</td><td>Surch.ondule ur</td><td>Réservé</td><td>Fréq. sortie haute</td><td>Arrêt rapide</td></tr>
+<tr><td>10</td><td>00000400</td><td>1024</td><td>Sous-tension CC</td><td>Échec au démar.</td><td>Réservé</td><td>Sous-tension CC</td><td>Réservé</td><td>Fréq. sortie basse</td><td>Freinage CC</td></tr>
+<tr><td>11</td><td>00000800</td><td>2048</td><td>Surtension CC</td><td>Vitesse limite</td><td>Réservé</td><td>Surtension CC</td><td>Réservé</td><td>Contrôle freinage OK</td><td>Arrêt</td></tr>
+<tr><td>12</td><td>00001000</td><td>4096</td><td>Court-circuit</td><td>Verrouillage ext.</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Freinage max.</td><td>Réservé</td></tr>
+<tr><td>13</td><td>00002000</td><td>8192</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Freinage</td><td>Demande de gel</td></tr>
+<tr><td>14</td><td>00004000</td><td>1638 4</td><td>Perte phase s.</td><td>Réservé</td><td>Réservé</td><td>Perte phase s.</td><td>Réservé</td><td>Réservé</td><td>Gel sortie</td></tr>
+<tr><td>15</td><td>00008000</td><td>3276 8</td><td>AMA pas OK</td><td>Réservé</td><td>Réservé</td><td>Pas de moteur</td><td>Freinage CC auto</td><td>OVC active</td><td>Demande de jogging</td></tr>
+<tr><td>16</td><td>00010000</td><td>6553 6</td><td>Déf zéro signal</td><td>Réservé</td><td>Réservé</td><td>Déf zéro signal</td><td>Réservé</td><td>Frein CA</td><td>Jogging</td></tr>
+<tr><td>17</td><td>00020000</td><td>1310 72</td><td>Erreur interne</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Démarr. demandé</td></tr>
+<tr><td>18</td><td>00040000</td><td>2621 44</td><td>Frein surcharge</td><td>Réservé</td><td>Réservé</td><td>Limite puissance résistance freinage</td><td>Réservé</td><td>Réservé</td><td>Démarrage</td></tr>
+<tr><td>19</td><td>00080000</td><td>5242 88</td><td>Phase U abs.</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Référence élevée</td><td>Réservé</td></tr>
+<tr><td>20</td><td>00100000</td><td>1048 576</td><td>Phase V abs.</td><td>Détection option</td><td>Réservé</td><td>Réservé</td><td>Surcharge T27</td><td>Référence basse</td><td>Retard démar.</td></tr>
+<tr><td>21</td><td>00200000</td><td>2097 152</td><td>Phase W abs.</td><td>Erreur option</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Veille</td></tr>
+<tr><td>22</td><td>00400000</td><td>4194 304</td><td>Défaut com.bus</td><td>Rotor verrouillé</td><td>Réservé</td><td>Défaut com.bus</td><td>Module mémoire</td><td>Réservé</td><td>Augment. de veille</td></tr>
+<tr><td>23</td><td>00800000</td><td>8388 608</td><td>Alim. 24 V bas</td><td>Défaut de contrôle de position</td><td>Réservé</td><td>Alim. 24 V bas</td><td>Réservé</td><td>Réservé</td><td>Fonctionne</td></tr>
+<tr><td>24</td><td>01000000</td><td>1677 7216</td><td>Défaut secteur</td><td>Réservé</td><td>Réservé</td><td>Défaut secteur</td><td>Réservé</td><td>Réservé</td><td>Bipasse</td></tr>
+<tr><td>25</td><td>02000000</td><td>3355 4432</td><td>Réservé</td><td>Limite de courant</td><td>Réservé</td><td>Limite de courant</td><td>Réservé</td><td>Réservé</td><td>Réservé</td></tr>
+<tr><td>26</td><td>04000000</td><td>6710 8864</td><td>Résistance de freinage</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Verrouillage ext.</td></tr>
+<tr><td>27</td><td>08000000</td><td>1342 1772 8</td><td>Frein IGBT</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td></tr>
+</table>
+</div>
 
 <span id="page-139"></span>
 
-|**prédéfinie**|**Hex**|**Déc**|**Mot**<br>**d'alarme**<br>**(paramétre 1**<br>**6-90 Alarm**<br>**Word)**|**Mot**<br>**d'alarme 2**<br>**(paramétre 1**<br>**6-91 Alarm**<br>**Word 2)**|**Mot**<br>**d'alarme 3**<br>**(paramétre**<br>**16-97 Alarm**<br>**Word 3)**|**Mot d'aver-**<br>**tissement**<br>**(paramétre 1**<br>**6-92 Warning**<br>**Word)**|**Mot d'aver-**<br>**tissement 2**<br>**(paramétre 1**<br>**6-93 Warnin**<br>**g Word 2)**|**Mot d'état**<br>**élargi**<br>**(paramétre 1**<br>**6-94 Ext.**<br>**Status Word)**|**Mot d'état**<br>**élargi 2**<br>**(paramétre 16-95**<br>**Ext. Status Word**<br>**2)**|
-|---|---|---|---|---|---|---|---|---|---|
-|28|10000000|2684<br>3545<br>6|Modif.<br>option|Réservé|Réservé|Perte codeur|Réservé|Réservé|Démar. volée actif|
-|29|20000000|5368<br>7091<br>2|Variateur de<br>fréquence<br>initialisé|Perte codeur|Réservé|Réservé|Tension<br>FCEM trop<br>élevée|Réservé|Avertissement<br>nettoyage<br>radiateur|
-|30|40000000|1073<br>7418<br>24|Safe Torque<br>Off|Réservé|Réservé|Safe Torque<br>Off|Réservé|Réservé|Réservé|
-|31|80000000|2147<br>4836<br>48|Frein méca.<br>bas|Réservé|Réservé|Réservé|Réservé|Base<br>données<br>occupée|Réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>prédéﬁnie</strong></th><th><strong>Hex</strong></th><th><strong>Déc</strong></th><th><strong>Mot d'alarme (paramétre 1 6-90 Alarm Word)</strong></th><th><strong>Mot d'alarme 2 (paramétre 1 6-91 Alarm Word 2)</strong></th><th><strong>Mot d'alarme 3 (paramétre 16-97 Alarm Word 3)</strong></th><th><strong>Mot d'aver-tissement (paramétre 1 6-92 Warning Word)</strong></th><th><strong>Mot d'aver-tissement 2 (paramétre 1 6-93 Warnin g Word 2)</strong></th><th><strong>Mot d'état élargi (paramétre 1 6-94 Ext. Status Word)</strong></th><th><strong>Mot d'état élargi 2 (paramétre 16-95 Ext. Status Word 2)</strong></th></tr>
+<tr><td>28</td><td>10000000</td><td>2684 3545 6</td><td>Modif. option</td><td>Réservé</td><td>Réservé</td><td>Perte codeur</td><td>Réservé</td><td>Réservé</td><td>Démar. volée actif</td></tr>
+<tr><td>29</td><td>20000000</td><td>5368 7091 2</td><td>Variateur de fréquence initialisé</td><td>Perte codeur</td><td>Réservé</td><td>Réservé</td><td>Tension FCEM trop élevée</td><td>Réservé</td><td>Avertissement nettoyage radiateur</td></tr>
+<tr><td>30</td><td>40000000</td><td>1073 7418 24</td><td>Safe Torque Oﬀ</td><td>Réservé</td><td>Réservé</td><td>Safe Torque Oﬀ</td><td>Réservé</td><td>Réservé</td><td>Réservé</td></tr>
+<tr><td>31</td><td>80000000</td><td>2147 4836 48</td><td>Frein méca. bas</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Réservé</td><td>Base données occupée</td><td>Réservé</td></tr>
+</table>
+</div>
 
 **Tableau 6.3 Description du mot d'alarme, du mot d'avertissement et du mot d'état élargi**
 

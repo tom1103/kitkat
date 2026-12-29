@@ -516,42 +516,48 @@ Lorsqu’une erreur interne se produit, un numéro de code s’affiche.
 
 **Tableau 85: Liste des erreurs internes**
 
-|**N° défaut**|**Cause**|**Solution**|
-|---|---|---|
-|0|Impossible d’initialiser le port série.|Contacter le fournisseur Danfoss ou le service technique Danfoss.|
-|256-258|Les données EEPROM de puissance sont incor-<br>rectes ou obsolètes.|Remplacer la carte de puissance.|
-|512-519|Erreur interne.|Contacter le fournisseur Danfoss ou le service technique Danfoss.|
-|783|Valeur du paramètre hors limites min./max.|Régler la valeur du paramètre pour qu’elle corresponde aux li-<br>mites.|
-|1024-1284|Erreur interne.|Contacter le fournisseur Danfoss ou le service technique Danfoss.|
-|1299|Logiciel option A trop ancien.|Mettre à jour le logiciel du variateur en passant à la toute dernière<br>version.|
-|1300|Logiciel option B trop ancien.|Mettre à jour le logiciel du variateur en passant à la toute dernière<br>version.|
-|1302|Logiciel option C1 trop ancien.|Mettre à jour le logiciel du variateur en passant à la toute dernière<br>version.|
-|1315|Logiciel option A non pris en charge/non auto-<br>risé.|La version logicielle de l’option ou la variante du bus de terrain<br>n’est pas compatible avec le logiciel du variateur.|
-|1316|Logiciel option B non pris en charge/non auto-<br>risé.|La version logicielle de l’option ou la variante du bus de terrain<br>n’est pas compatible avec le logiciel du variateur.|
-|1318|Logiciel option C1 non pris en charge/non auto-<br>risé.|La version logicielle de l’option ou la variante du bus de terrain<br>n’est pas compatible avec le logiciel du variateur.|
-|1379-2819|Erreur interne.|Contacter le fournisseur Danfoss ou le service technique Danfoss.|
-|1792|Réinitialisation matérielle du processeur de si-<br>gnal numérique.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° défaut</strong></th><th><strong>Cause</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td>0</td><td>Impossible d’initialiser le port série.</td><td>Contacter le fournisseur Danfoss ou le service technique Danfoss.</td></tr>
+<tr><td>256-258</td><td>Les données EEPROM de puissance sont incor-rectes ou obsolètes.</td><td>Remplacer la carte de puissance.</td></tr>
+<tr><td>512-519</td><td>Erreur interne.</td><td>Contacter le fournisseur Danfoss ou le service technique Danfoss.</td></tr>
+<tr><td>783</td><td>Valeur du paramètre hors limites min./max.</td><td>Régler la valeur du paramètre pour qu’elle corresponde aux li-mites.</td></tr>
+<tr><td>1024-1284</td><td>Erreur interne.</td><td>Contacter le fournisseur Danfoss ou le service technique Danfoss.</td></tr>
+<tr><td>1299</td><td>Logiciel option A trop ancien.</td><td>Mettre à jour le logiciel du variateur en passant à la toute dernière version.</td></tr>
+<tr><td>1300</td><td>Logiciel option B trop ancien.</td><td>Mettre à jour le logiciel du variateur en passant à la toute dernière version.</td></tr>
+<tr><td>1302</td><td>Logiciel option C1 trop ancien.</td><td>Mettre à jour le logiciel du variateur en passant à la toute dernière version.</td></tr>
+<tr><td>1315</td><td>Logiciel option A non pris en charge/non auto-risé.</td><td>La version logicielle de l’option ou la variante du bus de terrain n’est pas compatible avec le logiciel du variateur.</td></tr>
+<tr><td>1316</td><td>Logiciel option B non pris en charge/non auto-risé.</td><td>La version logicielle de l’option ou la variante du bus de terrain n’est pas compatible avec le logiciel du variateur.</td></tr>
+<tr><td>1318</td><td>Logiciel option C1 non pris en charge/non auto-risé.</td><td>La version logicielle de l’option ou la variante du bus de terrain n’est pas compatible avec le logiciel du variateur.</td></tr>
+<tr><td>1379-2819</td><td>Erreur interne.</td><td>Contacter le fournisseur Danfoss ou le service technique Danfoss.</td></tr>
+<tr><td>1792</td><td>Réinitialisation matérielle du processeur de si-gnal numérique.</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-744"></span>
 
 **Tableau 85: Liste des erreurs internes -** (suite)
 
-|**N° défaut**|**Cause**|**Solution**|
-|---|---|---|
-|1793|Paramètres dérivés du moteur non transférés cor-<br>rectement au processeur de signal numérique.||
-|1794|Données de puissance non transférées correcte-<br>ment au processeur de signal numérique lors de<br>la mise sous tension.||
-|1795|Le processeur de signal numérique a reçu trop<br>de télégrammes SPI inconnus. Le variateur de fré-<br>quence utilise aussi ce code de défaut si le MCO<br>ne s’allume pas correctement.|Vérifier si la protection CEM est défaillante et si mise à la terre est<br>inappropriée.|
-|1796|Erreur copie RAM.||
-|2561||Remplacer la carte de commande.|
-|2820|Dépassement de pile LCP.||
-|2821|Dépassement port série.||
-|2822|Dépassement port USB||
-|3072-5122|Valeur de paramètre hors limites.|Régler la valeur du paramètre pour qu’elle corresponde aux li-<br>mites.|
-|5123|Option A : matériel incompatible avec celui de la<br>carte de commande.|Changer le matériel du bus de terrain ou de la carte de com-<br>mande.|
-|5124|Option B : matériel incompatible avec celui de la<br>carte de commande.|Changer le matériel du bus de terrain ou de la carte de com-<br>mande.|
-|5125|Option C0 : matériel incompatible avec celui de<br>la carte de commande.|Changer le matériel du bus de terrain ou de la carte de com-<br>mande.|
-|5126|Option C1 : matériel incompatible avec celui de<br>la carte de commande.|Changer le matériel du bus de terrain ou de la carte de com-<br>mande.|
-|5376-6231|Erreur interne.|Contacter le fournisseur Danfoss ou le service technique Danfoss.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° défaut</strong></th><th><strong>Cause</strong></th><th><strong>Solution</strong></th></tr>
+<tr><td>1793</td><td>Paramètres dérivés du moteur non transférés cor-rectement au processeur de signal numérique.</td><td></td></tr>
+<tr><td>1794</td><td>Données de puissance non transférées correcte-ment au processeur de signal numérique lors de la mise sous tension.</td><td></td></tr>
+<tr><td>1795</td><td>Le processeur de signal numérique a reçu trop de télégrammes SPI inconnus. Le variateur de fré-quence utilise aussi ce code de défaut si le MCO ne s’allume pas correctement.</td><td>Vérifier si la protection CEM est défaillante et si mise à la terre est inappropriée.</td></tr>
+<tr><td>1796</td><td>Erreur copie RAM.</td><td></td></tr>
+<tr><td>2561</td><td></td><td>Remplacer la carte de commande.</td></tr>
+<tr><td>2820</td><td>Dépassement de pile LCP.</td><td></td></tr>
+<tr><td>2821</td><td>Dépassement port série.</td><td></td></tr>
+<tr><td>2822</td><td>Dépassement port USB</td><td></td></tr>
+<tr><td>3072-5122</td><td>Valeur de paramètre hors limites.</td><td>Régler la valeur du paramètre pour qu’elle corresponde aux li-mites.</td></tr>
+<tr><td>5123</td><td>Option A : matériel incompatible avec celui de la carte de commande.</td><td>Changer le matériel du bus de terrain ou de la carte de com-mande.</td></tr>
+<tr><td>5124</td><td>Option B : matériel incompatible avec celui de la carte de commande.</td><td>Changer le matériel du bus de terrain ou de la carte de com-mande.</td></tr>
+<tr><td>5125</td><td>Option C0 : matériel incompatible avec celui de la carte de commande.</td><td>Changer le matériel du bus de terrain ou de la carte de com-mande.</td></tr>
+<tr><td>5126</td><td>Option C1 : matériel incompatible avec celui de la carte de commande.</td><td>Changer le matériel du bus de terrain ou de la carte de com-mande.</td></tr>
+<tr><td>5376-6231</td><td>Erreur interne.</td><td>Contacter le fournisseur Danfoss ou le service technique Danfoss.</td></tr>
+</table>
+</div>
 
 #### Dépannage
 

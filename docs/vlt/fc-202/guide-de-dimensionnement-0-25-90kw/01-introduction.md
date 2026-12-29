@@ -131,17 +131,20 @@ Le variateur VLT<sup>®</sup> AQUA Drive FC 202 est dédié aux applications d'e
 
 ![](_img/p0011-04.png){width=51px}
 
-|1|Panneau de commande local (LCP)|11|Relais 2 (04, 05, 06)|
-|---|---|---|---|
-|2|Cache|12|Anneau de levage|
-|3|Presse-étoupe du bus de terrain RS485|13|Fente de montage|
-|4|E/S digitales et alimentation 24 V|14|Bride de mise à la terre (PE)|
-|5|Connecteur d'E/S analogiques|15|Presse-étoupe de blindage de câble|
-|6|Presse-étoupe de blindage de câble|16|Borne de freinage (-81, +82)|
-|7|Connecteur USB|17|Borne de répartition de la charge (bus CC) (-88, +89)|
-|8|Commutateur de la borne du bus de terrain|18|Bornes de sortie du moteur 96 (U), 97 (V), 98 (W)|
-|9|Commutateurs analogiques (A53), (A54)|19|Bornes d'entrée d'alimentation secteur 91 (L1), 92 (L2), 93 (L3)|
-|10|Relais 1 (01, 02, 03)|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Panneau de commande local (LCP)</td><td>11</td><td>Relais 2 (04, 05, 06)</td></tr>
+<tr><td>2</td><td>Cache</td><td>12</td><td>Anneau de levage</td></tr>
+<tr><td>3</td><td>Presse-étoupe du bus de terrain RS485</td><td>13</td><td>Fente de montage</td></tr>
+<tr><td>4</td><td>E/S digitales et alimentation 24 V</td><td>14</td><td>Bride de mise à la terre (PE)</td></tr>
+<tr><td>5</td><td>Connecteur d'E/S analogiques</td><td>15</td><td>Presse-étoupe de blindage de câble</td></tr>
+<tr><td>6</td><td>Presse-étoupe de blindage de câble</td><td>16</td><td>Borne de freinage (-81, +82)</td></tr>
+<tr><td>7</td><td>Connecteur USB</td><td>17</td><td>Borne de répartition de la charge (bus CC) (-88, +89)</td></tr>
+<tr><td>8</td><td>Commutateur de la borne du bus de terrain</td><td>18</td><td>Bornes de sortie du moteur 96 (U), 97 (V), 98 (W)</td></tr>
+<tr><td>9</td><td>Commutateurs analogiques (A53), (A54)</td><td>19</td><td>Bornes d'entrée d'alimentation secteur 91 (L1), 92 (L2), 93 (L3)</td></tr>
+<tr><td>10</td><td>Relais 1 (01, 02, 03)</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 **Illustration 1.2 Éclaté des tailles de boîtier B et C, IP55 et IP66**
 
@@ -151,15 +154,18 @@ L'Illustration 1.3 représente un schéma fonctionnel des composants internes du
 
 ![](_img/p0012-04.png){width=309px}
 
-|**Zone**|**Dénomination**|**Fonctions**|
-|---|---|---|
-|1|Entrée secteur|**•** <sup>Alimentation secteur CA triphasée</sup><br>du variateur de fréquence.|
-|2|Redresseur|**•** <sup>Le pont redresseur convertit</sup><br>l'entrée CA en courant CC pour<br>alimenter le variateur de<br>fréquence.|
-|3|Bus CC|**•** <sup>Le circuit intermédiaire traite le</sup><br>courant CC.|
-|4|Bobines de<br>réactance CC|**•** <sup>Filtrent la tension du circuit CC</sup><br>intermédiaire.<br>**•** <sup>Assurent la protection contre les</sup><br>transitoires secteur.<br>**•** <sup>Réduisent le courant efficace.</sup><br>**•** <sup>Augmentent le facteur de</sup><br>puissance répercuté vers la ligne.<br>**•** <sup>Réduisent les harmoniques sur</sup><br>l'entrée CA.|
-|5|Batterie de<br>condensateurs|**•** <sup>Stocke l'énergie CC.</sup><br>**•** <sup>Assure une protection anti-panne</sup><br>pendant les courtes pertes de<br>puissance.|
-|6|Onduleur|**•** <sup>Convertit le courant CC en une</sup><br>forme d'onde CA à modulation<br>d'impulsions en durée (PWM)<br>régulée pour une sortie variable<br>contrôlée du moteur.|
-|7|Sortie vers le<br>moteur|**•** <sup>Alimentation de sortie triphasée</sup><br>régulée vers le moteur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Zone</strong></th><th><strong>Dénomination</strong></th><th><strong>Fonctions</strong></th></tr>
+<tr><td>1</td><td>Entrée secteur</td><td><strong>•</strong> <sup>Alimentation secteur CA triphasée</sup> du variateur de fréquence.</td></tr>
+<tr><td>2</td><td>Redresseur</td><td><strong>•</strong> <sup>Le pont redresseur convertit</sup> l'entrée CA en courant CC pour alimenter le variateur de fréquence.</td></tr>
+<tr><td>3</td><td>Bus CC</td><td><strong>•</strong> <sup>Le circuit intermédiaire traite le</sup> courant CC.</td></tr>
+<tr><td>4</td><td>Bobines de réactance CC</td><td><strong>•</strong> <sup>Filtrent la tension du circuit CC</sup> intermédiaire.<br><strong>•</strong> <sup>Assurent la protection contre les</sup> transitoires secteur.<br><strong>•</strong> <sup>Réduisent le courant eﬃcace.</sup><br><strong>•</strong> <sup>Augmentent le facteur de</sup> puissance répercuté vers la ligne.<br><strong>•</strong> <sup>Réduisent les harmoniques sur</sup> l'entrée CA.</td></tr>
+<tr><td>5</td><td>Batterie de condensateurs</td><td><strong>•</strong> <sup>Stocke l'énergie CC.</sup><br><strong>•</strong> <sup>Assure une protection anti-panne</sup> pendant les courtes pertes de puissance.</td></tr>
+<tr><td>6</td><td>Onduleur</td><td><strong>•</strong> <sup>Convertit le courant CC en une</sup> forme d'onde CA à modulation d'impulsions en durée (PWM) régulée pour une sortie variable contrôlée du moteur.</td></tr>
+<tr><td>7</td><td>Sortie vers le moteur</td><td><strong>•</strong> <sup>Alimentation de sortie triphasée</sup> régulée vers le moteur.</td></tr>
+</table>
+</div>
 
 ![](_img/p0012-06.png){width=313px}
 

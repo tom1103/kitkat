@@ -2,10 +2,13 @@
 
 ### 1-80 Function at Stop
 
-|**Default value:**|[0] Coast|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Coast</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the drive function after a stop command or after the speed is ramped down to the settings in parameter 1-81 Min Speed for Function at Stop [RPM]. Available selections depend on parameter 1-10 Motor Construction:
 
@@ -25,28 +28,37 @@ Select the drive function after a stop command or after the speed is ramped down
 
 <span id="page-107"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]*|Coast|Leaves motor in free mode. The motor is disconnected from the<br>drive.||
-|[1]|DC hold/motor preheat|Energizes the motor with a DC hold current (see parameter 2-00<br>DC Hold Current ).||
-|[2]|Motor check, warning|The drive issues a warning if 1 or more motor phases are missing.||
-|[6]|Motor check, alarm|The drive issues an alarm if 1 or more motor phases are missing.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Coast</td><td>Leaves motor in free mode. The motor is disconnected from the drive.</td></tr>
+<tr><td>[1]</td><td>DC hold/motor preheat</td><td>Energizes the motor with a DC hold current (see parameter 2-00 DC Hold Current).</td></tr>
+<tr><td>[2]</td><td>Motor check, warning</td><td>The drive issues a warning if 1 or more motor phases are missing.</td></tr>
+<tr><td>[6]</td><td>Motor check, alarm</td><td>The drive issues an alarm if 1 or more motor phases are missing.</td></tr>
+</table>
+</div>
 
 ### 1-81 Min Speed for Function at Stop [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 600 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 600 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the speed at which to activate parameter 1-80 Function at Stop.
 
 ### 1-82 Min Speed for Function at Stop [Hz]
 
-|**Default:**|Size related|**Parameter type:**|Range, 0 - 20.0 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 20.0 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the output frequency at which to activate parameter 1-80 Function at Stop.
 
@@ -76,11 +88,13 @@ Enter the low limit for the motor speed at which the drive trips. If the value i
 
 ### 1-87 Trip Speed Low [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-14 Motor|
-|---|---|---|---|
-||||Speed High Limit [Hz]|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-14 Motor Speed High Limit [Hz]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter is only available if parameter 0-02 Motor Speed Unit is set to [1] Hz.
 

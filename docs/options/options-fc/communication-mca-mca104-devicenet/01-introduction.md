@@ -42,9 +42,12 @@ DeviceNet defines device profiles for devices belonging to specific classes. For
 
 **Illustration 1.1 Topology**
 
-|**Edition**|**Remarks**|**Software version**|
-|---|---|---|
-|MG92F1xx|First edition.|4.4x|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Edition</strong></th><th><strong>Remarks</strong></th><th><strong>Software version</strong></th></tr>
+<tr><td>MG92F1xx</td><td>First edition.</td><td>4.4x</td></tr>
+</table>
+</div>
 
 **Table 1.1 Document and Software Version**
 
@@ -66,14 +69,17 @@ More approvals and certifications are available. For more information, contact a
 
 ## 1.6 Symbols, Abbreviations and Conventions
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|SINT|Signed integer|
-|STW|Status word|
-|VSD|Variable speed drive|
-|UDINT|Unsigned double integer|
-|UNIT|Unsigned integer|
-|USINT|Unsigned short integer|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Deﬁnition</strong></th></tr>
+<tr><td>SINT</td><td>Signed integer</td></tr>
+<tr><td>STW</td><td>Status word</td></tr>
+<tr><td>VSD</td><td>Variable speed drive</td></tr>
+<tr><td>UDINT</td><td>Unsigned double integer</td></tr>
+<tr><td>UNIT</td><td>Unsigned integer</td></tr>
+<tr><td>USINT</td><td>Unsigned short integer</td></tr>
+</table>
+</div>
 
 **Table 1.2 Symbols and Abbreviations**
 

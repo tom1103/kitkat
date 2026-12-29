@@ -28,11 +28,13 @@ Voici des informations sur les différents types de paramètres.
 
 **Tableau 59: Types de paramètre et description**
 
-|**Type de paramètre**|**Description**|
-|---|---|
-|Sélection|Le paramètre fournit une liste de sélections que l’utilisateur peut sélectionner.|
-|Plage (0-255)|La valeur du paramètre se situe dans la plage spécifiée. Dans l’exemple spécifié, toute valeur comprise entre 0 et|
-||255 peut être définie pour le paramètre.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de paramètre</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Sélection</td><td>Le paramètre fournit une liste de sélections que l’utilisateur peut sélectionner.</td></tr>
+<tr><td>Plage (0-255)</td><td>La valeur du paramètre se situe dans la plage spécifiée. Dans l’exemple spécifié, toute valeur comprise entre 0 et 255 peut être définie pour le paramètre.</td></tr>
+</table>
+</div>
 
 ## 7.1.2 Explication des types de données
 
@@ -40,12 +42,15 @@ Voici une vue d’ensemble des types de données utilisés dans l’application 
 
 **Tableau 60: Vue d’ensemble du type de données**
 
-|**Type de données**|**Description**|**Type**|**Plage**|
-|---|---|---|---|
-|enum|Énumération||0,1,2....|
-|int|Nombre entier|8, 16, 32|-32768...32767|
-|uint|Nombre entier non signé|8, 16, 32|0 jusqu’à 65535|
-|visStr|Chaîne visible||Toutes les chaînes|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de données</strong></th><th><strong>Description</strong></th><th><strong>Type</strong></th><th><strong>Plage</strong></th></tr>
+<tr><td>enum</td><td>Énumération</td><td></td><td>0,1,2....</td></tr>
+<tr><td>int</td><td>Nombre entier</td><td>8, 16, 32</td><td>-32768...32767</td></tr>
+<tr><td>uint</td><td>Nombre entier non signé</td><td>8, 16, 32</td><td>0 jusqu’à 65535</td></tr>
+<tr><td>visStr</td><td>Chaîne visible</td><td></td><td>Toutes les chaînes</td></tr>
+</table>
+</div>
 
 <span id="page-104"></span>
 
@@ -55,7 +60,10 @@ Voici les types d’accès aux paramètres et leurs descriptions.
 
 **Tableau 61: Types d’accès et descriptions**
 
-|**Type d’accès**|**Descriptions**|
-|---|---|
-|Lecture/écriture|Le réglage du paramètre peut être lu ou modifié.|
-|Lecture|Les informations sur les paramètres peuvent uniquement être<br>lues.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type d’accès</strong></th><th><strong>Descriptions</strong></th></tr>
+<tr><td>Lecture/écriture</td><td>Le réglage du paramètre peut être lu ou modifié.</td></tr>
+<tr><td>Lecture</td><td>Les informations sur les paramètres peuvent uniquement être lues.</td></tr>
+</table>
+</div>

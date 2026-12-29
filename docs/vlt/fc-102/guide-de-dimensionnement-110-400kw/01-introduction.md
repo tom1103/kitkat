@@ -24,9 +24,12 @@ Des publications et des manuels supplémentaires sont [disponibles auprès de Da
 
 Ce manuel est régulièrement révisé et mis à jour. Toutes les suggestions d’amélioration sont les bienvenues. Le Tableau 1.1 indique la version du manuel et la version logicielle correspondante.
 
-|**Version de manuel**|**Remarques**|**Version logicielle**|
-|---|---|---|
-|MG16D5xx|Remplace MG16D4xx|5.20|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version de manuel</strong></th><th><strong>Remarques</strong></th><th><strong>Version logicielle</strong></th></tr>
+<tr><td>MG16D5xx</td><td>Remplace MG16D4xx</td><td>5.20</td></tr>
+</table>
+</div>
 
 ## 1.4 Homologations et certifications
 

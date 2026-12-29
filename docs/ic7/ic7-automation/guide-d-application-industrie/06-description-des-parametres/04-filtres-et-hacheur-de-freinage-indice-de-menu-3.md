@@ -10,21 +10,25 @@ Ce groupe de paramètres contient les paramètres de configuration, de surveilla
 
 Indique la puissance dissipée dans la résistance de freinage.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0.00 à \*)|
-|---|---|---|---|
-|**Numéro de**|2933|**Unité :**|kW|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.00 à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2933</td><td><strong>Unité :</strong></td><td>kW</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 #### P 3.1.2 Puissance de freinage moyenne
 
 Indique la puissance moyenne dissipée dans la résistance de freinage, calculée sur 120 s.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Plage (0.00 à \*)|
-|---|---|---|---|
-|**Numéro de**|2934|**Unité :**|kW|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.00 à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2934</td><td><strong>Unité :</strong></td><td>kW</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ![](../_img/p0105-21.png){width=701px}
 
@@ -34,21 +38,25 @@ Indique la puissance moyenne dissipée dans la résistance de freinage, calculé
 
 Indique si le condensateur du filtre harmonique avancé (AHF) est connecté.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|5410|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture seule|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>5410</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
+</table>
+</div>
 
 ![](../_img/p0106-05.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Faux|Valeur fixe – Faux|
-|1|Vrai|Valeur fixe - Vrai.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Faux</td><td>Valeur fixe – Faux</td></tr>
+<tr><td>1</td><td>Vrai</td><td>Valeur fixe - Vrai.</td></tr>
+</table>
+</div>
 
 ## 6.4.3 Hacheur de freinage (indice de menu 3.2)
 
@@ -56,30 +64,36 @@ Voici les sélections pour le paramètre.
 
 Sélectionner le mode de fonctionnement du hâcheur de freinage.
 
-|**Valeur par défaut :**|0 (désactivé)|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|2935|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0 (désactivé)</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2935</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Désactivé||
-|1|Activé en marche et en roue libre|Active le hâcheur de freinage en marche et en roue libre.|
-|2|Activé en mode fonctionnement<br>uniquement|Active le hâcheur de freinage en cours d’exécution.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Désactivé</td><td></td></tr>
+<tr><td>1</td><td>Activé en marche et en roue libre</td><td>Active le hâcheur de freinage en marche et en roue libre.</td></tr>
+<tr><td>2</td><td>Activé en mode fonctionnement uniquement</td><td>Active le hâcheur de freinage en cours d’exécution.</td></tr>
+</table>
+</div>
 
 #### P 3.2.2 Réduction de la tension du hacheur de freinage
 
 Configurer le niveau d’activation du hâcheur de freinage. S’il est réglé sur 0, le hâcheur de freinage est actif si la tension dépasse le niveau d’activation du contrôle de surtension. La valeur définie est soustraite du niveau d’activation du contrôle de surtension, ce qui abaisse le niveau d’activation du hâcheur de freinage.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 50)|
-|---|---|---|---|
-|**Numéro de**|2938|**Unité :**|V|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 50)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2938</td><td><strong>Unité :</strong></td><td>V</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 <span id="page-107"></span>
 
@@ -89,39 +103,47 @@ Configurer le niveau d’activation du hâcheur de freinage. S’il est réglé 
 
 Active le test de la résistance de freinage. Le variateur effectue un test de résistance de freinage lorsque le variateur est en roue libre. Le démarrage du variateur est interdit tant que le test n’est pas terminé.
 
-|**Valeur par défaut :**|NA|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|430|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/Écriture conditionnelle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>430</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/Écriture conditionnelle</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Off||
-|1|Activer le test du hâcheur de freinage|Exécute un test du hâcheur de freinage et de la résistance de<br>freinage pour vérifier s’ils sont opérationnels.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Off</td><td></td></tr>
+<tr><td>1</td><td>Activer le test du hâcheur de freinage</td><td>Exécute un test du hâcheur de freinage et de la résistance de freinage pour vérifier s’ils sont opérationnels.</td></tr>
+</table>
+</div>
 
 #### P 3.3.2 Résistance de freinage
 
 Configurer la valeur de la résistance de freinage.
 
-|**Valeur par défaut :**|5|**Type de paramètre :**|Plage (\* à \*)|
-|---|---|---|---|
-|**Numéro de**|2936|**Unité :**|Ω|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/Écriture conditionnelle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>5</td><td><strong>Type de paramètre :</strong></td><td>Plage (\* à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2936</td><td><strong>Unité :</strong></td><td>Ω</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/Écriture conditionnelle</td></tr>
+</table>
+</div>
 
 #### P 3.3.3 Limite puissance résistance freinage
 
 Configurer la limite de puissance pour le freinage par résistance.
 
-|**Valeur par défaut :**|1|**Type de paramètre :**|Plage (0 à \*)|
-|---|---|---|---|
-|**Numéro de**|2937|**Unité :**|kW|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>1</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à \*)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>2937</td><td><strong>Unité :</strong></td><td>kW</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## 6.4.5 Filtre harmonique avancé (indice de menu 3.4)
 
@@ -129,68 +151,81 @@ Configurer la limite de puissance pour le freinage par résistance.
 
 Sélectionner si le filtre harmonique avancé est connecté au variateur.
 
-|**Valeur par défaut :**|Faux|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|3410|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|BOOL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>Faux</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3410</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 <span id="page-108"></span>
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|0|Désactivé|Désactive la fonction.|
-|1|Activée|Active cette fonction.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>0</td><td>Désactivé</td><td>Désactive la fonction.</td></tr>
+<tr><td>1</td><td>Activée</td><td>Active cette fonction.</td></tr>
+</table>
+</div>
 
 #### P 3.4.2 Sortie déconnexion du condensateur
 
 Sélectionner la borne de sortie destinée à la déconnexion du condensateur.
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Sélection|
-|---|---|---|
-|**Numéro de**<br>3412|**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**<br>UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3412</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 #### P 3.4.3 Réponse contact thermique
 
 Sélectionner la fonction à activer si l’entrée thermique indique une température trop élevée.
 
-|**Valeur par défaut :**|1 (Défaut, rampe vers roue libre)|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|3413|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>1 (Défaut, rampe vers roue libre)</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3413</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
-|**Numéro de**|**Nom de la sélection**|**Description de la sélection**|
-|---|---|---|
-|**sélection**|||
-|1|Défaut, rampe vers roue libre|Émet un défaut, décélère et se met en roue libre.|
-|2|Déclasser|Le variateur émet un défaut, continue de fonctionner et se|
-|||déclasse pour protéger le filtre.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>1</td><td>Défaut, rampe vers roue libre</td><td>Émet un défaut, décélère et se met en roue libre.</td></tr>
+<tr><td>2</td><td>Déclasser</td><td>Le variateur émet un défaut, continue de fonctionner et se déclasse pour protéger le filtre.</td></tr>
+</table>
+</div>
 
 #### P 3.4.4 Entrée contact thermique
 
 Sélectionner la borne d’entrée digitale pour le contact thermique.
 
-|**Valeur par défaut :**<br>–|**Type de paramètre :**|Sélection|
-|---|---|---|
-|**Numéro de**<br>3414|**Unité :**|–|
-|**paramètre :**|||
-|**Type de données :**<br>UINT|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3414</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 #### P 3.4.5 Gain du stabilisateur de puissance
 
 Configurer le gain du contrôleur pour la stabilisation de la puissance. Le stabilisateur de puissance atténue les éventuelles résonances avec le réseau. Si elle est réglée sur -1, la valeur est sélectionnée automatiquement. Si elle est réglée sur 0, le contrôleur est désactivé.
 
-|**Valeur par défaut :**|-1|**Type de paramètre :**|Plage (-1 à 500)|
-|---|---|---|---|
-|**Numéro de**|3415|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>-1</td><td><strong>Type de paramètre :</strong></td><td>Plage (-1 à 500)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3415</td><td><strong>Unité :</strong></td><td>%</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 <span id="page-109"></span>
 
@@ -198,11 +233,13 @@ Configurer le gain du contrôleur pour la stabilisation de la puissance. Le stab
 
 Configurer la largeur de bande du contrôleur pour stabiliser la puissance.
 
-|**Valeur par défaut :**|100|**Type de paramètre :**|Plage (1 à 10000)|
-|---|---|---|---|
-|**Numéro de**|3416|**Unité :**|%|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>100</td><td><strong>Type de paramètre :</strong></td><td>Plage (1 à 10000)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>3416</td><td><strong>Unité :</strong></td><td>%</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## 6.4.6 Filtre de sortie (indice de menu 3.5)
 
@@ -210,11 +247,13 @@ Configurer la largeur de bande du contrôleur pour stabiliser la puissance.
 
 Sélectionner le type de filtre de sortie.
 
-|**Valeur par défaut :**|0 (Aucun)|**Type de paramètre :**|Sélection|
-|---|---|---|---|
-|**Numéro de**|5501|**Unité :**|–|
-|**paramètre :**||||
-|**Type de données :**|UINT|**Type d’accès :**|Lecture/Écriture conditionnelle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0 (Aucun)</td><td><strong>Type de paramètre :</strong></td><td>Sélection</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>5501</td><td><strong>Unité :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/Écriture conditionnelle</td></tr>
+</table>
+</div>
 
 Voici les sélections pour le paramètre.
 
@@ -230,32 +269,41 @@ En cas d’utilisation d’un filtre sinus, le courant de sortie maximal du vari
 
 Configurer la valeur de condensateur du filtre de sortie.
 
-|**Valeur par défaut :**|\*|**Type de paramètre :**|Plage (0.00 à 1000000.00)|
-|---|---|---|---|
-|**Numéro de**|5502|**Unité :**|μF|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/Écriture conditionnelle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>\*</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.00 à 1000000.00)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>5502</td><td><strong>Unité :</strong></td><td>μF</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/Écriture conditionnelle</td></tr>
+</table>
+</div>
 
 #### P 3.5.3 Valeur de l’inductance du filtre
 
 Configurer la valeur d’inductance du filtre de sortie.
 
-|**Valeur par défaut :**|\*|**Type de paramètre :**|Plage (0.00 à 1000.00)|
-|---|---|---|---|
-|**Numéro de**|5503|**Unité :**|mH|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/Écriture conditionnelle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>\*</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.00 à 1000.00)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>5503</td><td><strong>Unité :</strong></td><td>mH</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/Écriture conditionnelle</td></tr>
+</table>
+</div>
 
 #### P 3.5.4 Résistance équivalente du filtre
 
 Configurer la résistance équivalente pour l’inductance du filtre de sortie conformément à la plaque signalétique du filtre.
 
-|**Valeur par défaut :**<br>\*|**Type de paramètre :**<br>Plage (0 à 1000000)|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>\*</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 1000000)</td></tr>
+</table>
+</div>
 
 <span id="page-110"></span>
 
-|**Numéro de**|5499|**Unité :**|Ω|
-|---|---|---|---|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/Écriture conditionnelle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Numéro de paramètre :</strong></td><td>5499</td><td><strong>Unité :</strong></td><td>Ω</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/Écriture conditionnelle</td></tr>
+</table>
+</div>

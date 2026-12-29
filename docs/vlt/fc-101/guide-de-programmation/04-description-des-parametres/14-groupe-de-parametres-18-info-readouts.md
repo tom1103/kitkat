@@ -6,11 +6,13 @@ Afficher les 10 derniers défauts max., supprimés en mode incendie, [0] corresp
 
 #### 18-10 FireMode Log:Event
 
-|**Valeur par défaut :**|0|**Type de paramètre :**|Plage (0–255), tableau [10]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|0|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–255), tableau [10]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Afficher l’événement du mode incendie.
 
@@ -20,10 +22,13 @@ Par. de rapport de l’entrée de réf. et de signal de retour.
 
 #### 18-50 Sensorless Readout [unit]
 
-|**Valeur par défaut :**|0.000 SensorlessUnit|**Type de paramètre :**|Plage (-999999.999–999999.999<br>SensorlessUnit)|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|-3|
-|**Type de données :**|Int32|**Changement pendant**<br>**l’exploitation :**|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.000 SensorlessUnit</td><td><strong>Type de paramètre :</strong></td><td>Plage (-999999.999–999999.999 SensorlessUnit)</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>-3</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la pression ou le débit découlant des calculs sans capteur. Cette valeur ne sert pas pour le contrôle. Elle n’est actualisée que si les données sans capteur prennent en charge le débit et la pression.
 
@@ -31,21 +36,25 @@ Afficher la pression ou le débit découlant des calculs sans capteur. Cette val
 
 #### 18-87 Inv. Max. Current
 
-|**Valeur par défaut :**|0.00 A|**Type de paramètre :**|Plage (0.00–9999.99 A)|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|-2|
-|**Type de données :**|Uint32|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.00 A</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.00–9999.99 A)</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>-2</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Afficher courant max. de l’onduleur. Les données sont utilisées pour calculer la protection du variateur, etc.
 
 #### 18-88 Motor Current
 
-|**Valeur par défaut :**|0.00 A|**Type de paramètre :**|Plage (0.00–9999.99 A)|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|-2|
-|**Type de données :**|Uint32|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.00 A</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.00–9999.99 A)</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>-2</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Afficher le courant moteur mesuré comme valeur moyenne Irms.
 
@@ -55,40 +64,48 @@ Afficher le courant moteur mesuré comme valeur moyenne Irms.
 
 #### 18-90 Process PID Error
 
-|**Valeur par défaut :**|0.0%|**Type de paramètre :**|Plage (-200.0–200.0%)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-1|
-|**Type de données :**|Int16|**Changement pendant**|Faux|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.0%</td><td><strong>Type de paramètre :</strong></td><td>Plage (-200.0–200.0%)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-1</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la valeur d’erreur dans le régulateur PID Process.
 
 #### 18-91 Process PID Output
 
-|**Valeur par défaut :**|0.0%|**Type de paramètre :**|Plage (-200.0–200.0%)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-1|
-|**Type de données :**|Int16|**Changement pendant**|Faux|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.0%</td><td><strong>Type de paramètre :</strong></td><td>Plage (-200.0–200.0%)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-1</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la valeur de sortie brute du régulateur PID Process.
 
 #### 18-92 Process PID Clamped Output
 
-|**Valeur par défaut :**|0.0%|**Type de paramètre :**|Plage (-200.0–200.0%)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-1|
-|**Type de données :**|Int16|**Changement pendant**|Faux|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.0%</td><td><strong>Type de paramètre :</strong></td><td>Plage (-200.0–200.0%)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-1</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la valeur de sortie du régulateur PID Process après avoir atteint une limite de bride.
 
 #### 18-93 Process PID Gain Scaled Output
 
-|**Valeur par défaut :**|0.0%|**Type de paramètre :**|Plage (-200.0–200.0%)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-1|
-|**Type de données :**|Int16|**Changement pendant**|Faux|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.0%</td><td><strong>Type de paramètre :</strong></td><td>Plage (-200.0–200.0%)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-1</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Faux</td></tr>
+</table>
+</div>
 
 Afficher la valeur de sortie du régulateur PID Process après avoir atteint une limite de bride et après avoir mis la valeur résultante à l’échelle en tenant compte du gain.

@@ -70,10 +70,13 @@ The drives are designed to fit a wide variety of installation locations, and are
 
 **Figure 3: Frame Offering in the iC7-Aqua Range**
 
-|1<br>IP20/UL Open Type, FA02|2<br>IP21/UL Type 1, FK05|
-|---|---|
-|3<br>IP20/UL Open Type, FA06|4<br>IP21/UL Type 1, FK09|
-|5<br>IP54/IP55/UL Type 12, FB11||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>IP20/UL Open Type, FA02</td><td>2</td><td>IP21/UL Type 1, FK05</td></tr>
+<tr><td>3</td><td>IP20/UL Open Type, FA06</td><td>4</td><td>IP21/UL Type 1, FK09</td></tr>
+<tr><td>5</td><td>IP54/IP55/UL Type 12, FB11</td><td></td><td></td></tr>
+</table>
+</div>
 
 The frame variants are identified by a 4–5 character designation, where the first 2 characters indicate the protection rating, and the remaining characters indicate physical dimensions of the frame. For details on the characters in the frame designation, see 5.2 <u>Drive Models and Frame Designations.</u>
 
@@ -133,18 +136,21 @@ The control board with the RS-485 port (X4) and the control board with Ethernet 
 
 **Table 4: Control Board Features**
 
-|**Feature**|**Control board**||||
-|---|---|---|---|---|
-||**Standard serial (B5S)**|**Advanced serial (A5S)**|**Standard Ethernet (B5E)**|**Advanced Ethernet**<br>**(A5E)**|
-|Ethernet port (for ser-<br>vice)|X0|X0|X0|X0|
-|Communication protocol|Serial (RS-485)||Dual Ethernet||
-|Communication inter-<br>faces for fieldbus|X4||X1, X2||
-|Supported fieldbus pro-<br>tocols<sup>(1)</sup>|Modbus RTU||Modbus TCP, PROFINET RT|, EtherNet/IP, EtherCAT|
-|24 V external supply|–|X|X|X|
-|I/O configuration|4 DI, 2 combined DI/DO,|2 AI, 1 AO, 2 x relay|||
-|Real-time clock with bat-<br>tery backup|X|X|–|X|
-|SD card reader|–|X|–|X|
-|Number of option slots|1|2–4<sup>(2)(2)</sup>|1|2–4<sup>(2)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Feature</strong></th><th colspan="4"><strong>Control board</strong></th></tr>
+<tr><td><strong>Standard serial (B5S)</strong></td><td><strong>Advanced serial (A5S)</strong></td><td><strong>Standard Ethernet (B5E)</strong></td><td><strong>Advanced Ethernet (A5E)</strong></td></tr>
+<tr><td>Ethernet port (for ser-vice)</td><td>X0</td><td>X0</td><td>X0</td><td>X0</td></tr>
+<tr><td>Communication protocol</td><td colspan="2">Serial (RS-485)</td><td colspan="2">Dual Ethernet</td></tr>
+<tr><td>Communication inter-faces for fieldbus</td><td colspan="2">X4</td><td colspan="2">X1, X2</td></tr>
+<tr><td>Supported fieldbus pro-tocols<sup>(1)</sup></td><td colspan="2">Modbus RTU</td><td colspan="2">Modbus TCP, PROFINET RT, EtherNet/IP, EtherCAT</td></tr>
+<tr><td>24 V external supply</td><td>–</td><td>X</td><td>X</td><td>X</td></tr>
+<tr><td>I/O configuration</td><td colspan="4">4 DI, 2 combined DI/DO, 2 AI, 1 AO, 2 x relay</td></tr>
+<tr><td>Real-time clock with bat-tery backup</td><td>X</td><td>X</td><td>–</td><td>X</td></tr>
+<tr><td>SD card reader</td><td>–</td><td>X</td><td>–</td><td>X</td></tr>
+<tr><td>Number of option slots</td><td>1</td><td>2–4<sup>(2)(2)</sup></td><td>1</td><td>2–4<sup>(2)</sup></td></tr>
+</table>
+</div>
 
 _1) See 12.2.4 Control Board Features (+Bxxx) for a list of available fieldbus protocols._
 
@@ -172,10 +178,13 @@ _2) The number of option slots varies between frames. For details, see 7.3.2 Opt
 
 <span id="page-26"></span>
 
-|5|EMC plate|6|Terminal cover|
-|---|---|---|---|
-|7|Control panel|8|Options placed in slots A and B|
-|9|EMC plate|10|Basic I/O board|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>5</td><td>EMC plate</td><td>6</td><td>Terminal cover</td></tr>
+<tr><td>7</td><td>Control panel</td><td>8</td><td>Options placed in slots A and B</td></tr>
+<tr><td>9</td><td>EMC plate</td><td>10</td><td>Basic I/O board</td></tr>
+</table>
+</div>
 
 iC7-Aqua is delivered with the Aqua application software package and the selected fieldbus protocol. Updates can be made later with a proof-of-purchase token.
 

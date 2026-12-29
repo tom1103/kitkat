@@ -26,14 +26,17 @@ NOTE: To achieve the intended functionality of MCB 107, a 24 V DC external suppl
 
 **Table 1: Specifications for VLT® 24 V DC Supply Option MCB 107**
 
-|**Specification**|**Value**|
-|---|---|
-|Input voltage range|24 V DC ±15% (maximum 37 V for 10 s)|
-|Maximum input current|2.2 A|
-|Average input current for the drive|0.9 A|
-|Maximum cable length|75 m (246 ft)|
-|Input capacitance load|<10 µF|
-|Power-up delay|<0.6 s|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Specification</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Input voltage range</td><td>24 V DC ±15% (maximum 37 V for 10 s)</td></tr>
+<tr><td>Maximum input current</td><td>2.2 A</td></tr>
+<tr><td>Average input current for the drive</td><td>0.9 A</td></tr>
+<tr><td>Maximum cable length</td><td>75 m (246 ft)</td></tr>
+<tr><td>Input capacitance load</td><td>&lt;10 µF</td></tr>
+<tr><td>Power-up delay</td><td>&lt;0.6 s</td></tr>
+</table>
+</div>
 
 Connection terminals:
 
@@ -51,10 +54,13 @@ The VLT® 24 V DC Supply Option MCB 107 is available in 2 versions: standard and
 
 **Table 2: Code Numbers for Ordering**
 
-|**Version**|**Code number**|
-|---|---|
-|Standard|130B1108|
-|Coated|130B1208|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Code number</strong></th></tr>
+<tr><td>Standard</td><td>130B1108</td></tr>
+<tr><td>Coated</td><td>130B1208</td></tr>
+</table>
+</div>
 
 <span id="page-2"></span>
 

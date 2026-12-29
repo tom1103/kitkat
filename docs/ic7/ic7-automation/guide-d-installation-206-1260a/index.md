@@ -51,6 +51,4 @@ iC7-Automation Frequency Converters FA09–FA12/FK09–FK12/FB09–FB12 (206–1
 18-montiranje
 19-doc
 20-illustrations-abbildungen-illustrations-illustrazioni-ilustr
-21-blank-page
-22-blank-page
 ```

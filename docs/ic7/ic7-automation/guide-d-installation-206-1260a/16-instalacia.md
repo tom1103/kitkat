@@ -144,19 +144,22 @@ Existujú 2 typy testov uvedenia do prevádzky v závislosti od toho, či je par
 
 Tabuľka **1: Test uvedenia do prevádzky pre funkciu STO**
 
-|**Typ testu**|**Kroky pre uvedenie do prevádzky**<br>**X**|
-|---|---|
-|M/A|Zapnite frekvenčný menič.|
-|M/A|Skontrolujte, či nie sú prítomné žiadne bezpečnostné poruchy.|
-|M/A|Spustite motor.|
-|M/A|Bez prerušenia sieťového napájania odstráňte napájacie napätie 24 V DC na oboch vstupných<br>svorkách STO pomocou bezpečnostného zariadenia.|
-|M/A|Skontrolujte, či motor voľne dobieha. Tento proces môže chvíľu trvať.|
-|M/A|Skontrolujte, či je aktivovaná funkcia STO zobrazená na ovládacom paneli alebo v zázname uda-<br>lostí.|
-|M/A|Ak sa používa spätná väzba STO, skontrolujte, či je funkcia STO aktivovaná kontrolou stavu spät-<br>nej väzby STO.|
-|M/A|Znovu priveďte napájanie 24 V DC na obidve vstupné svorky STO.|
-|M/–|Skontrolujte, či motor stále voľne dobieha a či všetky pripojené relé zostávajú aktivované.|
-|M/–|Odošlite signál resetu cez zbernicu, digitálny vstup/výstup alebo ovládací panel.|
-|M/A|Skontrolujte, či motor naštartuje a pracuje v pôvodnom rozsahu otáčok.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Typ testu</strong></th><th><strong>Kroky pre uvedenie do prevádzky</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Zapnite frekvenčný menič.</td><td></td></tr>
+<tr><td>M/A</td><td>Skontrolujte, či nie sú prítomné žiadne bezpečnostné poruchy.</td><td></td></tr>
+<tr><td>M/A</td><td>Spustite motor.</td><td></td></tr>
+<tr><td>M/A</td><td>Bez prerušenia sieťového napájania odstráňte napájacie napätie 24 V DC na oboch vstupných svorkách STO pomocou bezpečnostného zariadenia.</td><td></td></tr>
+<tr><td>M/A</td><td>Skontrolujte, či motor voľne dobieha. Tento proces môže chvíľu trvať.</td><td></td></tr>
+<tr><td>M/A</td><td>Skontrolujte, či je aktivovaná funkcia STO zobrazená na ovládacom paneli alebo v zázname uda-lostí.</td><td></td></tr>
+<tr><td>M/A</td><td>Ak sa používa spätná väzba STO, skontrolujte, či je funkcia STO aktivovaná kontrolou stavu spät-nej väzby STO.</td><td></td></tr>
+<tr><td>M/A</td><td>Znovu priveďte napájanie 24 V DC na obidve vstupné svorky STO.</td><td></td></tr>
+<tr><td>M/–</td><td>Skontrolujte, či motor stále voľne dobieha a či všetky pripojené relé zostávajú aktivované.</td><td></td></tr>
+<tr><td>M/–</td><td>Odošlite signál resetu cez zbernicu, digitálny vstup/výstup alebo ovládací panel.</td><td></td></tr>
+<tr><td>M/A</td><td>Skontrolujte, či motor naštartuje a pracuje v pôvodnom rozsahu otáčok.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Výkonové straty a účinnosť
 

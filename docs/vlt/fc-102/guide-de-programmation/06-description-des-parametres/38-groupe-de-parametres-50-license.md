@@ -2,20 +2,25 @@
 
 #### 50-00 License Installed
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 40, tableau [3]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|VisStr[40]|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 40, tableau [3]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[40]</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Affiche toutes les licences activées dans le variateur.
 
 #### 50-01 License Code
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 19|
-|---|---|---|---|
-|Process :|1 process|Indice de conversion :|0|
-|Type de données :|VisStr[19]|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 19</td></tr>
+<tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>VisStr[19]</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le code de licence fourni par le représentant commercial de pour activer les fonctions sous licence dans le variateur. Le code de licence comporte 16 caractères alphanumériques au format (XXXX-XXXX-XXXX-XXXX). Lorsque la licence est acceptée par le variateur, le paramètre s’affiche comme 0000-0000-0000-0000.
 

@@ -144,9 +144,12 @@ See 1.4 <u>Lifting the Enclosed Drive.</u>
 
 **Figure 14: Attaching the Cabinet Sections from the Plinths**
 
-|A<br>View from the front|B<br>View from the back|
-|---|---|
-|1<br>Screw holes||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>View from the front</td><td>B</td><td>View from the back</td></tr>
+<tr><td>1</td><td>Screw holes</td><td></td><td></td></tr>
+</table>
+</div>
 
 10. Reattach the front grill and the back plate of the plinths.
 

@@ -156,26 +156,32 @@ Esistono due tipi di test di messa in funzione, a seconda che il parametro STO s
 
 Tabella **1: Test di messa in funzione per la funzionalità STO**
 
-|**Tipo di test**|**Fasi della messa in funzione**<br>**X**|
-|---|---|
-|M/A|Accendere il convertitore di frequenza.|
-|M/A|Verificare che non siano presenti guasti di sicurezza.|
-|M/A|Avviare il motore.|
-|M/A|Senza interrompere l'alimentazione di rete, rimuovere la tensione di alimentazione a 24 V CC da<br>entrambi i morsetti di ingresso STO usando il dispositivo di sicurezza.|
-|M/A|Verificare che il motore giri a ruota libera. Questo processo può richiedere del tempo.|
-|M/A|Verificare che "STO attivata" sia visualizzato sul pannello di controllo o nel registro eventi.|
-|M/A|Se si utilizza la retroazione STO, verificare che la funzione STO sia attivata controllando lo stato<br>della stessa.|
-|M/A|Riapplicare l'alimentazione a 24 V CC a entrambi i morsetti di ingresso STO.|
-|M/–|Verificare che il motore rimanga in rotazione libera e che tutti i relè collegati rimangano attivati.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tipo di test</strong></th><th><strong>Fasi della messa in funzione</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Accendere il convertitore di frequenza.</td><td></td></tr>
+<tr><td>M/A</td><td>Verificare che non siano presenti guasti di sicurezza.</td><td></td></tr>
+<tr><td>M/A</td><td>Avviare il motore.</td><td></td></tr>
+<tr><td>M/A</td><td>Senza interrompere l'alimentazione di rete, rimuovere la tensione di alimentazione a 24 V CC da entrambi i morsetti di ingresso STO usando il dispositivo di sicurezza.</td><td></td></tr>
+<tr><td>M/A</td><td>Verificare che il motore giri a ruota libera. Questo processo può richiedere del tempo.</td><td></td></tr>
+<tr><td>M/A</td><td>Verificare che "STO attivata" sia visualizzato sul pannello di controllo o nel registro eventi.</td><td></td></tr>
+<tr><td>M/A</td><td>Se si utilizza la retroazione STO, verificare che la funzione STO sia attivata controllando lo stato della stessa.</td><td></td></tr>
+<tr><td>M/A</td><td>Riapplicare l'alimentazione a 24 V CC a entrambi i morsetti di ingresso STO.</td><td></td></tr>
+<tr><td>M/–</td><td>Verificare che il motore rimanga in rotazione libera e che tutti i relè collegati rimangano attivati.</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-21"></span>
 
 Tabella **1: Test di messa in funzione per la funzionalità STO -** (continua)
 
-|**Tipo di test**|**Fasi della messa in funzione**<br>**X**|
-|---|---|
-|M/–|Inviare un segnale di ripristino tramite bus di campo, I/O digitale o pannello di controllo.|
-|M/A|Verificare che il motore si avvii e funzioni nell'intervallo di velocità originale.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tipo di test</strong></th><th><strong>Fasi della messa in funzione</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/–</td><td>Inviare un segnale di ripristino tramite bus di campo, I/O digitale o pannello di controllo.</td><td></td></tr>
+<tr><td>M/A</td><td>Verificare che il motore si avvii e funzioni nell'intervallo di velocità originale.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Perdite di potenza ed efficienza
 

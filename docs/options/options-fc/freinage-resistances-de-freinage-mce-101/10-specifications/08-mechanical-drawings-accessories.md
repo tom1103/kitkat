@@ -6,22 +6,26 @@ L profile mounting brackets are compatible with flat-pack brake resistors.
 
 **Table 82: L Profile Mounting Brackets**
 
-|**Code number**|**Compatible brake resistor type**|**L profile drawing reference**|
-|---|---|---|
-|175U0009|1x200 W flat-pack|Figure<br>120|
-|175U0011<sup>(1)(1)</sup>|1x100 W flat-pack|Figure<br>121|
-||1x300 W flat-pack||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code number</strong></th><th><strong>Compatible brake resistor type</strong></th><th><strong>L profile drawing reference</strong></th></tr>
+<tr><td>175U0009</td><td>1x200 W flat-pack</td><td>Figure 120</td></tr>
+<tr><td>175U0011<sup>(1)(1)</sup></td><td>1x100 W flat-pack<br>1x300 W flat-pack</td><td>Figure 121</td></tr>
+</table>
+</div>
 
 _1) Order 2x175U0011 for 300 W flat-pack brake resistors._
 
 **Table 83: Items Supplied**
 
-|**Code num-**|**L profile bracket**||**Screw**||**Locking washer**||**Cap nut**||
-|---|---|---|---|---|---|---|---|---|
-|**ber**|**Quantity**|**Size**|**Quantity**|**Size**|**Quantity**|**Size**|**Quantity**|**Size**|
-||**supplied**||**supplied**||**supplied**||**supplied**||
-|175U0009|1|See Table<br>84|2|M4x20|2|S4|2|M4|
-|175U0011|1|See Table<br>84|2|M4x20|2|S4|2|M4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Code num-ber</strong></th><th colspan="2"><strong>L profile bracket</strong></th><th colspan="2"><strong>Screw</strong></th><th colspan="2"><strong>Locking washer</strong></th><th colspan="2"><strong>Cap nut</strong></th></tr>
+<tr><td><strong>Quantity supplied</strong></td><td><strong>Size</strong></td><td><strong>Quantity supplied</strong></td><td><strong>Size</strong></td><td><strong>Quantity supplied</strong></td><td><strong>Size</strong></td><td><strong>Quantity supplied</strong></td><td><strong>Size</strong></td></tr>
+<tr><td>175U0009</td><td>1</td><td>See Table 84</td><td>2</td><td>M4x20</td><td>2</td><td>S4</td><td>2</td><td>M4</td></tr>
+<tr><td>175U0011</td><td>1</td><td>See Table 84</td><td>2</td><td>M4x20</td><td>2</td><td>S4</td><td>2</td><td>M4</td></tr>
+</table>
+</div>
 
 <span id="page-165"></span>
 
@@ -33,12 +37,15 @@ _1) Order 2x175U0011 for 300 W flat-pack brake resistors._
 
 **Table 84: Dimensions, L Profile Mounting Bracket**
 
-|**Dimension**|**Size [mm (in)]**||
-|---|---|---|
-||**175U0009**|**175U0011**|
-|X|31 (1.22)|31 (1.22)|
-|Y|216 (8.5)|110 (4.3)|
-|Z|28.5 (1.12)|28.5 (1.12)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Dimension</strong></th><th colspan="2"><strong>Size [mm (in)]</strong></th></tr>
+<tr><td><strong>175U0009</strong></td><td><strong>175U0011</strong></td></tr>
+<tr><td>X</td><td>31 (1.22)</td><td>31 (1.22)</td></tr>
+<tr><td>Y</td><td>216 (8.5)</td><td>110 (4.3)</td></tr>
+<tr><td>Z</td><td>28.5 (1.12)</td><td>28.5 (1.12)</td></tr>
+</table>
+</div>
 
 <span id="page-166"></span>
 
@@ -58,22 +65,27 @@ Footprint mounting brackets are compatible with flat-pack brake resistors only.
 
 **Table 85: Footprint Mounting Bracket Compatibility**
 
-|**Code number**|**Compatible brake resistor**|**Compatible drive enclosure**<br>**size**|**Footprint drawing reference**|
-|---|---|---|---|
-|175U0085|1x100 W flat-pack|A2|Figure<br>123|
-||1x200 W flat-pack|||
-|175U0087|2x100 W flat-pack<br>2x200 W flat-pack|A2|Figure<br>124|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code number</strong></th><th><strong>Compatible brake resistor</strong></th><th><strong>Compatible drive enclosure size</strong></th><th><strong>Footprint drawing reference</strong></th></tr>
+<tr><td>175U0085</td><td>1x100 W flat-pack<br>1x200 W flat-pack</td><td>A2</td><td>Figure 123</td></tr>
+<tr><td>175U0087</td><td>2x100 W flat-pack<br>2x200 W flat-pack</td><td>A2</td><td>Figure 124</td></tr>
+</table>
+</div>
 
 **Table 86: Accessories Supplied**
 
-|**Mounting**<br>**bracket**|**Code number**<br>**Footprint**<br>**mounting**<br>**bracket**||**175U0085**|**175U0086**|**175U0087**|**175U0088**|
-|---|---|---|---|---|---|---|
-|Screw set|Distance bolt|Quantity sup-<br>plied|–|4|4|–|
-|||Size|–|M4x32|M4x32|–|
-||Screw|Quantity sup-<br>plied|4|4|4|4|
-|||Size|M4x20|M4x20|M4x20|M4x20|
-||Locking washer|Quantity|4|4|4|4|
-|||Size|S4|S4|S4|S4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Mounting bracket</strong></th><th><strong>Code number Footprint mounting bracket</strong></th><th></th><th><strong>175U0085</strong></th><th><strong>175U0086</strong></th><th><strong>175U0087</strong></th><th><strong>175U0088</strong></th></tr>
+<tr><td rowspan="6">Screw set</td><td rowspan="2">Distance bolt</td><td>Quantity sup-plied</td><td>–</td><td>4</td><td>4</td><td>–</td></tr>
+<tr><td>Size</td><td>–</td><td>M4x32</td><td>M4x32</td><td>–</td></tr>
+<tr><td rowspan="2">Screw</td><td>Quantity sup-plied</td><td>4</td><td>4</td><td>4</td><td>4</td></tr>
+<tr><td>Size</td><td>M4x20</td><td>M4x20</td><td>M4x20</td><td>M4x20</td></tr>
+<tr><td rowspan="2">Locking washer</td><td>Quantity</td><td>4</td><td>4</td><td>4</td><td>4</td></tr>
+<tr><td>Size</td><td>S4</td><td>S4</td><td>S4</td><td>S4</td></tr>
+</table>
+</div>
 
 ![](../_img/p0167-05.png){width=191px}
 
@@ -87,13 +99,15 @@ Footprint mounting brackets are compatible with flat-pack brake resistors only.
 
 ### Table 87: Dimensions, Footprint Mounting Bracket
 
-||**A**|**B**|**C**|**D**|**E**|**F**|
-|---|---|---|---|---|---|---|
-||**[mm (in)]**|**[mm (in)]**|**[mm (in)]**|**[mm (in)]**|**[mm (in)]**|**[mm (in)]**|
-|Drive|||||||
-|Footprint bracket|315 (12.4)|38 (1.5)|90 (3.5)|207 (8.1)|273 (10.7)|90 (3.5)|
-|175U0085|||||||
-|Footprint bracket<br>175U0087|315 (12.4)|65 (2.6)|90 (3.5)|207 (8.1)|273 (10.7)|90 (3.5)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"></th><th><strong>A</strong></th><th><strong>B</strong></th><th><strong>C</strong></th><th><strong>D</strong></th><th><strong>E</strong></th><th><strong>F</strong></th></tr>
+<tr><td><strong>[mm (in)]</strong></td><td><strong>[mm (in)]</strong></td><td><strong>[mm (in)]</strong></td><td><strong>[mm (in)]</strong></td><td><strong>[mm (in)]</strong></td><td><strong>[mm (in)]</strong></td></tr>
+<tr><td>Drive</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Footprint bracket 175U0085</td><td>315 (12.4)</td><td>38 (1.5)</td><td>90 (3.5)</td><td>207 (8.1)</td><td>273 (10.7)</td><td>90 (3.5)</td></tr>
+<tr><td>Footprint bracket 175U0087</td><td>315 (12.4)</td><td>65 (2.6)</td><td>90 (3.5)</td><td>207 (8.1)</td><td>273 (10.7)</td><td>90 (3.5)</td></tr>
+</table>
+</div>
 
 ![](../_img/p0168-05.png){width=682px}
 

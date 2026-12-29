@@ -6,40 +6,43 @@ La section décrit la disposition générale de la plage de communication EtherC
 
 ### 7.2.1 1000 - 1FFF Aperçu des objets de communication
 
-|Indice (hex)|Objets (nom symbolique)|Nom|Type|Lecture/écriture|
-|---|---|---|---|---|
-|1000|VAR|Type de dispositif|UNSIGNED32|ro|
-|1001|VAR|Registre d'erreur|UNSIGNED8|ro|
-|1002|VAR|Registre d'état du fabricant|UNSIGNED32|ro|
-|1003|ARRAY|Champd'erreurprédéfini|UNSIGNED32|ro|
-|1008|VAR|Nom du dispositif du fabricant|VISIBLE_STRING|constant|
-|1009|VAR|Version du matériel du fabricant|VISIBLE_STRING|constant|
-|100A|VAR|Version du logiciel du fabricant|VISIBLE_STRING|constant|
-|1010|ARRAY|Enregistrer lesparamètres|UNSIGNED32|rw|
-|1011|ARRAY|Restaurer lesparamètrespar défaut|UNSIGNED32|rw|
-|1018|RECORD|Objet identité|Identité (23h)|ro|
-|1100|VAR|Adresse EtherCAT|UNSIGNED16|ro|
-|1110|ARRAY|Adresse MAC virtuelle|UNSIGNED8|ro|
-|1111|ARRAY|Info adresse IP virtuelle|UNSIGNED8|rw|
-|1616|ARRAY|Recevoir lesparamètres PDO|UNSIGNED32|rw|
-|1A16|ARRAY|Transmettre lesparamètres PDO|UNSIGNED32|rw|
-|1C00|RECORD|Type degestionnaire de synchronisation|UNSIGNED8|ro|
-|1C12|RECORD|Attribution RxPDO|UNSIGNED16|rw|
-|1C13|RECORD|Attribution TxPDO|UNSIGNED16|rw|
-|2000-5FFF||Plage spécifique au fournisseur|Voir la description||
-|6040|VAR|Mot de contrôle|UNSIGNED16|rw|
-|6041|VAR|Mot d'état|UNSIGNED16|ro|
-|6042|VAR|Vl_vitesse_cible|SIGNED16|rw|
-|6043|VAR|Vl_demande_vitesse|SIGNED16|ro|
-|6044|VAR|Vl_valeur_réelle|SIGNED16|ro|
-|6046|ARRAY|Vl_quantité_min_max_vitesse|UNSIGNED32|ro|
-|6048|RECORD|Vl_accélération_vitesse|Voir la description|ro|
-|6049|RECORD|Vl_accélération_vitesse|Voir la description|ro|
-|604C|ARRAY|Vl_facteur_dimension|UNSIGNED32|rw|
-|6060|VAR|Modes d'exploitation|UNSIGNED8|rw|
-|6061|VAR|Modes d'affichage d'exploitation|UNSIGNED8|ro|
-|6502|VAR|Mode de variateur de fréquencepris en charge|UNSIGNED32|ro|
-|6504|VAR|Fabricant du variateur de fréquence|VISIBLE_STRING|ro|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice (hex)</td><td>Objets (nom symbolique)</td><td>Nom</td><td>Type</td><td>Lecture/écriture</td></tr>
+<tr><td>1000</td><td>VAR</td><td>Type de dispositif</td><td>UNSIGNED32</td><td>ro</td></tr>
+<tr><td>1001</td><td>VAR</td><td>Registre d'erreur</td><td>UNSIGNED8</td><td>ro</td></tr>
+<tr><td>1002</td><td>VAR</td><td>Registre d'état du fabricant</td><td>UNSIGNED32</td><td>ro</td></tr>
+<tr><td>1003</td><td>ARRAY</td><td>Champ d'erreur prédéfini</td><td>UNSIGNED32</td><td>ro</td></tr>
+<tr><td>1008</td><td>VAR</td><td>Nom du dispositif du fabricant</td><td>VISIBLE_STRING</td><td>constant</td></tr>
+<tr><td>1009</td><td>VAR</td><td>Version du matériel du fabricant</td><td>VISIBLE_STRING</td><td>constant</td></tr>
+<tr><td>100A</td><td>VAR</td><td>Version du logiciel du fabricant</td><td>VISIBLE_STRING</td><td>constant</td></tr>
+<tr><td>1010</td><td>ARRAY</td><td>Enregistrer les paramètres</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>1011</td><td>ARRAY</td><td>Restaurer les paramètres par défaut</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>1018</td><td>RECORD</td><td>Objet identité</td><td>Identité (23h)</td><td>ro</td></tr>
+<tr><td>1100</td><td>VAR</td><td>Adresse EtherCAT</td><td>UNSIGNED16</td><td>ro</td></tr>
+<tr><td>1110</td><td>ARRAY</td><td>Adresse MAC virtuelle</td><td>UNSIGNED8</td><td>ro</td></tr>
+<tr><td>1111</td><td>ARRAY</td><td>Info adresse IP virtuelle</td><td>UNSIGNED8</td><td>rw</td></tr>
+<tr><td>1616</td><td>ARRAY</td><td>Recevoir les paramètres PDO</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>1A16</td><td>ARRAY</td><td>Transmettre les paramètres PDO</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>1C00</td><td>RECORD</td><td>Type de gestionnaire de synchronisation</td><td>UNSIGNED8</td><td>ro</td></tr>
+<tr><td>1C12</td><td>RECORD</td><td>Attribution RxPDO</td><td>UNSIGNED16</td><td>rw</td></tr>
+<tr><td>1C13</td><td>RECORD</td><td>Attribution TxPDO</td><td>UNSIGNED16</td><td>rw</td></tr>
+<tr><td>2000-5FFF</td><td></td><td>Plage spécifique au fournisseur</td><td>Voir la description</td><td></td></tr>
+<tr><td>6040</td><td>VAR</td><td>Mot de contrôle</td><td>UNSIGNED16</td><td>rw</td></tr>
+<tr><td>6041</td><td>VAR</td><td>Mot d'état</td><td>UNSIGNED16</td><td>ro</td></tr>
+<tr><td>6042</td><td>VAR</td><td>Vl_vitesse_cible</td><td>SIGNED16</td><td>rw</td></tr>
+<tr><td>6043</td><td>VAR</td><td>Vl_demande_vitesse</td><td>SIGNED16</td><td>ro</td></tr>
+<tr><td>6044</td><td>VAR</td><td>Vl_valeur_réelle</td><td>SIGNED16</td><td>ro</td></tr>
+<tr><td>6046</td><td>ARRAY</td><td>Vl_quantité_min_max_vitesse</td><td>UNSIGNED32</td><td>ro</td></tr>
+<tr><td>6048</td><td>RECORD</td><td>Vl_accélération_vitesse</td><td>Voir la description</td><td>ro</td></tr>
+<tr><td>6049</td><td>RECORD</td><td>Vl_accélération_vitesse</td><td>Voir la description</td><td>ro</td></tr>
+<tr><td>604C</td><td>ARRAY</td><td>Vl_facteur_dimension</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>6060</td><td>VAR</td><td>Modes d'exploitation</td><td>UNSIGNED8</td><td>rw</td></tr>
+<tr><td>6061</td><td>VAR</td><td>Modes d'affichage d'exploitation</td><td>UNSIGNED8</td><td>ro</td></tr>
+<tr><td>6502</td><td>VAR</td><td>Mode de variateur de fréquence pris en charge</td><td>UNSIGNED32</td><td>ro</td></tr>
+<tr><td>6504</td><td>VAR</td><td>Fabricant du variateur de fréquence</td><td>VISIBLE_STRING</td><td>ro</td></tr>
+</table>
+</div>
 
 Tableau 7.1 Aperçu des objets de communication
 
@@ -49,22 +52,27 @@ Tableau 7.1 Aperçu des objets de communication
 
 Cet objet décrit le type de dispositif et sa fonctionnalité. Il comporte un champ de 16 bits décrivant le profil de dispositif utilisé et un autre champ de 16 bits fournissant des informations complémentaires sur la fonctionnalité optionnelle du dispositif.
 
-|Informations complémentaires||Numéro de|profil de|
-|---|---|---|---|
-|||dispositif||
-|Bits de mode|Bits de type|Bits||
-|31..<br>24|23..<br>16|15..|0|
-|0|1 (variateurs de fréquence)|402||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="2">Informations complémentaires</td><td>Numéro de profil de dispositif</td></tr>
+<tr><td>Bits de mode</td><td>Bits de type</td><td>Bits</td></tr>
+<tr><td>31.. 24</td><td>23.. 16</td><td>15.. 0</td></tr>
+<tr><td>0</td><td>1 (variateurs de fréquence)</td><td>402</td></tr>
+</table>
+</div>
 
 L'erreur actuelle est composé de deux mots de 16 bits, le plus important des deux indiquant si un avertissement ou une alarme sont définis.
 
-|Bit 0|1, le mot d'alarme 1 indique une alarme active<br>(16-90 Mot d'alarme).|
-|---|---|
-|Bit 1|1, le mot d'alarme 2 indique une alarme active<br>(16-91 Mot d'alarme 2).|
-|Bit 2|0, réservé|
-|Bit 3|1, le mot d'avertissement 1 indique un avertissement<br>actif (par. 16-92).|
-|Bit 4|1, le mot d'avertissement 2 indique un avertissement<br>actif (par. 16-93).|
-|Bits 5-15|0, réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit 0</td><td>1, le mot d'alarme 1 indique une alarme active<br>(16-90 Mot d'alarme).</td></tr>
+<tr><td>Bit 1</td><td>1, le mot d'alarme 2 indique une alarme active<br>(16-91 Mot d'alarme 2).</td></tr>
+<tr><td>Bit 2</td><td>0, réservé</td></tr>
+<tr><td>Bit 3</td><td>1, le mot d'avertissement 1 indique un avertissement actif (par. 16-92).</td></tr>
+<tr><td>Bit 4</td><td>1, le mot d'avertissement 2 indique un avertissement actif (par. 16-93).</td></tr>
+<tr><td>Bits 5-15</td><td>0, réservé</td></tr>
+</table>
+</div>
 
 Tableau 7.2 1000h Type de dispositif
 
@@ -74,9 +82,12 @@ Tableau 7.2 1000h Type de dispositif
 
 Cet objet est le registre d'erreur du dispositif. Seul le bit 0 est pris en charge. Les autres informations sur les erreurs sont affichées dans l'objet 603Fh.
 
-|Bit|Signification|
-|---|---|
-|0|Erreurgénérique|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit</td><td>Signification</td></tr>
+<tr><td>0</td><td>Erreur générique</td></tr>
+</table>
+</div>
 
 Tableau 7.3 1001h Registre d'erreur
 
@@ -84,13 +95,16 @@ Tableau 7.3 1001h Registre d'erreur
 
 Le contenu de cet objet dépend du fabricant et indique l'état du variateur de fréquence.
 
-|Valeur|Signification|
-|---|---|
-|1|Initialisation|
-|2|Avant exploitation|
-|3|Redémarrage|
-|4|Fonctionnement sûr|
-|5|Exploitation|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur</td><td>Signification</td></tr>
+<tr><td>1</td><td>Initialisation</td></tr>
+<tr><td>2</td><td>Avant exploitation</td></tr>
+<tr><td>3</td><td>Redémarrage</td></tr>
+<tr><td>4</td><td>Fonctionnement sûr</td></tr>
+<tr><td>5</td><td>Exploitation</td></tr>
+</table>
+</div>
 
 Tableau 7.4 1002h Registre d'état du fabricant
 
@@ -98,36 +112,42 @@ Tableau 7.4 1002h Registre d'état du fabricant
 
 Contient l'erreur du variateur de fréquence. En réglant l'indice 0 sur 0, le champ est effacé. En désactivant l'activation de diagnostic (FC p807), l'affichage des valeurs de cet objet est désactivé (elles restent donc sur 0).
 
-|Indice|Signification|
-|---|---|
-|1003h 0|Nombre d'erreurs enregistrées|
-|1003h 1|Erreur actuelle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice</td><td>Signification</td></tr>
+<tr><td>1003h 0</td><td>Nombre d'erreurs enregistrées</td></tr>
+<tr><td>1003h 1</td><td>Erreur actuelle</td></tr>
+</table>
+</div>
 
 Le mot le moins important représente les erreurs éventuelles suivantes :
 
-|Code (hex)|Signification|
-|---|---|
-|0|Pas depanne|
-|1000|Pannegénérale|
-|2130|Court-circuit|
-|2213|Surcourantpendant démarrage|
-|2240|Court-circuit à la terre|
-|2310|Surcourant continu|
-|2311|Courant à l'intérieur du dispositif, n° 1|
-|3100|Tension secteur|
-|3130|Panne dephase|
-|3210|Surtension dans le dispositif|
-|3220|Sous-tension dans le dispositif|
-|3300|Tension de sortie|
-|4210|Température dispositif excessive|
-|4310|Température variateur de fréquence excessive|
-|5110|Alimentation tension basse|
-|5112|Alimentation +24 V|
-|5210|Mesures du circuit|
-|6100|Panne logicielle interne|
-|7110|Hacheur de freinage|
-|8100|Communication|
-|8302|Limite de couple|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Code (hex)</td><td>Signification</td></tr>
+<tr><td>0</td><td>Pas de panne</td></tr>
+<tr><td>1000</td><td>Panne générale</td></tr>
+<tr><td>2130</td><td>Court-circuit</td></tr>
+<tr><td>2213</td><td>Surcourant pendant démarrage</td></tr>
+<tr><td>2240</td><td>Court-circuit à la terre</td></tr>
+<tr><td>2310</td><td>Surcourant continu</td></tr>
+<tr><td>2311</td><td>Courant à l'intérieur du dispositif, n° 1</td></tr>
+<tr><td>3100</td><td>Tension secteur</td></tr>
+<tr><td>3130</td><td>Panne de phase</td></tr>
+<tr><td>3210</td><td>Surtension dans le dispositif</td></tr>
+<tr><td>3220</td><td>Sous-tension dans le dispositif</td></tr>
+<tr><td>3300</td><td>Tension de sortie</td></tr>
+<tr><td>4210</td><td>Température dispositif excessive</td></tr>
+<tr><td>4310</td><td>Température variateur de fréquence excessive</td></tr>
+<tr><td>5110</td><td>Alimentation tension basse</td></tr>
+<tr><td>5112</td><td>Alimentation +24 V</td></tr>
+<tr><td>5210</td><td>Mesures du circuit</td></tr>
+<tr><td>6100</td><td>Panne logicielle interne</td></tr>
+<tr><td>7110</td><td>Hacheur de freinage</td></tr>
+<tr><td>8100</td><td>Communication</td></tr>
+<tr><td>8302</td><td>Limite de couple</td></tr>
+</table>
+</div>
 
 **Tableau 7.7**
 
@@ -151,14 +171,17 @@ Cet objet contient la version du logiciel Danfoss telle qu'indiquée au par. 15-
 
 En configuration standard, le contenu des paramètres écrits via le bus de terrain est enregistré dans la mémoire volatile, ce qui signifie que les données modifiées seront perdues après un cycle de puissance. Cet indice permet le stockage non volatile de l'ensemble des paramètres modifiés du variateur de fréquence.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1010h 0|Nombre de sous-indicespris en charge|
-|1010h 1|Enregistrer lesparamètres de l'option|
-|1010h 2|Enregistrer les paramètres de l'option<br>communication|
-|1010h 3|Réservé|
-|1010h 4|Enregistrer les modifications deprocess|
-|1010h 5|Enregistrer les paramètres/tous les process<br>du variateur de fréquence|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1010h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1010h 1</td><td>Enregistrer les paramètres de l'option</td></tr>
+<tr><td>1010h 2</td><td>Enregistrer les paramètres de l'option communication</td></tr>
+<tr><td>1010h 3</td><td>Réservé</td></tr>
+<tr><td>1010h 4</td><td>Enregistrer les modifications de process</td></tr>
+<tr><td>1010h 5</td><td>Enregistrer les paramètres/tous les process du variateur de fréquence</td></tr>
+</table>
+</div>
 
 Tableau 7.8 1010h Enregistrer les paramètres
 
@@ -174,12 +197,14 @@ Pour restaurer les réglages par défaut d'usine :
 
 3. La valeur par défaut est restaurée.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1011h 0|Nombre de sous-indicespris en charge|
-|1011h 1|Restaurer tous les paramètres par défaut et|
-||redémarrer|
-|1011h 2|Restaurer les paramètres liés à la communi-<br>cation|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1011h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1011h 1</td><td>Restaurer tous les paramètres par défaut et redémarrer</td></tr>
+<tr><td>1011h 2</td><td>Restaurer les paramètres liés à la communi-cation</td></tr>
+</table>
+</div>
 
 Tableau 7.9 1011h Restaurer les paramètres par défaut
 
@@ -195,14 +220,16 @@ Le code produit spécifique au fabricant (sous-indice 2h) identifie une version 
 
 Le numéro de révision spécifique au fabricant (sous-indice 3h) comporte un numéro de révision majeur et un numéro de révision mineur.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1018h 0|Nombre d'entrées|
-|1018h 1|Identifiant du fournisseur|
-|1018h 2|Codeproduit|
-|1018h 3|Numéro de révision (numéro de révision|
-||majeur et numéro de révision mineur)|
-|1018h 4|Numéro de série|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1018h 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1018h 1</td><td>Identifiant du fournisseur</td></tr>
+<tr><td>1018h 2</td><td>Code produit</td></tr>
+<tr><td>1018h 3</td><td>Numéro de révision (numéro de révision majeur et numéro de révision mineur)</td></tr>
+<tr><td>1018h 4</td><td>Numéro de série</td></tr>
+</table>
+</div>
 
 Tableau 7.10 1018h Objet identité
 
@@ -214,15 +241,18 @@ Cet objet contient l'adresse EtherCAT du dispositif attribuée par le maître.
 
 Cet objet contient l'adresse MAC virtuelle nécessaire à la communication EoE.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1110h 0|Nombre de sous-indicespris en charge|
-|1110h 1|Octet 0 de l'adresse MAC (LSB)|
-|1110h 2|Octet 1 de l'adresse MAC|
-|1110h 3|Octet 2 de l'adresse MAC|
-|1110h 4|Octet 3 de l'adresse MAC|
-|1110h 5|Octet 4 de l'adresse MAC|
-|1110h 6|Octet 5 de l'adresse MAC (MSB)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1110h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1110h 1</td><td>Octet 0 de l'adresse MAC (LSB)</td></tr>
+<tr><td>1110h 2</td><td>Octet 1 de l'adresse MAC</td></tr>
+<tr><td>1110h 3</td><td>Octet 2 de l'adresse MAC</td></tr>
+<tr><td>1110h 4</td><td>Octet 3 de l'adresse MAC</td></tr>
+<tr><td>1110h 5</td><td>Octet 4 de l'adresse MAC</td></tr>
+<tr><td>1110h 6</td><td>Octet 5 de l'adresse MAC (MSB)</td></tr>
+</table>
+</div>
 
 Tableau 7.11 1110h Adresse MAC virtuelle
 
@@ -234,14 +264,17 @@ En écrivant la valeur « load » (0x64616F6C), tous les paramètres du variateu
 
 Cet objet contient les objets d'information adresse IP virtuelle concernant les adresses IP, les passerelles, les DNS, etc.
 
-|Indice, sous-indice|Signification|Type de données|
-|---|---|---|
-|1111h 0|Nombre de sous-indices<br>pris en charge|UNSIGNED8|
-|1111h 1|Adresse IP|UNSIGNED32|
-|1111h 2|Masque sous-réseau|UNSIGNED32|
-|1111h 3|Passerellepar défaut|UNSIGNED32|
-|1111h 4|Serveur DNS|UNSIGNED32|
-|1111h 5|Nom DNS|CHAÎNE|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td><td>Type de données</td></tr>
+<tr><td>1111h 0</td><td>Nombre de sous-indices pris en charge</td><td>UNSIGNED8</td></tr>
+<tr><td>1111h 1</td><td>Adresse IP</td><td>UNSIGNED32</td></tr>
+<tr><td>1111h 2</td><td>Masque sous-réseau</td><td>UNSIGNED32</td></tr>
+<tr><td>1111h 3</td><td>Passerelle par défaut</td><td>UNSIGNED32</td></tr>
+<tr><td>1111h 4</td><td>Serveur DNS</td><td>UNSIGNED32</td></tr>
+<tr><td>1111h 5</td><td>Nom DNS</td><td>CHAÎNE</td></tr>
+</table>
+</div>
 
 Tableau 7.12 1111h Info adresse IP virtuelle
 
@@ -251,22 +284,28 @@ Pour le nom DNS, la longueur de chaîne maximale est de 97 caractères. Ce nom e
 
 Cet objet contient une liste de tous les gestionnaires de synchronisation configurés et de leurs types.
 
-|Indice, sous-<br>indice|Signification|
-|---|---|
-|1C00h 0|Nombre d'entrées|
-|1C00h 1|Type de gestionnaire de synchronisation Canal<br>1 : écriture boîte aux lettres|
-|1C00h 2|Type de gestionnaire de synchronisation Canal<br>2 : lecture boîte aux lettres|
-|1C00h 3|Type de gestionnaire de synchronisation Canal<br>3 : écriture données deprocess (sorties)|
-|1C00h 4|Type de gestionnaire de synchronisation Canal<br>4 : lecture données deprocess (entrées)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1C00h 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1C00h 1</td><td>Type de gestionnaire de synchronisation Canal 1 : écriture boîte aux lettres</td></tr>
+<tr><td>1C00h 2</td><td>Type de gestionnaire de synchronisation Canal 2 : lecture boîte aux lettres</td></tr>
+<tr><td>1C00h 3</td><td>Type de gestionnaire de synchronisation Canal 3 : écriture données de process (sorties)</td></tr>
+<tr><td>1C00h 4</td><td>Type de gestionnaire de synchronisation Canal 4 : lecture données de process (entrées)</td></tr>
+</table>
+</div>
 
 ### 7.2.17 1C13h Attribution TxPDO
 
 Le gestionnaire de synchronisation 3 est utilisé pour les données d'entrée de process. Plusieurs RxPDO peuvent être mappés vers ce gestionnaire de synchronisation. L'objet 1C13h contient la liste de tous les TxPDO.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1C00h 0|Nombre d'entrées|
-|1C00h 1|RxPDO configurable|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1C00h 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1C00h 1</td><td>RxPDO configurable</td></tr>
+</table>
+</div>
 
 Tableau 7.15 1C13h Attribution TxPDO
 
@@ -282,24 +321,30 @@ Tableau 7.13 1C00h Type de gestionnaire de synchronisation
 
 Le gestionnaire de synchronisation 2 est utilisé pour les données de sortie de process. Plusieurs RxPDO peuvent être mappés vers ce gestionnaire de synchronisation. L'objet 1C12h contient la liste de tous les RxPDO.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1C00h 0|Nombre d'entrées|
-|1C00h 1|RxPDO configurable|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1C00h 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1C00h 1</td><td>RxPDO configurable</td></tr>
+</table>
+</div>
 
 Tableau 7.14 1C12h Attribution RxPDO
 
-|Indice|Paramètre|
-|---|---|
-|2001h|0-01 Langue|
-|2002h|0-02 Unité vit. mot.|
-|2003h|0-03 Réglages régionaux|
-|..||
-|2078h|1-20 Puissance moteur [kW]|
-|2079h|1-22 Tension moteur|
-|..||
-|24B1h|12-01 Adresse IP|
-|24B2h|12-02 Masque sous-réseau|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice</td><td>Paramètre</td></tr>
+<tr><td>2001h</td><td>0-01 Langue</td></tr>
+<tr><td>2002h</td><td>0-02 Unité vit. mot.</td></tr>
+<tr><td>2003h</td><td>0-03 Réglages régionaux</td></tr>
+<tr><td>..</td><td></td></tr>
+<tr><td>2078h</td><td>1-20 Puissance moteur [kW]</td></tr>
+<tr><td>2079h</td><td>1-22 Tension moteur</td></tr>
+<tr><td>..</td><td></td></tr>
+<tr><td>24B1h</td><td>12-01 Adresse IP</td></tr>
+<tr><td>24B2h</td><td>12-02 Masque sous-réseau</td></tr>
+</table>
+</div>
 
 Tableau 7.16 2000h-5FFFh Plage des objets spécifiques aux fournisseur
 
@@ -315,21 +360,24 @@ profils : le profil FC, le profil MCO et le profil DS 402 en mode vitesse. Le pr
 
 Le Tableau 7.17 présente les indices pris en charge en fonction du réglage du par. 8-10 Profil mot contrôle (indice 6060h).
 
-|Indice|Nom|8-10 Profil mot contrôle=<br>Profil FC|8-10 Profil mot contrôle=<br>MCO|8-10 Profil mot contrôle=<br>DS 402|
-|---|---|---|---|---|
-|6040h|Mot de contrôle|-|-|√|
-|6041h|Mot d'état|-|-|√|
-|6042h|Vl_vitesse_cible|-|-|√|
-|6043h|Vl_demande_vitesse|-|-|√|
-|6044h|Vl_effort_vitesse|-|-|√|
-|6046h|Vl_quantité_min_max_vitesse|-|-|√|
-|6048h|Vl_accélération_vitesse|-|-|√|
-|6049h|Vl_décélération_vitesse|-|-|√|
-|604Ch|Vl_facteur_dimension|-|-|√|
-|6060h|Modes d'exploitation|√|√|√|
-|6061h|Modes d'affichage d'exploitation|√|√|√|
-|6502h|Mode de variateur de fréquencepris en charge|√|√|√|
-|6504h|Fabricant du variateur de fréquence|√|√|√|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice</td><td>Nom</td><td>8-10 Profil mot contrôle = Profil FC</td><td>8-10 Profil mot contrôle = MCO</td><td>8-10 Profil mot contrôle = DS 402</td></tr>
+<tr><td>6040h</td><td>Mot de contrôle</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6041h</td><td>Mot d'état</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6042h</td><td>Vl_vitesse_cible</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6043h</td><td>Vl_demande_vitesse</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6044h</td><td>Vl_effort_vitesse</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6046h</td><td>Vl_quantité_min_max_vitesse</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6048h</td><td>Vl_accélération_vitesse</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6049h</td><td>Vl_décélération_vitesse</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>604Ch</td><td>Vl_facteur_dimension</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6060h</td><td>Modes d'exploitation</td><td>√</td><td>√</td><td>√</td></tr>
+<tr><td>6061h</td><td>Modes d'affichage d'exploitation</td><td>√</td><td>√</td><td>√</td></tr>
+<tr><td>6502h</td><td>Mode de variateur de fréquence pris en charge</td><td>√</td><td>√</td><td>√</td></tr>
+<tr><td>6504h</td><td>Fabricant du variateur de fréquence</td><td>√</td><td>√</td><td>√</td></tr>
+</table>
+</div>
 
 Tableau 7.17 6000h-9FFFh Plage du profil standard du dispositif
 
@@ -363,23 +411,27 @@ L'indice Vl_quantité_min_max_vitesse représente les vitesses minimale et maxim
 
 L'indice Vl_accélération_vitesse spécifie la pente de la rampe d'accélération. Elle est calculée comme le quotient de la différence de vitesse et de la différence de temps. La différence de temps est enregistrée au par. 3-41 Temps d'accél. rampe 1 et celle de vitesse est sauvegardée localement dans la mémoire non volatile des options. Après une mise hors tension, la différence de vitesse est calculée à partir du par. 1-25 Vit.nom.moteur du variateur de fréquence. La valeur affichée peut donc différer de celle du variateur de fréquence mais la valeur de la pente reste la même.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1048h 0|Nombre de sous-indicespris en charge|
-|1048h 1|Différence de vitesse|
-|1048h 2|Différence de temps|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1048h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1048h 1</td><td>Différence de vitesse</td></tr>
+<tr><td>1048h 2</td><td>Différence de temps</td></tr>
+</table>
+</div>
 
 ### 7.4.11 6060h Modes d'exploitation
 
 Cet indice sert à sélectionner le profil FC Danfoss, le profil MCO ou le profil DS 402. Il est lié directement au par. 8-10 Profil mot contrôle. Si cette valeur est modifiée en cours de fonctionnement, l'option indique l'état « Erreur PREOP ».
 
-|Indice, valeur|Signification|
-|---|---|
-|6060h||
-|-2|Profil MCO (possible uniquement si MCO305|
-||est monté)|
-|-1|Profil FC|
-|2|Profil DS 402|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, valeur 6060h</td><td>Signification</td></tr>
+<tr><td>-2</td><td>Profil MCO (possible uniquement si MCO305 est monté)</td></tr>
+<tr><td>-1</td><td>Profil FC</td></tr>
+<tr><td>2</td><td>Profil DS 402</td></tr>
+</table>
+</div>
 
 Tableau 7.21 6060h Modes d'exploitation
 
@@ -391,11 +443,14 @@ Tableau 7.18 6048h Vl_accélération_vitesse
 
 L'indice Vl_décélération_vitesse spécifie la pente de la rampe de décélération. Elle est calculée comme le quotient de la différence de vitesse et de la différence de temps. La différence de temps est enregistrée au par. 3-42 Temps décél. rampe 1 et celle de vitesse est sauvegardée localement dans la mémoire non volatile des options. Après une mise hors tension, la différence de vitesse est calculée à partir du par. 1-25 Vit.nom.moteur du variateur de fréquence. La valeur affichée peut donc différer de celle du variateur de fréquence mais la valeur de la pente reste la même.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1049h 0|Nombre de sous-indicespris en charge|
-|1049h 1|Différence de vitesse|
-|1049h 2|Différence de temps|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1049h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1049h 1</td><td>Différence de vitesse</td></tr>
+<tr><td>1049h 2</td><td>Différence de temps</td></tr>
+</table>
+</div>
 
 Tableau 7.19 6049h Vl_décélération_vitesse
 
@@ -403,17 +458,23 @@ Tableau 7.19 6049h Vl_décélération_vitesse
 
 L'indice Vl_facteur_dimension configure le numérateur et le dénominateur du facteur. Il permet d'inclure l'engrenage dans le calcul ou de mettre à l'échelle des unités spécifiques de l'utilisateur. Il influe sur les indices Vl_vitesse_cible et sur ceux de type Vl_..._vitesse.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|104Ch 0|Nombre de sous-indicespris en charge|
-|104Ch 1|Numérateur|
-|104Ch 2|Dénominateur|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>104Ch 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>104Ch 1</td><td>Numérateur</td></tr>
+<tr><td>104Ch 2</td><td>Dénominateur</td></tr>
+</table>
+</div>
 
 Cet indice sert à afficher le mode du variateur de fréquence. Ce mode peut être modifié via l'indice 6060. Les valeurs sont identiques à celles utilisées pour l'indice 6060.
 
-|Indice, valeur 6061h|Signification|
-|---|---|
-|-1|Affichage du modepar défaut|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, valeur 6061h</td><td>Signification</td></tr>
+<tr><td>-1</td><td>Affichage du mode par défaut</td></tr>
+</table>
+</div>
 
 Tableau 7.22 6061h Modes d'affichage d'exploitation
 
@@ -437,13 +498,16 @@ Aperçu des objets de communication L'objet d'urgence est toujours composé de 8
 
 ![](_img/p0031-04.png){width=311px}
 
-|Bit 0|1, le mot d'alarme 1 indique une alarme active<br>(16-90 Mot d'alarme)|
-|---|---|
-|Bit 1|1, le mot d'alarme 2 indique une alarme active<br>(16-91 Mot d'alarme 2)|
-|Bit 2|0, réservé|
-|Bit 3|1, le mot d'avertissement 1 indique un avertissement<br>actif (par. 16-92).|
-|Bit 4|1, le mot d'avertissement 2 indique un avertissement<br>actif (par. 16-93).|
-|Bits 5-15|0, réservé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit 0</td><td>1, le mot d'alarme 1 indique une alarme active<br>(16-90 Mot d'alarme)</td></tr>
+<tr><td>Bit 1</td><td>1, le mot d'alarme 2 indique une alarme active<br>(16-91 Mot d'alarme 2)</td></tr>
+<tr><td>Bit 2</td><td>0, réservé</td></tr>
+<tr><td>Bit 3</td><td>1, le mot d'avertissement 1 indique un avertissement actif (par. 16-92).</td></tr>
+<tr><td>Bit 4</td><td>1, le mot d'avertissement 2 indique un avertissement actif (par. 16-93).</td></tr>
+<tr><td>Bits 5-15</td><td>0, réservé</td></tr>
+</table>
+</div>
 
 Tableau 7.26 Octet 3
 
@@ -453,35 +517,41 @@ Tableau 7.27 Octets 4 à 7
 
 Tableau 7.23 Aperçu des objets de communication
 
-|Code (hex)|Signification|
-|---|---|
-|0|Pas depanne|
-|1000|Pannegénérale|
-|2130|Court-circuit|
-|2213|Surcourantpendant démarrage|
-|2240|Court-circuit à la terre|
-|2310|Surcourant continu|
-|2311|Courant à l'intérieur du dispositif, n° 1|
-|3100|Tension secteur|
-|3130|Panne dephase|
-|3210|Surtension dans le dispositif|
-|3220|Sous-tension dans le dispositif|
-|3300|Tension de sortie|
-|4210|Température dispositif excessive|
-|4310|Température variateur de fréquence excessive|
-|5110|Alimentation tension basse|
-|5112|Alimentation +24 V|
-|5210|Mesures du circuit|
-|6100|Panne logicielle interne|
-|7110|Hacheur de freinage|
-|8100|Communication|
-|8302|Limite de couple|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Code (hex)</td><td>Signification</td></tr>
+<tr><td>0</td><td>Pas de panne</td></tr>
+<tr><td>1000</td><td>Panne générale</td></tr>
+<tr><td>2130</td><td>Court-circuit</td></tr>
+<tr><td>2213</td><td>Surcourant pendant démarrage</td></tr>
+<tr><td>2240</td><td>Court-circuit à la terre</td></tr>
+<tr><td>2310</td><td>Surcourant continu</td></tr>
+<tr><td>2311</td><td>Courant à l'intérieur du dispositif, n° 1</td></tr>
+<tr><td>3100</td><td>Tension secteur</td></tr>
+<tr><td>3130</td><td>Panne de phase</td></tr>
+<tr><td>3210</td><td>Surtension dans le dispositif</td></tr>
+<tr><td>3220</td><td>Sous-tension dans le dispositif</td></tr>
+<tr><td>3300</td><td>Tension de sortie</td></tr>
+<tr><td>4210</td><td>Température dispositif excessive</td></tr>
+<tr><td>4310</td><td>Température variateur de fréquence excessive</td></tr>
+<tr><td>5110</td><td>Alimentation tension basse</td></tr>
+<tr><td>5112</td><td>Alimentation +24 V</td></tr>
+<tr><td>5210</td><td>Mesures du circuit</td></tr>
+<tr><td>6100</td><td>Panne logicielle interne</td></tr>
+<tr><td>7110</td><td>Hacheur de freinage</td></tr>
+<tr><td>8100</td><td>Communication</td></tr>
+<tr><td>8302</td><td>Limite de couple</td></tr>
+</table>
+</div>
 
 Tableau 7.24 Octets 0 et 1
 
-|0|Pas d'erreur|
-|---|---|
-|1|Erreur active|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>0</td><td>Pas d'erreur</td></tr>
+<tr><td>1</td><td>Erreur active</td></tr>
+</table>
+</div>
 
 Tableau 7.25 Octet 2
 

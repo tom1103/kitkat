@@ -24,13 +24,12 @@ Read the instructions before programming and follow the procedures in this manua
 
 This manual is regularly reviewed and updated. All suggestions for improvement are welcome. Table 1.1 shows the document version and the corresponding software version.
 
-|**Edition**|**Remarks**|**Software**|
-|---|---|---|
-|||**version**|
-|MG37G2xx|**•** Information about VLT<sup>®</sup>DriveMotor|5.20|
-||FCP 106/FCM 106 added.||
-||**•** <sup>New feature for fast PCD communi-</sup>||
-||cation for MCO 305.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Edition</strong></th><th><strong>Remarks</strong></th><th><strong>Software version</strong></th></tr>
+<tr><td>MG37G2xx</td><td><strong>•</strong> Information about VLT<sup>®</sup> DriveMotor FCP 106/FCM 106 added.<br><strong>•</strong> <sup>New feature for fast PCD communi-</sup>cation for MCO 305.</td><td>5.20</td></tr>
+</table>
+</div>
 
 **Table 1.1 Document and Software Version**
 
@@ -154,38 +153,41 @@ The acyclic connection can be established (initiated) or removed (aborted) dynam
 
 ## 1.6 Symbols, Abbreviations, and Conventions
 
-|CAN|Controller area network|
-|---|---|
-|CTW|Control word|
-|DP|Distributed periphery|
-|DTM||
-|DU|Data unit|
-|EEPROM|Electrical erasable programmable read-only memory|
-|EMC|Electromagnetic compatibility|
-|FDT|Field device tool|
-|HMI||
-|IND|Sub index|
-|LCD|Liquid crystal display|
-|LCP|Local control panel|
-|LED|Light emitting diode|
-|MAV|Main actual value|
-|MC1|Master class 1|
-|MC2|Master class 2|
-|MRV|Main reference value|
-|OPC||
-|PC|Personal computer|
-|PCD|Process data|
-|PCA|Parameter characteristics|
-|PCV|Parameter characteristics value|
-|PDU|Protocol data unit|
-|PLC|Programmable logic control|
-|PNU|Parameter number|
-|PPO|Parameter-process data|
-|PVA|Parameter value|
-|RC|Request/response characteristics|
-|SAP|Service access point|
-|SMP|Spontaneous message|
-|STW|Status word|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>CAN</td><td>Controller area network</td></tr>
+<tr><td>CTW</td><td>Control word</td></tr>
+<tr><td>DP</td><td>Distributed periphery</td></tr>
+<tr><td>DTM</td><td></td></tr>
+<tr><td>DU</td><td>Data unit</td></tr>
+<tr><td>EEPROM</td><td>Electrical erasable programmable read-only memory</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>FDT</td><td>Field device tool</td></tr>
+<tr><td>HMI</td><td></td></tr>
+<tr><td>IND</td><td>Sub index</td></tr>
+<tr><td>LCD</td><td>Liquid crystal display</td></tr>
+<tr><td>LCP</td><td>Local control panel</td></tr>
+<tr><td>LED</td><td>Light emitting diode</td></tr>
+<tr><td>MAV</td><td>Main actual value</td></tr>
+<tr><td>MC1</td><td>Master class 1</td></tr>
+<tr><td>MC2</td><td>Master class 2</td></tr>
+<tr><td>MRV</td><td>Main reference value</td></tr>
+<tr><td>OPC</td><td></td></tr>
+<tr><td>PC</td><td>Personal computer</td></tr>
+<tr><td>PCD</td><td>Process data</td></tr>
+<tr><td>PCA</td><td>Parameter characteristics</td></tr>
+<tr><td>PCV</td><td>Parameter characteristics value</td></tr>
+<tr><td>PDU</td><td>Protocol data unit</td></tr>
+<tr><td>PLC</td><td>Programmable logic control</td></tr>
+<tr><td>PNU</td><td>Parameter number</td></tr>
+<tr><td>PPO</td><td>Parameter-process data</td></tr>
+<tr><td>PVA</td><td>Parameter value</td></tr>
+<tr><td>RC</td><td>Request/response characteristics</td></tr>
+<tr><td>SAP</td><td>Service access point</td></tr>
+<tr><td>SMP</td><td>Spontaneous message</td></tr>
+<tr><td>STW</td><td>Status word</td></tr>
+</table>
+</div>
 
 **Table 1.2 Symbols and Abbreviations**
 

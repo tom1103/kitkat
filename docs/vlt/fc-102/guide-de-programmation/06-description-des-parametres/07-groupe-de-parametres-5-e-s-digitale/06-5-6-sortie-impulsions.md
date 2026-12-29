@@ -14,148 +14,185 @@ Ces paramètres servent à configurer les sorties impulsions avec les fonctions 
 
 **Tableau 32: Options d’affichage des variables de sortie**
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|||Des paramètres de configuration de la mise à l’échelle et des fonc-<br>tions de sortie des sorties impulsions sont affectés aux bornes<br>27 ou 29. Sélectionner la sortie de la borne 27 auparamètre 5-01<br>Mode born.27et la sortie de la borne 29 auparamètre 5-02 Mode<br>born.29.|
-|[0]|Inactif||
-|[45]|Ctrl bus||
-|[48]|Ctrl bus, tempo.||
-|[51]|Contrôle par MCO||
-|[86]|Capteur de pression 1||
-|[88]|Capteur de pression 2||
-|[93]|Capteur de pression 3||
-|[100]|Fréquence de sortie||
-|[101]|Référence||
-|[102]|Retour||
-|[103]|Courant du moteur||
-|[104]|Couple rel./limit||
-|[105]|Couple rel./Evaluer||
-|[106]|Puissance||
-|[107]|Vitesse||
-|[113]|Boucle fermée ét. 1||
-|[114]|Boucle fermée ét. 2||
-|[115]|Boucle fermée ét. 3||
-|[186]|Capteur de pression 4||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td></td><td></td><td>Des paramètres de configuration de la mise à l’échelle et des fonc-tions de sortie des sorties impulsions sont affectés aux bornes<br>27 ou 29. Sélectionner la sortie de la borne 27 au paramètre 5-01 Mode born.27 et la sortie de la borne 29 au paramètre 5-02 Mode born.29.</td></tr>
+<tr><td>[0]</td><td>Inactif</td><td></td></tr>
+<tr><td>[45]</td><td>Ctrl bus</td><td></td></tr>
+<tr><td>[48]</td><td>Ctrl bus, tempo.</td><td></td></tr>
+<tr><td>[51]</td><td>Contrôle par MCO</td><td></td></tr>
+<tr><td>[86]</td><td>Capteur de pression 1</td><td></td></tr>
+<tr><td>[88]</td><td>Capteur de pression 2</td><td></td></tr>
+<tr><td>[93]</td><td>Capteur de pression 3</td><td></td></tr>
+<tr><td>[100]</td><td>Fréquence de sortie</td><td></td></tr>
+<tr><td>[101]</td><td>Référence</td><td></td></tr>
+<tr><td>[102]</td><td>Retour</td><td></td></tr>
+<tr><td>[103]</td><td>Courant du moteur</td><td></td></tr>
+<tr><td>[104]</td><td>Couple rel./limit</td><td></td></tr>
+<tr><td>[105]</td><td>Couple rel./Evaluer</td><td></td></tr>
+<tr><td>[106]</td><td>Puissance</td><td></td></tr>
+<tr><td>[107]</td><td>Vitesse</td><td></td></tr>
+<tr><td>[113]</td><td>Boucle fermée ét. 1</td><td></td></tr>
+<tr><td>[114]</td><td>Boucle fermée ét. 2</td><td></td></tr>
+<tr><td>[115]</td><td>Boucle fermée ét. 3</td><td></td></tr>
+<tr><td>[186]</td><td>Capteur de pression 4</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-190"></span>
 
 ### 5-60 Fréq.puls./S.born.27
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
-|**Option**|**Nom**|**Description**||
-|[0]*|Inactif|Sélectionner la sortie d’affic|hage pour la borne 27.|
-|[45]|Ctrl bus|||
-|[48]|Ctrl bus, tempo.|||
-|[51]|Contrôle par MCO|||
-|[86]|Capteur de pression 1|||
-|[88]|Capteur de pression 2|||
-|[93]|Capteur de pression 3|||
-|[100]|Fréqu. sortie 0-100|||
-|[101]|Référence min-max|||
-|[102]|Retour, +/-200%|||
-|[103]|Courant moteur 0-IMAX|||
-|[104]|Couple 0-Tlim|||
-|[105]|Couple 0-Tnom|||
-|[106]|Puissance (0–Pnom)|||
-|[107]|Vitesse|||
-|[113]|Boucle fermée ét. 1|||
-|[114]|Boucle fermée ét. 2|||
-|[115]|Boucle fermée ét. 3|||
-|[186]|Capteur de pression 4|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td>Sélectionner la sortie d’affichage pour la borne 27.</td></tr>
+<tr><td>[45]</td><td>Ctrl bus</td><td></td></tr>
+<tr><td>[48]</td><td>Ctrl bus, tempo.</td><td></td></tr>
+<tr><td>[51]</td><td>Contrôle par MCO</td><td></td></tr>
+<tr><td>[86]</td><td>Capteur de pression 1</td><td></td></tr>
+<tr><td>[88]</td><td>Capteur de pression 2</td><td></td></tr>
+<tr><td>[93]</td><td>Capteur de pression 3</td><td></td></tr>
+<tr><td>[100]</td><td>Fréqu. sortie 0-100</td><td></td></tr>
+<tr><td>[101]</td><td>Référence min-max</td><td></td></tr>
+<tr><td>[102]</td><td>Retour, +/-200%</td><td></td></tr>
+<tr><td>[103]</td><td>Courant moteur 0-IMAX</td><td></td></tr>
+<tr><td>[104]</td><td>Couple 0-Tlim</td><td></td></tr>
+<tr><td>[105]</td><td>Couple 0-Tnom</td><td></td></tr>
+<tr><td>[106]</td><td>Puissance (0–Pnom)</td><td></td></tr>
+<tr><td>[107]</td><td>Vitesse</td><td></td></tr>
+<tr><td>[113]</td><td>Boucle fermée ét. 1</td><td></td></tr>
+<tr><td>[114]</td><td>Boucle fermée ét. 2</td><td></td></tr>
+<tr><td>[115]</td><td>Boucle fermée ét. 3</td><td></td></tr>
+<tr><td>[186]</td><td>Capteur de pression 4</td><td></td></tr>
+</table>
+</div>
 
 ### 5-62 Fréq. max. sortie impulsions 27
 
-|Valeur par défaut :|5000 Hz|Type de paramètre :|Plage, 0 à 32000 Hz|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>5000 Hz</td><td>Type de paramètre :</td><td>Plage, 0 à 32000 Hz</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la fréquence maximale de la borne 27 correspondant à la variable de sortie sélectionnée au paramètre 5-60 Fréq.puls./S.born.27.
 
 ### 5-63 Fréq.puls./S.born.29
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0190-08.png){width=701px}
 
 <span id="page-191"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif|Sélectionner la sortie d’affichage pour la borne 27.|
-|[45]|Ctrl bus||
-|[48]|Ctrl bus, tempo.||
-|[51]|Contrôle par MCO||
-|[86]|Capteur de pression 1||
-|[88]|Capteur de pression 2||
-|[93]|Capteur de pression 3||
-|[100]|Fréqu. sortie 0-100||
-|[101]|Référence min-max||
-|[102]|Retour, +/-200%||
-|[103]|Courant moteur 0-IMAX||
-|[104]|Couple 0-Tlim||
-|[105]|Couple 0-Tnom||
-|[106]|Puissance (0–Pnom)||
-|[107]|Vitesse||
-|[113]|Boucle fermée ét. 1||
-|[114]|Boucle fermée ét. 2||
-|[115]|Boucle fermée ét. 3||
-|[186]|Capteur de pression 4||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td>Sélectionner la sortie d’affichage pour la borne 27.</td></tr>
+<tr><td>[45]</td><td>Ctrl bus</td><td></td></tr>
+<tr><td>[48]</td><td>Ctrl bus, tempo.</td><td></td></tr>
+<tr><td>[51]</td><td>Contrôle par MCO</td><td></td></tr>
+<tr><td>[86]</td><td>Capteur de pression 1</td><td></td></tr>
+<tr><td>[88]</td><td>Capteur de pression 2</td><td></td></tr>
+<tr><td>[93]</td><td>Capteur de pression 3</td><td></td></tr>
+<tr><td>[100]</td><td>Fréqu. sortie 0-100</td><td></td></tr>
+<tr><td>[101]</td><td>Référence min-max</td><td></td></tr>
+<tr><td>[102]</td><td>Retour, +/-200%</td><td></td></tr>
+<tr><td>[103]</td><td>Courant moteur 0-IMAX</td><td></td></tr>
+<tr><td>[104]</td><td>Couple 0-Tlim</td><td></td></tr>
+<tr><td>[105]</td><td>Couple 0-Tnom</td><td></td></tr>
+<tr><td>[106]</td><td>Puissance (0–Pnom)</td><td></td></tr>
+<tr><td>[107]</td><td>Vitesse</td><td></td></tr>
+<tr><td>[113]</td><td>Boucle fermée ét. 1</td><td></td></tr>
+<tr><td>[114]</td><td>Boucle fermée ét. 2</td><td></td></tr>
+<tr><td>[115]</td><td>Boucle fermée ét. 3</td><td></td></tr>
+<tr><td>[186]</td><td>Capteur de pression 4</td><td></td></tr>
+</table>
+</div>
 
 ### 5-65 Fréq. max. sortie impulsions 29
 
-|Valeur par défaut :|5000 Hz|Type de paramètre :|Plage, 0 à 32000 Hz|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>5000 Hz</td><td>Type de paramètre :</td><td>Plage, 0 à 32000 Hz</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la fréquence maximale de la borne 27 correspondant à la variable de sortie sélectionnée au paramètre 5-60 Fréq.puls./S.born.27.
 
 ### 5-66 Fréq.puls./S.born.X30/6
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
-|**Option**|**Nom**|**Description**||
-|[0]*|Inactif|Sélectionner la sortie d’affich|age pour la borne 27.|
-|[45]|Ctrl bus|||
-|[48]|Ctrl bus, tempo.|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td>Sélectionner la sortie d’affichage pour la borne 27.</td></tr>
+<tr><td>[45]</td><td>Ctrl bus</td><td></td></tr>
+<tr><td>[48]</td><td>Ctrl bus, tempo.</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0191-07.png){width=720px}
 
 <span id="page-192"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[51]|Contrôle par MCO||
-|[86]|Capteur de pression 1||
-|[88]|Capteur de pression 2||
-|[93]|Capteur de pression 3||
-|[100]|Fréqu. sortie 0-100||
-|[101]|Référence min-max||
-|[102]|Retour, +/-200%||
-|[103]|Courant moteur 0-IMAX||
-|[104]|Couple 0-Tlim||
-|[105]|Couple 0-Tnom||
-|[106]|Puissance (0–Pnom)||
-|[107]|Vitesse||
-|[113]|Boucle fermée ét. 1||
-|[114]|Boucle fermée ét. 2||
-|[115]|Boucle fermée ét. 3||
-|[186]|Capteur de pression 4||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[51]</td><td>Contrôle par MCO</td><td></td></tr>
+<tr><td>[86]</td><td>Capteur de pression 1</td><td></td></tr>
+<tr><td>[88]</td><td>Capteur de pression 2</td><td></td></tr>
+<tr><td>[93]</td><td>Capteur de pression 3</td><td></td></tr>
+<tr><td>[100]</td><td>Fréqu. sortie 0-100</td><td></td></tr>
+<tr><td>[101]</td><td>Référence min-max</td><td></td></tr>
+<tr><td>[102]</td><td>Retour, +/-200%</td><td></td></tr>
+<tr><td>[103]</td><td>Courant moteur 0-IMAX</td><td></td></tr>
+<tr><td>[104]</td><td>Couple 0-Tlim</td><td></td></tr>
+<tr><td>[105]</td><td>Couple 0-Tnom</td><td></td></tr>
+<tr><td>[106]</td><td>Puissance (0–Pnom)</td><td></td></tr>
+<tr><td>[107]</td><td>Vitesse</td><td></td></tr>
+<tr><td>[113]</td><td>Boucle fermée ét. 1</td><td></td></tr>
+<tr><td>[114]</td><td>Boucle fermée ét. 2</td><td></td></tr>
+<tr><td>[115]</td><td>Boucle fermée ét. 3</td><td></td></tr>
+<tr><td>[186]</td><td>Capteur de pression 4</td><td></td></tr>
+</table>
+</div>
 
 ### 5-68 Fréq. max. sortie impulsions X30/6
 
-|Valeur par défaut :|5000 Hz|Type de paramètre :|Plage, 0 à 32000 Hz|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>5000 Hz</td><td>Type de paramètre :</td><td>Plage, 0 à 32000 Hz</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la fréquence maximale de la borne 27 correspondant à la variable de sortie sélectionnée au paramètre 5-60 Fréq.puls./S.born.27.

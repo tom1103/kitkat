@@ -52,42 +52,54 @@ Les étapes sont décrites en détail comme suit :
 
 1. Configurer les réglages du réseau d’alimentation à l’aide du paramètre suivant.
 
-|**Indice de paramètre**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de paramètre**|
-|---|---|---|---|
-|1.2.2|Type de réseau|[12] 380-440V/50Hz|6|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>1.2.2</td><td>Type de réseau</td><td>[12] 380-440V/50Hz</td><td>6</td></tr>
+</table>
+</div>
 
 2. Configurer le mode de fonctionnement à l’aide du paramètre suivant.
 
-|**Indice de paramètre**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de paramètre**|
-|---|---|---|---|
-|5.4.2|Mod. exploitation.|[0] Boucle ouv. vit.|100|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>5.4.2</td><td>Mod. exploitation.</td><td>[0] Boucle ouv. vit.</td><td>100</td></tr>
+</table>
+</div>
 
 3. Configurer les réglages de la source de commande à l’aide des paramètres suivants.
 
-|**Indice de paramètre**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de paramètre**|
-|---|---|---|---|
-|5.5.1.1|Type contrôle|[0] Digital. et mot ctrl.|801|
-|5.5.1.2|Source contrôle|[1] FC Port (Port FC)|802|
-|5.5.3.5|Fonction référence|[0] Somme|304|
-|5.5.3.6|Emplacement de la référence|[0] Lié à loc./dis.|313|
-|5.5.3.7|Source référence 1|[1] Entrée ANA 33|315|
-|5.5.3.8|Source référence 2|[2] Entrée ANA 34|316|
-|5.5.3.9|Source référence 3|[11] Référence bus locale|317|
-|5.5.2.1|Sélect.roue libre|[3] Digital ou bus|850|
-|5.5.2.2|Sélect. arrêt rapide|[3] Digital ou bus|851|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>5.5.1.1</td><td>Type contrôle</td><td>[0] Digital. et mot ctrl.</td><td>801</td></tr>
+<tr><td>5.5.1.2</td><td>Source contrôle</td><td>[1] FC Port (Port FC)</td><td>802</td></tr>
+<tr><td>5.5.3.5</td><td>Fonction référence</td><td>[0] Somme</td><td>304</td></tr>
+<tr><td>5.5.3.6</td><td>Emplacement de la référence</td><td>[0] Lié à loc./dis.</td><td>313</td></tr>
+<tr><td>5.5.3.7</td><td>Source référence 1</td><td>[1] Entrée ANA 33</td><td>315</td></tr>
+<tr><td>5.5.3.8</td><td>Source référence 2</td><td>[2] Entrée ANA 34</td><td>316</td></tr>
+<tr><td>5.5.3.9</td><td>Source référence 3</td><td>[11] Référence bus locale</td><td>317</td></tr>
+<tr><td>5.5.2.1</td><td>Sélect.roue libre</td><td>[3] Digital ou bus</td><td>850</td></tr>
+<tr><td>5.5.2.2</td><td>Sélect. arrêt rapide</td><td>[3] Digital ou bus</td><td>851</td></tr>
+</table>
+</div>
 
 ![](_img/p0050-23.png){width=701px}
 
 <span id="page-51"></span>
 
-|**Indice de paramètre**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de paramètre**|
-|---|---|---|---|
-|5.5.2.4|Sélect.dém.|[3] Digital ou bus|853|
-|5.5.2.5|Sélect.Invers.|[3] Digital ou bus|854|
-|9.4.1.2|Entrée DIG T13|[8] Démarrage|510|
-|9.4.1.3|Entrée DIG T14|[10] Inversion|511|
-|9.4.1.4|Entrée DIG T15|[1] Reset|512|
-|9.4.1.5|Entrée DIG T17|[14] Jogging|513|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>5.5.2.4</td><td>Sélect.dém.</td><td>[3] Digital ou bus</td><td>853</td></tr>
+<tr><td>5.5.2.5</td><td>Sélect.Invers.</td><td>[3] Digital ou bus</td><td>854</td></tr>
+<tr><td>9.4.1.2</td><td>Entrée DIG T13</td><td>[8] Démarrage</td><td>510</td></tr>
+<tr><td>9.4.1.3</td><td>Entrée DIG T14</td><td>[10] Inversion</td><td>511</td></tr>
+<tr><td>9.4.1.4</td><td>Entrée DIG T15</td><td>[1] Reset</td><td>512</td></tr>
+<tr><td>9.4.1.5</td><td>Entrée DIG T17</td><td>[14] Jogging</td><td>513</td></tr>
+</table>
+</div>
 
 ## 5.3 Configuration du variateur par accès rapide via le panneau de commande
 
@@ -127,28 +139,36 @@ Le process de configuration contient l’indice de menu, le nom du paramètre, l
 
 1. Pour configurer le moteur asynchrone, régler les paramètres suivants :
 
-|**Indice de paramètre**|**Nom du paramètre**|**Réglage recommandé**|**Numéro de paramètre**|
-|---|---|---|---|
-|4.2.2.1|Puissance nominale|Comme indiqué sur la plaque<br>signalétique.|120|
-|4.2.2.2|Tension nominale|Comme indiqué sur la plaque<br>signalétique.|122|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage recommandé</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>4.2.2.1</td><td>Puissance nominale</td><td>Comme indiqué sur la plaque signalétique.</td><td>120</td></tr>
+<tr><td>4.2.2.2</td><td>Tension nominale</td><td>Comme indiqué sur la plaque signalétique.</td><td>122</td></tr>
+</table>
+</div>
 
 <span id="page-52"></span>
 
-|**Indice de paramètre**|**Nom du paramètre**|**Réglage recommandé**|**Numéro de paramètre**|
-|---|---|---|---|
-|4.2.2.4|Fréquence nominale|Comme indiqué sur la plaque<br>signalétique.|123|
-|4.2.2.3|Courant nominal|Comme indiqué sur la plaque<br>signalétique.|124|
-|4.2.2.5|Vitesse nominale|Comme indiqué sur la plaque<br>signalétique.|125|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage recommandé</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>4.2.2.4</td><td>Fréquence nominale</td><td>Comme indiqué sur la plaque signalétique.</td><td>123</td></tr>
+<tr><td>4.2.2.3</td><td>Courant nominal</td><td>Comme indiqué sur la plaque signalétique.</td><td>124</td></tr>
+<tr><td>4.2.2.5</td><td>Vitesse nominale</td><td>Comme indiqué sur la plaque signalétique.</td><td>125</td></tr>
+</table>
+</div>
 
 2. Régler les paramètres suivants pour une performance optimale en mode VVC+ ; des données de moteur supplémentaires sont nécessaires pour le réglage des paramètres suivants.
 
-|**Indice de paramètre**|**Nom du paramètre**|**Réglage recommandé**|**Numéro de paramètre**|
-|---|---|---|---|
-|4.2.3.1|Résistance du stator (Rs)|Comme indiqué sur la fiche<br>technique du moteur.|130|
-|4.2.3.2|Résistance du rotor (Rr)|Comme indiqué sur la fiche<br>technique du moteur.|131|
-|4.2.3.4|Réactance de fuite du stator -<br>Xls|Comme indiqué sur la fiche<br>technique du moteur.|133|
-|4.2.3.6|Réactance de magnétisation|Comme indiqué sur la fiche|135|
-||- Xm|technique du moteur.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage recommandé</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>4.2.3.1</td><td>Résistance du stator (Rs)</td><td>Comme indiqué sur la fiche technique du moteur.</td><td>130</td></tr>
+<tr><td>4.2.3.2</td><td>Résistance du rotor (Rr)</td><td>Comme indiqué sur la fiche technique du moteur.</td><td>131</td></tr>
+<tr><td>4.2.3.4</td><td>Réactance de fuite du stator -Xls</td><td>Comme indiqué sur la fiche technique du moteur.</td><td>133</td></tr>
+<tr><td>4.2.3.6</td><td>Réactance de magnétisation - Xm</td><td>Comme indiqué sur la fiche technique du moteur.</td><td>135</td></tr>
+</table>
+</div>
 
 VVC+ est le mode de commande le plus robuste. Dans la plupart des situations, il assure un fonctionnement optimal sans nécessiter aucun autre réglage. Lancer une AMA complète pour assurer une performance optimale. Voir 5.4.5 <u>Adaptation automatique au moteur (AMA).</u>
 
@@ -166,20 +186,26 @@ VVC+ est le mode de commande le plus robuste. Dans la plupart des situations, il
 
 1. Régler les paramètres suivants à l’aide de la plaque signalétique du moteur et de la fiche technique du moteur.
 
-|**Indice de paramètre**|**Nom du paramètre**|**Réglage recommandé**|**Numéro de paramètre**|
-|---|---|---|---|
-|4.2.2.3|Courant nominal|Comme indiqué sur la fiche<br>technique du moteur.|124|
-|4.2.3.7|Couple nominal cont. moteur|Comme indiqué sur la fiche<br>technique du moteur.|126|
-|4.2.2.5|Vitesse nominale|Comme indiqué sur la fiche<br>technique du moteur.|125|
-|4.2.1.2|Nombre de pôles|Comme indiqué sur la fiche<br>technique du moteur.|139|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage recommandé</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>4.2.2.3</td><td>Courant nominal</td><td>Comme indiqué sur la fiche technique du moteur.</td><td>124</td></tr>
+<tr><td>4.2.3.7</td><td>Couple nominal cont. moteur</td><td>Comme indiqué sur la fiche technique du moteur.</td><td>126</td></tr>
+<tr><td>4.2.2.5</td><td>Vitesse nominale</td><td>Comme indiqué sur la fiche technique du moteur.</td><td>125</td></tr>
+<tr><td>4.2.1.2</td><td>Nombre de pôles</td><td>Comme indiqué sur la fiche technique du moteur.</td><td>139</td></tr>
+</table>
+</div>
 
 <span id="page-53"></span>
 
-|**Indice de paramètre**|**Nom du paramètre**|**Réglage recommandé**|**Numéro de paramètre**|
-|---|---|---|---|
-|4.2.3.1|Résistance du stator (Rs)|Saisir la résistance des<br>enroulements du stator de la<br>phase au commun (Rs). Si seules<br>les données entre phases sont<br>disponibles, diviser la valeur<br>par 2 pour obtenir la valeur de<br>la phase au point étoile. Il est<br>aussi possible de mesurer la<br>valeur avec un ohmmètre, qui<br>tient également compte de la<br>résistance du câble. Diviser la<br>valeur mesurée par 2 et saisir le<br>résultat.|130|
-|4.2.4.3|Inductance axe d (Ld)|Saisir l’inductance de l’axe<br>direct moteur PM de la phase<br>au point commun. Si seules<br>les données entre phases sont<br>disponibles, diviser la valeur<br>par 2 pour obtenir la valeur de<br>la phase au point étoile. Il est<br>aussi possible de mesurer la<br>valeur avec un inductancemètre,<br>qui tient également compte de<br>l’inductance du câble. Diviser la<br>valeur mesurée par 2 et saisir le<br>résultat.|137|
-|4.2.4.1|FCEM à 1 000 tr/min|Saisir la force contre-<br>électromotrice (FCEM) du moteur<br>PM phase à phase à la vitesse<br>mécanique de 1 000 tr/min<br>(valeur RMS). La FCEM est la<br>tension générée par un moteur<br>PM lorsqu’aucun variateur de<br>fréquence n’est connecté et que<br>l’arbre est tourné vers l’extérieur.<br>Généralement, la FCEM est<br>spécifiée comme mesure entre<br>deux phases pour la vitesse<br>nominale du moteur ou pour<br>1 000 tr/min. Si la valeur n’est pas<br>disponible pour une vitesse de<br>moteur de 1 000 tr/min, calculer<br>la valeur correcte comme suit :<br>Par exemple, si la FCEM à 1 800 tr/<br>min est de 320 V, la FCEM à 1 000<br>tr/min se calcule comme suit :<br>FCEM = (tension / tr/min) * 1 000<br>= (320/1 800) * 1 000 = 178.|140|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage recommandé</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>4.2.3.1</td><td>Résistance du stator (Rs)</td><td>Saisir la résistance des enroulements du stator de la phase au commun (Rs). Si seules les données entre phases sont disponibles, diviser la valeur<br>par 2 pour obtenir la valeur de<br>la phase au point étoile. Il est aussi possible de mesurer la valeur avec un ohmmètre, qui tient également compte de la résistance du câble. Diviser la valeur mesurée par 2 et saisir le résultat.</td><td>130</td></tr>
+<tr><td>4.2.4.3</td><td>Inductance axe d (Ld)</td><td>Saisir l’inductance de l’axe<br>direct moteur PM de la phase<br>au point commun. Si seules<br>les données entre phases sont disponibles, diviser la valeur<br>par 2 pour obtenir la valeur de<br>la phase au point étoile. Il est aussi possible de mesurer la valeur avec un inductancemètre, qui tient également compte de l’inductance du câble. Diviser la valeur mesurée par 2 et saisir le résultat.</td><td>137</td></tr>
+<tr><td>4.2.4.1</td><td>FCEM à 1 000 tr/min</td><td>Saisir la force contre-électromotrice (FCEM) du moteur PM phase à phase à la vitesse mécanique de 1 000 tr/min (valeur RMS). La FCEM est la tension générée par un moteur PM lorsqu’aucun variateur de fréquence n’est connecté et que l’arbre est tourné vers l’extérieur. Généralement, la FCEM est spécifiée comme mesure entre deux phases pour la vitesse nominale du moteur ou pour<br>1 000 tr/min. Si la valeur n’est pas disponible pour une vitesse de moteur de 1 000 tr/min, calculer la valeur correcte comme suit : Par exemple, si la FCEM à 1 800 tr/min est de 320 V, la FCEM à 1 000 tr/min se calcule comme suit : FCEM = (tension / tr/min) * 1 000 = (320/1 800) * 1 000 = 178.</td><td>140</td></tr>
+</table>
+</div>
 
 <span id="page-54"></span>
 
@@ -191,12 +217,15 @@ VVC+ est le mode de commande le plus robuste. Dans la plupart des situations, il
 
 **Tableau 12: Recommandations en fonction des applications**
 
-|**Application**|**Réglages**|
-|---|---|
-|Applications à faible inertie ICharge/IMoteur<5|l<br>Augmenter la valeur deP 4.4.4.10 Const. temps de filtre<br>tensiond’un facteur de 5-10.<br>l<br>Diminuer la valeur deP 4.4.4.7 Gain d’amortissement.<br>l<br>Diminuer la valeur (<100 %) deP 4.4.4.14 Courant min. à<br>faible vitesse.|
-|Applications à inertie moyenne 50>ICharge/IMoteur>5|Conserver les valeurs calculées.|
-|Applications à forte inertie ICharge/IMoteur>50|Augmenter les valeurs deP 4.4.4.7 Gain d’amortissement,P<br>4.4.4.9 Const. temps de filtre faible vitesseetP 4.4.4.8 Const.<br>temps de filtre vitesse élevée.|
-|Charge élevée à faible vitesse <30 % (vitesse nominale)|Augmenter la valeur deP 4.4.4.10 Const. temps de filtre<br>tension. Augmenter la valeur deP 4.4.4.14 Courant min. à<br>faible vitesse(si elle est >100 % trop longtemps, cela peut<br>provoquer une surchauffe du moteur).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Application</strong></th><th><strong>Réglages</strong></th></tr>
+<tr><td>Applications à faible inertie ICharge/IMoteur&lt;5</td><td>• Augmenter la valeur de P 4.4.4.10 Const. temps de filtre tension d’un facteur de 5-10.<br>• Diminuer la valeur de P 4.4.4.7 Gain d’amortissement.<br>• Diminuer la valeur (&lt;100 %) de P 4.4.4.14 Courant min. à faible vitesse.</td></tr>
+<tr><td>Applications à inertie moyenne 50&gt;ICharge/IMoteur&gt;5</td><td>Conserver les valeurs calculées.</td></tr>
+<tr><td>Applications à forte inertie ICharge/IMoteur&gt;50</td><td>Augmenter les valeurs de P 4.4.4.7 Gain d’amortissement, P 4.4.4.9 Const. temps de filtre faible vitesse et P 4.4.4.8 Const. temps de filtre vitesse élevée.</td></tr>
+<tr><td>Charge élevée à faible vitesse &lt;30 % (vitesse nominale)</td><td>Augmenter la valeur de P 4.4.4.10 Const. temps de filtre tension. Augmenter la valeur de P 4.4.4.14 Courant min. à faible vitesse (si elle est &gt;100 % trop longtemps, cela peut provoquer une surchauffe du moteur).</td></tr>
+</table>
+</div>
 
 Si le moteur commence à osciller à une certaine vitesse, augmenter P 4.4.4.7 Gain d’amortissement. Augmenter la valeur par petits incréments. Le couple de démarrage peut être réglé au P 4.4.4.14 Courant min. à faible vitesse. 100 % fournit un couple de démarrage égal au couple nominal.
 
@@ -204,26 +233,32 @@ Si le moteur commence à osciller à une certaine vitesse, augmenter P 4.4.4.7 G
 
 1. Aller au groupe de paramètres 5 Application et spécifier ce qui suit :
 
-|**Indice de paramètre**|**Nom du paramètre**|**Réglages recommandés**|**Numéro de paramètre**|
-|---|---|---|---|
-|5.4.3|Principe de contrôle du<br>moteur|Utiliser le réglage par défaut :[1] VVC+.<br>Dans la plupart des situations, VVC+ assure<br>un fonctionnement optimal sans nécessiter<br>aucun autre réglage.|101|
-|5.4.2|Mod. exploitation.|Utiliser le réglage par défaut :[0] Boucle<br>ouv. vit.|100|
-|9.4.1.2|Entrée DIG T13|Utiliser le réglage par défaut :[8]<br>Démarrage|510|
-|9.4.1.3|Entrée DIG T14|Utiliser le réglage par défaut :[10] Inversion|511|
-|9.4.1.4|Entrée DIG T15|Utiliser le réglage par défaut :[1] Reset|512|
-|9.4.1.5|Entrée DIG T17|Utiliser le réglage par défaut :[14] Jogging|513|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglages recommandés</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>5.4.3</td><td>Principe de contrôle du moteur</td><td>Utiliser le réglage par défaut : [1] VVC+. Dans la plupart des situations, VVC+ assure un fonctionnement optimal sans nécessiter aucun autre réglage.</td><td>101</td></tr>
+<tr><td>5.4.2</td><td>Mod. exploitation.</td><td>Utiliser le réglage par défaut : [0] Boucle ouv. vit.</td><td>100</td></tr>
+<tr><td>9.4.1.2</td><td>Entrée DIG T13</td><td>Utiliser le réglage par défaut : [8] Démarrage</td><td>510</td></tr>
+<tr><td>9.4.1.3</td><td>Entrée DIG T14</td><td>Utiliser le réglage par défaut : [10] Inversion</td><td>511</td></tr>
+<tr><td>9.4.1.4</td><td>Entrée DIG T15</td><td>Utiliser le réglage par défaut : [1] Reset</td><td>512</td></tr>
+<tr><td>9.4.1.5</td><td>Entrée DIG T17</td><td>Utiliser le réglage par défaut : [14] Jogging</td><td>513</td></tr>
+</table>
+</div>
 
 <span id="page-55"></span>
 
-|**Indice de paramètre**|**Nom du paramètre**|**Réglages recommandés**|**Numéro de paramètre**|
-|---|---|---|---|
-|5.5.3.7|Source référence 1|[1] Entrée ANA 33|315|
-|9.5.1.2|Sortie ANA T31|Utiliser le réglage par défaut :[100]<br>Fréquence sortie|691|
-|9.4.3.1|Fonction relais|Utiliser le réglage par défaut :[9] Défaut|540|
-|5.5.3.3|Référence maximale|Utiliser le réglage par défaut : 50|303|
-|5.5.3.4|Référence minimale|Utiliser le réglage par défaut : 0|302|
-|5.5.4.2|Temps d’accél. rampe 1|Régler la valeur en fonction de l’application<br>réelle.|341|
-|5.5.4.3|Temps de décél. rampe 1|Régler la valeur en fonction de l’application<br>réelle.|342|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglages recommandés</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>5.5.3.7</td><td>Source référence 1</td><td>[1] Entrée ANA 33</td><td>315</td></tr>
+<tr><td>9.5.1.2</td><td>Sortie ANA T31</td><td>Utiliser le réglage par défaut : [100] Fréquence sortie</td><td>691</td></tr>
+<tr><td>9.4.3.1</td><td>Fonction relais</td><td>Utiliser le réglage par défaut : [9] Défaut</td><td>540</td></tr>
+<tr><td>5.5.3.3</td><td>Référence maximale</td><td>Utiliser le réglage par défaut : 50</td><td>303</td></tr>
+<tr><td>5.5.3.4</td><td>Référence minimale</td><td>Utiliser le réglage par défaut : 0</td><td>302</td></tr>
+<tr><td>5.5.4.2</td><td>Temps d’accél. rampe 1</td><td>Régler la valeur en fonction de l’application réelle.</td><td>341</td></tr>
+<tr><td>5.5.4.3</td><td>Temps de décél. rampe 1</td><td>Régler la valeur en fonction de l’application réelle.</td><td>342</td></tr>
+</table>
+</div>
 
 ### 5.4.5 Adaptation automatique au moteur (AMA)
 
@@ -273,13 +308,16 @@ Les Variateurs de fréquence iC2-Micro disposent de 5 modes standard comportant 
 
 **Tableau 13: Modes standards et application correspondante**
 
-|**Mode de sélection d’application**|**Application correspondante**|
-|---|---|
-|Mode de commande de vitesse|Mode par défaut de la fonction de sélection d’application des Variateurs de fréquence<br>iC2-Micro. Le mode est utilisé dans les applications de commande de vitesse types pour<br>fonctionner à une vitesse stable, et le variateur de fréquence est commandé par une en-<br>trée analogique comme signal de référence.|
-|Mode de contrôle de process|Ce mode convient aux applications qui nécessitent une surveillance et une régulation, p,<br>ex., de la température, de la pression et de la vitesse, qui doivent être maintenues à un ni-<br>veau souhaité à l’aide du signal de retour du capteur.|
-|Mode de commande de vitesses multiples|Le mode convient aux applications à 4 vitesses distinctes à l’aide de 2 entrées digitales.<br>L’utilisation d’une entrée digitale supplémentaire permet d’utiliser 8 vitesses.|
-|Mode de commande à 3 fils|Le mode convient aux applications de commande de vitesse types où le démarrage ou<br>l’arrêt est commandé à l’aide de 2 boutons-poussoirs.|
-|Mode de commande de couple|Convient aux applications de commande de couple qui nécessitent un contrôle moteur<br>via le couple.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Mode de sélection d’application</strong></th><th><strong>Application correspondante</strong></th></tr>
+<tr><td>Mode de commande de vitesse</td><td>Mode par défaut de la fonction de sélection d’application des Variateurs de fréquence iC2-Micro. Le mode est utilisé dans les applications de commande de vitesse types pour fonctionner à une vitesse stable, et le variateur de fréquence est commandé par une en-trée analogique comme signal de référence.</td></tr>
+<tr><td>Mode de contrôle de process</td><td>Ce mode convient aux applications qui nécessitent une surveillance et une régulation, p, ex., de la température, de la pression et de la vitesse, qui doivent être maintenues à un ni-veau souhaité à l’aide du signal de retour du capteur.</td></tr>
+<tr><td>Mode de commande de vitesses multiples</td><td>Le mode convient aux applications à 4 vitesses distinctes à l’aide de 2 entrées digitales. L’utilisation d’une entrée digitale supplémentaire permet d’utiliser 8 vitesses.</td></tr>
+<tr><td>Mode de commande à 3 fils</td><td>Le mode convient aux applications de commande de vitesse types où le démarrage ou l’arrêt est commandé à l’aide de 2 boutons-poussoirs.</td></tr>
+<tr><td>Mode de commande de couple</td><td>Convient aux applications de commande de couple qui nécessitent un contrôle moteur via le couple.</td></tr>
+</table>
+</div>
 
 ### 5.5.2 Configuration du mode de commande de vitesse
 
@@ -303,35 +341,41 @@ Lorsque [20] Mode commande de vitesse est sélectionné, les paramètres suivant
 
 **Tableau 14: Réglages par défaut**
 
-|**Catégorie**|**Indice de paramètre**|**Nom du paramètre**|**Réglage par défaut**|**Numéro de paramètre**|
-|---|---|---|---|---|
-|Mode de fonctionne-<br>ment|5.4.2|Mod. exploitation.|[0] Boucle ouv. vit.|100|
-|DI 1-T13|9.4.1.2|Entrée DIG T13|[8] Démarrage|510|
-|DI 2-T14|9.4.1.3|Entrée DIG T14|[10] Inversion|511|
-|DI/O-T15|9.4.1.4|Entrée DIG T15|[1] Reset|512|
-|DI 3-T17|9.4.1.5|Entrée DIG T17|[14] Jogging|513|
-|DI 4-T18|9.4.1.6|Entrée DIG T18|[0] Inactif|515|
-|AI1-T33|9.5.2.1|Mode T33|[1] Mode tension|619|
-||9.5.2.2|Ech.max.U/born.33|10 V|611|
-||9.5.2.3|Ech.min.U/born.33|0.07 V (0,07 V)|610|
-||9.5.2.6|Val.ret./réf.haut.born.<br>33|50|615|
-||9.5.2.7|Val.ret./réf.bas.born. 33|0|614|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>Mode de fonctionne-ment</td><td>5.4.2</td><td>Mod. exploitation.</td><td>[0] Boucle ouv. vit.</td><td>100</td></tr>
+<tr><td>DI 1-T13</td><td>9.4.1.2</td><td>Entrée DIG T13</td><td>[8] Démarrage</td><td>510</td></tr>
+<tr><td>DI 2-T14</td><td>9.4.1.3</td><td>Entrée DIG T14</td><td>[10] Inversion</td><td>511</td></tr>
+<tr><td>DI/O-T15</td><td>9.4.1.4</td><td>Entrée DIG T15</td><td>[1] Reset</td><td>512</td></tr>
+<tr><td>DI 3-T17</td><td>9.4.1.5</td><td>Entrée DIG T17</td><td>[14] Jogging</td><td>513</td></tr>
+<tr><td>DI 4-T18</td><td>9.4.1.6</td><td>Entrée DIG T18</td><td>[0] Inactif</td><td>515</td></tr>
+<tr><td rowspan="5">AI1-T33</td><td>9.5.2.1</td><td>Mode T33</td><td>[1] Mode tension</td><td>619</td></tr>
+<tr><td>9.5.2.2</td><td>Ech.max.U/born.33</td><td>10 V</td><td>611</td></tr>
+<tr><td>9.5.2.3</td><td>Ech.min.U/born.33</td><td>0.07 V (0,07 V)</td><td>610</td></tr>
+<tr><td>9.5.2.6</td><td>Val.ret./réf.haut.born. 33</td><td>50</td><td>615</td></tr>
+<tr><td>9.5.2.7</td><td>Val.ret./réf.bas.born. 33</td><td>0</td><td>614</td></tr>
+</table>
+</div>
 
 <span id="page-58"></span>
 
-|**Catégorie**|**Indice de paramètre**|**Nom du paramètre**|**Réglage par défaut**|**Numéro de paramètre**|
-|---|---|---|---|---|
-|AO1-T42|9.5.1.1|Mode T31|[0] 0-20 mA|690|
-||9.5.1.2|Sortie ANA T31|*[100] Fréquence de<br>sortie|691|
-|Relais|9.4.3.1|Fonction relais|[9] Défaut|540|
-|Réf.externe|5.5.3.5|Fonction référence|[0] Somme|304|
-||5.5.3.7|Source référence 1|[1] Entrée ANA 33|315|
-||5.5.3.8|Source référence 2|[2] Entrée ANA 34|316|
-||5.5.3.9|Source référence 3|[11] Référence bus lo-<br>cale|317|
-|Jogging|5.9.2|Réf. jogging|* 5,0|311|
-||5.9.1|Tps rampe Jog.|* 3 s|380|
-|Limites de réf.|5.5.3.3|Référence maximale|50. Si[1] Amérique<br>Nordest sélectionné<br>pourP 1.2.1 Réglages<br>régionaux, la valeur par<br>défaut est 60.|303|
-||5.5.3.4|Référence minimale|0|302|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td rowspan="2">AO1-T42</td><td>9.5.1.1</td><td>Mode T31</td><td>[0] 0-20 mA</td><td>690</td></tr>
+<tr><td>9.5.1.2</td><td>Sortie ANA T31</td><td>*[100] Fréquence de sortie</td><td>691</td></tr>
+<tr><td>Relais</td><td>9.4.3.1</td><td>Fonction relais</td><td>[9] Défaut</td><td>540</td></tr>
+<tr><td rowspan="4">Réf.externe</td><td>5.5.3.5</td><td>Fonction référence</td><td>[0] Somme</td><td>304</td></tr>
+<tr><td>5.5.3.7</td><td>Source référence 1</td><td>[1] Entrée ANA 33</td><td>315</td></tr>
+<tr><td>5.5.3.8</td><td>Source référence 2</td><td>[2] Entrée ANA 34</td><td>316</td></tr>
+<tr><td>5.5.3.9</td><td>Source référence 3</td><td>[11] Référence bus lo-cale</td><td>317</td></tr>
+<tr><td rowspan="2">Jogging</td><td>5.9.2</td><td>Réf. jogging</td><td>* 5,0</td><td>311</td></tr>
+<tr><td>5.9.1</td><td>Tps rampe Jog.</td><td>* 3 s</td><td>380</td></tr>
+<tr><td rowspan="2">Limites de réf.</td><td>5.5.3.3</td><td>Référence maximale</td><td>50. Si [1] Amérique Nord est sélectionné pour P 1.2.1 Réglages régionaux, la valeur par défaut est 60.</td><td>303</td></tr>
+<tr><td>5.5.3.4</td><td>Référence minimale</td><td>0</td><td>302</td></tr>
+</table>
+</div>
 
 ### 5.5.3 Configuration du mode de contrôle de process
 
@@ -353,43 +397,48 @@ Lorsque [21] Mode de contrôle de process est sélectionné, les paramètres sui
 
 **Tableau 15: Réglages par défaut du mode de contrôle de process**
 
-|**Catégorie**|**Indice de paramètre**|**Nom du paramètre**|**Réglage par défaut**|**Numéro de paramètre**|
-|---|---|---|---|---|
-|Mode de fonctionne-|5.4.2|Mod. exploitation.|[3] Process boucle fer-|100|
-|ment|||mée||
-|DI 1-T13|9.4.1.2|Entrée DIG T13|[8] Démarrage|510|
-|DI 2-T14|9.4.1.3|Entrée DIG T14|[0] Inactif|511|
-|DI/O-T15|9.4.1.4|Entrée DIG T15|[1] Reset|512|
-|DI 3-T17|9.4.1.5|Entrée DIG T17|[14] Jogging|513|
-|DI 4-T18|9.4.1.6|Entrée DIG T18|[0] Inactif|515|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>Mode de fonctionne-ment</td><td>5.4.2</td><td>Mod. exploitation.</td><td>[3] Process boucle fer-mée</td><td>100</td></tr>
+<tr><td>DI 1-T13</td><td>9.4.1.2</td><td>Entrée DIG T13</td><td>[8] Démarrage</td><td>510</td></tr>
+<tr><td>DI 2-T14</td><td>9.4.1.3</td><td>Entrée DIG T14</td><td>[0] Inactif</td><td>511</td></tr>
+<tr><td>DI/O-T15</td><td>9.4.1.4</td><td>Entrée DIG T15</td><td>[1] Reset</td><td>512</td></tr>
+<tr><td>DI 3-T17</td><td>9.4.1.5</td><td>Entrée DIG T17</td><td>[14] Jogging</td><td>513</td></tr>
+<tr><td>DI 4-T18</td><td>9.4.1.6</td><td>Entrée DIG T18</td><td>[0] Inactif</td><td>515</td></tr>
+</table>
+</div>
 
 <span id="page-60"></span>
 
 **Tableau 15: Réglages par défaut du mode de contrôle de process -** (suite)
 
-|**Catégorie**|**Indice de paramètre**|**Nom du paramètre**|**Réglage par défaut**|**Numéro de paramètre**|
-|---|---|---|---|---|
-|AI1-T33|9.5.2.1|Mode T33|[1] Mode tension|619|
-||9.5.2.2|Ech.max.U/born.33|10 V|611|
-||9.5.2.3|Ech.min.U/born.33|0.07 V|610|
-||9.5.2.6|Val.ret./réf.haut.born.<br>33|50|615|
-||9.5.2.7|Val.ret./réf.bas.born. 33|0|614|
-|AI2-T34|9.5.3.1|Mode T34|[0] Mode courant|629|
-||9.5.3.4|Ech.max.I/born.34|20.00 mA|623|
-||9.5.3.5|Ech.min.I/born.34|4.00 mA|622|
-||9.5.3.6|Val.ret./réf.haut.born.<br>34|50. Si[1] Amérique<br>Nordest sélec-<br>tionné pour leP 1.2.1<br>Réglages régionaux, la<br>valeur par défaut est<br>60.|625|
-||9.5.3.7|Val.ret./réf.bas.born. 34|0|624|
-|AO1-T42|9.5.1.1|Mode T31|[0] 0-20 mA|690|
-||9.5.1.2|Sortie ANA T31|[100] Fréquence de sor-<br>tie|691|
-|Relais|9.4.3.1|Fonction relais|[9] Défaut|540|
-|PID|5.12.4.1|Source retour 1|[2] Entrée ANA 34|720|
-||5.12.5.7|Contrôle normal/<br>inversé PID|[0] Normal|730|
-|Jogging|5.9.2|Réf. jogging|5,0|311|
-||5.9.1|Tps rampe Jog.|3 s|380|
-|Réf.externe|5.5.3.5|Fonction référence|[0] Somme|304|
-||5.5.3.7|Source référence 1|[1] Entrée ANA 33|315|
-||5.5.3.8|Source référence 2|[0] Fonction|316|
-||5.5.3.9|Source référence 3|[0] Fonction|317|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td rowspan="5">AI1-T33</td><td>9.5.2.1</td><td>Mode T33</td><td>[1] Mode tension</td><td>619</td></tr>
+<tr><td>9.5.2.2</td><td>Ech.max.U/born.33</td><td>10 V</td><td>611</td></tr>
+<tr><td>9.5.2.3</td><td>Ech.min.U/born.33</td><td>0.07 V</td><td>610</td></tr>
+<tr><td>9.5.2.6</td><td>Val.ret./réf.haut.born. 33</td><td>50</td><td>615</td></tr>
+<tr><td>9.5.2.7</td><td>Val.ret./réf.bas.born. 33</td><td>0</td><td>614</td></tr>
+<tr><td rowspan="5">AI2-T34</td><td>9.5.3.1</td><td>Mode T34</td><td>[0] Mode courant</td><td>629</td></tr>
+<tr><td>9.5.3.4</td><td>Ech.max.I/born.34</td><td>20.00 mA</td><td>623</td></tr>
+<tr><td>9.5.3.5</td><td>Ech.min.I/born.34</td><td>4.00 mA</td><td>622</td></tr>
+<tr><td>9.5.3.6</td><td>Val.ret./réf.haut.born. 34</td><td>50. Si [1] Amérique Nord est sélec-<br>tionné pour le P 1.2.1 Réglages régionaux, la valeur par défaut est 60.</td><td>625</td></tr>
+<tr><td>9.5.3.7</td><td>Val.ret./réf.bas.born. 34</td><td>0</td><td>624</td></tr>
+<tr><td rowspan="2">AO1-T42</td><td>9.5.1.1</td><td>Mode T31</td><td>[0] 0-20 mA</td><td>690</td></tr>
+<tr><td>9.5.1.2</td><td>Sortie ANA T31</td><td>[100] Fréquence de sor-tie</td><td>691</td></tr>
+<tr><td>Relais</td><td>9.4.3.1</td><td>Fonction relais</td><td>[9] Défaut</td><td>540</td></tr>
+<tr><td rowspan="2">PID</td><td>5.12.4.1</td><td>Source retour 1</td><td>[2] Entrée ANA 34</td><td>720</td></tr>
+<tr><td>5.12.5.7</td><td>Contrôle normal/inversé PID</td><td>[0] Normal</td><td>730</td></tr>
+<tr><td rowspan="2">Jogging</td><td>5.9.2</td><td>Réf. jogging</td><td>5,0</td><td>311</td></tr>
+<tr><td>5.9.1</td><td>Tps rampe Jog.</td><td>3 s</td><td>380</td></tr>
+<tr><td rowspan="4">Réf.externe</td><td>5.5.3.5</td><td>Fonction référence</td><td>[0] Somme</td><td>304</td></tr>
+<tr><td>5.5.3.7</td><td>Source référence 1</td><td>[1] Entrée ANA 33</td><td>315</td></tr>
+<tr><td>5.5.3.8</td><td>Source référence 2</td><td>[0] Fonction</td><td>316</td></tr>
+<tr><td>5.5.3.9</td><td>Source référence 3</td><td>[0] Fonction</td><td>317</td></tr>
+</table>
+</div>
 
 ### 5.5.4 Configuration du mode de commande de vitesses multiples
 
@@ -407,40 +456,49 @@ Lorsque [22] Mode commande vit. multi. est sélectionné, les paramètres suivan
 
 **Tableau 16: Réglages par défaut**
 
-|**Catégorie**|**Indice de paramètre**|**Nom du paramètre**|**Réglage par défaut**|**Numéro de paramètre**|
-|---|---|---|---|---|
-|Mod. exploitation|5.4.2|Mod. exploitation|[0] Boucle ouv. vit.|100|
-|DI 1-T13|9.4.1.2|Entrée DIG T13|[8] Démarrage|510|
-|DI 2-T14|9.4.1.3|Entrée DIG T14|[10] Inversion|511|
-|DI/O-T15|9.4.1.4|Entrée DIG T15|[1] Reset|512|
-|DI 3-T17|9.4.1.5|Entrée DIG T17|[16] Réf. prédéfinie bit<br>0|513|
-|DI 4-T18|9.4.1.6|Entrée DIG T18|[17] Réf. prédéfinie bit<br>1|515|
-|AO1-T42|9.5.1.1|Mode T31|[0] 0-20 mA|690|
-||9.5.1.2|Sortie ANA T31|[100] Fréquence de sor-<br>tie|691|
-|Relais|9.4.3.1|Fonction relais|[9] Défaut|540|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>Mod. exploitation</td><td>5.4.2</td><td>Mod. exploitation</td><td>[0] Boucle ouv. vit.</td><td>100</td></tr>
+<tr><td>DI 1-T13</td><td>9.4.1.2</td><td>Entrée DIG T13</td><td>[8] Démarrage</td><td>510</td></tr>
+<tr><td>DI 2-T14</td><td>9.4.1.3</td><td>Entrée DIG T14</td><td>[10] Inversion</td><td>511</td></tr>
+<tr><td>DI/O-T15</td><td>9.4.1.4</td><td>Entrée DIG T15</td><td>[1] Reset</td><td>512</td></tr>
+<tr><td>DI 3-T17</td><td>9.4.1.5</td><td>Entrée DIG T17</td><td>[16] Réf. prédéfinie bit 0</td><td>513</td></tr>
+<tr><td>DI 4-T18</td><td>9.4.1.6</td><td>Entrée DIG T18</td><td>[17] Réf. prédéfinie bit 1</td><td>515</td></tr>
+<tr><td rowspan="2">AO1-T42</td><td>9.5.1.1</td><td>Mode T31</td><td>[0] 0-20 mA</td><td>690</td></tr>
+<tr><td>9.5.1.2</td><td>Sortie ANA T31</td><td>[100] Fréquence de sor-tie</td><td>691</td></tr>
+<tr><td>Relais</td><td>9.4.3.1</td><td>Fonction relais</td><td>[9] Défaut</td><td>540</td></tr>
+</table>
+</div>
 
 <span id="page-62"></span>
 
-|**Catégorie**|**Indice de paramètre**|**Nom du paramètre**|**Réglage par défaut**|**Numéro de paramètre**|
-|---|---|---|---|---|
-|Réf.externe|5.5.3.7|Source référence 1|[0] Pas de fonction|315|
-||5.5.3.8|Source référence 2|[0] Pas de fonction|316|
-||5.5.3.9|Source référence 3|[0] Pas de fonction|317|
-|Réf. prédéfinie|5.5.3.10|Référence prédéfinie|**Remarque :**Définir<br>comme type de ta-<br>bleau,Tableau<br>17<br>.|310|
-|Jogging|5.9.2|Réf. jogging|5,0|311|
-||5.9.1|Tps rampe Jog.|3 s|380|
-|Limites de réf.|5.5.3.3|Référence maximale|50. Si[1] Amérique<br>Nordest sélec-<br>tionné pour leP 1.2.1<br>Réglages régionaux, la<br>valeur par défaut est<br>60.|303|
-||5.5.3.4|Référence minimale|0|302|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td rowspan="3">Réf.externe</td><td>5.5.3.7</td><td>Source référence 1</td><td>[0] Pas de fonction</td><td>315</td></tr>
+<tr><td>5.5.3.8</td><td>Source référence 2</td><td>[0] Pas de fonction</td><td>316</td></tr>
+<tr><td>5.5.3.9</td><td>Source référence 3</td><td>[0] Pas de fonction</td><td>317</td></tr>
+<tr><td>Réf. prédéfinie</td><td>5.5.3.10</td><td>Référence prédéfinie</td><td><strong>Remarque :</strong> Définir comme type de ta-bleau, Tableau 17.</td><td>310</td></tr>
+<tr><td rowspan="2">Jogging</td><td>5.9.2</td><td>Réf. jogging</td><td>5,0</td><td>311</td></tr>
+<tr><td>5.9.1</td><td>Tps rampe Jog.</td><td>3 s</td><td>380</td></tr>
+<tr><td rowspan="2">Limites de réf.</td><td>5.5.3.3</td><td>Référence maximale</td><td>50. Si [1] Amérique Nord est sélec-<br>tionné pour le P 1.2.1 Réglages régionaux, la valeur par défaut est 60.</td><td>303</td></tr>
+<tr><td>5.5.3.4</td><td>Référence minimale</td><td>0</td><td>302</td></tr>
+</table>
+</div>
 
 **Tableau 17: Réglage du paramètre** P 5.5.3.10 Référence prédéfinie **(type tableau)**
 
-|**Référence**|**DI4 (borne 18)**|**DI3 (borne 17)**|
-|---|---|---|
-||[17] Réf. prédéfinie bit [1]|[16] Réf. prédéfinie bit [0]|
-|Référence prédéfinie 0|0|0|
-|Référence prédéfinie 1|0|1|
-|Référence prédéfinie 2|1|0|
-|Référence prédéfinie 3|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Référence</strong></th><th><strong>DI4 (borne 18)</strong></th><th><strong>DI3 (borne 17)</strong></th></tr>
+<tr><td>[17] Réf. prédéfinie bit [1]</td><td>[16] Réf. prédéfinie bit [0]</td></tr>
+<tr><td>Référence prédéfinie 0</td><td>0</td><td>0</td></tr>
+<tr><td>Référence prédéfinie 1</td><td>0</td><td>1</td></tr>
+<tr><td>Référence prédéfinie 2</td><td>1</td><td>0</td></tr>
+<tr><td>Référence prédéfinie 3</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 ### 5.5.5 Configuration du mode de commande câblé
 
@@ -458,19 +516,22 @@ Lorsque [23] Mode commande à 3 fils est sélectionné, les paramètres suivants
 
 **Tableau 18: Réglages par défaut**
 
-|**Catégorie**|**Indice de paramètre**|**Nom du paramètre**|**Réglage par défaut**|**Numéro de paramètre**|
-|---|---|---|---|---|
-|Mod. exploitation|5.4.2|Mod. exploitation|[0] Boucle ouv. vit.|100|
-|DI 1-T13|9.4.1.2|Entrée DIG T13|[9] Démarrage par im-<br>pulsion|510|
-|DI 2-T14|9.4.1.3|Entrée DIG T14|[10] Inversion|511|
-|DI/O-T15|9.4.1.4|Entrée DIG T15|[1] Reset|512|
-|DI 3-T17|9.4.1.5|Entrée DIG T17|[14] Jogging|513|
-|DI 4-T18|9.4.1.6|Entrée DIG T18|[6] Arrêt NF|515|
-|AI1-T33|9.5.2.1|Mode T33|[1] Mode tension|619|
-||9.5.2.2|Ech.max.U/born.33|10 V|611|
-||9.5.2.3|Ech.min.U/born.33|0,07 V|610|
-||9.5.2.6|Val.ret./réf.haut.born.<br>33|50|615|
-||9.5.2.7|Val.ret./réf.bas.born. 33|0|614|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>Mod. exploitation</td><td>5.4.2</td><td>Mod. exploitation</td><td>[0] Boucle ouv. vit.</td><td>100</td></tr>
+<tr><td>DI 1-T13</td><td>9.4.1.2</td><td>Entrée DIG T13</td><td>[9] Démarrage par im-pulsion</td><td>510</td></tr>
+<tr><td>DI 2-T14</td><td>9.4.1.3</td><td>Entrée DIG T14</td><td>[10] Inversion</td><td>511</td></tr>
+<tr><td>DI/O-T15</td><td>9.4.1.4</td><td>Entrée DIG T15</td><td>[1] Reset</td><td>512</td></tr>
+<tr><td>DI 3-T17</td><td>9.4.1.5</td><td>Entrée DIG T17</td><td>[14] Jogging</td><td>513</td></tr>
+<tr><td>DI 4-T18</td><td>9.4.1.6</td><td>Entrée DIG T18</td><td>[6] Arrêt NF</td><td>515</td></tr>
+<tr><td rowspan="5">AI1-T33</td><td>9.5.2.1</td><td>Mode T33</td><td>[1] Mode tension</td><td>619</td></tr>
+<tr><td>9.5.2.2</td><td>Ech.max.U/born.33</td><td>10 V</td><td>611</td></tr>
+<tr><td>9.5.2.3</td><td>Ech.min.U/born.33</td><td>0,07 V</td><td>610</td></tr>
+<tr><td>9.5.2.6</td><td>Val.ret./réf.haut.born. 33</td><td>50</td><td>615</td></tr>
+<tr><td>9.5.2.7</td><td>Val.ret./réf.bas.born. 33</td><td>0</td><td>614</td></tr>
+</table>
+</div>
 
 <span id="page-64"></span>
 
@@ -525,41 +586,47 @@ Lorsque [24] Mode commande de couple est sélectionné, les paramètres suivants
 
 **Tableau 19: Réglages par défaut**
 
-|**Catégorie**|**Indice de paramètre**|**Nom du paramètre**|**Réglage par défaut**|**Numéro de paramètre**|
-|---|---|---|---|---|
-|Mod. exploitation|5.4.2|Mod. exploitation|[4] Boucl. ouverte<br>couple|100|
-|DI 1-T13|9.4.1.2|Entrée DIG T13|[8] Démarrage|510|
-|DI 2-T14|9.4.1.3|Entrée DIG T14|[0] Inactif|511|
-|DI/O-T15|9.4.1.4|Entrée DIG T15|[1] Reset|512|
-|DI 3-T17|9.4.1.5|Entrée DIG T17|[14] Jogging|513|
-|DI 4-T18|9.4.1.6|Entrée DIG T18|[0] Inactif|515|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>Mod. exploitation</td><td>5.4.2</td><td>Mod. exploitation</td><td>[4] Boucl. ouverte couple</td><td>100</td></tr>
+<tr><td>DI 1-T13</td><td>9.4.1.2</td><td>Entrée DIG T13</td><td>[8] Démarrage</td><td>510</td></tr>
+<tr><td>DI 2-T14</td><td>9.4.1.3</td><td>Entrée DIG T14</td><td>[0] Inactif</td><td>511</td></tr>
+<tr><td>DI/O-T15</td><td>9.4.1.4</td><td>Entrée DIG T15</td><td>[1] Reset</td><td>512</td></tr>
+<tr><td>DI 3-T17</td><td>9.4.1.5</td><td>Entrée DIG T17</td><td>[14] Jogging</td><td>513</td></tr>
+<tr><td>DI 4-T18</td><td>9.4.1.6</td><td>Entrée DIG T18</td><td>[0] Inactif</td><td>515</td></tr>
+</table>
+</div>
 
 <span id="page-66"></span>
 
-|**Catégorie**|**Indice de paramètre**|**Nom du paramètre**|**Réglage par défaut**|**Numéro de paramètre**|
-|---|---|---|---|---|
-|AI1-T33|9.5.2.1|Mode T33|[1] Mode tension|619|
-||9.5.2.2|Ech.max.U/born.33|10V|611|
-||9.5.2.3|Ech.min.U/born.33|0.07V|610|
-||9.5.2.6|Val.ret./réf.haut.born.<br>33|La valeur doit être ré-<br>glée manuellement en<br>fonction des exigences<br>de l’application.|615|
-||9.5.2.7|Val.ret./réf.bas.born. 33|0|614|
-|AI2-T34|9.5.3.1|Mode T34|[0] Mode courant|629|
-||9.5.3.4|Ech.max.I/born.34|20,00 mA|623|
-||9.5.3.5|Ech.min.I/born.34|4,00 mA|622|
-||9.5.3.6|Val.ret./réf.haut.born.<br>34|50. Si[1] Amérique<br>Nordest sélec-<br>tionné pour leP 1.2.1<br>Réglages régionaux, la<br>valeur par défaut est<br>60.|625|
-||9.5.3.7|Val.ret./réf.bas.born. 34|0|624|
-|AO1-T42|9.5.1.1|Mode T31|[0] 0-20 mA|690|
-||9.5.1.2|Sortie ANA T31|[100] Fréquence de sor-<br>tie|691|
-|Relais|9.4.3.1|Fonction relais|[9] Défaut|540|
-|Réf.externe|5.5.3.5|Fonction référence|[0] Somme|304|
-||5.5.3.7|Source référence 1|[1] Entrée ANA 33|315|
-||5.5.3.8|Source référence 2|[0] Pas de fonction|316|
-||5.5.3.9|Source référence 3|[11] Pas de fonction|317|
-|Vitesse limite|5.10.3|Com.couple mode<br>limite vit.|[0] Pas de fonction|421|
-|Jogging|5.9.2|Réf. jogging|5,0 Hz|311|
-||5.9.1|Tps rampe Jog.|3 s|380|
-|Limites de réf.|5.5.3.3|Référence maximale|La valeur est calculée<br>automatiquement en<br>fonction des données<br>du moteur.|303|
-||5.5.3.4|Référence minimale|0|302|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Indice de paramètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td rowspan="5">AI1-T33</td><td>9.5.2.1</td><td>Mode T33</td><td>[1] Mode tension</td><td>619</td></tr>
+<tr><td>9.5.2.2</td><td>Ech.max.U/born.33</td><td>10V</td><td>611</td></tr>
+<tr><td>9.5.2.3</td><td>Ech.min.U/born.33</td><td>0.07V</td><td>610</td></tr>
+<tr><td>9.5.2.6</td><td>Val.ret./réf.haut.born. 33</td><td>La valeur doit être ré-glée manuellement en fonction des exigences de l’application.</td><td>615</td></tr>
+<tr><td>9.5.2.7</td><td>Val.ret./réf.bas.born. 33</td><td>0</td><td>614</td></tr>
+<tr><td rowspan="5">AI2-T34</td><td>9.5.3.1</td><td>Mode T34</td><td>[0] Mode courant</td><td>629</td></tr>
+<tr><td>9.5.3.4</td><td>Ech.max.I/born.34</td><td>20,00 mA</td><td>623</td></tr>
+<tr><td>9.5.3.5</td><td>Ech.min.I/born.34</td><td>4,00 mA</td><td>622</td></tr>
+<tr><td>9.5.3.6</td><td>Val.ret./réf.haut.born. 34</td><td>50. Si [1] Amérique Nord est sélec-<br>tionné pour le P 1.2.1 Réglages régionaux, la valeur par défaut est 60.</td><td>625</td></tr>
+<tr><td>9.5.3.7</td><td>Val.ret./réf.bas.born. 34</td><td>0</td><td>624</td></tr>
+<tr><td rowspan="2">AO1-T42</td><td>9.5.1.1</td><td>Mode T31</td><td>[0] 0-20 mA</td><td>690</td></tr>
+<tr><td>9.5.1.2</td><td>Sortie ANA T31</td><td>[100] Fréquence de sor-tie</td><td>691</td></tr>
+<tr><td>Relais</td><td>9.4.3.1</td><td>Fonction relais</td><td>[9] Défaut</td><td>540</td></tr>
+<tr><td rowspan="4">Réf.externe</td><td>5.5.3.5</td><td>Fonction référence</td><td>[0] Somme</td><td>304</td></tr>
+<tr><td>5.5.3.7</td><td>Source référence 1</td><td>[1] Entrée ANA 33</td><td>315</td></tr>
+<tr><td>5.5.3.8</td><td>Source référence 2</td><td>[0] Pas de fonction</td><td>316</td></tr>
+<tr><td>5.5.3.9</td><td>Source référence 3</td><td>[11] Pas de fonction</td><td>317</td></tr>
+<tr><td>Vitesse limite</td><td>5.10.3</td><td>Com.couple mode limite vit.</td><td>[0] Pas de fonction</td><td>421</td></tr>
+<tr><td rowspan="2">Jogging</td><td>5.9.2</td><td>Réf. jogging</td><td>5,0 Hz</td><td>311</td></tr>
+<tr><td>5.9.1</td><td>Tps rampe Jog.</td><td>3 s</td><td>380</td></tr>
+<tr><td rowspan="2">Limites de réf.</td><td>5.5.3.3</td><td>Référence maximale</td><td>La valeur est calculée automatiquement en fonction des données du moteur.</td><td>303</td></tr>
+<tr><td>5.5.3.4</td><td>Référence minimale</td><td>0</td><td>302</td></tr>
+</table>
+</div>
 
 <span id="page-67"></span>
 
@@ -645,14 +712,17 @@ Les valeurs limites P1 et P2 sont définies dans le Tableau 20 en fonction de l�
 
 **Tableau 20: Valeurs limites P1 et P2**
 
-|**Entrée**|**Mode tension AI 33**|**Mode tension AI 34**|**Mode courant AI 34**|**Entrée impulsions 18**|
-|---|---|---|---|---|
-|P1 = (valeur d’entrée minimale, valeur de référence||minimale)|||
-|Valeur de référence mini-<br>male|P 9.5.2.7 Val.ret./<br>réf.bas.born. 33|P 9.5.3.7 Val.ret./<br>réf.bas.born. 34|P 9.5.3.7 Val.ret./<br>réf.bas.born. 34|P 9.4.4.4 Val.ret./<br>réf.bas.born. 18|
-|Valeur d’entrée minimale|P 9.5.2.3 Ech.min.U/<br>born.33|P 9.5.3.3 Ech.min.U/<br>born.34|P 9.5.3.5 Ech.min.I/<br>born.34|P 9.4.4.2 F.bas born.18|
-|P2 = (valeur d’entrée maximale, valeur de référence||maximale)|||
-|Valeur de référence maxi-<br>male|P 9.5.2.6 Val.ret./<br>réf.haut.born. 33|P 9.5.3.6 Val.ret./<br>réf.haut.born. 34|P 9.5.3.6 Val.ret./<br>réf.haut.born. 34|P 9.4.4.3 Val.ret./<br>réf.haut.born. 18|
-|Valeur d’entrée maximale|P 9.5.2.2 Ech.max.U/<br>born.33|P 9.5.3.2 Ech.max.U/<br>born.34|P 9.5.3.4 Ech.max.I/<br>born.34|P 9.4.4.1 F.haut. born.18|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Entrée</strong></th><th><strong>Mode tension AI 33</strong></th><th><strong>Mode tension AI 34</strong></th><th><strong>Mode courant AI 34</strong></th><th><strong>Entrée impulsions 18</strong></th></tr>
+<tr><td colspan="5">P1 = (valeur d’entrée minimale, valeur de référence minimale)</td></tr>
+<tr><td>Valeur de référence mini-male</td><td>P 9.5.2.7 Val.ret./réf.bas.born. 33</td><td>P 9.5.3.7 Val.ret./réf.bas.born. 34</td><td>P 9.5.3.7 Val.ret./réf.bas.born. 34</td><td>P 9.4.4.4 Val.ret./réf.bas.born. 18</td></tr>
+<tr><td>Valeur d’entrée minimale</td><td>P 9.5.2.3 Ech.min.U/born.33</td><td>P 9.5.3.3 Ech.min.U/born.34</td><td>P 9.5.3.5 Ech.min.I/born.34</td><td>P 9.4.4.2 F.bas born.18</td></tr>
+<tr><td colspan="5">P2 = (valeur d’entrée maximale, valeur de référence maximale)</td></tr>
+<tr><td>Valeur de référence maxi-male</td><td>P 9.5.2.6 Val.ret./réf.haut.born. 33</td><td>P 9.5.3.6 Val.ret./réf.haut.born. 34</td><td>P 9.5.3.6 Val.ret./réf.haut.born. 34</td><td>P 9.4.4.3 Val.ret./réf.haut.born. 18</td></tr>
+<tr><td>Valeur d’entrée maximale</td><td>P 9.5.2.2 Ech.max.U/born.33</td><td>P 9.5.3.2 Ech.max.U/born.34</td><td>P 9.5.3.4 Ech.max.I/born.34</td><td>P 9.4.4.1 F.haut. born.18</td></tr>
+</table>
+</div>
 
 ### 5.6.5 Zone morte autour de zéro
 

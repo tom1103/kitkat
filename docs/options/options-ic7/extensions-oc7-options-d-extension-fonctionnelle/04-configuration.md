@@ -10,18 +10,21 @@ Functional extension options are positioned in the physical slots A, B, C, D, or
 
 **Table 3: Physical Option Slot and Its Software Address in Systems with Integrated Control**
 
-|**Slots**||**Software**|**address**||
-|---|---|---|---|---|
-||**2.01**|**2.02**|**2.03**|**2.04**|
-|A|A (2.01)|–|–|–|
-|C|C (2.01)|–|–|–|
-|AB|A (2.01)|B (2.02)|–|–|
-|AC|A (2.01)|C (2.02)|–|–|
-|CD|C (2.01)|D (2.02)|–|–|
-|ABC|A (2.01)|B (2.02)|C (2.03)|–|
-|ACD|A (2.01)|C (2.02)|D (2.03)|–|
-|CDE|C (2.01)|D (2.02)|E (2.03)|–|
-|ACDE|A (2.01)|C (2.02)|D (2.03)|E (2.04)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Slots</strong></th><th colspan="4"><strong>Software address</strong></th></tr>
+<tr><td><strong>2.01</strong></td><td><strong>2.02</strong></td><td><strong>2.03</strong></td><td><strong>2.04</strong></td></tr>
+<tr><td>A</td><td>A (2.01)</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>C</td><td>C (2.01)</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>AB</td><td>A (2.01)</td><td>B (2.02)</td><td>–</td><td>–</td></tr>
+<tr><td>AC</td><td>A (2.01)</td><td>C (2.02)</td><td>–</td><td>–</td></tr>
+<tr><td>CD</td><td>C (2.01)</td><td>D (2.02)</td><td>–</td><td>–</td></tr>
+<tr><td>ABC</td><td>A (2.01)</td><td>B (2.02)</td><td>C (2.03)</td><td>–</td></tr>
+<tr><td>ACD</td><td>A (2.01)</td><td>C (2.02)</td><td>D (2.03)</td><td>–</td></tr>
+<tr><td>CDE</td><td>C (2.01)</td><td>D (2.02)</td><td>E (2.03)</td><td>–</td></tr>
+<tr><td>ACDE</td><td>A (2.01)</td><td>C (2.02)</td><td>D (2.03)</td><td>E (2.04)</td></tr>
+</table>
+</div>
 
 <span id="page-14"></span>
 
@@ -39,9 +42,12 @@ When referred to in the software, the option uses a different name for the softw
 
 **Table 4: Physical Option Slot and Its Software Address in Systems with Modular Control Unit**
 
-|**Software address**|101|101|201|202|203|204|205|206|207|208|
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Slot**|1|2|A|B|C|D|E|F|G|H|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Software address</strong></td><td>101</td><td>101</td><td>201</td><td>202</td><td>203</td><td>204</td><td>205</td><td>206</td><td>207</td><td>208</td></tr>
+<tr><td><strong>Slot</strong></td><td>1</td><td>2</td><td>A</td><td>B</td><td>C</td><td>D</td><td>E</td><td>F</td><td>G</td><td>H</td></tr>
+</table>
+</div>
 
 **Figure 4: Option Slot Locations in Systems with Modular Control Unit**
 

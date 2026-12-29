@@ -32,10 +32,13 @@ The connection must be fixed.
 
 **Table 1: Minimum Distances from Motor Cables to Other Cables**
 
-|**Distance to other cables [m (ft)]**|**Length of the shielded cable [m (ft)]**|
-|---|---|
-|0.3 (1.0)|≤ 50 (164)|
-|1.0 (3.3)|≤ 150 (492)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Distance to other cables [m (ft)]</strong></th><th><strong>Length of the shielded cable [m (ft)]</strong></th></tr>
+<tr><td>0.3 (1.0)</td><td>≤ 50 (164)</td></tr>
+<tr><td>1.0 (3.3)</td><td>≤ 150 (492)</td></tr>
+</table>
+</div>
 
 <span id="page-24"></span>
 
@@ -133,11 +136,14 @@ To keep the protection rating IP54:
 
 <span id="page-27"></span>
 
-|A|One power cable: inverter power terminals|B|Two power cables: other power terminals|
-|---|---|---|---|
-|C|Three power cables|1|Plain washer|
-|2|Spring washer|3|Nut|
-|4|Bolt|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>One power cable: inverter power terminals</td><td>B</td><td>Two power cables: other power terminals</td></tr>
+<tr><td>C</td><td>Three power cables</td><td>1</td><td>Plain washer</td></tr>
+<tr><td>2</td><td>Spring washer</td><td>3</td><td>Nut</td></tr>
+<tr><td>4</td><td>Bolt</td><td></td><td></td></tr>
+</table>
+</div>
 
 9. Connect the grounding conductors to the PE busbar.
 

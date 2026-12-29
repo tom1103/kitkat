@@ -34,13 +34,15 @@ On voit que la résistance de freinage dépend de la tension du circuit intermé
 
 La fonction de freinage du variateur de fréquence est réglée sur trois aspects du secteur :
 
-|**Taille [V]**|**Frein activé**|**Avertis-**|**Coupure (arrêt**|
-|---|---|---|---|
-||**[V]**|**sement**<br>**avant**<br>**coupure [V]**|**verrouillé) [V]**|
-|3 x 200-240|390 (UCC)|405|410|
-|3 x 380-480|778|810|820|
-|3 x 525-600|943|965|975|
-|3 x 525-690|1084|1109|1130|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille [V]</strong></th><th><strong>Frein activé [V]</strong></th><th><strong>Avertis-sement avant coupure [V]</strong></th><th><strong>Coupure (arrêt verrouillé) [V]</strong></th></tr>
+<tr><td>3 x 200-240</td><td>390 (UCC)</td><td>405</td><td>410</td></tr>
+<tr><td>3 x 380-480</td><td>778</td><td>810</td><td>820</td></tr>
+<tr><td>3 x 525-600</td><td>943</td><td>965</td><td>975</td></tr>
+<tr><td>3 x 525-690</td><td>1084</td><td>1109</td><td>1130</td></tr>
+</table>
+</div>
 
 **Tableau 2.25 Fonction de freinage dans trois zones de l'alimentation secteur**
 

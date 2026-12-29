@@ -34,11 +34,14 @@ NOTE: When writing to a device in blank state, the user is prompted to provide a
 
 **Figure 168: Configuration Approval Dialog and Summary**
 
-|**Drives**|The top section of the summary<br>shows all drives affected by the<br>write procedure. If there are multiple<br>drives, press the drive titles in the<br>window to update parameters and<br>CRC accordingly.|**Parameters**|This section details all the updated<br>parameters that were written to the<br>drive.|
-|---|---|---|---|
-|**ID**|The parameter ID written.|**Name**|The name of the parameter written.|
-|**New values**|The value of the parameter that was<br>designated to be written to the drive.<br>This column must have the same<br>value as_Received values_. If not, an<br>error is shown.|**Received values**|The value that was received from the<br>drive after the update procedure. This<br>column must have the same value as<br>_New values_. If not, an error is shown.|
-|**CRC**|This section shows the CRC values<br>that were generated from the<br>application side and the drive side.<br>These values must match. If not, an<br>error is shown.|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Drives</strong></td><td>The top section of the summary shows all drives affected by the<br>write procedure. If there are multiple drives, press the drive titles in the window to update parameters and CRC accordingly.</td><td><strong>Parameters</strong></td><td>This section details all the updated parameters that were written to the drive.</td></tr>
+<tr><td><strong>ID</strong></td><td>The parameter ID written.</td><td><strong>Name</strong></td><td>The name of the parameter written.</td></tr>
+<tr><td><strong>New values</strong></td><td>The value of the parameter that was designated to be written to the drive. This column must have the same value as Received values. If not, an error is shown.</td><td><strong>Received values</strong></td><td>The value that was received from the drive after the update procedure. This column must have the same value as New values. If not, an error is shown.</td></tr>
+<tr><td><strong>CRC</strong></td><td>This section shows the CRC values that were generated from the application side and the drive side. These values must match. If not, an error is shown.</td><td></td><td></td></tr>
+</table>
+</div>
 
 5. When the configuration approval pops up, review the included summary.
 

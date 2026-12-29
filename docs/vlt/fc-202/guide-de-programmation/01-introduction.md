@@ -22,9 +22,12 @@ This guide is regularly reviewed and updated. All suggestions for improvement ar
 
 The original language of this guide is in English.
 
-|**Version**|**Remarks**|**Software Version**|
-|---|---|---|
-|AU361182657213, version 22|Update to new software version including<br>cybersecurity and condition-based moni-<br>toring of cavitation and sine-wave filters.|5.81|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th><th><strong>Software Version</strong></th></tr>
+<tr><td>AU361182657213, version 22</td><td>Update to new software version including cybersecurity and condition-based moni-toring of cavitation and sine-wave filters.</td><td>5.81</td></tr>
+</table>
+</div>
 
 ## 1.4 Type Approvals and Certifications
 

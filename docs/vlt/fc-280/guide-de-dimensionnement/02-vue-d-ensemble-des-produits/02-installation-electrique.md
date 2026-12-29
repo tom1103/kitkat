@@ -122,40 +122,54 @@ L'Illustration 2.8 montre les connecteurs amovibles du variateur de fréquence. 
 
 Voir le chapitre 7.6 Entrée/sortie de commande et données de commande pour avoir des précisions sur les valeurs nominales des bornes.
 
-|**Borne**|**Paramètre**|**Réglage par**<br>**défaut**|**Description**|
-|---|---|---|---|
-|12, 13|**E/S digitales, E/**<br>–|**S impulsions, c**<br>+24 V CC|**odeur**<br>Tension d'alimen-<br>tation 24 V CC. Le<br>courant de sortie<br>maximal est de<br>100 mA pour<br>toutes les charges<br>de 24 V.|
-|18|Paramétre 5-10<br>E.digit.born.18|[8]<br>Démarrage|Entrées digitales.|
-|19|Paramétre 5-11<br>E.digit.born.19|[10] Inversion||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td colspan="4"><strong>E/S digitales, E/S impulsions, codeur</strong></td></tr>
+<tr><td>12, 13</td><td>–</td><td>+24 V CC</td><td>Tension d'alimen-tation 24 V CC. Le courant de sortie maximal est de 100 mA pour toutes les charges de 24 V.</td></tr>
+<tr><td>18</td><td>Paramétre 5-10 E.digit.born.18</td><td>[8] Démarrage</td><td rowspan="2">Entrées digitales.</td></tr>
+<tr><td>19</td><td>Paramétre 5-11 E.digit.born.19</td><td>[10] Inversion</td></tr>
+</table>
+</div>
 
-|**Borne**|**Paramètre**|**Réglage par**<br>**défaut**|**Description**|
-|---|---|---|---|
-|27|Paramétre 5-01<br>Mode born.27<br>Paramétre 5-12<br>E.digit.born.27<br>Paramétre 5-30<br>S.digit.born.27|Entrée<br>digitale [2]<br>Lâchage<br>Sortie digitale<br>[0] Inactif|Peut être<br>sélectionné pour<br>une entrée ou une<br>sortie digitale, ou<br>une sortie<br>impulsions. Le<br>réglage par défaut<br>est entrée digitale.|
-|29|Paramétre 5-13<br>E.digit.born.29|[14] Jogging|Entrée digitale|
-|32|Paramétre 5-14<br>E.digit.born.32|[0] Inactif|Entrée digitale,<br>codeur 24 V. La<br>borne 33 peut|
-|33|Paramétre 5-15<br>E.digit.born.33|[0] Inactif|également servir<br>d'entrée<br>impulsions.|
-|37, 38|–|STO|Entrées de sécurité<br>fll|
-||**Entrées/sorties analogique**||onctionnee.<br>**s**|
-|42|Paramétre 6-91<br>Sortie ANA<br>borne 42|[0] Inactif|Sortie analogique<br>programmable. Le<br>signal analogique<br>est de 0-20 mA ou<br>4-20 mA à un<br>maximum de 500<br>Ω. Peut aussi être<br>configuré comme<br>sorties digitales.|
-|50|–|+10 V CC|Tension d'alimen-<br>tation analogique<br>de 10 V CC. Un<br>maximum de<br>15 mA est généra-<br>lement utilisé pour<br>un potentiomètre<br>ou une<br>thermistance.|
-|53|Groupe de<br>paramètres 6-1*<br>Entrée ANA 53|–|Entrée analogique.<br>Seul le mode<br>tension est pris en<br>charge. Peut<br>également être<br>utilisé comme<br>entrée digitale.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>27</td><td>Paramétre 5-01 Mode born.27 Paramétre 5-12 E.digit.born.27 Paramétre 5-30 S.digit.born.27</td><td>Entrée digitale [2] Lâchage Sortie digitale [0] Inactif</td><td>Peut être sélectionné pour une entrée ou une sortie digitale, ou une sortie impulsions. Le réglage par défaut est entrée digitale.</td></tr>
+<tr><td>29</td><td>Paramétre 5-13 E.digit.born.29</td><td>[14] Jogging</td><td>Entrée digitale</td></tr>
+<tr><td>32</td><td>Paramétre 5-14 E.digit.born.32</td><td>[0] Inactif</td><td rowspan="2">Entrée digitale, codeur 24 V. La borne 33 peut également servir d'entrée impulsions.</td></tr>
+<tr><td>33</td><td>Paramétre 5-15 E.digit.born.33</td><td>[0] Inactif</td></tr>
+<tr><td>37, 38</td><td>–</td><td>STO</td><td>Entrées de sécurité fonctionnelle.</td></tr>
+<tr><td colspan="4"><strong>Entrées/sorties analogiques</strong></td></tr>
+<tr><td>42</td><td>Paramétre 6-91 Sortie ANA borne 42</td><td>[0] Inactif</td><td>Sortie analogique programmable. Le signal analogique est de 0-20 mA ou 4-20 mA à un maximum de 500 Ω. Peut aussi être conﬁguré comme sorties digitales.</td></tr>
+<tr><td>50</td><td>–</td><td>+10 V CC</td><td>Tension d'alimen-tation analogique de 10 V CC. Un maximum de<br>15 mA est généra-lement utilisé pour un potentiomètre ou une thermistance.</td></tr>
+<tr><td>53</td><td>Groupe de paramètres 6-1* Entrée ANA 53</td><td>–</td><td>Entrée analogique. Seul le mode tension est pris en charge. Peut également être utilisé comme entrée digitale.</td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
-|**Borne**|**Paramètre**|**Réglage par**<br>**défaut**|**Description**|
-|---|---|---|---|
-|54|Groupe de<br>paramètres 6-2*<br>Entrée ANA 54|–|Entrée analogique.<br>Peut être<br>sélectionnée pour<br>le mode tension<br>ou courant.|
-|55|–|–|Commune aux<br>entrées digitales et<br>analogiques.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>54</td><td>Groupe de paramètres 6-2* Entrée ANA 54</td><td>–</td><td>Entrée analogique. Peut être sélectionnée pour le mode tension ou courant.</td></tr>
+<tr><td>55</td><td>–</td><td>–</td><td>Commune aux entrées digitales et analogiques.</td></tr>
+</table>
+</div>
 
 **Tableau 2.3 Description des bornes – Entrées/sorties digitales, Entrées/sorties analogiques**
 
-|**Borne**|**Paramètre**|**Réglage par**<br>**déft**|**Description**|
-|---|---|---|---|
-||**Commun**|**au**<br>**ication série**||
-|61|–|–|Filtre RC intégré<br>pour le blindage<br>des câbles.<br>UNIQUEMENT pour<br>la connexion du<br>blindage en cas de<br>problèmes de<br>CEM.|
-|68 (+)|Groupe de<br>paramètres 8-3*<br>Réglage Port FC|–|Interface RS485.<br>Un commutateur<br>de carte de|
-|69 (-)|Groupe de<br>paramètres 8-3*<br>Réglage Port FC<br>**R**|–<br>**elais**|commande est<br>fourni pour la<br>résistance de la<br>terminaison.|
-|01, 02, 03|Paramétre 5-40<br>Fonction relais|[1] Comm.<br>prête|Sortie relais en<br>forme de C. Ces<br>relais se trouvent à<br>différents<br>emplacements en<br>fonction de la<br>configuration du<br>variateur de<br>fréquence et de sa<br>taille. Utilisable<br>pour une tension<br>CA ou CC et des<br>charges résistives<br>ou inductives.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th><th><strong>Description</strong></th></tr>
+<tr><td colspan="4"><strong>Communication série</strong></td></tr>
+<tr><td>61</td><td>–</td><td>–</td><td>Filtre RC intégré pour le blindage des câbles. UNIQUEMENT pour la connexion du blindage en cas de problèmes de CEM.</td></tr>
+<tr><td>68 (+)</td><td>Groupe de paramètres 8-3* Réglage Port FC</td><td>–</td><td rowspan="2">Interface RS485. Un commutateur de carte de commande est fourni pour la résistance de la terminaison.</td></tr>
+<tr><td>69 (-)</td><td>Groupe de paramètres 8-3* Réglage Port FC</td><td>–</td></tr>
+<tr><td colspan="4"><strong>Relais</strong></td></tr>
+<tr><td>01, 02, 03</td><td>Paramétre 5-40 Fonction relais</td><td>[1] Comm. prête</td><td>Sortie relais en forme de C. Ces relais se trouvent à diﬀérents emplacements en fonction de la conﬁguration du variateur de fréquence et de sa taille. Utilisable pour une tension CA ou CC et des charges résistives ou inductives.</td></tr>
+</table>
+</div>
 
 **Tableau 2.4 Description des bornes – Communication série**
 

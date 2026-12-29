@@ -4,38 +4,51 @@ Copier les paramètres depuis et vers le LCP. Utiliser ces paramètres pour enre
 
 ### 0-50 Copie LCP
 
-|Valeur par défaut :|[0] Pas de copie|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Pas de copie</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
 Ce paramètre ne peut pas être réglé lorsque le moteur est en marche.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Pas de copie||
-|[1]|Lect.PAR.LCP|Copie tous les paramètres de tous les process de la mémoire du|
-|||variateur vers celle du LCP.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Pas de copie</td><td></td></tr>
+<tr><td>[1]</td><td>Lect.PAR.LCP</td><td>Copie tous les paramètres de tous les process de la mémoire du variateur vers celle du LCP.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0071-15.png){width=720px}
 
 <span id="page-72"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[2]|Ecrit.PAR. LCP|Copie tous les paramètres de tous les process de la mémoire du<br>LCP vers celle du variateur.|
-|[3]|Ecrit.LCP sans puis.|Copier uniquement les paramètres qui sont indépendants de<br>la taille du moteur. Cette sélection peut servir à programmer<br>plusieurs variateurs avec la même fonction sans altérer les<br>données du moteur.|
-|[10]|Delete LCP copy data|Sert à supprimer la copie une fois le transfert terminé.|
-|0-51 Copie process|||
-|Valeur par défaut :|[0] Pas de copie|Type de paramètre :<br>Option|
-|Process :|Tous les process|Indice de conversion :<br>–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :<br>Faux|
-|**Option**|**Nom**|**Description**|
-|[0]*|Pas de copie|Pas de fonction.|
-|[1]|Copie dans process 1|Copie tous les paramètres actuels de programmation process<br>(défini auparamètre 0-11 Programmer process) vers le process 1.|
-|[2]|Copie dans process 2|Copie tous les paramètres actuels de programmation process<br>(défini auparamètre 0-11 Programmer process) vers le process 2.|
-|[3]|Copie dans process 3|Copie tous les paramètres actuels de programmation process<br>(défini auparamètre 0-11 Programmer process) vers le process 3.|
-|[4]|Copie dans process 4|Copie tous les paramètres actuels de programmation process<br>(défini auparamètre 0-11 Programmer process) vers le process 4.|
-|[9]|Copie vers tous|Copie les paramètres du process actuel vers chacun des process 1<br>à 4.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Ecrit.PAR. LCP</td><td>Copie tous les paramètres de tous les process de la mémoire du LCP vers celle du variateur.</td></tr>
+<tr><td>[3]</td><td>Ecrit.LCP sans puis.</td><td>Copier uniquement les paramètres qui sont indépendants de<br>la taille du moteur. Cette sélection peut servir à programmer plusieurs variateurs avec la même fonction sans altérer les données du moteur.</td></tr>
+<tr><td>[10]</td><td>Delete LCP copy data</td><td>Sert à supprimer la copie une fois le transfert terminé.</td></tr>
+<tr><td>0-51 Copie process</td><td></td><td></td></tr>
+<tr><td>Valeur par défaut :</td><td>[0] Pas de copie</td><td>Type de paramètre : Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion : –</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant Faux<br>l’exploitation :</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Pas de copie</td><td>Pas de fonction.</td></tr>
+<tr><td>[1]</td><td>Copie dans process 1</td><td>Copie tous les paramètres actuels de programmation process (défini au paramètre 0-11 Programmer process) vers le process 1.</td></tr>
+<tr><td>[2]</td><td>Copie dans process 2</td><td>Copie tous les paramètres actuels de programmation process (défini au paramètre 0-11 Programmer process) vers le process 2.</td></tr>
+<tr><td>[3]</td><td>Copie dans process 3</td><td>Copie tous les paramètres actuels de programmation process (défini au paramètre 0-11 Programmer process) vers le process 3.</td></tr>
+<tr><td>[4]</td><td>Copie dans process 4</td><td>Copie tous les paramètres actuels de programmation process (défini au paramètre 0-11 Programmer process) vers le process 4.</td></tr>
+<tr><td>[9]</td><td>Copie vers tous</td><td>Copie les paramètres du process actuel vers chacun des process 1 à 4.</td></tr>
+</table>
+</div>

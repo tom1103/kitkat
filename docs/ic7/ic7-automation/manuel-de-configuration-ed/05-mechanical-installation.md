@@ -300,17 +300,20 @@ Make sure that the temperature of the cooling air does not become higher than th
 
 **Table 7: Airflow of Different Fans of the Cabinet**
 
-|**Cabinet**|**Main cooling channel [m**<sup>**3**</sup>**/hr (cfm)]**|**Auxiliary cooling channel [m**<sup>**3**</sup>**/hr (cfm)]**|
-|---|---|---|
-|FE9, IP21|340 (200)|422 (248)|
-|FE9, IP54|340 (200)|254 (149)|
-|FE10, IP21|340 (200)|675 (397)|
-|FE10, IP54|340 (200)|447 (263)|
-|AE10, IE10|2760 (1624)|1050 (618)|
-|AE11, IE11|2760 (1624)|1480 (871)|
-|2 x AE10, 2 x IE10|5520 (3249)|2530 (1489)|
-|2 x AE11, 2 x IE11|5520 (3249)|2745 (1615)|
-|3 x AE11, 3 x IE11|8280 (4873)|3795 (2234)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Cabinet</strong></th><th><strong>Main cooling channel [m<sup>3</sup>/hr (cfm)]</strong></th><th><strong>Auxiliary cooling channel [m<sup>3</sup>/hr (cfm)]</strong></th></tr>
+<tr><td>FE9, IP21</td><td>340 (200)</td><td>422 (248)</td></tr>
+<tr><td>FE9, IP54</td><td>340 (200)</td><td>254 (149)</td></tr>
+<tr><td>FE10, IP21</td><td>340 (200)</td><td>675 (397)</td></tr>
+<tr><td>FE10, IP54</td><td>340 (200)</td><td>447 (263)</td></tr>
+<tr><td>AE10, IE10</td><td>2760 (1624)</td><td>1050 (618)</td></tr>
+<tr><td>AE11, IE11</td><td>2760 (1624)</td><td>1480 (871)</td></tr>
+<tr><td>2 x AE10, 2 x IE10</td><td>5520 (3249)</td><td>2530 (1489)</td></tr>
+<tr><td>2 x AE11, 2 x IE11</td><td>5520 (3249)</td><td>2745 (1615)</td></tr>
+<tr><td>3 x AE11, 3 x IE11</td><td>8280 (4873)</td><td>3795 (2234)</td></tr>
+</table>
+</div>
 
 ### 5.7.2 Default Cooling
 
@@ -318,10 +321,13 @@ Airflow in the default cooling of the enclosed drives is intake in the front, ou
 
 **Table 8: Minimum Space above the Cabinet**
 
-|**Drive**|**Minimum space above the cabinet [mm (in)]**|
-|---|---|
-|FE9, FE10|225 (8.9)|
-|AE10, AE11, IE10, IE11|200 (7.9)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive</strong></th><th><strong>Minimum space above the cabinet [mm (in)]</strong></th></tr>
+<tr><td>FE9, FE10</td><td>225 (8.9)</td></tr>
+<tr><td>AE10, AE11, IE10, IE11</td><td>200 (7.9)</td></tr>
+</table>
+</div>
 
 <span id="page-43"></span>
 
@@ -363,11 +369,14 @@ The enclosed drives have 2 cooling options, the back-channel cooling (+OABC) and
 
 **Table 9: Number of Air Output Holes in the Cooling Air Output Flange**
 
-|**Width of the cabinet [mm (in)]**|**Number of holes at the top**|
-|---|---|
-|400 (15.7)|1|
-|600 (23.6)|2|
-|800 (31.5)|3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Width of the cabinet [mm (in)]</strong></th><th><strong>Number of holes at the top</strong></th></tr>
+<tr><td>400 (15.7)</td><td>1</td></tr>
+<tr><td>600 (23.6)</td><td>2</td></tr>
+<tr><td>800 (31.5)</td><td>3</td></tr>
+</table>
+</div>
 
 See the dimensions of the back-channel cooling option:
 

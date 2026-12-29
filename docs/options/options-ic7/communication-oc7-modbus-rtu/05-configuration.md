@@ -28,23 +28,29 @@ General connectivity settings are in parameter group _10 Connectivity_ > _Integr
 
 **Table 44: Event Descriptions**
 
-|**Value**|**Description**|
-|---|---|
-|Info|The event is logged in the event log.|
-|Warning|The drive issues a warning.|
-|Fault, ramp to coast|The drive issues a fault, ramps down, and coasts.|
-|Fault|The drive issues a fault and coasts the motor.|
-|Warning – Change Control Place|The drive issues a warning. The control place changes to the selected alternative while the timeout<br>warning is active. The control place changes back to the original control place when fieldbus process<br>data returns.|
-|Warning – Change Control Place<br>– Persistent|The drive issues a warning. The control place changes to the selected alternative if the timeout warn-<br>ing is active. The control place requires a reset command to change back to the original control place<br>after fieldbus process data returns.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Info</td><td>The event is logged in the event log.</td></tr>
+<tr><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>Fault, ramp to coast</td><td>The drive issues a fault, ramps down, and coasts.</td></tr>
+<tr><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+<tr><td>Warning – Change Control Place</td><td>The drive issues a warning. The control place changes to the selected alternative while the timeout warning is active. The control place changes back to the original control place when fieldbus process data returns.</td></tr>
+<tr><td>Warning – Change Control Place<br>– Persistent</td><td>The drive issues a warning. The control place changes to the selected alternative if the timeout warn-ing is active. The control place requires a reset command to change back to the original control place after fieldbus process data returns.</td></tr>
+</table>
+</div>
 
 **Table 45: Control Place Descriptions**
 
-|**Value**|**Description**|
-|---|---|
-|Local control|The drive is controlled by a connected control panel.|
-|Fieldbus control|The drive is controlled via a fieldbus.|
-|I/O control|The drive is controlled via I/O.|
-|Advanced control|The drive is controlled via a combination of I/O and fieldbus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Local control</td><td>The drive is controlled by a connected control panel.</td></tr>
+<tr><td>Fieldbus control</td><td>The drive is controlled via a fieldbus.</td></tr>
+<tr><td>I/O control</td><td>The drive is controlled via I/O.</td></tr>
+<tr><td>Advanced control</td><td>The drive is controlled via a combination of I/O and fieldbus.</td></tr>
+</table>
+</div>
 
 ## 5.3 Reference Handling
 
@@ -70,13 +76,14 @@ The drive can take negative reference contributions but is limited to output onl
 
 **Table 46: RS-485 Parameters**
 
-|**Parameter name**|**Value**|**Description**|
-|---|---|---|
-|Port Address|00:247|The address of the device.|
-|Baud Rate|9600 bps<br>19200 bps|Baud rate setting for the interface.|
-||38400 bps||
-||57600 bps<br>76800 bps<br>115200 bps||
-|Data Frame Settings|8 data bits, no parity, 1 stop bit<br>8 data bits, no parity, 2 stop bits<br>8 data bits, odd parity, 1 stop bit<br>8 data bits, even parity, 2 stop bits|Select the desired frame settings, including<br>number of data bits, parity, and number of<br>stop bits.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter name</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Port Address</td><td>00:247</td><td>The address of the device.</td></tr>
+<tr><td>Baud Rate</td><td>9600 bps<br>19200 bps<br>38400 bps<br>57600 bps<br>76800 bps<br>115200 bps</td><td>Baud rate setting for the interface.</td></tr>
+<tr><td>Data Frame Settings</td><td>8 data bits, no parity, 1 stop bit<br>8 data bits, no parity, 2 stop bits<br>8 data bits, odd parity, 1 stop bit<br>8 data bits, even parity, 2 stop bits</td><td>Select the desired frame settings, including number of data bits, parity, and number of stop bits.</td></tr>
+</table>
+</div>
 
 ## 5.5 Configuring Modbus Data Settings
 
@@ -149,19 +156,14 @@ Each event consists of the TimeStamp, type, and code. See Table 48.
 
 **Table 48: Event Information**
 
-|**Name**|**Size (bits)**|
-|---|---|
-|TimeStamp|64 bits|
-|Type|16 bits|
-||The most significant bit: 15th bit|
-||1: Active event|
-||0: Inactive event|
-||The least significant bits (its 0–3) specify the event type:|
-||100: Fault|
-||011: Warning|
-||010: Info|
-||The remaining bits are reserved.|
-|Code|16 bits|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Name</strong></th><th><strong>Size (bits)</strong></th></tr>
+<tr><td>TimeStamp</td><td>64 bits</td></tr>
+<tr><td>Type</td><td>16 bits<br>The most significant bit: 15th bit<br>1: Active event<br>0: Inactive event<br>The least significant bits (its 0–3) specify the event type:<br>100: Fault<br>011: Warning<br>010: Info<br>The remaining bits are reserved.</td></tr>
+<tr><td>Code</td><td>16 bits</td></tr>
+</table>
+</div>
 
 ## 5.8 Parameter Channel
 
@@ -183,12 +185,15 @@ The following function codes are supported by the parameter channel configuratio
 
 **Table 49: Parameter Channel Configuration**
 
-|**Field name**|**Description**|**Number of registers**|
-|---|---|---|
-|Slot number|Identifies the slot number of the drive or module.<br>This information is useful for systems with multiple slots or with a modular con-<br>figuration. In drives with multiple option slots, slot number 101 refers to the Ba-<br>sic I/O and 201 refers to functional extension options.|1|
-|Parameter number|Specifies the unique identifier for the parameter to be accessed. This maps to<br>the internal parameter of the drive.|1|
-|Index|Indicates the array index for parameters that support array instances.|1|
-|Parameter channel value|The parameter value field holds the actual data associated with the parameter<br>defined in the setup (that is, slot, parameter number, and index). It is the source<br>value that users read from or write to the drive.|2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field name</strong></th><th><strong>Description</strong></th><th><strong>Number of registers</strong></th></tr>
+<tr><td>Slot number</td><td>Identifies the slot number of the drive or module.<br>This information is useful for systems with multiple slots or with a modular con-figuration. In drives with multiple option slots, slot number 101 refers to the Ba-sic I/O and 201 refers to functional extension options.</td><td>1</td></tr>
+<tr><td>Parameter number</td><td>Specifies the unique identifier for the parameter to be accessed. This maps to the internal parameter of the drive.</td><td>1</td></tr>
+<tr><td>Index</td><td>Indicates the array index for parameters that support array instances.</td><td>1</td></tr>
+<tr><td>Parameter channel value</td><td>The parameter value field holds the actual data associated with the parameter defined in the setup (that is, slot, parameter number, and index). It is the source value that users read from or write to the drive.</td><td>2</td></tr>
+</table>
+</div>
 
 <span id="page-41"></span>
 
@@ -200,49 +205,59 @@ There are 2 main ways to group parameter configurations and values:
 
 **Table 50: Parameter Channel Grouping**
 
-|**Channel number**|**Register address**|**Description**|**Value**|
-|---|---|---|---|
-|Ch-01|40000|Slot number|101|
-||40001|Parameter number|405|
-||40002|Index|0|
-|Ch-02|40003|Slot number|101|
-||40004|Parameter number|400|
-||40005|Index|0|
-|Ch-03|40006|Slot number|101|
-||40007|Parameter number|402|
-||40008|Index|0|
-|Ch-01|40009|Value|Value in MyDrive® Insight parameter 405|
-||40010|||
-|Ch-02|40011|Value|Value in MyDrive® Insight parameter 400|
-||40012|||
-|Ch-03|40013|Value|Value in MyDrive® Insight parameter 402|
-||40014|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Channel number</strong></th><th><strong>Register address</strong></th><th><strong>Description</strong></th><th><strong>Value</strong></th></tr>
+<tr><td rowspan="3">Ch-01</td><td>40000</td><td>Slot number</td><td>101</td></tr>
+<tr><td>40001</td><td>Parameter number</td><td>405</td></tr>
+<tr><td>40002</td><td>Index</td><td>0</td></tr>
+<tr><td rowspan="3">Ch-02</td><td>40003</td><td>Slot number</td><td>101</td></tr>
+<tr><td>40004</td><td>Parameter number</td><td>400</td></tr>
+<tr><td>40005</td><td>Index</td><td>0</td></tr>
+<tr><td rowspan="3">Ch-03</td><td>40006</td><td>Slot number</td><td>101</td></tr>
+<tr><td>40007</td><td>Parameter number</td><td>402</td></tr>
+<tr><td>40008</td><td>Index</td><td>0</td></tr>
+<tr><td rowspan="2">Ch-01</td><td>40009</td><td rowspan="2">Value</td><td rowspan="2">Value in MyDrive® Insight parameter 405</td></tr>
+<tr><td>40010</td></tr>
+<tr><td rowspan="2">Ch-02</td><td>40011</td><td rowspan="2">Value</td><td rowspan="2">Value in MyDrive® Insight parameter 400</td></tr>
+<tr><td>40012</td></tr>
+<tr><td rowspan="2">Ch-03</td><td>40013</td><td rowspan="2">Value</td><td rowspan="2">Value in MyDrive® Insight parameter 402</td></tr>
+<tr><td>40014</td></tr>
+</table>
+</div>
 
 **Table 51: Parameter Value Grouping**
 
-|**Channel number**|**Register address**|**Description**|**Value**|
-|---|---|---|---|
-|Ch-01|40000|Slot number|101|
-||40001|Parameter number|405|
-||40002|Index|0|
-||40003|Value|Value in MyDrive® Insight parameter 405|
-||40004|||
-|Ch-02|40005|Slot number|101|
-||40006|Parameter number|400|
-||40007|Index|0|
-||40008<br>40009|Value|Value in MyDrive® Insight parameter 400|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Channel number</strong></th><th><strong>Register address</strong></th><th><strong>Description</strong></th><th><strong>Value</strong></th></tr>
+<tr><td rowspan="5">Ch-01</td><td>40000</td><td>Slot number</td><td>101</td></tr>
+<tr><td>40001</td><td>Parameter number</td><td>405</td></tr>
+<tr><td>40002</td><td>Index</td><td>0</td></tr>
+<tr><td>40003</td><td rowspan="2">Value</td><td rowspan="2">Value in MyDrive® Insight parameter 405</td></tr>
+<tr><td>40004</td></tr>
+<tr><td rowspan="5">Ch-02</td><td>40005</td><td>Slot number</td><td>101</td></tr>
+<tr><td>40006</td><td>Parameter number</td><td>400</td></tr>
+<tr><td>40007</td><td>Index</td><td>0</td></tr>
+<tr><td>40008</td><td rowspan="2">Value</td><td rowspan="2">Value in MyDrive® Insight parameter 400</td></tr>
+<tr><td>40009</td></tr>
+</table>
+</div>
 
 <span id="page-42"></span>
 
 **Table 51: Parameter Value Grouping -** (continued)
 
-|**Channel number**|**Register address**|**Description**|**Value**|
-|---|---|---|---|
-|Ch-03|40010|Slot number|101|
-||40011|Parameter number|402|
-||40012|Index|0|
-||40013|Value|Value in MyDrive® Insight parameter 402|
-||40014|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Channel number</strong></th><th><strong>Register address</strong></th><th><strong>Description</strong></th><th><strong>Value</strong></th></tr>
+<tr><td rowspan="5">Ch-03</td><td>40010</td><td>Slot number</td><td>101</td></tr>
+<tr><td>40011</td><td>Parameter number</td><td>402</td></tr>
+<tr><td>40012</td><td>Index</td><td>0</td></tr>
+<tr><td>40013</td><td rowspan="2">Value</td><td rowspan="2">Value in MyDrive® Insight parameter 402</td></tr>
+<tr><td>40014</td></tr>
+</table>
+</div>
 
 ### 5.8.2 Configuring the Parameter Channel
 

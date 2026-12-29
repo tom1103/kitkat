@@ -72,13 +72,16 @@ Chaque poste POWERLINK connecté au même réseau de bus doit disposer d'une adr
 
 En utilisant les commutateurs mécaniques, il est possible de sélectionner une gamme d'adresses de 0 à 239 (réglage d'usine 1) suivant le Tableau 3.1 :
 
-|Commutateur|8|7|6|5|4|3|2|1|
-|---|---|---|---|---|---|---|---|---|
-|Valeur d'adresse|128|+64|+32|+16|+8|+4|+2|+1|
-|P. ex. adresse 5|Éteint|Éteint|Éteint|Éteint|Éteint|Allumé|Éteint|Allumé|
-|P. ex. adresse 35|Éteint|Éteint|Allumé|Éteint|Éteint|Éteint|Allumé|Allumé|
-|P. ex. adresse 82|Éteint|Allumé|Éteint|Allumé|Éteint|Éteint|Allumé|Éteint|
-|P. ex. adresse 157|Allumé|Éteint|Éteint|Allumé|Allumé|Allumé|Éteint|Allumé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Commutateur</td><td>8</td><td>7</td><td>6</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td></tr>
+<tr><td>Valeur d'adresse</td><td>128</td><td>+64</td><td>+32</td><td>+16</td><td>+8</td><td>+4</td><td>+2</td><td>+1</td></tr>
+<tr><td>P. ex. adresse 5</td><td>Éteint</td><td>Éteint</td><td>Éteint</td><td>Éteint</td><td>Éteint</td><td>Allumé</td><td>Éteint</td><td>Allumé</td></tr>
+<tr><td>P. ex. adresse 35</td><td>Éteint</td><td>Éteint</td><td>Allumé</td><td>Éteint</td><td>Éteint</td><td>Éteint</td><td>Allumé</td><td>Allumé</td></tr>
+<tr><td>P. ex. adresse 82</td><td>Éteint</td><td>Allumé</td><td>Éteint</td><td>Allumé</td><td>Éteint</td><td>Éteint</td><td>Allumé</td><td>Éteint</td></tr>
+<tr><td>P. ex. adresse 157</td><td>Allumé</td><td>Éteint</td><td>Éteint</td><td>Allumé</td><td>Allumé</td><td>Allumé</td><td>Éteint</td><td>Allumé</td></tr>
+</table>
+</div>
 
 Tableau 3.1
 

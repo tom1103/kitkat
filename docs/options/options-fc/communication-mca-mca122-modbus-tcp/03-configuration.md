@@ -32,11 +32,14 @@ It is only possible to assign valid class A, B, and C IP addresses to the option
 
 **Table 2: Valid Ranges of IP Addresses**
 
-|**Class**|**Range**|
-|---|---|
-|A|1.0.0.1–126.255.255.254|
-|B|128.1.0.1–191.255.255.254|
-|C|192.0.1.1–223.255.254.254|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Class</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>A</td><td>1.0.0.1–126.255.255.254</td></tr>
+<tr><td>B</td><td>128.1.0.1–191.255.255.254</td></tr>
+<tr><td>C</td><td>192.0.1.1–223.255.254.254</td></tr>
+</table>
+</div>
 
 ### 3.1.2 Assigning IP Addresses Manually
 
@@ -144,17 +147,20 @@ This example uses the Unity Pro tool from Group Schneider to configure the PLC. 
 
 **Table 3: Menu Settings for the Configuration**
 
-|**Menu**|**Menu point**|**Settings**|
-|---|---|---|
-|Model family|Model family|NOE 0100, NOE 0110|
-|Model utilities|I/O scanning|Yes|
-||Global data|No|
-||Address server|No|
-|IP address configuration|Configured/From a server|Configured|
-||IP address|192.168.001.020|
-||Subnet mask|255.255.255.0|
-||Gateway address|0.0.0.0|
-|Ethernet configuration|Ethernet configuration|Ethernet II|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Menu</strong></th><th><strong>Menu point</strong></th><th><strong>Settings</strong></th></tr>
+<tr><td>Model family</td><td>Model family</td><td>NOE 0100, NOE 0110</td></tr>
+<tr><td rowspan="3">Model utilities</td><td>I/O scanning</td><td>Yes</td></tr>
+<tr><td>Global data</td><td>No</td></tr>
+<tr><td>Address server</td><td>No</td></tr>
+<tr><td rowspan="4">IP address configuration</td><td>Configured/From a server</td><td>Configured</td></tr>
+<tr><td>IP address</td><td>192.168.001.020</td></tr>
+<tr><td>Subnet mask</td><td>255.255.255.0</td></tr>
+<tr><td>Gateway address</td><td>0.0.0.0</td></tr>
+<tr><td>Ethernet configuration</td><td>Ethernet configuration</td><td>Ethernet II</td></tr>
+</table>
+</div>
 
 5. In the _Configuration_ tab, click _Configured_ .
 
@@ -178,10 +184,13 @@ This example uses the Unity Pro tool from Group Schneider to configure the PLC. 
 
 **Table 4: Menu Settings**
 
-|**Menu**|**Menu point**|**Setting**|
-|---|---|---|
-|Function|Function|ETH TCP IP|
-|Net link|Net link|Danfoss|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Menu</strong></th><th><strong>Menu point</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>Function</td><td>Function</td><td>ETH TCP IP</td></tr>
+<tr><td>Net link</td><td>Net link</td><td>Danfoss</td></tr>
+</table>
+</div>
 
    - The Danfoss protocol is assigned to the scanner.
 
@@ -207,20 +216,23 @@ This example uses the Unity Pro tool from Group Schneider to configure the PLC. 
 
 **Table 5: Menu Settings**
 
-|**Menu**|**Menu point**|**Setting**|
-|---|---|---|
-|I/O scanning|IP address|192.168.001.030|
-||Unit ID|255|
-||Health timeout|1500|
-||Repetitive rate|60|
-||RD master object|%MW100|
-||RD slave index|2910|
-||RD length|10 or 20|
-||Last value|Hold last|
-||VR master object|%MW200|
-||VR slave index|2810|
-||VR length|10 or 20|
-||Description|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Menu</strong></th><th><strong>Menu point</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td rowspan="12">I/O scanning</td><td>IP address</td><td>192.168.001.030</td></tr>
+<tr><td>Unit ID</td><td>255</td></tr>
+<tr><td>Health timeout</td><td>1500</td></tr>
+<tr><td>Repetitive rate</td><td>60</td></tr>
+<tr><td>RD master object</td><td>%MW100</td></tr>
+<tr><td>RD slave index</td><td>2910</td></tr>
+<tr><td>RD length</td><td>10 or 20</td></tr>
+<tr><td>Last value</td><td>Hold last</td></tr>
+<tr><td>VR master object</td><td>%MW200</td></tr>
+<tr><td>VR slave index</td><td>2810</td></tr>
+<tr><td>VR length</td><td>10 or 20</td></tr>
+<tr><td>Description</td><td>–</td></tr>
+</table>
+</div>
 
 -  The configuration copies the information stored from %MW200 to %MW209 (10 PCD) or %MW219 (20 PCD) in the PLC to the holding register 2810–2910 (10 PCD) or 2810–2920 (20 PCD) of the drive. The configuration reads the holding registers 2910–2919 (10 PCD) or 2910–2920 (20 PCD) of the drive to the PLC memory %MW100 to %MW109 (10 PCD) or %MW119 (20 PCD).
 

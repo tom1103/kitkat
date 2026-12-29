@@ -46,28 +46,37 @@ NOTE: When the drive is configured for DC braking, the parameter 5.7.1.1 Stop Ze
 
 Set the time that motor control stays active after reaching 0 speed. The value -1 means indefinitely.
 
-|**Default Value:**|–|**Parameter Type:**|Range (-1 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|2331|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (-1 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2331</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.7.1.3 Torque Ramp Down Time
 
 Set the time for ramping down the remaining torque after reaching standstill.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|2336|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2336</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.7.1.4 Zero-speed Detection Level
 
 Set the speed that is considered standstill.
 
-|**Default Value:**|0.2|**Parameter Type:**|Range (0 — 2)|
-|---|---|---|---|
-|**Parameter Number:**|2339|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.2</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2339</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-223"></span>
 
@@ -75,10 +84,13 @@ Set the speed that is considered standstill.
 
 Set the time that the speed must be below zero-speed detection level before standstill is detected.
 
-|**Default Value:**|0.02|**Parameter Type:**|Range (0 — 2)|
-|---|---|---|---|
-|**Parameter Number:**|2356|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0.02</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2356</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## 8.7.8.3 Group 5.7.2 DC Injection
 
@@ -86,46 +98,61 @@ Set the time that the speed must be below zero-speed detection level before stan
 
 Set the duration for a DC braking current injection.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|2267|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2267</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.7.2.2 DC-brake Current
 
 Set the DC braking current in % of nominal motor current.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|2266|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2266</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.7.2.3 DC-brake Speed
 
 Set the speed below which DC braking is activated.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|2268|**Unit:**|Hz|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2268</td><td><strong>Unit:</strong></td><td>Hz</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.7.2.4 DC Stop Time
 
 Set the DC stopping injection duration. The value -1 means indefinitely.
 
-|**Default Value:**|–|**Parameter Type:**|Range (-1 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|2320|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (-1 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2320</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.7.2.5 DC Stop Current
 
 Set the DC stopping current in % of nominal motor current. Applied after the drive has reached standstill.
 
-|**Default Value:**<br>–|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|
-|**Parameter Number:**<br>2321|**Unit:**|%|
-|**Data Type:**<br>REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2321</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## 8.7.8.4 Group 5.7.3 Quick Stop
 
@@ -135,10 +162,13 @@ P 5.7.3.1 Quick Stop Inverse Input
 
 Select an input terminal for activating the Quick Stop Inverse function.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>212|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>212</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -146,26 +176,35 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Set the deceleration time for the quick stop ramp.
 
-|**Default Value:**|1|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|1129|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1129</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.7.3.8 Allow Quick Stop In All Control Places
 
 Allow quick stop in all control places, including local control.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|213|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>213</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ## 8.7.8.5 Group 5.7.4 AC Brake
 
@@ -173,45 +212,63 @@ The following are the selections for the parameter.
 
 Enables the AC Brake.
 
-|**Default Value:**|False|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4026|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>False</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4026</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ### P 5.7.4.2 AC-brake Voltage Control Kp
 
 Set the scaling of the proportional gain of the AC-brake controller.
 
-|**Default Value:**<br>100|**Parameter Type:**|Range (0 — 500)|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 500)</td></tr>
+</table>
+</div>
 
 <span id="page-225"></span>
 
-|**Parameter Number:**|4027|**Unit:**|%|
-|---|---|---|---|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>4027</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.7.4.3 AC-brake Voltage Control Ti
 
 Set the scaling of the integral time of the AC-brake controller.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 500)|
-|---|---|---|---|
-|**Parameter Number:**|4028|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 500)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4028</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.7.4.4 AC-brake Current
 
 Set the maximum allowed motor current in % of nominal motor current when AC brake is enabled.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 150)|
-|---|---|---|---|
-|**Parameter Number:**|4057|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 150)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4057</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>

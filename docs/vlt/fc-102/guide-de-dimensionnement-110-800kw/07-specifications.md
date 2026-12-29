@@ -2,33 +2,37 @@
 
 ## 7.1 Données électriques, 380–480 V
 
-|**VLT**<sup>®</sup>**HVAC Drive FC 102**|**N110K**|**N132**|**N160**|
-|---|---|---|---|
-|**Surcharge normale**<br>(Surcharge normale (NO) = 110 % du courant pendant 60 s)|**NO**|**NO**|**NO**|
-|Sortie d’arbre typique à 400 V [kW]|110|132|160|
-|Sortie d’arbre typique à 460 V [HP]|150|200|250|
-|Sortie d’arbre typique à 480 V [kW]|132|160|200|
-|**Taille de boîtier**|**D**|**1h/D3h/D5h/D6h**||
-|**Courant de sortie (triphasé)**||||
-|Continu (à 400 V) [A]|212|260|315|
-|Intermittent (surcharge 60 s) (à 400 V) [A]|233|286|347|
-|Continu (à 460/480 V) [A]|190|240|302|
-|Intermittent (surcharge 60 s) (à 460/480 V) [kVA]|209|264|332|
-|kVA continu (à 400 V) [kVA]|147|180|218|
-|kVA continu (à 460 V) [kVA]|151|191|241|
-|kVA continu (à 480 V) [kVA]|165|208|262|
-|**Courant d’entrée maximal**||||
-|Continu (à 400 V) [A]|204|251|304|
-|Continu (à 460/480 V) [A]|183|231|291|
-|**Nombre et taille de câbles maximum par phase**||||
-|- secteur, moteur, frein et répartition de la charge mm² (AWG)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|2 x 95 (2 x 3/0)|
-|Fusibles secteur externes max. [A]<sup>1)</sup>|315|350|400|
-|Perte de puissance estimée à 400 V [W]<sup>2), 3)</sup>|2559|2954|3770|
-|Perte de puissance estimée à 460 V [W]<sup>2), 3)</sup>|2261|2724|3628|
-|Rendement<sup>3)</sup>|0,98|0,98|0,98|
-|Fréquence de sortie [Hz]|0–590|0–590|0–590|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (230)|110 (230)|110 (230)|
-|Arrêt surtempérature carte de commande [°C (°F)]|75 (167)|75 (167)|75 (167)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>VLT</strong><sup>®</sup> <strong>HVAC Drive FC 102</strong></th><th><strong>N110K</strong></th><th><strong>N132</strong></th><th><strong>N160</strong></th></tr>
+<tr><td><strong>Surcharge normale</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>(Surcharge normale (NO) = 110 % du courant pendant 60 s)</td><td></td><td></td><td></td></tr>
+<tr><td>Sortie d’arbre typique à 400 V [kW]</td><td>110</td><td>132</td><td>160</td></tr>
+<tr><td>Sortie d’arbre typique à 460 V [HP]</td><td>150</td><td>200</td><td>250</td></tr>
+<tr><td>Sortie d’arbre typique à 480 V [kW]</td><td>132</td><td>160</td><td>200</td></tr>
+<tr><td><strong>Taille de boîtier</strong></td><td colspan="3"><strong>D1h/D3h/D5h/D6h</strong></td></tr>
+<tr><td colspan="4"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>212</td><td>260</td><td>315</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 400 V) [A]</td><td>233</td><td>286</td><td>347</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>190</td><td>240</td><td>302</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 460/480 V) [kVA]</td><td>209</td><td>264</td><td>332</td></tr>
+<tr><td>kVA continu (à 400 V) [kVA]</td><td>147</td><td>180</td><td>218</td></tr>
+<tr><td>kVA continu (à 460 V) [kVA]</td><td>151</td><td>191</td><td>241</td></tr>
+<tr><td>kVA continu (à 480 V) [kVA]</td><td>165</td><td>208</td><td>262</td></tr>
+<tr><td colspan="4"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>204</td><td>251</td><td>304</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>183</td><td>231</td><td>291</td></tr>
+<tr><td colspan="4"><strong>Nombre et taille de câbles maximum par phase</strong></td></tr>
+<tr><td>- secteur, moteur, frein et répartition de la charge mm² (AWG)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>Fusibles secteur externes max. [A]<sup>1)</sup></td><td>315</td><td>350</td><td>400</td></tr>
+<tr><td>Perte de puissance estimée à 400 V [W]<sup>2), 3)</sup></td><td>2559</td><td>2954</td><td>3770</td></tr>
+<tr><td>Perte de puissance estimée à 460 V [W]<sup>2), 3)</sup></td><td>2261</td><td>2724</td><td>3628</td></tr>
+<tr><td>Rendement<sup>3)</sup></td><td>0,98</td><td>0,98</td><td>0,98</td></tr>
+<tr><td>Fréquence de sortie [Hz]</td><td>0–590</td><td>0–590</td><td>0–590</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td>110 (230)</td><td>110 (230)</td><td>110 (230)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td>75 (167)</td><td>75 (167)</td><td>75 (167)</td></tr>
+</table>
+</div>
 
 **Tableau 7.1 Données électriques pour les boîtiers D1h/D3h/D5h/D6h, alimentation secteur 3 x 380–480 V CA**
 
@@ -42,33 +46,37 @@
 
 #### Spécifications
 
-|**VLT**<sup>®</sup>**HVAC Drive FC 102**|**N200**|**N250**|**N315**|
-|---|---|---|---|
-|**Surcharge normale**<br>(Surcharge normale (NO) = 110 % du courant pendant 60 s)|**NO**|**NO**|**NO**|
-|Sortie d’arbre typique à 400 V [kW]|200|250|315|
-|Sortie d’arbre typique à 460 V [HP]|300|350|450|
-|Sortie d’arbre typique à 480 V [kW]|250|315|355|
-|**Taille de boîtier**||**D2h/D4h/D7h/D8h**||
-|**Courant de sortie (triphasé)**||||
-|Continu (à 400 V) [A]|395|480|588|
-|Intermittent (surcharge 60 s) (à 400 V) [A]|435|528|647|
-|Continu (à 460/480 V) [A]|361|443|535|
-|Intermittent (surcharge 60 s) (à 460/480 V) [kVA]|397|487|589|
-|kVA continu (à 400 V) [kVA]|274|333|407|
-|kVA continu (à 460 V) [kVA]|288|353|426|
-|kVA continu (à 480 V) [kVA]|313|384|463|
-|**Courant d’entrée maximal**||||
-|Continu (à 400 V) [A]|381|463|567|
-|Continu (à 460/480 V) [A]|348|427|516|
-|**Nombre et taille de câbles maximum par phase**||||
-|- secteur, moteur, frein et répartition de la charge mm² (AWG)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|Fusibles secteur externes max. [A]<sup>1)</sup>|550|630|800|
-|Perte de puissance estimée à 400 V [W]<sup>2), 3)</sup>|4116|5137|6674|
-|Perte de puissance estimée à 460 V [W]<sup>2), 3)</sup>|3569|4566|5714|
-|Rendement<sup>3)</sup>|0,98|0,98|0,98|
-|Fréquence de sortie [Hz]|0–590|0–590|0–590|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (230)|110 (230)|110 (230)|
-|Arrêt surtempérature carte de commande [°C (°F)]|80 (176)|80 (176)|80 (176)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>VLT</strong><sup>®</sup> <strong>HVAC Drive FC 102</strong></th><th><strong>N200</strong></th><th><strong>N250</strong></th><th><strong>N315</strong></th></tr>
+<tr><td><strong>Surcharge normale</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>(Surcharge normale (NO) = 110 % du courant pendant 60 s)</td><td></td><td></td><td></td></tr>
+<tr><td>Sortie d’arbre typique à 400 V [kW]</td><td>200</td><td>250</td><td>315</td></tr>
+<tr><td>Sortie d’arbre typique à 460 V [HP]</td><td>300</td><td>350</td><td>450</td></tr>
+<tr><td>Sortie d’arbre typique à 480 V [kW]</td><td>250</td><td>315</td><td>355</td></tr>
+<tr><td><strong>Taille de boîtier</strong></td><td colspan="3"><strong>D2h/D4h/D7h/D8h</strong></td></tr>
+<tr><td colspan="4"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>395</td><td>480</td><td>588</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 400 V) [A]</td><td>435</td><td>528</td><td>647</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>361</td><td>443</td><td>535</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 460/480 V) [kVA]</td><td>397</td><td>487</td><td>589</td></tr>
+<tr><td>kVA continu (à 400 V) [kVA]</td><td>274</td><td>333</td><td>407</td></tr>
+<tr><td>kVA continu (à 460 V) [kVA]</td><td>288</td><td>353</td><td>426</td></tr>
+<tr><td>kVA continu (à 480 V) [kVA]</td><td>313</td><td>384</td><td>463</td></tr>
+<tr><td colspan="4"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>381</td><td>463</td><td>567</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>348</td><td>427</td><td>516</td></tr>
+<tr><td colspan="4"><strong>Nombre et taille de câbles maximum par phase</strong></td></tr>
+<tr><td>- secteur, moteur, frein et répartition de la charge mm² (AWG)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>Fusibles secteur externes max. [A]<sup>1)</sup></td><td>550</td><td>630</td><td>800</td></tr>
+<tr><td>Perte de puissance estimée à 400 V [W]<sup>2), 3)</sup></td><td>4116</td><td>5137</td><td>6674</td></tr>
+<tr><td>Perte de puissance estimée à 460 V [W]<sup>2), 3)</sup></td><td>3569</td><td>4566</td><td>5714</td></tr>
+<tr><td>Rendement<sup>3)</sup></td><td>0,98</td><td>0,98</td><td>0,98</td></tr>
+<tr><td>Fréquence de sortie [Hz]</td><td>0–590</td><td>0–590</td><td>0–590</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td>110 (230)</td><td>110 (230)</td><td>110 (230)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td>80 (176)</td><td>80 (176)</td><td>80 (176)</td></tr>
+</table>
+</div>
 
 **Tableau 7.2 Données électriques pour les boîtiers D2h/D4h/D7h/D8h, alimentation secteur 3 x 380–480 V CA**
 
@@ -80,43 +88,46 @@
 
 <span id="page-52"></span>
 
-|**VLT**<sup>®</sup>**HVAC Drive FC 102**|**N355**|**N400**|**N450**|
-|---|---|---|---|
-|**Surcharge normale**|**NO**|**NO**|**NO**|
-|(Surcharge normale (NO) = 110 % du courant pendant 60 s)||||
-|Sortie d’arbre typique à 400 V [kW]|355|400|450|
-|Sortie d’arbre typique à 460 V [HP]|500|600|600|
-|Sortie d’arbre typique à 480 V [kW]|400|500|530|
-|**Taille de boîtier**|E1h/E3h|E1h/E3h|E1h/E3h|
-|**Courant de sortie (triphasé)**||||
-|Continu (à 400 V) [A]|658|745|800|
-|Intermittent (surcharge 60 s) (à 400 V) [A]|724|820|880|
-|Continu (à 460/480 V) [A]|590|678|730|
-|Intermittent (surcharge 60 s) (à 460/480 V) [A]|649|746|803|
-|kVA continu (à 400 V) [kVA]|456|516|554|
-|kVA continu (à 460 V) [kVA]|470|540|582|
-|kVA continu (à 480 V) [kVA]|511|587|632|
-|**Courant d’entrée maximal**||||
-|Continu (à 400 V) [A]|634|718|771|
-|Continu (à 460/480 V) [A]|569|653|704|
-|**Nombre et taille de câbles maximum par phase (E1h)**||||
-|- Secteur et moteur sans frein [mm² (AWG)]|5 x 240 (5 x 500 mcm)|5 x 240 (5 x 500<br>mcm)|5 x 240 (5 x 500<br>mcm)|
-|- Secteur et moteur avec frein [mm² (AWG)]|4 x 240 (4 x 500 mcm)|4 x 240 (4 x 500<br>mcm)|4 x 240 (4 x 500<br>mcm)|
-|- Freinage ou régénération [mm² (AWG)]|2 x 185 (2 x 350 mcm)|2 x 185<br>(2 x 350 mcm)|2 x 185<br>(2 x 350 mcm)|
-|**Nombre et taille de câbles maximum par phase (E3h)**||||
-|- Secteur et moteur [mm² (AWG)]|6 x 240 (6 x 500 mcm)|6 x 240 (6 x 500<br>mcm)|6 x 240 (6 x 500<br>mcm)|
-|- Frein [mm² (AWG)]|2 x 185 (2 x 350 mcm)|2 x 185<br>(2 x 350 mcm)|2 x 185<br>(2 x 350 mcm)|
-|- Répartition de la charge ou régénération [mm² (AWG)]|4 x 185 (4 x 350 mcm)|4 x 185<br>(4 x 350 mcm)|4 x 185<br>(4 x 350 mcm)|
-|Fusibles secteur externes max. [A]<sup>1)</sup>|800|800|800|
-|Perte de puissance estimée à 400 V [W]<sup>2), 3)</sup>|6928|8036|8783|
-|Perte de puissance estimée à 460 V [W]<sup>2), 3)</sup>|5910|6933|7969|
-|Rendement<sup>3)</sup>|0,98|0,98|0,98|
-|Fréquence de sortie|0–590 Hz|0–590 Hz|0–590 Hz|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (230)|110 (230)|110 (230)|
-|Arrêt surtempérature carte de commande [°C (°F)]|80 (176)|80 (176)|80 (176)|
-|Arrêt surtempérature carte de puissance [°C (°F)]|85 (185)|85 (185)|85 (185)|
-|Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]|85 (185)|85 (185)|85 (185)|
-|Arrêt surtempérature carte d’appel active [°C (°F)]|85 (185)|85 (185)|85 (185)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>VLT</strong><sup>®</sup> <strong>HVAC Drive FC 102</strong></th><th><strong>N355</strong></th><th><strong>N400</strong></th><th><strong>N450</strong></th></tr>
+<tr><td><strong>Surcharge normale</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>(Surcharge normale (NO) = 110 % du courant pendant 60 s)</td><td></td><td></td><td></td></tr>
+<tr><td>Sortie d’arbre typique à 400 V [kW]</td><td>355</td><td>400</td><td>450</td></tr>
+<tr><td>Sortie d’arbre typique à 460 V [HP]</td><td>500</td><td>600</td><td>600</td></tr>
+<tr><td>Sortie d’arbre typique à 480 V [kW]</td><td>400</td><td>500</td><td>530</td></tr>
+<tr><td><strong>Taille de boîtier</strong></td><td>E1h/E3h</td><td>E1h/E3h</td><td>E1h/E3h</td></tr>
+<tr><td colspan="4"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>658</td><td>745</td><td>800</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 400 V) [A]</td><td>724</td><td>820</td><td>880</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>590</td><td>678</td><td>730</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 460/480 V) [A]</td><td>649</td><td>746</td><td>803</td></tr>
+<tr><td>kVA continu (à 400 V) [kVA]</td><td>456</td><td>516</td><td>554</td></tr>
+<tr><td>kVA continu (à 460 V) [kVA]</td><td>470</td><td>540</td><td>582</td></tr>
+<tr><td>kVA continu (à 480 V) [kVA]</td><td>511</td><td>587</td><td>632</td></tr>
+<tr><td colspan="4"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>634</td><td>718</td><td>771</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>569</td><td>653</td><td>704</td></tr>
+<tr><td colspan="4"><strong>Nombre et taille de câbles maximum par phase (E1h)</strong></td></tr>
+<tr><td>- Secteur et moteur sans frein [mm² (AWG)]</td><td>5 x 240 (5 x 500 mcm)</td><td>5 x 240 (5 x 500 mcm)</td><td>5 x 240 (5 x 500 mcm)</td></tr>
+<tr><td>- Secteur et moteur avec frein [mm² (AWG)]</td><td>4 x 240 (4 x 500 mcm)</td><td>4 x 240 (4 x 500 mcm)</td><td>4 x 240 (4 x 500 mcm)</td></tr>
+<tr><td>- Freinage ou régénération [mm² (AWG)]</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185<br>(2 x 350 mcm)</td><td>2 x 185<br>(2 x 350 mcm)</td></tr>
+<tr><td colspan="4"><strong>Nombre et taille de câbles maximum par phase (E3h)</strong></td></tr>
+<tr><td>- Secteur et moteur [mm² (AWG)]</td><td>6 x 240 (6 x 500 mcm)</td><td>6 x 240 (6 x 500 mcm)</td><td>6 x 240 (6 x 500 mcm)</td></tr>
+<tr><td>- Frein [mm² (AWG)]</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185<br>(2 x 350 mcm)</td><td>2 x 185<br>(2 x 350 mcm)</td></tr>
+<tr><td>- Répartition de la charge ou régénération [mm² (AWG)]</td><td>4 x 185 (4 x 350 mcm)</td><td>4 x 185<br>(4 x 350 mcm)</td><td>4 x 185<br>(4 x 350 mcm)</td></tr>
+<tr><td>Fusibles secteur externes max. [A]<sup>1)</sup></td><td>800</td><td>800</td><td>800</td></tr>
+<tr><td>Perte de puissance estimée à 400 V [W]<sup>2), 3)</sup></td><td>6928</td><td>8036</td><td>8783</td></tr>
+<tr><td>Perte de puissance estimée à 460 V [W]<sup>2), 3)</sup></td><td>5910</td><td>6933</td><td>7969</td></tr>
+<tr><td>Rendement<sup>3)</sup></td><td>0,98</td><td>0,98</td><td>0,98</td></tr>
+<tr><td>Fréquence de sortie</td><td>0–590 Hz</td><td>0–590 Hz</td><td>0–590 Hz</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td>110 (230)</td><td>110 (230)</td><td>110 (230)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td>80 (176)</td><td>80 (176)</td><td>80 (176)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte d’appel active [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td></tr>
+</table>
+</div>
 
 **Tableau 7.3 Données électriques pour les boîtiers E1h/E3h, alimentation secteur 3 x 380–480 V CA**
 
@@ -130,43 +141,46 @@
 
 #### Spécifications
 
-|**VLT**<sup>®</sup>**HVAC Drive FC 102**|**N500**|**N560**|
-|---|---|---|
-|**Surcharge normale**|**NO**|**NO**|
-|(Surcharge normale (NO) = 110 % du courant pendant 60 s)|||
-|Sortie d’arbre typique à 400 V [kW]|500|560|
-|Sortie d’arbre typique à 460 V [HP]|650|750|
-|Sortie d’arbre typique à 480 V [kW]|560|630|
-|**Taille de boîtier**|E2h/E4h|E2h/E4h|
-|**Courant de sortie (triphasé)**|||
-|Continu (à 400 V) [A]|880|990|
-|Intermittent (surcharge 60 s) (à 400 V) [A]|968|1089|
-|Continu (à 460/480 V) [A]|780|890|
-|Intermittent (surcharge 60 s) (à 460/480 V) [A]|858|979|
-|kVA continu (à 400 V) [kVA]|610|686|
-|kVA continu (à 460 V) [kVA]|621|709|
-|kVA continu (à 480 V) [kVA]|675|771|
-|**Courant d’entrée maximal**|||
-|Continu (à 400 V) [A]|848|954|
-|Continu (à 460/480 V) [A]|752|848|
-|**Nombre et taille de câbles maximum par phase (E2h)**|||
-|- Secteur et moteur sans frein [mm² (AWG)]|6 x 240 (6 x 500 mcm)|6 x 240 (6 x 500 mcm)|
-|- Secteur et moteur avec frein [mm² (AWG)]|5 x 240 (5 x 500 mcm)|5 x 240 (5 x 500 mcm)|
-|- Freinage ou régénération [mm² (AWG)]|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|**Nombre et taille de câbles maximum par phase (E4h)**|||
-|- Secteur et moteur [mm² (AWG)]|6 x 240 (6 x 500 mcm)|6 x 240 (6 x 500 mcm)|
-|- Frein [mm² (AWG)]|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|- Répartition de la charge ou régénération [mm² (AWG)]|4 x 185 (4 x 350 mcm)|4 x 185 (4 x 350 mcm)|
-|Fusibles secteur externes max. [A]<sup>1)</sup>|1200|1200|
-|Perte de puissance estimée à 400 V [W]<sup>2), 3)</sup>|9473|11102|
-|Perte de puissance estimée à 460 V [W]<sup>2), 3)</sup>|7809|9236|
-|Rendement<sup>3)</sup>|0,98|0,98|
-|Fréquence de sortie|0–590 Hz|0–590 Hz|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (230)|100 (212)|
-|Arrêt surtempérature carte de commande [°C (°F)]|80 (176)|80 (176)|
-|Arrêt surtempérature carte de puissance [°C (°F)]|85 (185)|85 (185)|
-|Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]|85 (185)|85 (185)|
-|Arrêt surtempérature carte d’appel active [°C (°F)]|85 (185)|85 (185)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>VLT</strong><sup>®</sup> <strong>HVAC Drive FC 102</strong></th><th><strong>N500</strong></th><th><strong>N560</strong></th></tr>
+<tr><td><strong>Surcharge normale</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>(Surcharge normale (NO) = 110 % du courant pendant 60 s)</td><td></td><td></td></tr>
+<tr><td>Sortie d’arbre typique à 400 V [kW]</td><td>500</td><td>560</td></tr>
+<tr><td>Sortie d’arbre typique à 460 V [HP]</td><td>650</td><td>750</td></tr>
+<tr><td>Sortie d’arbre typique à 480 V [kW]</td><td>560</td><td>630</td></tr>
+<tr><td><strong>Taille de boîtier</strong></td><td>E2h/E4h</td><td>E2h/E4h</td></tr>
+<tr><td colspan="3"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>880</td><td>990</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 400 V) [A]</td><td>968</td><td>1089</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>780</td><td>890</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 460/480 V) [A]</td><td>858</td><td>979</td></tr>
+<tr><td>kVA continu (à 400 V) [kVA]</td><td>610</td><td>686</td></tr>
+<tr><td>kVA continu (à 460 V) [kVA]</td><td>621</td><td>709</td></tr>
+<tr><td>kVA continu (à 480 V) [kVA]</td><td>675</td><td>771</td></tr>
+<tr><td colspan="3"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 400 V) [A]</td><td>848</td><td>954</td></tr>
+<tr><td>Continu (à 460/480 V) [A]</td><td>752</td><td>848</td></tr>
+<tr><td colspan="3"><strong>Nombre et taille de câbles maximum par phase (E2h)</strong></td></tr>
+<tr><td>- Secteur et moteur sans frein [mm² (AWG)]</td><td>6 x 240 (6 x 500 mcm)</td><td>6 x 240 (6 x 500 mcm)</td></tr>
+<tr><td>- Secteur et moteur avec frein [mm² (AWG)]</td><td>5 x 240 (5 x 500 mcm)</td><td>5 x 240 (5 x 500 mcm)</td></tr>
+<tr><td>- Freinage ou régénération [mm² (AWG)]</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td colspan="3"><strong>Nombre et taille de câbles maximum par phase (E4h)</strong></td></tr>
+<tr><td>- Secteur et moteur [mm² (AWG)]</td><td>6 x 240 (6 x 500 mcm)</td><td>6 x 240 (6 x 500 mcm)</td></tr>
+<tr><td>- Frein [mm² (AWG)]</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>- Répartition de la charge ou régénération [mm² (AWG)]</td><td>4 x 185 (4 x 350 mcm)</td><td>4 x 185 (4 x 350 mcm)</td></tr>
+<tr><td>Fusibles secteur externes max. [A]<sup>1)</sup></td><td>1200</td><td>1200</td></tr>
+<tr><td>Perte de puissance estimée à 400 V [W]<sup>2), 3)</sup></td><td>9473</td><td>11102</td></tr>
+<tr><td>Perte de puissance estimée à 460 V [W]<sup>2), 3)</sup></td><td>7809</td><td>9236</td></tr>
+<tr><td>Rendement<sup>3)</sup></td><td>0,98</td><td>0,98</td></tr>
+<tr><td>Fréquence de sortie</td><td>0–590 Hz</td><td>0–590 Hz</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td>110 (230)</td><td>100 (212)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td>80 (176)</td><td>80 (176)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte d’appel active [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td></tr>
+</table>
+</div>
 
 **Tableau 7.4 Données électriques pour les boîtiers E2h/E4h, alimentation secteur 3 x 380–480 V CA**
 
@@ -180,33 +194,37 @@
 
 ## 7.2 Données électriques, 525–690 V
 
-|**VLT**<sup>®</sup>**HVAC Drive FC 102**|**N75K**|**N90K**|**N110K**|**N132**|**N160**|
-|---|---|---|---|---|---|
-|**Surcharge normale**<br>(Surcharge normale (NO) = 110 % du courant pendant 60 s)|**NO**|**NO**|**NO**|**NO**|**NO**|
-|Sortie d’arbre typique à 525 V [kW]|55|75|90|110|132|
-|Sortie d’arbre typique à 575 V [HP]|75|100|125|150|200|
-|Sortie d’arbre typique à 690 V [kW]|75|90|110|132|160|
-|**Taille de boîtier**||**D**|**1h/D3h/D5h/D**|**6h**||
-|**Courant de sortie (triphasé)**||||||
-|Continu (à 525 V) [A]|90|113|137|162|201|
-|Intermittent (surcharge 60 s) (à 525 V) [A]|99|124|151|178|221|
-|Continu (à 575/690 V) [A]|86|108|131|155|192|
-|Intermittent (surcharge 60 s) (à 575/690 V) [A]|95|119|144|171|211|
-|kVA continu (à 525 V) [kVA]|82|103|125|147|183|
-|kVA continu (à 575 V) [kVA]|86|108|131|154|191|
-|kVA continu (à 690 V) [kVA]|103|129|157|185|230|
-|**Courant d’entrée maximal**||||||
-|Continu (à 525 V) [A]|87|109|132|156|193|
-|Continu (à 575/690 V)|83|104|126|149|185|
-|**Nombre et taille de câbles maximum par phase**||||||
-|- secteur, moteur, frein et répartition de la charge mm² (AWG)|2 x 95 (2 x<br>3/0)|2 x 95 (2 x<br>3/0)|2 x 95 (2 x<br>3/0)|2 x 95 (2 x<br>3/0)|2 x 95 (2 x<br>3/0)|
-|Fusibles secteur externes max. [A]<sup>1)</sup>|160|315|315|315|315|
-|Perte de puissance estimée à 575 V [W]<sup>2), 3)</sup>|1162|1428|1740|2101|2649|
-|Perte de puissance estimée à 690 V [W]<sup>2), 3)</sup>|1204|1477|1798|2167|2740|
-|Rendement<sup>3)</sup>|0,98|0,98|0,98|0,98|0,98|
-|Fréquence de sortie [Hz]|0–590|0–590|0–590|0–590|0–590|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (230)|110 (230)|110 (230)|110 (230)|110 (230)|
-|Arrêt surtempérature carte de commande [°C (°F)]|75 (167)|75 (167)|75 (167)|75 (167)|75 (167)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>VLT</strong><sup>®</sup> <strong>HVAC Drive FC 102</strong></th><th><strong>N75K</strong></th><th><strong>N90K</strong></th><th><strong>N110K</strong></th><th><strong>N132</strong></th><th><strong>N160</strong></th></tr>
+<tr><td><strong>Surcharge normale</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>(Surcharge normale (NO) = 110 % du courant pendant 60 s)</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Sortie d’arbre typique à 525 V [kW]</td><td>55</td><td>75</td><td>90</td><td>110</td><td>132</td></tr>
+<tr><td>Sortie d’arbre typique à 575 V [HP]</td><td>75</td><td>100</td><td>125</td><td>150</td><td>200</td></tr>
+<tr><td>Sortie d’arbre typique à 690 V [kW]</td><td>75</td><td>90</td><td>110</td><td>132</td><td>160</td></tr>
+<tr><td><strong>Taille de boîtier</strong></td><td colspan="5"><strong>D1h/D3h/D5h/D6h</strong></td></tr>
+<tr><td colspan="6"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>90</td><td>113</td><td>137</td><td>162</td><td>201</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 525 V) [A]</td><td>99</td><td>124</td><td>151</td><td>178</td><td>221</td></tr>
+<tr><td>Continu (à 575/690 V) [A]</td><td>86</td><td>108</td><td>131</td><td>155</td><td>192</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 575/690 V) [A]</td><td>95</td><td>119</td><td>144</td><td>171</td><td>211</td></tr>
+<tr><td>kVA continu (à 525 V) [kVA]</td><td>82</td><td>103</td><td>125</td><td>147</td><td>183</td></tr>
+<tr><td>kVA continu (à 575 V) [kVA]</td><td>86</td><td>108</td><td>131</td><td>154</td><td>191</td></tr>
+<tr><td>kVA continu (à 690 V) [kVA]</td><td>103</td><td>129</td><td>157</td><td>185</td><td>230</td></tr>
+<tr><td colspan="6"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>87</td><td>109</td><td>132</td><td>156</td><td>193</td></tr>
+<tr><td>Continu (à 575/690 V)</td><td>83</td><td>104</td><td>126</td><td>149</td><td>185</td></tr>
+<tr><td colspan="6"><strong>Nombre et taille de câbles maximum par phase</strong></td></tr>
+<tr><td>- secteur, moteur, frein et répartition de la charge mm² (AWG)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td><td>2 x 95 (2 x 3/0)</td></tr>
+<tr><td>Fusibles secteur externes max. [A]<sup>1)</sup></td><td>160</td><td>315</td><td>315</td><td>315</td><td>315</td></tr>
+<tr><td>Perte de puissance estimée à 575 V [W]<sup>2), 3)</sup></td><td>1162</td><td>1428</td><td>1740</td><td>2101</td><td>2649</td></tr>
+<tr><td>Perte de puissance estimée à 690 V [W]<sup>2), 3)</sup></td><td>1204</td><td>1477</td><td>1798</td><td>2167</td><td>2740</td></tr>
+<tr><td>Rendement<sup>3)</sup></td><td>0,98</td><td>0,98</td><td>0,98</td><td>0,98</td><td>0,98</td></tr>
+<tr><td>Fréquence de sortie [Hz]</td><td>0–590</td><td>0–590</td><td>0–590</td><td>0–590</td><td>0–590</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td>110 (230)</td><td>110 (230)</td><td>110 (230)</td><td>110 (230)</td><td>110 (230)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td>75 (167)</td><td>75 (167)</td><td>75 (167)</td><td>75 (167)</td><td>75 (167)</td></tr>
+</table>
+</div>
 
 **Tableau 7.5 Données électriques pour les boîtiers D1h/D3h/D5h/D6h, alimentation secteur 3 x 525–690 V CA**
 
@@ -218,33 +236,37 @@
 
 <span id="page-55"></span>
 
-|**VLT**<sup>®</sup>**HVAC Drive FC 102**|**N200**|**N250**|**N315**|**N400**|
-|---|---|---|---|---|
-|**Surcharge élevée/normale**<br>(Surcharge normale (NO) = 110 % du courant pendant 60 s)|**NO**|**NO**|**NO**|**NO**|
-|Sortie d’arbre typique à 525 V [kW]|160|200|250|315|
-|Sortie d’arbre typique à 575 V [HP]|250|300|350|400|
-|Sortie d’arbre typique à 690 V [kW]|200|250|315|400|
-|**Taille de boîtier**||**D2h/D4h/**|**D7h/D8h**||
-|**Courant de sortie (triphasé)**|||||
-|Continu (à 525 V) [A]|253|303|360|418|
-|Intermittent (surcharge 60 s) (à 525 V) [A]|278|333|396|460|
-|Continu (à 575/690 V) [A]|242|290|344|400|
-|Intermittent (surcharge 60 s) (à 575/690 V) [A]|266|219|378|440|
-|kVA continu (à 525 V) [kVA]|230|276|327|380|
-|kVA continu (à 575 V) [kVA]|241|289|343|398|
-|kVA continu (à 690 V) [kVA]|289|347|411|478|
-|**Courant d’entrée maximal**|||||
-|Continu (à 525 V) [A]|244|292|347|403|
-|Continu (à 575/690 V)|233|279|332|385|
-|**Nombre et taille de câbles maximum par phase**|||||
-|- secteur, moteur, frein et répartition de la charge mm² (AWG)|2 x 185 (2 x<br>350)|2 x 185 (2 x<br>350)|2 x 185 (2 x<br>350)|2 x 185 (2 x<br>350)|
-|Fusibles secteur externes max. [A]<sup>1)</sup>|550|550|550|550|
-|Perte de puissance estimée à 575 V [W]<sup>2), 3)</sup>|3074|3723|4465|5028|
-|Perte de puissance estimée à 690 V [W]<sup>2), 3)</sup>|3175|3851|4614|5155|
-|Rendement<sup>3)</sup>|0,98|0,98|0,98|0,98|
-|Fréquence de sortie [Hz]|0–590|0–590|0–590|0–590|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (230)|110 (230)|110 (230)|110 (230)|
-|Arrêt surtempérature carte de commande [°C (°F)]|80 (176)|80 (176)|80 (176)|80 (176)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>VLT</strong><sup>®</sup> <strong>HVAC Drive FC 102</strong></th><th><strong>N200</strong></th><th><strong>N250</strong></th><th><strong>N315</strong></th><th><strong>N400</strong></th></tr>
+<tr><td><strong>Surcharge élevée/normale</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>(Surcharge normale (NO) = 110 % du courant pendant 60 s)</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Sortie d’arbre typique à 525 V [kW]</td><td>160</td><td>200</td><td>250</td><td>315</td></tr>
+<tr><td>Sortie d’arbre typique à 575 V [HP]</td><td>250</td><td>300</td><td>350</td><td>400</td></tr>
+<tr><td>Sortie d’arbre typique à 690 V [kW]</td><td>200</td><td>250</td><td>315</td><td>400</td></tr>
+<tr><td><strong>Taille de boîtier</strong></td><td colspan="4"><strong>D2h/D4h/D7h/D8h</strong></td></tr>
+<tr><td colspan="5"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>253</td><td>303</td><td>360</td><td>418</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 525 V) [A]</td><td>278</td><td>333</td><td>396</td><td>460</td></tr>
+<tr><td>Continu (à 575/690 V) [A]</td><td>242</td><td>290</td><td>344</td><td>400</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 575/690 V) [A]</td><td>266</td><td>219</td><td>378</td><td>440</td></tr>
+<tr><td>kVA continu (à 525 V) [kVA]</td><td>230</td><td>276</td><td>327</td><td>380</td></tr>
+<tr><td>kVA continu (à 575 V) [kVA]</td><td>241</td><td>289</td><td>343</td><td>398</td></tr>
+<tr><td>kVA continu (à 690 V) [kVA]</td><td>289</td><td>347</td><td>411</td><td>478</td></tr>
+<tr><td colspan="5"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>244</td><td>292</td><td>347</td><td>403</td></tr>
+<tr><td>Continu (à 575/690 V)</td><td>233</td><td>279</td><td>332</td><td>385</td></tr>
+<tr><td colspan="5"><strong>Nombre et taille de câbles maximum par phase</strong></td></tr>
+<tr><td>- secteur, moteur, frein et répartition de la charge mm² (AWG)</td><td>2 x 185 (2 x 350)</td><td>2 x 185 (2 x 350)</td><td>2 x 185 (2 x 350)</td><td>2 x 185 (2 x 350)</td></tr>
+<tr><td>Fusibles secteur externes max. [A]<sup>1)</sup></td><td>550</td><td>550</td><td>550</td><td>550</td></tr>
+<tr><td>Perte de puissance estimée à 575 V [W]<sup>2), 3)</sup></td><td>3074</td><td>3723</td><td>4465</td><td>5028</td></tr>
+<tr><td>Perte de puissance estimée à 690 V [W]<sup>2), 3)</sup></td><td>3175</td><td>3851</td><td>4614</td><td>5155</td></tr>
+<tr><td>Rendement<sup>3)</sup></td><td>0,98</td><td>0,98</td><td>0,98</td><td>0,98</td></tr>
+<tr><td>Fréquence de sortie [Hz]</td><td>0–590</td><td>0–590</td><td>0–590</td><td>0–590</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td>110 (230)</td><td>110 (230)</td><td>110 (230)</td><td>110 (230)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td>80 (176)</td><td>80 (176)</td><td>80 (176)</td><td>80 (176)</td></tr>
+</table>
+</div>
 
 **Tableau 7.6 Données électriques pour les boîtiers D2h/D4h/D7h/D8h, alimentation secteur 3 x 525–690 V CA**
 
@@ -258,44 +280,46 @@
 
 #### VLT<sup>®</sup> HVAC Drive FC 102
 
-|**VLT**<sup>®</sup>**HVAC Drive FC 102**|**N450**|**N500**|**N560**|**N630**|
-|---|---|---|---|---|
-|**Surcharge normale**|**NO**|**NO**|**NO**|**NO**|
-|(Surcharge normale (NO) = 110 % du courant pendant 60 s)|||||
-|Sortie d’arbre typique à 525 V [kW]|355|400|450|500|
-|Sortie d’arbre typique à 575 V [HP]|450|500|600|650|
-|Sortie d’arbre typique à 690 V [kW]|450|500|560|630|
-|**Taille de boîtier**|E1h/E3h|E1h/E3h|E1h/E3h|E1h/E3h|
-|**Courant de sortie (triphasé)**|||||
-|Continu (à 525 V) [A]|470|523|596|630|
-|Intermittent (surcharge 60 s) (à 525 V) [A]|517|575|656|693|
-|Continu (à 575/690 V) [A]|450|500|570|630|
-|Intermittent (surcharge 60 s) (à 575/690 V) [A]|495|550|627|693|
-|kVA continu (à 525 V) [kVA]|448|498|568|600|
-|kVA continu (à 575 V) [kVA]|448|498|568|627|
-|kVA continu (à 690 V) [kVA]|538|598|681|753|
-|**Courant d’entrée maximal**|||||
-|Continu (à 525 V) [A]|453|504|574|607|
-|Continu (à 575/690 V) [A]|434|482|549|607|
-|**Nombre et taille de câbles maximum par phase (E1h)**|||||
-|- Secteur et moteur sans frein [mm² (AWG)]|5 x 240 (5 x 500<br>mcm)|5 x 240 (5 x 500<br>mcm)|5 x 240 (5 x 500<br>mcm)|6 x 240 (6 x 500<br>mcm)|
-|- Secteur et moteur avec frein [mm² (AWG)]|4 x 240 (4 x 500<br>mcm)|4 x 240 (4 x 500<br>mcm)|4 x 240 (4 x 500<br>mcm)|5 x 240 (5 x 500<br>mcm)|
-|- Fi  éééti [² (AWG)]|2 x 185|2 x 185|2 x 185|2 x 185|
-|renage ou rgnraon mm|(2 x 350 mcm)|(2 x 350 mcm)|(2 x 350 mcm)|(2 x 350 mcm)|
-|**Nombre et taille de câbles maximum par phase (E3h)**|||||
-|- Secteur et moteur [mm² (AWG)]|6 x 240 (6 x 500<br>mcm)|6 x 240 (6 x 500<br>mcm)|6 x 240 (6 x 500<br>mcm)|6 x 240 (6 x 500<br>mcm)|
-|- Frein [mm² (AWG)]|2 x 185<br>(2 x 350 mcm)|2 x 185<br>(2 x 350 mcm)|2 x 185<br>(2 x 350 mcm)|2 x 185<br>(2 x 350 mcm)|
-|- Répartition de la charge ou régénération [mm² (AWG)]|4 x 185<br>(4 x 350 mcm)|4 x 185<br>(4 x 350 mcm)|4 x 185<br>(4 x 350 mcm)|4 x 185<br>(4 x 350 mcm)|
-|Fusibles secteur externes max. [A]<sup>1)</sup>|800|800|800|800|
-|Perte de puissance estimée à 600 V [W]<sup>2), 3)</sup>|6062|6879|8076|9208|
-|Perte de puissance estimée à 690 V [W]<sup>2), 3)</sup>|5939|6715|7852|8921|
-|Rendement<sup>3)</sup>|0,98|0,98|0,98|0,98|
-|Fréquence de sortie [Hz]|0–500|0–500|0–500|0–500|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (230)|110 (230)|110 (230)|110 (230)|
-|Arrêt surtempérature carte de commande [°C (°F)]|80 (176)|80 (176)|80 (176)|80 (176)|
-|Arrêt surtempérature carte de puissance [°C (°F)]|85 (185)|85 (185)|85 (185)|85 (185)|
-|Arrêt surtempérature carte de puissance du ventilateur [°C<br>(°F)]|85 (185)|85 (185)|85 (185)|85 (185)|
-|Arrêt surtempérature carte d’appel active [°C (°F)]|85 (185)|85 (185)|85 (185)|85 (185)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>VLT</strong><sup>®</sup> <strong>HVAC Drive FC 102</strong></th><th><strong>N450</strong></th><th><strong>N500</strong></th><th><strong>N560</strong></th><th><strong>N630</strong></th></tr>
+<tr><td><strong>Surcharge normale</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>(Surcharge normale (NO) = 110 % du courant pendant 60 s)</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>Sortie d’arbre typique à 525 V [kW]</td><td>355</td><td>400</td><td>450</td><td>500</td></tr>
+<tr><td>Sortie d’arbre typique à 575 V [HP]</td><td>450</td><td>500</td><td>600</td><td>650</td></tr>
+<tr><td>Sortie d’arbre typique à 690 V [kW]</td><td>450</td><td>500</td><td>560</td><td>630</td></tr>
+<tr><td><strong>Taille de boîtier</strong></td><td>E1h/E3h</td><td>E1h/E3h</td><td>E1h/E3h</td><td>E1h/E3h</td></tr>
+<tr><td colspan="5"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>470</td><td>523</td><td>596</td><td>630</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 525 V) [A]</td><td>517</td><td>575</td><td>656</td><td>693</td></tr>
+<tr><td>Continu (à 575/690 V) [A]</td><td>450</td><td>500</td><td>570</td><td>630</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 575/690 V) [A]</td><td>495</td><td>550</td><td>627</td><td>693</td></tr>
+<tr><td>kVA continu (à 525 V) [kVA]</td><td>448</td><td>498</td><td>568</td><td>600</td></tr>
+<tr><td>kVA continu (à 575 V) [kVA]</td><td>448</td><td>498</td><td>568</td><td>627</td></tr>
+<tr><td>kVA continu (à 690 V) [kVA]</td><td>538</td><td>598</td><td>681</td><td>753</td></tr>
+<tr><td colspan="5"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>453</td><td>504</td><td>574</td><td>607</td></tr>
+<tr><td>Continu (à 575/690 V) [A]</td><td>434</td><td>482</td><td>549</td><td>607</td></tr>
+<tr><td colspan="5"><strong>Nombre et taille de câbles maximum par phase (E1h)</strong></td></tr>
+<tr><td>- Secteur et moteur sans frein [mm² (AWG)]</td><td>5 x 240 (5 x 500 mcm)</td><td>5 x 240 (5 x 500 mcm)</td><td>5 x 240 (5 x 500 mcm)</td><td>6 x 240 (6 x 500 mcm)</td></tr>
+<tr><td>- Secteur et moteur avec frein [mm² (AWG)]</td><td>4 x 240 (4 x 500 mcm)</td><td>4 x 240 (4 x 500 mcm)</td><td>4 x 240 (4 x 500 mcm)</td><td>5 x 240 (5 x 500 mcm)</td></tr>
+<tr><td>- Freinage ou régénération [mm² (AWG)]</td><td>2 x 185<br>(2 x 350 mcm)</td><td>2 x 185<br>(2 x 350 mcm)</td><td>2 x 185<br>(2 x 350 mcm)</td><td>2 x 185<br>(2 x 350 mcm)</td></tr>
+<tr><td colspan="5"><strong>Nombre et taille de câbles maximum par phase (E3h)</strong></td></tr>
+<tr><td>- Secteur et moteur [mm² (AWG)]</td><td>6 x 240 (6 x 500 mcm)</td><td>6 x 240 (6 x 500 mcm)</td><td>6 x 240 (6 x 500 mcm)</td><td>6 x 240 (6 x 500 mcm)</td></tr>
+<tr><td>- Frein [mm² (AWG)]</td><td>2 x 185<br>(2 x 350 mcm)</td><td>2 x 185<br>(2 x 350 mcm)</td><td>2 x 185<br>(2 x 350 mcm)</td><td>2 x 185<br>(2 x 350 mcm)</td></tr>
+<tr><td>- Répartition de la charge ou régénération [mm² (AWG)]</td><td>4 x 185<br>(4 x 350 mcm)</td><td>4 x 185<br>(4 x 350 mcm)</td><td>4 x 185<br>(4 x 350 mcm)</td><td>4 x 185<br>(4 x 350 mcm)</td></tr>
+<tr><td>Fusibles secteur externes max. [A]<sup>1)</sup></td><td>800</td><td>800</td><td>800</td><td>800</td></tr>
+<tr><td>Perte de puissance estimée à 600 V [W]<sup>2), 3)</sup></td><td>6062</td><td>6879</td><td>8076</td><td>9208</td></tr>
+<tr><td>Perte de puissance estimée à 690 V [W]<sup>2), 3)</sup></td><td>5939</td><td>6715</td><td>7852</td><td>8921</td></tr>
+<tr><td>Rendement<sup>3)</sup></td><td>0,98</td><td>0,98</td><td>0,98</td><td>0,98</td></tr>
+<tr><td>Fréquence de sortie [Hz]</td><td>0–500</td><td>0–500</td><td>0–500</td><td>0–500</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td>110 (230)</td><td>110 (230)</td><td>110 (230)</td><td>110 (230)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td>80 (176)</td><td>80 (176)</td><td>80 (176)</td><td>80 (176)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte d’appel active [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td><td>85 (185)</td></tr>
+</table>
+</div>
 
 **Tableau 7.7 Données électriques pour les boîtiers E1h/E3h, alimentation secteur 3 x 525–690 V CA**
 
@@ -307,43 +331,46 @@
 
 3) Mesuré avec des câbles de moteur blindés de 5 m (16,4 pi) à la charge et à la fréquence nominales. Rendement mesuré au courant nominal. Pour la classe d’efficacité énergétique, voir le chapitre 7.5 Conditions ambiantes. Pour connaître les pertes de charge partielles, voir [drives.danfoss.com/knowledge-center/energy-efficiency-directive/#/.](http://drives.danfoss.com/knowledge-center/energy-efficiency-directive/#/)
 
-|**VLT**<sup>®</sup>**HVAC Drive FC 102**|**N710**|**N800**|
-|---|---|---|
-|**Surcharge normale**|**NO**|**NO**|
-|(Surcharge normale (NO) = 110 % du courant pendant 60 s)|||
-|Sortie d’arbre typique à 525 V [kW]|560|670|
-|Sortie d’arbre typique à 575 V [HP]|750|950|
-|Sortie d’arbre typique à 690 V [kW]|710|800|
-|**Taille de boîtier**|E2h/E4h|E2h/E4h|
-|**Courant de sortie (triphasé)**|||
-|Continu (à 525 V) [A]|763|889|
-|Intermittent (surcharge 60 s) (à 525 V) [A]|839|978|
-|Continu (à 575/690 V) [A]|730|850|
-|Intermittent (surcharge 60 s) (à 575/690 V) [A]|803|935|
-|kVA continu (à 525 V) [kVA]|727|847|
-|kVA continu (à 575 V) [kVA]|727|847|
-|kVA continu (à 690 V) [kVA]|872|1016|
-|**Courant d’entrée maximal**|||
-|Continu (à 525 V) [A]|735|857|
-|Continu (à 575/690 V) [A]|704|819|
-|**Nombre et taille de câbles maximum par phase (E2h)**|||
-|- Secteur et moteur sans frein [mm² (AWG)]|6 x 240 (6 x 500 mcm)|6 x 240 (6 x 500 mcm)|
-|- Secteur et moteur avec frein [mm² (AWG)]|5 x 240 (5 x 500 mcm)|5 x 240 (5 x 500 mcm)|
-|- Freinage ou régénération [mm² (AWG)]|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|**Nombre et taille de câbles maximum par phase (E4h)**|||
-|- Secteur et moteur [mm² (AWG)]|6 x 240 (6 x 500 mcm)|6 x 240 (6 x 500 mcm)|
-|- Frein [mm² (AWG)]|2 x 185 (2 x 350 mcm)|2 x 185 (2 x 350 mcm)|
-|- Répartition de la charge ou régénération [mm² (AWG)]|4 x 185 (4 x 350 mcm)|4 x 185 (4 x 350 mcm)|
-|Fusibles secteur externes max. [A]<sup>1)</sup>|1200|1200|
-|Perte de puissance estimée à 600 V [W]<sup>2), 3)</sup>|10346|12723|
-|Perte de puissance estimée à 690 V [W]<sup>2), 3)</sup>|10066|12321|
-|Rendement<sup>3)</sup>|0,98|0,98|
-|Fréquence de sortie [Hz]|0–500|0–500|
-|Arrêt surtempérature radiateur [°C (°F)]|110 (230)|110 (230)|
-|Arrêt surtempérature carte de commande [°C (°F)]|80 (176)|80 (176)|
-|Arrêt surtempérature carte de puissance [°C (°F)]|85 (185)|85 (185)|
-|Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]|85 (185)|85 (185)|
-|Arrêt surtempérature carte d’appel active [°C (°F)]|85 (185)|85 (185)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>VLT</strong><sup>®</sup> <strong>HVAC Drive FC 102</strong></th><th><strong>N710</strong></th><th><strong>N800</strong></th></tr>
+<tr><td><strong>Surcharge normale</strong></td><td><strong>NO</strong></td><td><strong>NO</strong></td></tr>
+<tr><td>(Surcharge normale (NO) = 110 % du courant pendant 60 s)</td><td></td><td></td></tr>
+<tr><td>Sortie d’arbre typique à 525 V [kW]</td><td>560</td><td>670</td></tr>
+<tr><td>Sortie d’arbre typique à 575 V [HP]</td><td>750</td><td>950</td></tr>
+<tr><td>Sortie d’arbre typique à 690 V [kW]</td><td>710</td><td>800</td></tr>
+<tr><td><strong>Taille de boîtier</strong></td><td>E2h/E4h</td><td>E2h/E4h</td></tr>
+<tr><td colspan="3"><strong>Courant de sortie (triphasé)</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>763</td><td>889</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 525 V) [A]</td><td>839</td><td>978</td></tr>
+<tr><td>Continu (à 575/690 V) [A]</td><td>730</td><td>850</td></tr>
+<tr><td>Intermittent (surcharge 60 s) (à 575/690 V) [A]</td><td>803</td><td>935</td></tr>
+<tr><td>kVA continu (à 525 V) [kVA]</td><td>727</td><td>847</td></tr>
+<tr><td>kVA continu (à 575 V) [kVA]</td><td>727</td><td>847</td></tr>
+<tr><td>kVA continu (à 690 V) [kVA]</td><td>872</td><td>1016</td></tr>
+<tr><td colspan="3"><strong>Courant d’entrée maximal</strong></td></tr>
+<tr><td>Continu (à 525 V) [A]</td><td>735</td><td>857</td></tr>
+<tr><td>Continu (à 575/690 V) [A]</td><td>704</td><td>819</td></tr>
+<tr><td colspan="3"><strong>Nombre et taille de câbles maximum par phase (E2h)</strong></td></tr>
+<tr><td>- Secteur et moteur sans frein [mm² (AWG)]</td><td>6 x 240 (6 x 500 mcm)</td><td>6 x 240 (6 x 500 mcm)</td></tr>
+<tr><td>- Secteur et moteur avec frein [mm² (AWG)]</td><td>5 x 240 (5 x 500 mcm)</td><td>5 x 240 (5 x 500 mcm)</td></tr>
+<tr><td>- Freinage ou régénération [mm² (AWG)]</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td colspan="3"><strong>Nombre et taille de câbles maximum par phase (E4h)</strong></td></tr>
+<tr><td>- Secteur et moteur [mm² (AWG)]</td><td>6 x 240 (6 x 500 mcm)</td><td>6 x 240 (6 x 500 mcm)</td></tr>
+<tr><td>- Frein [mm² (AWG)]</td><td>2 x 185 (2 x 350 mcm)</td><td>2 x 185 (2 x 350 mcm)</td></tr>
+<tr><td>- Répartition de la charge ou régénération [mm² (AWG)]</td><td>4 x 185 (4 x 350 mcm)</td><td>4 x 185 (4 x 350 mcm)</td></tr>
+<tr><td>Fusibles secteur externes max. [A]<sup>1)</sup></td><td>1200</td><td>1200</td></tr>
+<tr><td>Perte de puissance estimée à 600 V [W]<sup>2), 3)</sup></td><td>10346</td><td>12723</td></tr>
+<tr><td>Perte de puissance estimée à 690 V [W]<sup>2), 3)</sup></td><td>10066</td><td>12321</td></tr>
+<tr><td>Rendement<sup>3)</sup></td><td>0,98</td><td>0,98</td></tr>
+<tr><td>Fréquence de sortie [Hz]</td><td>0–500</td><td>0–500</td></tr>
+<tr><td>Arrêt surtempérature radiateur [°C (°F)]</td><td>110 (230)</td><td>110 (230)</td></tr>
+<tr><td>Arrêt surtempérature carte de commande [°C (°F)]</td><td>80 (176)</td><td>80 (176)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte de puissance du ventilateur [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td></tr>
+<tr><td>Arrêt surtempérature carte d’appel active [°C (°F)]</td><td>85 (185)</td><td>85 (185)</td></tr>
+</table>
+</div>
 
 **Tableau 7.8 Données électriques pour les boîtiers E2h/E4h, alimentation secteur 3 x 525–690 V CA**
 
@@ -394,12 +421,14 @@ Environnement Boîtier D1h/D2h/D5h/D6h/D7h/D8h/E1h/E2h IP21/Type 1, IP54/Type 12
 
 <span id="page-59"></span>
 
-|Altitude max. au-dessus du niveau de la mer avec déclassement|3 000 m (9 842 pi)|
-|---|---|
-|1) Pour plus d’informations sur le déclassement, voir le chapitre 9.6 Déclassement.||
-|Normes CEM, Émission|EN 61800-3|
-|Normes CEM, Immunité|EN 61800-3|
-|Classe de rendement énergétique<sup>1)</sup>|IE2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Altitude max. au-dessus du niveau de la mer avec déclassement</td><td>3 000 m (9 842 pi)</td></tr>
+<tr><td>1) Pour plus d’informations sur le déclassement, voir le chapitre 9.6 Déclassement.<br>Normes CEM, Émission</td><td>EN 61800-3</td></tr>
+<tr><td>Normes CEM, Immunité</td><td>EN 61800-3</td></tr>
+<tr><td>Classe de rendement énergétique<sup>1)</sup></td><td>IE2</td></tr>
+</table>
+</div>
 
 1) Déterminée d’après la norme EN 50598-2 à :
 
@@ -578,29 +607,33 @@ Carte de commande, communication série USB Norme USB Fiche USB
 
 ## 7.8 Poids des boîtiers
 
-|**Boîtier**|**380-480/500 V**|**525-690 V**|
-|---|---|---|
-|D1h|62 (137)|62 (137)|
-|D2h|125 (276)|125 (276)|
-|D3h|62 (137)|62 (137)|
-||108 (238)<sup>1)</sup>|108 (238)<sup>1)</sup>|
-|D4h|125 (276)|125 (276)|
-||179 (395)<sup>1)</sup>|179 (395)<sup>1)</sup>|
-|D5h|99 (218)|99 (218)|
-|D6h|128 (282)|128 (282)|
-|D7h|185 (408)|185 (408)|
-|D8h|232 (512)|232 (512)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>380-480/500 V</strong></th><th><strong>525-690 V</strong></th></tr>
+<tr><td>D1h</td><td>62 (137)</td><td>62 (137)</td></tr>
+<tr><td>D2h</td><td>125 (276)</td><td>125 (276)</td></tr>
+<tr><td>D3h</td><td>62 (137)<br>108 (238)<sup>1)</sup></td><td>62 (137)<br>108 (238)<sup>1)</sup></td></tr>
+<tr><td>D4h</td><td>125 (276)<br>179 (395)<sup>1)</sup></td><td>125 (276)<br>179 (395)<sup>1)</sup></td></tr>
+<tr><td>D5h</td><td>99 (218)</td><td>99 (218)</td></tr>
+<tr><td>D6h</td><td>128 (282)</td><td>128 (282)</td></tr>
+<tr><td>D7h</td><td>185 (408)</td><td>185 (408)</td></tr>
+<tr><td>D8h</td><td>232 (512)</td><td>232 (512)</td></tr>
+</table>
+</div>
 
 **Tableau 7.9 Poids des boîtiers D1h-D8h, kg (lb)**
 
 1) Avec répartition de la charge et bornes régénératrices en option.
 
-|**Boîtier**|**380-480/500 V**|**525-690 V**|
-|---|---|---|
-|E1h|295 (650)|295 (650)|
-|E2h|318 (700)|318 (700)|
-|E3h|272 (600)|272 (600)|
-|E4h|295 (650)|295 (650)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Boîtier</strong></th><th><strong>380-480/500 V</strong></th><th><strong>525-690 V</strong></th></tr>
+<tr><td>E1h</td><td>295 (650)</td><td>295 (650)</td></tr>
+<tr><td>E2h</td><td>318 (700)</td><td>318 (700)</td></tr>
+<tr><td>E3h</td><td>272 (600)</td><td>272 (600)</td></tr>
+<tr><td>E4h</td><td>295 (650)</td><td>295 (650)</td></tr>
+</table>
+</div>
 
 **Tableau 7.10 Poids des boîtiers E1h-E4h, kg (lb)**
 

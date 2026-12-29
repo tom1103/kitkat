@@ -30,24 +30,30 @@ The PROFINET interface offers several ways of address assignment. Typically, DCP
 
 **Table 31: Setting up a Drive with Manually Assigned IP Address**
 
-|**Parameter**|**Value**|
-|---|---|
-|12-00 IP Address Assignment|[10] DCP|
-|12-01 IP Address|0.0.0.0 (from PLC)|
-|12-02 Subnet Mask|0.0.0.0 (from PLC)|
-|12-03 Default Gateway|0.0.0.0 (from PLC)|
-|12-04 DHCP Server|(1)(1)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>12-00 IP Address Assignment</td><td>[10] DCP</td></tr>
+<tr><td>12-01 IP Address</td><td>0.0.0.0 (from PLC)</td></tr>
+<tr><td>12-02 Subnet Mask</td><td>0.0.0.0 (from PLC)</td></tr>
+<tr><td>12-03 Default Gateway</td><td>0.0.0.0 (from PLC)</td></tr>
+<tr><td>12-04 DHCP Server</td><td>(1)(1)</td></tr>
+</table>
+</div>
 
 _1) The host name can be set via the LCP, through the DCP command, or by setting the DIP switches on the PROFINET interface._
 
 **Table 32: Setting up a Drive with Automatically (BOOTP/DHCP) Assigned IP Address**
 
-|**Parameter**|**Value**|
-|---|---|
-|12-00 IP Address Assignment|[1] DHCP/[2] BOOTP|
-|12-01 IP Address|Read only|
-|12-02 Subnet Mask|Read only|
-|12-03 Default Gateway|Read only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>12-00 IP Address Assignment</td><td>[1] DHCP/[2] BOOTP</td></tr>
+<tr><td>12-01 IP Address</td><td>Read only</td></tr>
+<tr><td>12-02 Subnet Mask</td><td>Read only</td></tr>
+<tr><td>12-03 Default Gateway</td><td>Read only</td></tr>
+</table>
+</div>
 
 By IP address assigned by DHCP/BOOTP/DCP server, the assigned IP address and subnet mask can be read out in parameter 12-01 IP Address and parameter 12-02 Subnet Mask. In parameter 12-04 DHCP Server, the IP address of the found DHCP or BOOTP server is down.
 
@@ -61,11 +67,14 @@ NOTE: It is only possible to assign valid class A, B, and C IP addresses to the 
 
 **Table 33: Valid Ranges for IP Addresses**
 
-|**Class**|**Range**|
-|---|---|
-|A|1.0.0.1–126.255.255.254|
-|B|128.1.0.1–191.255.255.254|
-|C|192.0.1.1–223.255.254.254|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Class</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>A</td><td>1.0.0.1–126.255.255.254</td></tr>
+<tr><td>B</td><td>128.1.0.1–191.255.255.254</td></tr>
+<tr><td>C</td><td>192.0.1.1–223.255.254.254</td></tr>
+</table>
+</div>
 
 ## 6.12.2 Ethernet Link Parameters
 

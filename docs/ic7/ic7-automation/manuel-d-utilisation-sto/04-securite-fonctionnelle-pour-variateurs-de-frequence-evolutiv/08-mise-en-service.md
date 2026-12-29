@@ -64,74 +64,86 @@ Avant l’essai de mise en service :
 
 **Tableau 33: Liste de contrôle de mise en service pour les variateurs de fréquence avec +BEF2**
 
-|**Type de contrôle**|**Tâche**|**Approuvé**|
-|---|---|---|
-|Installation mécanique|Vérifier que les unités ont été installées conformément à la documentation<br>fournie à la livraison.|☐|
-||Vérifier que les conditions de fonctionnement se situent dans la plage auto-<br>risée.|☐|
-||Vérifier que les matériaux d’emballage et les outils ont été retirés de la zone<br>d’installation.|☐|
-|Installation électrique|Vérifier que les fusibles d’alimentation (puissance d’entrée) appropriés sont<br>installés.|☐|
-||Le câblage d’E/S est correctement verrouillé, marqué, serré et protégé.|☐|
-|Mise en service de la sécurité fonc-<br>tionnelle|Vérifier que le système est en état de fonctionnement lorsque la fonction de<br>sécurité est requise.|☐|
-||S’assurer que la méthode d’acquittement a été configurée de manière ap-<br>propriée pour l’application (par exemple, acquittement manuel ou automa-<br>tique).|☐|
-||Activer la fonction de sécurité en la demandant.|☐|
-||Vérifier que le système fonctionne comme souhaité.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de contrôle</strong></th><th><strong>Tâche</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td rowspan="3">Installation mécanique</td><td>Vérifier que les unités ont été installées conformément à la documentation fournie à la livraison.</td><td>☐</td></tr>
+<tr><td>Vérifier que les conditions de fonctionnement se situent dans la plage auto-risée.</td><td>☐</td></tr>
+<tr><td>Vérifier que les matériaux d’emballage et les outils ont été retirés de la zone d’installation.</td><td>☐</td></tr>
+<tr><td rowspan="2">Installation électrique</td><td>Vérifier que les fusibles d’alimentation (puissance d’entrée) appropriés sont installés.</td><td>☐</td></tr>
+<tr><td>Le câblage d’E/S est correctement verrouillé, marqué, serré et protégé.</td><td>☐</td></tr>
+<tr><td rowspan="4">Mise en service de la sécurité fonc-tionnelle</td><td>Vérifier que le système est en état de fonctionnement lorsque la fonction de sécurité est requise.</td><td>☐</td></tr>
+<tr><td>S’assurer que la méthode d’acquittement a été configurée de manière ap-propriée pour l’application (par exemple, acquittement manuel ou automa-tique).</td><td>☐</td></tr>
+<tr><td>Activer la fonction de sécurité en la demandant.</td><td>☐</td></tr>
+<tr><td>Vérifier que le système fonctionne comme souhaité.</td><td>☐</td></tr>
+</table>
+</div>
 
 ## 4.8.4 Essai de mise en service de la fonction de sécurité STO
 
 **Tableau 34: Essai de mise en service de la fonction STO**
 
-|**Procédure d’essai**||**Approuvé**|
-|---|---|---|
-|1|Mettre le variateur de fréquence sous tension.|☐|
-|2|S’assurer que les autres paramètres de la fonction STO sont correctement configurés.|☐|
-|3|Vérifier qu’il n’y a pas de défaut de sécurité.|☐|
-|4|Veiller à ce que le moteur fonctionne et s’arrête librement.|☐|
-|5|Couper l’alimentation 24 V CC des bornes d’entrée de sécurité à l’aide du dispositif de sécurité, pendant que<br>le moteur est entraîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrom-<br>pue).|☐|
-||Ou alors, activer la fonction STO via le bus de terrain de sécurité.||
-|6|S’assurer que la fonction STO du variateur est activée immédiatement après la demande de fonction STO.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Procédure d’essai</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td>1</td><td>Mettre le variateur de fréquence sous tension.</td><td>☐</td></tr>
+<tr><td>2</td><td>S’assurer que les autres paramètres de la fonction STO sont correctement configurés.</td><td>☐</td></tr>
+<tr><td>3</td><td>Vérifier qu’il n’y a pas de défaut de sécurité.</td><td>☐</td></tr>
+<tr><td>4</td><td>Veiller à ce que le moteur fonctionne et s’arrête librement.</td><td>☐</td></tr>
+<tr><td>5</td><td>Couper l’alimentation 24 V CC des bornes d’entrée de sécurité à l’aide du dispositif de sécurité, pendant que le moteur est entraîné par le variateur de fréquence (c.-à-d. que l’alimentation réseau n’est pas interrom-pue).<br>Ou alors, activer la fonction STO via le bus de terrain de sécurité.</td><td>☐</td></tr>
+<tr><td>6</td><td>S’assurer que la fonction STO du variateur est activée immédiatement après la demande de fonction STO.</td><td>☐</td></tr>
+</table>
+</div>
 
 <span id="page-49"></span>
 
 **Tableau 34: Essai de mise en service de la fonction STO -** (suite)
 
-|**Procédure d’essai**||**Approuvé**|
-|---|---|---|
-|7|Si un retour STO est utilisé, vérifier l’état du retour STO pour vérifier que la fonction STO est activée. Voir Il-<br>lustration<br>12<br>.|☐|
-|8|Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.|☐|
-|9|Si un panneau de commande est installé, vérifier siFonction STO activées’affiche sur le panneau de com-<br>mande.|☐|
-||Si le panneau de commande n’est pas installé, vérifier siFonction STO activéeest répertorié dans le journal<br>des événements.||
-|10|Appliquer de nouveau 24 V CC aux entrées STO ou désactiver la demande de fonction STO via le bus de ter-<br>rain de sécurité.|☐|
-|11|**Si le variateur de fréquence est configuré pour un redémarrage direct**: En désactivant la demande de<br>fonction STO, s’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.<br>**Si l’acquittement automatique n’est pas utilisé**: Définir un acquittement (par exemple, avec un bouton<br>d’acquittement).<br>L’acquittement est configuré dans les paramètres de sécurité.|☐|
-|12|Vérifier qu’il n’y a pas d’erreurs indésirables dans le variateur.|☐|
-|13|S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Procédure d’essai</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td>7</td><td>Si un retour STO est utilisé, vérifier l’état du retour STO pour vérifier que la fonction STO est activée. Voir Il-lustration 12.</td><td>☐</td></tr>
+<tr><td>8</td><td>Vérifier que le moteur tourne en roue libre.<br>Cela peut prendre beaucoup de temps avant que le moteur s’arrête.</td><td>☐</td></tr>
+<tr><td rowspan="2">9</td><td>Si un panneau de commande est installé, vérifier si Fonction STO activée s’affiche sur le panneau de com-mande.</td><td rowspan="2">☐</td></tr>
+<tr><td>Si le panneau de commande n’est pas installé, vérifier si Fonction STO activée est répertorié dans le journal des événements.</td></tr>
+<tr><td>10</td><td>Appliquer de nouveau 24 V CC aux entrées STO ou désactiver la demande de fonction STO via le bus de ter-rain de sécurité.</td><td>☐</td></tr>
+<tr><td>11</td><td><strong>Si le variateur de fréquence est configuré pour un redémarrage direct</strong> : En désactivant la demande de fonction STO, s’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.<br><strong>Si l’acquittement automatique n’est pas utilisé</strong> : Définir un acquittement (par exemple, avec un bouton d’acquittement).<br>L’acquittement est configuré dans les paramètres de sécurité.</td><td>☐</td></tr>
+<tr><td>12</td><td>Vérifier qu’il n’y a pas d’erreurs indésirables dans le variateur.</td><td>☐</td></tr>
+<tr><td>13</td><td>S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.</td><td>☐</td></tr>
+</table>
+</div>
 
 ## 4.8.5 Essai de mise en service de la fonction de sécurité Arrêt de sécurité 1 temporisé (SS1-t)
 
 **Tableau 35: Essai de mise en service pour les applications STO utilisant l’arrêt de sécurité 1 temporisé (SS1-t)**
 
-|**Procédure d’essai**||**Approuvé**|
-|---|---|---|
-|1|Mettre le variateur de fréquence sous tension.|☐|
-|2|S’assurer que les paramètres de la fonction SS1-t sont correctement configurés.|☐|
-|3|Vérifier qu’il n’y a pas de défaut de sécurité.||
-|4|Veiller à ce que le moteur fonctionne et s’arrête librement.|☐|
-|5|Demander la fonction SS1-t en mettant hors tension les entrées qui lui sont affectées.<br>Ou alors, activer la fonction via le bus de terrain de sécurité.|☐|
-|6|Vérifier que la rampe de décélération du moteur s’effectue dans le temps maximal configuré.<br>Le temps configuré est indiqué dans le rapport de mise en service.|☐|
-|7|Si un panneau de commande est installé, vérifier siFonction STO activées’affiche sur le panneau de com-<br>mande.|☐|
-||Si le panneau de commande n’est pas installé, vérifier siFonction STO activéeest répertorié dans le journal<br>des événements.||
-|8|Si un retour STO est utilisé, vérifier l’état du retour STO pour vérifier que la fonction STO est activée. Voir Il-<br>lustration<br>12<br>.|☐|
-|9|Mettre sous tension les entrées affectées à la fonction STO ou désactiver la demande de fonction STO via le<br>bus de terrain.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Procédure d’essai</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td>1</td><td>Mettre le variateur de fréquence sous tension.</td><td>☐</td></tr>
+<tr><td>2</td><td>S’assurer que les paramètres de la fonction SS1-t sont correctement configurés.</td><td>☐</td></tr>
+<tr><td>3</td><td>Vérifier qu’il n’y a pas de défaut de sécurité.</td><td></td></tr>
+<tr><td>4</td><td>Veiller à ce que le moteur fonctionne et s’arrête librement.</td><td>☐</td></tr>
+<tr><td>5</td><td>Demander la fonction SS1-t en mettant hors tension les entrées qui lui sont affectées.<br>Ou alors, activer la fonction via le bus de terrain de sécurité.</td><td>☐</td></tr>
+<tr><td>6</td><td>Vérifier que la rampe de décélération du moteur s’effectue dans le temps maximal configuré.<br>Le temps configuré est indiqué dans le rapport de mise en service.</td><td>☐</td></tr>
+<tr><td rowspan="2">7</td><td>Si un panneau de commande est installé, vérifier si Fonction STO activée s’affiche sur le panneau de com-mande.</td><td rowspan="2">☐</td></tr>
+<tr><td>Si le panneau de commande n’est pas installé, vérifier si Fonction STO activée est répertorié dans le journal des événements.</td></tr>
+<tr><td>8</td><td>Si un retour STO est utilisé, vérifier l’état du retour STO pour vérifier que la fonction STO est activée. Voir Il-lustration 12.</td><td>☐</td></tr>
+<tr><td>9</td><td>Mettre sous tension les entrées affectées à la fonction STO ou désactiver la demande de fonction STO via le bus de terrain.</td><td>☐</td></tr>
+</table>
+</div>
 
 <span id="page-50"></span>
 
 **Tableau 35: Essai de mise en service pour les applications STO utilisant l’arrêt de sécurité 1 temporisé (SS1-t) -** (suite)
 
-|**Procédure d’essai**||**Approuvé**|
-|---|---|---|
-|10|**Si le variateur de fréquence est configuré pour un redémarrage direct**: En désactivant la demande de<br>fonction STO, s’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.|☐|
-||**Si l’acquittement automatique n’est pas utilisé**: Définir un acquittement (par exemple, avec un bouton<br>d’acquittement).||
-||L’acquittement est configuré dans les paramètres de sécurité.||
-|11|S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Procédure d’essai</strong></th><th><strong>Approuvé</strong></th></tr>
+<tr><td>10</td><td><strong>Si le variateur de fréquence est configuré pour un redémarrage direct</strong> : En désactivant la demande de fonction STO, s’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.<br><strong>Si l’acquittement automatique n’est pas utilisé</strong> : Définir un acquittement (par exemple, avec un bouton d’acquittement).<br>L’acquittement est configuré dans les paramètres de sécurité.</td><td>☐</td></tr>
+<tr><td>11</td><td>S’assurer que le moteur se met à fonctionner, et ce, dans la plage de vitesse d’origine.</td><td>☐</td></tr>
+</table>
+</div>
 
 ## 4.8.6 Valider et générer un rapport de mise en service
 

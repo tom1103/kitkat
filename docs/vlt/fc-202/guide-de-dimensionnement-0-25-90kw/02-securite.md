@@ -62,17 +62,16 @@ Par définition, le personnel qualifié est un personnel formé, autorisé à in
 
 - **Avant tout entretien ou toute réparation, utiliser un dispositif de mesure de tension approprié pour s'assurer que les condensateurs sont complètement déchargés.**
 
-|**Tension [V]**|**Temps d'a**|**ttente minimum**|**(minutes)**|
-|---|---|---|---|
-||**4**|**7**|**15**|
-|200–240|0,25–3,7 kW|–|5,5–45 kW|
-||(0,34–5 HP)||(7,5–60 HP)|
-|380–480|0,37–7,5 kW|–|11–90 kW|
-||(0,5–10 HP)||(15–121 HP)|
-|525–600|0,75–7,5 kW|–|11–90 kW|
-||(1–10 HP)||(15–121 HP)|
-|525–690|–|1,1–7,5 kW|11–90 kW|
-|||(1,5–10 HP)|(15–121 HP)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Tension [V]</strong></th><th colspan="3"><strong>Temps d'attente minimum (minutes)</strong></th></tr>
+<tr><td><strong>4</strong></td><td><strong>7</strong></td><td><strong>15</strong></td></tr>
+<tr><td>200–240</td><td>0,25–3,7 kW (0,34–5 HP)</td><td>–</td><td>5,5–45 kW (7,5–60 HP)</td></tr>
+<tr><td>380–480</td><td>0,37–7,5 kW (0,5–10 HP)</td><td>–</td><td>11–90 kW (15–121 HP)</td></tr>
+<tr><td>525–600</td><td>0,75–7,5 kW (1–10 HP)</td><td>–</td><td>11–90 kW (15–121 HP)</td></tr>
+<tr><td>525–690</td><td>–</td><td>1,1–7,5 kW (1,5–10 HP)</td><td>11–90 kW (15–121 HP)</td></tr>
+</table>
+</div>
 
 **AVERTISSEMENT**
 

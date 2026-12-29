@@ -8,11 +8,14 @@ Unlike the individual event number, the groups are not unique, since multiple er
 
 **Figure 108: Parts of the Event Notification in the Control Panel**
 
-|**Number**|**Explanation**|
-|---|---|
-|1|An icon indicating the event type.|
-|2|An event group number (hexadecimal).|
-|3|A unique event number.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number</strong></th><th><strong>Explanation</strong></th></tr>
+<tr><td>1</td><td>An icon indicating the event type.</td></tr>
+<tr><td>2</td><td>An event group number (hexadecimal).</td></tr>
+<tr><td>3</td><td>A unique event number.</td></tr>
+</table>
+</div>
 
 <span id="page-369"></span>
 

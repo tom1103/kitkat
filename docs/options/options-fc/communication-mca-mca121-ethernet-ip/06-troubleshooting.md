@@ -6,11 +6,14 @@ The EtherNet/IP interface has 3 bicolored LEDs that allow a fast and detailed di
 
 **Table 16: LED Label**
 
-|**LED label**|**Description**|
-|---|---|
-|MS|Module status, reflects the activity on the EtherNet/IP stack.|
-|NS1|Network status 1, reflects the activity on port 1.|
-|NS2|Network status 2, reflects the activity on port 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LED label</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>MS</td><td>Module status, reflects the activity on the EtherNet/IP stack.</td></tr>
+<tr><td>NS1</td><td>Network status 1, reflects the activity on port 1.</td></tr>
+<tr><td>NS2</td><td>Network status 2, reflects the activity on port 2.</td></tr>
+</table>
+</div>
 
 ![](_img/p0102-06.png){width=682px}
 
@@ -18,25 +21,33 @@ The EtherNet/IP interface has 3 bicolored LEDs that allow a fast and detailed di
 
 **Table 17: MS: Module Status**
 
-|**State**|**LED**||**Description**|
-|---|---|---|---|
-|Standby||Flashing green|The device needs commission-<br>ing.|
-|Device operational||Solid green|The device is operational.|
-|Major recoverable fault||Flashing red|The device has detected a re-<br>coverable fault (MAR).|
-|Major unrecoverable fault||Solid red|The device has detected an un-<br>recoverable fault (MAU).|
-|Self-test||Flashing red/green|The EIP option is in self-test<br>mode.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th colspan="2"><strong>LED</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Standby</td><td></td><td>Flashing green</td><td>The device needs commission-ing.</td></tr>
+<tr><td>Device operational</td><td></td><td>Solid green</td><td>The device is operational.</td></tr>
+<tr><td>Major recoverable fault</td><td></td><td>Flashing red</td><td>The device has detected a re-coverable fault (MAR).</td></tr>
+<tr><td>Major unrecoverable fault</td><td></td><td>Solid red</td><td>The device has detected an un-recoverable fault (MAU).</td></tr>
+<tr><td rowspan="2">Self-test</td><td></td><td rowspan="2">Flashing red/green</td><td rowspan="2">The EIP option is in self-test mode.</td></tr>
+<tr><td></td></tr>
+</table>
+</div>
 
 <span id="page-103"></span>
 
 **Table 18: NS1 + NS2: Network Status (1 per Port)**
 
-|**State**|**LED**||**Description**|
-|---|---|---|---|
-|No connections||Flashing green|There are no established CIP<br>connections to the device.|
-|Connected||Solid green|There is at least 1 established<br>CIP connection to the device.|
-|Connection timeout||Flashing red|1 or more CIP connections have<br>timed out.|
-|Duplicate IP||Solid red|The IP address assigned to the<br>device is already in use.|
-|Self-test||Flashing red/green|The EIP option is in self-test<br>mode.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>State</strong></th><th colspan="2"><strong>LED</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>No connections</td><td></td><td>Flashing green</td><td>There are no established CIP connections to the device.</td></tr>
+<tr><td>Connected</td><td></td><td>Solid green</td><td>There is at least 1 established CIP connection to the device.</td></tr>
+<tr><td>Connection timeout</td><td></td><td>Flashing red</td><td>1 or more CIP connections have timed out.</td></tr>
+<tr><td>Duplicate IP</td><td></td><td>Solid red</td><td>The IP address assigned to the device is already in use.</td></tr>
+<tr><td rowspan="2">Self-test</td><td></td><td rowspan="2">Flashing red/green</td><td rowspan="2">The EIP option is in self-test mode.</td></tr>
+<tr><td></td></tr>
+</table>
+</div>
 
 ## 6.2 No Communication with the Drive
 
@@ -64,267 +75,302 @@ Alarm words and warning words are shown in the display in hex format. When there
 
 **Table 19: Parameter 16-90 Alarm Word**
 
-|**Bit (hex)**|**Alarm word (parameter 16-90 Alarm**|**CIP classification**|
-|---|---|---|
-||**Word)**||
-|00000001|Brake check|–|
-|00000002|Power card overtemperature|MAR|
-|00000004|Ground fault|MAU|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-90 Alarm Word)</strong></th><th><strong>CIP classification</strong></th></tr>
+<tr><td>00000001</td><td>Brake check</td><td>–</td></tr>
+<tr><td>00000002</td><td>Power card overtemperature</td><td>MAR</td></tr>
+<tr><td>00000004</td><td>Ground fault</td><td>MAU</td></tr>
+</table>
+</div>
 
 <span id="page-104"></span>
 
 **Table 19: Parameter 16-90 Alarm Word -** (continued)
 
-|**Bit (hex)**|**Alarm word (parameter 16-90 Alarm**<br>**Word)**|**CIP classification**|
-|---|---|---|
-|00000008|Control card overtemperature|–|
-|00000010|Control word timeout|MAR|
-|00000020|Torque limit|MAU|
-|00000040|Overcurrent|MAR|
-|00000080|Motor thermistor overtemperature|MAR|
-|00000100|Motor ETR overtemperature|MAR|
-|00000200|Inverter overloaded|MAR|
-|00000400|DC-link undervoltage|MAR|
-|00000800|DC-link overvoltage|MAR|
-|00001000|Short circuit|MAU|
-|00002000|Inrush fault|MAR|
-|00004000|Mains phase loss|MAU|
-|00008000|AMA not OK|MAR|
-|00010000|Live zero error|MAR|
-|00020000|Internal fault|MAU|
-|00040000|Brake overload|MAU|
-|00080000|Motor phase U is missing|MAU|
-|00100000|Motor phase V is missing|MAU|
-|00200000|Motor phase W is missing|MAU|
-|00400000|Fieldbus fault|MAR|
-|00800000|24 V supply fault|MAU|
-|01000000|Mains failure|MAR|
-|02000000|1.8 V supply fault|MAU|
-|04000000|Brake resistor short circuit|MAR|
-|08000000|Brake chopper fault|MAR|
-|10000000|Option change|–|
-|20000000|Drive initialized|–|
-|40000000|Safe stop|MAR|
-|80000000|Mech. brake low|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-90 Alarm Word)</strong></th><th><strong>CIP classification</strong></th></tr>
+<tr><td>00000008</td><td>Control card overtemperature</td><td>–</td></tr>
+<tr><td>00000010</td><td>Control word timeout</td><td>MAR</td></tr>
+<tr><td>00000020</td><td>Torque limit</td><td>MAU</td></tr>
+<tr><td>00000040</td><td>Overcurrent</td><td>MAR</td></tr>
+<tr><td>00000080</td><td>Motor thermistor overtemperature</td><td>MAR</td></tr>
+<tr><td>00000100</td><td>Motor ETR overtemperature</td><td>MAR</td></tr>
+<tr><td>00000200</td><td>Inverter overloaded</td><td>MAR</td></tr>
+<tr><td>00000400</td><td>DC-link undervoltage</td><td>MAR</td></tr>
+<tr><td>00000800</td><td>DC-link overvoltage</td><td>MAR</td></tr>
+<tr><td>00001000</td><td>Short circuit</td><td>MAU</td></tr>
+<tr><td>00002000</td><td>Inrush fault</td><td>MAR</td></tr>
+<tr><td>00004000</td><td>Mains phase loss</td><td>MAU</td></tr>
+<tr><td>00008000</td><td>AMA not OK</td><td>MAR</td></tr>
+<tr><td>00010000</td><td>Live zero error</td><td>MAR</td></tr>
+<tr><td>00020000</td><td>Internal fault</td><td>MAU</td></tr>
+<tr><td>00040000</td><td>Brake overload</td><td>MAU</td></tr>
+<tr><td>00080000</td><td>Motor phase U is missing</td><td>MAU</td></tr>
+<tr><td>00100000</td><td>Motor phase V is missing</td><td>MAU</td></tr>
+<tr><td>00200000</td><td>Motor phase W is missing</td><td>MAU</td></tr>
+<tr><td>00400000</td><td>Fieldbus fault</td><td>MAR</td></tr>
+<tr><td>00800000</td><td>24 V supply fault</td><td>MAU</td></tr>
+<tr><td>01000000</td><td>Mains failure</td><td>MAR</td></tr>
+<tr><td>02000000</td><td>1.8 V supply fault</td><td>MAU</td></tr>
+<tr><td>04000000</td><td>Brake resistor short circuit</td><td>MAR</td></tr>
+<tr><td>08000000</td><td>Brake chopper fault</td><td>MAR</td></tr>
+<tr><td>10000000</td><td>Option change</td><td>–</td></tr>
+<tr><td>20000000</td><td>Drive initialized</td><td>–</td></tr>
+<tr><td>40000000</td><td>Safe stop</td><td>MAR</td></tr>
+<tr><td>80000000</td><td>Mech. brake low</td><td>–</td></tr>
+</table>
+</div>
 
 **Table 20: Parameter 16-91 Alarm Word 2**
 
-|**Bit (hex)**|**Alarm word (parameter 16-91 Alarm Word 2)**|
-|---|---|
-|00000001|Service trip, read/write|
-|00000002|Gate drive voltage fault|
-|00000004|Service trip, type code/spare part|
-|00000008|Service trip (reserved)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-91 Alarm Word 2)</strong></th></tr>
+<tr><td>00000001</td><td>Service trip, read/write</td></tr>
+<tr><td>00000002</td><td>Gate drive voltage fault</td></tr>
+<tr><td>00000004</td><td>Service trip, type code/spare part</td></tr>
+<tr><td>00000008</td><td>Service trip (reserved)</td></tr>
+</table>
+</div>
 
 <span id="page-105"></span>
 
 **Table 20: Parameter 16-91 Alarm Word 2 -** (continued)
 
-|**Bit (hex)**|**Alarm word (parameter 16-91 Alarm Word 2)**|
-|---|---|
-|00000010|Service trip (reserved)|
-|00000020|No flow|
-|00000040|Dry pump|
-|00000080|End-of-curve|
-|00000100|Broken belt|
-|00000200|Discharge high|
-|00000400|Start failed|
-|00000800|Speed limit|
-|00001000|External interlock|
-|00002000|Illegal option combi.|
-|00004000|No safety option|
-|00008000|Flow/pressure infor missing|
-|00010000|Earth fault DESAT/Hoist mech. brake|
-|00020000|KTY error|
-|00040000|Fans error|
-|00080000|ECB error|
-|00100000|Option detection|
-|00200000|Option fault|
-|00400000|Locked rotor|
-|00800000|Position ctrl. fault|
-|01000000|Tension limit/Overspeed|
-|02000000|Current limit|
-|04000000|Motor not at standstill|
-|08000000|AIC fault|
-|10000000|Feedback fault|
-|20000000|Feedback error/monitor, locked rotor|
-|40000000|PTC thermistor|
-|80000000|Dangerous failure|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-91 Alarm Word 2)</strong></th></tr>
+<tr><td>00000010</td><td>Service trip (reserved)</td></tr>
+<tr><td>00000020</td><td>No flow</td></tr>
+<tr><td>00000040</td><td>Dry pump</td></tr>
+<tr><td>00000080</td><td>End-of-curve</td></tr>
+<tr><td>00000100</td><td>Broken belt</td></tr>
+<tr><td>00000200</td><td>Discharge high</td></tr>
+<tr><td>00000400</td><td>Start failed</td></tr>
+<tr><td>00000800</td><td>Speed limit</td></tr>
+<tr><td>00001000</td><td>External interlock</td></tr>
+<tr><td>00002000</td><td>Illegal option combi.</td></tr>
+<tr><td>00004000</td><td>No safety option</td></tr>
+<tr><td>00008000</td><td>Flow/pressure infor missing</td></tr>
+<tr><td>00010000</td><td>Earth fault DESAT/Hoist mech. brake</td></tr>
+<tr><td>00020000</td><td>KTY error</td></tr>
+<tr><td>00040000</td><td>Fans error</td></tr>
+<tr><td>00080000</td><td>ECB error</td></tr>
+<tr><td>00100000</td><td>Option detection</td></tr>
+<tr><td>00200000</td><td>Option fault</td></tr>
+<tr><td>00400000</td><td>Locked rotor</td></tr>
+<tr><td>00800000</td><td>Position ctrl. fault</td></tr>
+<tr><td>01000000</td><td>Tension limit/Overspeed</td></tr>
+<tr><td>02000000</td><td>Current limit</td></tr>
+<tr><td>04000000</td><td>Motor not at standstill</td></tr>
+<tr><td>08000000</td><td>AIC fault</td></tr>
+<tr><td>10000000</td><td>Feedback fault</td></tr>
+<tr><td>20000000</td><td>Feedback error/monitor, locked rotor</td></tr>
+<tr><td>40000000</td><td>PTC thermistor</td></tr>
+<tr><td>80000000</td><td>Dangerous failure</td></tr>
+</table>
+</div>
 
 **Table 21: Parameter 16-92 Warning Word**
 
-|**Bit (hex)**|**Alarm word (parameter 16-92 Warning Word)**|
-|---|---|
-|00000001|Brake check|
-|00000002|Power card overtemperature|
-|00000004|Ground fault|
-|00000008|Control card overtemperature|
-|00000010|Control word timeout|
-|00000020|Overcurrent|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-92 Warning Word)</strong></th></tr>
+<tr><td>00000001</td><td>Brake check</td></tr>
+<tr><td>00000002</td><td>Power card overtemperature</td></tr>
+<tr><td>00000004</td><td>Ground fault</td></tr>
+<tr><td>00000008</td><td>Control card overtemperature</td></tr>
+<tr><td>00000010</td><td>Control word timeout</td></tr>
+<tr><td>00000020</td><td>Overcurrent</td></tr>
+</table>
+</div>
 
 <span id="page-106"></span>
 
 **Table 21: Parameter 16-92 Warning Word -** (continued)
 
-|**Bit (hex)**|**Alarm word (parameter 16-92 Warning Word)**|
-|---|---|
-|00000040|Torque limit|
-|00000080|Motor thermistor overtemperature|
-|00000100|Motor ETR overtemperature|
-|00000200|Inverter overloaded|
-|00000400|DC-link undervoltage|
-|00000800|DC-link overvoltage|
-|00001000|DC-link voltage low|
-|00002000|DC-link voltage high|
-|00004000|Mains phase loss|
-|00008000|No motor|
-|00010000|Live zero error|
-|00020000|10 V low|
-|00040000|Brake resistor power limit|
-|00080000|Brake resistor short circuit|
-|00100000|Brake chopper fault|
-|00200000|Speed limit|
-|00400000|Fieldbus communication fault|
-|00800000|24 V supply fault|
-|01000000|Mains failure|
-|02000000|Current limit|
-|04000000|Low temperature|
-|08000000|Voltage limit|
-|10000000|Encoder loss|
-|20000000|Output frequency limit|
-|40000000|Safe stop|
-|80000000|Extended status word|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-92 Warning Word)</strong></th></tr>
+<tr><td>00000040</td><td>Torque limit</td></tr>
+<tr><td>00000080</td><td>Motor thermistor overtemperature</td></tr>
+<tr><td>00000100</td><td>Motor ETR overtemperature</td></tr>
+<tr><td>00000200</td><td>Inverter overloaded</td></tr>
+<tr><td>00000400</td><td>DC-link undervoltage</td></tr>
+<tr><td>00000800</td><td>DC-link overvoltage</td></tr>
+<tr><td>00001000</td><td>DC-link voltage low</td></tr>
+<tr><td>00002000</td><td>DC-link voltage high</td></tr>
+<tr><td>00004000</td><td>Mains phase loss</td></tr>
+<tr><td>00008000</td><td>No motor</td></tr>
+<tr><td>00010000</td><td>Live zero error</td></tr>
+<tr><td>00020000</td><td>10 V low</td></tr>
+<tr><td>00040000</td><td>Brake resistor power limit</td></tr>
+<tr><td>00080000</td><td>Brake resistor short circuit</td></tr>
+<tr><td>00100000</td><td>Brake chopper fault</td></tr>
+<tr><td>00200000</td><td>Speed limit</td></tr>
+<tr><td>00400000</td><td>Fieldbus communication fault</td></tr>
+<tr><td>00800000</td><td>24 V supply fault</td></tr>
+<tr><td>01000000</td><td>Mains failure</td></tr>
+<tr><td>02000000</td><td>Current limit</td></tr>
+<tr><td>04000000</td><td>Low temperature</td></tr>
+<tr><td>08000000</td><td>Voltage limit</td></tr>
+<tr><td>10000000</td><td>Encoder loss</td></tr>
+<tr><td>20000000</td><td>Output frequency limit</td></tr>
+<tr><td>40000000</td><td>Safe stop</td></tr>
+<tr><td>80000000</td><td>Extended status word</td></tr>
+</table>
+</div>
 
 **Table 22: Parameter 16-93 Warning Word 2**
 
-|**Bit (hex)**|**Alarm word (parameter 16-93 Warning Word 2)**|
-|---|---|
-|00000001|Start delayed|
-|00000002|Stop delayed|
-|00000004|Clock failure|
-|00000008|Fire mode/emergency mode was active|
-|00000010|Check valve failure|
-|00000020|No flow|
-|00000040|Dry pump|
-|00000080|End-of-curve|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-93 Warning Word 2)</strong></th></tr>
+<tr><td>00000001</td><td>Start delayed</td></tr>
+<tr><td>00000002</td><td>Stop delayed</td></tr>
+<tr><td>00000004</td><td>Clock failure</td></tr>
+<tr><td>00000008</td><td>Fire mode/emergency mode was active</td></tr>
+<tr><td>00000010</td><td>Check valve failure</td></tr>
+<tr><td>00000020</td><td>No flow</td></tr>
+<tr><td>00000040</td><td>Dry pump</td></tr>
+<tr><td>00000080</td><td>End-of-curve</td></tr>
+</table>
+</div>
 
 <span id="page-107"></span>
 
 **Table 22: Parameter 16-93 Warning Word 2 -** (continued)
 
-|**Bit (hex)**|**Alarm word (parameter 16-93 Warning Word 2)**|
-|---|---|
-|00000100|Broken belt|
-|00000200|Discharge high|
-|00000400|Multi-monitor underload|
-|00000800|Multi-monitor overload|
-|00001000|Compressor interlock|
-|00002000|Mechanical brake sliding|
-|00004000|Safe option warning|
-|00008000|Auto DC braking|
-|00010000|Hoist mech. brake|
-|00020000|KTY warning|
-|00040000|Fans warning|
-|00080000|ECB warning|
-|00100000|Terminal 27 overload|
-|00200000|Terminal 29 overload|
-|00400000|Memory module|
-|00800000|Reserved|
-|01000000|Overspeed|
-|02000000|Power limit motor|
-|04000000|Power limit generator|
-|08000000|AIC fault|
-|10000000|Feedback fault|
-|20000000|Back EMF too high|
-|40000000|PTC thermistor|
-|80000000|Production mode|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-93 Warning Word 2)</strong></th></tr>
+<tr><td>00000100</td><td>Broken belt</td></tr>
+<tr><td>00000200</td><td>Discharge high</td></tr>
+<tr><td>00000400</td><td>Multi-monitor underload</td></tr>
+<tr><td>00000800</td><td>Multi-monitor overload</td></tr>
+<tr><td>00001000</td><td>Compressor interlock</td></tr>
+<tr><td>00002000</td><td>Mechanical brake sliding</td></tr>
+<tr><td>00004000</td><td>Safe option warning</td></tr>
+<tr><td>00008000</td><td>Auto DC braking</td></tr>
+<tr><td>00010000</td><td>Hoist mech. brake</td></tr>
+<tr><td>00020000</td><td>KTY warning</td></tr>
+<tr><td>00040000</td><td>Fans warning</td></tr>
+<tr><td>00080000</td><td>ECB warning</td></tr>
+<tr><td>00100000</td><td>Terminal 27 overload</td></tr>
+<tr><td>00200000</td><td>Terminal 29 overload</td></tr>
+<tr><td>00400000</td><td>Memory module</td></tr>
+<tr><td>00800000</td><td>Reserved</td></tr>
+<tr><td>01000000</td><td>Overspeed</td></tr>
+<tr><td>02000000</td><td>Power limit motor</td></tr>
+<tr><td>04000000</td><td>Power limit generator</td></tr>
+<tr><td>08000000</td><td>AIC fault</td></tr>
+<tr><td>10000000</td><td>Feedback fault</td></tr>
+<tr><td>20000000</td><td>Back EMF too high</td></tr>
+<tr><td>40000000</td><td>PTC thermistor</td></tr>
+<tr><td>80000000</td><td>Production mode</td></tr>
+</table>
+</div>
 
 **Table 23: Parameter 16-94 Extended Status Word**
 
-|**Bit (hex)**|**Alarm word (parameter 16-94 Extended Status Word)**|
-|---|---|
-|00000001|Ramping|
-|00000002|AMA running|
-|00000004|Start CW/CCW|
-|00000008|Slow down|
-|00000010|Catch up|
-|00000020|Feedback high|
-|00000040|Feedback low|
-|00000080|Output current high|
-|00000100|Output current low|
-|00000200|Output frequency high|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-94 Extended Status Word)</strong></th></tr>
+<tr><td>00000001</td><td>Ramping</td></tr>
+<tr><td>00000002</td><td>AMA running</td></tr>
+<tr><td>00000004</td><td>Start CW/CCW</td></tr>
+<tr><td>00000008</td><td>Slow down</td></tr>
+<tr><td>00000010</td><td>Catch up</td></tr>
+<tr><td>00000020</td><td>Feedback high</td></tr>
+<tr><td>00000040</td><td>Feedback low</td></tr>
+<tr><td>00000080</td><td>Output current high</td></tr>
+<tr><td>00000100</td><td>Output current low</td></tr>
+<tr><td>00000200</td><td>Output frequency high</td></tr>
+</table>
+</div>
 
 <span id="page-108"></span>
 
 **Table 23: Parameter 16-94 Extended Status Word -** (continued)
 
-|**Bit (hex)**|**Alarm word (parameter 16-94 Extended Status Word)**|
-|---|---|
-|00000400|Output frequency low|
-|00000800|Brake check OK|
-|00001000|Braking maximum|
-|00002000|Braking|
-|00004000|Out of speed range|
-|00008000|OVC active|
-|00010000|AC brake|
-|00020000|Password timelock|
-|00040000|Password protection|
-|00080000|Reference high|
-|00100000|Reference low|
-|00200000|Local reference/Remote reference|
-|00400000|Production mode notification|
-|00800000|Derag|
-|01000000|Oil boost|
-|02000000|Derating|
-|04000000|AIC sleeping|
-|08000000|Reactive current = ref ±10%|
-|10000000|DC-link voltage = ref ±10%|
-|20000000|Regenerating|
-|40000000|Regen current limit|
-|80000000|Production|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-94 Extended Status Word)</strong></th></tr>
+<tr><td>00000400</td><td>Output frequency low</td></tr>
+<tr><td>00000800</td><td>Brake check OK</td></tr>
+<tr><td>00001000</td><td>Braking maximum</td></tr>
+<tr><td>00002000</td><td>Braking</td></tr>
+<tr><td>00004000</td><td>Out of speed range</td></tr>
+<tr><td>00008000</td><td>OVC active</td></tr>
+<tr><td>00010000</td><td>AC brake</td></tr>
+<tr><td>00020000</td><td>Password timelock</td></tr>
+<tr><td>00040000</td><td>Password protection</td></tr>
+<tr><td>00080000</td><td>Reference high</td></tr>
+<tr><td>00100000</td><td>Reference low</td></tr>
+<tr><td>00200000</td><td>Local reference/Remote reference</td></tr>
+<tr><td>00400000</td><td>Production mode notification</td></tr>
+<tr><td>00800000</td><td>Derag</td></tr>
+<tr><td>01000000</td><td>Oil boost</td></tr>
+<tr><td>02000000</td><td>Derating</td></tr>
+<tr><td>04000000</td><td>AIC sleeping</td></tr>
+<tr><td>08000000</td><td>Reactive current = ref ±10%</td></tr>
+<tr><td>10000000</td><td>DC-link voltage = ref ±10%</td></tr>
+<tr><td>20000000</td><td>Regenerating</td></tr>
+<tr><td>40000000</td><td>Regen current limit</td></tr>
+<tr><td>80000000</td><td>Production</td></tr>
+</table>
+</div>
 
 **Table 24: Parameter 16-95 Extended Status Word 2**
 
-|**Bit (hex)**|**Alarm word (parameter 16-95 Extended Status Word 2)**|
-|---|---|
-|00000001|Off|
-|00000002|Hand/Auto|
-|00000004|PROFIBUS OFF1 active|
-|00000008|PROFIBUS OFF2 active|
-|00000010|PROFIBUS OFF3 active|
-|00000020|Relay 123 active|
-|00000040|Start prevented|
-|00000080|Control ready|
-|00000100|Drive ready|
-|00000200|Quick stop|
-|00000400|DC brake|
-|00000800|Stop|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-95 Extended Status Word 2)</strong></th></tr>
+<tr><td>00000001</td><td>Off</td></tr>
+<tr><td>00000002</td><td>Hand/Auto</td></tr>
+<tr><td>00000004</td><td>PROFIBUS OFF1 active</td></tr>
+<tr><td>00000008</td><td>PROFIBUS OFF2 active</td></tr>
+<tr><td>00000010</td><td>PROFIBUS OFF3 active</td></tr>
+<tr><td>00000020</td><td>Relay 123 active</td></tr>
+<tr><td>00000040</td><td>Start prevented</td></tr>
+<tr><td>00000080</td><td>Control ready</td></tr>
+<tr><td>00000100</td><td>Drive ready</td></tr>
+<tr><td>00000200</td><td>Quick stop</td></tr>
+<tr><td>00000400</td><td>DC brake</td></tr>
+<tr><td>00000800</td><td>Stop</td></tr>
+</table>
+</div>
 
 <span id="page-109"></span>
 
 **Table 24: Parameter 16-95 Extended Status Word 2 -** (continued)
 
-|**Bit (hex)**|**Alarm word (parameter 16-95 Extended Status Word 2)**|
-|---|---|
-|00001000|Stand by|
-|00002000|Freeze output request|
-|00004000|Freeze output|
-|00008000|Jog request|
-|00010000|Jog|
-|00020000|Start request|
-|00040000|Start|
-|00080000|Start applied|
-|00100000|Start delay|
-|00200000|Sleep|
-|00400000|Sleep boost|
-|00800000|Running|
-|01000000|Bypass|
-|02000000|Fire mode/Emergency mode|
-|04000000|External interlock|
-|08000000|Fire mode/Emergency mode limit exceed|
-|10000000|Fly start active|
-|20000000|Heat sink clean warning|
-|40000000|Check value ramping|
-|80000000|Running (VLT® AQUA Drive FC 202 only)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit (hex)</strong></th><th><strong>Alarm word (parameter 16-95 Extended Status Word 2)</strong></th></tr>
+<tr><td>00001000</td><td>Stand by</td></tr>
+<tr><td>00002000</td><td>Freeze output request</td></tr>
+<tr><td>00004000</td><td>Freeze output</td></tr>
+<tr><td>00008000</td><td>Jog request</td></tr>
+<tr><td>00010000</td><td>Jog</td></tr>
+<tr><td>00020000</td><td>Start request</td></tr>
+<tr><td>00040000</td><td>Start</td></tr>
+<tr><td>00080000</td><td>Start applied</td></tr>
+<tr><td>00100000</td><td>Start delay</td></tr>
+<tr><td>00200000</td><td>Sleep</td></tr>
+<tr><td>00400000</td><td>Sleep boost</td></tr>
+<tr><td>00800000</td><td>Running</td></tr>
+<tr><td>01000000</td><td>Bypass</td></tr>
+<tr><td>02000000</td><td>Fire mode/Emergency mode</td></tr>
+<tr><td>04000000</td><td>External interlock</td></tr>
+<tr><td>08000000</td><td>Fire mode/Emergency mode limit exceed</td></tr>
+<tr><td>10000000</td><td>Fly start active</td></tr>
+<tr><td>20000000</td><td>Heat sink clean warning</td></tr>
+<tr><td>40000000</td><td>Check value ramping</td></tr>
+<tr><td>80000000</td><td>Running (VLT® AQUA Drive FC 202 only)</td></tr>
+</table>
+</div>
 
 <span id="page-110"></span>

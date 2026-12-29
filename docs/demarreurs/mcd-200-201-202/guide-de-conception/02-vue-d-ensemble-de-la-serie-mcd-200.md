@@ -26,35 +26,41 @@ Les démarreurs progressifs MCD 200 incluent une fonction de bipasse intégrale 
 
 ## Caractéristiques
 
-|**Modèle MCD**<br>**200**|**Caractéristiques continues (bipasse interne)**<br>**@ température ambiante de 40 °C, < 1 000 mètres**|
-|---|---|
-||**Normal**<br>**Intensif**|
-|007|18 A : AC53b 4-6:354<br>17 A : AC53b 4-20:340|
-|015|34 A : AC53b 4-6:354<br>30 A : AC53b 4-20:340|
-|018|42 A : AC53b 4-6:354<br>36 A : AC53b 4-20:340|
-|022|48 A : AC53b 4-6:354<br>40 A : AC53b 4-20:340|
-|030|60 A : AC53b 4-6:354<br>49 A : AC53b 4-20:340|
-|037|75 A : AC53b 4-6:594<br>65 A : AC53b 4-20:580|
-|045|85 A : AC53b 4-6:594<br>73 A : AC53b 4-20:580|
-|055|100 A : AC53b 4-6:594<br>96 A : AC53b 4-20:580|
-|075|140 A : AC53b 4-6:594<br>120 A : AC53b 4-20:580|
-|090|170 A : AC53b 4-6:594<br>142 A : AC53b 4-20:580|
-|110|200 A : AC53b 4-6:594<br>165 A : AC53b 4-20:580|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Modèle MCD 200</strong></th><th colspan="2"><strong>Caractéristiques continues (bipasse interne)</strong><br><strong>@ température ambiante de 40 °C, &lt; 1 000 mètres</strong></th></tr>
+<tr><td><strong>Normal</strong></td><td><strong>Intensif</strong></td></tr>
+<tr><td>007</td><td>18 A : AC53b 4-6:354</td><td>17 A : AC53b 4-20:340</td></tr>
+<tr><td>015</td><td>34 A : AC53b 4-6:354</td><td>30 A : AC53b 4-20:340</td></tr>
+<tr><td>018</td><td>42 A : AC53b 4-6:354</td><td>36 A : AC53b 4-20:340</td></tr>
+<tr><td>022</td><td>48 A : AC53b 4-6:354</td><td>40 A : AC53b 4-20:340</td></tr>
+<tr><td>030</td><td>60 A : AC53b 4-6:354</td><td>49 A : AC53b 4-20:340</td></tr>
+<tr><td>037</td><td>75 A : AC53b 4-6:594</td><td>65 A : AC53b 4-20:580</td></tr>
+<tr><td>045</td><td>85 A : AC53b 4-6:594</td><td>73 A : AC53b 4-20:580</td></tr>
+<tr><td>055</td><td>100 A : AC53b 4-6:594</td><td>96 A : AC53b 4-20:580</td></tr>
+<tr><td>075</td><td>140 A : AC53b 4-6:594</td><td>120 A : AC53b 4-20:580</td></tr>
+<tr><td>090</td><td>170 A : AC53b 4-6:594</td><td>142 A : AC53b 4-20:580</td></tr>
+<tr><td>110</td><td>200 A : AC53b 4-6:594</td><td>165 A : AC53b 4-20:580</td></tr>
+</table>
+</div>
 
-|**Modèle MCD**<br>**200**|**Caractéristiques continues (bipasse interne)**<br>**@ température ambiante de 50 °C, < 1 000 mètres**|
-|---|---|
-||**Normal**<br>**Intensif**|
-|007|17 A : AC53b 4-6:354<br>15 A : AC53b 4-20:340|
-|015|32 A : AC53b 4-6:354<br>28 A : AC53b 4-20:340|
-|018|40 A : AC53b 4-6:354<br>33 A : AC53b 4-20:340|
-|022|44 A : AC53b 4-6:354<br>36 A : AC53b 4-20:340|
-|030|55 A : AC53b 4-6:354<br>45 A : AC53b 4-20:340|
-|037|68 A : AC53b 4-6:594<br>59 A : AC53b 4-20:580|
-|045|78 A : AC53b 4-6:594<br>67 A : AC53b 4-20:580|
-|055|100 A : AC53b 4-6:594<br>87 A : AC53b 4-20:580|
-|075|133 A : AC53b 4-6:594<br>110 A : AC53b 4-20:580|
-|090|157 A : AC53b 4-6:594<br>130 A : AC53b 4-20:580|
-|110|186 A : AC53b 4-6:594<br>152 A : AC53b 4-20:580|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Modèle MCD 200</strong></th><th colspan="2"><strong>Caractéristiques continues (bipasse interne)</strong><br><strong>@ température ambiante de 50 °C, &lt; 1 000 mètres</strong></th></tr>
+<tr><td><strong>Normal</strong></td><td><strong>Intensif</strong></td></tr>
+<tr><td>007</td><td>17 A : AC53b 4-6:354</td><td>15 A : AC53b 4-20:340</td></tr>
+<tr><td>015</td><td>32 A : AC53b 4-6:354</td><td>28 A : AC53b 4-20:340</td></tr>
+<tr><td>018</td><td>40 A : AC53b 4-6:354</td><td>33 A : AC53b 4-20:340</td></tr>
+<tr><td>022</td><td>44 A : AC53b 4-6:354</td><td>36 A : AC53b 4-20:340</td></tr>
+<tr><td>030</td><td>55 A : AC53b 4-6:354</td><td>45 A : AC53b 4-20:340</td></tr>
+<tr><td>037</td><td>68 A : AC53b 4-6:594</td><td>59 A : AC53b 4-20:580</td></tr>
+<tr><td>045</td><td>78 A : AC53b 4-6:594</td><td>67 A : AC53b 4-20:580</td></tr>
+<tr><td>055</td><td>100 A : AC53b 4-6:594</td><td>87 A : AC53b 4-20:580</td></tr>
+<tr><td>075</td><td>133 A : AC53b 4-6:594</td><td>110 A : AC53b 4-20:580</td></tr>
+<tr><td>090</td><td>157 A : AC53b 4-6:594</td><td>130 A : AC53b 4-20:580</td></tr>
+<tr><td>110</td><td>186 A : AC53b 4-6:594</td><td>152 A : AC53b 4-20:580</td></tr>
+</table>
+</div>
 
 Contacter Danfoss pour obtenir d’autres caractéristiques.
 
@@ -203,19 +209,22 @@ Les fusibles semiconducteurs peuvent être utilisés avec les démarreurs progre
 
 Le tableau suivant fournit une liste des fusibles Ferraz et Bussman qui conviennent. Si l’on choisit des marques différentes, il faut vérifier que le fusible ait une valeur I<sup>2</sup> t de déclenchement totale inférieure au thyristor au silicium et qu’il puisse supporter le courant de démarrage pendant toute la durée de celui-ci.
 
-|**MCD 200**|**SCR I**<sup>**2**</sup>**t (A**<sup>**2**</sup>**s)**|**Fusible Ferraz**<br>Variante européenne/IEC<br>(variante nord-américaine)|**Fusible Bussman**<br>Corps carré<br>(170M)|**Fusible Bussman**<br>Variante britannique<br>(BS88)|
-|---|---|---|---|---|
-|MCD 200-007|1150|6.6URD30xxxA0063<br>(A070URD30xxx0063)|170M-1314|63 FE|
-|MCD 200-015|8000|6.6URD30xxxA0125<br>(A070URD30xxx0125)|170M-1317|160 FEE|
-|MCD 200-018|10500|6.6URD30xxxA0160<br>(A070URD30xxx0160)|170M-1318|160 FEE|
-|MCD 200-022|15000|6.6URD30xxxA0160<br>(A070URD30xxx0160)|170M-1318|180 FM|
-|MCD 200-030|18000|6.6URD30xxxA0160<br>(A070URD30xxx0160)|170M-1319|180 FM|
-|MCD 200-037|51200|6.6URD30xxxA0250<br>(A070URD30xxx0250)|170M-1321|250 FM|
-|MCD 200-045|80000|6.6URD30xxxA0315<br>(A070URD30xxx0315)|170M-1321|250 FM|
-|MCD 200-055|97000|6.6URD30xxxA0315<br>(A070URD30xxx0315)|170M-1321|250 FM|
-|MCD 200-075|168000|6.6URD31xxxA0450<br>(A070URD31xxx0450)|170M-1322|500 FMM|
-|MCD 200-090|245000|6.6URD31xxxA0450<br>(A070URD31xxx0450)|170M-3022|500 FMM|
-|MCD 200-110|320000|6.6URD31xxxA0450<br>(A070URD31xxx0450)|170M-3022|500 FMM|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>MCD 200</strong></th><th><strong>SCR I<sup>2</sup>t (A<sup>2</sup>s)</strong></th><th><strong>Fusible Ferraz</strong> Variante européenne/IEC (variante nord-américaine)</th><th><strong>Fusible Bussman</strong> Corps carré (170M)</th><th><strong>Fusible Bussman</strong> Variante britannique (BS88)</th></tr>
+<tr><td>MCD 200-007</td><td>1150</td><td>6.6URD30xxxA0063 (A070URD30xxx0063)</td><td>170M-1314</td><td>63 FE</td></tr>
+<tr><td>MCD 200-015</td><td>8000</td><td>6.6URD30xxxA0125 (A070URD30xxx0125)</td><td>170M-1317</td><td>160 FEE</td></tr>
+<tr><td>MCD 200-018</td><td>10500</td><td>6.6URD30xxxA0160 (A070URD30xxx0160)</td><td>170M-1318</td><td>160 FEE</td></tr>
+<tr><td>MCD 200-022</td><td>15000</td><td>6.6URD30xxxA0160 (A070URD30xxx0160)</td><td>170M-1318</td><td>180 FM</td></tr>
+<tr><td>MCD 200-030</td><td>18000</td><td>6.6URD30xxxA0160 (A070URD30xxx0160)</td><td>170M-1319</td><td>180 FM</td></tr>
+<tr><td>MCD 200-037</td><td>51200</td><td>6.6URD30xxxA0250 (A070URD30xxx0250)</td><td>170M-1321</td><td>250 FM</td></tr>
+<tr><td>MCD 200-045</td><td>80000</td><td>6.6URD30xxxA0315 (A070URD30xxx0315)</td><td>170M-1321</td><td>250 FM</td></tr>
+<tr><td>MCD 200-055</td><td>97000</td><td>6.6URD30xxxA0315 (A070URD30xxx0315)</td><td>170M-1321</td><td>250 FM</td></tr>
+<tr><td>MCD 200-075</td><td>168000</td><td>6.6URD31xxxA0450 (A070URD31xxx0450)</td><td>170M-1322</td><td>500 FMM</td></tr>
+<tr><td>MCD 200-090</td><td>245000</td><td>6.6URD31xxxA0450 (A070URD31xxx0450)</td><td>170M-3022</td><td>500 FMM</td></tr>
+<tr><td>MCD 200-110</td><td>320000</td><td>6.6URD31xxxA0450 (A070URD31xxx0450)</td><td>170M-3022</td><td>500 FMM</td></tr>
+</table>
+</div>
 
 xxx = Type de lame. Pour les options,
 

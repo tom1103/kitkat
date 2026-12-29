@@ -12,12 +12,15 @@ The Relay Option OC7R0 makes it possible to extend relay functions with 3 relay 
 
 **Table 50: Functions for Relay Option OC7R0 Terminals**
 
-|**Terminal X101 (**|**Relay T2)**|**Terminal X102**|**(Relay T5)**|**Terminal X103 (Relay**|**T8)**|
-|---|---|---|---|---|---|
-|**Number**|**Function**|**Number**|**Function**|**Number**|**Function**|
-|1|Common|4|Common|7|Common|
-|2|Normally Open (NO)|5|Normally Open (NO)|8|Normally Open (NO)|
-|3|Normally Closed<br>(NC)|6|Normally Closed<br>(NC)|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Terminal X101 (Relay T2)</strong></th><th colspan="2"><strong>Terminal X102 (Relay T5)</strong></th><th colspan="2"><strong>Terminal X103 (Relay T8)</strong></th></tr>
+<tr><td><strong>Number</strong></td><td><strong>Function</strong></td><td><strong>Number</strong></td><td><strong>Function</strong></td><td><strong>Number</strong></td><td><strong>Function</strong></td></tr>
+<tr><td>1</td><td>Common</td><td>4</td><td>Common</td><td>7</td><td>Common</td></tr>
+<tr><td>2</td><td>Normally Open (NO)</td><td>5</td><td>Normally Open (NO)</td><td rowspan="2">8</td><td rowspan="2">Normally Open (NO)</td></tr>
+<tr><td>3</td><td>Normally Closed (NC)</td><td>6</td><td>Normally Closed (NC)</td></tr>
+</table>
+</div>
 
 The connectors are coded and cannot be exchanged in the control board.
 
@@ -29,37 +32,41 @@ Relays are PELV galvanic isolated from supply voltage and other high-voltage ter
 
 **Table 51: Technical Specifications for Relay Option OC7R0**
 
-|**Functions**|**Data**|
-|---|---|
-|Number of relay outputs|3 (2 NO/NC, 1 NO)|
-|Maximum terminal load (AC-1): Resistive|250 V AC, 2 A|
-|load||
-|Maximum terminal load (AC-15): Inductive|250 V AC, 0.2 A|
-|load @ cos =0.4||
-|Maximum terminal load (DC-1): Resistive|80 V DC, 2 A|
-|load||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Functions</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Number of relay outputs</td><td>3 (2 NO/NC, 1 NO)</td></tr>
+<tr><td>Maximum terminal load (AC-1): Resistive load</td><td>250 V AC, 2 A</td></tr>
+<tr><td>Maximum terminal load (AC-15): Inductive load @ cos =0.4</td><td>250 V AC, 0.2 A</td></tr>
+<tr><td>Maximum terminal load (DC-1): Resistive load</td><td>80 V DC, 2 A</td></tr>
+</table>
+</div>
 
 <span id="page-69"></span>
 
 **Table 51: Technical Specifications for Relay Option OC7R0 -** (continued)
 
-|**Functions**|**Data**|
-|---|---|
-|Maximum terminal load (DC-13): Inductive<br>load|24 V DC, 0.1 A|
-|Minimum load|24 V DC, 10 mA|
-||24 V AC, 20 mA|
-|Rated number of cycles (@2 A resistive<br>load)|400 000 switchings|
-|Cable type|Cu, 75 °C (167 °F)|
-|Cable size|Solid: 0.2–2.5 mm<sup>2</sup>(24–14 AWG)|
-||Flexible: 0.2–2.5 mm<sup>2</sup>(24–14 AWG)|
-||Flexible with ferrule, without plastic sleeve: 0.25–2.5 mm<sup>2</sup>(24–14 AWG)|
-||Flexible without ferrule, with plastic sleeve: 0.25–2.5 mm<sup>2</sup>(24–14 AWG)|
-|Maximum cable length|300 m (984 ft)|
-|Maximum altitude|4400 m (14400 ft)|
-||NOTE: The operating altitude sets requirements on voltages. For the wiring diagrams for<br>different operating altitudes, see6.4.2<br>Wiring DiagramsforDifferent OperatingAltitudes<br>.|
-|Ambient temperature|-30 °C...60 °C (-22 °F...140 °F)|
-|Weight|0.12 kg (0.26 lb)|
-|Environment|Overvoltage category III/pollution degree 2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Functions</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Maximum terminal load (DC-13): Inductive load</td><td>24 V DC, 0.1 A</td></tr>
+<tr><td rowspan="2">Minimum load</td><td>24 V DC, 10 mA</td></tr>
+<tr><td>24 V AC, 20 mA</td></tr>
+<tr><td>Rated number of cycles (@2 A resistive load)</td><td>400 000 switchings</td></tr>
+<tr><td>Cable type</td><td>Cu, 75 °C (167 °F)</td></tr>
+<tr><td rowspan="4">Cable size</td><td>Solid: 0.2–2.5 mm<sup>2</sup> (24–14 AWG)</td></tr>
+<tr><td>Flexible: 0.2–2.5 mm<sup>2</sup> (24–14 AWG)</td></tr>
+<tr><td>Flexible with ferrule, without plastic sleeve: 0.25–2.5 mm<sup>2</sup> (24–14 AWG)</td></tr>
+<tr><td>Flexible without ferrule, with plastic sleeve: 0.25–2.5 mm<sup>2</sup> (24–14 AWG)</td></tr>
+<tr><td>Maximum cable length</td><td>300 m (984 ft)</td></tr>
+<tr><td rowspan="3">Maximum altitude</td><td>4400 m (14400 ft)</td></tr>
+<tr><td>NOTE: The operating altitude sets requirements on voltages. For the wiring diagrams for different operating altitudes, see 6.4.2 Wiring Diagrams for Different Operating Altitudes.</td></tr>
+<tr><td></td></tr>
+<tr><td>Ambient temperature</td><td>-30 °C...60 °C (-22 °F...140 °F)</td></tr>
+<tr><td>Weight</td><td>0.12 kg (0.26 lb)</td></tr>
+<tr><td>Environment</td><td>Overvoltage category III/pollution degree 2</td></tr>
+</table>
+</div>
 
 ## 6.4 Setup and Connection Examples
 
@@ -119,34 +126,46 @@ To set relay output, see parameter group 5.26.1 General Digital Outputs. For mor
 
 **Table 52: Digital Output Mapping for Relay Option OC7R0**
 
-|**Bit number**|**Value**|
-|---|---|
-|12|Relay X101|
-|13|Relay X102|
-|14|Relay X103|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>12</td><td>Relay X101</td></tr>
+<tr><td>13</td><td>Relay X102</td></tr>
+<tr><td>14</td><td>Relay X103</td></tr>
+</table>
+</div>
 
 ##### P 9.3.2 Relay 2 Counter
 
 **Description:** Shows the number of relay switchings.
 
-|**Default Value:**0|**Parameter Type:**Range (0 — 4294967295)|**Parameter Number:**4910|
-|---|---|---|
-|**Unit:**-|**Data Type:**UDINT|**Access Type:**Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0</td><td><strong>Parameter Type:</strong> Range (0 — 4294967295)</td><td><strong>Parameter Number:</strong> 4910</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UDINT</td><td><strong>Access Type:</strong> Read Only</td></tr>
+</table>
+</div>
 
 ##### P 9.3.3 Relay 5 Counter
 
 **Description:** Shows the number of relay switchings.
 
-|**Default Value:**0|**Parameter Type:**Range (0 — 4294967295)|**Parameter Number:**4911|
-|---|---|---|
-|**Unit:**-|**Data Type:**UDINT|**Access Type:**Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0</td><td><strong>Parameter Type:</strong> Range (0 — 4294967295)</td><td><strong>Parameter Number:</strong> 4911</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UDINT</td><td><strong>Access Type:</strong> Read Only</td></tr>
+</table>
+</div>
 
 ##### P 9.3.4 Relay 8 Counter
 
 **Description:** Shows the number of relay switchings.
 
-|**Default Value:**0|**Parameter Type:**Range (0 — 4294967295)|**Parameter Number:**4912|
-|---|---|---|
-|**Unit:**-|**Data Type:**UDINT|**Access Type:**Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong> 0</td><td><strong>Parameter Type:</strong> Range (0 — 4294967295)</td><td><strong>Parameter Number:</strong> 4912</td></tr>
+<tr><td><strong>Unit:</strong> -</td><td><strong>Data Type:</strong> UDINT</td><td><strong>Access Type:</strong> Read Only</td></tr>
+</table>
+</div>
 
 <span id="page-73"></span>

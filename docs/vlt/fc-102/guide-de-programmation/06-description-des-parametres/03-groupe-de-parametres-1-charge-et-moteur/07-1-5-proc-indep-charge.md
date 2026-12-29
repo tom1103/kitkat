@@ -2,11 +2,13 @@
 
 ### 1-50 Magnétisation moteur à vitesse nulle
 
-|Valeur par défaut :|100 %|Type de paramètre :|Plage, 0 à 300 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>100 %</td><td>Type de paramètre :</td><td>Plage, 0 à 300 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -22,11 +24,13 @@ Utiliser ce paramètre avec le paramètre 1-51 Magnétis. normale vitesse min [t
 
 ### 1-51 Magnétis. normale vitesse min [tr/min]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 10 à 300 tr/min|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 10 à 300 tr/min</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -36,10 +40,13 @@ Définir la fréquence requise pour un courant de magnétisation normal. Si la v
 
 ### 1-52 Magnétis. normale vitesse min [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0,3 à 10,0 Hz|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0,3 à 10,0 Hz</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -49,10 +56,13 @@ Définir la fréquence requise pour un courant de magnétisation normal. Le para
 
 ### 1-53 Changement de modèle fréquence
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 4 à 18,0 Hz|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 4 à 18,0 Hz</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -74,29 +84,37 @@ Ce paramètre ne peut pas être réglé lorsque le moteur est en marche.
 
 ### 1-54 Réduct° tens° en affaiblisst de champ
 
-|Valeur par défaut :|0 V|Type de paramètre :|Plage, -50 à 100 V|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 V</td><td>Type de paramètre :</td><td>Plage, -50 à 100 V</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 La valeur de ce paramètre réduit la tension maximale disponible pour le flux du moteur en affaiblissement de champ, pour laisser plus de tension disponible pour le couple. Augmenter la valeur accroît le risque de décrochage à haute vitesse. Lorsque la tension est réduite en dessous de 0, la tension de sortie augmente et, à un moment donné, le contrôleur de courant est forcé dans la « Limite de tension ».
 
 ### 1-55 Caract. V/f - U
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 1000 V, tableau [6]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 1000 V, tableau [6]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la tension à chaque point de fréquence pour former manuellement une caractéristique U/f correspondant au moteur. Les points de fréquence sont définis au paramètre 1-56 Caract. V/f - U. Ce paramètre est un paramètre de tableau [0-5] et est uniquement fonctionnel lorsque le paramètre 1-01 Principe Contrôle Moteur est réglé sur [0] U/f.
 
 ### 1-56 Caract. V/f - f
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 1000,0 V, tableau [6]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 1000,0 V, tableau [6]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir les points de fréquence pour former manuellement une caractéristique U/f correspondant au moteur. La tension de chaque point est définie au paramètre 1-55 Caract. V/f - U. Ce paramètre est un paramètre de tableau [0-5] et est uniquement fonctionnel lorsque le paramètre 1-01 Principe Contrôle Moteur est réglé sur [0] U/f.
 
@@ -104,10 +122,13 @@ Saisir les points de fréquence pour former manuellement une caractéristique U/
 
 ### 1-58 Courant impuls° test démarr. volée
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 200 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 200 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -121,9 +142,12 @@ Règle le niveau de courant des impulsions d’essai de démarrage à la volée 
 
 ### 1-59 Fréq. test démarr. à la volée
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 500 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 500 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Le paramètre est actif lorsque le paramètre 1-73 Démarr. volée est activé. La plage de valeurs et la fonction dépendent du paramètre 1-10 Construction moteur : [0] Asynchrone : [0 à 500 %] Contrôle le pourcentage de la fréquence des impulsions utilisées pour détecter le sens du moteur. L’augmentation de cette valeur a pour effet de diminuer le couple généré. Dans ce mode, 100 % signifie 2 fois la fréquence de glissement. [1] PM non saillant et [2] PM, IPM saillant : [0-10 %] Ce paramètre définit la vitesse du moteur (en % de la vitesse nominale du moteur) en dessous de laquelle la fonction de parking (voir le paramètre 2-06 Courant de parking et le paramètre 2-07 Temps de parking) devient active. Ce paramètre est uniquement actif lorsque le paramètre 1-70 Mode de démarrage est réglé sur [1] Parking et uniquement après le démarrage du moteur.

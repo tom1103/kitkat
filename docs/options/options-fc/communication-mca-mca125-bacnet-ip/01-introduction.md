@@ -36,11 +36,13 @@ This guide is regularly reviewed and updated. All suggestions for improvement ar
 
 The original language of this guide is in English.
 
-|**Version**|**Remarks**|**Software Version**||
-|---|---|---|---|
-|||**Drive**|**BACnet/IP MCA 125**|
-|AU361182716349, version 0201|Update to new software ver-|FC 102: 9.7x|3.05|
-||sions|FC 202: 5.8x||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Version</strong></th><th rowspan="2"><strong>Remarks</strong></th><th colspan="2"><strong>Software Version</strong></th></tr>
+<tr><td><strong>Drive</strong></td><td><strong>BACnet/IP MCA 125</strong></td></tr>
+<tr><td>AU361182716349, version 0201</td><td>Update to new software ver-sions</td><td>FC 102: 9.7x<br>FC 202: 5.8x</td><td>3.05</td></tr>
+</table>
+</div>
 
 ## 1.3 Intended Use
 

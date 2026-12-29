@@ -46,9 +46,12 @@ For systems that use system modules, the communication interface ports are locat
 
 **Figure 5: Communication Port X0, X1, and X2 Locations in the Modular Control Unit**
 
-|1<br>Ethernet port (X0)|2<br>Ethernet port (X1)|
-|---|---|
-|3<br>Ethernet port (X2)||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Ethernet port (X0)</td><td>2</td><td>Ethernet port (X1)</td></tr>
+<tr><td>3</td><td>Ethernet port (X2)</td><td></td><td></td></tr>
+</table>
+</div>
 
 ## 3.4 EtherCAT Port Assignment
 

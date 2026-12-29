@@ -16,26 +16,29 @@ Reversing is permitted only when the reversing bit 15 in the control word and th
 
 For safety reasons the frequency converter stops the motor when:
 
-|**Parameter**|**Function**|**Setting**|
-|---|---|---|
-|Parameter 4-10 Motor<br>Speed Direction|Motor speed range/<br>direction|[2] Both<br>directions|
-|Parameter 5-10 Termin<br>al 18 Digital Input|Digital input 18|[0] No operation|
-|Parameter 5-11 Termin<br>al 19 Digital Input|Digital input 19|[10] Reversing|
-|Parameter 5-40 Functio<br>n Relay|Function relay|[36] Control word<br>bit 11<br>[37] Control word<br>bit 12|
-|Parameter 8-03 Control<br>Word Timeout Time|Control word timeout<br>time|1.0 s|
-|Parameter 8-04 Control<br>Word Timeout Function|Control word timeout<br>function|[2] Stop|
-|Parameter 8-10 Control<br>Word Profile|Control word profile|FC Profile|
-|Parameter 8-50 Coastin<br>g Select|Coasting select|[1] Bus|
-|Parameter 8-51 Quick<br>Stop Select|Quick-stop select|[1] Bus|
-|Parameter 8-52 DC<br>Brake Select|DC-brake select|[1] Bus|
-|Parameter 8-53 Start<br>Select|Start select|[1] Bus|
-|Parameter 8-54 Reversi<br>ng Select|Reversing select|[2] Logic AND|
-|Parameter 8-55 Set-up<br>Select|Set-up select|[1] Bus|
-|Parameter 8-56 Preset<br>Reference Select|Preset reference<br>select|[1] Bus|
-|Parameter 10-01 Baud<br>Rate Select|Baud rate select|Set to match<br>other DeviceNet<br>stations|
-|Parameter 10-02 MAC<br>ID|MAC ID|Set desired<br>station address|
-|Parameter 10-10 Proces<br>s Data Type Selection|Process data type<br>selection|[1] Instance<br>101/151|
-|Parameter 10-12 Proces<br>s Data Config Read|Process Data Config<br>Read|PCD 3: Torque<br>PCD 4: Digital<br>input|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Function</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>Parameter 4-10 Motor Speed Direction</td><td>Motor speed range/direction</td><td>[2] Both directions</td></tr>
+<tr><td>Parameter 5-10 Termin al 18 Digital Input</td><td>Digital input 18</td><td>[0] No operation</td></tr>
+<tr><td>Parameter 5-11 Termin al 19 Digital Input</td><td>Digital input 19</td><td>[10] Reversing</td></tr>
+<tr><td>Parameter 5-40 Functio n Relay</td><td>Function relay</td><td>[36] Control word bit 11<br>[37] Control word bit 12</td></tr>
+<tr><td>Parameter 8-03 Control Word Timeout Time</td><td>Control word timeout time</td><td>1.0 s</td></tr>
+<tr><td>Parameter 8-04 Control Word Timeout Function</td><td>Control word timeout function</td><td>[2] Stop</td></tr>
+<tr><td>Parameter 8-10 Control Word Proﬁle</td><td>Control word proﬁle</td><td>FC Proﬁle</td></tr>
+<tr><td>Parameter 8-50 Coastin g Select</td><td>Coasting select</td><td>[1] Bus</td></tr>
+<tr><td>Parameter 8-51 Quick Stop Select</td><td>Quick-stop select</td><td>[1] Bus</td></tr>
+<tr><td>Parameter 8-52 DC Brake Select</td><td>DC-brake select</td><td>[1] Bus</td></tr>
+<tr><td>Parameter 8-53 Start Select</td><td>Start select</td><td>[1] Bus</td></tr>
+<tr><td>Parameter 8-54 Reversi ng Select</td><td>Reversing select</td><td>[2] Logic AND</td></tr>
+<tr><td>Parameter 8-55 Set-up Select</td><td>Set-up select</td><td>[1] Bus</td></tr>
+<tr><td>Parameter 8-56 Preset Reference Select</td><td>Preset reference select</td><td>[1] Bus</td></tr>
+<tr><td>Parameter 10-01 Baud Rate Select</td><td>Baud rate select</td><td>Set to match other DeviceNet stations</td></tr>
+<tr><td>Parameter 10-02 MAC ID</td><td>MAC ID</td><td>Set desired station address</td></tr>
+<tr><td>Parameter 10-10 Proces s Data Type Selection</td><td>Process data type selection</td><td>[1] Instance 101/151</td></tr>
+<tr><td>Parameter 10-12 Proces s Data Conﬁg Read</td><td>Process Data Conﬁg Read</td><td>PCD 3: Torque PCD 4: Digital input</td></tr>
+</table>
+</div>
 
 **Table 7.1 Function and Setting of the Parameters**
 
@@ -51,11 +54,12 @@ For safety reasons the frequency converter stops the motor when:
 
 In this example, instance 101/151 is placed in the following input/output address, see Table 7.2 and Table 7.3.
 
-|**Input**|0.0–0.15|0.16–0.31|1.0–1.15|1.16–1.31|
-|---|---|---|---|---|
-|**address**|||||
-|**Set-up**|Status|MAV|Motor|Digital|
-||word||torque|input|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Input address</strong></td><td>0.0–0.15</td><td>0.16–0.31</td><td>1.0–1.15</td><td>1.16–1.31</td></tr>
+<tr><td><strong>Set-up</strong></td><td>Status word</td><td>MAV</td><td>Motor torque</td><td>Digital input</td></tr>
+</table>
+</div>
 
 **Table 7.2 Input Address**
 
@@ -69,10 +73,12 @@ In this example, instance 101/151 is placed in the following input/output addres
 
 **Illustration 7.2 Input**
 
-|**Output**|0.0–0.15|0.16–0.31|1.0–1.15|1.16–1.31|
-|---|---|---|---|---|
-|**address**|||||
-|**Set-up**|Control<br>word|Reference|Not used|Not used|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Output address</strong></td><td>0.0–0.15</td><td>0.16–0.31</td><td>1.0–1.15</td><td>1.16–1.31</td></tr>
+<tr><td><strong>Set-up</strong></td><td>Control word</td><td>Reference</td><td>Not used</td><td>Not used</td></tr>
+</table>
+</div>
 
 **Table 7.3 Output Address**
 

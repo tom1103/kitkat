@@ -4,26 +4,35 @@
 
 #### 14-00 Switching Pattern
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the switching pattern: 60° AVM or SFAVM.
 
 NOTE: The drive may adjust the switching pattern automatically to avoid a trip.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|60 AVM||
-|[1]|SFAVM||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>60 AVM</td><td></td></tr>
+<tr><td>[1]</td><td>SFAVM</td><td></td></tr>
+</table>
+</div>
 
 #### 14-01 Switching Frequency
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the drive switching frequency. Changing the switching frequency reduces acoustic noise from the motor. Default values depend on power rating.
 
@@ -31,53 +40,68 @@ NOTE: The output frequency value of the drive must not exceed 10% of the switchi
 
 NOTE: To avoid a trip, the drive can adjust the switching frequency automatically.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|1.0 kHz||
-|[1]|1.5 kHz|Default switching frequency for 355–1200 kW [500–1600 hp],<br>690 V.|
-|[2]|2.0 kHz|Default switching frequency for 250–800 kW [350–1075 hp], 400 V,<br>and 37–315 kW [50–450 hp], 690 V.|
-|[3]|2.5 kHz||
-|[4]|3.0 kHz|Default switching frequency for 18.5–37 kW [25–50 hp], 200 V, and<br>37–200 kW [50–300 hp], 400 V.|
-|[5]|3.5 kHz||
-|[6]|4.0 kHz|Default switching frequency for 5.5–15 kW [7.5–20 hp], 200 V, and<br>11–30 kW [15-40 hp], 400 V.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>1.0 kHz</td><td></td></tr>
+<tr><td>[1]</td><td>1.5 kHz</td><td>Default switching frequency for 355–1200 kW [500–1600 hp],<br>690 V.</td></tr>
+<tr><td>[2]</td><td>2.0 kHz</td><td>Default switching frequency for 250–800 kW [350–1075 hp], 400 V, and 37–315 kW [50–450 hp], 690 V.</td></tr>
+<tr><td>[3]</td><td>2.5 kHz</td><td></td></tr>
+<tr><td>[4]</td><td>3.0 kHz</td><td>Default switching frequency for 18.5–37 kW [25–50 hp], 200 V, and 37–200 kW [50–300 hp], 400 V.</td></tr>
+<tr><td>[5]</td><td>3.5 kHz</td><td></td></tr>
+<tr><td>[6]</td><td>4.0 kHz</td><td>Default switching frequency for 5.5–15 kW [7.5–20 hp], 200 V, and 11–30 kW [15-40 hp], 400 V.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0491-14.png){width=720px}
 
 <span id="page-492"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[7]|5.0 kHz|Default switching frequency for 0.25–3.7 kW [0.34–5 hp], 200 V,<br>and 0.37–7.5 kW [0.5–10 hp], 400 V.|
-|[8]|6.0 kHz||
-|[9]|7.0 kHz||
-|[10]|8.0 kHz||
-|[11]|10.0 kHz||
-|[12]|12.0 kHz||
-|[13]|14.0 kHz||
-|[14]|16.0 kHz||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[7]</td><td>5.0 kHz</td><td>Default switching frequency for 0.25–3.7 kW [0.34–5 hp], 200 V, and 0.37–7.5 kW [0.5–10 hp], 400 V.</td></tr>
+<tr><td>[8]</td><td>6.0 kHz</td><td></td></tr>
+<tr><td>[9]</td><td>7.0 kHz</td><td></td></tr>
+<tr><td>[10]</td><td>8.0 kHz</td><td></td></tr>
+<tr><td>[11]</td><td>10.0 kHz</td><td></td></tr>
+<tr><td>[12]</td><td>12.0 kHz</td><td></td></tr>
+<tr><td>[13]</td><td>14.0 kHz</td><td></td></tr>
+<tr><td>[14]</td><td>16.0 kHz</td><td></td></tr>
+</table>
+</div>
 
 #### 14-02 Switching Pattern Shift Frequency
 
-|**Default value:**|Size related|**Parameter type:**|Range, 15 - 590 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 15 - 590 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Set the frequency where the switching pattern shifts between SFAVM and 60° AVM. Set a value to keep high-speed motors in SFAVM mode during ramp-up and during low-speed operation. The value to set is motor-dependent. The pattern shift frequency can be set when parameter 14-00 Switching Pattern is set to [0] 60 AVM.
 
 #### 14-03 Overmodulation
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: Overmodulation leads to increased torque ripple as harmonics increase.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Off|Select[0] Offfor no overmodulation of the output voltage to<br>avoid torque ripple on the motor shaft. This feature may be useful<br>for applications such as grinding machines.|
-|[1]|On|Select[1] Onto enable the overmodulation function for the<br>output voltage. This is the right option when it is required that<br>the output voltage is higher than 95% of the input voltage<br>(typically when running over-synchronously). The output voltage<br>is increased according to the degree of overmodulation. Control in<br>flux control principle provides an output current of up to 98% of<br>the input current, regardless of parameter14-03 Overmodulation.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td>Select [0] Off for no overmodulation of the output voltage to avoid torque ripple on the motor shaft. This feature may be useful for applications such as grinding machines.</td></tr>
+<tr><td>[1]</td><td>On</td><td>Select [1] On to enable the overmodulation function for the output voltage. This is the right option when it is required that the output voltage is higher than 95% of the input voltage (typically when running over-synchronously). The output voltage is increased according to the degree of overmodulation. Control in flux control principle provides an output current of up to 98% of the input current, regardless of parameter 14-03 Overmodulation.</td></tr>
+</table>
+</div>
 
 <span id="page-493"></span>
 
@@ -87,37 +111,59 @@ NOTE: Overmodulation leads to increased torque ripple as harmonics increase.
 |[3]|Limit output voltage|This option limits the motor voltage to the nominal motor voltage<br>in parameter1-22 Motor Voltage.|
 |14-04 Acoustic Noise Reduction|||
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|Off|No change of the acoustic motor switching noise.||
-|[1]|On|Select to reduce the acoustic noise from the motor.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td>No change of the acoustic motor switching noise.</td></tr>
+<tr><td>[1]</td><td>On</td><td>Select to reduce the acoustic noise from the motor.</td></tr>
+</table>
+</div>
 
 #### 14-05 PWM Generation
 
-|**Default value:**|[0] Standard|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Standard</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter in VVC+ and U/f mode only. When running with low ratio between switch frequency and output frequency (especially close to or <10:1), it is possible to improve the resolution of the PWM modulation and optimize the output voltage.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Standard|Use this setting for standard motors.|
-|[1]|Double update|Updates the PWM pattern twice per switch period. Select this<br>option to achieve a more optimal sinus-wave and a slight increase<br>of the output voltage.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Standard</td><td>Use this setting for standard motors.</td></tr>
+<tr><td>[1]</td><td>Double update</td><td>Updates the PWM pattern twice per switch period. Select this option to achieve a more optimal sinus-wave and a slight increase of the output voltage.</td></tr>
+</table>
+</div>
 
 #### 14-06 Dead Time Compensation
 
-|**Default value:**|[1] On|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]|Off|No compensation.||
-|[1]*|On|Activates dead-time compensation.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] On</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td>No compensation.</td></tr>
+<tr><td>[1]*</td><td>On</td><td>Activates dead-time compensation.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0493-09.png){width=720px}
 
@@ -133,10 +179,13 @@ Parameter for configuring the monitoring and handling of a mains failure. If a m
 
 #### 14-10 Mains Failure
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 When parameter 1-00 Configuration Mode is set to [2] Torque, the following options are inactive:
 
@@ -152,10 +201,13 @@ NOTE: This parameter cannot be changed while the motor is running.
 
 Parameter 14-10 Mains Failure is typically used where short mains interruptions (voltage dips) are present. At 100% load and a short voltage interruption, the DC voltage on the main capacitors drops quickly. For larger drives, it only takes a few milliseconds before the DC level drops to about 373 V DC, and the IGBTs cut off and lose the control of the motor. When mains is restored, and the IGBTs start again, the output frequency and voltage vector do not correspond to the speed/frequency of the motor, and the result is normally an overvoltage or overcurrent, mostly resulting in a trip lock. Parameter 14-10 Mains Failure can be programmed to avoid this situation. Select the function according to which the drive must act when the threshold in parameter 14-11 Mains Fault Voltage Level is reached.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|No function|The drive does not compensate for a mains interruption. The<br>voltage on the DC link drops quickly and motor control is lost<br>within milliseconds to seconds. This situation results in a trip lock.|
-|[1]|Ctrl. ramp-down|Control of the motor remains with the drive, and the drive<br>performs a controlled ramp down from parameter14-11 Mains<br>Fault Voltage Level. If parameter2-10 Brake Functionis[0] Off<br>or[2] AC brake, the ramp follows the overvoltage ramping. If<br>parameter2-10 Brake Functionis[1] Resistor Brake, the ramp<br>follows the setting in parameter3-81 Quick Stop Ramp Time.<br>This selection is useful in pump applications, where the inertia is<br>low and the friction is high. When mains is restored, the output<br>frequency ramps the motor up to the reference speed. If the<br>mains interruption is prolonged, the controlled ramp down may<br>bring the output frequency down to 0 RPM, and when the mains is<br>restored, the application is ramped up from 0 RPM to the previous<br>reference speed via the normal ramp-up. If the energy in the DC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>No function</td><td>The drive does not compensate for a mains interruption. The voltage on the DC link drops quickly and motor control is lost within milliseconds to seconds. This situation results in a trip lock.</td></tr>
+<tr><td>[1]</td><td>Ctrl. ramp-down</td><td>Control of the motor remains with the drive, and the drive performs a controlled ramp down from parameter 14-11 Mains Fault Voltage Level. If parameter 2-10 Brake Function is [0] Off<br>or [2] AC brake, the ramp follows the overvoltage ramping. If parameter 2-10 Brake Function is [1] Resistor Brake, the ramp follows the setting in parameter 3-81 Quick Stop Ramp Time.<br>This selection is useful in pump applications, where the inertia is low and the friction is high. When mains is restored, the output frequency ramps the motor up to the reference speed. If the mains interruption is prolonged, the controlled ramp down may bring the output frequency down to 0 RPM, and when the mains is restored, the application is ramped up from 0 RPM to the previous reference speed via the normal ramp-up. If the energy in the DC</td></tr>
+</table>
+</div>
 
 ![](../_img/p0494-16.png){width=701px}
 
@@ -189,22 +241,15 @@ The DC level during [4] Kinetic backup equals parameter 14-11 Mains Fault Voltag
 
 <span id="page-496"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|||reduce UDCto parameter14-11 Mains Fault Voltage Level<br>x 1.35 by increasing the speed. This cannot be done as the<br>mains cannot be lowered.<br>l<br>If the motor runs mechanically. The same mechanism as in<br>point 2 applies, but the inertia prevents the speed from going<br>above the reference speed. This leads to the motor running<br>mechanically until the speed is above the reference speed<br>and the situation in point 2 occurs. Instead of waiting for that<br>criterion, point 3 is introduced.|
-|[5]|Kinetic back-up, trip|The difference between kinetic back-up with and without trip is<br>that the latter always ramps down to 0 RPM and trips, regardless<br>of whether mains returns or not. The function does not detect if<br>mains returns. This is the reason for the relatively high level on the|
-|||DC link during ramp-down.|
-|||A<br>B<br>C<br>D<br>920.10<br>UDC<br>[V]|
-|||790 V<br>e30bc|
-|||UDC|
-|||SP-11*1.35|
-|||n [RPM]<br>t [S]|
-|||Ref<br>0<br>t [S]|
-|||**Figure 88: Kinetic Back-up Trip**|
-|||A<br>Normal operation<br>B<br>Mains failure|
-|||C<br>Kinetic back-up<br>D<br>Trip|
-|[6]|Alarm||
-|[7]|Kin. back-up, trip w recovery|This option is valid in VVC+ only. Kinetic back-up with recovery<br>combines the features of kinetic back-up and kinetic back-up<br>with trip. This feature makes it possible to select between kinetic<br>back-up and kinetic back-up with trip, based on a recovery speed,<br>configurable in Parameter14-15 Kin. Back-up Trip Recovery Level.<br>If mains does not return, the drive ramps down to 0 RPM and trips.<br>If mains returns while in kinetic back-up at a speed above the<br>value in Parameter14-15 Kin. Back-up Trip Recovery Level, normal<br>operation is resumed. This is equal to[4] Kinetic Back-up. The DC<br>level during_[7] Kin. back-up, trip w recovery_is parameter14-11<br>Mains Fault Voltage Levelx 1.35.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td></td><td></td><td>reduce UDC to parameter 14-11 Mains Fault Voltage Level<br>x 1.35 by increasing the speed. This cannot be done as the mains cannot be lowered.<br>• If the motor runs mechanically. The same mechanism as in point 2 applies, but the inertia prevents the speed from going above the reference speed. This leads to the motor running mechanically until the speed is above the reference speed and the situation in point 2 occurs. Instead of waiting for that criterion, point 3 is introduced.</td></tr>
+<tr><td>[5]</td><td>Kinetic back-up, trip</td><td>The difference between kinetic back-up with and without trip is that the latter always ramps down to 0 RPM and trips, regardless of whether mains returns or not. The function does not detect if mains returns. This is the reason for the relatively high level on the DC link during ramp-down.<br>UDC [V] A B C D e30bc920.10<br>790 V<br>UDC<br>SP-11*1.35<br>n [RPM] t [S]<br>Ref<br>0<br>t [S]<br><strong>Figure 88: Kinetic Back-up Trip</strong><br>A Normal operation B Mains failure<br>C Kinetic back-up D Trip</td></tr>
+<tr><td>[6]</td><td>Alarm</td><td></td></tr>
+<tr><td>[7]</td><td>Kin. back-up, trip w recovery</td><td>This option is valid in VVC+ only. Kinetic back-up with recovery combines the features of kinetic back-up and kinetic back-up with trip. This feature makes it possible to select between kinetic back-up and kinetic back-up with trip, based on a recovery speed, configurable in Parameter 14-15 Kin. Back-up Trip Recovery Level. If mains does not return, the drive ramps down to 0 RPM and trips. If mains returns while in kinetic back-up at a speed above the value in Parameter 14-15 Kin. Back-up Trip Recovery Level, normal operation is resumed. This is equal to [4] Kinetic Back-up. The DC level during [7] Kin. back-up, trip w recovery is parameter 14-11 Mains Fault Voltage Level x 1.35.</td></tr>
+</table>
+</div>
 
 <span id="page-497"></span>
 
@@ -222,11 +267,13 @@ If mains returns while in kinetic back-up at a speed below Parameter 14-15 Kin. 
 
 **Figure 90: Kinetic Back-up Trip w/Recovery, Slow Ramp, Mains Returns Below Parameter** 14-15 Kin. Back-up Trip Recovery Level
 
-|A|Normal operation|B|Mains failure|
-|---|---|---|---|
-|C|Kinetic back-up|D|Mains return|
-|E|Kinetic back-up, ramping|F|Trip|
-||to trip|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Normal operation</td><td>B</td><td>Mains failure</td></tr>
+<tr><td>C</td><td>Kinetic back-up</td><td>D</td><td>Mains return</td></tr>
+<tr><td>E</td><td>Kinetic back-up, ramping to trip</td><td>F</td><td>Trip</td></tr>
+</table>
+</div>
 
 If the ramp is quicker than the ramp-down speed of the application, the ramping generates current. This results in a higher UDC, which is limited using the brake chopper/resistor brake.
 
@@ -236,11 +283,13 @@ If the ramp is quicker than the ramp-down speed of the application, the ramping 
 
 **Figure 91: Kinetic Back-up Trip w/Recovery, Quick Ramp, Mains Returns Below Parameter** 14-15 Kin. Back-up Trip Recovery Level
 
-|A|Normal operation|B|Mains failure|
-|---|---|---|---|
-|C|Kinetic back-up|D|Mains return|
-|E|Kinetic back-up ramping to|F|Trip|
-||trip|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Normal operation</td><td>B</td><td>Mains failure</td></tr>
+<tr><td>C</td><td>Kinetic back-up</td><td>D</td><td>Mains return</td></tr>
+<tr><td>E</td><td>Kinetic back-up ramping to trip</td><td>F</td><td>Trip</td></tr>
+</table>
+</div>
 
 ![](../_img/p0498-04.png){width=250px}
 
@@ -256,16 +305,22 @@ NOTE: This option is not available with IMC. The purpose of this function is to 
 
 <span id="page-499"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|||since this is not possible in a low-inertia application without any<br>generative power in the motor/load. The selection is valid for IPM<br>and SPM motors in Flux. To ensure that the function is activated,<br>set parameter14-11 Mains Failure Voltage Levelhigher than<br>the expected voltage drop level. The quick ramp down must be<br>set fast enough to endure a significant load drop to allow the<br>control to run at reduced voltage, and it must be slow enough<br>not to reach standstill before voltage returns - if possible. If speed<br>reaches 0, it stays there until voltage returns and ramps up. If an<br>alarm is required at standstill, it can be programmed in the SLC. An<br>optional delay, set in parameter40-14 Mains Loss Duration, can be<br>activated before ramping up to bypass and ripple on the DC link<br>when power returns.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td></td><td></td><td>since this is not possible in a low-inertia application without any generative power in the motor/load. The selection is valid for IPM and SPM motors in Flux. To ensure that the function is activated, set parameter 14-11 Mains Failure Voltage Level higher than<br>the expected voltage drop level. The quick ramp down must be set fast enough to endure a significant load drop to allow the control to run at reduced voltage, and it must be slow enough not to reach standstill before voltage returns - if possible. If speed reaches 0, it stays there until voltage returns and ramps up. If an alarm is required at standstill, it can be programmed in the SLC. An optional delay, set in parameter 40-14 Mains Loss Duration, can be activated before ramping up to bypass and ripple on the DC link when power returns.</td></tr>
+</table>
+</div>
 
 14-11 Mains Fault Voltage Level
 
-|**Default value:**|Size related|**Parameter type:**|Range, 140 - 800 V|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 140 - 800 V</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter defines the threshold voltage at which the function in parameter 14-10 Mains Failure is activated. Select the detection level depending on the supply quality. For a supply of 380 V, set parameter 14-11 Mains Fault Voltage Level to 342 V. This results in a DC detection level of 462 V (parameter 14-11 Mains Fault Voltage Level x 1.35).
 
@@ -273,68 +328,88 @@ NOTE: Converting from VLT 5000 to FC 300: Even though the setting of the mains v
 
 #### 14-12 Response to Mains Imbalance
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Make sure that the setting in parameter 0-03 Regional Setting matches the actual grid.
 
 Operation under severe mains imbalance conditions reduces the lifetime of the motor. Conditions are considered severe if the motor is operated continuously near nominal load (for example, a pump or a fan running near full speed). Select the level of operation when mains imbalance conditions occur. Options [5] Fast trip lock to [7] Fast warning are based on a principle which enures detection of a missing mains phase within 2 s and responds according to the selection. See parameter 14-17 Fast Mains Phase Loss and parameter 14-18 Fast Mains Phase Loss Min Power. A minimum load on the drive of 2% nominal power is required for detection of missing mains phase.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Trip Lock|A trip lock is triggered upon a mains phase imbalance.|
-|[1]|Warning|A warning is issued upon a mains phase imbalance.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Trip Lock</td><td>A trip lock is triggered upon a mains phase imbalance.</td></tr>
+<tr><td>[1]</td><td>Warning</td><td>A warning is issued upon a mains phase imbalance.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0499-11.png){width=720px}
 
 <span id="page-500"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Disabled|Mains failure detection is disabled.|
-|[3]|Derate|The drive derates upon a mains phase imbalance.|
-|[4]|Trip|The drive trips.|
-|[5]|Fast Trip Lock|A trip lock occurs when a mains input phase is missing.|
-|[6]|Fast Trip|The drive trips when a mains input phase is missing.|
-|[7]|Fast Warning|A warning occurs when a mains input phase is missing.|
-|[8]|Fast derate||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Disabled</td><td>Mains failure detection is disabled.</td></tr>
+<tr><td>[3]</td><td>Derate</td><td>The drive derates upon a mains phase imbalance.</td></tr>
+<tr><td>[4]</td><td>Trip</td><td>The drive trips.</td></tr>
+<tr><td>[5]</td><td>Fast Trip Lock</td><td>A trip lock occurs when a mains input phase is missing.</td></tr>
+<tr><td>[6]</td><td>Fast Trip</td><td>The drive trips when a mains input phase is missing.</td></tr>
+<tr><td>[7]</td><td>Fast Warning</td><td>A warning occurs when a mains input phase is missing.</td></tr>
+<tr><td>[8]</td><td>Fast derate</td><td></td></tr>
+</table>
+</div>
 
 #### 14-14 Kin. Back-up Time-up
 
-|**Default value:**|60 s|**Parameter type:**|Range, 0 - 60 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>60 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter defines the kinetic backup timeout in flux mode when running on low voltage grids. If the supply voltage does not exceed the value defined in parameter 14-11 Mains Fault Voltage Level +5% within the specified time, the drive automatically runs a controlled ramp-down profile before stop.
 
 #### 14-15 Kin. Back-up Trip Recovery Level
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 60000.000|
-|---|---|---|---|
-||||ReferenceFeedbackUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60000.000 ReferenceFeedbackUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter specifies the kinetic backup trip recovery level. The unit is defined in parameter 0-02 Motor Speed Unit.
 
 #### 14-16 Kin. Back-up Gain
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 500%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 500%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the kinetic backup gain value in %.
 
 #### 14-17 Fast Mains Phase Loss Level
 
-|**Default value:**|100%|**Parameter type:**|Range, 0 - 500%|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 500%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the level at which the functions Fast Mains Phase Loss Trip or Fast Mains Phase Loss Warning (see parameter 14-12 Response to Mains Imbalance) should be activated.
 
@@ -344,10 +419,13 @@ NOTE: A lower level than the default might cause false alarms as it increases se
 
 #### 14-18 Fast Mains Phase Loss Min Power
 
-|**Default value:**|2%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>2%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the minimum power level (% of nominal power) at which the functions Fast Mains Phase Loss Trip or Fast Mains Phase Loss Warning (see parameter 14-12 Response to Mains Imbalance) should be activated.
 
@@ -359,10 +437,13 @@ Parameters for configuring auto reset handling, special trip handling, and contr
 
 #### 14-20 Reset Mode
 
-|**Default value:**|[0] Manual reset|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Manual reset</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the reset function after tripping. Once reset, the drive can be restarted.
 
@@ -378,26 +459,35 @@ NOTE: The motor may start without warning. If the specified number of automatic 
 
 <span id="page-502"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[13]|Infinite auto reset|Select this option for continuous resetting after tripping.|
-|[14]|Reset at power-up||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[13]</td><td>Infinite auto reset</td><td>Select this option for continuous resetting after tripping.</td></tr>
+<tr><td>[14]</td><td>Reset at power-up</td><td></td></tr>
+</table>
+</div>
 
 #### 14-21 Automatic Restart Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 3600 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the time interval from trip to start of the automatic reset function. This parameter is active when parameter 14-20 Reset Mode is set to [1]–[13] Automatic reset.
 
 #### 14-22 Operation Mode
 
-|**Default value:**|[0] Normal operation|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Normal operation</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this parameter to specify normal operation, to perform tests, or to initialize all parameters except parameter 15-03 Power Up's, parameter 15-04 Over Temp's, and parameter 15-05 Over Volt's. This function is active only when the power is cycled to the drive. Select [0] Normal operation for normal operation of the drive with the motor in the selected application. Select [1] Control card test to test the analog and digital inputs and outputs and the +10 V control voltage. The test requires a test connector with internal connections. Use the following procedure for the control card test:
 
@@ -433,16 +523,18 @@ Replace the drive or control card. The red indicator light on the control card i
 
 Select [2] Initialisation to reset all parameter values to default settings, except for: Parameter 15-03 Power Up's, parameter 15-04 Over Temp's, and parameter 15-05 Over Volt's. The drive resets during the next power-up. Parameter 14-22 Operation Mode also returns to the default setting [0] Normal operation.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Normal operation||
-|[1]|Control card test|Remember to set switches S201 (A53) and S202 (A54) as specified<br>in the parameter description when performing a control card test.<br>Otherwise, the test fails.|
-|[2]|Initialisation|Select this option to perform initialization. This option does not<br>clear the service logs.|
-|[3]|Boot mode||
-|[4]|Initialize all parameters||
-|[5]|Clear service logs|NOTE:Save the log information using MCT 10 Set-up Software<br>before clearing the service logs.|
-|||Select this option and perform a power cycle to clear the log.|
-|[6]|Clear param. log||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Normal operation</td><td></td></tr>
+<tr><td>[1]</td><td>Control card test</td><td>Remember to set switches S201 (A53) and S202 (A54) as specified in the parameter description when performing a control card test. Otherwise, the test fails.</td></tr>
+<tr><td>[2]</td><td>Initialisation</td><td>Select this option to perform initialization. This option does not clear the service logs.</td></tr>
+<tr><td>[3]</td><td>Boot mode</td><td></td></tr>
+<tr><td>[4]</td><td>Initialize all parameters</td><td></td></tr>
+<tr><td>[5]</td><td>Clear service logs</td><td>NOTE: Save the log information using MCT 10 Set-up Software before clearing the service logs.<br>Select this option and perform a power cycle to clear the log.</td></tr>
+<tr><td>[6]</td><td>Clear param. log</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0503-09.png){width=720px}
 
@@ -450,28 +542,37 @@ Select [2] Initialisation to reset all parameter values to default settings, exc
 
 #### 14-24 Trip Delay at Current Limit
 
-|**Default value:**|60 s|**Parameter type:**|Range, 0 - 60 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>60 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the current limit trip delay in s. When the output current reaches the current limit (parameter 4-18 Current Limit), a warning is triggered. When the current limit warning has been continuously present for the period specified in this parameter, the drive trips. To run continuously in current limit without tripping, set the parameter to 60 s. Thermal monitoring of the drive remains active.
 
 #### 14-25 Trip Delay at Torque Limit
 
-|**Default value:**|60 s|**Parameter type:**|Range, 0 - 60 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>60 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the torque limit trip delay in s. When the output torque reaches the torque limits (parameter 4-16 Torque Limit Motor Mode and parameter 4-17 Torque Limit Generator Mode), a warning is triggered. When the torque limit warning has been continuously present for the period specified in this parameter, the drive trips. Disable the trip delay by setting the parameter to 60 s. Thermal monitoring of the drive remains active.
 
 #### 14-26 Trip Delay at Inverter Fault
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 35 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 35 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 When the drive detects an overvoltage in the set time, a trip is effected after the set time. If the value is 0, protection mode is disabled.
 
@@ -501,46 +602,66 @@ limit. By using a digital input set to [2] Coast inverse or [3] Coast and reset 
 
 14-30 Current Lim Ctrl, Proportional Gain
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 500%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 500%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Enter the proportional gain value for the current limit controller. Selection of a high value makes the controller react faster. Too high a setting leads to controller instability.
 
 #### 14-31 Current Lim Ctrl, Integration Time
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.002 - 2 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.002 - 2 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Controls the current limit control integration time. Selection of a low value makes it react faster. Too low a value leads to controller instability.
 
 #### 14-32 Current Lim Ctrl, Filter Time
 
-|**Default value:**|Size related|**Parameter type:**|Range,|1 - 100 ms|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-4||
-|**Data type:**|Uint16|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 100 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Controls the current limit control low-pass filter. This makes it possible to react to peak values or to average values. When selecting average values, it is sometimes possible to run with higher output current and instead trip on the hardware limit for current. However, the control reacts slower as it does not react on immediate values.
 
 #### 14-33 Torque Change Detection
 
-|**Default value:**|–|**Parameter type:**<br>Option|
-|---|---|---|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]|Disabled||
-|[1]|Enable|Use this function in VVC+, flux, and in speed mode. The torque<br>load is minimum 15% of nominal torque and the actual speed<br>equals to the reference. Parameter14-39 Torque Change<br>Threshold Limitis used for threshold limit generation.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Enable</td><td>Use this function in VVC+, flux, and in speed mode. The torque load is minimum 15% of nominal torque and the actual speed equals to the reference. Parameter 14-39 Torque Change Threshold Limit is used for threshold limit generation.</td></tr>
+</table>
+</div>
 
 #### 14-34 Stall Protection Adjustment Factor
 
-|**Default value:**|100%|**Parameter type:**|Range, 50 - 200%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 50 - 200%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
+</table>
+</div>
 
 ![](../_img/p0505-15.png){width=720px}
 
@@ -556,39 +677,53 @@ NOTE: This parameter is active when parameter 14-35 Stall Protection is set to [
 
 #### 14-35 Stall Protection
 
-|**Default value:**|[1] Enabled|**Parmaeter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Enabled</td><td><strong>Parmaeter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is active in flux mode only.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Disabled|Disables stall protection in field weakening flux mode and may|
-|||cause loss of motor control.|
-|[1]*|Enabled|Enables stall protection in field weakening flux mode.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td>Disables stall protection in field weakening flux mode and may cause loss of motor control.</td></tr>
+<tr><td>[1]*</td><td>Enabled</td><td>Enables stall protection in field weakening flux mode.</td></tr>
+</table>
+</div>
 
 #### 14-36 Field-weakening Function
 
-|**Default value:**|[0] Auto|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Auto</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the field-weakening function mode in flux mode.
 
-|**Option Number**|**Option Name**|**Description**|
-|---|---|---|
-|[0]*|Auto|In this mode, the drive calculates the optimal torque output.<br>Measured DC-link voltage determines the phase-to-phase motor<br>voltage. Magnetizing reference is based on the actual voltage and<br>utilizes the information about the model of the motor.|
-|[1]|1/x|The drive reduces torque output. The drive sets the magnetizing<br>reference inversely proportional to the speed using a static curve<br>that shows the relationship between DC-link voltage and the<br>speed.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option Number</strong></th><th><strong>Option Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Auto</td><td>In this mode, the drive calculates the optimal torque output. Measured DC-link voltage determines the phase-to-phase motor voltage. Magnetizing reference is based on the actual voltage and utilizes the information about the model of the motor.</td></tr>
+<tr><td>[1]</td><td>1/x</td><td>The drive reduces torque output. The drive sets the magnetizing reference inversely proportional to the speed using a static curve that shows the relationship between DC-link voltage and the speed.</td></tr>
+</table>
+</div>
 
 #### 14-37 Fieldweakening Speed
 
-|**Default value:**|Size related|**Parameter type:**|Range, 10 - 60000 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 10 - 60000 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-507"></span>
 
@@ -596,19 +731,25 @@ Enter the start speed for option [1] [1/x] in parameter 14-36 Fieldweakening Fun
 
 #### 14-38 Field Weakening Controller Gain
 
-|**Default value:**|20%|**Parameter type:**|Range, 10 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>20%</td><td><strong>Parameter type:</strong></td><td>Range, 10 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the integral gain for the field weakening controller.
 
 #### 14-39 Torque Change Threshold Limit
 
-|**Default value:**|Size related|**Parameter type:**|Range, 10 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 10 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the torque change threshold limit in % of the actual torque. When the actual torque exceeds the torque threshold value, the drive trips within 10 ms.
 
@@ -618,10 +759,13 @@ This parameter group contains parameters for adjusting the energy optimization l
 
 #### 14-40 VT Level
 
-|**Default value:**|66%|**Parameter type:**|Range, 40 - 90%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>66%</td><td><strong>Parameter type:</strong></td><td>Range, 40 - 90%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: This parameter cannot be adjusted while the motor is running.
 
@@ -631,10 +775,13 @@ Enter the level of motor magnetization at low speed. Selection of a low value re
 
 14-41 AEO Minimum Magnetization
 
-|**Default value:**|Size related|**Parameter type:**|Range, 30 - 200%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 30 - 200%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is not active when parameter 1-10 Motor Construction is set to [1] PM non-salient SPM.
 
@@ -644,10 +791,13 @@ Enter the minimum allowable magnetization for AEO. Selection of a low value redu
 
 #### 14-42 Minimum AEO Frequency
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 255 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 255 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is not active when parameter 1-10 Motor Construction is set to [1] PM non-salient SPM.
 
@@ -655,19 +805,25 @@ Enter the minimum frequency at which the automatic energy optimization (AEO) is 
 
 #### 14-43 Motor Cosphi
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.40 - 0.95|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.40 - 0.95</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The Cos(phi) setpoint is automatically set for optimum AEO performance. This parameter should normally not be altered. However, in some situations it may be necessary to enter a new value to fine-tune.
 
 #### 14-44 d-axis Reference Gain
 
-|**Default value:**|100%|**Parameter type:**|Range, 0 - 200%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 200%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Adjustment parameter for the d-axis current. 100% indicates maximum torque per ampere value based on the motor parameters. Increasing the maximum torque can improve the power factor of the machine, which may increase the current consumption. The adjustment parameter allows to:
 
@@ -677,51 +833,71 @@ Adjustment parameter for the d-axis current. 100% indicates maximum torque per a
 
 #### 14-46 PROFIEnergy Times
 
-|**Default value:**|Size related|**Parameter type:**|Array [3]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [3]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Parameter with an array of 3. _[0] Time to pause_ , _[1] Time min stay_ , _[2] Time regular operate_ .
 
 #### 14-47 PROFIEnergy State
 
-|**Default value:**|[255] Ready to operate|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[255] Ready to operate</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 <span id="page-509"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[1]|LCP off||
-|[4]|Internal fan off||
-|[7]|Gatedrive off||
-|[10]|Mains off||
-|[13]|External fan off||
-|[255]*|Ready to operate||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]</td><td>LCP off</td><td></td></tr>
+<tr><td>[4]</td><td>Internal fan off</td><td></td></tr>
+<tr><td>[7]</td><td>Gatedrive off</td><td></td></tr>
+<tr><td>[10]</td><td>Mains off</td><td></td></tr>
+<tr><td>[13]</td><td>External fan off</td><td></td></tr>
+<tr><td>[255]*</td><td>Ready to operate</td><td></td></tr>
+</table>
+</div>
 
 #### 14-48 PROFIEnergy Desired State
 
-|**Default value:**|[255] Ready to operate|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
-|**Option**|**Name**|**Description**||
-|[1]|LCP off|||
-|[4]|Internal fan off|||
-|[7]|Gatedrive off|||
-|[10]|Mains off|||
-|[13]|External fan off|||
-|[255]*|Ready to operate|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[255] Ready to operate</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]</td><td>LCP off</td><td></td></tr>
+<tr><td>[4]</td><td>Internal fan off</td><td></td></tr>
+<tr><td>[7]</td><td>Gatedrive off</td><td></td></tr>
+<tr><td>[10]</td><td>Mains off</td><td></td></tr>
+<tr><td>[13]</td><td>External fan off</td><td></td></tr>
+<tr><td>[255]*</td><td>Ready to operate</td><td></td></tr>
+</table>
+</div>
 
 #### 14-49 PROFIEnergy Info
 
-|**Default value:**|0|**Parameter type:**|Array [115]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Array [115]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Read-out information about PROFIEnergy.
 
@@ -735,15 +911,19 @@ The following table details the recommended AMA options when motor filters are c
 
 **Table 49: Motor Filter Types**
 
-|**Motor construction**|**Filter type**||
-|---|---|---|
-||**MCC 102 dU/dt filters**<br>**Valid options in parameter**1-29 Aut|**MCC 101 Sine-wave filters and MCC 201**<br>**All-mode filters**<br>omatic Motor Adaptation (AMA)|
-|Induction and SPM|[1] Complete AMA|[2] Reduced AMA|
-||[2] Reduced AMA|[4] Enabled reduced AMA II|
-||[4] Enable reduced AMA II|–|
-|IPM|[1] Complete AMA|[2] Reduced AMA|
-||[2] Reduced AMA|AMA II not available|
-||AMA II not available|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="3"><strong>Motor construction</strong></th><th colspan="2"><strong>Filter type</strong></th></tr>
+<tr><td><strong>MCC 102 dU/dt filters</strong></td><td><strong>MCC 101 Sine-wave filters and MCC 201 All-mode filters</strong></td></tr>
+<tr><td colspan="2"><strong>Valid options in parameter</strong> 1-29 Automatic Motor Adaptation (AMA)</td></tr>
+<tr><td rowspan="3">Induction and SPM</td><td>[1] Complete AMA</td><td>[2] Reduced AMA</td></tr>
+<tr><td>[2] Reduced AMA</td><td>[4] Enabled reduced AMA II</td></tr>
+<tr><td>[4] Enable reduced AMA II</td><td>–</td></tr>
+<tr><td rowspan="3">IPM</td><td>[1] Complete AMA</td><td>[2] Reduced AMA</td></tr>
+<tr><td>[2] Reduced AMA</td><td>AMA II not available</td></tr>
+<tr><td>AMA II not available</td><td>–</td></tr>
+</table>
+</div>
 
 NOTE:
 
@@ -757,59 +937,78 @@ Use these parameters when operating the drive under special environmental condit
 
 #### 14-50 RFI Filter
 
-|**Default value:**|[1] On|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] On</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Turn the RFI filter on or off. The RFI filter ensures that the drive complies with EMC standards. Select [0] Off only when the drive is connected to an isolated mains source (IT mains).
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Off||
-|[1]*|On||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td></td></tr>
+<tr><td>[1]*</td><td>On</td><td></td></tr>
+</table>
+</div>
 
 14-51 DC-link Compensation
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Data type:**|Uint8|
-|**Change during**|True|||
-|**operation:**||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Data type:</strong></td><td>Uint8</td></tr>
+<tr><td><strong>Change during operation:</strong></td><td>True</td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-511"></span>
 
 The rectified AC-DC voltage in the DC link of the drive is associated with voltage ripples. These ripples can increase in magnitude with increased load. These ripples are undesirable because they can generate current and torque ripples. A compensation method is used to reduce these voltage ripples in the DC link. In general, DC-link compensation is recommended for most applications, but pay attention when operating in field weakening as it can generate speed oscillations at the motor shaft. In field weakening, turn off DC-link compensation.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Off|Disables DC-link compensation.|
-|[1]|On|Enables DC-link compensation.|
-|[2]|Advanced|Improved compensation of DC-link ripple caused by mains<br>frequency and phase imbalance.|
-|||NOTE:Parameter0-03 Regional Settingmust be set correctly<br>according to the actual mains grid.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td>Disables DC-link compensation.</td></tr>
+<tr><td>[1]</td><td>On</td><td>Enables DC-link compensation.</td></tr>
+<tr><td>[2]</td><td>Advanced</td><td>Improved compensation of DC-link ripple caused by mains frequency and phase imbalance.<br>NOTE: Parameter 0-03 Regional Setting must be set correctly according to the actual mains grid.</td></tr>
+</table>
+</div>
 
 #### 14-52 Fan Control
 
-|**Default value:**|[0] Auto|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Auto</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the minimum speed of the main fan.
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]*|Auto|Select [0] Auto to run fan only when internal temperature in the<br>drive is in the range from 35 °C (95 °F) to approximately 55 °C (131<br>°F). The fan runs at low speed below 35 °C (95 °F), and at full speed<br>at approximately 55 °C (131 °F).||
-|[1]|On 50%|The fan always runs at 50% speed or above. The fan runs at 50%<br>speed at 35 °C (95 °F), and at full speed at approximately 55 °C<br>(131 °F).||
-|[2]|On 75%|The fan always runs at 75% speed or above. The fan runs at 75%<br>speed at 35 °C (95 °F), and at full speed at approximately 55 °C<br>(131 °F).||
-|[3]|On 100%|The fan always runs at 100% speed.||
-|[4]|Auto (Low temp env.)|This option is the same as [0] Auto , but with special considerations<br>around and below 0 °C (32 °F). In option [0] Auto there is a risk that<br>the fan starts running around 0 °C as the drive detects a sensor<br>fault and thus protects the drive while reporting warning 66, Heat<br>sink Temperature Low . Option [4] Auto (Low temp env.) can be used<br>in very cold environments and prevents the negative effects of<br>this further cooling and avoids warning 66, Heat sink Temperature<br>Low .||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Auto</td><td>Select [0] Auto to run fan only when internal temperature in the drive is in the range from 35 °C (95 °F) to approximately 55 °C (131 °F). The fan runs at low speed below 35 °C (95 °F), and at full speed at approximately 55 °C (131 °F).</td></tr>
+<tr><td>[1]</td><td>On 50%</td><td>The fan always runs at 50% speed or above. The fan runs at 50% speed at 35 °C (95 °F), and at full speed at approximately 55 °C (131 °F).</td></tr>
+<tr><td>[2]</td><td>On 75%</td><td>The fan always runs at 75% speed or above. The fan runs at 75% speed at 35 °C (95 °F), and at full speed at approximately 55 °C (131 °F).</td></tr>
+<tr><td>[3]</td><td>On 100%</td><td>The fan always runs at 100% speed.</td></tr>
+<tr><td>[4]</td><td>Auto (Low temp env.)</td><td>This option is the same as [0] Auto, but with special considerations around and below 0 °C (32 °F). In option [0] Auto there is a risk that the fan starts running around 0 °C as the drive detects a sensor fault and thus protects the drive while reporting warning 66, Heat sink Temperature Low. Option [4] Auto (Low temp env.) can be used in very cold environments and prevents the negative effects of this further cooling and avoids warning 66, Heat sink Temperature Low.</td></tr>
+</table>
+</div>
 
 #### 14-53 Fan Monitor
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0511-08.png){width=720px}
 
@@ -857,10 +1056,13 @@ Use the setting for backward compatibility purposes. Set parameter 14-56 Capacit
 |||When setting the option for VLT® MCC 201 All-mode Filter, the<br>parameter enables all-mode filter operating conditions, which<br>include settings for a minimum allowed limit to the switching<br>frequency and ensure the filter is operated within the safe range<br>of switching frequencies.<br>The option supports all control principle operations of the filter.<br>Set parameter14-56 Capacitance Output Filterand parameter<br>14-57 Inductance Output Filter.<br>Setting the option allows the modulation pattern to be set to<br>stator flux asynchronous vector modulation (SFAVM), which<br>reduces the acoustic switching noise from the filter.|
 |14-56 Capacitance Output Filter|||
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.1 - 6500 uF|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.1 - 6500 uF</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Set the Cy (capacitance) value of the output filter in uF, when using VLT® MCC 101 Sine-wave filter and VLT® MCC 201 All-mode filter. See the filter product label for the capacitance value. The value is the equivalent star-connected capacitance of the filter. When the filters are installed in parallel, enter the combined capacitance value of the paralleled filter. The value is the equivalent star-connected capacitance (Cy) of the filter multiplied by the number of installed paralleled filters.
 
@@ -876,10 +1078,13 @@ l Enter the correct capacitance value of the connected filter.
 
 #### 14-57 Inductance Output Filter
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.001 - 65 mH|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-6|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.001 - 65 mH</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-6</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Set the inductance of the output filter in mH, when using VLT® MCC 101 Sine-wave Filter and VLT® MCC 201 All-mode Filter. See the product label of the filter for the value of inductance. When filters are installed in parallel, enter the combined inductance value of the installed paralleled filters. The inductance value in the parameter is the inductance value of the filter divided by the number of paralleled filters.
 
@@ -893,10 +1098,13 @@ l Enter the correct inductance value of the connected filter.
 
 #### 14-59 Actual Number of Inverter Units
 
-|**Default value:**|Size related|**Parameter type:**|Range, 1 - 1|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 1</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Set the actual number of power units.
 
@@ -924,17 +1132,23 @@ If parameter 14-61 Function at Inverter Overload is set to [3] Derate, the motor
 
 #### 14-60 Function at Over Temperature
 
-|**Default value:**|[0] Trip|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Trip</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 If either heat sink or control card temperature exceeds a factory-programmed temperature limit, a warning is activated. If the temperature increases further, select whether the drive should trip (trip lock) or derate the output current.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Trip|The drive trips (trip lock) and generates an alarm. Cycle power<br>to reset the alarm. The motor restarts when the heat sink<br>temperature has dropped below the alarm limit.|
-|[1]|Derate|If the critical temperature is exceeded, the output current is<br>reduced until the allowable temperature has been reached.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Trip</td><td>The drive trips (trip lock) and generates an alarm. Cycle power<br>to reset the alarm. The motor restarts when the heat sink temperature has dropped below the alarm limit.</td></tr>
+<tr><td>[1]</td><td>Derate</td><td>If the critical temperature is exceeded, the output current is reduced until the allowable temperature has been reached.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0515-11.png){width=720px}
 
@@ -942,33 +1156,45 @@ If either heat sink or control card temperature exceeds a factory-programmed tem
 
 #### 14-61 Function at Inverter Overload
 
-|**Default value:**|[0] Trip|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Trip</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use if there is a steady overload beyond the thermal limits (110% for 60 s).
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Trip|Select[0] Tripto make the drive trip and issue an alarm.|
-|[1]|Derate|Reduces the motor speed to decrease the load on the power<br>section and allowing it to cool down.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Trip</td><td>Select [0] Trip to make the drive trip and issue an alarm.</td></tr>
+<tr><td>[1]</td><td>Derate</td><td>Reduces the motor speed to decrease the load on the power section and allowing it to cool down.</td></tr>
+</table>
+</div>
 
 #### 14-62 Inv. Overload Derate Current
 
-|**Default value:**|95%|**Parameter type:**|Range, 50 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>95%</td><td><strong>Parameter type:</strong></td><td>Range, 50 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the current level (in % of rated output current for the drive) when running with reduced motor speed after load on the drive has exceeded the allowable limit (110% for 60 s).
 
 #### 14-68 Power Derating Ratio
 
-|**Default value:**|Size related|**Parameter type:**|Range, 30 - 250%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 30 - 250%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Adjust the fast active power derating gain during low voltage ride through. High derating gain values cannot increase the torque beyond the limits set in either parameter 4-16 Torque Limit Motor Mode or parameter 4-17 Torque Limit Generator Mode.
 
@@ -978,19 +1204,25 @@ This parameter group contains parameters for compatibility of VLT 3000 and VLT 5
 
 #### 14-72 Legacy Alarm Word
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 4294967295|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 4294967295</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Readout of the alarm word corresponding to VLT 5000.
 
 #### 14-73 Legacy Warning Word
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 4294967295|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 4294967295</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Readout of the warning word corresponding to VLT 5000.
 
@@ -998,10 +1230,13 @@ Readout of the warning word corresponding to VLT 5000.
 
 #### 14-74 Leg. Ext. Status Word
 
-|**Default value:**|0|**Parameter type:**|Range, 0 - 4294967295|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 4294967295</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Readout of the external status word corresponding to VLT 5000.
 
@@ -1009,40 +1244,55 @@ Readout of the external status word corresponding to VLT 5000.
 
 #### 14-80 Option Supplied by External 24VDC
 
-|**Default value:**|[1] Yes|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Yes</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: To activate the parameter change, perform a power cycle.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|No|Select this option to use the 24 V DC supply of the drive.|
-|[1]*|Yes|Select this option if a 24 V DC external supply is used to power<br>the option. Inputs/outputs are galvanically isolated from the drive<br>when operated from an external supply.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>No</td><td>Select this option to use the 24 V DC supply of the drive.</td></tr>
+<tr><td>[1]*</td><td>Yes</td><td>Select this option if a 24 V DC external supply is used to power the option. Inputs/outputs are galvanically isolated from the drive when operated from an external supply.</td></tr>
+</table>
+</div>
 
 #### 14-88 Option Data Storage
 
-|**Default value:**|0|**Parameter type:**|Array [24]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Array [24]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter stores information about options over a power cycle.
 
 #### 14-89 Option Detection
 
-|**Default value:**|[0] Protect option config.|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Protect option config.</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Selects the behavior of the drive when a change in the option configuration is detected.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Protect option config.|Freezes the current settings and prevents unwanted changes<br>when missing or defective options are detected.|
-|[1]|Enable option change|Changes drive settings and is used when modifying the system<br>configuration. This parameter setting returns to[0] Protect option<br>config.after an option change.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Protect option config.</td><td>Freezes the current settings and prevents unwanted changes when missing or defective options are detected.</td></tr>
+<tr><td>[1]</td><td>Enable option change</td><td>Changes drive settings and is used when modifying the system configuration. This parameter setting returns to [0] Protect option config. after an option change.</td></tr>
+</table>
+</div>
 
 <span id="page-518"></span>
 
@@ -1050,74 +1300,87 @@ Selects the behavior of the drive when a change in the option configuration is d
 
 #### 14-90 Fault Level
 
-|**Default value:**|–|**Parameter type:**|Array [29]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Array [29]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This is an array parameter with 26 elements. Each of the bits can be configured to any of the following options. Use this parameter to customize fault levels.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Off|Use[0] Offwith caution as it ignores all warnings and alarms for<br>the selected source.|
-|[1]|Warning||
-|[2]|Trip|Changing a fault level from default option[3] Trip Lockto[2] Trip<br>leads to the automatic reset of the alarm. For alarms involving<br>overcurrent, the drive has a hardware protection that issues a 3-<br>minute recovery after 2 consecutive overcurrent incidents. This<br>hardware protection cannot be overruled.|
-|[3]|Trip lock||
-|[4]|Trip w. delayed reset|This option adds a delay between automatic resets, otherwise<br>it is the same as option[2] Trip. The delay prevents a situation<br>where reset is attempted repeatedly for an overcurrent situation.<br>Hardware protection of the drive forces the 3-minute recovery<br>time after 2 consecutive overcurrents (within a short time<br>window).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td>Use [0] Off with caution as it ignores all warnings and alarms for the selected source.</td></tr>
+<tr><td>[1]</td><td>Warning</td><td></td></tr>
+<tr><td>[2]</td><td>Trip</td><td>Changing a fault level from default option [3] Trip Lock to [2] Trip leads to the automatic reset of the alarm. For alarms involving overcurrent, the drive has a hardware protection that issues a 3-minute recovery after 2 consecutive overcurrent incidents. This hardware protection cannot be overruled.</td></tr>
+<tr><td>[3]</td><td>Trip lock</td><td></td></tr>
+<tr><td>[4]</td><td>Trip w. delayed reset</td><td>This option adds a delay between automatic resets, otherwise<br>it is the same as option [2] Trip. The delay prevents a situation where reset is attempted repeatedly for an overcurrent situation. Hardware protection of the drive forces the 3-minute recovery time after 2 consecutive overcurrents (within a short time window).</td></tr>
+</table>
+</div>
 
 **Table 50: Possible Actions when Selected Alarms Appear**
 
-|**Failure**|**Parameter**|**Alarm**|**Off**|**Warning**|**Trip**|**Trip lock**|**Trip with**<br>**delayed reset**|
-|---|---|---|---|---|---|---|---|
-|10 V low|1490.0|1|X<sup>(1)</sup>|D<sup>(2)</sup>|–|–|–|
-|24 V low|1490.1|47|X|–|–|D|–|
-|1.8 V low|1490.2|48|X|–|–|D|–|
-|Voltage limit|1490.3|64|X|D|–|–|–|
-|Ground fault<br>during ramp-<br>ing|1490.4|14|–|–|D|X|–|
-|Ground fault<br>2 during con-<br>tinuous opera-<br>tion|1490.5|45|–|–|D|X|–|
-|Torque limit|1490.6|12|X|D|–|–|–|
-|Overcurrent|1490.7|13|–|–|–|D|X|
-|Short circuit|1490.8|16|–|–|X|D|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Failure</strong></th><th><strong>Parameter</strong></th><th><strong>Alarm</strong></th><th><strong>Off</strong></th><th><strong>Warning</strong></th><th><strong>Trip</strong></th><th><strong>Trip lock</strong></th><th><strong>Trip with delayed reset</strong></th></tr>
+<tr><td>10 V low</td><td>1490.0</td><td>1</td><td>X<sup>(1)</sup></td><td>D<sup>(2)</sup></td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>24 V low</td><td>1490.1</td><td>47</td><td>X</td><td>–</td><td>–</td><td>D</td><td>–</td></tr>
+<tr><td>1.8 V low</td><td>1490.2</td><td>48</td><td>X</td><td>–</td><td>–</td><td>D</td><td>–</td></tr>
+<tr><td>Voltage limit</td><td>1490.3</td><td>64</td><td>X</td><td>D</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Ground fault during ramp-ing</td><td>1490.4</td><td>14</td><td>–</td><td>–</td><td>D</td><td>X</td><td>–</td></tr>
+<tr><td>Ground fault<br>2 during con-tinuous opera-tion</td><td>1490.5</td><td>45</td><td>–</td><td>–</td><td>D</td><td>X</td><td>–</td></tr>
+<tr><td>Torque limit</td><td>1490.6</td><td>12</td><td>X</td><td>D</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Overcurrent</td><td>1490.7</td><td>13</td><td>–</td><td>–</td><td>–</td><td>D</td><td>X</td></tr>
+<tr><td>Short circuit</td><td>1490.8</td><td>16</td><td>–</td><td>–</td><td>X</td><td>D</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-519"></span>
 
 **Table 50: Possible Actions when Selected Alarms Appear -** (continued)
 
-|**Failure**|**Parameter**|**Alarm**|**Off**|**Warning**|**Trip**|**Trip lock**|**Trip with**<br>**delayed reset**|
-|---|---|---|---|---|---|---|---|
-|Heat sink<br>temp.|1490.9|29|–|–|X|D|–|
-|Heat sink sen-<br>sor|1490.10|39|–|–|X|D|–|
-|Control card<br>temp.|1490.11|65|–|–|X|D|–|
-|Power card<br>temp.|1490.12|69|–|(3)|X|D|–|
-|Heat sink<br>temperature<sup>(4)(4)</sup>|1490.13|244|–|–|X|D|–|
-|Heat sink<br>sensor<sup>(4)</sup>|1490.14|245|–|–|X|D|–|
-|Power card<br>temperature<sup>(4)</sup>|1490.15|247|–|–|X|D|–|
-|Motor phase U<br>missing|1490.16|30|–|–|X|D|–|
-|Motor phase V<br>missing|1490.16|31|–|–|X|D|–|
-|Motor phase<br>W missing|1490.16|32|–|–|X|D|–|
-|Derag limit<br>fault|1490.17|100|–|–|–|D|–|
-|Inverter over-<br>load|1490.18|9|–|–|–|D|–|
-|Current limit<sup>(5)</sup>|1490.19|59|X|D|–|–|–|
-|Locked rotor|1490.20|99|–|–|D|X|–|
-|AIC earth fault|1490.21|407|X|X|X|D|X|
-|DC-link volt-<br>age out of<br>range|1490.22|404|X|X|X|D|X|
-|Mains contac-<br>tor fault|1490.23|300|X|X|X|D|X|
-|Not used|1490.24|x|X|X|X|D|X|
-|Fan contactor|1490.25|431|–|–|X|D|–|
-|Inrush fault|1490.26|33|X|X|X|D|X|
-|Fieldbus fault|1490.27|34|X|D|–|–|–|
-|Protection<br>mode|1490.28|217|X|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Failure</strong></th><th><strong>Parameter</strong></th><th><strong>Alarm</strong></th><th><strong>Off</strong></th><th><strong>Warning</strong></th><th><strong>Trip</strong></th><th><strong>Trip lock</strong></th><th><strong>Trip with delayed reset</strong></th></tr>
+<tr><td>Heat sink temp.</td><td>1490.9</td><td>29</td><td>–</td><td>–</td><td>X</td><td>D</td><td>–</td></tr>
+<tr><td>Heat sink sen-sor</td><td>1490.10</td><td>39</td><td>–</td><td>–</td><td>X</td><td>D</td><td>–</td></tr>
+<tr><td>Control card temp.</td><td>1490.11</td><td>65</td><td>–</td><td>–</td><td>X</td><td>D</td><td>–</td></tr>
+<tr><td>Power card temp.</td><td>1490.12</td><td>69</td><td>–</td><td>(3)</td><td>X</td><td>D</td><td>–</td></tr>
+<tr><td>Heat sink temperature<sup>(4)(4)</sup></td><td>1490.13</td><td>244</td><td>–</td><td>–</td><td>X</td><td>D</td><td>–</td></tr>
+<tr><td>Heat sink sensor<sup>(4)</sup></td><td>1490.14</td><td>245</td><td>–</td><td>–</td><td>X</td><td>D</td><td>–</td></tr>
+<tr><td>Power card temperature<sup>(4)</sup></td><td>1490.15</td><td>247</td><td>–</td><td>–</td><td>X</td><td>D</td><td>–</td></tr>
+<tr><td>Motor phase U missing</td><td>1490.16</td><td>30</td><td>–</td><td>–</td><td>X</td><td>D</td><td>–</td></tr>
+<tr><td>Motor phase V missing</td><td>1490.16</td><td>31</td><td>–</td><td>–</td><td>X</td><td>D</td><td>–</td></tr>
+<tr><td>Motor phase W missing</td><td>1490.16</td><td>32</td><td>–</td><td>–</td><td>X</td><td>D</td><td>–</td></tr>
+<tr><td>Derag limit fault</td><td>1490.17</td><td>100</td><td>–</td><td>–</td><td>–</td><td>D</td><td>–</td></tr>
+<tr><td>Inverter over-load</td><td>1490.18</td><td>9</td><td>–</td><td>–</td><td>–</td><td>D</td><td>–</td></tr>
+<tr><td>Current limit<sup>(5)</sup></td><td>1490.19</td><td>59</td><td>X</td><td>D</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Locked rotor</td><td>1490.20</td><td>99</td><td>–</td><td>–</td><td>D</td><td>X</td><td>–</td></tr>
+<tr><td>AIC earth fault</td><td>1490.21</td><td>407</td><td>X</td><td>X</td><td>X</td><td>D</td><td>X</td></tr>
+<tr><td>DC-link volt-age out of range</td><td>1490.22</td><td>404</td><td>X</td><td>X</td><td>X</td><td>D</td><td>X</td></tr>
+<tr><td>Mains contac-tor fault</td><td>1490.23</td><td>300</td><td>X</td><td>X</td><td>X</td><td>D</td><td>X</td></tr>
+<tr><td>Not used</td><td>1490.24</td><td>x</td><td>X</td><td>X</td><td>X</td><td>D</td><td>X</td></tr>
+<tr><td>Fan contactor</td><td>1490.25</td><td>431</td><td>–</td><td>–</td><td>X</td><td>D</td><td>–</td></tr>
+<tr><td>Inrush fault</td><td>1490.26</td><td>33</td><td>X</td><td>X</td><td>X</td><td>D</td><td>X</td></tr>
+<tr><td>Fieldbus fault</td><td>1490.27</td><td>34</td><td>X</td><td>D</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Protection mode</td><td>1490.28</td><td>217</td><td>X</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-520"></span>
 
 **Table 50: Possible Actions when Selected Alarms Appear -** (continued)
 
-|**Failure**|**Parameter**|**Alarm**|**Off**|**Warning**|**Trip**|**Trip lock**|**Trip with**<br>**delayed reset**|
-|---|---|---|---|---|---|---|---|
-|Power limit|1490.29|157||X||||
-|motor||||||||
-|Power limit|1490.30|158||X||||
-|generator||||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Failure</strong></th><th><strong>Parameter</strong></th><th><strong>Alarm</strong></th><th><strong>Off</strong></th><th><strong>Warning</strong></th><th><strong>Trip</strong></th><th><strong>Trip lock</strong></th><th><strong>Trip with delayed reset</strong></th></tr>
+<tr><td>Power limit motor</td><td>1490.29</td><td>157</td><td></td><td>X</td><td></td><td></td><td></td></tr>
+<tr><td>Power limit generator</td><td>1490.30</td><td>158</td><td></td><td>X</td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 _1) X = Possible selection_
 

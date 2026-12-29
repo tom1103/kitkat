@@ -70,27 +70,31 @@ The data structure for a write/read parameter consists of 3 main blocks:
 
 **Table 23: Request Telegram**
 
-|**Word number**|||
-|---|---|---|
-|1 header|Request #|Request ID|
-|2 header|Axis|# parameter|
-|3 (parameter 1)|Attribute|# elements|
-|4 (parameter 1)|Parameter number||
-|5 (parameter 1)|Sub-index number||
-|6 (parameter 2)|Attribute|# elements|
-|7 (parameter 2)|Parameter number||
-|8 (parameter 2)|Sub-index number||
-|9 (parameter 3)|Attribute|# elements|
-|10 (parameter 3)|Parameter number||
-|11 (parameter 3)|Sub-index number||
-|...<br>N (data parameter 1)|Format|# elements|
-|N+1 (data parameter 1)|Data|Data|
-|N (data parameter 2)|Format|# elements|
-|N+1 (data parameter 2)|Data|Data|
-|N (data parameter 3)|Format|# elements|
-|N+1 (data parameter 3)|Data|Data|
-|N+1 (data parameter 3)|Data|Data|
-|N+1 (data parameter 3)|Data|Data|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Word number</strong></th><th></th><th></th></tr>
+<tr><td>1 header</td><td>Request #</td><td>Request ID</td></tr>
+<tr><td>2 header</td><td>Axis</td><td># parameter</td></tr>
+<tr><td>3 (parameter 1)</td><td>Attribute</td><td># elements</td></tr>
+<tr><td>4 (parameter 1)</td><td colspan="2">Parameter number</td></tr>
+<tr><td>5 (parameter 1)</td><td colspan="2">Sub-index number</td></tr>
+<tr><td>6 (parameter 2)</td><td>Attribute</td><td># elements</td></tr>
+<tr><td>7 (parameter 2)</td><td colspan="2">Parameter number</td></tr>
+<tr><td>8 (parameter 2)</td><td colspan="2">Sub-index number</td></tr>
+<tr><td>9 (parameter 3)</td><td>Attribute</td><td># elements</td></tr>
+<tr><td>10 (parameter 3)</td><td colspan="2">Parameter number</td></tr>
+<tr><td>11 (parameter 3)</td><td colspan="2">Sub-index number</td></tr>
+<tr><td>...</td><td></td><td></td></tr>
+<tr><td>N (data parameter 1)</td><td>Format</td><td># elements</td></tr>
+<tr><td>N+1 (data parameter 1)</td><td>Data</td><td>Data</td></tr>
+<tr><td>N (data parameter 2)</td><td>Format</td><td># elements</td></tr>
+<tr><td>N+1 (data parameter 2)</td><td>Data</td><td>Data</td></tr>
+<tr><td>N (data parameter 3)</td><td>Format</td><td># elements</td></tr>
+<tr><td>N+1 (data parameter 3)</td><td>Data</td><td>Data</td></tr>
+<tr><td>N+1 (data parameter 3)</td><td>Data</td><td>Data</td></tr>
+<tr><td>N+1 (data parameter 3)</td><td>Data</td><td>Data</td></tr>
+</table>
+</div>
 
 ## 5.7 Header
 
@@ -174,17 +178,20 @@ On a successful transmission of a request command, the master can read the respo
 
 **Table 24: Response Telegram**
 
-|1 header|Request #|Request ID|
-|---|---|---|
-|2 header|Axis|# parameter|
-|3 (data parameter 1)|Format|Error code|
-|4 (data parameter 1)|Data|Data|
-|5 (data parameter 2)|Format|Error code|
-|6 (data parameter 2)|Data|Data|
-|7 (data parameter 3)|Format|Error code|
-|8 (data parameter 3)|Data|Data|
-|9 (data parameter 3)|Data|Data|
-|10 (data parameter 3)|Data|Data|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1 header</td><td>Request #</td><td>Request ID</td></tr>
+<tr><td>2 header</td><td>Axis</td><td># parameter</td></tr>
+<tr><td>3 (data parameter 1)</td><td>Format</td><td>Error code</td></tr>
+<tr><td>4 (data parameter 1)</td><td>Data</td><td>Data</td></tr>
+<tr><td>5 (data parameter 2)</td><td>Format</td><td>Error code</td></tr>
+<tr><td>6 (data parameter 2)</td><td>Data</td><td>Data</td></tr>
+<tr><td>7 (data parameter 3)</td><td>Format</td><td>Error code</td></tr>
+<tr><td>8 (data parameter 3)</td><td>Data</td><td>Data</td></tr>
+<tr><td>9 (data parameter 3)</td><td>Data</td><td>Data</td></tr>
+<tr><td>10 (data parameter 3)</td><td>Data</td><td>Data</td></tr>
+</table>
+</div>
 
 #### Error code
 
@@ -192,27 +199,30 @@ If the I/O device discovers an error during the execution of the command, it set
 
 **Table 25: Error Code**
 
-|0x00|Unknown parameter.|
-|---|---|
-|0x01|Parameter is read-only.|
-|0x02|Value out of range due to maximum/minimum value.|
-|0x03|Wrong sub-index.|
-|0x04|Parameter is not an array.|
-|0x05|Wrong data type (wrong data length).|
-|0x06|It is not allowed to set this parameter (only reset).|
-|0x07|The descriptive element is read-only.|
-|0x09|No description available (only value).|
-|0x0b|Process control not possible.|
-|0x0f|No text array available (only value).|
-|0x11|Not possible in the current state.|
-|0x14|Value out of range due to the drive state/configuration.|
-|0x15|Reply too long (more than 240 bytes)|
-|0x16|Wrong parameter address (unknown or unsupported value for attribute, element, parameter num-<br>ber, sub-index, or illegal combination).|
-|0x17|Illegal format (for writing).|
-|0x18|Value amount is not consistent.|
-|0x65|Wrong axis: action not possible with this axis.|
-|0x66|Unknown service request.|
-|0x67|This service is not possible with multi-parameter access.|
-|0x68|Parameter value cannot be read from bus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>0x00</td><td>Unknown parameter.</td></tr>
+<tr><td>0x01</td><td>Parameter is read-only.</td></tr>
+<tr><td>0x02</td><td>Value out of range due to maximum/minimum value.</td></tr>
+<tr><td>0x03</td><td>Wrong sub-index.</td></tr>
+<tr><td>0x04</td><td>Parameter is not an array.</td></tr>
+<tr><td>0x05</td><td>Wrong data type (wrong data length).</td></tr>
+<tr><td>0x06</td><td>It is not allowed to set this parameter (only reset).</td></tr>
+<tr><td>0x07</td><td>The descriptive element is read-only.</td></tr>
+<tr><td>0x09</td><td>No description available (only value).</td></tr>
+<tr><td>0x0b</td><td>Process control not possible.</td></tr>
+<tr><td>0x0f</td><td>No text array available (only value).</td></tr>
+<tr><td>0x11</td><td>Not possible in the current state.</td></tr>
+<tr><td>0x14</td><td>Value out of range due to the drive state/configuration.</td></tr>
+<tr><td>0x15</td><td>Reply too long (more than 240 bytes)</td></tr>
+<tr><td>0x16</td><td>Wrong parameter address (unknown or unsupported value for attribute, element, parameter num-ber, sub-index, or illegal combination).</td></tr>
+<tr><td>0x17</td><td>Illegal format (for writing).</td></tr>
+<tr><td>0x18</td><td>Value amount is not consistent.</td></tr>
+<tr><td>0x65</td><td>Wrong axis: action not possible with this axis.</td></tr>
+<tr><td>0x66</td><td>Unknown service request.</td></tr>
+<tr><td>0x67</td><td>This service is not possible with multi-parameter access.</td></tr>
+<tr><td>0x68</td><td>Parameter value cannot be read from bus.</td></tr>
+</table>
+</div>
 
 <span id="page-47"></span>

@@ -4,9 +4,12 @@ To enable the FC protocol on the drive, set the following parameters:
 
 **Table 43: Parameters to Enable the Protocol**
 
-|**Parameter**|**Setting**|
-|---|---|
-|Parameter8-30 Protocol|FC|
-|Parameter8-31 Address|1–126|
-|Parameter8-32 Baud Rate|2400–115200|
-|Parameter8-33 Parity/Stop Bits|Even parity, 1 stop bit (default)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>Parameter 8-30 Protocol</td><td>FC</td></tr>
+<tr><td>Parameter 8-31 Address</td><td>1–126</td></tr>
+<tr><td>Parameter 8-32 Baud Rate</td><td>2400–115200</td></tr>
+<tr><td>Parameter 8-33 Parity/Stop Bits</td><td>Even parity, 1 stop bit (default)</td></tr>
+</table>
+</div>

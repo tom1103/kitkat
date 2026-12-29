@@ -150,26 +150,32 @@ STO 功能可⽤于异步、同步和永磁式电机。变频器的功率半导�
 
 ##### 表 1: STO 功能的调试测试
 
-|测试类型|调试步骤<br>X|
-|---|---|
-|M/A|打开变频器电源。|
-|M/A|确认不存在安全故障。|
-|M/A|启动电机。|
-|M/A|在不断开主电源的情况下，使⽤安全装置断开两个 STO 输⼊端⼦的 24 V 直流电源。|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>测试类型</td><td>调试步骤</td><td>X</td></tr>
+<tr><td>M/A</td><td>打开变频器电源。</td><td></td></tr>
+<tr><td>M/A</td><td>确认不存在安全故障。</td><td></td></tr>
+<tr><td>M/A</td><td>启动电机。</td><td></td></tr>
+<tr><td>M/A</td><td>在不断开主电源的情况下，使⽤安全装置断开两个 STO 输⼊端⼦的 24 V 直流电源。</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-30"></span>
 
 ##### 表 1: STO 功能的调试测试 - （继续）
 
-|测试类型|调试步骤<br>X|
-|---|---|
-|M/A|确认电机是否惯性停⻋。此过程可能需要⼀些时间。|
-|M/A|验证控制⾯板或事件记录中是否指⽰ STO 已激活。|
-|M/A|如果使⽤ STO 反馈，则通过检查 STO 反馈的状态来验证 STO 是否激活。|
-|M/A|对两个 STO 输⼊端⼦重新施加 24 V 直流电源。|
-|M/‒|确认电机是否保持惯性停⻋状态，并且连接的继电器保持激活状态。|
-|M/‒|通过总线、数字 I/O 或控制⾯板发送复位信号。|
-|M/A|确认电机是否在原先的速度范围内启动和运⾏。|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>测试类型</td><td>调试步骤</td><td>X</td></tr>
+<tr><td>M/A</td><td>确认电机是否惯性停⻋。此过程可能需要⼀些时间。</td><td></td></tr>
+<tr><td>M/A</td><td>验证控制⾯板或事件记录中是否指⽰ STO 已激活。</td><td></td></tr>
+<tr><td>M/A</td><td>如果使⽤ STO 反馈，则通过检查 STO 反馈的状态来验证 STO 是否激活。</td><td></td></tr>
+<tr><td>M/A</td><td>对两个 STO 输⼊端⼦重新施加 24 V 直流电源。</td><td></td></tr>
+<tr><td>M/‒</td><td>确认电机是否保持惯性停⻋状态，并且连接的继电器保持激活状态。</td><td></td></tr>
+<tr><td>M/‒</td><td>通过总线、数字 I/O 或控制⾯板发送复位信号。</td><td></td></tr>
+<tr><td>M/A</td><td>确认电机是否在原先的速度范围内启动和运⾏。</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 功率损耗和效率
 

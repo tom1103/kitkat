@@ -149,12 +149,15 @@ December 16, 2026
 
 <span id="page-3"></span>
 
-|**Document type **|Release Note|
-|---|---|
-|**Product**|iC7-Automation Frequencyconverter|
-|**Release**|**iC7_Automation-2026.11.10-26B.1.varc**|
-|**Previous release**|General release 26A.1|
-|**Status**|Released inproduction week 49|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Document type</strong></td><td>Release Note</td></tr>
+<tr><td><strong>Product</strong></td><td>iC7-Automation Frequency converter</td></tr>
+<tr><td><strong>Release</strong></td><td><strong>iC7_Automation-2026.11.10-26B.1.varc</strong></td></tr>
+<tr><td><strong>Previous release</strong></td><td>General release 26A.1</td></tr>
+<tr><td><strong>Status</strong></td><td>Released in production week 49</td></tr>
+</table>
+</div>
 
 ![](_img/p0003-01.png){width=113px}
 

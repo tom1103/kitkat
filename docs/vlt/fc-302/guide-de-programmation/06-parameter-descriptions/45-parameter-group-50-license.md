@@ -2,19 +2,25 @@
 
 ### 50-00 License Installed
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [3]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|VisStr[40]|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [3]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>VisStr[40]</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Shows all licenses activated in the drive.
 
 ### 50-01 License Code
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 19|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|VisStr[19]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 19</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>VisStr[19]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the license code provided by the sales representative to activate licensed features in the drive. The license code comprises 16 alphanumeric characters in the format (XXXX-XXXX-XXXX-XXXX). When the license is accepted by the drive, the parameter is shown as 0000-0000-0000-0000.
 

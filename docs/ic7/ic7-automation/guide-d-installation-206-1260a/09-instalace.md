@@ -144,19 +144,22 @@ Existují 2 typy testů uvedení do provozu podle toho, zda je parametr STO nako
 
 Tabulka **1: Test uvedení do provozu pro funkci STO**
 
-|**Typ testu**|**Kroky při uvedení do provozu**<br>**X**|
-|---|---|
-|M/A|Zapněte frekvenční měnič.|
-|M/A|Ověřte, že nedošlo k žádným bezpečnostním poruchám.|
-|M/A|Spusťte motor.|
-|M/A|Bez přerušení síťového napájení odpojte napájecí napětí 24 V DC z obou vstupních svorek STO<br>pomocí bezpečnostního zařízení.|
-|M/A|Ověřte, zda motor volně doběhne. Tento proces může chvíli trvat.|
-|M/A|Zkontrolujte, zda je na ovládacím panelu nebo v protokolu událostí zobrazena aktivace STO.|
-|M/A|Pokud je použita zpětná vazba STO, zkontrolujte aktivaci STO kontrolou stavu zpětné vazby STO.|
-|M/A|Znovu přiveďte napětí 24 V DC na obě vstupní svorky STO.|
-|M/–|Zkontrolujte, zda motor zůstane ve stavu volného doběhu a všechna připojená relé zůstanou akti-<br>vována.|
-|M/–|Odešlete signál resetu prostřednictvím komunikační sběrnice, digitálního vstupu/výstupu nebo<br>ovládacího panelu.|
-|M/A|Zkontrolujte, zda se motor rozběhne a běží v původním rozsahu otáček.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Typ testu</strong></th><th><strong>Kroky při uvedení do provozu</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Zapněte frekvenční měnič.</td><td></td></tr>
+<tr><td>M/A</td><td>Ověřte, že nedošlo k žádným bezpečnostním poruchám.</td><td></td></tr>
+<tr><td>M/A</td><td>Spusťte motor.</td><td></td></tr>
+<tr><td>M/A</td><td>Bez přerušení síťového napájení odpojte napájecí napětí 24 V DC z obou vstupních svorek STO pomocí bezpečnostního zařízení.</td><td></td></tr>
+<tr><td>M/A</td><td>Ověřte, zda motor volně doběhne. Tento proces může chvíli trvat.</td><td></td></tr>
+<tr><td>M/A</td><td>Zkontrolujte, zda je na ovládacím panelu nebo v protokolu událostí zobrazena aktivace STO.</td><td></td></tr>
+<tr><td>M/A</td><td>Pokud je použita zpětná vazba STO, zkontrolujte aktivaci STO kontrolou stavu zpětné vazby STO.</td><td></td></tr>
+<tr><td>M/A</td><td>Znovu přiveďte napětí 24 V DC na obě vstupní svorky STO.</td><td></td></tr>
+<tr><td>M/–</td><td>Zkontrolujte, zda motor zůstane ve stavu volného doběhu a všechna připojená relé zůstanou akti-vována.</td><td></td></tr>
+<tr><td>M/–</td><td>Odešlete signál resetu prostřednictvím komunikační sběrnice, digitálního vstupu/výstupu nebo ovládacího panelu.</td><td></td></tr>
+<tr><td>M/A</td><td>Zkontrolujte, zda se motor rozběhne a běží v původním rozsahu otáček.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Výkonové ztráty a účinnost
 

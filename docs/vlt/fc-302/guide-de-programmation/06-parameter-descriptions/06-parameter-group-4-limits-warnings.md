@@ -6,41 +6,48 @@ Define torque, current, and speed limits for the motor, and the reaction of the 
 
 ### 4-10 Motor Speed Direction
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: This parameter cannot be adjusted while the motor is running.
 
 Select the motor speed directions required. Use this parameter to prevent unwanted reversing. When parameter 1-00 Configuration Mode is set to [3] Process, parameter 4-10 Motor Speed Direction is set to [0] Clockwise as default. The setting in parameter 4-10 Motor Speed Direction does not limit options for setting parameter 4-13 Motor Speed High Limit [RPM].
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Clockwise|The reference is set to CW rotation. Reversing input (default|
-|||terminal 19) must be open.|
-|[1]|Counterclockwise|The reference is set to CCW rotation. Reversing input (default|
-|||terminal 19) must be closed. If reversing is required with reverse|
-|||input open, the motor direction can be changed by parameter|
-|||1-06 Clockwise Direction.|
-|[2]|Both directions|Allows the motor to rotate in both directions.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Clockwise</td><td>The reference is set to CW rotation. Reversing input (default terminal 19) must be open.</td></tr>
+<tr><td>[1]</td><td>Counterclockwise</td><td>The reference is set to CCW rotation. Reversing input (default terminal 19) must be closed. If reversing is required with reverse input open, the motor direction can be changed by parameter 1-06 Clockwise Direction.</td></tr>
+<tr><td>[2]</td><td>Both directions</td><td>Allows the motor to rotate in both directions.</td></tr>
+</table>
+</div>
 
 ### 4-11 Motor Speed Low Limit [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - setting in par. 4-13|
-|---|---|---|---|
-||||RPM|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - setting in par. 4-13 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the minimum limit for motor speed. The motor speed low limit can be set to correspond to the manufacturer’s recommended minimum motor speed. The motor speed low limit must not exceed the setting in parameter 4-13 Motor Speed High Limit [RPM].
 
 ### 4-12 Motor Speed Low Limit [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - setting in par. 4-14 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - setting in par. 4-14 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the minimum limit for motor speed. The motor speed low limit can be set to correspond to the minimum output frequency of the motor shaft. The motor speed low limit must not exceed the setting in parameter 4-14 Motor Speed High Limit [Hz].
 
@@ -48,28 +55,37 @@ Enter the minimum limit for motor speed. The motor speed low limit can be set to
 
 ### 4-13 Motor Speed High Limit [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 60000 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60000 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the maximum limit for motor speed. The motor speed high limit can be set to correspond to the manufacturer’s maximum nominal motor speed. The motor speed high limit must exceed the setting in parameter 4-11 Motor Speed Low Limit [RPM].
 
 ### 4-14 Motor Speed High Limit [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 1000.0 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 1000.0 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the maximum limit for motor speed in Hz. Parameter 4-14 Motor Speed High Limit [Hz] can be set to correspond to the manufacturer's recommended maximum motor speed. The motor speed high limit must exceed the value in parameter 4-12 Motor Speed Low Limit [Hz]. The output frequency must not exceed 10% of the switching frequency (parameter 14-01 Switching Frequency).
 
 ### 4-16 Torque Limit Motor Mode
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 1000.0%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 1000.0%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: If changing parameter 4-16 Torque Limit Motor Mode when parameter 1 -00 Configuration Mode is set to [0] Speed open loop, parameter 1-66 Min. Current at Low Speed is automatically readjusted.
 
@@ -81,23 +97,32 @@ This function limits the torque on the shaft to protect the mechanical installat
 
 ### 4-17 Torque Limit Generator Mode
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 1000.0%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 1000.0%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This function limits the torque on the shaft to protect the mechanical installation.
 
 ### 4-18 Current Limit
 
-|**Default value:**<br>Size related|**Parameter type:**<br>Range, 1.0 - 1000.0%|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1.0 - 1000.0%</td></tr>
+</table>
+</div>
 
 <span id="page-178"></span>
 
-|**Setup:**|All setups|**Conversion index:**|-1|
-|---|---|---|---|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: If [20] ATEX ETR is selected in parameter 1-90 Motor Thermal Protection, set parameter 4-18 Current Limit current limit to 150%.
 
@@ -105,10 +130,13 @@ This is a true current limit function that continues in the oversynchronous rang
 
 ### 4-19 Max Output Frequency
 
-|**Default value:**|Size related|**Parameter type:**|Range, 1|- 590 Hz|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1||
-|**Data type:**|Uint16|**Change during operation:**|False||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 590 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 NOTE: This parameter cannot be adjusted while the motor is running.
 
@@ -128,76 +156,100 @@ The following parameters are only available in FC 302:
 
 ### 4-20 Torque Limit Factor Source
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select an analog input for scaling the settings in parameter 4-16 Torque Limit Motor Mode and parameter 4-17 Torque Limit Generator Mode 0–100% (or inverse). The signal levels corresponding to 0% and 100% are defined in the analog input scaling, for example parameter group 6-1* Analog Input 1. This parameter is only active when parameter 1-00 Configuration Mode is in [0] Speed Open Loop or [1] Speed Closed Loop.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function||
-|[2]|Analog in 53||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td></td></tr>
+<tr><td>[2]</td><td>Analog in 53</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0178-18.png){width=701px}
 
 <span id="page-179"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[4]|Analog in 53 inv|||
-|[6]|Analog in 54|||
-|[8]|Analog in 54 inv|||
-|[10]|Analog in X30-11|||
-|[12]|Analog in X30-11 inv|||
-|[14]|Analog in X30-12|||
-|[16]|Analog in X30-12 inv|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[4]</td><td>Analog in 53 inv</td><td></td></tr>
+<tr><td>[6]</td><td>Analog in 54</td><td></td></tr>
+<tr><td>[8]</td><td>Analog in 54 inv</td><td></td></tr>
+<tr><td>[10]</td><td>Analog in X30-11</td><td></td></tr>
+<tr><td>[12]</td><td>Analog in X30-11 inv</td><td></td></tr>
+<tr><td>[14]</td><td>Analog in X30-12</td><td></td></tr>
+<tr><td>[16]</td><td>Analog in X30-12 inv</td><td></td></tr>
+</table>
+</div>
 
 ### 4-21 Speed Limit Factor Source
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Parameter type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Parameter type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select an analog input for scaling the settings in parameter 4-19 Max Output Frequency 0–100% (or the other way around). The signal levels corresponding to 0% and 100% are defined in the analog input scaling, for example parameter group 6-1* Analog Input 1. This parameter is only active when parameter 1-00 Configuration Mode is in [4] Torque Open Loop.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function||
-|[2]|Analog in 53||
-|[4]|Analog in 53 inv||
-|[6]|Analog in 54||
-|[8]|Analog in 54 inv||
-|[10]|Analog in X30-11||
-|[12]|Analog in X30-11 inv||
-|[14]|Analog in X30-12||
-|[16]|Analog in X30-12 inv||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td></td></tr>
+<tr><td>[2]</td><td>Analog in 53</td><td></td></tr>
+<tr><td>[4]</td><td>Analog in 53 inv</td><td></td></tr>
+<tr><td>[6]</td><td>Analog in 54</td><td></td></tr>
+<tr><td>[8]</td><td>Analog in 54 inv</td><td></td></tr>
+<tr><td>[10]</td><td>Analog in X30-11</td><td></td></tr>
+<tr><td>[12]</td><td>Analog in X30-11 inv</td><td></td></tr>
+<tr><td>[14]</td><td>Analog in X30-12</td><td></td></tr>
+<tr><td>[16]</td><td>Analog in X30-12 inv</td><td></td></tr>
+</table>
+</div>
 
 ### 4-23 Brake Check Limit Factor Source
 
-|**Default value:**|[0] DC-link voltage|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] DC-link voltage</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the input source for the function in parameter 2-15 Brake Check. If several drives are carrying out a brake check simultaneously, the resistance in the grid leads to a voltage drop on the mains or DC link and a false brake check can occur. Use an external current sensor on every brake resistor. If an application requires a 100% valid brake check, connect the sensor to an analog input.
 
 <span id="page-180"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|DC-link voltage|The drive performs the brake check by monitoring the DC-link<br>voltage. The drive injects current in the brake resistor, which<br>lowers the DC-link voltage.|
-|[1]|Analog input 53|Select to use an external current sensor for brake monitoring.|
-|[2]|Analog input 54|Select to use an external current sensor for brake monitoring|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>DC-link voltage</td><td>The drive performs the brake check by monitoring the DC-link voltage. The drive injects current in the brake resistor, which lowers the DC-link voltage.</td></tr>
+<tr><td>[1]</td><td>Analog input 53</td><td>Select to use an external current sensor for brake monitoring.</td></tr>
+<tr><td>[2]</td><td>Analog input 54</td><td>Select to use an external current sensor for brake monitoring</td></tr>
+</table>
+</div>
 
 ### 4-24 Brake Check Limit Factor
 
-|**Default value:**|98%|**Parameter type:**|Range, 0 - 100%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>98%</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 100%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the limit factor that parameter 2-15 Brake Check uses when performing the brake check. The drive uses the limit factor depending on the selection in parameter 4-23 Brake Check Limit Factor Source: [0] DC-link voltage - the drive applies the factor to the EEPROM data in the DC link. [1] Analog Input 53 or [2] Analog Input 54 - the brake check fails if the input current on the analog input is lower than the maximum input current multiplied by the limit factor. For example, in the following configuration the brake check fails if the input current is lower than 16 mA:
 
@@ -207,31 +259,40 @@ Enter the limit factor that parameter 2-15 Brake Check uses when performing the 
 
 ### 4-25 Power Limit Motor Factor Source
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the input that scales the value in parameter 4-82 Power Limit Motor Mode from 0% to 100%.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function||
-|[2]|Analog in 53||
-|[4]|Analog in 53 inv||
-|[6]|Analog in 54||
-|[8]|Analog in 54 inv||
-|[10]|Analog in X30-11||
-|[12]|Analog in X30-11 inv||
-|[14]|Analog in X30-12||
-|[16]|Analog in X30-12 inv||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td></td></tr>
+<tr><td>[2]</td><td>Analog in 53</td><td></td></tr>
+<tr><td>[4]</td><td>Analog in 53 inv</td><td></td></tr>
+<tr><td>[6]</td><td>Analog in 54</td><td></td></tr>
+<tr><td>[8]</td><td>Analog in 54 inv</td><td></td></tr>
+<tr><td>[10]</td><td>Analog in X30-11</td><td></td></tr>
+<tr><td>[12]</td><td>Analog in X30-11 inv</td><td></td></tr>
+<tr><td>[14]</td><td>Analog in X30-12</td><td></td></tr>
+<tr><td>[16]</td><td>Analog in X30-12 inv</td><td></td></tr>
+</table>
+</div>
 
 ### 4-26 Power Limit Gener. Factor Source
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0180-13.png){width=701px}
 
@@ -239,38 +300,47 @@ Select the input that scales the value in parameter 4-82 Power Limit Motor Mode 
 
 Select the input that scales the value in parameter 4-83 Power Limit Generator Mode from 0% to 100%.
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]*|No function|||
-|[2]|Analog in 53|||
-|[4]|Analog in 53 inv|||
-|[6]|Analog in 54|||
-|[8]|Analog in 54 inv|||
-|[10]|Analog in X30-11|||
-|[12]|Analog in X30-11 inv|||
-|[14]|Analog in X30-12|||
-|[16]|Analog in X30-12 inv|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td></td></tr>
+<tr><td>[2]</td><td>Analog in 53</td><td></td></tr>
+<tr><td>[4]</td><td>Analog in 53 inv</td><td></td></tr>
+<tr><td>[6]</td><td>Analog in 54</td><td></td></tr>
+<tr><td>[8]</td><td>Analog in 54 inv</td><td></td></tr>
+<tr><td>[10]</td><td>Analog in X30-11</td><td></td></tr>
+<tr><td>[12]</td><td>Analog in X30-11 inv</td><td></td></tr>
+<tr><td>[14]</td><td>Analog in X30-12</td><td></td></tr>
+<tr><td>[16]</td><td>Analog in X30-12 inv</td><td></td></tr>
+</table>
+</div>
 
 ### 4-29 Speed Low Limit Factor Source
 
-|**Default value:**|[0] No function|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] No function</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the input that scales the limit set in parameter 4-11 Motor Speed Low Limit [RPM] or parameter 4-12 Motor Speed Low Limit [Hz] from 0% to 100%.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|No function||
-|[2]|Analog in 53||
-|[4]|Analog in 53 inv||
-|[6]|Analog in 54||
-|[8]|Analog in 54 inv||
-|[10]|Analog in X30-11||
-|[12]|Analog in X30-11 inv||
-|[14]|Analog in X30-12||
-|[16]|Analog in X30-12 inv||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>No function</td><td></td></tr>
+<tr><td>[2]</td><td>Analog in 53</td><td></td></tr>
+<tr><td>[4]</td><td>Analog in 53 inv</td><td></td></tr>
+<tr><td>[6]</td><td>Analog in 54</td><td></td></tr>
+<tr><td>[8]</td><td>Analog in 54 inv</td><td></td></tr>
+<tr><td>[10]</td><td>Analog in X30-11</td><td></td></tr>
+<tr><td>[12]</td><td>Analog in X30-11 inv</td><td></td></tr>
+<tr><td>[14]</td><td>Analog in X30-12</td><td></td></tr>
+<tr><td>[16]</td><td>Analog in X30-12 inv</td><td></td></tr>
+</table>
+</div>
 
 ## 6.6.3 4-3* Motor Feedback Monitoring
 
@@ -278,36 +348,45 @@ This parameter group includes monitoring and handling of motor feedback devices,
 
 ### 4-30 Motor Feedback Loss Function
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-182"></span>
 
 This function is used to monitor consistency in the feedback signal, that is if the feedback signal is available. Select which action the drive should take if a feedback fault is detected. The selected action is to take place when the feedback signal differs from the output speed by the value set in parameter 4-31 Motor Feedback Speed Error for longer than the value set in parameter 4-32 Motor Feedback Loss Timeout.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Disabled||
-|[1]|Warning||
-|[2]|Trip||
-|[3]|Jog||
-|[4]|Freeze output||
-|[5]|Max speed||
-|[6]|Switch to open loop||
-|[7]|Select setup 1||
-|[8]|Select setup 2||
-|[9]|Select setup 3||
-|[10]|Select setup 4||
-|[11]|Stop & trip||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Warning</td><td></td></tr>
+<tr><td>[2]</td><td>Trip</td><td></td></tr>
+<tr><td>[3]</td><td>Jog</td><td></td></tr>
+<tr><td>[4]</td><td>Freeze output</td><td></td></tr>
+<tr><td>[5]</td><td>Max speed</td><td></td></tr>
+<tr><td>[6]</td><td>Switch to open loop</td><td></td></tr>
+<tr><td>[7]</td><td>Select setup 1</td><td></td></tr>
+<tr><td>[8]</td><td>Select setup 2</td><td></td></tr>
+<tr><td>[9]</td><td>Select setup 3</td><td></td></tr>
+<tr><td>[10]</td><td>Select setup 4</td><td></td></tr>
+<tr><td>[11]</td><td>Stop &amp; trip</td><td></td></tr>
+</table>
+</div>
 
 ### 4-31 Motor Feedback Speed Error
 
-|**Default value:**|300 RPM|**Parameter type:**|Range, 1|- 600 RPM|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67||
-|**Data type:**|Uint16|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>300 RPM</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 600 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the minimum allowed error in speed (output speed vs. feedback).
 
@@ -317,57 +396,78 @@ Select the minimum allowed error in speed (output speed vs. feedback).
 
 ### 4-32 Motor Feedback Loss Timeout
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 60 s|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60 s</td></tr>
+</table>
+</div>
 
 <span id="page-183"></span>
 
-|**Setup:**|All setups|**Conversion index:**|-2|
-|---|---|---|---|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Set the timeout value allowing the speed error set in parameter 4-31 Motor Feedback Speed Error to be exceeded before enabling the function selected in parameter 4-30 Motor Feedback Loss Function.
 
 ### 4-34 Tracking Error Function
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This function is used to monitor that the application follows the expected speed profile. In closed loop, the speed reference to the PID is compared to the encoder feedback (filtered). In open loop, the speed reference to the PID is compensated for slip and compared to the frequency that is sent to the motor (parameter 16-13 Frequency). The reaction is activated if the measured difference is more than the value specified in parameter 4-35 Tracking Error for the time specified in parameter 4-36 Tracking Error Timeout. A tracking error in closed loop does not imply that there is a problem with the feedback signal. A tracking error can be the result of torque limit at too heavy loads.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Disable||
-|[1]|Warning||
-|[2]|Trip||
-|[3]|Trip after stop||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disable</td><td></td></tr>
+<tr><td>[1]</td><td>Warning</td><td></td></tr>
+<tr><td>[2]</td><td>Trip</td><td></td></tr>
+<tr><td>[3]</td><td>Trip after stop</td><td></td></tr>
+</table>
+</div>
 
 ### 4-35 Tracking Error
 
-|**Default value:**|10 RPM|**Parameter type:**|Range, 1|- 600 RPM|
-|---|---|---|---|---|
-|**Setups:**|All setups|**Conversion index:**|67||
-|**Data type:**|Uint16|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 RPM</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 600 RPM</td></tr>
+<tr><td><strong>Setups:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the maximum allowed speed error between the motor speed and the output of the ramp when not ramping. In open loop, the motor speed is estimated and in closed loop, it is the feedback from encoder/resolver.
 
 ### 4-36 Tracking Error Timeout
 
-|**Default value:**|1 s|**Parameter type:**|Range, 0 - 60 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the timeout period during which an error greater than the value set in parameter 4-35 Tracking Error is allowed.
 
 ### 4-37 Tracking Error Ramping
 
-|**Default value:**|100 RPM|**Parameter type:**|Range, 1|- 600 RPM|
-|---|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67||
-|**Data type:**|Uint16|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100 RPM</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 600 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-184"></span>
 
@@ -375,19 +475,25 @@ Enter the maximum allowed speed error between the motor speed and the output of 
 
 ### 4-38 Tracking Error Ramping Timeout
 
-|**Default value:**|1 s|**Parameter type:**|Range, 0 - 60 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the timeout period during which an error greater than the value set in parameter 4-37 Tracking Error Ramping while ramping is allowed.
 
 ### 4-39 Tracking Error After Ramping Timeout
 
-|**Default value:**|5 s|**Parameter type:**|Range, 0 - 60 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>5 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the timeout period after ramping where parameter 4-37 Tracking Error Ramping and parameter 4-38 Tracking Error Ramping Timeout are still active.
 
@@ -395,10 +501,13 @@ Enter the timeout period after ramping where parameter 4-37 Tracking Error Rampi
 
 ### 4-43 Motor Speed Monitor Function
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in the flux control principle.
 
@@ -416,30 +525,41 @@ In speed closed loop, the actual speed is the feedback from the encoder measured
 
 <span id="page-185"></span>
 
-|Solid line|Parameter16-48 Speed Ref.<br>After Ramp [RPM]|Dotted line<br>Parameter4-44 Motor Speed<br>Monitor Max|
-|---|---|---|
-|**Option**|**Name**|**Description**|
-|[0]|Disabled||
-|[1]|Warning|The drive reports_warning 101, Speed monitor_when the speed is<br>outside the limit.|
-|[2]|Trip|The drive trips and reports_alarm 101, Speed monitor_.|
-|[3]|Jog||
-|[4]|Freeze output||
-|[5]|Max speed||
-|[6]|Switch to open loop||
-|[7]|Select setup 1||
-|[8]|Select setup 2||
-|[9]|Select setup 3||
-|[10]|Select setup 4||
-|[11]|Stop & trip||
-|[12]|Trip/warning|The drive reports_alarm 101, Speed monitor_in running mode and<br>_warning 101, Speed monitor_in stop or coast mode. This option is<br>only available in closed-loop operation.|
-|[13]|Trip/catch|Select when there is a need to catch a load, for example when<br>mechanical braking fails. This option is available in closed loop<br>only. The drive trips and reports_alarm 101, Speed monitor_in<br>running mode. In stop mode, the drive catches the flying load<br>and reports_warning 101, Speed monitor_. In catch mode, the drive<br>applies holding torque to control the 0 speed on a potentially<br>malfunctioning brake (closed loop). To exit this mode, send a new<br>start signal to the drive. A coast or Safe Torque Off also terminates<br>the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Solid line</td><td>Parameter 16-48 Speed Ref. After Ramp [RPM]</td><td>Dotted line</td><td>Parameter 4-44 Motor Speed Monitor Max</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Warning</td><td>The drive reports warning 101, Speed monitor when the speed is outside the limit.</td></tr>
+<tr><td>[2]</td><td>Trip</td><td>The drive trips and reports alarm 101, Speed monitor.</td></tr>
+<tr><td>[3]</td><td>Jog</td><td></td></tr>
+<tr><td>[4]</td><td>Freeze output</td><td></td></tr>
+<tr><td>[5]</td><td>Max speed</td><td></td></tr>
+<tr><td>[6]</td><td>Switch to open loop</td><td></td></tr>
+<tr><td>[7]</td><td>Select setup 1</td><td></td></tr>
+<tr><td>[8]</td><td>Select setup 2</td><td></td></tr>
+<tr><td>[9]</td><td>Select setup 3</td><td></td></tr>
+<tr><td>[10]</td><td>Select setup 4</td><td></td></tr>
+<tr><td>[11]</td><td>Stop &amp; trip</td><td></td></tr>
+<tr><td>[12]</td><td>Trip/warning</td><td>The drive reports alarm 101, Speed monitor in running mode and warning 101, Speed monitor in stop or coast mode. This option is only available in closed-loop operation.</td></tr>
+<tr><td>[13]</td><td>Trip/catch</td><td>Select when there is a need to catch a load, for example when mechanical braking fails. This option is available in closed loop only. The drive trips and reports alarm 101, Speed monitor in running mode. In stop mode, the drive catches the flying load and reports warning 101, Speed monitor. In catch mode, the drive applies holding torque to control the 0 speed on a potentially malfunctioning brake (closed loop). To exit this mode, send a new start signal to the drive. A coast or Safe Torque Off also terminates the function.</td></tr>
+</table>
+</div>
 
 ### 4-44 Motor Speed Monitor Max
 
-|**Default value:**|300 RPM|**Parameter type:**|Range, 10 - 500 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>300 RPM</td><td><strong>Parameter type:</strong></td><td>Range, 10 - 500 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Only available in flux control principle.
 
@@ -447,14 +567,20 @@ Enter the maximum allowable speed deviation between the actual mechanical shaft 
 
 ### 4-45 Motor Speed Monitor Timeout
 
-|**Default value:**<br>0.1 s|**Parameter type:**|Range, 0 - 60 s|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.1 s</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 60 s</td></tr>
+</table>
+</div>
 
 <span id="page-186"></span>
 
-|**Setup:**|All setups|**Conversion index:**|-2|
-|---|---|---|---|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Only available in flux control principle.
 
@@ -462,39 +588,50 @@ Enter the timeout period during which a deviation defined in parameter 4-44 Moto
 
 ### 4-46 Motor Protection Current Limit
 
-|**Default value:**|0 A|**Parameter type:**|Range, 0 - 10000.00 A|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 A</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 10000.00 A</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Set the peak motor current at which the drive disables the PWM to protect the motor.
 
 ### 4-47 Motor Protection Reaction Time
 
-|**Default value:**|10 us|**Parameter type:**|Range, 0.1 - 100 us|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-7|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 us</td><td><strong>Parameter type:</strong></td><td>Range, 0.1 - 100 us</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-7</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 The maximum time the peak motor current can exceed the motor protection current limit before the drive disables the PWM to protect the motor.
 
 ### 4-49 Motor Check Time Interval
 
-|**Default value:**|[0] As fast as possible|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] As fast as possible</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the time interval at which the connections between the motor and the drive are checked, when the motor is stopped. The motor check is performed at a specified interval, unless the motor is started in between.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|As fast as possible|The motor time constant (x10) is used as the time interval to check|
-|||the motor.|
-|[5]|Every 1 hour||
-|[10]|Every 2 hours||
-|[15]|Every 12 hours||
-|[20]|Every 24 hours||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>As fast as possible</td><td>The motor time constant (x10) is used as the time interval to check the motor.</td></tr>
+<tr><td>[5]</td><td>Every 1 hour</td><td></td></tr>
+<tr><td>[10]</td><td>Every 2 hours</td><td></td></tr>
+<tr><td>[15]</td><td>Every 12 hours</td><td></td></tr>
+<tr><td>[20]</td><td>Every 24 hours</td><td></td></tr>
+</table>
+</div>
 
 ## 6.6.5 4-5* Adjustable Warnings
 
@@ -508,30 +645,37 @@ Use these parameters for adjustable warning limits for current, speed, reference
 
 ### 4-50 Warning Current Low
 
-|**Default value:**|0 A|**Parameter type:**|Range, 0 - setting in par. 4-51|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 A</td><td><strong>Parameter type:</strong></td><td>Range, 0 - setting in par. 4-51</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the ILOW value. When the motor current drops below this limit, the display reads _Current Low_ . The signal outputs can be programmed to produce a status signal on terminal 27 or 29 (FC 302 only) and on relay output 01 or 02 (FC 302 only). Refer to <u>Figure 63.</u>
 
 ### 4-51 Warning Current High
 
-|**Default value:**|Size related|**Parameter type:**|Range, setting in par. 4-50 -|
-|---|---|---|---|
-||||setting in par. 16-37|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, setting in par. 4-50 -setting in par. 16-37</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the IHIGH value. When the motor current exceeds this limit, the display reads _Current High_ . The signal outputs can be programmed to produce a status signal on terminal 27 or 29 (FC 302 only) and on relay output 01 or 02 (FC 302 only). Refer to <u>Figure 63.</u>
 
 ### 4-52 Warning Speed Low
 
-|**Default value:**|0 RPM|**Parameter type:**|Range, 0 - setting in par. 4-53|
-|---|---|---|---|
-||||RPM|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 RPM</td><td><strong>Parameter type:</strong></td><td>Range, 0 - setting in par. 4-53 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the nLOW value. When the motor speed exceeds this limit, the display reads _Speed low_ . The signal outputs can be programmed to produce a status signal on terminal 27 or 29 (FC 302 only) and on relay output 01 or 02 (FC 302 only). Refer to Figure 63.
 
@@ -539,50 +683,61 @@ Enter the nLOW value. When the motor speed exceeds this limit, the display reads
 
 ### 4-53 Warning Speed High
 
-|**Default value:**|Size related|**Parameter type:**|Range, setting in par. 4-53 -|
-|---|---|---|---|
-||||60000 RPM|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, setting in par. 4-53 -60000 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the nHIGH value. When the motor speed exceeds this value, the display reads _Speed high_ . The signal outputs can be programmed to produce a status signal on terminals 27 or 29 (FC 302 only) and on relay outputs 01 or 02 (FC 302 only). Refer to Figure 63.
 
 ### 4-54 Warning Reference Low
 
-|**Default value:**|-999999.999|**Parameter type:**|Range, -999999.999 - setting in|
-|---|---|---|---|
-||||par. 4-55|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>-999999.999</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 - setting in par. 4-55</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the lower reference limit. When the actual reference drops below this limit, the display indicates RefLOW. The signal outputs can be programmed to produce a status signal on terminal 27 or 29 (FC 302 only) and on relay output 01 or 02 (FC 302 only).
 
 ### 4-55 Warning Reference High
 
-|**Default value:**|999999.999|**Parameter type:**|Range, setting in par. 4-54 -|
-|---|---|---|---|
-||||999999.999|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>999999.999</td><td><strong>Parameter type:</strong></td><td>Range, setting in par. 4-54 -999999.999</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the upper reference limit. When the actual reference exceeds this limit, the display reads Refhigh. The signal outputs can be programmed to produce a status signal on terminal 27 or 29 (FC 302 only) and on relay output 01 or 02 (FC 302 only).
 
 ### 4-56 Warning Feedback Low
 
-|**Default value:**|Size related|**Parameter type:**|Range, -999999.999 - setting in|
-|---|---|---|---|
-||||par. 4-57|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 - setting in par. 4-57</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the lower feedback limit. When the feedback drops below this limit, the display reads FeedbLow. The signal outputs can be programmed to produce a status signal on terminal 27 or 29 (FC 302 only) and on relay output 01 or 02 (FC 302 only).
 
 ### 4-57 Warning Feedback High
 
-|**Default value:**|Size related|**Parameter type:**|Range, par. 4-56 - 999999.99|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, par. 4-56 - 999999.99</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the upper feedback limit. When the feedback exceeds this limit, the display reads FeedbHigh. The signal outputs can be programmed to produce a status signal on terminal 27 or 29 (FC 302 only) and on relay output 01 or 02 (FC 302 only).
 
@@ -590,72 +745,87 @@ Enter the upper feedback limit. When the feedback exceeds this limit, the displa
 
 ### 4-58 Missing Motor Phase Function
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The function detects missing motor phase while the motor is running. Shows alarms 30, 31, 32 if a motor phase is missing. Enable this function to protect the application and motor from malfunctioning if a motor phase is missing.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Disabled|The drive does not issue a missing motor phase alarm.|
-|[1]|Trip 100 ms|The drive performs a scan for 100 ms to detect missing motor<br>phase. When a missing motor phase is detected, the drive trips.<br>This selection is recommended when the motor is running at a<br>speed of 10 Hz and above.|
-|[2]|Trip 1000 ms|The drive performs a scan for 1000 ms to detect missing motor<br>phase. When a missing motor phase is detected, the drive trips.<br>This selection is recommended when the motor is running at a<br>low speed of 1 Hz and above.|
-|[3]|Trip 100 ms 3ph detec.|NOTE:Only available in in flux closed loop. To activate for U/f and<br>VVC+. set parameter4-59 Motor Check at Startto[0] On.<br>This option is relevant for applications where the motor load and<br>motor currents are very low, such as lowering a lift. Selecting this<br>option allows to prevent false motor phase detection due to low<br>currents. The drive performs a scan for 100 ms to detect missing<br>motor phases.|
-|[5]|Motor check|NOTE:This option is only available in FC 302.|
-|||NOTE:The motor automatically resumes operation when the<br>motor is reconnected.|
-|||This option allows disconnection of the motor with a service<br>switch without issuing an alarm. The drive coasts and<br>automatically resumes operation when the motor is reconnected.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td>The drive does not issue a missing motor phase alarm.</td></tr>
+<tr><td>[1]</td><td>Trip 100 ms</td><td>The drive performs a scan for 100 ms to detect missing motor phase. When a missing motor phase is detected, the drive trips. This selection is recommended when the motor is running at a speed of 10 Hz and above.</td></tr>
+<tr><td>[2]</td><td>Trip 1000 ms</td><td>The drive performs a scan for 1000 ms to detect missing motor phase. When a missing motor phase is detected, the drive trips. This selection is recommended when the motor is running at a low speed of 1 Hz and above.</td></tr>
+<tr><td>[3]</td><td>Trip 100 ms 3ph detec.</td><td>NOTE: Only available in in flux closed loop. To activate for U/f and VVC+. set parameter 4-59 Motor Check at Start to [0] On.<br>This option is relevant for applications where the motor load and motor currents are very low, such as lowering a lift. Selecting this option allows to prevent false motor phase detection due to low currents. The drive performs a scan for 100 ms to detect missing motor phases.</td></tr>
+<tr><td>[5]</td><td>Motor check</td><td>NOTE: This option is only available in FC 302.<br>NOTE: The motor automatically resumes operation when the motor is reconnected.<br>This option allows disconnection of the motor with a service switch without issuing an alarm. The drive coasts and automatically resumes operation when the motor is reconnected.</td></tr>
+</table>
+</div>
 
 The following table details the detection of missing motor phase function for different motor control principles:
 
 **Table 21: Missing Motor Phase for Different Motor Control Principles**
 
-|**Option**|**Missing motor**<br>**phase function**|**U/f**|**VVC+**|**Flux open loop**|**Flux closed loop**|
-|---|---|---|---|---|---|
-|[0]|Disabled|No function.||||
-|[1]|Trip 100 ms|Detects missing 1<br>phase.|Detects missing 1<br>phase.|Detects 1–3 phases.|Detects 1–3 phases.|
-|[2]|Trip 1000 ms|Detects missing 1<br>phase.|Detects missing 1<br>phase.|Detects missing 1<br>phase.|N/A|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Missing motor phase function</strong></th><th><strong>U/f</strong></th><th><strong>VVC+</strong></th><th><strong>Flux open loop</strong></th><th><strong>Flux closed loop</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td colspan="4">No function.</td></tr>
+<tr><td>[1]</td><td>Trip 100 ms</td><td>Detects missing 1 phase.</td><td>Detects missing 1 phase.</td><td>Detects 1–3 phases.</td><td>Detects 1–3 phases.</td></tr>
+<tr><td>[2]</td><td>Trip 1000 ms</td><td>Detects missing 1 phase.</td><td>Detects missing 1 phase.</td><td>Detects missing 1 phase.</td><td>N/A</td></tr>
+</table>
+</div>
 
 <span id="page-190"></span>
 
 **Table 21: Missing Motor Phase for Different Motor Control Principles -** (continued)
 
-|**Option**|**Missing motor**<br>**phase function**|**U/f**<br>**VVC+**|**Flux open loop**|**Flux closed loop**|
-|---|---|---|---|---|
-|[3]|Trip 100 ms 3 phase<br>limit|N/A<sup>(1)</sup>|||
-|[5]|Motor check (service<br>switch)|Coasts if the motor is disconnected or auto started when the motor is reconnected.|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Missing motor phase function</strong></th><th><strong>U/f</strong></th><th><strong>VVC+</strong></th><th><strong>Flux open loop</strong></th><th><strong>Flux closed loop</strong></th></tr>
+<tr><td>[3]</td><td>Trip 100 ms 3 phase limit</td><td colspan="3">N/A<sup>(1)</sup></td><td></td></tr>
+<tr><td>[5]</td><td>Motor check (service switch)</td><td colspan="4">Coasts if the motor is disconnected or auto started when the motor is reconnected.</td></tr>
+</table>
+</div>
 
 _1) When parameter 4-59 Motor Check at Start is set to [1] On, 3-phase detection is enabled for U/f and VVC+ motor control._
 
 ### 4-59 Motor Check at Start
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: Adjusting this parameter while the motor is running will not have effect until the next motor start.
 
 This function detects missing motor phase before each start. Shows _alarm 30_ , _alarm 31_ , _alarm 32_ if motor phases are missing. In these cases, the drive trips and an alarm is issued. The function has been developed to avoid disengaging a mechanical brake if motor phases are missing, for example, in lift applications.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off|**CAUTION**|
-|||RISK OF MOTOR DAMAGE|
-|||Using this option may lead to motor damage.|
-|||l Select[1] Onto make the drive check that all 3 motor<br>phases are present.|
-|||The drive does not issue a missing motor phase alarm.|
-|[1]|On|Before each start, the drive checks if all 3 motor phases are<br>present. The check is performed without any shaft movement. The<br>function also enables 3-phase detection in U/f and VVC+ mode.<br>See description in parameter4-58 Missing Motor Phase Function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td><strong>CAUTION</strong><br>RISK OF MOTOR DAMAGE<br>Using this option may lead to motor damage.<br>• Select [1] On to make the drive check that all 3 motor phases are present.<br>The drive does not issue a missing motor phase alarm.</td></tr>
+<tr><td>[1]</td><td>On</td><td>Before each start, the drive checks if all 3 motor phases are present. The check is performed without any shaft movement. The function also enables 3-phase detection in U/f and VVC+ mode. See description in parameter 4-58 Missing Motor Phase Function.</td></tr>
+</table>
+</div>
 
 The following table details the motor check at start for different motor control principles:
 
 **Table 22: Motor Check at Start for Different Motor Control Principles**
 
-|**Option**|**Motor check at start**|**U/f**|**VVC+**|**Flux open loop**|**Flux closed loop**|
-|---|---|---|---|---|---|
-|[0]|Off|No function.|N/A|||
-|[1]|On|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Motor check at start</strong></th><th><strong>U/f</strong></th><th><strong>VVC+</strong></th><th><strong>Flux open loop</strong></th><th><strong>Flux closed loop</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td>No function.</td><td rowspan="2" colspan="3">N/A</td></tr>
+<tr><td>[1]</td><td>On</td><td></td></tr>
+</table>
+</div>
 
 ## 6.6.6 4-6* Speed Bypass
 
@@ -665,37 +835,49 @@ Some systems require that certain output frequencies of speeds are avoided due t
 
 ### 4-60 Bypass Speed From [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Some systems call for avoiding certain output speeds due to resonance problems in the system. Enter the lower limits of the speeds to be avoided.
 
 ### 4-61 Bypass Speed From [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Some systems require that certain output frequencies or speeds are avoided due to resonance problems in the system. Enter the lower limits of the speeds to be avoided.
 
 ### 4-62 Bypass Speed To [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Some systems call for avoiding certain output speeds due to resonance problems in the system. Enter the upper limits of the speeds to be avoided.
 
 ### 4-63 Bypass Speed To [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Array [4]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [4]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Some systems require that certain output frequencies or speeds are avoided due to resonance problems in the system. Enter the upper limits of the speeds to be avoided.
 
@@ -703,30 +885,38 @@ Some systems require that certain output frequencies or speeds are avoided due t
 
 ### 4-70 Position Error Function
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the function which is activated when the position error exceeds the maximum allowed value. Position error is the difference between the actual position and the commanded position. The position error is the input for the position PI controller.
 
 <span id="page-192"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled|The drive does not monitor the position error.|
-|[1]|Warning|The drive issues a warning when the maximum allowed position<br>error is exceeded. The drive continues operation.|
-|[2]|Trip|The drive trips when the maximum allowed position error is<br>exceeded.|
-|[4]|Stop & Trip||
-|[6]|Qstop & trip||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>The drive does not monitor the position error.</td></tr>
+<tr><td>[1]</td><td>Warning</td><td>The drive issues a warning when the maximum allowed position error is exceeded. The drive continues operation.</td></tr>
+<tr><td>[2]</td><td>Trip</td><td>The drive trips when the maximum allowed position error is exceeded.</td></tr>
+<tr><td>[4]</td><td>Stop &amp; Trip</td><td></td></tr>
+<tr><td>[6]</td><td>Qstop &amp; trip</td><td></td></tr>
+</table>
+</div>
 
 ### 4-71 Maximum Position Error
 
-|**Default value:**|1000 AbsolutionPositionUnit|**Parameter type:**|Range, 0 - 2147483647|
-|---|---|---|---|
-||||AbsolutionPositionUnit|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1000 AbsolutionPositionUnit</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 2147483647 AbsolutionPositionUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 
@@ -734,10 +924,13 @@ Enter the maximum allowed position tracking error in position units defined in p
 
 ### 4-72 Position Error Timeout
 
-|**Default value:**|0.100 s|**Parameter type:**|Range, 0.000 - 60.000 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0.100 s</td><td><strong>Parameter type:</strong></td><td>Range, 0.000 - 60.000 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.0X or newer.
 
@@ -745,63 +938,81 @@ If the error defined in parameter 4-71 Maximum Position Error is present longer 
 
 ### 4-73 Position Limit Function
 
-|**Default value:**|[3] Abs. pos. mode stop|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[3] Abs. pos. mode stop</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the function which is activated when the position is outside the limits defined in parameter 3-06 Minimum Position and parameter 3-07 Maximum Position.
 
 <span id="page-193"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Disabled|The drive does not monitor the position limits.|
-|[1]|Warning|The drive issues a warning when the position is outside the limits.|
-|[2]|Warning & Trip|The drive issues a warning when the set target is outside the<br>position limits. The drive starts the positioning and then trips<br>when the position limit is reached.|
-|[3]*|Abs. Pos. Mode Stop|The drive monitors position limits only in absolute positioning<br>mode. The drive issues a warning and stops at the position limit<br>when the target position is outside the position limits.|
-|[4]|Abs. Pos. Md. Stop & Trip|The drive monitors position limits only in absolute positioning<br>mode. The drive stops at the position limit and trips when the<br>target position is outside the position limits.|
-|[5]|Position Stop|When the set target is outside the position limits, the drive uses<br>the position limit as target. This option works in all modes of<br>operation including speed and torque control. The drive issues a<br>warning when at limit position.|
-|[6]|Position Stop & Trip|When the set target is outside the position limits, the drive uses<br>the position limit as target. This option works in all modes of<br>operation including speed and torque control. The drive trips<br>when at limit position.|
-|[7]|Speed Stop|When the set target is outside the position limits, the drive<br>performs a ramp down and stops at the limit position. This option<br>works in all modes of operation. The drive issues a warning stop.|
-|[8]|Speed Stop & Trip|When the set target is outside the position limits, the drive<br>performs a ramp down and stops at the limit position. This option<br>works in all modes of operation. The drive trips at stop.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Disabled</td><td>The drive does not monitor the position limits.</td></tr>
+<tr><td>[1]</td><td>Warning</td><td>The drive issues a warning when the position is outside the limits.</td></tr>
+<tr><td>[2]</td><td>Warning &amp; Trip</td><td>The drive issues a warning when the set target is outside the position limits. The drive starts the positioning and then trips when the position limit is reached.</td></tr>
+<tr><td>[3]*</td><td>Abs. Pos. Mode Stop</td><td>The drive monitors position limits only in absolute positioning mode. The drive issues a warning and stops at the position limit when the target position is outside the position limits.</td></tr>
+<tr><td>[4]</td><td>Abs. Pos. Md. Stop &amp; Trip</td><td>The drive monitors position limits only in absolute positioning mode. The drive stops at the position limit and trips when the target position is outside the position limits.</td></tr>
+<tr><td>[5]</td><td>Position Stop</td><td>When the set target is outside the position limits, the drive uses the position limit as target. This option works in all modes of operation including speed and torque control. The drive issues a warning when at limit position.</td></tr>
+<tr><td>[6]</td><td>Position Stop &amp; Trip</td><td>When the set target is outside the position limits, the drive uses the position limit as target. This option works in all modes of operation including speed and torque control. The drive trips when at limit position.</td></tr>
+<tr><td>[7]</td><td>Speed Stop</td><td>When the set target is outside the position limits, the drive performs a ramp down and stops at the limit position. This option works in all modes of operation. The drive issues a warning stop.</td></tr>
+<tr><td>[8]</td><td>Speed Stop &amp; Trip</td><td>When the set target is outside the position limits, the drive performs a ramp down and stops at the limit position. This option works in all modes of operation. The drive trips at stop.</td></tr>
+</table>
+</div>
 
 4-74 Start Fwd/Rev Function
 
-|**Default value:**|[0] Stop|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Stop</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.2X or newer.
 
 Select the action that the drive executes when there is an active signal on a digital input with options [12] Enable Start Forward or [13] Enable Start Reverse selected. The drive executes the function selected in this parameter when running into an end limit switch and then the motion is only allowed in the opposite direction. When an option with trip is selected, the drive can resume motion only after reset.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Stop|The drive stops the motor.|
-|[1]|Stop & Warning|The drive stops the motor and shows_warning 215, Start Fwd/Rev_.|
-|[2]|Stop & Trip|The drive stops the motor and trips with_alarm 215, Start Fwd/Rev_.|
-|[3]|Qstop|The drive performs the quick stop.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Stop</td><td>The drive stops the motor.</td></tr>
+<tr><td>[1]</td><td>Stop &amp; Warning</td><td>The drive stops the motor and shows warning 215, Start Fwd/Rev.</td></tr>
+<tr><td>[2]</td><td>Stop &amp; Trip</td><td>The drive stops the motor and trips with alarm 215, Start Fwd/Rev.</td></tr>
+<tr><td>[3]</td><td>Qstop</td><td>The drive performs the quick stop.</td></tr>
+</table>
+</div>
 
 <span id="page-194"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[4]|Qstop & Warning|The drive performs the quick stop and shows_warning 215, Start_<br>_Fwd/Rev_.|
-|[5]|Qstop & Trip|The drive performs the quick stop and trips with_alarm 215, Start_<br>_Fwd/Rev_.|
-|[6]|Coast|The drive coasts the motor.|
-|[7]|Coast & Warning|The drive coasts the motor and trips with_warning 215, Start Fwd/_<br>_Rev_.|
-|[8]|Coast & Trip|The drive coasts the motor and trips with_alarm 215, Start Fwd/Rev_.|
-|[9]|Zero Speed Ref|The drive ramps down and keeps the motor magnetized at 0<br>speed. In the positioning and the synchronization modes, the<br>position controller stays active and retains the actual position.|
-|[10]|Zero Sp. Ref. & War.|Same as option[9] Zero Speed Refand shows_warning 215, Start_<br>_Fwd/Rev_.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[4]</td><td>Qstop &amp; Warning</td><td>The drive performs the quick stop and shows warning 215, Start Fwd/Rev.</td></tr>
+<tr><td>[5]</td><td>Qstop &amp; Trip</td><td>The drive performs the quick stop and trips with alarm 215, Start Fwd/Rev.</td></tr>
+<tr><td>[6]</td><td>Coast</td><td>The drive coasts the motor.</td></tr>
+<tr><td>[7]</td><td>Coast &amp; Warning</td><td>The drive coasts the motor and trips with warning 215, Start Fwd/Rev.</td></tr>
+<tr><td>[8]</td><td>Coast &amp; Trip</td><td>The drive coasts the motor and trips with alarm 215, Start Fwd/Rev.</td></tr>
+<tr><td>[9]</td><td>Zero Speed Ref</td><td>The drive ramps down and keeps the motor magnetized at 0 speed. In the positioning and the synchronization modes, the position controller stays active and retains the actual position.</td></tr>
+<tr><td>[10]</td><td>Zero Sp. Ref. &amp; War.</td><td>Same as option [9] Zero Speed Ref and shows warning 215, Start Fwd/Rev.</td></tr>
+</table>
+</div>
 
 ### 4-75 Touch Timeout
 
-|**Default value:**|6000.0 s|**Parameter type:**|Range, 0.1 - 6000.0 s|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>6000.0 s</td><td><strong>Parameter type:</strong></td><td>Range, 0.1 - 6000.0 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 NOTE: This parameter is only available in FC 302 with IMC software version 48.2X or newer.
 
@@ -813,58 +1024,79 @@ NOTE: This parameter group is only available in FC 302.
 
 ### 4-80 Power Limit Func. Motor Mode
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select whether the power limit function is enabled. Define the power limit motor mode in parameter 4-82 Power Limit Motor Mode.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled||
-|[1]|Enabled||
-|[2]|When activated|Activation via a digital input or a fieldbus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Enabled</td><td></td></tr>
+<tr><td>[2]</td><td>When activated</td><td>Activation via a digital input or a fieldbus.</td></tr>
+</table>
+</div>
 
 <span id="page-195"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[3]|Calculate speed limit|Calculates the maximum possible speed. The value can be read in<br>18-64 Power Based Speed Limitor via PCD data.|
-|[4]|Calculate and limit speed|Calculates and limits the maximum possible speed. The value can<br>be read in parameter4-13 Motor Speed High Limit [RPM]or via<br>PCD data.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[3]</td><td>Calculate speed limit</td><td>Calculates the maximum possible speed. The value can be read in 18-64 Power Based Speed Limit or via PCD data.</td></tr>
+<tr><td>[4]</td><td>Calculate and limit speed</td><td>Calculates and limits the maximum possible speed. The value can be read in parameter 4-13 Motor Speed High Limit [RPM] or via PCD data.</td></tr>
+</table>
+</div>
 
 ### 4-81 Power Limit Func. Generator Mode
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select whether the power limit function is enabled in generating mode. Define the power limit motor mode in parameter 4-83 Power Limit Generator Mode.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled||
-|[1]|Enabled||
-|[2]|When activated|Activation via a digital input or a fieldbus.|
-|[3]|Calculate speed limit|Calculates the maximum possible speed which can be read in<br>parameter18-64 Power Based Speed Limitor via PCD data.|
-|[4]|Calculate and limit speed|Calculates and limits the maximum possible speed. The value can<br>be read in parameter4-13 Motor Speed High Limit [RPM]or via<br>PCD data.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td></td></tr>
+<tr><td>[1]</td><td>Enabled</td><td></td></tr>
+<tr><td>[2]</td><td>When activated</td><td>Activation via a digital input or a fieldbus.</td></tr>
+<tr><td>[3]</td><td>Calculate speed limit</td><td>Calculates the maximum possible speed which can be read in parameter 18-64 Power Based Speed Limit or via PCD data.</td></tr>
+<tr><td>[4]</td><td>Calculate and limit speed</td><td>Calculates and limits the maximum possible speed. The value can be read in parameter 4-13 Motor Speed High Limit [RPM] or via PCD data.</td></tr>
+</table>
+</div>
 
 ### 4-82 Power Limit Motor Mode
 
-|**Default value:**|100.0%|**Parameter type:**|Range, 0.0 - 200.0%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100.0%</td><td><strong>Parameter type:</strong></td><td>Range, 0.0 - 200.0%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the maximum output power when the power limit function is active. Related parameters: parameter 1-20 Motor Power [kW], parameter 1-21 Motor Power [HP].
 
 ### 4-83 Power Limit Generator Mode
 
-|**Default value:**|100.0%|**Parameter type:**|Range, 0.0 - 200.0%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Changing during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100.0%</td><td><strong>Parameter type:</strong></td><td>Range, 0.0 - 200.0%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Changing during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the maximum generating power when the power limit function is active. Related parameters: parameter 1-20 Motor Power [kW], parameter 1-21 Motor Power [HP].
 
@@ -882,26 +1114,35 @@ A speed limit value cannot exceed the value of parameter 4-13 Motor Speed High L
 
 ### 4-90 Directional Limit Mode
 
-|**Default value:**|[0] Disabled|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disabled</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select whether the directional limits are enabled. With directional limits enabled, it is possible to specify different speed and torque limits for clockwise and counterclockwise rotation directions.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disabled|Directional limits are disabled.|
-|[1]|Enabled|Directional limits are active for the speed values.|
-|[2]|Torque|Directional limits are active for the torque values.|
-|[3]|Speed and torque|Directional limits are active for both torque and speed values.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>Directional limits are disabled.</td></tr>
+<tr><td>[1]</td><td>Enabled</td><td>Directional limits are active for the speed values.</td></tr>
+<tr><td>[2]</td><td>Torque</td><td>Directional limits are active for the torque values.</td></tr>
+<tr><td>[3]</td><td>Speed and torque</td><td>Directional limits are active for both torque and speed values.</td></tr>
+</table>
+</div>
 
 ### 4-91 Positive Speed Limit [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-13 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-13 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-197"></span>
 
@@ -909,45 +1150,60 @@ Enter the limit for the motor speed when the rotation direction is clockwise.
 
 ### 4-92 Positive Speed Limit [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-14 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-14 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the limit for the motor speed when the rotation direction is clockwise.
 
 ### 4-93 Negative Speed Limit [RPM]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-13 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-13 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the limit for the motor speed when the rotation direction is counterclockwise.
 
 ### 4-94 Negative Speed Limit [Hz]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-14 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-14 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the limit for the motor speed when the rotation direction is counterclockwise.
 
 ### 4-95 Positive Torque Limit
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 160.0%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 160.0%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the limit for the motor torque when the rotation direction is clockwise.
 
 ### 4-96 Negative Torque Limit
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - 160.0%|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 160.0%</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the limit for the motor torque when the rotation direction is counterclockwise.

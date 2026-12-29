@@ -46,11 +46,14 @@ Si l'entrée Reset est active, le démarreur progressif ne fonctionne pas. Si un
 
 ## 3.4 Voyants indicateurs
 
-|**État du voyant**|**Description**|
-|---|---|
-|Éteint|Le démarreur progressif n'est pas sous tension.|
-|Allumé|Communication active.|
-|Clignote|Communication inactive.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>État du voyant</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Éteint</td><td>Le démarreur progressif n'est pas sous tension.</td></tr>
+<tr><td>Allumé</td><td>Communication active.</td></tr>
+<tr><td>Clignote</td><td>Communication inactive.</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 

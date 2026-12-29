@@ -8,61 +8,123 @@
 
 <span id="page-30"></span>
 
-|**0-20  Display Line 1.1 Small**|||**0-21  Display Line 1.2 Small**|||
-|---|---|---|---|---|---|
-|Sélectionn    fi|er une variable à afficher sur la ligne|fi    1, à gauche.|Sélection    fi|ner une variable à afficher sur la ligne|fi    1, au milieu.|
-|**Option:**||**Fonction:**|**Option:**||**Fonction:**|
-|[1672]|Counter A||[39]|Display Text 3||
-|[1673]|Counter B||[748]|PCD Feed Forward||
-|[1674]|Prec. Stop Counter||[953]|Profibus Warning Word||
-|[1680]|Fieldbus CTW 1||[1005]|Readout Transmit Error Counter||
-|[1682]|Fieldbus REF 1||[1006]|Readout Receive Error Counter||
-|[1684]|Comm. Option STW||[1230]|Warning Parameter||
-|[1685]|FC Port CTW 1||[1501]|Running Hours||
-|[1686]|FC Port REF 1||[1502]|kWh Counter||
-|[1690]|Alarm Word||[1600]|Control Word||
-|[1691]|Alarm Word 2||[1601]|Reference [Unit]||
-|[1692]|Warning Word||[1602]|Reference [%]||
-|[1693]|Warning Word 2||[1603]|Status Word||
-|[1694]|Ext. Status Word||[1605]|Main Actual Value [%]||
-|[1695]|Ext. Status Word 2||[1609]|Custom Readout||
-|[1697]|Alarm Word 3||[1610]|Power [kW]||
-|[1890]|Process PID Error||[1611]|Power [hp]||
-|[1891]|Process PID Output||[1612]|Motor Voltage||
-|[1892]|Process PID Clamped Output||[1613]|Frequency||
-|[1893]|Process PID Gain Scaled Output||[1614]*|Motor current||
-|[2117]|Ext. 1 Reference [Unit]||[1615]|Frequency [%]||
-|[2118]|Ext. 1 Feedback [Unit]||[1616]|Torque [Nm]||
-|[2119]|Ext. 1 Output [%]||[1617]|Speed [RPM]||
-|[3401]|PCD 1 Write For Application||[1618]|Motor Thermal||
-|[3402]|PCD 2 Write For Application||[1620]|Motor Angle||
-|[3403]|PCD 3 Write For Application||[1622]|Torque [%]||
-|[3404]|PCD 4 Write For Application||[1630]|DC Link Voltage||
-|[3405]|PCD 5 Write For Application||[1633]|Brake Energy /2 min||
-|[3406]|PCD 6 Write For Application||[1634]|Heatsink Temp.||
-|[3407]|PCD 7 Write For Application||[1635]|Inverter Thermal||
-|[3408]|PCD 8 Write For Application||[1636]|Inv. Nom. Current||
-|[3409]|PCD 9 Write For Application||[1637]|Inv. Max. Current||
-|[3410]|PCD 10 Write For Application||[1638]|SL Controller State||
-|[3421]|PCD 1 Read For Application||[1639]|Control Card Temp.||
-|[3422]|PCD 2 Read For Application||[1650]|External Reference||
-|[3423]|PCD 3 Read For Application||[1652]|Feedback[Unit]||
-|[3424]|PCD 4 Read For Application||[1653]|Digi Pot Reference||
-|[3425]|PCD 5 Read For Application||[1657]|Feedback [RPM]||
-|[3426]|PCD 6 Read For Application||[1660]|Digital Input||
-|[3427]|PCD 7 Read For Application||[1661]|Terminal 53 Setting||
-|[3428]|PCD 8 Read For Application||[1662]|Analog input 53||
-|[3429]|PCD 9 Read For Application||[1663]|Terminal 54 Setting||
-|[3430]|PCD 10 Read For Application||[1664]|Analog input 54||
-|[3450]|Actual Position||[1665]|Analog output 42 [mA]||
-|[3456]|Track Error||[1666]|Digital Output||
-||||[1667]|Pulse input 29[Hz]||
-|**0-21  Display Line 1.2 Small**|||[1668]|Pulse Input 33 [Hz]||
-|Sélectionn    fi|er une variable à afficher sur la ligne|fi    1, au milieu.|[1669]|<br>Pulse Output 27 [Hz]||
-|**Option:**||**Fonction:**|[1671]|<br>Relay output||
-|[0]|None||[1672]|Counter A||
-|[37]|Display Text 1||[1673]|Counter B||
-|[38]|<br>Display Text 2||[1674]|Prec. Stop Counter||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>0-20 Display Line 1.1 Small</strong><br>Sélectionner une variable à aﬃcher sur la ligne 1, à gauche. <strong>Option: Fonction:</strong></th></tr>
+<tr><td>[1672]</td><td>Counter A</td><td></td></tr>
+<tr><td>[1673]</td><td>Counter B</td><td></td></tr>
+<tr><td>[1674]</td><td>Prec. Stop Counter</td><td></td></tr>
+<tr><td>[1680]</td><td>Fieldbus CTW 1</td><td></td></tr>
+<tr><td>[1682]</td><td>Fieldbus REF 1</td><td></td></tr>
+<tr><td>[1684]</td><td>Comm. Option STW</td><td></td></tr>
+<tr><td>[1685]</td><td>FC Port CTW 1</td><td></td></tr>
+<tr><td>[1686]</td><td>FC Port REF 1</td><td></td></tr>
+<tr><td>[1690]</td><td>Alarm Word</td><td></td></tr>
+<tr><td>[1691]</td><td>Alarm Word 2</td><td></td></tr>
+<tr><td>[1692]</td><td>Warning Word</td><td></td></tr>
+<tr><td>[1693]</td><td>Warning Word 2</td><td></td></tr>
+<tr><td>[1694]</td><td>Ext. Status Word</td><td></td></tr>
+<tr><td>[1695]</td><td>Ext. Status Word 2</td><td></td></tr>
+<tr><td>[1697]</td><td>Alarm Word 3</td><td></td></tr>
+<tr><td>[1890]</td><td>Process PID Error</td><td></td></tr>
+<tr><td>[1891]</td><td>Process PID Output</td><td></td></tr>
+<tr><td>[1892]</td><td>Process PID Clamped Output</td><td></td></tr>
+<tr><td>[1893]</td><td>Process PID Gain Scaled Output</td><td></td></tr>
+<tr><td>[2117]</td><td>Ext. 1 Reference [Unit]</td><td></td></tr>
+<tr><td>[2118]</td><td>Ext. 1 Feedback [Unit]</td><td></td></tr>
+<tr><td>[2119]</td><td>Ext. 1 Output [%]</td><td></td></tr>
+<tr><td>[3401]</td><td>PCD 1 Write For Application</td><td></td></tr>
+<tr><td>[3402]</td><td>PCD 2 Write For Application</td><td></td></tr>
+<tr><td>[3403]</td><td>PCD 3 Write For Application</td><td></td></tr>
+<tr><td>[3404]</td><td>PCD 4 Write For Application</td><td></td></tr>
+<tr><td>[3405]</td><td>PCD 5 Write For Application</td><td></td></tr>
+<tr><td>[3406]</td><td>PCD 6 Write For Application</td><td></td></tr>
+<tr><td>[3407]</td><td>PCD 7 Write For Application</td><td></td></tr>
+<tr><td>[3408]</td><td>PCD 8 Write For Application</td><td></td></tr>
+<tr><td>[3409]</td><td>PCD 9 Write For Application</td><td></td></tr>
+<tr><td>[3410]</td><td>PCD 10 Write For Application</td><td></td></tr>
+<tr><td>[3421]</td><td>PCD 1 Read For Application</td><td></td></tr>
+<tr><td>[3422]</td><td>PCD 2 Read For Application</td><td></td></tr>
+<tr><td>[3423]</td><td>PCD 3 Read For Application</td><td></td></tr>
+<tr><td>[3424]</td><td>PCD 4 Read For Application</td><td></td></tr>
+<tr><td>[3425]</td><td>PCD 5 Read For Application</td><td></td></tr>
+<tr><td>[3426]</td><td>PCD 6 Read For Application</td><td></td></tr>
+<tr><td>[3427]</td><td>PCD 7 Read For Application</td><td></td></tr>
+<tr><td>[3428]</td><td>PCD 8 Read For Application</td><td></td></tr>
+<tr><td>[3429]</td><td>PCD 9 Read For Application</td><td></td></tr>
+<tr><td>[3430]</td><td>PCD 10 Read For Application</td><td></td></tr>
+<tr><td>[3450]</td><td>Actual Position</td><td></td></tr>
+<tr><td>[3456]</td><td>Track Error</td><td></td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>0-21 Display Line 1.2 Small</strong></th></tr>
+<tr><td colspan="3">Sélectionner une variable à aﬃcher sur la ligne 1, au milieu. <strong>Option: Fonction:</strong></td></tr>
+<tr><td>[39]</td><td>Display Text 3</td><td></td></tr>
+<tr><td>[748]</td><td>PCD Feed Forward</td><td></td></tr>
+<tr><td>[953]</td><td>Proﬁbus Warning Word</td><td></td></tr>
+<tr><td>[1005]</td><td>Readout Transmit Error Counter</td><td></td></tr>
+<tr><td>[1006]</td><td>Readout Receive Error Counter</td><td></td></tr>
+<tr><td>[1230]</td><td>Warning Parameter</td><td></td></tr>
+<tr><td>[1501]</td><td>Running Hours</td><td></td></tr>
+<tr><td>[1502]</td><td>kWh Counter</td><td></td></tr>
+<tr><td>[1600]</td><td>Control Word</td><td></td></tr>
+<tr><td>[1601]</td><td>Reference [Unit]</td><td></td></tr>
+<tr><td>[1602]</td><td>Reference [%]</td><td></td></tr>
+<tr><td>[1603]</td><td>Status Word</td><td></td></tr>
+<tr><td>[1605]</td><td>Main Actual Value [%]</td><td></td></tr>
+<tr><td>[1609]</td><td>Custom Readout</td><td></td></tr>
+<tr><td>[1610]</td><td>Power [kW]</td><td></td></tr>
+<tr><td>[1611]</td><td>Power [hp]</td><td></td></tr>
+<tr><td>[1612]</td><td>Motor Voltage</td><td></td></tr>
+<tr><td>[1613]</td><td>Frequency</td><td></td></tr>
+<tr><td>[1614] *</td><td>Motor current</td><td></td></tr>
+<tr><td>[1615]</td><td>Frequency [%]</td><td></td></tr>
+<tr><td>[1616]</td><td>Torque [Nm]</td><td></td></tr>
+<tr><td>[1617]</td><td>Speed [RPM]</td><td></td></tr>
+<tr><td>[1618]</td><td>Motor Thermal</td><td></td></tr>
+<tr><td>[1620]</td><td>Motor Angle</td><td></td></tr>
+<tr><td>[1622]</td><td>Torque [%]</td><td></td></tr>
+<tr><td>[1630]</td><td>DC Link Voltage</td><td></td></tr>
+<tr><td>[1633]</td><td>Brake Energy /2 min</td><td></td></tr>
+<tr><td>[1634]</td><td>Heatsink Temp.</td><td></td></tr>
+<tr><td>[1635]</td><td>Inverter Thermal</td><td></td></tr>
+<tr><td>[1636]</td><td>Inv. Nom. Current</td><td></td></tr>
+<tr><td>[1637]</td><td>Inv. Max. Current</td><td></td></tr>
+<tr><td>[1638]</td><td>SL Controller State</td><td></td></tr>
+<tr><td>[1639]</td><td>Control Card Temp.</td><td></td></tr>
+<tr><td>[1650]</td><td>External Reference</td><td></td></tr>
+<tr><td>[1652]</td><td>Feedback[Unit]</td><td></td></tr>
+<tr><td>[1653]</td><td>Digi Pot Reference</td><td></td></tr>
+<tr><td>[1657]</td><td>Feedback [RPM]</td><td></td></tr>
+<tr><td>[1660]</td><td>Digital Input</td><td></td></tr>
+<tr><td>[1661]</td><td>Terminal 53 Setting</td><td></td></tr>
+<tr><td>[1662]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[1663]</td><td>Terminal 54 Setting</td><td></td></tr>
+<tr><td>[1664]</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[1665]</td><td>Analog output 42 [mA]</td><td></td></tr>
+<tr><td>[1666]</td><td>Digital Output</td><td></td></tr>
+<tr><td>[1667]</td><td>Pulse input 29[Hz]</td><td></td></tr>
+<tr><td>[1668]</td><td>Pulse Input 33 [Hz]</td><td></td></tr>
+<tr><td>[1669]</td><td>Pulse Output 27 [Hz]</td><td></td></tr>
+<tr><td>[1671]</td><td>Relay output</td><td></td></tr>
+<tr><td>[1672]</td><td>Counter A</td><td></td></tr>
+<tr><td>[1673]</td><td>Counter B</td><td></td></tr>
+<tr><td>[1674]</td><td>Prec. Stop Counter</td><td></td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>0-21 Display Line 1.2 Small</strong></th></tr>
+<tr><td colspan="3">Sélectionner une variable à aﬃcher sur la ligne 1, au milieu. <strong>Option: Fonction:</strong></td></tr>
+<tr><td>[0]</td><td>None</td><td></td></tr>
+<tr><td>[37]</td><td>Display Text 1</td><td></td></tr>
+<tr><td>[38]</td><td>Display Text 2</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 
@@ -121,60 +183,63 @@
 |[748]|PCD Feed Forward||
 |[953]|Profibus Warning Word||
 
-|**0-22  Display Line 1.3 Small**||
-|---|---|
-|Sélectionn    fi|er une variable à afficher sur la ligne 1, à droite.|
-|**Option:**|**Fonction:**|
-|[1005]|Readout Transmit Error Counter|
-|[1006]|Readout Receive Error Counter|
-|[1230]|Warning Parameter|
-|[1501]|Running Hours|
-|[1502]|kWh Counter<br>|
-|[1600]|Control Word|
-|[1601]|Reference [Unit]|
-|[1602]|Reference [%]|
-|[1603]|Status Word|
-|[1605]|Main Actual Value [%]|
-|[1609]|Custom Readout|
-|[1610]*|Power [kW]|
-|[1611]|Power [hp]|
-|[1612]|Motor Voltage|
-|[1613]|Frequency|
-|[1614]|Motor current|
-|[1615]|Frequency [%]|
-|[1616]|Torque [Nm]|
-|[1617]|Speed [RPM]|
-|[1618]|Motor Thermal|
-|[1620]|Motor Angle|
-|[1622]|Torque [%]|
-|[1630]|DC Link Voltage|
-|[1633]|Brake Energy /2 min|
-|[1634]|Heatsink Temp.|
-|[1635]|Inverter Thermal|
-|[1636]|Inv. Nom. Current|
-|[1637]|Inv. Max. Current|
-|[1638]|SL Controller State|
-|[1639]|Control Card Temp.|
-|[1650]|External Reference|
-|[1652]|Feedback[Unit]|
-|[1653]|Digi Pot Reference|
-|[1657]|Feedback [RPM]|
-|[1660]|Digital Input|
-|[1661]|Terminal 53 Setting|
-|[1662]|Analog input 53|
-|[1663]|Terminal 54 Setting|
-|[1664]|Analog input 54|
-|[1665]|Analog output 42 [mA]|
-|[1666]|Digital Output|
-|[1667]|Pulse input 29[Hz]|
-|[1668]|Pulse Input 33 [Hz]|
-|[1669]|Pulse Output 27 [Hz]|
-|[1671]|Relay output|
-|[1672]|Counter A|
-|[1673]|Counter B|
-|[1674]|Prec. Stop Counter|
-|[1680]|Fieldbus CTW 1|
-|[1682]<br>[1684]|Fieldbus REF 1<br>Comm. Option STW|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>0-22 Display Line 1.3 Small</strong></th></tr>
+<tr><td colspan="3">Sélectionner une variable à aﬃcher sur la ligne 1, à droite. <strong>Option: Fonction:</strong></td></tr>
+<tr><td>[1005]</td><td>Readout Transmit Error Counter</td><td></td></tr>
+<tr><td>[1006]</td><td>Readout Receive Error Counter</td><td></td></tr>
+<tr><td>[1230]</td><td>Warning Parameter</td><td></td></tr>
+<tr><td>[1501]</td><td>Running Hours</td><td></td></tr>
+<tr><td>[1502]</td><td>kWh Counter</td><td></td></tr>
+<tr><td>[1600]</td><td>Control Word</td><td></td></tr>
+<tr><td>[1601]</td><td>Reference [Unit]</td><td></td></tr>
+<tr><td>[1602]</td><td>Reference [%]</td><td></td></tr>
+<tr><td>[1603]</td><td>Status Word</td><td></td></tr>
+<tr><td>[1605]</td><td>Main Actual Value [%]</td><td></td></tr>
+<tr><td>[1609]</td><td>Custom Readout</td><td></td></tr>
+<tr><td>[1610] *</td><td>Power [kW]</td><td></td></tr>
+<tr><td>[1611]</td><td>Power [hp]</td><td></td></tr>
+<tr><td>[1612]</td><td>Motor Voltage</td><td></td></tr>
+<tr><td>[1613]</td><td>Frequency</td><td></td></tr>
+<tr><td>[1614]</td><td>Motor current</td><td></td></tr>
+<tr><td>[1615]</td><td>Frequency [%]</td><td></td></tr>
+<tr><td>[1616]</td><td>Torque [Nm]</td><td></td></tr>
+<tr><td>[1617]</td><td>Speed [RPM]</td><td></td></tr>
+<tr><td>[1618]</td><td>Motor Thermal</td><td></td></tr>
+<tr><td>[1620]</td><td>Motor Angle</td><td></td></tr>
+<tr><td>[1622]</td><td>Torque [%]</td><td></td></tr>
+<tr><td>[1630]</td><td>DC Link Voltage</td><td></td></tr>
+<tr><td>[1633]</td><td>Brake Energy /2 min</td><td></td></tr>
+<tr><td>[1634]</td><td>Heatsink Temp.</td><td></td></tr>
+<tr><td>[1635]</td><td>Inverter Thermal</td><td></td></tr>
+<tr><td>[1636]</td><td>Inv. Nom. Current</td><td></td></tr>
+<tr><td>[1637]</td><td>Inv. Max. Current</td><td></td></tr>
+<tr><td>[1638]</td><td>SL Controller State</td><td></td></tr>
+<tr><td>[1639]</td><td>Control Card Temp.</td><td></td></tr>
+<tr><td>[1650]</td><td>External Reference</td><td></td></tr>
+<tr><td>[1652]</td><td>Feedback[Unit]</td><td></td></tr>
+<tr><td>[1653]</td><td>Digi Pot Reference</td><td></td></tr>
+<tr><td>[1657]</td><td>Feedback [RPM]</td><td></td></tr>
+<tr><td>[1660]</td><td>Digital Input</td><td></td></tr>
+<tr><td>[1661]</td><td>Terminal 53 Setting</td><td></td></tr>
+<tr><td>[1662]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[1663]</td><td>Terminal 54 Setting</td><td></td></tr>
+<tr><td>[1664]</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[1665]</td><td>Analog output 42 [mA]</td><td></td></tr>
+<tr><td>[1666]</td><td>Digital Output</td><td></td></tr>
+<tr><td>[1667]</td><td>Pulse input 29[Hz]</td><td></td></tr>
+<tr><td>[1668]</td><td>Pulse Input 33 [Hz]</td><td></td></tr>
+<tr><td>[1669]</td><td>Pulse Output 27 [Hz]</td><td></td></tr>
+<tr><td>[1671]</td><td>Relay output</td><td></td></tr>
+<tr><td>[1672]</td><td>Counter A</td><td></td></tr>
+<tr><td>[1673]</td><td>Counter B</td><td></td></tr>
+<tr><td>[1674]</td><td>Prec. Stop Counter</td><td></td></tr>
+<tr><td>[1680]</td><td>Fieldbus CTW 1</td><td></td></tr>
+<tr><td>[1682]</td><td>Fieldbus REF 1</td><td></td></tr>
+<tr><td>[1684]</td><td>Comm. Option STW</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
@@ -232,118 +297,183 @@
 |[1005]|Readout Transmit Error Counter||
 |[1006]<br>[1230]|Readout Receive Error Counter<br>Warning Parameter||
 
-|**0-23  Display Line 2 Large**|||
-|---|---|---|
-|Sélectionn    fi|er une variable à afficher sur la ligne 2.||
-|**Option:**||**Fonction:**|
-|[1501]|Running Hours||
-|[1502]|kWh Counter||
-|[1600]|Control Word||
-|[1601]|Reference [Unit]<br>||
-|[1602]|Reference [%]||
-|[1603]|Status Word||
-|[1605]|Main Actual Value [%]||
-|[1609]|Custom Readout||
-|[1610]|Power [kW]||
-|[1611]|Power [hp]||
-|[1612]|Motor Voltage||
-|[1613]*|Frequency||
-|[1614]|Motor current||
-|[1615]|Frequency [%]||
-|[1616]|Torque [Nm]||
-|[1617]|Speed [RPM]||
-|[1618]|Motor Thermal||
-|[1620]|Motor Angle||
-|[1622]|Torque [%]||
-|[1630]|DC Link Voltage||
-|[1633]|Brake Energy /2 min||
-|[1634]|Heatsink Temp.||
-|[1635]|Inverter Thermal||
-|[1636]|Inv. Nom. Current||
-|[1637]|Inv. Max. Current||
-|[1638]|SL Controller State||
-|[1639]|Control Card Temp.||
-|[1650]|External Reference||
-|[1652]|Feedback[Unit]||
-|[1653]|Digi Pot Reference||
-|[1657]|Feedback [RPM]||
-|[1660]|Digital Input||
-|[1661]|Terminal 53 Setting||
-|[1662]|Analog input 53||
-|[1663]|Terminal 54 Setting||
-|[1664]|Analog input 54||
-|[1665]|Analog output 42 [mA]||
-|[1666]|Digital Output||
-|[1667]|Pulse input 29[Hz]||
-|[1668]|Pulse Input 33 [Hz]||
-|[1669]|Pulse Output 27 [Hz]||
-|[1671]|Relay output||
-|[1672]|Counter A||
-|[1673]|Counter B||
-|[1674]|Prec. Stop Counter||
-|[1680]|Fieldbus CTW 1||
-|[1682]|Fieldbus REF 1||
-|[1684]|Comm. Option STW||
-|[1685]|FC Port CTW 1||
-|[1686]<br>[1690]|FC Port REF 1<br>Alarm Word||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>0-23 Display Line 2 Large</strong></th></tr>
+<tr><td colspan="2">Sélectionner une variable à aﬃcher sur la ligne 2. <strong>Option:</strong></td><td><strong>Fonction:</strong></td></tr>
+<tr><td>[1501]</td><td>Running Hours</td><td></td></tr>
+<tr><td>[1502]</td><td>kWh Counter</td><td></td></tr>
+<tr><td>[1600]</td><td>Control Word</td><td></td></tr>
+<tr><td>[1601]</td><td>Reference [Unit]</td><td></td></tr>
+<tr><td>[1602]</td><td>Reference [%]</td><td></td></tr>
+<tr><td>[1603]</td><td>Status Word</td><td></td></tr>
+<tr><td>[1605]</td><td>Main Actual Value [%]</td><td></td></tr>
+<tr><td>[1609]</td><td>Custom Readout</td><td></td></tr>
+<tr><td>[1610]</td><td>Power [kW]</td><td></td></tr>
+<tr><td>[1611]</td><td>Power [hp]</td><td></td></tr>
+<tr><td>[1612]</td><td>Motor Voltage</td><td></td></tr>
+<tr><td>[1613] *</td><td>Frequency</td><td></td></tr>
+<tr><td>[1614]</td><td>Motor current</td><td></td></tr>
+<tr><td>[1615]</td><td>Frequency [%]</td><td></td></tr>
+<tr><td>[1616]</td><td>Torque [Nm]</td><td></td></tr>
+<tr><td>[1617]</td><td>Speed [RPM]</td><td></td></tr>
+<tr><td>[1618]</td><td>Motor Thermal</td><td></td></tr>
+<tr><td>[1620]</td><td>Motor Angle</td><td></td></tr>
+<tr><td>[1622]</td><td>Torque [%]</td><td></td></tr>
+<tr><td>[1630]</td><td>DC Link Voltage</td><td></td></tr>
+<tr><td>[1633]</td><td>Brake Energy /2 min</td><td></td></tr>
+<tr><td>[1634]</td><td>Heatsink Temp.</td><td></td></tr>
+<tr><td>[1635]</td><td>Inverter Thermal</td><td></td></tr>
+<tr><td>[1636]</td><td>Inv. Nom. Current</td><td></td></tr>
+<tr><td>[1637]</td><td>Inv. Max. Current</td><td></td></tr>
+<tr><td>[1638]</td><td>SL Controller State</td><td></td></tr>
+<tr><td>[1639]</td><td>Control Card Temp.</td><td></td></tr>
+<tr><td>[1650]</td><td>External Reference</td><td></td></tr>
+<tr><td>[1652]</td><td>Feedback[Unit]</td><td></td></tr>
+<tr><td>[1653]</td><td>Digi Pot Reference</td><td></td></tr>
+<tr><td>[1657]</td><td>Feedback [RPM]</td><td></td></tr>
+<tr><td>[1660]</td><td>Digital Input</td><td></td></tr>
+<tr><td>[1661]</td><td>Terminal 53 Setting</td><td></td></tr>
+<tr><td>[1662]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[1663]</td><td>Terminal 54 Setting</td><td></td></tr>
+<tr><td>[1664]</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[1665]</td><td>Analog output 42 [mA]</td><td></td></tr>
+<tr><td>[1666]</td><td>Digital Output</td><td></td></tr>
+<tr><td>[1667]</td><td>Pulse input 29[Hz]</td><td></td></tr>
+<tr><td>[1668]</td><td>Pulse Input 33 [Hz]</td><td></td></tr>
+<tr><td>[1669]</td><td>Pulse Output 27 [Hz]</td><td></td></tr>
+<tr><td>[1671]</td><td>Relay output</td><td></td></tr>
+<tr><td>[1672]</td><td>Counter A</td><td></td></tr>
+<tr><td>[1673]</td><td>Counter B</td><td></td></tr>
+<tr><td>[1674]</td><td>Prec. Stop Counter</td><td></td></tr>
+<tr><td>[1680]</td><td>Fieldbus CTW 1</td><td></td></tr>
+<tr><td>[1682]</td><td>Fieldbus REF 1</td><td></td></tr>
+<tr><td>[1684]</td><td>Comm. Option STW</td><td></td></tr>
+<tr><td>[1685]</td><td>FC Port CTW 1</td><td></td></tr>
+<tr><td>[1686]</td><td>FC Port REF 1</td><td></td></tr>
+<tr><td>[1690]</td><td>Alarm Word</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-33"></span>
 
-|**0-23  Display Line 2 Large**|||**0-24  Display Line 3 Large**|||
-|---|---|---|---|---|---|
-|Sélection    fi|ner une variable à afficher sur la ligne 2.||Sélection    fi|ner une variable à afficher sur la ligne 3.||
-|**Option:**||**Fonction:**|**Option:**||**Fonction:**|
-|[1691]|Alarm Word 2||[1601]|Reference [Unit]||
-|[1692]|Warning Word||[1602]|Reference [%]||
-|[1693]|Warning Word 2||[1603]|Status Word||
-|[1694]|Ext. Status Word||[1605]|Main Actual Value [%]||
-|[1695]|Ext. Status Word 2||[1609]|Custom Readout||
-|[1697]|Alarm Word 3||[1610]|Power [kW]||
-|[1890]|Process PID Error||[1611]|Power [hp]||
-|[1891]|Process PID Output||[1612]|Motor Voltage||
-|[1892]|Process PID Clamped Output||[1613]|Frequency||
-|[1893]|Process PID Gain Scaled Output||[1614]|Motor current||
-|[2117]|Ext. 1 Reference [Unit]||[1615]|Frequency [%]||
-|[2118]|Ext. 1 Feedback [Unit]||[1616]|Torque [Nm]||
-|[2119]|Ext. 1 Output [%]||[1617]|Speed [RPM]||
-|[3401]|PCD 1 Write For Application||[1618]|Motor Thermal||
-|[3402]|PCD 2 Write For Application||[1620]|Motor Angle||
-|[3403]|PCD 3 Write For Application||[1622]|Torque [%]||
-|[3404]|PCD 4 Write For Application||[1630]|DC Link Voltage||
-|[3405]|PCD 5 Write For Application||[1633]|Brake Energy /2 min||
-|[3406]|PCD 6 Write For Application||[1634]|Heatsink Temp.||
-|[3407]|PCD 7 Write For Application||[1635]|Inverter Thermal||
-|[3408]|PCD 8 Write For Application||[1636]|Inv. Nom. Current||
-|[3409]|PCD 9 Write For Application||[1637]|Inv. Max. Current||
-|[3410]|PCD 10 Write For Application||[1638]|SL Controller State||
-|[3421]|PCD 1 Read For Application||[1639]|Control Card Temp.||
-|[3422]|PCD 2 Read For Application||[1650]|External Reference||
-|[3423]|PCD 3 Read For Application||[1652]|Feedback[Unit]||
-|[3424]|PCD 4 Read For Application||[1653]|Digi Pot Reference||
-|[3425]|PCD 5 Read For Application||[1657]|Feedback [RPM]||
-|[3426]|PCD 6 Read For Application||[1660]|Digital Input||
-|[3427]|PCD 7 Read For Application||[1661]|Terminal 53 Setting||
-|[3428]|PCD 8 Read For Application||[1662]|Analog input 53||
-|[3429]|PCD 9 Read For Application||[1663]|Terminal 54 Setting||
-|[3430]|PCD 10 Read For Application||[1664]|Analog input 54||
-|[3450]|Actual Position||[1665]|Analog output 42 [mA]||
-|[3456]|Track Error||[1666]|Digital Output||
-||||[1667]|Pulse input 29[Hz]||
-|**0-24  Display Line 3 Large**|||[1668]|Pulse Input 33 [Hz]||
-|Sélection    fi|ner une variable à afficher sur la ligne 3.||[1669]|Pulse Output 27 [Hz]||
-|**Option:**||**Fonction:**|[1671]|Relay output||
-|[0]|None||[1672]|Counter A||
-|[37]|Display Text 1||[1673]|Counter B||
-|[38]|Display Text 2||[1674]|Prec. Stop Counter||
-|[39]|Display Text 3||[1680]|Fieldbus CTW 1||
-|[748]|<br>PCD Feed Forward||[1682]|Fieldbus REF 1||
-|[953]|Profibus Warning Word||[1684]|Comm. Option STW||
-|[1005]|Readout Transmit Error Counter||[1685]|FC Port CTW 1||
-|[1006]|Readout Receive Error Counter||[1686]|FC Port REF 1||
-|[1230]|Warning Parameter||[1690]|Alarm Word||
-|[1501]|Running Hours||[1691]|Alarm Word 2||
-|[1502]*|kWh Counter||[1692]|Warning Word||
-|[1600]|Control Word||[1693]|Warning Word 2||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>0-23 Display Line 2 Large</strong><br>Sélectionner une variable à aﬃcher sur la ligne 2. <strong>Option:</strong></th><th><strong>Fonction:</strong></th></tr>
+<tr><td>[1691]</td><td>Alarm Word 2</td><td></td></tr>
+<tr><td>[1692]</td><td>Warning Word</td><td></td></tr>
+<tr><td>[1693]</td><td>Warning Word 2</td><td></td></tr>
+<tr><td>[1694]</td><td>Ext. Status Word</td><td></td></tr>
+<tr><td>[1695]</td><td>Ext. Status Word 2</td><td></td></tr>
+<tr><td>[1697]</td><td>Alarm Word 3</td><td></td></tr>
+<tr><td>[1890]</td><td>Process PID Error</td><td></td></tr>
+<tr><td>[1891]</td><td>Process PID Output</td><td></td></tr>
+<tr><td>[1892]</td><td>Process PID Clamped Output</td><td></td></tr>
+<tr><td>[1893]</td><td>Process PID Gain Scaled Output</td><td></td></tr>
+<tr><td>[2117]</td><td>Ext. 1 Reference [Unit]</td><td></td></tr>
+<tr><td>[2118]</td><td>Ext. 1 Feedback [Unit]</td><td></td></tr>
+<tr><td>[2119]</td><td>Ext. 1 Output [%]</td><td></td></tr>
+<tr><td>[3401]</td><td>PCD 1 Write For Application</td><td></td></tr>
+<tr><td>[3402]</td><td>PCD 2 Write For Application</td><td></td></tr>
+<tr><td>[3403]</td><td>PCD 3 Write For Application</td><td></td></tr>
+<tr><td>[3404]</td><td>PCD 4 Write For Application</td><td></td></tr>
+<tr><td>[3405]</td><td>PCD 5 Write For Application</td><td></td></tr>
+<tr><td>[3406]</td><td>PCD 6 Write For Application</td><td></td></tr>
+<tr><td>[3407]</td><td>PCD 7 Write For Application</td><td></td></tr>
+<tr><td>[3408]</td><td>PCD 8 Write For Application</td><td></td></tr>
+<tr><td>[3409]</td><td>PCD 9 Write For Application</td><td></td></tr>
+<tr><td>[3410]</td><td>PCD 10 Write For Application</td><td></td></tr>
+<tr><td>[3421]</td><td>PCD 1 Read For Application</td><td></td></tr>
+<tr><td>[3422]</td><td>PCD 2 Read For Application</td><td></td></tr>
+<tr><td>[3423]</td><td>PCD 3 Read For Application</td><td></td></tr>
+<tr><td>[3424]</td><td>PCD 4 Read For Application</td><td></td></tr>
+<tr><td>[3425]</td><td>PCD 5 Read For Application</td><td></td></tr>
+<tr><td>[3426]</td><td>PCD 6 Read For Application</td><td></td></tr>
+<tr><td>[3427]</td><td>PCD 7 Read For Application</td><td></td></tr>
+<tr><td>[3428]</td><td>PCD 8 Read For Application</td><td></td></tr>
+<tr><td>[3429]</td><td>PCD 9 Read For Application</td><td></td></tr>
+<tr><td>[3430]</td><td>PCD 10 Read For Application</td><td></td></tr>
+<tr><td>[3450]</td><td>Actual Position</td><td></td></tr>
+<tr><td>[3456]</td><td>Track Error</td><td></td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>0-24 Display Line 3 Large</strong></th></tr>
+<tr><td colspan="2">Sélectionner une variable à aﬃcher sur la ligne 3. <strong>Option:</strong></td><td><strong>Fonction:</strong></td></tr>
+<tr><td>[1601]</td><td>Reference [Unit]</td><td></td></tr>
+<tr><td>[1602]</td><td>Reference [%]</td><td></td></tr>
+<tr><td>[1603]</td><td>Status Word</td><td></td></tr>
+<tr><td>[1605]</td><td>Main Actual Value [%]</td><td></td></tr>
+<tr><td>[1609]</td><td>Custom Readout</td><td></td></tr>
+<tr><td>[1610]</td><td>Power [kW]</td><td></td></tr>
+<tr><td>[1611]</td><td>Power [hp]</td><td></td></tr>
+<tr><td>[1612]</td><td>Motor Voltage</td><td></td></tr>
+<tr><td>[1613]</td><td>Frequency</td><td></td></tr>
+<tr><td>[1614]</td><td>Motor current</td><td></td></tr>
+<tr><td>[1615]</td><td>Frequency [%]</td><td></td></tr>
+<tr><td>[1616]</td><td>Torque [Nm]</td><td></td></tr>
+<tr><td>[1617]</td><td>Speed [RPM]</td><td></td></tr>
+<tr><td>[1618]</td><td>Motor Thermal</td><td></td></tr>
+<tr><td>[1620]</td><td>Motor Angle</td><td></td></tr>
+<tr><td>[1622]</td><td>Torque [%]</td><td></td></tr>
+<tr><td>[1630]</td><td>DC Link Voltage</td><td></td></tr>
+<tr><td>[1633]</td><td>Brake Energy /2 min</td><td></td></tr>
+<tr><td>[1634]</td><td>Heatsink Temp.</td><td></td></tr>
+<tr><td>[1635]</td><td>Inverter Thermal</td><td></td></tr>
+<tr><td>[1636]</td><td>Inv. Nom. Current</td><td></td></tr>
+<tr><td>[1637]</td><td>Inv. Max. Current</td><td></td></tr>
+<tr><td>[1638]</td><td>SL Controller State</td><td></td></tr>
+<tr><td>[1639]</td><td>Control Card Temp.</td><td></td></tr>
+<tr><td>[1650]</td><td>External Reference</td><td></td></tr>
+<tr><td>[1652]</td><td>Feedback[Unit]</td><td></td></tr>
+<tr><td>[1653]</td><td>Digi Pot Reference</td><td></td></tr>
+<tr><td>[1657]</td><td>Feedback [RPM]</td><td></td></tr>
+<tr><td>[1660]</td><td>Digital Input</td><td></td></tr>
+<tr><td>[1661]</td><td>Terminal 53 Setting</td><td></td></tr>
+<tr><td>[1662]</td><td>Analog input 53</td><td></td></tr>
+<tr><td>[1663]</td><td>Terminal 54 Setting</td><td></td></tr>
+<tr><td>[1664]</td><td>Analog input 54</td><td></td></tr>
+<tr><td>[1665]</td><td>Analog output 42 [mA]</td><td></td></tr>
+<tr><td>[1666]</td><td>Digital Output</td><td></td></tr>
+<tr><td>[1667]</td><td>Pulse input 29[Hz]</td><td></td></tr>
+<tr><td>[1668]</td><td>Pulse Input 33 [Hz]</td><td></td></tr>
+<tr><td>[1669]</td><td>Pulse Output 27 [Hz]</td><td></td></tr>
+<tr><td>[1671]</td><td>Relay output</td><td></td></tr>
+<tr><td>[1672]</td><td>Counter A</td><td></td></tr>
+<tr><td>[1673]</td><td>Counter B</td><td></td></tr>
+<tr><td>[1674]</td><td>Prec. Stop Counter</td><td></td></tr>
+<tr><td>[1680]</td><td>Fieldbus CTW 1</td><td></td></tr>
+<tr><td>[1682]</td><td>Fieldbus REF 1</td><td></td></tr>
+<tr><td>[1684]</td><td>Comm. Option STW</td><td></td></tr>
+<tr><td>[1685]</td><td>FC Port CTW 1</td><td></td></tr>
+<tr><td>[1686]</td><td>FC Port REF 1</td><td></td></tr>
+<tr><td>[1690]</td><td>Alarm Word</td><td></td></tr>
+<tr><td>[1691]</td><td>Alarm Word 2</td><td></td></tr>
+<tr><td>[1692]</td><td>Warning Word</td><td></td></tr>
+<tr><td>[1693]</td><td>Warning Word 2</td><td></td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>0-24 Display Line 3 Large</strong></th></tr>
+<tr><td colspan="2">Sélectionner une variable à aﬃcher sur la ligne 3. <strong>Option:</strong></td><td><strong>Fonction:</strong></td></tr>
+<tr><td>[0]</td><td>None</td><td></td></tr>
+<tr><td>[37]</td><td>Display Text 1</td><td></td></tr>
+<tr><td>[38]</td><td>Display Text 2</td><td></td></tr>
+<tr><td>[39]</td><td>Display Text 3</td><td></td></tr>
+<tr><td>[748]</td><td>PCD Feed Forward</td><td></td></tr>
+<tr><td>[953]</td><td>Proﬁbus Warning Word</td><td></td></tr>
+<tr><td>[1005]</td><td>Readout Transmit Error Counter</td><td></td></tr>
+<tr><td>[1006]</td><td>Readout Receive Error Counter</td><td></td></tr>
+<tr><td>[1230]</td><td>Warning Parameter</td><td></td></tr>
+<tr><td>[1501]</td><td>Running Hours</td><td></td></tr>
+<tr><td>[1502] *</td><td>kWh Counter</td><td></td></tr>
+<tr><td>[1600]</td><td>Control Word</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-34"></span>
 

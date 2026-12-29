@@ -96,13 +96,16 @@ When using line topology, take precautions to avoid timeout in the PLC when more
 
 **Table 2: Minimum Update Time**
 
-|**Number of drives connected in series**|**Minimum update time [ms]**|
-|---|---|
-|<8|2|
-|8–16|4|
-|16–32|8|
-|33–50|16|
-|>50|Not recommended|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number of drives connected in series</strong></th><th><strong>Minimum update time [ms]</strong></th></tr>
+<tr><td>&lt;8</td><td>2</td></tr>
+<tr><td>8–16</td><td>4</td></tr>
+<tr><td>16–32</td><td>8</td></tr>
+<tr><td>33–50</td><td>16</td></tr>
+<tr><td>&gt;50</td><td>Not recommended</td></tr>
+</table>
+</div>
 
 In a line topology, all drives must be powered, either by mains or by their 24 V DC option cards for the built-in switch to work.
 
@@ -158,15 +161,16 @@ Use the address switches to set the 253 different station names according to <u>
 
 **Table 3: Host Names Setting**
 
-|**Switch**|**8**|**7**|**6**|**5**|**4**|**3**|**2**|**1**|
-|---|---|---|---|---|---|---|---|---|
-|Parameter|+128|+64|+32|+16|+8|+4|+2|+1|
-|12-08 Host|||||||||
-|Name|||||||||
-|005|OFF|OFF|OFF|OFF|OFF|OFF|OFF|ON|
-|035|OFF|OFF|ON|OFF|OFF|OFF|ON|ON|
-|082|OFF|ON|OFF|ON|OFF|OFF|ON|OFF|
-|212|ON|ON|OFF|ON|OFF|ON|OFF|OFF|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Switch</strong></th><th><strong>8</strong></th><th><strong>7</strong></th><th><strong>6</strong></th><th><strong>5</strong></th><th><strong>4</strong></th><th><strong>3</strong></th><th><strong>2</strong></th><th><strong>1</strong></th></tr>
+<tr><td>Parameter 12-08 Host Name</td><td>+128</td><td>+64</td><td>+32</td><td>+16</td><td>+8</td><td>+4</td><td>+2</td><td>+1</td></tr>
+<tr><td>005</td><td>OFF</td><td>OFF</td><td>OFF</td><td>OFF</td><td>OFF</td><td>OFF</td><td>OFF</td><td>ON</td></tr>
+<tr><td>035</td><td>OFF</td><td>OFF</td><td>ON</td><td>OFF</td><td>OFF</td><td>OFF</td><td>ON</td><td>ON</td></tr>
+<tr><td>082</td><td>OFF</td><td>ON</td><td>OFF</td><td>ON</td><td>OFF</td><td>OFF</td><td>ON</td><td>OFF</td></tr>
+<tr><td>212</td><td>ON</td><td>ON</td><td>OFF</td><td>ON</td><td>OFF</td><td>ON</td><td>OFF</td><td>OFF</td></tr>
+</table>
+</div>
 
 The station name change comes into effect at the next power-up. Read the station name in parameter 12-08 Host Name.
 
@@ -186,12 +190,15 @@ The station name change comes into effect at the next power-up. Read the station
 
 **Table 4: Connector Signals**
 
-|**Signal**|**M12 PIN#**|**RJ45**|
-|---|---|---|
-|RX +|1|1|
-|TX +|2|3|
-|RX -|3|2|
-|TX -|4|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Signal</strong></th><th><strong>M12 PIN#</strong></th><th><strong>RJ45</strong></th></tr>
+<tr><td>RX +</td><td>1</td><td>1</td></tr>
+<tr><td>TX +</td><td>2</td><td>3</td></tr>
+<tr><td>RX -</td><td>3</td><td>2</td></tr>
+<tr><td>TX -</td><td>4</td><td>4</td></tr>
+</table>
+</div>
 
 1. Check whether the fieldbus option is already mounted in the drive. If the option is already mounted, go to step 6.
 
@@ -239,31 +246,36 @@ Highly flexible copper cables generally have the finest stranded conductors and 
 
 **Table 5: Cable Specifications for Application Types A, B, and C**
 
-|**Cable type**|**Application type A**|**Application type B**|**Application type C**|
-|---|---|---|---|
-|Design|Data cable|Data cable|Data cable|
-|Cable installation type|Stationary, no movement after<br>installation.|Flexible, occasional movement<br>or vibration.|Special applications, for exam-<br>ple, highly flexible, permanent<br>movement, vibration, or torsion.|
-|**Cable marking**|**PROFINET type A**|**PROFINET type B**|**PROFINET type C**|
-|Core cross-section|AWG 22/1|AWG 22/7|AWG 22/..|
-|Outer diameter [mm (in)]|5.5–8.0 (0.22–0.31)||Application dependent|
-|Core diameter [mm (in)]|1.5 ±0.1 (0.06 ±0.004)||Application dependent|
-|Color (outer sheath)|Green RAL6018||Application dependent|
-|Core identification (colors)|White, yellow, blue, orange|||
-|Star quad 2 pair|Pair 1: white (RXD+), blue (RXD-),|Pair 2: yellow (TXD+), orange (TXD|-)|
-|Number of cores|4|||
-|Cable design|2 pairs or 1 star quad|||
-|Shielding design type|Aluminum foil + Cu braiding||Application|
-|Plug type|RJ45 (IP20 or IP65/67)/M12|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Cable type</strong></th><th><strong>Application type A</strong></th><th><strong>Application type B</strong></th><th><strong>Application type C</strong></th></tr>
+<tr><td>Design</td><td>Data cable</td><td>Data cable</td><td>Data cable</td></tr>
+<tr><td>Cable installation type</td><td>Stationary, no movement after installation.</td><td>Flexible, occasional movement or vibration.</td><td>Special applications, for exam-ple, highly flexible, permanent movement, vibration, or torsion.</td></tr>
+<tr><td><strong>Cable marking</strong></td><td><strong>PROFINET type A</strong></td><td><strong>PROFINET type B</strong></td><td><strong>PROFINET type C</strong></td></tr>
+<tr><td>Core cross-section</td><td>AWG 22/1</td><td>AWG 22/7</td><td>AWG 22/..</td></tr>
+<tr><td>Outer diameter [mm (in)]</td><td colspan="2">5.5–8.0 (0.22–0.31)</td><td>Application dependent</td></tr>
+<tr><td>Core diameter [mm (in)]</td><td colspan="2">1.5 ±0.1 (0.06 ±0.004)</td><td>Application dependent</td></tr>
+<tr><td>Color (outer sheath)</td><td colspan="2">Green RAL6018</td><td>Application dependent</td></tr>
+<tr><td>Core identification (colors)<br>Star quad 2 pair</td><td colspan="3">White, yellow, blue, orange<br>Pair 1: white (RXD+), blue (RXD-), Pair 2: yellow (TXD+), orange (TXD-)</td></tr>
+<tr><td>Number of cores</td><td colspan="3">4</td></tr>
+<tr><td>Cable design</td><td colspan="3">2 pairs or 1 star quad</td></tr>
+<tr><td>Shielding design type</td><td colspan="2">Aluminum foil + Cu braiding</td><td>Application</td></tr>
+<tr><td>Plug type</td><td colspan="3">RJ45 (IP20 or IP65/67)/M12</td></tr>
+</table>
+</div>
 
 <span id="page-19"></span>
 
 **Table 6: Transmission Performance Requirements**
 
-||**Requirements**|
-|---|---|
-|Relevant standard|ISO/IEC 11801 Edition 2.0, IEC 61156 (minimum Category 5)|
-|Delay skew|≤20 ns/100 m|
-|Transfer impedance|≤50 m Ω/m at 10 MHz|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Requirements</strong></th></tr>
+<tr><td>Relevant standard</td><td>ISO/IEC 11801 Edition 2.0, IEC 61156 (minimum Category 5)</td></tr>
+<tr><td>Delay skew</td><td>≤20 ns/100 m</td></tr>
+<tr><td>Transfer impedance</td><td>≤50 m Ω/m at 10 MHz</td></tr>
+</table>
+</div>
 
 ### 3.8.3 Wiring - Enclosure Sizes A1–A3
 

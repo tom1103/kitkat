@@ -193,25 +193,21 @@ iC7-Automation and iC7-Marine
 |8.2|Reading the Event Summary Table ........................................................................................... 161|
 |8.3|Events Summary for Active Front End ...................................................................................... 162|
 
+<span id="page-7"></span>
+
+![](_img/p0007-02.png){width=92px}
+
 ## Sommaire
 
 ```{toctree}
 :maxdepth: 2
 
-01-0bintroduction-to-app-guide
-02-1bapplication-software-overview
-03-2buser-interfaces-and-how-to-configure
-04-3bapplication-software-structure-and-overview
-05-4bconfiguration-examples
-06-5bparameter-lists
-07-6bparameter-descriptions/index
-08-7btroubleshooting
-09-introduction-to-app-guide
-10-application-software-overview
-11-user-interfaces-and-how-to-configure
-12-application-software-structure-and-overview
-13-configuration-examples
-14-parameter-lists
-15-parameter-descriptions
-16-troubleshooting
+01-introduction-to-app-guide
+02-application-software-overview
+03-user-interfaces-and-how-to-configure
+04-application-software-structure-and-overview
+05-configuration-examples
+06-parameter-lists
+07-parameter-descriptions/index
+08-troubleshooting
 ```

@@ -17,21 +17,24 @@ Toutes les entrées digitales sont isolées galvaniquement de la tension d’ali
 
 ## Entrées analogiques
 
-|Nombre d’entrées analogiques|2|
-|---|---|
-|N° de borne|53, 54|
-|Modes|Tension ou courant|
-|Sélection du mode|Commutateurs A53 et A54|
-|Mode tension|Commutateur A53/A54 = (U)|
-|Niveau de tension|-10 à +10 V (échelonnable)|
-|Résistance d’entrée, Ri|Environ 10 kΩ|
-|Tension maximale|±20 V|
-|Mode courant|Commutateur A53/A54 = (I)|
-|Niveau de courant|0/4 à 20 mA (échelonnable)|
-|Résistance d’entrée, Ri|Environ 200Ω|
-|Courant maximal|30 mA|
-|Résolution des entrées analogiques|10 bits (signe +)|
-|Précision des entrées analogiques|Erreur max. 0,5 % de l’échelle totale|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Nombre d’entrées analogiques</td><td>2</td></tr>
+<tr><td>N° de borne</td><td>53, 54</td></tr>
+<tr><td>Modes</td><td>Tension ou courant</td></tr>
+<tr><td>Sélection du mode</td><td>Commutateurs A53 et A54</td></tr>
+<tr><td>Mode tension</td><td>Commutateur A53/A54 = (U)</td></tr>
+<tr><td>Niveau de tension</td><td>-10 à +10 V (échelonnable)</td></tr>
+<tr><td>Résistance d’entrée, Ri</td><td>Environ 10 kΩ</td></tr>
+<tr><td>Tension maximale</td><td>± 20 V</td></tr>
+<tr><td>Mode courant</td><td>Commutateur A53/A54 = (I)</td></tr>
+<tr><td>Niveau de courant</td><td>0/4 à 20 mA (échelonnable)</td></tr>
+<tr><td>Résistance d’entrée, Ri</td><td>Environ 200 Ω</td></tr>
+<tr><td>Courant maximal</td><td>30 mA</td></tr>
+<tr><td>Résolution des entrées analogiques</td><td>10 bits (signe +)</td></tr>
+<tr><td>Précision des entrées analogiques</td><td>Erreur max. 0,5 % de l’échelle totale</td></tr>
+</table>
+</div>
 
 <span id="page-115"></span>
 

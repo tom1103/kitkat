@@ -4,11 +4,13 @@
 
 Configurer la plage de vitesse de l’hystérésis du bipasse, limite basse.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 100)|
-|---|---|---|---|
-|**Numéro de**|4520|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 100)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4520</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.2 Bande 1, limite haute
 
@@ -16,21 +18,25 @@ Configurer la bande de vitesse de l’hystérésis du bipasse, limite haute.
 
 <span id="page-209"></span>
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 100)|
-|---|---|---|---|
-|**Numéro de**|4521|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 100)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4521</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.3 Bande 2, limite basse
 
 Configurer la plage de vitesse de l’hystérésis du bipasse, limite basse.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 100)|
-|---|---|---|---|
-|**Numéro de**|4522|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 100)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4522</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.4 Bande 2, limite haute
 
@@ -45,31 +51,37 @@ Configurer la bande de vitesse de l’hystérésis du bipasse, limite haute.
 
 Configurer la plage de vitesse de l’hystérésis du bipasse, limite basse.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 100)|
-|---|---|---|---|
-|**Numéro de**|4524|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 100)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4524</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.6 Bande 3, limite haute
 
 Configurer la bande de vitesse de l’hystérésis du bipasse, limite haute.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 100)|
-|---|---|---|---|
-|**Numéro de**|4525|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 100)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4525</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.7 Bande 4, limite basse
 
 Configurer la plage de vitesse de l’hystérésis du bipasse, limite basse.
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 100)|
-|---|---|---|---|
-|**Numéro de**|4526|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 100)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4526</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>
 
 ## P 5.8.8.8 Bande 4, limite haute
 
@@ -79,8 +91,10 @@ Configurer la bande de vitesse de l’hystérésis du bipasse, limite haute.
 
 ### Description des paramètres
 
-|**Valeur par défaut :**|–|**Type de paramètre :**|Plage (0 à 100)|
-|---|---|---|---|
-|**Numéro de**|4527|**Unité :**|Hz|
-|**paramètre :**||||
-|**Type de données :**|REAL|**Type d’accès :**|Lecture/écriture|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>–</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 100)</td></tr>
+<tr><td><strong>Numéro de paramètre :</strong></td><td>4527</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
+</table>
+</div>

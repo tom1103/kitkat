@@ -8,22 +8,25 @@
 
 **Table 5: Power Ratings, Weights, and Dimensions, Enclosure Sizes H1–H5**
 
-|**Enclosure Size**||**H1**|**H2**|**H3**|**H4**|**H5**|
-|---|---|---|---|---|---|---|
-|**IP class**||IP20/Open type|IP20/Open type|IP20/Open type|IP20/Open type|IP20/Open type|
-|**Power [kW (hp)]**|**3x200–240 V**|0.25–1.5<br>(0.33–2.0)|2.2 (3.0)|3.7 (5.0)|5.5–7.5<br>(7.5–10)|11 (15)|
-||**3x380–480 V**|0.37–1.5<br>(0.5–2.0)|2.2–4.0<br>(3.0–5.0)|5.5–7.5<br>(7.5–10)|11–15<br>(15–20)|18.5–22<br>(25–30)|
-||**3x525–600 V**|–|–|–|–|–|
-|**Height [mm (in)]**|**A**|195 (7.7)|227 (8.9)|255 (10)|296 (11.7)|334 (13.1)|
-||**A**<sup>(1)</sup>|273 (10.7)|303 (11.9)|329 (13)|359 (14.1)|402 (15.8)|
-||**a**|183 (7.2)|212 (8.3)|240 (9.4)|275 (10.8)|314 (12.4)|
-|**Width [mm (in)]**|**B**|75 (3.0)|90 (3.5)|100 (3.9)|135 (5.3)|150 (5.9)|
-||**b**|56 (2.2)|65 (2.6)|74 (2.9)|105 (4.1)|120 (4.7)|
-|**Depth [mm (in)]**|**C**|168 (6.6)|190 (7.5)|206 (8.1)|241 (9.5)|255 (10)|
-|**Mounting hole**|**d**|9 (0.35)|11 (0.43)|11 (0.43)|12.6 (0.50)|12.6 (0.50)|
-|**[mm (in)]**|**e**|4.5 (0.18)|5.5 (0.22)|5.5 (0.22)|7 (0.28)|7 (0.28)|
-||**f**|5.3 (0.21)|7.4 (0.29)|8.1 (0.32)|8.4 (0.33)|8.5 (0.33)|
-|**Maximum weight kg (lb)**||2.1 (4.6)|3.4 (7.5)|4.5 (9.9)|7.9 (17.4)|9.5 (20.9)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Enclosure Size</strong></th><th><strong>H1</strong></th><th><strong>H2</strong></th><th><strong>H3</strong></th><th><strong>H4</strong></th><th><strong>H5</strong></th></tr>
+<tr><td colspan="2"><strong>IP class</strong></td><td>IP20/Open type</td><td>IP20/Open type</td><td>IP20/Open type</td><td>IP20/Open type</td><td>IP20/Open type</td></tr>
+<tr><td rowspan="3"><strong>Power [kW (hp)]</strong></td><td><strong>3x200–240 V</strong></td><td>0.25–1.5 (0.33–2.0)</td><td>2.2 (3.0)</td><td>3.7 (5.0)</td><td>5.5–7.5 (7.5–10)</td><td>11 (15)</td></tr>
+<tr><td><strong>3x380–480 V</strong></td><td>0.37–1.5 (0.5–2.0)</td><td>2.2–4.0 (3.0–5.0)</td><td>5.5–7.5 (7.5–10)</td><td>11–15<br>(15–20)</td><td>18.5–22 (25–30)</td></tr>
+<tr><td><strong>3x525–600 V</strong></td><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td rowspan="3"><strong>Height [mm (in)]</strong></td><td><strong>A</strong></td><td>195 (7.7)</td><td>227 (8.9)</td><td>255 (10)</td><td>296 (11.7)</td><td>334 (13.1)</td></tr>
+<tr><td><strong>A</strong><sup>(1)</sup></td><td>273 (10.7)</td><td>303 (11.9)</td><td>329 (13)</td><td>359 (14.1)</td><td>402 (15.8)</td></tr>
+<tr><td><strong>a</strong></td><td>183 (7.2)</td><td>212 (8.3)</td><td>240 (9.4)</td><td>275 (10.8)</td><td>314 (12.4)</td></tr>
+<tr><td rowspan="2"><strong>Width [mm (in)]</strong></td><td><strong>B</strong></td><td>75 (3.0)</td><td>90 (3.5)</td><td>100 (3.9)</td><td>135 (5.3)</td><td>150 (5.9)</td></tr>
+<tr><td><strong>b</strong></td><td>56 (2.2)</td><td>65 (2.6)</td><td>74 (2.9)</td><td>105 (4.1)</td><td>120 (4.7)</td></tr>
+<tr><td><strong>Depth [mm (in)]</strong></td><td><strong>C</strong></td><td>168 (6.6)</td><td>190 (7.5)</td><td>206 (8.1)</td><td>241 (9.5)</td><td>255 (10)</td></tr>
+<tr><td rowspan="3"><strong>Mounting hole</strong><br><strong>[mm (in)]</strong></td><td><strong>d</strong></td><td>9 (0.35)</td><td>11 (0.43)</td><td>11 (0.43)</td><td>12.6 (0.50)</td><td>12.6 (0.50)</td></tr>
+<tr><td><strong>e</strong></td><td>4.5 (0.18)</td><td>5.5 (0.22)</td><td>5.5 (0.22)</td><td>7 (0.28)</td><td>7 (0.28)</td></tr>
+<tr><td><strong>f</strong></td><td>5.3 (0.21)</td><td>7.4 (0.29)</td><td>8.1 (0.32)</td><td>8.4 (0.33)</td><td>8.5 (0.33)</td></tr>
+<tr><td colspan="2"><strong>Maximum weight kg (lb)</strong></td><td>2.1 (4.6)</td><td>3.4 (7.5)</td><td>4.5 (9.9)</td><td>7.9 (17.4)</td><td>9.5 (20.9)</td></tr>
+</table>
+</div>
 
 _1) Including decoupling plate._
 
@@ -31,42 +34,46 @@ _1) Including decoupling plate._
 
 **Table 6: Power Ratings, Weights, and Dimensions, Enclosure Sizes H6–H10**
 
-|**Enclosure Size**||**H6**|**H7**|**H8**|**H9**|**H10**|
-|---|---|---|---|---|---|---|
-|**IP class**||IP20/Open type|IP20/Open type|IP20/Open type|IP20/Open type|IP20/Open type|
-|**Power [kW (hp)]**|**3x200–240 V**|15–18.5<br>(20–25)|22–30<br>(30–40)|37–45<br>(50–60)|–|–|
-||**3x380–480 V**|30–45<br>(40–60)|55–75<br>(70–100)|90 (125)|–|–|
-||**3x525–600 V**|18.5–30|37–55|75–90|2.2–7.5|11–15|
-|||(25–40)|(50–70)|(100–125)|(3.0–10)|(15–20)|
-|**Height [mm (in)]**|**A**|518 (20.4)|550 (21.7)|660 (26)|269 (10.6)|399 (15.7)|
-||**A**<sup>(1)</sup>|595 (23.4)/635<br>(25), 45 kW|630 (24.8)/690<br>(27.2), 75 kW|800 (31.5)|374 (14.7)|419 (16.5)|
-||**a**|495 (19.5)|521 (20.5)|631 (24.8)|257 (10.1)|380 (15)|
-|**Width [mm (in)]**|**B**|239 (9.4)|313 (12.3)|375 (14.8)|130 (5.1)|165 (6.5)|
-||**b**|200 (7.9)|270 (10.6)|330 (13)|110 (4.3)|140 (5.5)|
-|**Depth [mm (in)]**|**C**|242 (9.5)|335 (13.2)|335 (13.2)|205 (8.0)|248 (9.8)|
-|**Mounting hole**|**d**|–|–|–|11 (0.43)|12 (0.47)|
-|**[mm (in)]**|**e**|8.5 (0.33)|8.5 (0.33)|8.5 (0.33)|5.5 (0.22)|6.8 (0.27)|
-||**f**|15 (0.6)|17 (0.67)|17 (0.67)|9 (0.35)|7.5 (0.30)|
-|**Maximum weight kg (lb)**||24.5 (54)|36 (79)|51 (112)|6.6 (14.6)|12 (26.5)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Enclosure Size</strong></th><th><strong>H6</strong></th><th><strong>H7</strong></th><th><strong>H8</strong></th><th><strong>H9</strong></th><th><strong>H10</strong></th></tr>
+<tr><td colspan="2"><strong>IP class</strong></td><td>IP20/Open type</td><td>IP20/Open type</td><td>IP20/Open type</td><td>IP20/Open type</td><td>IP20/Open type</td></tr>
+<tr><td rowspan="3"><strong>Power [kW (hp)]</strong></td><td><strong>3x200–240 V</strong></td><td>15–18.5 (20–25)</td><td>22–30<br>(30–40)</td><td>37–45<br>(50–60)</td><td>–</td><td>–</td></tr>
+<tr><td><strong>3x380–480 V</strong></td><td>30–45<br>(40–60)</td><td>55–75<br>(70–100)</td><td>90 (125)</td><td>–</td><td>–</td></tr>
+<tr><td><strong>3x525–600 V</strong></td><td>18.5–30 (25–40)</td><td>37–55<br>(50–70)</td><td>75–90 (100–125)</td><td>2.2–7.5 (3.0–10)</td><td>11–15<br>(15–20)</td></tr>
+<tr><td rowspan="3"><strong>Height [mm (in)]</strong></td><td><strong>A</strong></td><td>518 (20.4)</td><td>550 (21.7)</td><td>660 (26)</td><td>269 (10.6)</td><td>399 (15.7)</td></tr>
+<tr><td><strong>A</strong><sup>(1)</sup></td><td>595 (23.4)/635 (25), 45 kW</td><td>630 (24.8)/690 (27.2), 75 kW</td><td>800 (31.5)</td><td>374 (14.7)</td><td>419 (16.5)</td></tr>
+<tr><td><strong>a</strong></td><td>495 (19.5)</td><td>521 (20.5)</td><td>631 (24.8)</td><td>257 (10.1)</td><td>380 (15)</td></tr>
+<tr><td rowspan="2"><strong>Width [mm (in)]</strong></td><td><strong>B</strong></td><td>239 (9.4)</td><td>313 (12.3)</td><td>375 (14.8)</td><td>130 (5.1)</td><td>165 (6.5)</td></tr>
+<tr><td><strong>b</strong></td><td>200 (7.9)</td><td>270 (10.6)</td><td>330 (13)</td><td>110 (4.3)</td><td>140 (5.5)</td></tr>
+<tr><td><strong>Depth [mm (in)]</strong></td><td><strong>C</strong></td><td>242 (9.5)</td><td>335 (13.2)</td><td>335 (13.2)</td><td>205 (8.0)</td><td>248 (9.8)</td></tr>
+<tr><td rowspan="3"><strong>Mounting hole</strong><br><strong>[mm (in)]</strong></td><td><strong>d</strong></td><td>–</td><td>–</td><td>–</td><td>11 (0.43)</td><td>12 (0.47)</td></tr>
+<tr><td><strong>e</strong></td><td>8.5 (0.33)</td><td>8.5 (0.33)</td><td>8.5 (0.33)</td><td>5.5 (0.22)</td><td>6.8 (0.27)</td></tr>
+<tr><td><strong>f</strong></td><td>15 (0.6)</td><td>17 (0.67)</td><td>17 (0.67)</td><td>9 (0.35)</td><td>7.5 (0.30)</td></tr>
+<tr><td colspan="2"><strong>Maximum weight kg (lb)</strong></td><td>24.5 (54)</td><td>36 (79)</td><td>51 (112)</td><td>6.6 (14.6)</td><td>12 (26.5)</td></tr>
+</table>
+</div>
 
 _1) Including decoupling plate._
 
 **Table 7: Power Ratings, Weights, and Dimensions, Enclosure Sizes I2–I8**
 
-|**Enclosure Size**||**I2**|**I3**|**I4**|**I6**|**I7**|**I8**|
-|---|---|---|---|---|---|---|---|
-|**IP class**||IP54|IP54|IP54|IP54|IP54|IP54|
-|**Power [kW (hp)]**|**3x380–480 V**|0.75–4.0|5.5–7.5|11–18.5|22–37|45–55|75–90|
-|||(1.0–5.0)|(7.5–10)|(15–25)|(30–50)|(60–70)|(100–125)|
-|**Height [mm (in)]**|**A**|332 (13.1)|368 (14.5)|476 (18.7)|650 (25.6)|680 (26.8)|770 (30)|
-||**a**|318.5 (12.53)|354 (13.9)|460 (18.1)|624 (24.6)|648 (25.5)|739 (29.1)|
-|**Width [mm (in)]**|**B**|115 (4.5)|135 (5.3)|180 (7.0)|242 (9.5)|308 (12.1)|370 (14.6)|
-||**b**|74 (2.9)|89 (3.5)|133 (5.2)|210 (8.3)|272 (10.7)|334 (13.2)|
-|**Depth [mm (in)]**|**C**|225 (8.9)|237 (9.3)|290 (11.4)|260 (10.2)|310 (12.2)|335 (13.2)|
-|**Mounting hole**|**d**|11 (0.43)|12 (0.47)|12 (0.47)|19 (0.75)|19 (0.75)|19 (0.75)|
-|**[mm (in)]**|**e**|5.5 (0.22)|6.5 (0.26)|6.5 (0.26)|9 (0.35)|9 (0.35)|9 (0.35)|
-||**f**|9 (0.35)|9.5 (0.37)|9.5 (0.37)|9 (0.35)|9.8 (0.39)|9.8 (0.39)|
-|**Maximum weight kg (lb)**||5.3 (11.7)|7.2 (15.9)|13.8 (30.42)|27 (59.5)|45 (99.2)|65 (143.3)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Enclosure Size</strong></th><th><strong>I2</strong></th><th><strong>I3</strong></th><th><strong>I4</strong></th><th><strong>I6</strong></th><th><strong>I7</strong></th><th><strong>I8</strong></th></tr>
+<tr><td colspan="2"><strong>IP class</strong></td><td>IP54</td><td>IP54</td><td>IP54</td><td>IP54</td><td>IP54</td><td>IP54</td></tr>
+<tr><td><strong>Power [kW (hp)]</strong></td><td><strong>3x380–480 V</strong></td><td>0.75–4.0 (1.0–5.0)</td><td>5.5–7.5 (7.5–10)</td><td>11–18.5 (15–25)</td><td>22–37 (30–50)</td><td>45–55 (60–70)</td><td>75–90 (100–125)</td></tr>
+<tr><td rowspan="2"><strong>Height [mm (in)]</strong></td><td><strong>A</strong></td><td>332 (13.1)</td><td>368 (14.5)</td><td>476 (18.7)</td><td>650 (25.6)</td><td>680 (26.8)</td><td>770 (30)</td></tr>
+<tr><td><strong>a</strong></td><td>318.5 (12.53)</td><td>354 (13.9)</td><td>460 (18.1)</td><td>624 (24.6)</td><td>648 (25.5)</td><td>739 (29.1)</td></tr>
+<tr><td rowspan="2"><strong>Width [mm (in)]</strong></td><td><strong>B</strong></td><td>115 (4.5)</td><td>135 (5.3)</td><td>180 (7.0)</td><td>242 (9.5)</td><td>308 (12.1)</td><td>370 (14.6)</td></tr>
+<tr><td><strong>b</strong></td><td>74 (2.9)</td><td>89 (3.5)</td><td>133 (5.2)</td><td>210 (8.3)</td><td>272 (10.7)</td><td>334 (13.2)</td></tr>
+<tr><td><strong>Depth [mm (in)]</strong></td><td><strong>C</strong></td><td>225 (8.9)</td><td>237 (9.3)</td><td>290 (11.4)</td><td>260 (10.2)</td><td>310 (12.2)</td><td>335 (13.2)</td></tr>
+<tr><td rowspan="3"><strong>Mounting hole</strong><br><strong>[mm (in)]</strong></td><td><strong>d</strong></td><td>11 (0.43)</td><td>12 (0.47)</td><td>12 (0.47)</td><td>19 (0.75)</td><td>19 (0.75)</td><td>19 (0.75)</td></tr>
+<tr><td><strong>e</strong></td><td>5.5 (0.22)</td><td>6.5 (0.26)</td><td>6.5 (0.26)</td><td>9 (0.35)</td><td>9 (0.35)</td><td>9 (0.35)</td></tr>
+<tr><td><strong>f</strong></td><td>9 (0.35)</td><td>9.5 (0.37)</td><td>9.5 (0.37)</td><td>9 (0.35)</td><td>9.8 (0.39)</td><td>9.8 (0.39)</td></tr>
+<tr><td colspan="2"><strong>Maximum weight kg (lb)</strong></td><td>5.3 (11.7)</td><td>7.2 (15.9)</td><td>13.8 (30.42)</td><td>27 (59.5)</td><td>45 (99.2)</td><td>65 (143.3)</td></tr>
+</table>
+</div>
 
 The dimensions are only for the physical units. When installing in an application, allow space above and below the units for cooling. The amount of space for free air passage is listed in <u>6.2 Side-by-side Installation.</u>
 
@@ -114,13 +121,16 @@ If the system in question only needs to be able to supply a flow that correspond
 
 **Table 8: The Laws of Proportionality**
 
-|Q = Flow|P = Power|
-|---|---|
-|Q1= Rated flow|P1= Rated power|
-|Q2= Reduced flow|P2= Reduced power|
-|H = Pressure|n = Speed control|
-|H1= Rated pressure|n1= Rated speed|
-|H2= Reduced pressure|n2= Reduced speed|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Q = Flow</td><td>P = Power</td></tr>
+<tr><td>Q1 = Rated flow</td><td>P1 = Rated power</td></tr>
+<tr><td>Q2 = Reduced flow</td><td>P2 = Reduced power</td></tr>
+<tr><td>H = Pressure</td><td>n = Speed control</td></tr>
+<tr><td>H1 = Rated pressure</td><td>n1 = Rated speed</td></tr>
+<tr><td>H2 = Reduced pressure</td><td>n2 = Reduced speed</td></tr>
+</table>
+</div>
 
 #### 4.2.1.4 Comparison of Energy Savings
 
@@ -160,17 +170,20 @@ This example is calculated based on pump characteristics obtained from a pump da
 
 **Table 9: Result**
 
-|**m**<sup>**3**</sup>**/h**|**Distribution**||**Valve regulation**||**Drive control**||
-|---|---|---|---|---|---|---|
-||**%**|**Hours**|**Power**|**Consumption**|**Power**|**Consumption**|
-||||**A1 - B1**|**kWh**|**A1 - C1**|**kWh**|
-|350|5|438|42.5|18.615|42.5|18.615|
-|300|15|1314|38.5|50.589|29.0|38.106|
-|250|20|1752|35.0|61.320|18.5|32.412|
-|200|20|1752|31.5|55.188|11.5|20.148|
-|150|20|1752|28.0|49.056|6.5|11.388|
-|100|20|1752|23.0|40.296|3.5|6.132|
-|Σ|100|8760|–|275.064|–|26.801|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>m<sup>3</sup>/h</strong></th><th colspan="2"><strong>Distribution</strong></th><th colspan="2"><strong>Valve regulation</strong></th><th colspan="2"><strong>Drive control</strong></th></tr>
+<tr><td></td><td><strong>%</strong></td><td><strong>Hours</strong></td><td><strong>Power</strong></td><td><strong>Consumption</strong></td><td><strong>Power</strong></td><td><strong>Consumption</strong></td></tr>
+<tr><td></td><td></td><td></td><td><strong>A1 - B1</strong></td><td><strong>kWh</strong></td><td><strong>A1 - C1</strong></td><td><strong>kWh</strong></td></tr>
+<tr><td>350</td><td>5</td><td>438</td><td>42.5</td><td>18.615</td><td>42.5</td><td>18.615</td></tr>
+<tr><td>300</td><td>15</td><td>1314</td><td>38.5</td><td>50.589</td><td>29.0</td><td>38.106</td></tr>
+<tr><td>250</td><td>20</td><td>1752</td><td>35.0</td><td>61.320</td><td>18.5</td><td>32.412</td></tr>
+<tr><td>200</td><td>20</td><td>1752</td><td>31.5</td><td>55.188</td><td>11.5</td><td>20.148</td></tr>
+<tr><td>150</td><td>20</td><td>1752</td><td>28.0</td><td>49.056</td><td>6.5</td><td>11.388</td></tr>
+<tr><td>100</td><td>20</td><td>1752</td><td>23.0</td><td>40.296</td><td>3.5</td><td>6.132</td></tr>
+<tr><td>Σ</td><td>100</td><td>8760</td><td>–</td><td>275.064</td><td>–</td><td>26.801</td></tr>
+</table>
+</div>
 
 #### 4.2.1.6 Better Control
 
@@ -190,9 +203,12 @@ As shown in <u>Figure 15, a drive does not consume more than rated current.</u>
 
 **Figure 15: Start-up Current**
 
-|**1**<br>VLT® HVAC Basic Drive FC 101|**2**<br>Star/delta starter|
-|---|---|
-|**3**<br>Soft starter|**4**<br>Start directly on mains|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>1</strong></td><td>VLT® HVAC Basic Drive FC 101</td><td><strong>2</strong></td><td>Star/delta starter</td></tr>
+<tr><td><strong>3</strong></td><td>Soft starter</td><td><strong>4</strong></td><td>Start directly on mains</td></tr>
+</table>
+</div>
 
 <span id="page-25"></span>
 
@@ -208,12 +224,15 @@ Use the VLT® Energy Box software that is introduced in _chapter Additional Reso
 
 **Figure 16: Traditional Fan System without a Drive**
 
-|D.D.C.|Direct digital control|
-|---|---|
-|E.M.S.|Energy management system|
-|V.A.V.|Variable air volume|
-|Sensor P|Pressure|
-|Sensor T|Temperature|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>D.D.C.</td><td>Direct digital control</td></tr>
+<tr><td>E.M.S.</td><td>Energy management system</td></tr>
+<tr><td>V.A.V.</td><td>Variable air volume</td></tr>
+<tr><td>Sensor P</td><td>Pressure</td></tr>
+<tr><td>Sensor T</td><td>Temperature</td></tr>
+</table>
+</div>
 
 <span id="page-26"></span>
 

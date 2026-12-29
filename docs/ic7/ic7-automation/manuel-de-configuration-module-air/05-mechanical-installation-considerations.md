@@ -322,11 +322,14 @@ IMPORTANT: There must be a minimum of 200 mm (8 in) of space above the drive wit
 
 **Table 10: The Necessary Quantity of Cooling Air**
 
-|**Product**|**The quantity of cooling air [m**<sup>**3**</sup>**/h]**|
-|---|---|
-|Inverter module with dU/dt & CM Filter|870|
-|AFE & inverter modules without options in the integration unit|920|
-|LCL Filter|970|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Product</strong></th><th><strong>The quantity of cooling air [m<sup>3</sup>/h]</strong></th></tr>
+<tr><td>Inverter module with dU/dt &amp; CM Filter</td><td>870</td></tr>
+<tr><td>AFE &amp; inverter modules without options in the integration unit</td><td>920</td></tr>
+<tr><td>LCL Filter</td><td>970</td></tr>
+</table>
+</div>
 
 This quantity of cooling air is sufficient for the power unit. If there are other devices that generate heat inside the cabinet, or if more air filters are used (for example, to have a higher protection rating), increase the surface area of the air intake holes.
 

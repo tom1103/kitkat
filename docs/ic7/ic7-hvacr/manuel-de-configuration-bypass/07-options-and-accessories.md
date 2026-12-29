@@ -28,11 +28,13 @@ More I/O functions can be added to the bypass to match the specific needs of app
 
 **Table 4: Functional Extension Options for iC7-HVACR Bypass**
 
-|**Option**|**Description**|
-|---|---|
-|General Purpose I/O OC7C0|The General Purpose I/O option adds 3 digital inputs, 2 digital outputs, 2 analog inputs, 1 analog out-|
-||put, and temperature measurement support (Pt1000, Ni1000, and KTY81).|
-|Relay Option OC7R0|The Relay option offers 3 more relays: 2 NO/NC and 1 NO rated for up to 250 V AC/2 A.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>General Purpose I/O OC7C0</td><td>The General Purpose I/O option adds 3 digital inputs, 2 digital outputs, 2 analog inputs, 1 analog out-put, and temperature measurement support (Pt1000, Ni1000, and KTY81).</td></tr>
+<tr><td>Relay Option OC7R0</td><td>The Relay option offers 3 more relays: 2 NO/NC and 1 NO rated for up to 250 V AC/2 A.</td></tr>
+</table>
+</div>
 
 ### 7.3.2 Option Slots
 

@@ -8,9 +8,12 @@ The OPC UA monitoring protocol can be ordered as an add-on to a fieldbus protoco
 
 **Table 3: OPC UA Model Codes**
 
-|**Model code**|**Description**|
-|---|---|
-|+BBUC|OPC UA OS7UC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Model code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>+BBUC</td><td>OPC UA OS7UC</td></tr>
+</table>
+</div>
 
 OPC UA is an Ethernet-based monitoring protocol and can be used together with fieldbus protocols based on standard Ethernet. Interface selection depends on the fieldbus protocol. Some fieldbus protocols change the Ethernet layer and as a result, OPC UA is only available for interface X0. For more information on the interface selection, see 3.3.1 <u>Configuring OPC UA.</u>
 
@@ -22,24 +25,30 @@ iC7 series OPC UA OS7UC implements an OPC UA server providing the features liste
 
 **Table 4: Server Features**
 
-|**Category**|**Name**|**Description**|
-|---|---|---|
-|Encoding|OPC UA Binary|Supports UA Binary Encoding. Values of these data types are encoded in<br>compact binary formats, contiguously and without tagging, that is, the re-<br>ceiver is assumed to understand the structure it is decoding.|
-|Transport|UA-TCP UA-SC UA Binary|This transport facet defines a combination of network protocol, security pro-<br>tocol, and message encoding that is optimized for low resource consump-<br>tion and high performance. It combines the simple TCP-based network pro-<br>tocol UA-TCP 1.0 with the binary security protocol UA-SecureConversation<br>1.0 and the binary message encoding UA-Binary 1.0.|
-|Security Policy|Basic256Sha256|This security facet defines a security policy used for configurations with high<br>security needs. The security facet requires a PKI infrastructure.|
-||Aes256Sha256RsaPss|This security facet defines a security policy used for configurations with av-<br>erage security needs. The security facet requires a PKI infrastructure.|
-||Aes128Sha256RsaOeap|This security facet defines a security policy used for configurations with high<br>security needs. The security facet requires a PKI infrastructure.|
-|Message Security<br>Mode|Sign|Provides authenticity and no confidentiality. Used when confidentiality is of<br>no concern.|
-||Sign & Encrypt|Provides authenticity and confidentiality to the level provided by the se-<br>lected security policy.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Category</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Encoding</td><td>OPC UA Binary</td><td>Supports UA Binary Encoding. Values of these data types are encoded in compact binary formats, contiguously and without tagging, that is, the re-ceiver is assumed to understand the structure it is decoding.</td></tr>
+<tr><td>Transport</td><td>UA-TCP UA-SC UA Binary</td><td>This transport facet defines a combination of network protocol, security pro-tocol, and message encoding that is optimized for low resource consump-tion and high performance. It combines the simple TCP-based network pro-tocol UA-TCP 1.0 with the binary security protocol UA-SecureConversation 1.0 and the binary message encoding UA-Binary 1.0.</td></tr>
+<tr><td rowspan="3">Security Policy</td><td>Basic256Sha256</td><td>This security facet defines a security policy used for configurations with high security needs. The security facet requires a PKI infrastructure.</td></tr>
+<tr><td>Aes256Sha256RsaPss</td><td>This security facet defines a security policy used for configurations with av-erage security needs. The security facet requires a PKI infrastructure.</td></tr>
+<tr><td>Aes128Sha256RsaOeap</td><td>This security facet defines a security policy used for configurations with high security needs. The security facet requires a PKI infrastructure.</td></tr>
+<tr><td rowspan="2">Message Security Mode</td><td>Sign</td><td>Provides authenticity and no confidentiality. Used when confidentiality is of no concern.</td></tr>
+<tr><td>Sign &amp; Encrypt</td><td>Provides authenticity and confidentiality to the level provided by the se-lected security policy.</td></tr>
+</table>
+</div>
 
 <span id="page-10"></span>
 
 **Table 5: Authentication Methods**
 
-|**Name**|**Description**|
-|---|---|
-|Anonymous|A user that is not yet authenticated.|
-|Username Password|Authentication of the users defined on the device using username and password.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Anonymous</td><td>A user that is not yet authenticated.</td></tr>
+<tr><td>Username Password</td><td>Authentication of the users defined on the device using username and password.</td></tr>
+</table>
+</div>
 
 For more information on user accounts and roles, see 3.2 <u>User Management.</u>
 
@@ -49,42 +58,48 @@ iC7 series OPC UA OS7UC supports services listed in Table 6.
 
 **Table 6: Supported Services**
 
-|**Category**|**Name**|**Description**|
-|---|---|---|
-|Discovery|FindServers()|This service returns the servers known to a server or discovery server. The<br>behavior of discovery servers is described in detail in OPC 10000-12.|
-||GetEndpoints()|This service returns the endpoints supported by a server and all of the con-<br>figuration information required to establish a secure channel and a session.|
-|Secure Channel|OpenSecureChannel()|This service is used to open or renew a secure channel that can be used to<br>ensure confidentiality and integrity for message exchange during a session.<br>This service requires the communication stack to apply the various security<br>algorithms to the messages as they are sent and received. Specific imple-<br>mentations of this service for different communication stacks are described<br>in OPC 10000-6.|
-||CloseSecureChannel()|This service is used to terminate a secure channel.|
-|Session|CreateSession()|This service is used by an OPC UA client to create a session, and the server<br>returns 2 values which uniquely identify the session.|
-||CloseSession()|This service is used to terminate a session.|
-||ActivateSession()|This service is used by the client to specify the identity of the user associated<br>with the session.|
-|View|Browse()|This service is used to discover the references of a specified node. The<br>browse can be further limited by the use of a View. This Browse service also<br>supports a primitive filtering capability.|
-||BrowseNext()|This service is used to request the next set of Browse or BrowseNext re-<br>sponse information that is too large to be sent in a single response.|
-||TranslateBrowsePathsToNodeIds()|This service is used to request that the server translates 1 or more browse<br>paths to NodeIds.|
-||RegisterNodes()|A server often has no direct access to the information that it manages. Vari-<br>ables or services might be in underlying systems where additional effort is<br>required to establish a connection to these systems. The RegisterNodes ser-<br>vice can be used by clients to register the nodes that they know they access<br>repeatedly (for example, Write or Call). It allows servers to set up anything<br>needed so that the access operations are more efficient.|
-||UnregisterNodes()|This service is used to unregister NodeIds that have been obtained via the<br>RegisterNodes service.|
-|Attribute|Read()|This service is used to read 1 or more attributes of 1 or more nodes.|
-||Write()|This service is used to write values to 1 or more attributes of 1 or more<br>nodes.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Category</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="2">Discovery</td><td>FindServers()</td><td>This service returns the servers known to a server or discovery server. The behavior of discovery servers is described in detail in OPC 10000-12.</td></tr>
+<tr><td>GetEndpoints()</td><td>This service returns the endpoints supported by a server and all of the con-figuration information required to establish a secure channel and a session.</td></tr>
+<tr><td rowspan="2">Secure Channel</td><td>OpenSecureChannel()</td><td>This service is used to open or renew a secure channel that can be used to ensure confidentiality and integrity for message exchange during a session. This service requires the communication stack to apply the various security algorithms to the messages as they are sent and received. Specific imple-mentations of this service for different communication stacks are described in OPC 10000-6.</td></tr>
+<tr><td>CloseSecureChannel()</td><td>This service is used to terminate a secure channel.</td></tr>
+<tr><td rowspan="3">Session</td><td>CreateSession()</td><td>This service is used by an OPC UA client to create a session, and the server returns 2 values which uniquely identify the session.</td></tr>
+<tr><td>CloseSession()</td><td>This service is used to terminate a session.</td></tr>
+<tr><td>ActivateSession()</td><td>This service is used by the client to specify the identity of the user associated with the session.</td></tr>
+<tr><td rowspan="5">View</td><td>Browse()</td><td>This service is used to discover the references of a specified node. The browse can be further limited by the use of a View. This Browse service also supports a primitive filtering capability.</td></tr>
+<tr><td>BrowseNext()</td><td>This service is used to request the next set of Browse or BrowseNext re-sponse information that is too large to be sent in a single response.</td></tr>
+<tr><td>TranslateBrowsePathsToNodeIds()</td><td>This service is used to request that the server translates 1 or more browse paths to NodeIds.</td></tr>
+<tr><td>RegisterNodes()</td><td>A server often has no direct access to the information that it manages. Vari-ables or services might be in underlying systems where additional effort is required to establish a connection to these systems. The RegisterNodes ser-vice can be used by clients to register the nodes that they know they access repeatedly (for example, Write or Call). It allows servers to set up anything needed so that the access operations are more efficient.</td></tr>
+<tr><td>UnregisterNodes()</td><td>This service is used to unregister NodeIds that have been obtained via the RegisterNodes service.</td></tr>
+<tr><td rowspan="2">Attribute</td><td>Read()</td><td>This service is used to read 1 or more attributes of 1 or more nodes.</td></tr>
+<tr><td>Write()</td><td>This service is used to write values to 1 or more attributes of 1 or more nodes.</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>
 
 **Table 6: Supported Services -** (continued)
 
-|**Category**|**Name**|**Description**|
-|---|---|---|
-|Method|Call()|This service is used to call (invoke) a list of methods.|
-|MonitoredItems|CreateMonitoredItems()|This service is used to create and add 1 or more MonitoredItems to a sub-<br>scription.|
-||DeleteMonitoredItems()|This service is used to remove 1 or more MonitoredItems of a subscription.|
-||ModifyMonitoredItems()|This service is used to modify MonitoredItems of a subscription. Changes<br>to the MonitoredItem settings shall be applied immediately by the Server.<br>They take effect when practical but not later than twice the new re-<br>visedSamplingInterval.|
-||SetMonitoringMode()|This service is used to set the monitoring mode for 1 or more Moni-<br>toredItems of a subscription.|
-||SetTriggering()|This service is used to create and delete triggering links for a triggering item.|
-|Subscription|CreateSubscription()|This service is used to create a subscription. Subscriptions monitor a set of<br>MonitoredItems for notifications and return them to the client in response<br>to publish requests.|
-||ModifySubscription()|This service is used to modify a subscription.|
-||SetPublishingMode()|This service is used to enable sending of notifications on 1 or more subscrip-<br>tions.|
-||Publish()|This service is used for 2 purposes:<br>l<br>To acknowledge the receipt of NotificationMessages for 1 or more<br>subscriptions.<br>l<br>To request the server to return a NotificationMessage or a keep-<br>alive message. Since publish requests are not directed to a specific<br>subscription, they may be used by any subscription.|
-||Republish()|This service requests the subscription to republish a NotificationMessage<br>from its retransmission queue. If the server does not have the requested<br>message in its retransmission queue, it returns an error response.|
-||DeleteSubscriptions()|This service is invoked to delete 1 or more subscriptions that belong to the<br>client's session.|
-||TransferSubscriptions()|This service is used to transfer a subscription and its MonitoredItems from 1<br>session to another. For example, a client may need to reopen a session and<br>then transfer its subscriptions to that session. It may also be used by 1 client<br>to take over a subscription from another client by transferring the subscrip-<br>tion to its session.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Category</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Method</td><td>Call()</td><td>This service is used to call (invoke) a list of methods.</td></tr>
+<tr><td rowspan="5">MonitoredItems</td><td>CreateMonitoredItems()</td><td>This service is used to create and add 1 or more MonitoredItems to a sub-scription.</td></tr>
+<tr><td>DeleteMonitoredItems()</td><td>This service is used to remove 1 or more MonitoredItems of a subscription.</td></tr>
+<tr><td>ModifyMonitoredItems()</td><td>This service is used to modify MonitoredItems of a subscription. Changes<br>to the MonitoredItem settings shall be applied immediately by the Server. They take effect when practical but not later than twice the new re-visedSamplingInterval.</td></tr>
+<tr><td>SetMonitoringMode()</td><td>This service is used to set the monitoring mode for 1 or more Moni-toredItems of a subscription.</td></tr>
+<tr><td>SetTriggering()</td><td>This service is used to create and delete triggering links for a triggering item.</td></tr>
+<tr><td rowspan="7">Subscription</td><td>CreateSubscription()</td><td>This service is used to create a subscription. Subscriptions monitor a set of MonitoredItems for notifications and return them to the client in response to publish requests.</td></tr>
+<tr><td>ModifySubscription()</td><td>This service is used to modify a subscription.</td></tr>
+<tr><td>SetPublishingMode()</td><td>This service is used to enable sending of notifications on 1 or more subscrip-tions.</td></tr>
+<tr><td>Publish()</td><td>This service is used for 2 purposes:<br>• To acknowledge the receipt of NotificationMessages for 1 or more subscriptions.<br>• To request the server to return a NotificationMessage or a keep-<br>alive message. Since publish requests are not directed to a specific subscription, they may be used by any subscription.</td></tr>
+<tr><td>Republish()</td><td>This service requests the subscription to republish a NotificationMessage from its retransmission queue. If the server does not have the requested message in its retransmission queue, it returns an error response.</td></tr>
+<tr><td>DeleteSubscriptions()</td><td>This service is invoked to delete 1 or more subscriptions that belong to the client's session.</td></tr>
+<tr><td>TransferSubscriptions()</td><td>This service is used to transfer a subscription and its MonitoredItems from 1 session to another. For example, a client may need to reopen a session and then transfer its subscriptions to that session. It may also be used by 1 client to take over a subscription from another client by transferring the subscrip-tion to its session.</td></tr>
+</table>
+</div>
 
 ### 2.2.3 Information Models
 
@@ -92,11 +107,14 @@ iC7 series OPC UA OS7UC supports namespaces listed in Table 7.
 
 **Table 7: Supported Information Models**
 
-|**Information model**|**Namespace**|**Specification**|
-|---|---|---|
-|OPC UA|http://opcfoundation.org/UA/|–|
-|Device integration|http://opcfoundation.org/UA/DI/|OPC 10000-100 Devices|
-|Machinery|http://opcfoundation.org/UA/Machinery/|OPC 40001-1 Machinery Basic Building Blocks|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Information model</strong></th><th><strong>Namespace</strong></th><th><strong>Specification</strong></th></tr>
+<tr><td>OPC UA</td><td>http://opcfoundation.org/UA/</td><td>–</td></tr>
+<tr><td>Device integration</td><td>http://opcfoundation.org/UA/DI/</td><td>OPC 10000-100 Devices</td></tr>
+<tr><td>Machinery</td><td>http://opcfoundation.org/UA/Machinery/</td><td>OPC 40001-1 Machinery Basic Building Blocks</td></tr>
+</table>
+</div>
 
 <span id="page-12"></span>
 
@@ -124,11 +142,14 @@ OPC UA is intended to be used for the following use cases:
 
 **Figure 1: OPC UA Architecture in Applications with iC7 Drives**
 
-|1|Cloud|2|OEM edge|
-|---|---|---|---|
-|3|HMI|4|PC|
-|5|Switch|6|Configuring fieldbus|
-|7|Sensors, I/Os, and other devices|8|iC7 drives|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Cloud</td><td>2</td><td>OEM edge</td></tr>
+<tr><td>3</td><td>HMI</td><td>4</td><td>PC</td></tr>
+<tr><td>5</td><td>Switch</td><td>6</td><td>Configuring fieldbus</td></tr>
+<tr><td>7</td><td>Sensors, I/Os, and other devices</td><td>8</td><td>iC7 drives</td></tr>
+</table>
+</div>
 
 ### 2.3.2 OPC UA Communication Model
 

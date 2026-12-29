@@ -10,19 +10,30 @@
 
 1) « Indisponible » signifie que le mode spécifique n'est absolument pas disponible.
 
-|**Paramètre**|**Description de la fonction**|
-|---|---|
-|Paramétre 7-00 PID vit.source ret.|Sélectionner l'entrée qui fournit le signal de retour au régulateur PID de vitesse.|
-|Paramétre 7-02 Speed PID Proportional Gain|Plus la valeur est élevée, plus le contrôle est rapide. Cependant, une valeur trop élevée<br>peut entraîner des oscillations.|
-|Paramétre 7-03 PID vit.tps intég.|Élimine l'erreur de vitesse en état stable. Des valeurs plus basses impliquent une réaction<br>plus rapide. Cependant, une valeur trop faible peut entraîner des oscillations.|
-|Paramétre 7-04 PID vit.tps diff.|Fournit un gain proportionnel à la vitesse de modification du signal de retour. Le réglage<br>de ce paramètre sur 0 désactive le différenciateur.|
-|Paramétre 7-05 PID vit.limit gain D|Dans le cas d'une application, pour laquelle la référence ou le retour change très vite, d'où<br>un changement rapide de l'erreur, le différenciateur peut rapidement devenir trop<br>dominant. Cela provient du fait qu'il réagit aux changements au niveau de l'écart. Plus<br>l'écart change rapidement, plus le gain différentiel est important. Il est donc possible de<br>limiter le gain différentiel de manière à pouvoir régler un temps de dérivée raisonnable en<br>cas de modifications lentes et un gain raisonnablement rapide en cas de modifications<br>rapides.|
-|Paramétre 7-06 PID vit.tps filtre|Un filtre passe-bas atténue les oscillations du signal de retour et améliore la stabilité de<br>l'état. Un temps de filtre trop important risque cependant de détériorer la performance<br>dynamique du régulateur PID de vitesse.<br>Réglages pratiques duparamétre 7-06 Speed PID Lowpass Filter Timeà partir du nombre<br>d'impulsions par tour du codeur (PPR) :|
-||**Codeur PPR**<br>**Paramétre 7-06 PID vit.tps filtre**|
-||512<br>10 ms|
-||1024<br>5 ms|
-||2048<br>2 ms|
-||4096<br>1 ms|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Paramétre 1-00 Mode Conﬁg.</strong></th><th colspan="2"><strong>Paramétre 1-01 Principe Contrôle Moteur</strong></th></tr>
+<tr><td><strong>U/f</strong></td><td><strong>VVC<sup>+</sup></strong></td></tr>
+<tr><td>[1] Boucle fermée vit.</td><td>Indisponible<sup>1)</sup></td><td>Actif</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th colspan="2"><strong>Description de la fonction</strong></th></tr>
+<tr><td>Paramétre 7-00 PID vit.source ret.</td><td colspan="2">Sélectionner l'entrée qui fournit le signal de retour au régulateur PID de vitesse.</td></tr>
+<tr><td>Paramétre 7-02 Speed PID Proportional Gain</td><td colspan="2">Plus la valeur est élevée, plus le contrôle est rapide. Cependant, une valeur trop élevée peut entraîner des oscillations.</td></tr>
+<tr><td>Paramétre 7-03 PID vit.tps intég.</td><td colspan="2">Élimine l'erreur de vitesse en état stable. Des valeurs plus basses impliquent une réaction plus rapide. Cependant, une valeur trop faible peut entraîner des oscillations.</td></tr>
+<tr><td>Paramétre 7-04 PID vit.tps diﬀ.</td><td colspan="2">Fournit un gain proportionnel à la vitesse de modiﬁcation du signal de retour. Le réglage de ce paramètre sur 0 désactive le diﬀérenciateur.</td></tr>
+<tr><td>Paramétre 7-05 PID vit.limit gain D</td><td colspan="2">Dans le cas d'une application, pour laquelle la référence ou le retour change très vite, d'où un changement rapide de l'erreur, le diﬀérenciateur peut rapidement devenir trop dominant. Cela provient du fait qu'il réagit aux changements au niveau de l'écart. Plus l'écart change rapidement, plus le gain diﬀérentiel est important. Il est donc possible de limiter le gain diﬀérentiel de manière à pouvoir régler un temps de dérivée raisonnable en cas de modiﬁcations lentes et un gain raisonnablement rapide en cas de modiﬁcations rapides.</td></tr>
+<tr><td rowspan="6">Paramétre 7-06 PID vit.tps ﬁltre</td><td colspan="2">Un ﬁltre passe-bas atténue les oscillations du signal de retour et améliore la stabilité de l'état. Un temps de ﬁltre trop important risque cependant de détériorer la performance dynamique du régulateur PID de vitesse.<br>Réglages pratiques du paramétre 7-06 Speed PID Lowpass Filter Time à partir du nombre d'impulsions par tour du codeur (PPR) :</td></tr>
+<tr><td><strong>Codeur PPR</strong></td><td><strong>Paramétre 7-06 PID vit.tps ﬁltre</strong></td></tr>
+<tr><td>512</td><td>10 ms</td></tr>
+<tr><td>1024</td><td>5 ms</td></tr>
+<tr><td>2048</td><td>2 ms</td></tr>
+<tr><td>4096</td><td>1 ms</td></tr>
+</table>
+</div>
 
 **Tableau 2.7 Paramètres de commande de vitesse**
 
@@ -107,22 +118,22 @@ Le Tableau 2.9 répertorie les configurations où le contrôle de process est po
 
 ## 2.5.3 Paramètres pertinents du contrôle de process
 
-|**Paramètre**|**Description de la fonction**|
-|---|---|
-|Paramétre 7-20 Process CL Feedback 1 Resource|Sélectionner la source (entrée analogique ou impulsions) qui fournit le signal de retour au<br>régulateur PID de process.|
-|Paramétre 7-22 Process CL Feedback 2 Resource|En option : déterminer si le régulateur PID de process doit obtenir un signal de retour<br>supplémentaire (et en spécifier la source). Si une source de retour supplémentaire est<br>sélectionnée, les deux signaux de retour sont ajoutés avant d'être utilisés dans le<br>régulateur PID de process.|
-|Paramétre 7-30 Process PID Normal/ Inverse<br>Control|Sous[0] Normal, le contrôle de process répond par une augmentation de la vitesse du<br>moteur si le signal de retour est inférieur à la référence. Sous[1] Inverse, le contrôle de<br>process répond par une vitesse décroissante.|
-|Paramétre 7-31 Process PID Anti Windup|La fonction anti-saturation implique l'initialisation de l'intégrateur à une fréquence corres-<br>pondant à la fréquence de sortie actuelle lorsqu'une limite de fréquence ou de couple est<br>atteinte. Cela empêche l'intégration d'un écart qui ne peut pas être compensé par un<br>changement de vitesse. Désactiver cette fonction en sélectionnant[0] Inactif.|
-|Paramétre 7-32 Process PID Start Speed|Dans certaines applications, un temps long s'écoule avant d'atteindre la vitesse/le point de<br>consigne requis. Dans ces applications, régler une vitesse de moteur fixe sur le variateur<br>de fréquence avant d'activer le contrôle de process peut présenter un avantage. Définir<br>une vitesse de moteur fixe en réglant une valeur de démarrage de process PID (vitesse) au<br>paramétre 7-32 Process PID Start Speed.|
-|Paramétre 7-33 Process PID Proportional Gain|Plus la valeur est élevée, plus le contrôle est rapide. Cependant, une valeur trop élevée<br>peut entraîner des oscillations.|
-|Paramétre 7-34 Process PID Integral Time|Élimine l'erreur de vitesse en état stable. Une valeur plus basse implique une réaction plus<br>rapide. Cependant, une valeur trop faible peut entraîner des oscillations.|
-|Paramétre 7-35 Process PID Differentiation Time|Fournit un gain proportionnel à la vitesse de modification du signal de retour. Le réglage<br>de ce paramètre sur 0 désactive le différenciateur.|
-|Paramétre 7-36 Process PID Diff. Gain Limit|Dans le cas d'une application, pour laquelle la référence ou le retour change très vite, d'où<br>un changement rapide de l'erreur, le différenciateur peut rapidement devenir trop<br>dominant. Cela provient du fait qu'il réagit aux changements au niveau de l'écart. Plus<br>l'écart change rapidement, plus le gain différentiel est important. Il est donc possible de<br>limiter le gain différentiel de manière à pouvoir régler un temps de dérivée raisonnable en<br>cas de modifications lentes.|
-|Paramétre 7-38 Process PID Feed Forward<br>Factor|i<br>Pour les applications dans lesquelles il existe une corrélation acceptable (et quasiment<br>linéaire) entre la référence de process et la vitesse du moteur nécessaire à l'obtention de<br>cette référence, utiliser le facteur d'anticipation pour obtenir une meilleure performance<br>dynamique du régulateur PID de process.|
-|**•** <sup>Paramétre 5-54 Pulse Filter Time Constant</sup><br>#29(borne impulsions 29)|En cas d'oscillation du signal de retour de courant/tension, utiliser un filtre passe-bas pour<br>amortir ces oscillations. La constante de temps du filtre d'impulsions est l'expression de la|
-|**•** <sup>Paramétre 5-59 Pulse Filter Time Constant</sup><br>#33(borne impulsions 33)|limite de vitesse des ondulations présentes sur le signal de retour.<br>Exemple : si le filtre passe-bas a été réglé sur 0,1 s, la limite de vitesse est de 10 rad/s<br>i|
-|**•** <sup>Paramétre 6-16 Terminal 53 Filter Time</sup><br>Constant(borne analogique 53)|(réciproque de 0,1 s), ce qui correspond à (10/(2 x π)) = 1,6 Hz. Cela signifie que tous les<br>courants/tensions déviant de plus de 1,6 oscillation par seconde sont atténués par le filtre.<br>La commande ne porte que sur un signal de retour dont la fréquence (vitesse) varie de|
-|**•** <sup>Paramétre 6-26 Terminal 54 Filter Time</sup><br>Constant(borne analogique 54)|moins de 1,6 Hz.<br>Le filtre passe-bas améliore la stabilité de l'état mais la sélection d'un temps de filtre trop<br>important détériore la performance dynamique du régulateur PID de process.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Description de la fonction</strong></th></tr>
+<tr><td>Paramétre 7-20 Process CL Feedback 1 Resource</td><td>Sélectionner la source (entrée analogique ou impulsions) qui fournit le signal de retour au régulateur PID de process.</td></tr>
+<tr><td>Paramétre 7-22 Process CL Feedback 2 Resource</td><td>En option : déterminer si le régulateur PID de process doit obtenir un signal de retour supplémentaire (et en spéciﬁer la source). Si une source de retour supplémentaire est sélectionnée, les deux signaux de retour sont ajoutés avant d'être utilisés dans le régulateur PID de process.</td></tr>
+<tr><td>Paramétre 7-30 Process PID Normal/ Inverse Control</td><td>Sous [0] Normal, le contrôle de process répond par une augmentation de la vitesse du moteur si le signal de retour est inférieur à la référence. Sous [1] Inverse, le contrôle de process répond par une vitesse décroissante.</td></tr>
+<tr><td>Paramétre 7-31 Process PID Anti Windup</td><td>La fonction anti-saturation implique l'initialisation de l'intégrateur à une fréquence corres-pondant à la fréquence de sortie actuelle lorsqu'une limite de fréquence ou de couple est atteinte. Cela empêche l'intégration d'un écart qui ne peut pas être compensé par un changement de vitesse. Désactiver cette fonction en sélectionnant [0] Inactif.</td></tr>
+<tr><td>Paramétre 7-32 Process PID Start Speed</td><td>Dans certaines applications, un temps long s'écoule avant d'atteindre la vitesse/le point de consigne requis. Dans ces applications, régler une vitesse de moteur ﬁxe sur le variateur de fréquence avant d'activer le contrôle de process peut présenter un avantage. Déﬁnir une vitesse de moteur ﬁxe en réglant une valeur de démarrage de process PID (vitesse) au paramétre 7-32 Process PID Start Speed.</td></tr>
+<tr><td>Paramétre 7-33 Process PID Proportional Gain</td><td>Plus la valeur est élevée, plus le contrôle est rapide. Cependant, une valeur trop élevée peut entraîner des oscillations.</td></tr>
+<tr><td>Paramétre 7-34 Process PID Integral Time</td><td>Élimine l'erreur de vitesse en état stable. Une valeur plus basse implique une réaction plus rapide. Cependant, une valeur trop faible peut entraîner des oscillations.</td></tr>
+<tr><td>Paramétre 7-35 Process PID Diﬀerentiation Time</td><td>Fournit un gain proportionnel à la vitesse de modiﬁcation du signal de retour. Le réglage de ce paramètre sur 0 désactive le diﬀérenciateur.</td></tr>
+<tr><td>Paramétre 7-36 Process PID Diﬀ. Gain Limit</td><td>Dans le cas d'une application, pour laquelle la référence ou le retour change très vite, d'où un changement rapide de l'erreur, le diﬀérenciateur peut rapidement devenir trop dominant. Cela provient du fait qu'il réagit aux changements au niveau de l'écart. Plus l'écart change rapidement, plus le gain diﬀérentiel est important. Il est donc possible de limiter le gain diﬀérentiel de manière à pouvoir régler un temps de dérivée raisonnable en cas de modiﬁcations lentes.</td></tr>
+<tr><td>Paramétre 7-38 Process PID Feed Forward Factor</td><td>Pour les applications dans lesquelles il existe une corrélation acceptable (et quasiment linéaire) entre la référence de process et la vitesse du moteur nécessaire à l'obtention de cette référence, utiliser le facteur d'anticipation pour obtenir une meilleure performance dynamique du régulateur PID de process.</td></tr>
+<tr><td><strong>•</strong> <sup>Paramétre 5-54 Pulse Filter Time Constant</sup> #29 (borne impulsions 29)<br><strong>•</strong> <sup>Paramétre 5-59 Pulse Filter Time Constant</sup> #33 (borne impulsions 33)<br><strong>•</strong> <sup>Paramétre 6-16 Terminal 53 Filter Time</sup> Constant (borne analogique 53)<br><strong>•</strong> <sup>Paramétre 6-26 Terminal 54 Filter Time</sup> Constant (borne analogique 54)</td><td>En cas d'oscillation du signal de retour de courant/tension, utiliser un ﬁltre passe-bas pour amortir ces oscillations. La constante de temps du ﬁltre d'impulsions est l'expression de la limite de vitesse des ondulations présentes sur le signal de retour.<br>Exemple : si le ﬁltre passe-bas a été réglé sur 0,1 s, la limite de vitesse est de 10 rad/s (réciproque de 0,1 s), ce qui correspond à (10/(2 x π)) = 1,6 Hz. Cela signiﬁe que tous les courants/tensions déviant de plus de 1,6 oscillation par seconde sont atténués par le ﬁltre. La commande ne porte que sur un signal de retour dont la fréquence (vitesse) varie de moins de 1,6 Hz.<br>Le ﬁltre passe-bas améliore la stabilité de l'état mais la sélection d'un temps de ﬁltre trop important détériore la performance dynamique du régulateur PID de process.</td></tr>
+</table>
+</div>
 
 **Tableau 2.10 Paramètres du contrôle de process**
 
@@ -181,17 +192,17 @@ Il s'agit d'une commande inverse, ce qui signifie que lorsque la température mo
 
 <span id="page-37"></span>
 
-|**Fonction**|**Numéro de**<br>**paramètre**|**Réglage**|
-|---|---|---|
-|Régler la basse tension de la borne 53.|Paramétre 6-10|0 V|
-|Régler la haute tension de la borne 53.|Terminal 53|10 V|
-|Régler la valeur de retour basse de la borne 54.|Low Voltage|-5°C (23°F)|
-|Régler la valeur de retour haute de la borne 54.<br>Définir la source du retour.|Paramétre 6-11<br>Terminal 53<br>High Voltage<br>Paramétre 6-24<br>Terminal 54<br>Low Ref./Feedb.<br>Value<br>Paramétre 6-25<br>Terminal 54<br>High Ref./<br>Feedb. Value<br>Paramétre 7-20<br>Process CL<br>Feedback 1<br>Resource|35°C (95°F)<br>[2] Entrée ANA 54|
-|6) Réglages PID basiques :|||
-|Process PID, contrôle normal/inversé|Paramétre 7-30<br>Process PID<br>Normal/<br>Inverse Control|[0] Normal|
-|Anti-saturation du process PID|Paramétre 7-31<br>Process PID<br>Anti Windup|[1] Actif|
-|Vitesse de démarrage du process PID.|Paramétre 7-32<br>PID proc./<br>Fréq.dém.|300 RPM|
-|Enregistrer les paramètres sur le LCP.|Paramétre 0-50<br>Copie LCP|[1] Lect.PAR.LCP|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Numéro de paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>Régler la basse tension de la borne 53.<br>Régler la haute tension de la borne 53.<br>Régler la valeur de retour basse de la borne 54. Régler la valeur de retour haute de la borne 54. Déﬁnir la source du retour.</td><td>Paramétre 6-10 Terminal 53 Low Voltage Paramétre 6-11 Terminal 53 High Voltage Paramétre 6-24 Terminal 54 Low Ref./Feedb. Value Paramétre 6-25 Terminal 54 High Ref./Feedb. Value Paramétre 7-20 Process CL Feedback 1 Resource</td><td>0 V<br>10 V<br>-5 °C (23 °F)<br>35 °C (95 °F)<br>[2] Entrée ANA 54</td></tr>
+<tr><td colspan="3">6) Réglages PID basiques :</td></tr>
+<tr><td>Process PID, contrôle normal/inversé</td><td>Paramétre 7-30 Process PID Normal/Inverse Control</td><td>[0] Normal</td></tr>
+<tr><td>Anti-saturation du process PID</td><td>Paramétre 7-31 Process PID Anti Windup</td><td>[1] Actif</td></tr>
+<tr><td>Vitesse de démarrage du process PID.</td><td>Paramétre 7-32 PID proc./Fréq.dém.</td><td>300 RPM</td></tr>
+<tr><td>Enregistrer les paramètres sur le LCP.</td><td>Paramétre 0-50 Copie LCP</td><td>[1] Lect.PAR.LCP</td></tr>
+</table>
+</div>
 
 **Tableau 2.11 Exemple de configuration du régulateur PID de process**
 
@@ -227,13 +238,14 @@ Les critères de réglage des paramètres reposent sur l'évaluation du système
 
 **Illustration 2.26 Système marginalement stable**
 
-|**Type de**|**Gain propor-**|**Temps intégral **|**Temps de**|
-|---|---|---|---|
-|**contrôle**|**tionnel**||**dérivée**|
-|Contrôle PI|0,45 xKu|0,833 xPu|–|
-|Contrôle strict|0,6 xKu|0,5 xPu|0,125 xPu|
-|PID||||
-|Dépassement<br>PID|0,33 xKu|0,5 xPu|0,33 xPu|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de contrôle</strong></th><th><strong>Gain propor-tionnel</strong></th><th><strong>Temps intégral</strong></th><th><strong>Temps de dérivée</strong></th></tr>
+<tr><td>Contrôle PI</td><td>0,45 x Ku</td><td>0,833 x Pu</td><td>–</td></tr>
+<tr><td>Contrôle strict PID</td><td>0,6 x Ku</td><td>0,5 x Pu</td><td>0,125 x Pu</td></tr>
+<tr><td>Dépassement PID</td><td>0,33 x Ku</td><td>0,5 x Pu</td><td>0,33 x Pu</td></tr>
+</table>
+</div>
 
 **Tableau 2.12 Réglage de Ziegler Nichols pour le régulateur**
 

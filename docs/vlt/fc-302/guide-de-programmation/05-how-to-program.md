@@ -80,17 +80,20 @@ The control keys are divided into functions. The keys below the display and indi
 
 **Table 2: LCP Keys and Description**
 
-|**LCP keys**|**Description**|
-|---|---|
-|[_Status_]|Indicates the status of the drive and/or the motor.<br>Select between 3 different readouts by pressing [_Status_]: 5 line readouts, 4 line<br>readouts, or smart logic control.<br>Press [_Status_] for selecting the mode of display or for changing back to display<br>mode from either the quick menu mode, the main menu mode, or the alarm mode.<br>Also use [_Status_] to toggle single or double readout mode.|
-|[_Quick Menu_]|Allows quick access to different quick menus such as:<br>l<br>My personal menu<br>l<br>Quick set-up<br>l<br>SmartStart<br>l<br>Changes made<br>l<br>Loggings<br>Press [_Quick Menu_] to program the parameters belonging to the Quick Menu. It is<br>possible to switch directly between quick menu mode and main menu mode.|
-|[_Main Menu_]|Use the main menu for programming all parameters. It is possible to switch directly<br>between main menu mode and quick menu mode. Parameter shortcut can be car-<br>ried out by pressing down [_Main Menu_] for 3  s. The parameter shortcut allows di-<br>rect access to any parameter.|
-|[_Alarm Log_]|Shows an alarm list of the 5 latest alarms (numbered A1–A5). To obtain more details<br>about an alarm, press the navigation keys to maneuver to the alarm number and<br>press [_OK_]. Information about the condition of the drive before it enters the alarm<br>mode is shown.|
-|[_Back_]|Returns to the previous step or layer in the navigation structure.|
-|[_Cancel_]|Last change or command is canceled as long as the display has not been changed.|
-|[_Info_]|Supplies information about a command, parameter, or function in any display win-<br>dow. [_Info_] provides detailed information whenever help is needed. Exit info mode<br>by pressing either [_Info_], [_Back_], or [_Cancel_].|
-|Navigation keys|The 4 navigation keys are used to navigate between the different options available<br>in Quick Menu, Main Menu, and Alarm Log. Press the keys to move the cursor.|
-|[_OK_]|Press to select a parameter marked by the cursor and to enable the change of a pa-<br>rameter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LCP keys</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[Status]</td><td>Indicates the status of the drive and/or the motor.<br>Select between 3 different readouts by pressing [Status]: 5 line readouts, 4 line readouts, or smart logic control.<br>Press [Status] for selecting the mode of display or for changing back to display mode from either the quick menu mode, the main menu mode, or the alarm mode. Also use [Status] to toggle single or double readout mode.</td></tr>
+<tr><td>[Quick Menu]</td><td>Allows quick access to different quick menus such as:<br>• My personal menu<br>• Quick set-up<br>• SmartStart<br>• Changes made<br>• Loggings<br>Press [Quick Menu] to program the parameters belonging to the Quick Menu. It is possible to switch directly between quick menu mode and main menu mode.</td></tr>
+<tr><td>[Main Menu]</td><td>Use the main menu for programming all parameters. It is possible to switch directly between main menu mode and quick menu mode. Parameter shortcut can be car-ried out by pressing down [Main Menu] for 3 s. The parameter shortcut allows di-rect access to any parameter.</td></tr>
+<tr><td>[Alarm Log]</td><td>Shows an alarm list of the 5 latest alarms (numbered A1–A5). To obtain more details about an alarm, press the navigation keys to maneuver to the alarm number and press [OK]. Information about the condition of the drive before it enters the alarm mode is shown.</td></tr>
+<tr><td>[Back]</td><td>Returns to the previous step or layer in the navigation structure.</td></tr>
+<tr><td>[Cancel]</td><td>Last change or command is canceled as long as the display has not been changed.</td></tr>
+<tr><td>[Info]</td><td>Supplies information about a command, parameter, or function in any display win-dow. [Info] provides detailed information whenever help is needed. Exit info mode by pressing either [Info], [Back], or [Cancel].</td></tr>
+<tr><td>Navigation keys</td><td>The 4 navigation keys are used to navigate between the different options available in Quick Menu, Main Menu, and Alarm Log. Press the keys to move the cursor.</td></tr>
+<tr><td>[OK]</td><td>Press to select a parameter marked by the cursor and to enable the change of a pa-rameter.</td></tr>
+</table>
+</div>
 
 <span id="page-29"></span>
 
@@ -100,13 +103,15 @@ Local control keys are at the bottom of the control panel.
 
 **Table 3: Local Control Keys and Description**
 
-|**LCP keys**|**Description**|
-|---|---|
-|[_Hand On_]|Enables control of the drive via the LCP.<br>[Hand On] also starts the motor, and it is now possible to enter the motor speed<br>data with the navigation keys. The key can be selected as[1] Enableor[0] Disable<br>via parameter 0-40 [Hand On] Key on LCP.<br>External stop signals activated with control signals or a fieldbus override a start<br>command via the LCP.<br>The following control signals are still active when [_Hand On_] is activated:<br>l<br>[_Hand On_] - [_Off_] - [_Auto On_]<br>l<br>Reset<br>l<br>Coast stop inverse<br>l<br>Setup select bit 0 - Setup select bit 1<br>l<br>Stop command from serial communication<br>l<br>Quick stop<br>l<br>DC brake|
-|[_Off_]|Stops the connected motor. The key can be selected as[1] Enableor[0] Disable via<br>parameter 0-41 [Off] Key on LCP. If the external stop function is not selected and<br>the [_Off_] key is inactive, the motor can be stopped by disconnecting the voltage.|
-|[_Auto On_]|Enables the drive to be controlled via the control terminals and/or installed com-<br>munication ports.<br>When a start signal is applied on the control terminals and/or the bus, the drive<br>starts. The key can be selected as[1] Enableor[0] Disable via parameter 0-42 [Auto<br>On] Key on LCP.|
-||NOTE:An active HAND-OFF-AUTO signal via the digital inputs has higher priority than<br>the control keys [_Hand On_] – [_Auto On_].|
-|[_Reset_]|Use [Reset] for resetting the drive after an alarm (trip). It can be selected as[1] En-<br>ableor[0] Disable via parameter 0-43 [Reset] Key on LCP.<br>The parameter shortcut can be carried out be pressing down the [_Main Menu_] key<br>for 3 s. The parameter shortcut provides direct access to any parameter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LCP keys</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[Hand On]</td><td>Enables control of the drive via the LCP.<br>[Hand On] also starts the motor, and it is now possible to enter the motor speed data with the navigation keys. The key can be selected as [1] Enable or [0] Disable via parameter 0-40 [Hand On] Key on LCP.<br>External stop signals activated with control signals or a fieldbus override a start command via the LCP.<br>The following control signals are still active when [Hand On] is activated:<br>• [Hand On] - [Off] - [Auto On]<br>• Reset<br>• Coast stop inverse<br>• Setup select bit 0 - Setup select bit 1<br>• Stop command from serial communication<br>• Quick stop<br>• DC brake</td></tr>
+<tr><td>[Off]</td><td>Stops the connected motor. The key can be selected as [1] Enable or [0] Disable via parameter 0-41 [Off] Key on LCP. If the external stop function is not selected and the [Off] key is inactive, the motor can be stopped by disconnecting the voltage.</td></tr>
+<tr><td>[Auto On]</td><td>Enables the drive to be controlled via the control terminals and/or installed com-munication ports.<br>When a start signal is applied on the control terminals and/or the bus, the drive starts. The key can be selected as [1] Enable or [0] Disable via parameter 0-42 [Auto On] Key on LCP.<br>NOTE: An active HAND-OFF-AUTO signal via the digital inputs has higher priority than the control keys [Hand On] – [Auto On].</td></tr>
+<tr><td>[Reset]</td><td>Use [Reset] for resetting the drive after an alarm (trip). It can be selected as [1] En-able or [0] Disable via parameter 0-43 [Reset] Key on LCP.<br>The parameter shortcut can be carried out be pressing down the [Main Menu] key for 3 s. The parameter shortcut provides direct access to any parameter.</td></tr>
+</table>
+</div>
 
 ### 5.1.4 Quick Transfer of Parameter Settings between Multiple Drives
 
@@ -164,97 +169,106 @@ Each readout parameter selected in parameter 0-20 Display Line 1.1 Small to para
 
 **Table 4: Units**
 
-|**Operating variable**|**Unit**|
-|---|---|
-|Parameter16-00 Control Word|hex|
-|Parameter16-01 Reference [Unit]|[Unit]|
-|Parameter16-02 Reference [%]|%|
-|Parameter16-03 Status Word|hex|
-|Parameter16-05 Main Actual Value [%]|%|
-|Parameter16-06 Actual Position||
-|Parameter16-09 Custom Readout||
-|Parameter16-10 Power [kW]|[kW]|
-|Parameter16-11 Power [hp]|[hp]|
-|Parameter16-12 Motor Voltage|[V]|
-|Parameter16-13 Frequency|[Hz]|
-|Parameter16-14 Motor current|[A]|
-|Parameter16-15 Frequency [%]|%|
-|Parameter16-16 Torque [Nm]|Nm|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Operating variable</strong></th><th><strong>Unit</strong></th></tr>
+<tr><td>Parameter 16-00 Control Word</td><td>hex</td></tr>
+<tr><td>Parameter 16-01 Reference [Unit]</td><td>[Unit]</td></tr>
+<tr><td>Parameter 16-02 Reference [%]</td><td>%</td></tr>
+<tr><td>Parameter 16-03 Status Word</td><td>hex</td></tr>
+<tr><td>Parameter 16-05 Main Actual Value [%]</td><td>%</td></tr>
+<tr><td>Parameter 16-06 Actual Position</td><td></td></tr>
+<tr><td>Parameter 16-09 Custom Readout</td><td></td></tr>
+<tr><td>Parameter 16-10 Power [kW]</td><td>[kW]</td></tr>
+<tr><td>Parameter 16-11 Power [hp]</td><td>[hp]</td></tr>
+<tr><td>Parameter 16-12 Motor Voltage</td><td>[V]</td></tr>
+<tr><td>Parameter 16-13 Frequency</td><td>[Hz]</td></tr>
+<tr><td>Parameter 16-14 Motor current</td><td>[A]</td></tr>
+<tr><td>Parameter 16-15 Frequency [%]</td><td>%</td></tr>
+<tr><td>Parameter 16-16 Torque [Nm]</td><td>Nm</td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 
 **Table 4: Units -** (continued)
 
-|**Operating variable**|**Unit**|
-|---|---|
-|Parameter16-17 Speed [RPM]|[RPM]|
-|Parameter16-18 Motor Thermal|%|
-|Parameter16-20 Motor Angle||
-|Parameter16-21 Torque [%] High Res.|%|
-|Parameter16-22 Torque [%]|%|
-|Parameter16-23 Motor Shaft Power [kW]|kW|
-|Parameter16-24 Calibrated Stator Resistance|Ω|
-|Parameter16-25 Torque [Nm] High|Nm|
-|Parameter16-30 DC Link Voltage|V|
-|Parameter16-32 Brake Energy /s|kW|
-|Parameter16-33 Brake Energy Average|kW|
-|Parameter16-34 Heatsink Temp.|°C|
-|Parameter16-35 Inverter Thermal|%|
-|Parameter16-36 Inv. Nom. Current|A|
-|Parameter16-37 Inv. Max. Current|A|
-|Parameter16-38 SL Controller State(This is an array parameter<br>with the selections 16-38.0–16-38.3).||
-|Parameter16-39 Control Card Temp.|°C|
-|Parameter16-40 Logging Buffer Full||
-|Parameter16-42 Service Log Counter||
-|Parameter16-43 Timed Actions Status||
-|Parameter16-45 Motor Phase U Current|A|
-|Parameter16-46 Motor Phase V Current|A|
-|Parameter16-47 Motor Phase W Current|A|
-|Parameter16-48 Speed Ref. After Ramp [RPM]|RPM|
-|Parameter16-49 Current Fault Source||
-|Parameter16-50 External Reference||
-|Parameter16-51 Pulse Reference||
-|Parameter16-52 Feedback[Unit]|[Unit]|
-|Parameter16-53 Digi Pot Reference||
-|Parameter16-57 Feedback [RPM]|RPM|
-|Parameter16-60 Digital Input|bin|
-|Parameter16-61 Terminal 53 Switch Setting|V|
-|Parameter16-62 Analog Input 53||
-|Parameter16-63 Terminal 54 Switch Setting|V|
-|Parameter16-64 Analog Input 54||
-|Parameter16-65 Analog Output 42 [mA]|[mA]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Operating variable</strong></th><th><strong>Unit</strong></th></tr>
+<tr><td>Parameter 16-17 Speed [RPM]</td><td>[RPM]</td></tr>
+<tr><td>Parameter 16-18 Motor Thermal</td><td>%</td></tr>
+<tr><td>Parameter 16-20 Motor Angle</td><td></td></tr>
+<tr><td>Parameter 16-21 Torque [%] High Res.</td><td>%</td></tr>
+<tr><td>Parameter 16-22 Torque [%]</td><td>%</td></tr>
+<tr><td>Parameter 16-23 Motor Shaft Power [kW]</td><td>kW</td></tr>
+<tr><td>Parameter 16-24 Calibrated Stator Resistance</td><td>Ω</td></tr>
+<tr><td>Parameter 16-25 Torque [Nm] High</td><td>Nm</td></tr>
+<tr><td>Parameter 16-30 DC Link Voltage</td><td>V</td></tr>
+<tr><td>Parameter 16-32 Brake Energy /s</td><td>kW</td></tr>
+<tr><td>Parameter 16-33 Brake Energy Average</td><td>kW</td></tr>
+<tr><td>Parameter 16-34 Heatsink Temp.</td><td>°C</td></tr>
+<tr><td>Parameter 16-35 Inverter Thermal</td><td>%</td></tr>
+<tr><td>Parameter 16-36 Inv. Nom. Current</td><td>A</td></tr>
+<tr><td>Parameter 16-37 Inv. Max. Current</td><td>A</td></tr>
+<tr><td>Parameter 16-38 SL Controller State (This is an array parameter with the selections 16-38.0–16-38.3).</td><td></td></tr>
+<tr><td>Parameter 16-39 Control Card Temp.</td><td>°C</td></tr>
+<tr><td>Parameter 16-40 Logging Buffer Full</td><td></td></tr>
+<tr><td>Parameter 16-42 Service Log Counter</td><td></td></tr>
+<tr><td>Parameter 16-43 Timed Actions Status</td><td></td></tr>
+<tr><td>Parameter 16-45 Motor Phase U Current</td><td>A</td></tr>
+<tr><td>Parameter 16-46 Motor Phase V Current</td><td>A</td></tr>
+<tr><td>Parameter 16-47 Motor Phase W Current</td><td>A</td></tr>
+<tr><td>Parameter 16-48 Speed Ref. After Ramp [RPM]</td><td>RPM</td></tr>
+<tr><td>Parameter 16-49 Current Fault Source</td><td></td></tr>
+<tr><td>Parameter 16-50 External Reference</td><td></td></tr>
+<tr><td>Parameter 16-51 Pulse Reference</td><td></td></tr>
+<tr><td>Parameter 16-52 Feedback[Unit]</td><td>[Unit]</td></tr>
+<tr><td>Parameter 16-53 Digi Pot Reference</td><td></td></tr>
+<tr><td>Parameter 16-57 Feedback [RPM]</td><td>RPM</td></tr>
+<tr><td>Parameter 16-60 Digital Input</td><td>bin</td></tr>
+<tr><td>Parameter 16-61 Terminal 53 Switch Setting</td><td>V</td></tr>
+<tr><td>Parameter 16-62 Analog Input 53</td><td></td></tr>
+<tr><td>Parameter 16-63 Terminal 54 Switch Setting</td><td>V</td></tr>
+<tr><td>Parameter 16-64 Analog Input 54</td><td></td></tr>
+<tr><td>Parameter 16-65 Analog Output 42 [mA]</td><td>[mA]</td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
 **Table 4: Units -** (continued)
 
-|**Operating variable**|**Unit**|
-|---|---|
-|Parameter16-66 Digital Output [bin]|[bin]|
-|Parameter16-67 Pulse Input #29 [Hz]|[Hz]|
-|Parameter16-68 Freq. Input #33 [Hz]|[Hz]|
-|Parameter16-69 Pulse Output #27 [Hz]|[Hz]|
-|Parameter16-70 Pulse Output #29 [Hz]|[Hz]|
-|Parameter16-71 Relay Output [bin]||
-|Parameter16-72 Counter A||
-|Parameter16-73 Counter B||
-|Parameter16-74 Prec. Stop Counter||
-|Parameter16-80 Fieldbus CTW 1|hex|
-|Parameter16-82 Fieldbus REF 1|hex|
-|Parameter16-84 Comm. Option STW|hex|
-|Parameter16-85 FC Port CTW 1|hex|
-|Parameter16-86 FC Port REF 1|hex|
-|Parameter16-87 Bus Readout Alarm/Warning(This is an array pa-<br>rameter with the selections 16-87.0–16.87.2).||
-|Parameter16-88 Fieldbus Torque FF.||
-|Parameter16-89 Configurable Alarm/Warning Word||
-|Parameter16-90 Alarm Word|hex|
-|Parameter16-92 Warning Word|hex|
-|Parameter16-93 Warning Word 2|hex|
-|Parameter16-94 Ext. Status Word|hex|
-|Parameter16-95 Ext. Status Word 2|hex|
-|Parameter16-96 Maintenance Word|hex|
-|Parameter16-97 Alarm Word 3|hex|
-|Parameter16-98 Warning Word 3|hex|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Operating variable</strong></th><th><strong>Unit</strong></th></tr>
+<tr><td>Parameter 16-66 Digital Output [bin]</td><td>[bin]</td></tr>
+<tr><td>Parameter 16-67 Pulse Input #29 [Hz]</td><td>[Hz]</td></tr>
+<tr><td>Parameter 16-68 Freq. Input #33 [Hz]</td><td>[Hz]</td></tr>
+<tr><td>Parameter 16-69 Pulse Output #27 [Hz]</td><td>[Hz]</td></tr>
+<tr><td>Parameter 16-70 Pulse Output #29 [Hz]</td><td>[Hz]</td></tr>
+<tr><td>Parameter 16-71 Relay Output [bin]</td><td></td></tr>
+<tr><td>Parameter 16-72 Counter A</td><td></td></tr>
+<tr><td>Parameter 16-73 Counter B</td><td></td></tr>
+<tr><td>Parameter 16-74 Prec. Stop Counter</td><td></td></tr>
+<tr><td>Parameter 16-80 Fieldbus CTW 1</td><td>hex</td></tr>
+<tr><td>Parameter 16-82 Fieldbus REF 1</td><td>hex</td></tr>
+<tr><td>Parameter 16-84 Comm. Option STW</td><td>hex</td></tr>
+<tr><td>Parameter 16-85 FC Port CTW 1</td><td>hex</td></tr>
+<tr><td>Parameter 16-86 FC Port REF 1</td><td>hex</td></tr>
+<tr><td>Parameter 16-87 Bus Readout Alarm/Warning (This is an array pa-rameter with the selections 16-87.0–16.87.2).</td><td></td></tr>
+<tr><td>Parameter 16-88 Fieldbus Torque FF.</td><td></td></tr>
+<tr><td>Parameter 16-89 Configurable Alarm/Warning Word</td><td></td></tr>
+<tr><td>Parameter 16-90 Alarm Word</td><td>hex</td></tr>
+<tr><td>Parameter 16-92 Warning Word</td><td>hex</td></tr>
+<tr><td>Parameter 16-93 Warning Word 2</td><td>hex</td></tr>
+<tr><td>Parameter 16-94 Ext. Status Word</td><td>hex</td></tr>
+<tr><td>Parameter 16-95 Ext. Status Word 2</td><td>hex</td></tr>
+<tr><td>Parameter 16-96 Maintenance Word</td><td>hex</td></tr>
+<tr><td>Parameter 16-97 Alarm Word 3</td><td>hex</td></tr>
+<tr><td>Parameter 16-98 Warning Word 3</td><td>hex</td></tr>
+</table>
+</div>
 
 ### 5.1.8 Status Views
 
@@ -322,21 +336,24 @@ Parameters are selected via the navigation keys. The parameters in <u>Table 5</u
 
 **Table 5: Selection of Parameter**
 
-|**Parameter**|**Setting**|
-|---|---|
-|Parameter0-01 Language|Select the language. Default is[0] English.|
-|Parameter1-20 Motor Power [kW]|[kW]|
-|Parameter1-22 Motor Voltage|[V]|
-|Parameter1-23 Motor Frequency|[Hz]|
-|Parameter1-24 Motor Current|[A]|
-|Parameter1-25 Motor Nominal Speed|[RPM]|
-|Parameter5-12 Terminal 27 Digital Input|[0] No function|
-|Parameter1-29 Automatic Motor Adaptation (AMA)|[1] Enable complete AMA|
-|Parameter3-02 Minimum Reference|[RPM]|
-|Parameter3-03 Maximum Reference|[RPM]|
-|Parameter3-41 Ramp 1 Ramp Up Time|[s]|
-|Parameter3-42 Ramp 1 Ramp Down Time|[s]|
-|Parameter3-13 Reference Site|Select whether to control the drive via digital inputs, LCP, or re-<br>mote control.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Setting</strong></th></tr>
+<tr><td>Parameter 0-01 Language</td><td>Select the language. Default is [0] English.</td></tr>
+<tr><td>Parameter 1-20 Motor Power [kW]</td><td>[kW]</td></tr>
+<tr><td>Parameter 1-22 Motor Voltage</td><td>[V]</td></tr>
+<tr><td>Parameter 1-23 Motor Frequency</td><td>[Hz]</td></tr>
+<tr><td>Parameter 1-24 Motor Current</td><td>[A]</td></tr>
+<tr><td>Parameter 1-25 Motor Nominal Speed</td><td>[RPM]</td></tr>
+<tr><td>Parameter 5-12 Terminal 27 Digital Input</td><td>[0] No function</td></tr>
+<tr><td>Parameter 1-29 Automatic Motor Adaptation (AMA)</td><td>[1] Enable complete AMA</td></tr>
+<tr><td>Parameter 3-02 Minimum Reference</td><td>[RPM]</td></tr>
+<tr><td>Parameter 3-03 Maximum Reference</td><td>[RPM]</td></tr>
+<tr><td>Parameter 3-41 Ramp 1 Ramp Up Time</td><td>[s]</td></tr>
+<tr><td>Parameter 3-42 Ramp 1 Ramp Down Time</td><td>[s]</td></tr>
+<tr><td>Parameter 3-13 Reference Site</td><td>Select whether to control the drive via digital inputs, LCP, or re-mote control.</td></tr>
+</table>
+</div>
 
 _1) If terminal 27 is set to_ [0] No operation _, no connection to +24 V on terminal 27 is necessary._
 
@@ -362,14 +379,17 @@ The easiest way of carrying out the initial commissioning is be pressing [ _Quic
 
 **Table 6: Quick Setup Procedure -** (continued)
 
-|**Press**||
-|---|---|
-|Parameter1-29<br>Automatic Motor<br>Adaptation (AMA)|Set the desired AMA<br>function. Enabling com-<br>plete AMA is recom-<br>mended.|
-|Parameter3-02<br>Minimum Reference|Set the minimum speed<br>of the motor shaft.|
-|Parameter3-03<br>Maximum Reference|Set the maximum speed<br>of the motor shaft.|
-|Parameter3-41 Ramp 1<br>Ramp Up Time|Set the ramp-up time<br>with reference to syn-<br>chronous motor speed,<br>ns.|
-|Parameter3-42 Ramp 1<br>Ramp Down Time|Set the ramp-down time<br>with reference to syn-<br>chronous motor speed,<br>ns.|
-|Parameter3-13<br>Reference Site|Set the site from where<br>the reference must work.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Press</strong></th></tr>
+<tr><td>Parameter 1-29 Automatic Motor Adaptation (AMA)</td><td></td><td>Set the desired AMA function. Enabling com-plete AMA is recom-mended.</td><td></td><td></td></tr>
+<tr><td>Parameter 3-02 Minimum Reference</td><td></td><td>Set the minimum speed of the motor shaft.</td><td></td><td></td></tr>
+<tr><td>Parameter 3-03 Maximum Reference</td><td></td><td>Set the maximum speed of the motor shaft.</td><td></td><td></td></tr>
+<tr><td>Parameter 3-41 Ramp 1 Ramp Up Time</td><td></td><td>Set the ramp-up time with reference to syn-chronous motor speed, ns.</td><td></td><td></td></tr>
+<tr><td>Parameter 3-42 Ramp 1 Ramp Down Time</td><td></td><td>Set the ramp-down time with reference to syn-chronous motor speed, ns.</td><td></td><td></td></tr>
+<tr><td>Parameter 3-13 Reference Site</td><td></td><td>Set the site from where the reference must work.</td><td></td><td></td></tr>
+</table>
+</div>
 
 Another easy way of commissioning the drive is by using the smart application setup (SAS), which can also be found by pressing [ _Quick Menu_ ]. To set up the applications listed, follow the instructions on the successive screens.
 
@@ -445,11 +465,13 @@ Place the cursor on the value to save and press [ _OK_ ].
 
 <span id="page-38"></span>
 
-|740RPM|10.64 A|1 [1]|
-|---|---|---|
-|Basic Settings||0-0*|
-|0 -01  Language|||
-|[0]  English|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>740RPM</td><td>10.64 A 1 [1]</td></tr>
+<tr><td>Basic Settings</td><td>0-0*</td></tr>
+<tr><td colspan="2">0 -01 Language<br>[0] English</td></tr>
+</table>
+</div>
 
 |e30bp068.11|
 |---|
@@ -460,12 +482,15 @@ Place the cursor on the value to save and press [ _OK_ ].
 
 If the selected parameter shows a numeric data value, change the selected data value with the [◄] [►] and the [▲] [▼] navigation keys. Press the [◄] [►] keys to move the cursor horizontally.
 
-|113 RPM|1.78 A|1(1)|
-|---|---|---|
-|Load depen. setting||1- 6*|
-|1 - 60 Low speed load|||
-|c ompensation|||
-|100%|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>113 RPM</td><td>1.78 A</td><td>1(1)</td></tr>
+<tr><td>Load depen. setting</td><td></td><td>1- 6*</td></tr>
+<tr><td>1 - 60 Low speed load</td><td></td><td></td></tr>
+<tr><td>c ompensation</td><td></td><td></td></tr>
+<tr><td>100%</td><td></td><td></td></tr>
+</table>
+</div>
 
 |e30bp069.10|
 |---|
@@ -474,11 +499,13 @@ If the selected parameter shows a numeric data value, change the selected data v
 
 Press the [▲] [▼] keys to change the data value. [▲] increases the data value, and [▼] decreases the data value. Place the cursor on the value to save and press [ _OK_ ].
 
-|729RPM<br>6.21A|1(1)|
-|---|---|
-|Load depen. setting|1- 6*|
-|1 - 60 Low speed load<br>c ompensation||
-|1  0%<br>6||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>729RPM</td><td>6.21A 1(1)</td></tr>
+<tr><td>Load depen. setting</td><td>1- 6*</td></tr>
+<tr><td colspan="2">1 - 60 Low speed load<br>co mpensation<br>16 0%</td></tr>
+</table>
+</div>
 
 |e30bp070.10|
 |---|
@@ -581,13 +608,15 @@ The control keys are divided into functions. The keys below the display and indi
 
 **Table 8: Local Control Keys and Description**
 
-|**LCP keys**|**Description**|
-|---|---|
-|[_Hand On_]|Enables control of the drive via the LCP.<br>[_Hand On_] also starts the motor, and it is now possible to enter<br>the motor speed data with the navigation keys. The key can be se-<br>lected as[1] Enableor[0] Disable via parameter 0-40 [Hand on]<br>Key on LCP.<br>External stop signals activated with control signals or a fieldbus<br>override a start command via the LCP.<br>The following control signals are still active when [_Hand On_] is acti-<br>vated:<br>l<br>[_Hand On_] - [_Off_] - [_Auto On_]<br>l<br>Reset<br>l<br>Coast stop inverse<br>l<br>Reversing<br>l<br>Setup select lsb - Setup select msb<br>l<br>Stop command from serial communication<br>l<br>Quick stop<br>l<br>DC brake|
-|[_Off_]|Stops the connected motor. The key can be selected as[1] Enable<br>or[0] Disable via parameter 0-41 [Off] Key on LCP.<br>If the external stop function is not selected and the_[Off]_key is in-<br>active, the motor can be stopped by disconnecting the voltage.|
-|[_Auto On_]|Enables the drive to be controlled via the control terminals and/or<br>serial communication.<br>When a start signal is applied on the control terminals and/or the<br>bus, the drive starts. The key can be selected as[1] Enableor[0]<br>Disablevia parameter0-42 [Auto on] Key on LCP.|
-||NOTE:An active HAND-OFF-AUTO signal via the digital inputs has<br>higher priority than the control keys [_Hand On_] – [_Auto On_].|
-|[_Reset_]|Is used for resetting the drive after an alarm (trip). It can be se-<br>lected as[1] Enableor[0] Disable via parameter 0-43 [Reset] key<br>on LCP.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>LCP keys</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[Hand On]</td><td>Enables control of the drive via the LCP.<br>[Hand On] also starts the motor, and it is now possible to enter the motor speed data with the navigation keys. The key can be se-lected as [1] Enable or [0] Disable via parameter 0-40 [Hand on] Key on LCP.<br>External stop signals activated with control signals or a fieldbus override a start command via the LCP.<br>The following control signals are still active when [Hand On] is acti-vated:<br>• [Hand On] - [Off] - [Auto On]<br>• Reset<br>• Coast stop inverse<br>• Reversing<br>• Setup select lsb - Setup select msb<br>• Stop command from serial communication<br>• Quick stop<br>• DC brake</td></tr>
+<tr><td>[Off]</td><td>Stops the connected motor. The key can be selected as [1] Enable or [0] Disable via parameter 0-41 [Off] Key on LCP.<br>If the external stop function is not selected and the [Off] key is in-active, the motor can be stopped by disconnecting the voltage.</td></tr>
+<tr><td>[Auto On]</td><td>Enables the drive to be controlled via the control terminals and/or serial communication.<br>When a start signal is applied on the control terminals and/or the bus, the drive starts. The key can be selected as [1] Enable or [0] Disable via parameter 0-42 [Auto on] Key on LCP.<br>NOTE: An active HAND-OFF-AUTO signal via the digital inputs has higher priority than the control keys [Hand On] – [Auto On].</td></tr>
+<tr><td>[Reset]</td><td>Is used for resetting the drive after an alarm (trip). It can be se-lected as [1] Enable or [0] Disable via parameter 0-43 [Reset] key on LCP.</td></tr>
+</table>
+</div>
 
 ## 5.3 Restoring Factory Default Settings
 

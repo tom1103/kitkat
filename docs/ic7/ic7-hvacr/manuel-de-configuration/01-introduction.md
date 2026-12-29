@@ -111,11 +111,14 @@ iC7-HVACR Frequency Converters > Design Guide > Introduction
 
 **Table 1: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AJ491231415262, version 0401|Added descriptions of the fire mode, valve fault detection, and wet bulb temperature ref-<br>erence and dew point features. Updated current rating, fuse, and circuit breaker specifi-<br>cations. Updated the ordering information for filters, options and accessories, and self-<br>service parts.|
-|AJ491231415262, version 0301|Updated fuse and circuit breaker information. Added information on frames FK03, FK05,<br>FB03, and FB05, and ordering details for harmonic filters and sine-wave filters. Other mi-<br>nor updates throughout the guide.|
-|AJ491231415262, version 0201|Updates throughout the guide.|
-|AJ491231415262, version 0101|First version.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AJ491231415262, version 0401</td><td>Added descriptions of the fire mode, valve fault detection, and wet bulb temperature ref-erence and dew point features. Updated current rating, fuse, and circuit breaker specifi-cations. Updated the ordering information for filters, options and accessories, and self-service parts.</td></tr>
+<tr><td>AJ491231415262, version 0301</td><td>Updated fuse and circuit breaker information. Added information on frames FK03, FK05, FB03, and FB05, and ordering details for harmonic filters and sine-wave filters. Other mi-nor updates throughout the guide.</td></tr>
+<tr><td>AJ491231415262, version 0201</td><td>Updates throughout the guide.</td></tr>
+<tr><td>AJ491231415262, version 0101</td><td>First version.</td></tr>
+</table>
+</div>
 
 <span id="page-14"></span>

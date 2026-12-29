@@ -88,21 +88,16 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 **Les thermistances doivent présenter une isolation renforcée ou double pour satisfaire aux exigences d’isolation PELV.**
 
-|||**Paramètres**||
-|---|---|---|---|
-|||**Fonction**|**Réglage**|
-|VLT<br>+24 V<br>+24 V<br>D IN|12<br>13<br>18|Paramétre 1-90<br>Protect.<br>thermique mot.|[2] Arrêt<br>thermistance|
-|D IN<br>COM|19<br>20|Paramétre 1-93<br>Source|[1] Entrée ANA<br>53|
-|D IN|27|Thermistance||
-|D IN|29|* = valeur par défaut||
-|D IN|32|||
-|D IN|33|**Remarques/com**|**mentaires :**|
-|+10 V<br>A IN<br>D IN|50<br>53<br>37|Si seul un averti<br>souhaité, régler<br>paramétre 1-90 P<br>thi t|ssement est<br>le<br>rotect.<br> [1] Ati|
-|A IN<br>COM|54<br>55|ermque mo. <br>Thermist.|urvers.|
-|A OUT|42|||
-|COM|39|||
-|U - I|0BB686.12|||
-|A53|13|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Paramètres</strong></th></tr>
+<tr><td rowspan="5">VLT<br>+24 V 12<br>+24 V 13<br>D IN 18<br>D IN 19<br>COM 20<br>D IN 27<br>D IN 29<br>D IN 32<br>D IN 33<br>D IN 37<br>+10 V 50<br>A IN 53<br>A IN 54<br>COM 55<br>A OUT 42<br>COM 39<br>AU5 3- I 130BB686.12</td><td><strong>Fonction</strong></td><td><strong>Réglage</strong></td></tr>
+<tr><td>Paramétre 1-90 Protect. thermique mot.</td><td>[2] Arrêt thermistance</td></tr>
+<tr><td>Paramétre 1-93 Source Thermistance</td><td>[1] Entrée ANA 53</td></tr>
+<tr><td colspan="2">* = valeur par défaut</td></tr>
+<tr><td colspan="2"><strong>Remarques/commentaires :</strong><br>Si seul un avertissement est souhaité, régler le<br>paramétre 1-90 Protect. thermique mot. sur [1] Avertis. Thermist.</td></tr>
+</table>
+</div>
 
 **Tableau 8.13 Configuration de câblage pour une thermistance moteur**
 

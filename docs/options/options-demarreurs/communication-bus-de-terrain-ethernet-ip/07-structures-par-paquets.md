@@ -28,10 +28,13 @@ Les données écrites vers le module Ethernet/IP reste dans son registre jusqu'�
 
 Le module Ethernet/IP prend en charge les composants d'assemblage répertoriés dans le Tableau 7.1.
 
-|**Instances d'assemblage **|**Description**|**Taille maximale **|**Type**|
-|---|---|---|---|
-|104|Origine⇒cible|2 (4) octets|Entier|
-|154|Cible⇒origine|6 (12) octets|Entier|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Instances d'assemblage</strong></th><th><strong>Description</strong></th><th><strong>Taille maximale</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>104</td><td>Origine ⇒ cible</td><td>2 (4) octets</td><td>Entier</td></tr>
+<tr><td>154</td><td>Cible ⇒ origine</td><td>6 (12) octets</td><td>Entier</td></tr>
+</table>
+</div>
 
 **Tableau 7.1 Composants d'assemblage**
 
@@ -41,12 +44,15 @@ Le module Ethernet/IP prend en charge les composants d'assemblage répertoriés 
 
 Le module Ethernet/IP utilise l'instance d'assemblage de sortie 104d dans la classe d'assemblage 0x04 pour recevoir des données de commande du contrôleur. Il s'agit de la seule instance d'assemblage valide.
 
-|**Octet **|**Fonction**<sup>**1)**</sup>|**Détails**|
-|---|---|---|
-|0|Mot de contrôle|Voir lechapitre 7.2.2.2 Mot de contrôle|
-|1||(écriture seule)pour des précisions.|
-|2|Réservé|Doit être 0.|
-|3|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Fonction<sup>1)</sup></strong></th><th><strong>Détails</strong></th></tr>
+<tr><td>0</td><td rowspan="2">Mot de contrôle</td><td rowspan="2">Voir le chapitre 7.2.2.2 Mot de contrôle (écriture seule) pour des précisions.</td></tr>
+<tr><td>1</td></tr>
+<tr><td>2</td><td rowspan="2">Réservé</td><td rowspan="2">Doit être 0.</td></tr>
+<tr><td>3</td></tr>
+</table>
+</div>
 
 **Tableau 7.2 Instance d'assemblage valide**
 
@@ -66,16 +72,17 @@ Cette section répertorie les exigences liées aux services cycliques pour le mo
 
 Utiliser la structure dans le Tableau 7.3 pour envoyer un ordre de commande au démarreur progressif.
 
-|**Octet **|**Bit**|**Fonction**||
-|---|---|---|---|
-||0–5|Réservé|Doit être 0.|
-||6|Fonctionne|0 = ordre d'arrêt|
-|0|||1 = ordre de démarrage|
-||7|Reset|Passer ce bit de 0 à 1 pour<br>réinitialiser une alarme.|
-||0–4|Réservé|Doit être 0.|
-|1|5|Sélection des<br>réglages du<br>moteur|0 = Utiliser un réglage de moteur<br>primaire au démarrage<sup>1)</sup><br>1 = Utiliser un réglage de moteur|
-||||secondaire au démarrage<sup>1)</sup>|
-||6–7|Réservé|Doit être 0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Bit</strong></th><th><strong>Fonction</strong></th><th></th></tr>
+<tr><td rowspan="3">0</td><td>0–5</td><td>Réservé</td><td>Doit être 0.</td></tr>
+<tr><td>6</td><td>Fonctionne</td><td>0 = ordre d'arrêt<br>1 = ordre de démarrage</td></tr>
+<tr><td>7</td><td>Reset</td><td>Passer ce bit de 0 à 1 pour réinitialiser une alarme.</td></tr>
+<tr><td rowspan="3">1</td><td>0–4</td><td>Réservé</td><td>Doit être 0.</td></tr>
+<tr><td>5</td><td>Sélection des réglages du moteur</td><td>0 = Utiliser un réglage de moteur primaire au démarrage<sup>1)</sup><br>1 = Utiliser un réglage de moteur secondaire au démarrage<sup>1)</sup></td></tr>
+<tr><td>6–7</td><td>Réservé</td><td>Doit être 0.</td></tr>
+</table>
+</div>
 
 **Tableau 7.3 Structure du mot de contrôle**
 
@@ -85,16 +92,19 @@ Utiliser la structure dans le Tableau 7.3 pour envoyer un ordre de commande au d
 
 #### 7.2.2.3 Exemples d'ordre
 
-|**Octet**|**Valeur**|**Description**|
-|---|---|---|
-|**Ordre**|**: démarrer un démarreur**|**progressif**|
-|0|**•** <sup>0b11000000 (0XC0)</sup><br>ou<br>**•** <sup>0b01000000 (0X40)</sup>|0bX1000000, où X représente 0 ou 1 dans le champ Reset|
-|**Ordre**|**: sélectionner les réglages primaires ou secondaires du moteur**||
-|1|**•** <sup>0b00000000 (0X0)</sup><br>ou<br>**•** <sup>0b00100000 (0X20)</sup>|Sélectionner les réglages primaires du moteur.<br>Sélectionner les réglages secondaires du moteur.|
-|**Ordre**|**: réinitialiser un démarreur progressif**||
-|0|**•** <sup>0b11000000 (0XC0)</sup><br>ou<br>**•** <sup>0b10000000 (0X80)</sup>|La réinitialisation n'a lieu que lorsque le bit de reset précédent est 0, sinon la valeur 1 est ignorée.|
-|**Ordre**|**: arrêter un démarreur progressif**||
-|0|0bX0000000||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Valeur</strong></th><th><strong>Description</strong></th></tr>
+<tr><td colspan="3"><strong>Ordre : démarrer un démarreur progressif</strong></td></tr>
+<tr><td>0</td><td><strong>•</strong> <sup>0b11000000 (0XC0)</sup> ou<br><strong>•</strong> <sup>0b01000000 (0X40)</sup></td><td>0bX1000000, où X représente 0 ou 1 dans le champ Reset</td></tr>
+<tr><td colspan="3"><strong>Ordre : sélectionner les réglages primaires ou secondaires du moteur</strong></td></tr>
+<tr><td>1</td><td><strong>•</strong> <sup>0b00000000 (0X0)</sup> ou<br><strong>•</strong> <sup>0b00100000 (0X20)</sup></td><td>Sélectionner les réglages primaires du moteur.<br>Sélectionner les réglages secondaires du moteur.</td></tr>
+<tr><td colspan="3"><strong>Ordre : réinitialiser un démarreur progressif</strong></td></tr>
+<tr><td>0</td><td><strong>•</strong> <sup>0b11000000 (0XC0)</sup> ou<br><strong>•</strong> <sup>0b10000000 (0X80)</sup></td><td>La réinitialisation n'a lieu que lorsque le bit de reset précédent est 0, sinon la valeur 1 est ignorée.</td></tr>
+<tr><td colspan="3"><strong>Ordre : arrêter un démarreur progressif</strong></td></tr>
+<tr><td>0</td><td>0bX0000000</td><td></td></tr>
+</table>
+</div>
 
 **Tableau 7.4 Ordres de commande**
 
@@ -104,16 +114,23 @@ Utiliser la structure dans le Tableau 7.3 pour envoyer un ordre de commande au d
 
 Le module Ethernet/IP utilise l'instance d'assemblage d'entrée 154d dans la classe d'assemblage 0x04 pour envoyer des informations d'état au contrôleur. Il s'agit de la seule instance d'assemblage valide.
 
-|**Octet**|**Fonction**|**Détails**|
-|---|---|---|
-|0<br>1|Mot d'état|Voir lechapitre 7.2.3.2 Mot d'état (lecture seule)pour des précisions.|
-|2<br>3|Réservé|Doit être 0.|
-|4||Le courant mesuré est représenté sous forme d'une valeur de 32 bits à 2 décimales :|
-|5|Ct t|0000001 hex = 0,01 A|
-|6|ouran moeur|0000064 hex = 1,00 A|
-|7||0010D47 hex = 689,35 A|
-|8<br>9|Code d'arrêt|Voir lechapitre 7.2.3.3 Code d'arrêt.|
-|10<br>11|Réservé|Doit être 0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Octet</strong></th><th><strong>Fonction</strong></th><th><strong>Détails</strong></th></tr>
+<tr><td>0</td><td rowspan="2">Mot d'état</td><td rowspan="2">Voir le chapitre 7.2.3.2 Mot d'état (lecture seule) pour des précisions.</td></tr>
+<tr><td>1</td></tr>
+<tr><td>2</td><td rowspan="2">Réservé</td><td rowspan="2">Doit être 0.</td></tr>
+<tr><td>3</td></tr>
+<tr><td>4</td><td rowspan="4">Courant moteur</td><td rowspan="4">Le courant mesuré est représenté sous forme d'une valeur de 32 bits à 2 décimales :<br>0000001 hex = 0,01 A<br>0000064 hex = 1,00 A<br>0010D47 hex = 689,35 A</td></tr>
+<tr><td>5</td></tr>
+<tr><td>6</td></tr>
+<tr><td>7</td></tr>
+<tr><td>8</td><td rowspan="2">Code d'arrêt</td><td rowspan="2">Voir le chapitre 7.2.3.3 Code d'arrêt.</td></tr>
+<tr><td>9</td></tr>
+<tr><td>10</td><td rowspan="2">Réservé</td><td rowspan="2">Doit être 0.</td></tr>
+<tr><td>11</td></tr>
+</table>
+</div>
 
 **Tableau 7.5 Informations d'état**
 
@@ -123,24 +140,27 @@ Le module Ethernet/IP utilise l'instance d'assemblage d'entrée 154d dans la cla
 
 Utiliser la structure du Tableau 7.6 pour demander l'état du démarreur progressif.
 
-|**Bit Fonction**||**Détails**|**MCD 201 MCD 202 MCD 500**|
-|---|---|---|---|
-|0|Prêt|0= ordre de démarrage ou d'arrêt non acceptable<br>1= ordre de démarrage ou d'arrêt acceptable|✓<br>✓<br>✓|
-|1|Contrôle par réseau|0 = mode programme<br>1 = contrôle par réseau|✓|
-|2|Roue libre|0 = roue libre<br>1 = activé|✓<br>✓<br>✓|
-|3|Arrêt|0 = non arrêté<br>1 = arrêté|✓<br>✓<br>✓|
-|4|Réservé|Doit être 0||
-|5|Réservé|Doit être 0||
-|6|Réservé|Doit être 0||
-|7|Avertissement|0 = pas d'avertissement<br>1 = avertissement|✓|
-|8|Rampe|0 = pas à pleine tension (sans bipasse)<br>1 = en marche (pleine tension au moteur)|✓<br>✓<br>✓|
-|9|Local/à distance|0 = commande locale<br>1 = commande à distance|✓|
-|1|0 Réservé|Doit être 0||
-|1|1 Allumé|0 = inconnu, pas prêt, prêt à démarrer ou arrêté<br>1 = démarrage, fonctionnement, arrêt ou jogging|✓<br>✓<br>✓|
-|1|2 Réservé|Doit être 0||
-|1|3 Réservé|Doit être 0||
-|1|4 Réservé|Doit être 0||
-|1|5 Limite de<br>température|0 = fonctionnement du moteur en dessous de la température de fonction-<br>nement normale<br>1 = fonctionnement du moteur au-dessus de la température de fonction-<br>nement normale|✓<br>✓<br>✓|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Fonction</strong></th><th><strong>Détails</strong></th><th><strong>MCD 201</strong></th><th><strong>MCD 202</strong></th><th><strong>MCD 500</strong></th></tr>
+<tr><td>0</td><td>Prêt</td><td>0= ordre de démarrage ou d'arrêt non acceptable<br>1= ordre de démarrage ou d'arrêt acceptable</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>1</td><td>Contrôle par réseau</td><td>0 = mode programme<br>1 = contrôle par réseau</td><td></td><td></td><td>✓</td></tr>
+<tr><td>2</td><td>Roue libre</td><td>0 = roue libre<br>1 = activé</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>3</td><td>Arrêt</td><td>0 = non arrêté<br>1 = arrêté</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>4</td><td>Réservé</td><td>Doit être 0</td><td></td><td></td><td></td></tr>
+<tr><td>5</td><td>Réservé</td><td>Doit être 0</td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td>Réservé</td><td>Doit être 0</td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td>Avertissement</td><td>0 = pas d'avertissement<br>1 = avertissement</td><td></td><td></td><td>✓</td></tr>
+<tr><td>8</td><td>Rampe</td><td>0 = pas à pleine tension (sans bipasse)<br>1 = en marche (pleine tension au moteur)</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>9</td><td>Local/à distance</td><td>0 = commande locale<br>1 = commande à distance</td><td></td><td></td><td>✓</td></tr>
+<tr><td>10</td><td>Réservé</td><td>Doit être 0</td><td></td><td></td><td></td></tr>
+<tr><td>11</td><td>Allumé</td><td>0 = inconnu, pas prêt, prêt à démarrer ou arrêté<br>1 = démarrage, fonctionnement, arrêt ou jogging</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>12</td><td>Réservé</td><td>Doit être 0</td><td></td><td></td><td></td></tr>
+<tr><td>13</td><td>Réservé</td><td>Doit être 0</td><td></td><td></td><td></td></tr>
+<tr><td>14</td><td>Réservé</td><td>Doit être 0</td><td></td><td></td><td></td></tr>
+<tr><td>15</td><td>Limite de température</td><td>0 = fonctionnement du moteur en dessous de la température de fonction-nement normale<br>1 = fonctionnement du moteur au-dessus de la température de fonction-nement normale</td><td>✓</td><td>✓</td><td>✓</td></tr>
+</table>
+</div>
 
 **Tableau 7.6 Ordres d'état**
 
@@ -148,43 +168,49 @@ Utiliser la structure du Tableau 7.6 pour demander l'état du démarreur progres
 
 Le code d'arrêt est indiqué dans les octets 2-3 et 17 du mot d'état.
 
-|**Code d'arrêt**|**Description**|**MCD 201**|**MCD 202**|**MCD 500**|
-|---|---|---|---|---|
-|0|Pas d'arrêt|✓|✓|✓|
-|11|Déclenchement de l'entrée A|||✓|
-|20|Surcharge moteur||✓|✓|
-|21|Surtempérature du radiateur|||✓|
-|23|Perte de phase L1|||✓|
-|24|Perte de phase L2|||✓|
-|25|Perte de phase L3|||✓|
-|26|Déséquilibre du courant||✓|✓|
-|28|Surcourant instantané|||✓|
-|29|Sous-courant|||✓|
-|50|Perte de puissance|✓|✓|✓|
-|54|Séquence de phase||✓|✓|
-|55|Fréquence|✓|✓|✓|
-|60|Option non acceptée (fonction non disponible en triangle intérieur)|||✓|
-|61|FLC trop élevé|||✓|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code d'arrêt</strong></th><th><strong>Description</strong></th><th><strong>MCD 201</strong></th><th><strong>MCD 202</strong></th><th><strong>MCD 500</strong></th></tr>
+<tr><td>0</td><td>Pas d'arrêt</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>11</td><td>Déclenchement de l'entrée A</td><td></td><td></td><td>✓</td></tr>
+<tr><td>20</td><td>Surcharge moteur</td><td></td><td>✓</td><td>✓</td></tr>
+<tr><td>21</td><td>Surtempérature du radiateur</td><td></td><td></td><td>✓</td></tr>
+<tr><td>23</td><td>Perte de phase L1</td><td></td><td></td><td>✓</td></tr>
+<tr><td>24</td><td>Perte de phase L2</td><td></td><td></td><td>✓</td></tr>
+<tr><td>25</td><td>Perte de phase L3</td><td></td><td></td><td>✓</td></tr>
+<tr><td>26</td><td>Déséquilibre du courant</td><td></td><td>✓</td><td>✓</td></tr>
+<tr><td>28</td><td>Surcourant instantané</td><td></td><td></td><td>✓</td></tr>
+<tr><td>29</td><td>Sous-courant</td><td></td><td></td><td>✓</td></tr>
+<tr><td>50</td><td>Perte de puissance</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>54</td><td>Séquence de phase</td><td></td><td>✓</td><td>✓</td></tr>
+<tr><td>55</td><td>Fréquence</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>60</td><td>Option non acceptée (fonction non disponible en triangle intérieur)</td><td></td><td></td><td>✓</td></tr>
+<tr><td>61</td><td>FLC trop élevé</td><td></td><td></td><td>✓</td></tr>
+</table>
+</div>
 
 <span id="page-18"></span>
 
-|**Code d'arrêt**|**Description**|**MCD 201**|**MCD 202**|**MCD 500**|
-|---|---|---|---|---|
-|62|Paramètre hors gamme|||✓|
-|70|Divers, y compris :<br>Erreur lecture courant Lx<br>ATTENTION ! Couper l'alimentation secteur<br>Raccordement du moteur Tx<br>Échec d'allumage Px<br>Échec VZC Px<br>Tension de commande faible|||✓|
-|75|Thermistance moteur||✓|✓|
-|101|Temps de démarrage excessif||✓|✓|
-|102|Raccordement du moteur|||✓|
-|103|Thyristor en court-circuit|||✓|
-|113|Communication démarreur (entre le module et le démarreur progressif)|✓|✓|✓|
-|114|Communication réseau (entre le module et le réseau)|✓|✓|✓|
-|115|L1-T1 en court-circuit|||✓|
-|116|L2-T2 en court-circuit|||✓|
-|117|L3-T3 en court-circuit|||✓|
-|118|Surcharge moteur|||✓|
-|119<sup>1)</sup>|Temps - surcourant (surcharge bipasse)||✓|✓|
-|121|Batterie/horloge|||✓|
-|122|Circuit de thermistance|||✓|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code d'arrêt</strong></th><th><strong>Description</strong></th><th><strong>MCD 201</strong></th><th><strong>MCD 202</strong></th><th><strong>MCD 500</strong></th></tr>
+<tr><td>62</td><td>Paramètre hors gamme</td><td></td><td></td><td>✓</td></tr>
+<tr><td>70</td><td>Divers, y compris :<br>Erreur lecture courant Lx<br>ATTENTION ! Couper l'alimentation secteur<br>Raccordement du moteur Tx<br>Échec d'allumage Px<br>Échec VZC Px<br>Tension de commande faible</td><td></td><td></td><td>✓</td></tr>
+<tr><td>75</td><td>Thermistance moteur</td><td></td><td>✓</td><td>✓</td></tr>
+<tr><td>101</td><td>Temps de démarrage excessif</td><td></td><td>✓</td><td>✓</td></tr>
+<tr><td>102</td><td>Raccordement du moteur</td><td></td><td></td><td>✓</td></tr>
+<tr><td>103</td><td>Thyristor en court-circuit</td><td></td><td></td><td>✓</td></tr>
+<tr><td>113</td><td>Communication démarreur (entre le module et le démarreur progressif)</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>114</td><td>Communication réseau (entre le module et le réseau)</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>115</td><td>L1-T1 en court-circuit</td><td></td><td></td><td>✓</td></tr>
+<tr><td>116</td><td>L2-T2 en court-circuit</td><td></td><td></td><td>✓</td></tr>
+<tr><td>117</td><td>L3-T3 en court-circuit</td><td></td><td></td><td>✓</td></tr>
+<tr><td>118</td><td>Surcharge moteur</td><td></td><td></td><td>✓</td></tr>
+<tr><td>119<sup>1)</sup></td><td>Temps - surcourant (surcharge bipasse)</td><td></td><td>✓</td><td>✓</td></tr>
+<tr><td>121</td><td>Batterie/horloge</td><td></td><td></td><td>✓</td></tr>
+<tr><td>122</td><td>Circuit de thermistance</td><td></td><td></td><td>✓</td></tr>
+</table>
+</div>
 
 **Tableau 7.7 Code d'arrêt**
 
@@ -202,199 +228,242 @@ Le module Ethernet/IP prend en charge les objets de classe spécifiques au fourn
 
 ### 7.3.1 Classe 0x01 Objet Identité
 
-||||**Nom de l'objet**|**Classe Instance Attribut**|||
-|---|---|---|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom de l'objet</strong></th><th><strong>Classe Instance Attribut</strong></th></tr>
+</table>
+</div>
 
 Le module Ethernet/IP prend en charge les attributs des composants d'assemblage répertoriés dans le Tableau 7.8.
 
-||||Courant de pleine charge du moteur<br>Temps de rotor bloqué<br>Mode de démarrage|100<br>100<br>100|101<br>102<br>103|100<br>100<br>100|
-|---|---|---|---|---|---|---|
-|**Attribut Fonction**||**Description**|Limite de courant|100|104|100|
-|1|Fournisseur|Pris en charge|Courant initial|100|105|100|
-|2|Type de dispositif|La valeur de l'attribut est 12d|Temps de rampe de démarrage|100|106|100|
-|3|Code produit|Pris en charge|Niveau de démarrage|100|107|100|
-|4|Révision : majeure,<br>mineure|Valeur de révision déﬁnie dans le<br>ﬁchier EDS|Temps de démarrage<br>Temps de démarrage excessif|100<br>100|108<br>109|100<br>100|
-|5|État|État du module netIC|Mode d'arrêt|100|110|100|
-|6|Numéro de série|Numéro de série du module<br>netIC|Temps d'arrêt<br>Gain de régulation adaptative|100<br>100|111<br>112|100<br>100|
-|7|Nom du produit|Pris en charge|Proﬁl de démarrage adaptatif|100|113|100|
-|**Tableau 7.8 Attributs de l'objet Identité**|||Proﬁl d'arrêt adaptatif<br>Couple de freinage<br>Temps de freinage<br>Séquence de phase<br>Déséquilibre du courant|100<br>100<br>100<br>100<br>100|114<br>115<br>116<br>117<br>118|100<br>100<br>100<br>100<br>100|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom de l'objet</strong></th><th><strong>Classe</strong></th><th><strong>Instance</strong></th><th><strong>Attribut</strong></th></tr>
+<tr><td>Courant de pleine charge du moteur</td><td>100</td><td>101</td><td>100</td></tr>
+<tr><td>Temps de rotor bloqué</td><td>100</td><td>102</td><td>100</td></tr>
+<tr><td>Mode de démarrage</td><td>100</td><td>103</td><td>100</td></tr>
+<tr><td>Limite de courant</td><td>100</td><td>104</td><td>100</td></tr>
+<tr><td>Courant initial</td><td>100</td><td>105</td><td>100</td></tr>
+<tr><td>Temps de rampe de démarrage</td><td>100</td><td>106</td><td>100</td></tr>
+<tr><td>Niveau de démarrage</td><td>100</td><td>107</td><td>100</td></tr>
+<tr><td>Temps de démarrage</td><td>100</td><td>108</td><td>100</td></tr>
+<tr><td>Temps de démarrage excessif</td><td>100</td><td>109</td><td>100</td></tr>
+<tr><td>Mode d'arrêt</td><td>100</td><td>110</td><td>100</td></tr>
+<tr><td>Temps d'arrêt</td><td>100</td><td>111</td><td>100</td></tr>
+<tr><td>Gain de régulation adaptative</td><td>100</td><td>112</td><td>100</td></tr>
+<tr><td>Proﬁl de démarrage adaptatif</td><td>100</td><td>113</td><td>100</td></tr>
+<tr><td>Proﬁl d'arrêt adaptatif</td><td>100</td><td>114</td><td>100</td></tr>
+<tr><td>Couple de freinage</td><td>100</td><td>115</td><td>100</td></tr>
+<tr><td>Temps de freinage</td><td>100</td><td>116</td><td>100</td></tr>
+<tr><td>Séquence de phase</td><td>100</td><td>117</td><td>100</td></tr>
+<tr><td>Déséquilibre du courant</td><td>100</td><td>118</td><td>100</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Attribut</strong></th><th><strong>Fonction</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Fournisseur</td><td>Pris en charge</td></tr>
+<tr><td>2</td><td>Type de dispositif</td><td>La valeur de l'attribut est 12d</td></tr>
+<tr><td>3</td><td>Code produit</td><td>Pris en charge</td></tr>
+<tr><td>4</td><td>Révision : majeure, mineure</td><td>Valeur de révision déﬁnie dans le ﬁchier EDS</td></tr>
+<tr><td>5</td><td>État</td><td>État du module netIC</td></tr>
+<tr><td>6</td><td>Numéro de série</td><td>Numéro de série du module netIC</td></tr>
+<tr><td>7</td><td>Nom du produit</td><td>Pris en charge</td></tr>
+</table>
+</div>
 
 <span id="page-19"></span>
 
-|**Nom de l'objet**<br>|**Classe**<br>|**Instanc**<br>|**e Attribut**<br>|
-|---|---|---|---|
-|Temporisation de déséquilibre du<br>courant|100|119|100|
-|Sous-courant|100|120|100|
-|Temporisation de sous-courant|100|121|100|
-|<br>Surcourant instantané|100|122|100|
-|Temporisation de surcourant|100|123|100|
-|instantané||||
-|Contrôle de fréquence|100|124|100|
-|Variation de fréquence|100|125|100|
-|Temporisation de fréquence|100|126|100|
-|<br>Temporisation de redémarrage|100|127|100|
-|Contrôle de la température du moteur|100|128|100|
-|Local/à distance|100|129|100|
-|Comm. à distance|100|130|100|
-|Fonction de l'entrée A|100|131|100|
-|Nom de l'entrée A|100|132|100|
-|Déclenchement de l'entrée A|100|133|100|
-|Temporisation de déclenchement de<br>l'entrée A|100|134|100|
-|Temporisation initiale de l'entrée A|100|135|100|
-|Logique de reset à distance|100|136|100|
-|Fonction du relais A|100|137|100|
-|Temporisation du relais A activé|100|138|100|
-|Temporisation du relais A désactivé|100|139|100|
-|Fonction du relais B|100|140|100|
-|Temporisation du relais B activé|100|141|100|
-|Temporisation du relais B désactivé|100|142|100|
-|Fonction du relais C|100|143|100|
-|Temporisation du relais C activé|100|144|100|
-|Temporisation du relais C désactivé|100|145|100|
-|Détection de courant faible|100|146|100|
-|Détection de courant fort|100|147|100|
-|Détection de température du moteur|100|148|100|
-|Sortie analogique A|100|149|100|
-|Échelle de la sortie analogique A|100|150|100|
-|Réglage maximal de la sortie|100|151|100|
-|analogique A||||
-|Réglage minimal de la sortie|100|152|100|
-|analogique A||||
-|Type de démarrage automatique|100|153|100|
-|Temps de démarrage automatique|100|154|100|
-|Type d'arrêt automatique|100|155|100|
-|Temps d'arrêt automatique|100|156|100|
-|Action de reset automatique|100|157|100|
-|Resets maximum|100|158|100|
-|Temporisation reset groupes A et B|100|159|100|
-|<br>Temporisation reset groupe C|100|160|100|
-|FLC moteur 2|100|161|100|
-|Temps de rotor bloqué 2|100|162|100|
-|Mode de démarrage 2|100|163|100|
-|Limite de courant 2|100|164|100|
-|Courant initial 2|100|165|100|
-|Rampe de démarrage 2|100|166|100|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom de l'objet</strong></th><th><strong>Classe</strong></th><th><strong>Instance</strong></th><th><strong>Attribut</strong></th></tr>
+<tr><td>Temporisation de déséquilibre du courant</td><td>100</td><td>119</td><td>100</td></tr>
+<tr><td>Sous-courant</td><td>100</td><td>120</td><td>100</td></tr>
+<tr><td>Temporisation de sous-courant</td><td>100</td><td>121</td><td>100</td></tr>
+<tr><td>Surcourant instantané</td><td>100</td><td>122</td><td>100</td></tr>
+<tr><td>Temporisation de surcourant instantané</td><td>100</td><td>123</td><td>100</td></tr>
+<tr><td>Contrôle de fréquence</td><td>100</td><td>124</td><td>100</td></tr>
+<tr><td>Variation de fréquence</td><td>100</td><td>125</td><td>100</td></tr>
+<tr><td>Temporisation de fréquence</td><td>100</td><td>126</td><td>100</td></tr>
+<tr><td>Temporisation de redémarrage</td><td>100</td><td>127</td><td>100</td></tr>
+<tr><td>Contrôle de la température du moteur</td><td>100</td><td>128</td><td>100</td></tr>
+<tr><td>Local/à distance</td><td>100</td><td>129</td><td>100</td></tr>
+<tr><td>Comm. à distance</td><td>100</td><td>130</td><td>100</td></tr>
+<tr><td>Fonction de l'entrée A</td><td>100</td><td>131</td><td>100</td></tr>
+<tr><td>Nom de l'entrée A</td><td>100</td><td>132</td><td>100</td></tr>
+<tr><td>Déclenchement de l'entrée A</td><td>100</td><td>133</td><td>100</td></tr>
+<tr><td>Temporisation de déclenchement de l'entrée A</td><td>100</td><td>134</td><td>100</td></tr>
+<tr><td>Temporisation initiale de l'entrée A</td><td>100</td><td>135</td><td>100</td></tr>
+<tr><td>Logique de reset à distance</td><td>100</td><td>136</td><td>100</td></tr>
+<tr><td>Fonction du relais A</td><td>100</td><td>137</td><td>100</td></tr>
+<tr><td>Temporisation du relais A activé</td><td>100</td><td>138</td><td>100</td></tr>
+<tr><td>Temporisation du relais A désactivé</td><td>100</td><td>139</td><td>100</td></tr>
+<tr><td>Fonction du relais B</td><td>100</td><td>140</td><td>100</td></tr>
+<tr><td>Temporisation du relais B activé</td><td>100</td><td>141</td><td>100</td></tr>
+<tr><td>Temporisation du relais B désactivé</td><td>100</td><td>142</td><td>100</td></tr>
+<tr><td>Fonction du relais C</td><td>100</td><td>143</td><td>100</td></tr>
+<tr><td>Temporisation du relais C activé</td><td>100</td><td>144</td><td>100</td></tr>
+<tr><td>Temporisation du relais C désactivé</td><td>100</td><td>145</td><td>100</td></tr>
+<tr><td>Détection de courant faible</td><td>100</td><td>146</td><td>100</td></tr>
+<tr><td>Détection de courant fort</td><td>100</td><td>147</td><td>100</td></tr>
+<tr><td>Détection de température du moteur</td><td>100</td><td>148</td><td>100</td></tr>
+<tr><td>Sortie analogique A</td><td>100</td><td>149</td><td>100</td></tr>
+<tr><td>Échelle de la sortie analogique A</td><td>100</td><td>150</td><td>100</td></tr>
+<tr><td>Réglage maximal de la sortie analogique A</td><td>100</td><td>151</td><td>100</td></tr>
+<tr><td>Réglage minimal de la sortie analogique A</td><td>100</td><td>152</td><td>100</td></tr>
+<tr><td>Type de démarrage automatique</td><td>100</td><td>153</td><td>100</td></tr>
+<tr><td>Temps de démarrage automatique</td><td>100</td><td>154</td><td>100</td></tr>
+<tr><td>Type d'arrêt automatique</td><td>100</td><td>155</td><td>100</td></tr>
+<tr><td>Temps d'arrêt automatique</td><td>100</td><td>156</td><td>100</td></tr>
+<tr><td>Action de reset automatique</td><td>100</td><td>157</td><td>100</td></tr>
+<tr><td>Resets maximum</td><td>100</td><td>158</td><td>100</td></tr>
+<tr><td>Temporisation reset groupes A et B</td><td>100</td><td>159</td><td>100</td></tr>
+<tr><td>Temporisation reset groupe C</td><td>100</td><td>160</td><td>100</td></tr>
+<tr><td>FLC moteur 2</td><td>100</td><td>161</td><td>100</td></tr>
+<tr><td>Temps de rotor bloqué 2</td><td>100</td><td>162</td><td>100</td></tr>
+<tr><td>Mode de démarrage 2</td><td>100</td><td>163</td><td>100</td></tr>
+<tr><td>Limite de courant 2</td><td>100</td><td>164</td><td>100</td></tr>
+<tr><td>Courant initial 2</td><td>100</td><td>165</td><td>100</td></tr>
+<tr><td>Rampe de démarrage 2</td><td>100</td><td>166</td><td>100</td></tr>
+</table>
+</div>
 
-|**Nom de l'objet**|**Classe **|**Instance **|**Attribut**|
-|---|---|---|---|
-|Niveau de démarrage 2|100|167|100|
-|Temps de démarrage 2|100|168|100|
-|Temps de démarrage excessif 2|100|169|100|
-|Mode d'arrêt 2|100|170|100|
-|Temps d'arrêt 2|100|171|100|
-|Gain de régulation adaptative 2|100|172|100|
-|Profil de démarrage adaptatif 2|100|173|100|
-|Profil d'arrêt adaptatif 2|100|174|100|
-|Couple de freinage 2|100|175|100|
-|Temps de freinage 2|100|176|100|
-|Langue|100|177|100|
-|Écran utilisateur - supérieur gauche|100|178|100|
-|Écran utilisateur - supérieur droit|100|179|100|
-|Écran utilisateur - inférieur gauche|100|180|100|
-|Écran utilisateur - inférieur droit|100|181|100|
-|Base de temps graphique|100|182|100|
-|Réglage maximum du graphique|100|183|100|
-|Réglage minimum du graphique|100|184|100|
-|Tension de référence secteur|100|185|100|
-|Code d'accès|100|186|100|
-|Verrouillage des réglages|100|187|100|
-|Fonctionnement d'urgence|100|188|100|
-|Étalonnage du courant|100|189|100|
-|Temps de contacteur principal|100|190|100|
-|Temps de contacteur de bipasse|100|191|100|
-|Raccordement du moteur|100|192|100|
-|Couple de jogging|100|193|100|
-|Surcharge moteur|100|194|100|
-|Déséquilibre du courant|100|195|100|
-|Sous-courant|100|196|100|
-|Surcourant instantané|100|197|100|
-|Fréquence|100|198|100|
-|Surtempérature du radiateur|100|199|100|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom de l'objet</strong></th><th><strong>Classe</strong></th><th><strong>Instance</strong></th><th><strong>Attribut</strong></th></tr>
+<tr><td>Niveau de démarrage 2</td><td>100</td><td>167</td><td>100</td></tr>
+<tr><td>Temps de démarrage 2</td><td>100</td><td>168</td><td>100</td></tr>
+<tr><td>Temps de démarrage excessif 2</td><td>100</td><td>169</td><td>100</td></tr>
+<tr><td>Mode d'arrêt 2</td><td>100</td><td>170</td><td>100</td></tr>
+<tr><td>Temps d'arrêt 2</td><td>100</td><td>171</td><td>100</td></tr>
+<tr><td>Gain de régulation adaptative 2</td><td>100</td><td>172</td><td>100</td></tr>
+<tr><td>Proﬁl de démarrage adaptatif 2</td><td>100</td><td>173</td><td>100</td></tr>
+<tr><td>Proﬁl d'arrêt adaptatif 2</td><td>100</td><td>174</td><td>100</td></tr>
+<tr><td>Couple de freinage 2</td><td>100</td><td>175</td><td>100</td></tr>
+<tr><td>Temps de freinage 2</td><td>100</td><td>176</td><td>100</td></tr>
+<tr><td>Langue</td><td>100</td><td>177</td><td>100</td></tr>
+<tr><td>Écran utilisateur - supérieur gauche</td><td>100</td><td>178</td><td>100</td></tr>
+<tr><td>Écran utilisateur - supérieur droit</td><td>100</td><td>179</td><td>100</td></tr>
+<tr><td>Écran utilisateur - inférieur gauche</td><td>100</td><td>180</td><td>100</td></tr>
+<tr><td>Écran utilisateur - inférieur droit</td><td>100</td><td>181</td><td>100</td></tr>
+<tr><td>Base de temps graphique</td><td>100</td><td>182</td><td>100</td></tr>
+<tr><td>Réglage maximum du graphique</td><td>100</td><td>183</td><td>100</td></tr>
+<tr><td>Réglage minimum du graphique</td><td>100</td><td>184</td><td>100</td></tr>
+<tr><td>Tension de référence secteur</td><td>100</td><td>185</td><td>100</td></tr>
+<tr><td>Code d'accès</td><td>100</td><td>186</td><td>100</td></tr>
+<tr><td>Verrouillage des réglages</td><td>100</td><td>187</td><td>100</td></tr>
+<tr><td>Fonctionnement d'urgence</td><td>100</td><td>188</td><td>100</td></tr>
+<tr><td>Étalonnage du courant</td><td>100</td><td>189</td><td>100</td></tr>
+<tr><td>Temps de contacteur principal</td><td>100</td><td>190</td><td>100</td></tr>
+<tr><td>Temps de contacteur de bipasse</td><td>100</td><td>191</td><td>100</td></tr>
+<tr><td>Raccordement du moteur</td><td>100</td><td>192</td><td>100</td></tr>
+<tr><td>Couple de jogging</td><td>100</td><td>193</td><td>100</td></tr>
+<tr><td>Surcharge moteur</td><td>100</td><td>194</td><td>100</td></tr>
+<tr><td>Déséquilibre du courant</td><td>100</td><td>195</td><td>100</td></tr>
+<tr><td>Sous-courant</td><td>100</td><td>196</td><td>100</td></tr>
+<tr><td>Surcourant instantané</td><td>100</td><td>197</td><td>100</td></tr>
+<tr><td>Fréquence</td><td>100</td><td>198</td><td>100</td></tr>
+<tr><td>Surtempérature du radiateur</td><td>100</td><td>199</td><td>100</td></tr>
+</table>
+</div>
 
 **Tableau 7.9 Objets de classe 100**
 
 #### 7.3.2.2 Objets de classe 101 (lecture/ écriture)
 
-|**Nom de l'objet**|**Classe**|**Instance**|**Attribut**|
-|---|---|---|---|
-|Temps de démarrage excessif|101|100|100|
-|Déclenchement de l'entrée A|101|101|100|
-|Thermistance moteur|101|102|100|
-|Communication démarreur|101|103|100|
-|Communication en réseau|101|104|100|
-|Batterie/horloge|101|105|100|
-|Tension de commande faible|101|106|100|
-|Temporisation comm.|101|107|100|
-|Gain de traînée|101|108|100|
-|Gain de traînée 2|101|109|100|
-|Détection de fréquence|101|110|100|
-|Protection bipasse|101|111|100|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom de l'objet</strong></th><th><strong>Classe</strong></th><th><strong>Instance</strong></th><th><strong>Attribut</strong></th></tr>
+<tr><td>Temps de démarrage excessif</td><td>101</td><td>100</td><td>100</td></tr>
+<tr><td>Déclenchement de l'entrée A</td><td>101</td><td>101</td><td>100</td></tr>
+<tr><td>Thermistance moteur</td><td>101</td><td>102</td><td>100</td></tr>
+<tr><td>Communication démarreur</td><td>101</td><td>103</td><td>100</td></tr>
+<tr><td>Communication en réseau</td><td>101</td><td>104</td><td>100</td></tr>
+<tr><td>Batterie/horloge</td><td>101</td><td>105</td><td>100</td></tr>
+<tr><td>Tension de commande faible</td><td>101</td><td>106</td><td>100</td></tr>
+<tr><td>Temporisation comm.</td><td>101</td><td>107</td><td>100</td></tr>
+<tr><td>Gain de traînée</td><td>101</td><td>108</td><td>100</td></tr>
+<tr><td>Gain de traînée 2</td><td>101</td><td>109</td><td>100</td></tr>
+<tr><td>Détection de fréquence</td><td>101</td><td>110</td><td>100</td></tr>
+<tr><td>Protection bipasse</td><td>101</td><td>111</td><td>100</td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
-|**Nom de l'objet**|**Classe**|**Instance**|**Attribut**|
-|---|---|---|---|
-|Détection de socle|101|112|100|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom de l'objet</strong></th><th><strong>Classe</strong></th><th><strong>Instance</strong></th><th><strong>Attribut</strong></th></tr>
+<tr><td>Détection de socle</td><td>101</td><td>112</td><td>100</td></tr>
+</table>
+</div>
 
 **Tableau 7.10 Objets de classe 101**
 
 #### 7.3.2.3 Objets de classe 103 (lecture seule)
 
-|**Nom de l'objet**|**Classe **|**Instance **|**Attribut**|
-|---|---|---|---|
-|Version du protocole binaire|103|100|100|
-|Code type de produit|103|101|100|
-|Version logicielle mineure|103|102|100|
-|Version logicielle majeure|103|103|100|
-|Modèle de démarreur progressif|103|104|100|
-|Paramètre modifié|103|105|100|
-|Paramètre num.|103|106|100|
-|Valeur du paramètre|103|107|100|
-|Type d'accès|103|108|100|
-|État du démarreur|103|109|100|
-|Avertissement|103|110|100|
-|Initialisé|103|111|100|
-|Réservé|103|112|100|
-|Les paramètres ont changé|103|113|100|
-|Séquence de phase|103|114|100|
-|Code d'arrêt/avertissement|103|115|100|
-|Courant|103|116|100|
-|Courant % de FLC|103|117|100|
-|Température du moteur 1|103|118|100|
-|Température du moteur 2|103|119|100|
-|Puissance (W)|103|120|100|
-|Échelle de puissance|103|121|100|
-|Facteur de puissance %|103|122|100|
-|Tension (fait référence à la tension<br>secteur de référence)|103|123|100|
-|Courant de phase 1|103|124|100|
-|Courant de phase 2|103|125|100|
-|Courant de phase 3|103|126|100|
-|Tension de phase 1 (fait référence à la<br>tension secteur de référence)|103|127|100|
-|Tension de phase 2 (fait référence à la<br>tension secteur de référence)|103|128|100|
-|Tension de phase 3 (fait référence à la<br>tension secteur de référence)|103|129|100|
-|Révision mineure|103|130|100|
-|Révision majeure|103|131|100|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom de l'objet</strong></th><th><strong>Classe</strong></th><th><strong>Instance</strong></th><th><strong>Attribut</strong></th></tr>
+<tr><td>Version du protocole binaire</td><td>103</td><td>100</td><td>100</td></tr>
+<tr><td>Code type de produit</td><td>103</td><td>101</td><td>100</td></tr>
+<tr><td>Version logicielle mineure</td><td>103</td><td>102</td><td>100</td></tr>
+<tr><td>Version logicielle majeure</td><td>103</td><td>103</td><td>100</td></tr>
+<tr><td>Modèle de démarreur progressif</td><td>103</td><td>104</td><td>100</td></tr>
+<tr><td>Paramètre modiﬁé</td><td>103</td><td>105</td><td>100</td></tr>
+<tr><td>Paramètre num.</td><td>103</td><td>106</td><td>100</td></tr>
+<tr><td>Valeur du paramètre</td><td>103</td><td>107</td><td>100</td></tr>
+<tr><td>Type d'accès</td><td>103</td><td>108</td><td>100</td></tr>
+<tr><td>État du démarreur</td><td>103</td><td>109</td><td>100</td></tr>
+<tr><td>Avertissement</td><td>103</td><td>110</td><td>100</td></tr>
+<tr><td>Initialisé</td><td>103</td><td>111</td><td>100</td></tr>
+<tr><td>Réservé</td><td>103</td><td>112</td><td>100</td></tr>
+<tr><td>Les paramètres ont changé</td><td>103</td><td>113</td><td>100</td></tr>
+<tr><td>Séquence de phase</td><td>103</td><td>114</td><td>100</td></tr>
+<tr><td>Code d'arrêt/avertissement</td><td>103</td><td>115</td><td>100</td></tr>
+<tr><td>Courant</td><td>103</td><td>116</td><td>100</td></tr>
+<tr><td>Courant % de FLC</td><td>103</td><td>117</td><td>100</td></tr>
+<tr><td>Température du moteur 1</td><td>103</td><td>118</td><td>100</td></tr>
+<tr><td>Température du moteur 2</td><td>103</td><td>119</td><td>100</td></tr>
+<tr><td>Puissance (W)</td><td>103</td><td>120</td><td>100</td></tr>
+<tr><td>Échelle de puissance</td><td>103</td><td>121</td><td>100</td></tr>
+<tr><td>Facteur de puissance %</td><td>103</td><td>122</td><td>100</td></tr>
+<tr><td>Tension (fait référence à la tension secteur de référence)</td><td>103</td><td>123</td><td>100</td></tr>
+<tr><td>Courant de phase 1</td><td>103</td><td>124</td><td>100</td></tr>
+<tr><td>Courant de phase 2</td><td>103</td><td>125</td><td>100</td></tr>
+<tr><td>Courant de phase 3</td><td>103</td><td>126</td><td>100</td></tr>
+<tr><td>Tension de phase 1 (fait référence à la tension secteur de référence)</td><td>103</td><td>127</td><td>100</td></tr>
+<tr><td>Tension de phase 2 (fait référence à la tension secteur de référence)</td><td>103</td><td>128</td><td>100</td></tr>
+<tr><td>Tension de phase 3 (fait référence à la tension secteur de référence)</td><td>103</td><td>129</td><td>100</td></tr>
+<tr><td>Révision mineure</td><td>103</td><td>130</td><td>100</td></tr>
+<tr><td>Révision majeure</td><td>103</td><td>131</td><td>100</td></tr>
+</table>
+</div>
 
 **Tableau 7.11 Objets de classe 103**
 
 #### 7.3.2.4 Objets de classe 104 (lecture seule)
 
-|**Nom de l'objet**|**Classe**|**Instance**|**Attribut**|
-|---|---|---|---|
-|Version logicielle majeure|104|101|100|
-|Version logicielle mineure|104|102|100|
-|Version logicielle majeure|104|103|100|
-|Version logicielle mineure|104|104|100|
-|Version logicielle majeure|104|105|100|
-|Version logicielle mineure|104|106|100|
-|Version logicielle majeure|104|107|100|
-|Version logicielle mineure|104|108|100|
-|Modèle|104|109|100|
-|Variante de commande|104|110|100|
-|Variante de fond de panier|104|111|100|
-|Courant moteur effectif|104|112|100|
-|Variante d'octet de poids fort|104|113|100|
-|Client|104|114|100|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom de l'objet</strong></th><th><strong>Classe</strong></th><th><strong>Instance</strong></th><th><strong>Attribut</strong></th></tr>
+<tr><td>Version logicielle majeure</td><td>104</td><td>101</td><td>100</td></tr>
+<tr><td>Version logicielle mineure</td><td>104</td><td>102</td><td>100</td></tr>
+<tr><td>Version logicielle majeure</td><td>104</td><td>103</td><td>100</td></tr>
+<tr><td>Version logicielle mineure</td><td>104</td><td>104</td><td>100</td></tr>
+<tr><td>Version logicielle majeure</td><td>104</td><td>105</td><td>100</td></tr>
+<tr><td>Version logicielle mineure</td><td>104</td><td>106</td><td>100</td></tr>
+<tr><td>Version logicielle majeure</td><td>104</td><td>107</td><td>100</td></tr>
+<tr><td>Version logicielle mineure</td><td>104</td><td>108</td><td>100</td></tr>
+<tr><td>Modèle</td><td>104</td><td>109</td><td>100</td></tr>
+<tr><td>Variante de commande</td><td>104</td><td>110</td><td>100</td></tr>
+<tr><td>Variante de fond de panier</td><td>104</td><td>111</td><td>100</td></tr>
+<tr><td>Courant moteur eﬀectif</td><td>104</td><td>112</td><td>100</td></tr>
+<tr><td>Variante d'octet de poids fort</td><td>104</td><td>113</td><td>100</td></tr>
+<tr><td>Client</td><td>104</td><td>114</td><td>100</td></tr>
+</table>
+</div>
 
 **Tableau 7.12 Objets de classe 104**
 
@@ -404,11 +473,14 @@ Ce chapitre décrit les instructions d'utilisation pour réaliser des services a
 
 Le module Ethernet/IP prend en charge les services pour les objets spécifiques au fournisseur dans le Tableau 7.13.
 
-|**Code de**<br>**service**|**Fonction**|**Description**|
-|---|---|---|
-|0x01|Obtenir tous les<br>attributs|Uniquement pris en charge<br>pour l'objet Identité de<br>classe 0x01|
-|0x10|Définir un seul<br>attribut|Pris en charge|
-|0x0E|Obtenir un seul<br>attribut|Pris en charge|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code de service</strong></th><th><strong>Fonction</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0x01</td><td>Obtenir tous les attributs</td><td>Uniquement pris en charge pour l'objet Identité de classe 0x01</td></tr>
+<tr><td>0x10</td><td>Déﬁnir un seul attribut</td><td>Pris en charge</td></tr>
+<tr><td>0x0E</td><td>Obtenir un seul attribut</td><td>Pris en charge</td></tr>
+</table>
+</div>
 
 **Tableau 7.13 Services pris en charge**
 

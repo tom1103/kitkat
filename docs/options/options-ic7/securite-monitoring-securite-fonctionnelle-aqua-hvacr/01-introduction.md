@@ -30,24 +30,30 @@ Additional resources are available to help understand the features, and safely i
 
 **Table 1: Abbreviations Related to Functional Safety**
 
-|**Abbreviation**|**Reference**|**Description**|
-|---|---|---|
-|FIT|–|Failure in time.<br>1 FIT corresponds to a failure per 1E9 hours of operation.|
-|HFT|EN IEC 61508-4|Hardware fault tolerance: HFT = n means that n+1 faults could<br>cause a loss of the safety function.|
-|PFH|EN IEC 61508-4|Probability of dangerous failures per hour.<br>Consider this value if the safety device is operated in high demand<br>or continuous mode of operation, where the frequency of de-<br>mands for operation made on a safety-related system is greater<br>than 1 per year.|
-|PFD|EN IEC 61508-4|Average probability of failure on demand, value used for low de-<br>mand operation.|
-|PL|EN ISO 13849-1|Discrete level used to specify the ability of safety-related parts of<br>control systems to perform a safety function under foreseeable<br>conditions. Levels divided into a to e.|
-|PLr|EN ISO 13849-1|Required performance level (the required performance level for a<br>particular safety function).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Reference</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>FIT</td><td>–</td><td>Failure in time.<br>1 FIT corresponds to a failure per 1E9 hours of operation.</td></tr>
+<tr><td>HFT</td><td>EN IEC 61508-4</td><td>Hardware fault tolerance: HFT = n means that n+1 faults could cause a loss of the safety function.</td></tr>
+<tr><td>PFH</td><td>EN IEC 61508-4</td><td>Probability of dangerous failures per hour.<br>Consider this value if the safety device is operated in high demand or continuous mode of operation, where the frequency of de-mands for operation made on a safety-related system is greater than 1 per year.</td></tr>
+<tr><td>PFD</td><td>EN IEC 61508-4</td><td>Average probability of failure on demand, value used for low de-mand operation.</td></tr>
+<tr><td>PL</td><td>EN ISO 13849-1</td><td>Discrete level used to specify the ability of safety-related parts of control systems to perform a safety function under foreseeable conditions. Levels divided into a to e.</td></tr>
+<tr><td>PLr</td><td>EN ISO 13849-1</td><td>Required performance level (the required performance level for a particular safety function).</td></tr>
+</table>
+</div>
 
 <span id="page-6"></span>
 
 **Table 1: Abbreviations Related to Functional Safety -** (continued)
 
-|**Abbreviation**|**Reference**|**Description**|
-|---|---|---|
-|SIL|EN IEC 61508-4|Safety Integrity Level|
-|STO|EN IEC 61800-5-2|Safe Torque Off|
-|SS1|EN IEC 61800-5-2|Safe Stop 1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Reference</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>SIL</td><td>EN IEC 61508-4</td><td>Safety Integrity Level</td></tr>
+<tr><td>STO</td><td>EN IEC 61800-5-2</td><td>Safe Torque Off</td></tr>
+<tr><td>SS1</td><td>EN IEC 61800-5-2</td><td>Safe Stop 1</td></tr>
+</table>
+</div>
 
 ## 1.4 Version History
 
@@ -57,8 +63,11 @@ The original language of this guide is English.
 
 **Table 2: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AQ540338948377, version 0101|First release.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AQ540338948377, version 0101</td><td>First release.</td></tr>
+</table>
+</div>
 
 <span id="page-7"></span>

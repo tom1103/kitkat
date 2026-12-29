@@ -2,27 +2,35 @@
 
 ### 1-70 Mode de démarrage
 
-|Valeur par défaut :|[1] Parking|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[1] Parking</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner le mode de démarrage. Cela permet d’initialiser la commande VVC+ pour le moteur fonctionnant librement précédemment. Les deux sélections estiment la vitesse et l’angle. Uniquement actif pour les moteurs PM et SynRM en mode VVC+.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Détection position rotor|Estime l’angle électrique du rotor et s’en sert comme point de<br>départ. Sélection standard des applications d’automatisation.|
-|[1]*|Parking|La fonction Parking applique un courant CC dans l’enroulement<br>du stator et fait tourner le rotor jusqu’à sa position de zéro<br>électrique (sélectionné généralement pour les applications HVAC).<br>Le courant et le temps de parking sont configurés auparamètre<br>2-06 Courant de parkinget auparamètre 2-07 Temps de parking.|
-|[2]|Rotor det. w/parking|Combinaison de la détection du rotor et de la fonction de parking.|
-|[4]|Rotor Detection II|Estime l’angle électrique du rotor en envoyant des impulsions<br>d’essai. Si le moteur est redémarré en moins de 1,0 s, cette<br>fonction effectue une deuxième mesure. Si un mouvement est<br>détecté, la temporisation de démarrage est de 10 s maximum.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Détection position rotor</td><td>Estime l’angle électrique du rotor et s’en sert comme point de départ. Sélection standard des applications d’automatisation.</td></tr>
+<tr><td>[1]*</td><td>Parking</td><td>La fonction Parking applique un courant CC dans l’enroulement du stator et fait tourner le rotor jusqu’à sa position de zéro électrique (sélectionné généralement pour les applications HVAC). Le courant et le temps de parking sont configurés au paramètre 2-06 Courant de parking et au paramètre 2-07 Temps de parking.</td></tr>
+<tr><td>[2]</td><td>Rotor det. w/parking</td><td>Combinaison de la détection du rotor et de la fonction de parking.</td></tr>
+<tr><td>[4]</td><td>Rotor Detection II</td><td>Estime l’angle électrique du rotor en envoyant des impulsions d’essai. Si le moteur est redémarré en moins de 1,0 s, cette fonction effectue une deuxième mesure. Si un mouvement est détecté, la temporisation de démarrage est de 10 s maximum.</td></tr>
+</table>
+</div>
 
 ### 1-71 Retard démar.
 
-|Valeur par défaut :|00 s|Type de paramètre :|Plage, 0 à 120 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>00 s</td><td>Type de paramètre :</td><td>Plage, 0 à 120 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-108"></span>
 
@@ -30,26 +38,33 @@ Saisir la temporisation entre la commande de démarrage et le moment où le vari
 
 ### 1-72 Fonction au démar.
 
-|Valeur par défaut :|[2] Roue libre|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[2] Roue libre</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la fonction au démarrage pendant le retard du démarrage. Ce paramètre est lié au paramètre 1-71 Retard démar.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Maint./préch.mot. CC|Applique un courant de maintien CC (paramètre<br>2-00 I maintien/préchauff.CC) au moteur pendant le<br>retard du démarrage.|
-|[2]*|Roue libre|Moteur mis en roue libre pendant ce laps de temps<br>(onduleur hors circuit).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Maint./préch.mot. CC</td><td>Applique un courant de maintien CC (paramètre 2-00 I maintien/préchauff.CC) au moteur pendant le retard du démarrage.</td></tr>
+<tr><td>[2]*</td><td>Roue libre</td><td>Moteur mis en roue libre pendant ce laps de temps (onduleur hors circuit).</td></tr>
+</table>
+</div>
 
 ### 1-73 Démarr. volée
 
-|Valeur par défaut :|–|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>–</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -61,22 +76,28 @@ Pour obtenir les meilleures performances de démarrage à la volée, les donnée
 
 Cette fonction permet de rattraper un moteur en rotation libre, par exemple en roue libre en raison d’une chute de la tension réseau. Lorsque le paramètre 1-73 Démarr. volée est activé, le paramètre 1-71 Retard démar. est inactif. La recherche du sens du démarrage à la volée est associée au paramètre 4-10 Sens de rotation du moteur. [0] Sens horaire : le démarrage à la volée effectue la recherche dans le sens horaire. En cas d’échec, un freinage CC est effectué. [2] Les deux directions : le démarrage à la volée effectue d’abord la recherche dans le sens déterminé par la dernière référence (direction). S’il ne trouve pas la vitesse, il effectue la recherche dans l’autre sens. En cas d’échec, un freinage CC est activé dans le délai défini au paramètre 2-02 Temps frein CC. Le démarrage s’exécute ensuite à partir de 0 Hz.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|Désactivé|Pas de fonction.|
-|[1]|Activé|Activer après roue libre.|
-|[2]|Toujours activé|Activer à chaque démarrage.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Désactivé</td><td>Pas de fonction.</td></tr>
+<tr><td>[1]</td><td>Activé</td><td>Activer après roue libre.</td></tr>
+<tr><td>[2]</td><td>Toujours activé</td><td>Activer à chaque démarrage.</td></tr>
+</table>
+</div>
 
 <span id="page-109"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[3]|Enabled ref. dir.|Activer après roue libre, recherche dans le sens de référence<br>uniquement.|
-|[4]|Enab. always ref. dir.|Activer à chaque démarrage, recherche dans le sens de référence<br>uniquement.|
-|[11]|v2 Enabled|Permettre un démarrage à la volée version 2, après roue libre.|
-|[12]|v2 Enabled Always|Permettre un démarrage à la volée version 2, à chaque démarrage.|
-|[13]|v2 Enabled Ref. Dir.|Permettre un démarrage à la volée version 2, après roue libre,<br>recherche dans le sens de référence uniquement.|
-|[14]|v2 Enab. Alw. Ref. Dir.|Permettre un démarrage à la volée version 2, OK à chaque<br>démarrage, recherche dans le sens de référence uniquement.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[3]</td><td>Enabled ref. dir.</td><td>Activer après roue libre, recherche dans le sens de référence uniquement.</td></tr>
+<tr><td>[4]</td><td>Enab. always ref. dir.</td><td>Activer à chaque démarrage, recherche dans le sens de référence uniquement.</td></tr>
+<tr><td>[11]</td><td>v2 Enabled</td><td>Permettre un démarrage à la volée version 2, après roue libre.</td></tr>
+<tr><td>[12]</td><td>v2 Enabled Always</td><td>Permettre un démarrage à la volée version 2, à chaque démarrage.</td></tr>
+<tr><td>[13]</td><td>v2 Enabled Ref. Dir.</td><td>Permettre un démarrage à la volée version 2, après roue libre, recherche dans le sens de référence uniquement.</td></tr>
+<tr><td>[14]</td><td>v2 Enab. Alw. Ref. Dir.</td><td>Permettre un démarrage à la volée version 2, OK à chaque démarrage, recherche dans le sens de référence uniquement.</td></tr>
+</table>
+</div>
 
 ### Démarrage à la volée utilisé dans les moteurs à magnétisation permanente
 
@@ -98,10 +119,13 @@ Limites de courant du principe de démarrage à la volée utilisé pour les mote
 
 ### 1-77 Vit. max. démar. compress. [tr/mn]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 àparamètre 4-13<br>Vit.mot., limite supér. [tr/min]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint 16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à paramètre 4-13 Vit.mot., limite supér. [tr/min]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint 16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -113,10 +137,13 @@ Ce paramètre active le couple de démarrage élevé. Il s’agit d’une foncti
 
 ### 1-78 Vit. max. démar. compress. [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 àparamètre 4-14<br>Vitesse moteur limite haute [Hz]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à paramètre 4-14 Vitesse moteur limite haute [Hz]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -126,10 +153,13 @@ Ce paramètre active le couple de démarrage élevé. Il s’agit d’une foncti
 
 ### 1-79 Tps max. démar. comp. avant arrêt
 
-|Valeur par défaut :|5 s|Type de paramètre :|Plage, 0 à 10 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>5 s</td><td>Type de paramètre :</td><td>Plage, 0 à 10 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-111"></span>
 

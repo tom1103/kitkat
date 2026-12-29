@@ -130,41 +130,47 @@ l Ensure that all safety covers are in place and securely fastened before applyi
 
 **Table 1: Abbreviations**
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|ACD|Address Conflict Detection|
-|CIP|Common Industrial Protocol|
-|CTW|Control word|
-|DHCP|Dynamic host configuration protocol|
-|DLR|Device Level Ring|
-|DNS|Domain Name Server|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>ACD</td><td>Address Conflict Detection</td></tr>
+<tr><td>CIP</td><td>Common Industrial Protocol</td></tr>
+<tr><td>CTW</td><td>Control word</td></tr>
+<tr><td>DHCP</td><td>Dynamic host configuration protocol</td></tr>
+<tr><td>DLR</td><td>Device Level Ring</td></tr>
+<tr><td>DNS</td><td>Domain Name Server</td></tr>
+</table>
+</div>
 
 <span id="page-8"></span>
 
 **Table 1: Abbreviations -** (continued)
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|EMC|Electromagnetic compatibility|
-|EO|Exclusive Owner|
-|I/O|Input/Output|
-|IO|Input Only|
-|IP|Internet protocol|
-|IRT|Isochronous real time|
-|CP|Control panel|
-|LED|Light-emitting diode|
-|LO|Listen Only|
-|MAV|Main Actual Value|
-|MRV|Main Reference Value|
-|MS|Module Status (LED)|
-|PC|Personal computer|
-|PLC|Programmable logic controller|
-|REF|Reference|
-|RPM|Revolution Per Minute|
-|SNMP|Simple Network Management Protocol|
-|STW|Status word|
-|TCP|Transmission Control Protocol|
-|UCMM|Unconnected Message Manager|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>EO</td><td>Exclusive Owner</td></tr>
+<tr><td>I/O</td><td>Input/Output</td></tr>
+<tr><td>IO</td><td>Input Only</td></tr>
+<tr><td>IP</td><td>Internet protocol</td></tr>
+<tr><td>IRT</td><td>Isochronous real time</td></tr>
+<tr><td>CP</td><td>Control panel</td></tr>
+<tr><td>LED</td><td>Light-emitting diode</td></tr>
+<tr><td>LO</td><td>Listen Only</td></tr>
+<tr><td>MAV</td><td>Main Actual Value</td></tr>
+<tr><td>MRV</td><td>Main Reference Value</td></tr>
+<tr><td>MS</td><td>Module Status (LED)</td></tr>
+<tr><td>PC</td><td>Personal computer</td></tr>
+<tr><td>PLC</td><td>Programmable logic controller</td></tr>
+<tr><td>REF</td><td>Reference</td></tr>
+<tr><td>RPM</td><td>Revolution Per Minute</td></tr>
+<tr><td>SNMP</td><td>Simple Network Management Protocol</td></tr>
+<tr><td>STW</td><td>Status word</td></tr>
+<tr><td>TCP</td><td>Transmission Control Protocol</td></tr>
+<tr><td>UCMM</td><td>Unconnected Message Manager</td></tr>
+</table>
+</div>
 
 ## 1.7 Version History
 
@@ -174,9 +180,12 @@ The original language of this guide is English.
 
 **Table 2: Version History**
 
-|**Version**|**Remarks**|
-|---|---|
-|AQ456329199699, version 0201|Updated to include the Active Front End application.|
-|AQ456329199699, version 0101|First release.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AQ456329199699, version 0201</td><td>Updated to include the Active Front End application.</td></tr>
+<tr><td>AQ456329199699, version 0101</td><td>First release.</td></tr>
+</table>
+</div>
 
 <span id="page-9"></span>

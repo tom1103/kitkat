@@ -216,11 +216,14 @@ Verify that the items supplied and the information on the product label match th
 
 Figure **1: Example of a Product Label**
 
-|1|Type code|2<br>Part number and serial number|
-|---|---|---|
-|3|Power rating|4<br>Input/output voltage, frequency, and current|
-|5|Enclosure protection rating|6<br>Enclosure size|
-|7|2D code|8<br>Product label with discharge time|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Type code</td><td>2</td><td>Part number and serial number</td></tr>
+<tr><td>3</td><td>Power rating</td><td>4</td><td>Input/output voltage, frequency, and current</td></tr>
+<tr><td>5</td><td>Enclosure protection rating</td><td>6</td><td>Enclosure size</td></tr>
+<tr><td>7</td><td>2D code</td><td>8</td><td>Product label with discharge time</td></tr>
+</table>
+</div>
 
 <span id="page-8"></span>
 

@@ -12,16 +12,19 @@
 
 **Tableau 40: Tailles et dimensions du boîtier de protection IP20/type ouvert**
 
-|**Protection**|**Hauteur [mm (po)]**|||**Largeur [mm (po)]**||**Profondeur**<br>**[mm (in)]**<sup>(1)</sup>|**Trous de**<br>**fixation [mm**<br>**(po)]**|**Poids**<br>**maximal [kg**<br>**(lb)]**<sup>(2)</sup>|
-|---|---|---|---|---|---|---|---|---|
-||**A**|**A1**<sup>(3)</sup>|**a**|**B**|**b**|**C**|**D**||
-|MA01c|150 (5,9)|216 (8,5)|140,4 (5,5)|70 (2,8)|55 (2,2)|143 (5,6)|4,5 (0,18)|1,0 (2,4)|
-|MA02c|176 (6,9)|232,2 (9,1)|150,5 (5,9)|75 (3,0)|59 (2,3)|157 (6,2)|4,5 (0,18)|1,3 (2,9)|
-|MA01a|150 (5,9)|202,5 (8,0)|140,4 (5,5)|70 (2,8)|55 (2,2)|158 (6,2)|4,5 (0,18)|1,1 (2,4)|
-|MA02a|186 (7,3)|240 (9,4)|176,4 (6,9)|75 (3,0)|59 (2,3)|175 (6,9)|4,5 (0,18)|1,6 (3,5)|
-|MA03a|238,5 (9,4)|291 (11,5)|226 (8,9)|90 (3,5)|69 (2,7)|200 (7,9)|5,5 (0,22)|3,0 (6,6)|
-|MA04a|292 (11,5)|365,5 (14,4)|272,4 (10,7)|125 (4,9)|97 (3,8)|244,5 (9,6)|7,0 (0,28)|6,0 (13,2)|
-|MA05a|335 (13,2)|396,5 (15,6)|315 (12,4)|165 (6,5)|140 (5,5)|248 (9,8)|7,0 (0,28)|9,5 (20,9)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Protection</strong></th><th colspan="3"><strong>Hauteur [mm (po)]</strong></th><th colspan="2"><strong>Largeur [mm (po)]</strong></th><th><strong>Profondeur [mm (in)]</strong><sup>(1)</sup></th><th><strong>Trous de fixation [mm (po)]</strong></th><th rowspan="2"><strong>Poids maximal [kg (lb)]</strong><sup>(2)</sup></th></tr>
+<tr><td><strong>A</strong></td><td><strong>A1</strong><sup>(3)</sup></td><td><strong>a</strong></td><td><strong>B</strong></td><td><strong>b</strong></td><td><strong>C</strong></td><td><strong>D</strong></td></tr>
+<tr><td>MA01c</td><td>150 (5,9)</td><td>216 (8,5)</td><td>140,4 (5,5)</td><td>70 (2,8)</td><td>55 (2,2)</td><td>143 (5,6)</td><td>4,5 (0,18)</td><td>1,0 (2,4)</td></tr>
+<tr><td>MA02c</td><td>176 (6,9)</td><td>232,2 (9,1)</td><td>150,5 (5,9)</td><td>75 (3,0)</td><td>59 (2,3)</td><td>157 (6,2)</td><td>4,5 (0,18)</td><td>1,3 (2,9)</td></tr>
+<tr><td>MA01a</td><td>150 (5,9)</td><td>202,5 (8,0)</td><td>140,4 (5,5)</td><td>70 (2,8)</td><td>55 (2,2)</td><td>158 (6,2)</td><td>4,5 (0,18)</td><td>1,1 (2,4)</td></tr>
+<tr><td>MA02a</td><td>186 (7,3)</td><td>240 (9,4)</td><td>176,4 (6,9)</td><td>75 (3,0)</td><td>59 (2,3)</td><td>175 (6,9)</td><td>4,5 (0,18)</td><td>1,6 (3,5)</td></tr>
+<tr><td>MA03a</td><td>238,5 (9,4)</td><td>291 (11,5)</td><td>226 (8,9)</td><td>90 (3,5)</td><td>69 (2,7)</td><td>200 (7,9)</td><td>5,5 (0,22)</td><td>3,0 (6,6)</td></tr>
+<tr><td>MA04a</td><td>292 (11,5)</td><td>365,5 (14,4)</td><td>272,4 (10,7)</td><td>125 (4,9)</td><td>97 (3,8)</td><td>244,5 (9,6)</td><td>7,0 (0,28)</td><td>6,0 (13,2)</td></tr>
+<tr><td>MA05a</td><td>335 (13,2)</td><td>396,5 (15,6)</td><td>315 (12,4)</td><td>165 (6,5)</td><td>140 (5,5)</td><td>248 (9,8)</td><td>7,0 (0,28)</td><td>9,5 (20,9)</td></tr>
+</table>
+</div>
 
 _1) Le potentiomètre sur le panneau de commande local dépasse de 6,5 mm (0,26 po) du variateur._
 
@@ -39,14 +42,17 @@ _3) Plaque de connexion à la terre incluse._
 
 **Tableau 41: Tailles et dimensions du boîtier de protection IP21/UL type 1**
 
-|**Protection**|**Hauteur [mm (po)]**|**Largeur du capot supérieur**<br>**[mm (po)]**|**Profondeur [mm (po)]**|
-|---|---|---|---|
-||**A2**|**B1**|**C1**|
-|MA01c|242,2 (9,5)|81,5 (3,2)|153,5 (6,0)|
-|MA02c|257 (10,1)|92,4 (3,6)|165 (6,5)|
-|MA01a|220,2 (8,7)|73,2 (2,9)|166,5 (6,6)|
-|MA02a|255 (10,0)|78 (3,0)|184 (7,2)|
-|MA03a|298 (11,7)|98 (3,9)|210 (8,3)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Protection</strong></th><th><strong>Hauteur [mm (po)]</strong></th><th><strong>Largeur du capot supérieur [mm (po)]</strong></th><th><strong>Profondeur [mm (po)]</strong></th></tr>
+<tr><td><strong>A2</strong></td><td><strong>B1</strong></td><td><strong>C1</strong></td></tr>
+<tr><td>MA01c</td><td>242,2 (9,5)</td><td>81,5 (3,2)</td><td>153,5 (6,0)</td></tr>
+<tr><td>MA02c</td><td>257 (10,1)</td><td>92,4 (3,6)</td><td>165 (6,5)</td></tr>
+<tr><td>MA01a</td><td>220,2 (8,7)</td><td>73,2 (2,9)</td><td>166,5 (6,6)</td></tr>
+<tr><td>MA02a</td><td>255 (10,0)</td><td>78 (3,0)</td><td>184 (7,2)</td></tr>
+<tr><td>MA03a</td><td>298 (11,7)</td><td>98 (3,9)</td><td>210 (8,3)</td></tr>
+</table>
+</div>
 
 <span id="page-59"></span>
 
@@ -58,16 +64,19 @@ _3) Plaque de connexion à la terre incluse._
 
 **Tableau 42: Tailles et dimensions du boîtier de protection NEMA 1**
 
-|**Protection**|**Hauteur [mm (po)]**|**Largeur [mm (po)]**|**Profondeur [mm (in)]**<br>**(1)**|
-|---|---|---|---|
-||**A3**|**B**|**C**|
-|MA01c|206,2 (8,1)|70 (2,8)|143 (5,6)|
-|MA02c|221 (8,7)|75 (3,0)|157 (6,2)|
-|MA01a|195 (7,7)|70 (2,8)|158 (6,2)|
-|MA02a|231 (9,1)|75 (3,0)|175 (6,9)|
-|MA03a|283 (11,1)|90 (3,5)|200 (7,9)|
-|MA04a|352,5 (13,9)|125 (4,9)|244,5 (9,6)|
-|MA05a|392 (15,4)|165 (6,5)|248 (9,8)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Protection</strong></th><th><strong>Hauteur [mm (po)]</strong></th><th><strong>Largeur [mm (po)]</strong></th><th><strong>Profondeur [mm (in)](1)</strong></th></tr>
+<tr><td><strong>A3</strong></td><td><strong>B</strong></td><td><strong>C</strong></td></tr>
+<tr><td>MA01c</td><td>206,2 (8,1)</td><td>70 (2,8)</td><td>143 (5,6)</td></tr>
+<tr><td>MA02c</td><td>221 (8,7)</td><td>75 (3,0)</td><td>157 (6,2)</td></tr>
+<tr><td>MA01a</td><td>195 (7,7)</td><td>70 (2,8)</td><td>158 (6,2)</td></tr>
+<tr><td>MA02a</td><td>231 (9,1)</td><td>75 (3,0)</td><td>175 (6,9)</td></tr>
+<tr><td>MA03a</td><td>283 (11,1)</td><td>90 (3,5)</td><td>200 (7,9)</td></tr>
+<tr><td>MA04a</td><td>352,5 (13,9)</td><td>125 (4,9)</td><td>244,5 (9,6)</td></tr>
+<tr><td>MA05a</td><td>392 (15,4)</td><td>165 (6,5)</td><td>248 (9,8)</td></tr>
+</table>
+</div>
 
 _1) Le potentiomètre sur le panneau de commande local dépasse de 6,5 mm (0,26 po) du variateur._
 

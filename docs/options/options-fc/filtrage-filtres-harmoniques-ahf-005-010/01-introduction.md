@@ -48,66 +48,75 @@ The VLT® Advanced Harmonic Filter AHF 005/AHF 010 is intended for use with:
 
 **Table 2: Abbreviations**
 
-|°C|Degrees Celsius|
-|---|---|
-|°F|Degrees Fahrenheit|
-|A|Ampere/AMP|
-|AC|Alternating current|
-|AHF|Advanced Harmonic Filter|
-|AWG|American wire gauge|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>°C</td><td>Degrees Celsius</td></tr>
+<tr><td>°F</td><td>Degrees Fahrenheit</td></tr>
+<tr><td>A</td><td>Ampere/AMP</td></tr>
+<tr><td>AC</td><td>Alternating current</td></tr>
+<tr><td>AHF</td><td>Advanced Harmonic Filter</td></tr>
+<tr><td>AWG</td><td>American wire gauge</td></tr>
+</table>
+</div>
 
 <span id="page-8"></span>
 
 **Table 2: Abbreviations -** (continued)
 
-|CDM|Complete drive module|
-|---|---|
-|DC|Direct current|
-|DPF|Displacement power factor|
-|EMC|Electromagnetic compatibility|
-|fM,N|Nominal motor frequency|
-|FC|Frequency converter|
-|g|Ground gravity|
-|HCS|Harmonic calculation software|
-|IM,N|Nominal motor current|
-|IINV|Rated inverter output current|
-|Hz|Hertz|
-|kHz|Kilohertz|
-|kVAr|Kilo-volt-ampere reactive|
-|LCP|Local control panel|
-|m|Meter|
-|mA|Milliampere|
-|MCT|Motion control tool|
-|mH|Millihenry inductance|
-|min|Minute|
-|ms|Millisecond|
-|nF|Nanofarad|
-|Nm|Newton meter|
-|P|Active power|
-|PCC|Point of common coupling|
-|PDS|Power drive system|
-|PELV|Protective extra low voltage|
-|PF|Power factor|
-|PM,N|Nominal motor power|
-|PWHD|Partial weighted harmonic distortion|
-|Q|Reactive power|
-|RSCE|Short circuit ratio|
-|RPM|Revolutions per minute|
-|S|Apparent power|
-|s|Second|
-|TDD|Total demand distortion|
-|THD|Total harmonic distortion|
-|THDi|Total harmonic current distortion|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>CDM</td><td>Complete drive module</td></tr>
+<tr><td>DC</td><td>Direct current</td></tr>
+<tr><td>DPF</td><td>Displacement power factor</td></tr>
+<tr><td>EMC</td><td>Electromagnetic compatibility</td></tr>
+<tr><td>fM,N</td><td>Nominal motor frequency</td></tr>
+<tr><td>FC</td><td>Frequency converter</td></tr>
+<tr><td>g</td><td>Ground gravity</td></tr>
+<tr><td>HCS</td><td>Harmonic calculation software</td></tr>
+<tr><td>IM,N</td><td>Nominal motor current</td></tr>
+<tr><td>IINV</td><td>Rated inverter output current</td></tr>
+<tr><td>Hz</td><td>Hertz</td></tr>
+<tr><td>kHz</td><td>Kilohertz</td></tr>
+<tr><td>kVAr</td><td>Kilo-volt-ampere reactive</td></tr>
+<tr><td>LCP</td><td>Local control panel</td></tr>
+<tr><td>m</td><td>Meter</td></tr>
+<tr><td>mA</td><td>Milliampere</td></tr>
+<tr><td>MCT</td><td>Motion control tool</td></tr>
+<tr><td>mH</td><td>Millihenry inductance</td></tr>
+<tr><td>min</td><td>Minute</td></tr>
+<tr><td>ms</td><td>Millisecond</td></tr>
+<tr><td>nF</td><td>Nanofarad</td></tr>
+<tr><td>Nm</td><td>Newton meter</td></tr>
+<tr><td>P</td><td>Active power</td></tr>
+<tr><td>PCC</td><td>Point of common coupling</td></tr>
+<tr><td>PDS</td><td>Power drive system</td></tr>
+<tr><td>PELV</td><td>Protective extra low voltage</td></tr>
+<tr><td>PF</td><td>Power factor</td></tr>
+<tr><td>PM,N</td><td>Nominal motor power</td></tr>
+<tr><td>PWHD</td><td>Partial weighted harmonic distortion</td></tr>
+<tr><td>Q</td><td>Reactive power</td></tr>
+<tr><td>RSCE</td><td>Short circuit ratio</td></tr>
+<tr><td>RPM</td><td>Revolutions per minute</td></tr>
+<tr><td>S</td><td>Apparent power</td></tr>
+<tr><td>s</td><td>Second</td></tr>
+<tr><td>TDD</td><td>Total demand distortion</td></tr>
+<tr><td>THD</td><td>Total harmonic distortion</td></tr>
+<tr><td>THDi</td><td>Total harmonic current distortion</td></tr>
+</table>
+</div>
 
 <span id="page-9"></span>
 
 **Table 2: Abbreviations -** (continued)
 
-|THDv|Total harmonic voltage distortion|
-|---|---|
-|TPF|True power factor|
-|UM,N|Nominal motor voltage|
-|V|Volts|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>THDv</td><td>Total harmonic voltage distortion</td></tr>
+<tr><td>TPF</td><td>True power factor</td></tr>
+<tr><td>UM,N</td><td>Nominal motor voltage</td></tr>
+<tr><td>V</td><td>Volts</td></tr>
+</table>
+</div>
 
 ### 1.4.2 Conventions
 
@@ -189,14 +198,17 @@ The CE mark does not regulate the quality of the product. Technical specificatio
 
 **Table 3: EU Directives Applicable to Drives**
 
-|**EU directive**|**Version**|
-|---|---|
-|Low Voltage Directive|2014/35/EU|
-|EMC Directive|2014/30/EU|
-|Machinery Directive<sup>(1)(1)</sup>|2014/42/EU|
-|ErP Directive|2009/125/EU|
-|ATEX Directive|2014/34/EU|
-|RoHS Directive|2011/65/EU|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>EU directive</strong></th><th><strong>Version</strong></th></tr>
+<tr><td>Low Voltage Directive</td><td>2014/35/EU</td></tr>
+<tr><td>EMC Directive</td><td>2014/30/EU</td></tr>
+<tr><td>Machinery Directive<sup>(1)(1)</sup></td><td>2014/42/EU</td></tr>
+<tr><td>ErP Directive</td><td>2009/125/EU</td></tr>
+<tr><td>ATEX Directive</td><td>2014/34/EU</td></tr>
+<tr><td>RoHS Directive</td><td>2011/65/EU</td></tr>
+</table>
+</div>
 
 _1) Machinery Directive conformance is only required for drives with an integrated safety function._
 

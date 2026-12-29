@@ -152,8 +152,8 @@ Les applications exigeant une commande de frein mécanique requièrent normaleme
 
 ### 3.2.5 Thermistance moteur
 
-||||||||||||||Paramétre 13-10<br>Opérande<br>comparateur|||[21] N° avertiss.||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Paramétre 13-10<br>Opérande<br>comparateur|[21] N° avertiss.|
+|---|---|
 
 **AVIS!**
 
@@ -162,9 +162,9 @@ Les applications exigeant une commande de frein mécanique requièrent normaleme
 
 **Pour satisfaire aux exigences d'isolation PELV, utiliser des thermistances à isolation renforcée ou double.**
 
-|||||||**Paramètres**|||||||Opérateur<br>comparateur<br>Paramétre 13-12<br>Valeur<br>comparateur|||*[1] ≈<br>61||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|+24 V<br>+24 V<br>D IN<br>D IN|FC|12<br>13<br>18<br>19|130BE210.11|Paramétre 1-90<br>Protect.<br>thermique mot.<br>Paramétre 1-93<br>Source|**Fonction**||[2] Arrêt<br>thermistance<br>[1] Entrée ANA<br>53|**Réglage**|||||Paramétre 13-51<br>Événement<br>contr. log<br>avancé<br>Paramétre 13-52<br>Action contr.<br>logique avancé|||[22]<br>Comparateur 0<br>[32] Déf. sort.<br>dig. A bas||
+|||||||**Paramètres**|||Opérateur<br>comparateur<br>Paramétre 13-12<br>Valeur<br>comparateur|*[1] ≈<br>61|
+|---|---|---|---|---|---|---|---|---|---|---|
+|+24 V<br>+24 V<br>D IN<br>D IN|FC|12<br>13<br>18<br>19|130BE210.11|Paramétre 1-90<br>Protect.<br>thermique mot.<br>Paramétre 1-93<br>Source|**Fonction**||[2] Arrêt<br>thermistance<br>[1] Entrée ANA<br>53|**Réglage**|Paramétre 13-51<br>Événement<br>contr. log<br>avancé<br>Paramétre 13-52<br>Action contr.<br>logique avancé|[22]<br>Comparateur 0<br>[32] Déf. sort.<br>dig. A bas|
 
 ![](_img/p0054-09.png){width=313px}
 

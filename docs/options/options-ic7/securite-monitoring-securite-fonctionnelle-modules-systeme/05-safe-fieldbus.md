@@ -54,29 +54,35 @@ For more details, refer to _PROFIsafe – Profile for Safety Technology on PROFI
 
 **Table 9: PROFIsafe Status Byte Description**
 
-|**Bit**|**Signal**|**Description**|
-|---|---|---|
-|0|iPar_OK|Not used.|
-|1|Device_Fault|Fault in F-device|
-|2|CE_CRC|Communication fault: CRC|
-|3|WD_timeout|Communication fault: watchdog timeout|
-|4|FV_activated|Fail-safe values (FV) activated.|
-|5|Toggle_d|Toggle Bit (F-device)|
-|6|Cons_nr_R|Consecutive number has been reset.|
-|7|–|Reserved|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Signal</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>iPar_OK</td><td>Not used.</td></tr>
+<tr><td>1</td><td>Device_Fault</td><td>Fault in F-device</td></tr>
+<tr><td>2</td><td>CE_CRC</td><td>Communication fault: CRC</td></tr>
+<tr><td>3</td><td>WD_timeout</td><td>Communication fault: watchdog timeout</td></tr>
+<tr><td>4</td><td>FV_activated</td><td>Fail-safe values (FV) activated.</td></tr>
+<tr><td>5</td><td>Toggle_d</td><td>Toggle Bit (F-device)</td></tr>
+<tr><td>6</td><td>Cons_nr_R</td><td>Consecutive number has been reset.</td></tr>
+<tr><td>7</td><td>–</td><td>Reserved</td></tr>
+</table>
+</div>
 
 **Table 10: PROFIsafe Control Byte Description**
 
-|**Bit**|**Signal**|**Description**|
-|---|---|---|
-|0|iPar_EN|Not used.|
-|1|OA_Req|Operator acknowledgment|
-|2|R_cons_nr|Reset consecutive number|
-|3|–|Reserved|
-|4|Activate_FV|Fail-safe values (FV) to be activated.|
-|5|Toggle_h|Toggle Bit (F-host)|
-|6|–|Reserved|
-|7|–|Reserved|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Signal</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>iPar_EN</td><td>Not used.</td></tr>
+<tr><td>1</td><td>OA_Req</td><td>Operator acknowledgment</td></tr>
+<tr><td>2</td><td>R_cons_nr</td><td>Reset consecutive number</td></tr>
+<tr><td>3</td><td>–</td><td>Reserved</td></tr>
+<tr><td>4</td><td>Activate_FV</td><td>Fail-safe values (FV) to be activated.</td></tr>
+<tr><td>5</td><td>Toggle_h</td><td>Toggle Bit (F-host)</td></tr>
+<tr><td>6</td><td>–</td><td>Reserved</td></tr>
+<tr><td>7</td><td>–</td><td>Reserved</td></tr>
+</table>
+</div>
 
 ## 5.4 Parameterization for PROFIsafe
 
@@ -88,12 +94,15 @@ The safety layer starts whenever the communication channel (PROFINET) is communi
 
 **Table 11: Settings in the Safety PLC**
 
-|**Value**|**Description**|
-|---|---|
-|F source address|PROFIsafe address of PLC.|
-|F destination address|The value must be the same as the F destination address on the<br>AC drive.|
-|F_WD_Time|The value must be the same as the F_WD_Time on the AC drive.|
-|Safety telegram & F-I/O data of the safety telegram|The value must be the same as the safety telegram in the drive.<br>F-I/O data must be mapped as described in the tables in5.8<br>PROFIsafe Control Word<br> and5.9<br>PROFIsafe Status Word<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>F source address</td><td>PROFIsafe address of PLC.</td></tr>
+<tr><td>F destination address</td><td>The value must be the same as the F destination address on the AC drive.</td></tr>
+<tr><td>F_WD_Time</td><td>The value must be the same as the F_WD_Time on the AC drive.</td></tr>
+<tr><td>Safety telegram &amp; F-I/O data of the safety telegram</td><td>The value must be the same as the safety telegram in the drive. F-I/O data must be mapped as described in the tables in 5.8 PROFIsafe Control Word and 5.9 PROFIsafe Status Word.</td></tr>
+</table>
+</div>
 
 The following PROFIsafe-related parameters cannot be edited in the drive. They must have the same value in the safety PLC communication to the gateway chip in the drive over PROFIsafe. The values in the following table are defined in the fieldbus GSD description file, which is provided for the gateway chip in the drive by Danfoss, and must not be modified.
 
@@ -103,15 +112,16 @@ IMPORTANT: Perform a commissioning test to ensure the correctness of the iParame
 
 **Table 12: Non-editable F-parameters**
 
-|**Parameter**|**Value**|**Unit**|**Description**|
-|---|---|---|---|
-|F check iPar|0 = NoCheck|–|Manufacturer-specific iPar|
-||||check.|
-|F CRC length|0 = 3 bytes or 4 bytes CRC<sup>(1)</sup>|–|CRC2 signature length.|
-|F block ID|1 = F iPar CRC within F parame-|–|Parameter block type identifica-|
-||ter block||tion.|
-|F Par version|1 = V2 Mode|–|Version no. of F parameters.|
-|F SIL|8 = SIL 3|–|Employed SIL level of F-device.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th><th><strong>Unit</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>F check iPar</td><td>0 = NoCheck</td><td>–</td><td>Manufacturer-specific iPar check.</td></tr>
+<tr><td>F CRC length</td><td>0 = 3 bytes or 4 bytes CRC<sup>(1)</sup></td><td>–</td><td>CRC2 signature length.</td></tr>
+<tr><td>F block ID</td><td>1 = F iPar CRC within F parame-ter block</td><td>–</td><td>Parameter block type identifica-tion.</td></tr>
+<tr><td>F Par version</td><td>1 = V2 Mode</td><td>–</td><td>Version no. of F parameters.</td></tr>
+<tr><td>F SIL</td><td>8 = SIL 3</td><td>–</td><td>Employed SIL level of F-device.</td></tr>
+</table>
+</div>
 
 _1) Depends on the PROFIsafe version: V2.4, 3 bytes CRC; V2.6, 4 bytes CRC._
 
@@ -137,11 +147,14 @@ Sometimes, it is difficult to determine the bus transfer time that is used to ca
 
 **Table 13: Parts of Watchdog Time**
 
-|**Symbol**|**Name**|**Description**|
-|---|---|---|
-|DAT|Device Acknowledgment Time|60 ms for the complete drive system.|
-|HAT|Host Acknowledgment Time|Application-specific.|
-|BT|Bus Cycle Time|The bus cycle time.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Symbol</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>DAT</td><td>Device Acknowledgment Time</td><td>60 ms for the complete drive system.</td></tr>
+<tr><td>HAT</td><td>Host Acknowledgment Time</td><td>Application-specific.</td></tr>
+<tr><td>BT</td><td>Bus Cycle Time</td><td>The bus cycle time.</td></tr>
+</table>
+</div>
 
 The F-parameter F_WD_Time must have a value that is slightly greater than the sum of DAT, HAT, and 2 times the bus transfer time. It is recommended not to exceed the calculated value by more than 30%. Setting a shorter watchdog time does not affect the safety of a system, but it can cause a fault and make the drive trip.
 
@@ -159,11 +172,14 @@ The safety function response time is calculated using the following formula:
 
 **Table 14: Components in the Safety Function Response Time Calculation**
 
-|**Abbreviation**|**Definition**|
-|---|---|
-|SFRT|Safety Function Response Time|
-|WCDTi|Worst Case Delay Time of entity i|
-|WDTimei|Watchdog Time of entity i. See5.5<br>PROFIsafe Watchdog Time<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abbreviation</strong></th><th><strong>Definition</strong></th></tr>
+<tr><td>SFRT</td><td>Safety Function Response Time</td></tr>
+<tr><td>WCDTi</td><td>Worst Case Delay Time of entity i</td></tr>
+<tr><td>WDTimei</td><td>Watchdog Time of entity i. See 5.5 PROFIsafe Watchdog Time.</td></tr>
+</table>
+</div>
 
 Adding the worst case delay times to the components of the safety system gives the total worst case delay time, as stated in Table 15.
 
@@ -171,9 +187,12 @@ Adding the worst case delay times to the components of the safety system gives t
 
 **Table 15: Time Parameters**
 
-|**Device**|**Worst case delay time**|**Watchdog time**|
-|---|---|---|
-|The complete AC drive system|120 ms|Recommended 250 ms or more|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Device</strong></th><th><strong>Worst case delay time</strong></th><th><strong>Watchdog time</strong></th></tr>
+<tr><td>The complete AC drive system</td><td>120 ms</td><td>Recommended 250 ms or more</td></tr>
+</table>
+</div>
 
 ## 5.7 PROFIdrive on PROFIsafe
 
@@ -185,14 +204,17 @@ Byte 0 is PROFIdrive on PROFIsafe-specific and byte 1 is vendor-specific.
 
 **Table 16: PROFIsafe Control Word**
 
-|**Byte**|**Bit**|**Name**|**Additional information**|
-|---|---|---|---|
-|Byte 0|0|STO|–|
-||1|SS1_INSTANCE_1|–|
-||2–6|Not supported|Bits that are not supported are set to 0.|
-||7|INTERNAL_EVENT_ACK|–|
-|Byte 1|0|ACK_SAFETY|–|
-||1–7|Not supported|Bits that are not supported are set to 0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Byte</strong></th><th><strong>Bit</strong></th><th><strong>Name</strong></th><th><strong>Additional information</strong></th></tr>
+<tr><td rowspan="4">Byte 0</td><td>0</td><td>STO</td><td>–</td></tr>
+<tr><td>1</td><td>SS1_INSTANCE_1</td><td>–</td></tr>
+<tr><td>2–6</td><td>Not supported</td><td>Bits that are not supported are set to 0.</td></tr>
+<tr><td>7</td><td>INTERNAL_EVENT_ACK</td><td>–</td></tr>
+<tr><td rowspan="2">Byte 1</td><td>0</td><td>ACK_SAFETY</td><td>–</td></tr>
+<tr><td>1–7</td><td>Not supported</td><td>Bits that are not supported are set to 0.</td></tr>
+</table>
+</div>
 
 - Byte 0 Bit 0, STO
 
@@ -220,16 +242,19 @@ Byte 0 is PROFIdrive on PROFIsafe-specific and byte 1 is vendor-specific.
 
 **Table 17: PROFIsafe Status Word**
 
-|**Byte**|**Bit**|**Name**|**Additional information**|
-|---|---|---|---|
-|Byte 0|0|POWER_REMOVED|If STO is triggered by, for example, safe DI or by SS1<br>timer expired, this bit also indicates “active”.|
-||1|SS1_INSTANCE_1|If SS1 is triggered by, for example, safe DI, this bit also in-<br>dicates “active”.|
-||2–6|Not supported|Bits that are not supported are set to 0.|
-||7|INTERNAL_EVENT|–|
-|Byte 1|0|SAFETY_EVENT|–|
-||1–2|Not supported|Bits that are not supported are set to 0.|
-||3|SAFE_INPUT|State of terminals X33 for Safe Input|
-||4–7|Not supported|Bits that are not supported are set to 0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Byte</strong></th><th><strong>Bit</strong></th><th><strong>Name</strong></th><th><strong>Additional information</strong></th></tr>
+<tr><td rowspan="4">Byte 0</td><td>0</td><td>POWER_REMOVED</td><td>If STO is triggered by, for example, safe DI or by SS1 timer expired, this bit also indicates “active”.</td></tr>
+<tr><td>1</td><td>SS1_INSTANCE_1</td><td>If SS1 is triggered by, for example, safe DI, this bit also in-dicates “active”.</td></tr>
+<tr><td>2–6</td><td>Not supported</td><td>Bits that are not supported are set to 0.</td></tr>
+<tr><td>7</td><td>INTERNAL_EVENT</td><td>–</td></tr>
+<tr><td rowspan="4">Byte 1</td><td>0</td><td>SAFETY_EVENT</td><td>–</td></tr>
+<tr><td>1–2</td><td>Not supported</td><td>Bits that are not supported are set to 0.</td></tr>
+<tr><td>3</td><td>SAFE_INPUT</td><td>State of terminals X33 for Safe Input</td></tr>
+<tr><td>4–7</td><td>Not supported</td><td>Bits that are not supported are set to 0.</td></tr>
+</table>
+</div>
 
 - Byte 0 Bit 0, STO
 

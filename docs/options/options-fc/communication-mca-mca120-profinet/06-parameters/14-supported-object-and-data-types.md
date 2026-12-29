@@ -2,17 +2,20 @@
 
 **Table 35: Supported Data Types**
 
-|**Data type**|**Short name**|**Description**|**Data type 2**|
-|---|---|---|---|
-|3|12|Integer 16|Int16|
-|4|14|Integer 32|Int32|
-|5|–|Unsigned 8|Uint8|
-|6|O2|Unsigned 16|Uint16|
-|7|O4|Unsigned 32|Uint32|
-|9|–|Visible string|VisStr|
-|10|–|Byte string|–|
-|33|N2|Standardized value (16 bit)|N2|
-|35|V2|Bit sequence|V2|
-|54|–|Time difference without date in-<br>dication|TimD|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Data type</strong></th><th><strong>Short name</strong></th><th><strong>Description</strong></th><th><strong>Data type 2</strong></th></tr>
+<tr><td>3</td><td>12</td><td>Integer 16</td><td>Int16</td></tr>
+<tr><td>4</td><td>14</td><td>Integer 32</td><td>Int32</td></tr>
+<tr><td>5</td><td>–</td><td>Unsigned 8</td><td>Uint8</td></tr>
+<tr><td>6</td><td>O2</td><td>Unsigned 16</td><td>Uint16</td></tr>
+<tr><td>7</td><td>O4</td><td>Unsigned 32</td><td>Uint32</td></tr>
+<tr><td>9</td><td>–</td><td>Visible string</td><td>VisStr</td></tr>
+<tr><td>10</td><td>–</td><td>Byte string</td><td>–</td></tr>
+<tr><td>33</td><td>N2</td><td>Standardized value (16 bit)</td><td>N2</td></tr>
+<tr><td>35</td><td>V2</td><td>Bit sequence</td><td>V2</td></tr>
+<tr><td>54</td><td>–</td><td>Time difference without date in-dication</td><td>TimD</td></tr>
+</table>
+</div>
 
 <span id="page-100"></span>

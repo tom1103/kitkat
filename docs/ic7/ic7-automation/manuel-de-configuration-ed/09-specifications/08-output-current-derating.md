@@ -96,8 +96,11 @@ The dU/dt Filter can be used without derating up to 70 Hz. For output frequencie
 
 <span id="page-178"></span>
 
-|A<br>Allowed current|B<br>Output frequency|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Allowed current</td><td>B</td><td>Output frequency</td></tr>
+</table>
+</div>
 
 Maximum motor cable length depends mainly on switching frequency, DC-link voltage, and motor cable setup. In nominal conditions, the maximum motor cable length is 150 m (492 ft). The motor cable length is based on the maximum number of cables for each frame. For example, the limits for a 590 A filter are based on 3 parallel cables, and for an 880 A filter on 4 parallel cables. The default motor cable operating capacitance is 0.75 nF/m. If another cable type is used, or the number of cables connected in parallel does not match the recommendations, the maximum motor cable length must be derated so that the maximum total motor cable capacitance is not exceeded.
 

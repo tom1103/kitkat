@@ -26,24 +26,30 @@ The 2 parameters to configure are 6.10.2.3 Security Event Log IP and 6.10.2.4 Se
 
 **Table 9: Audit Log Configuration Parameters**
 
-|**Index**|**Parameter name**|**Default**|**Minimum**|**Maximum**|**Description**|
-|---|---|---|---|---|---|
-|6.10.2.3|Security Event Log IP|–|–|–|IP address of the server to<br>which the security event is sent<br>and logged.|
-|6.10.2.4|Security Event Log Port|6514|0|65535|Server port used for security<br>event log transmission.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Default</strong></th><th><strong>Minimum</strong></th><th><strong>Maximum</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>6.10.2.3</td><td>Security Event Log IP</td><td>–</td><td>–</td><td>–</td><td>IP address of the server to which the security event is sent and logged.</td></tr>
+<tr><td>6.10.2.4</td><td>Security Event Log Port</td><td>6514</td><td>0</td><td>65535</td><td>Server port used for security event log transmission.</td></tr>
+</table>
+</div>
 
 Ensure that firewall rules or other network restrictions allow the selected connection.
 
 **Table 10: Examples of Audit Log Events**
 
-|**Service**|**Events**|
-|---|---|
-|Node commission|Node commissioning failed.|
-||Node commissioning is complete.|
-|Firmware Update|Software update failed.|
-||Software update completed successfully.|
-|Backup and Restore|Restore completed partially.|
-||Restore completed successfully.|
-||Restore operation failed.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Service</strong></th><th><strong>Events</strong></th></tr>
+<tr><td rowspan="2">Node commission</td><td>Node commissioning failed.</td></tr>
+<tr><td>Node commissioning is complete.</td></tr>
+<tr><td rowspan="2">Firmware Update</td><td>Software update failed.</td></tr>
+<tr><td>Software update completed successfully.</td></tr>
+<tr><td rowspan="3">Backup and Restore</td><td>Restore completed partially.</td></tr>
+<tr><td>Restore completed successfully.</td></tr>
+<tr><td>Restore operation failed.</td></tr>
+</table>
+</div>
 
 <span id="page-41"></span>
 

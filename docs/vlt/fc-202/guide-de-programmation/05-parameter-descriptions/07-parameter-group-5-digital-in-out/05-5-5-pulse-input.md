@@ -4,10 +4,13 @@ The pulse input parameters are used to define an appropriate window for the impu
 
 ## 5-50 Term. 29 Low Frequency
 
-|**Default value:**|100 Hz|**Parameter type:**|Range, 0 – 110000 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100 Hz</td><td><strong>Parameter type:</strong></td><td>Range, 0 – 110000 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the low frequency limit corresponding to the low motor shaft speed (that is low reference value) in parameter _5-52 Term. 29 Low Ref./Feedb. Value_ . Refer to the illustration below.
 
@@ -17,9 +20,12 @@ Enter the low frequency limit corresponding to the low motor shaft speed (that i
 
 ## 5-51 Term. 29 High Frequency
 
-|**Default value:**|100 Hz|**Parameter type:**|Range, 0 – 110000 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100 Hz</td><td><strong>Parameter type:</strong></td><td>Range, 0 – 110000 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+</table>
+</div>
 
 <span id="page-178"></span>
 
@@ -29,50 +35,61 @@ Enter the high frequency limit corresponding to the high motor shaft speed (that
 
 ## 5-52 Term. 29 Low Ref./Feedb. Value
 
-|**Default value:**|0 ReferenceFeedbackUnit|**Parameter type:**|Range, -999999.999 -|
-|---|---|---|---|
-||||999999.999 Reference-|
-||||FeedbackUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ReferenceFeedbackUnit</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999 -999999.999 Reference-FeedbackUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the low reference value limit for the motor shaft speed [RPM]. This is also the lowest feedback value, see also parameter 5-57 Term. 33 Low Ref./Feedb. Value. Set terminal 29 to digital input (parameter 5-02 Terminal 29 Mode = [0] Input (default) and parameter 5-13 Terminal 29 Digital Input = applicable value).
 
 ## 5-53 Term. 29 High Ref./Feedb. Value
 
-|**Default value:**|100 ReferenceFeedbackUnit|**Parameter type:**|Range, -999999.999|
-|---|---|---|---|
-||||- 999999.999|
-||||ReferenceFeedbackUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100 ReferenceFeedbackUnit</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999<br>- 999999.999 ReferenceFeedbackUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the high reference value [RPM] for the motor shaft speed and the high feedback value, see also parameter 5-58 Term. 33 High Ref./ Feedb. Value. Select terminal 29 as a digital input (parameter 5-02 Terminal 29 Mode = [0] Input (default) and parameter 5-13 Terminal 29 Digital Input = applicable value).
 
 ## 5-54 Pulse Filter Time Constant #29
 
-|**Default value:**|100 ms|**Parameter type:**|Range, 5 - 1000 ms|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100 ms</td><td><strong>Parameter type:</strong></td><td>Range, 5 - 1000 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Enter the pulse filter time constant. The pulse filter dampens oscillations of the feedback signal. If there is much noise in the system this is an advantage. A high time constant value results in better dampening but also increases the time delay through the filter.
 
 ## 5-55 Term. 33 Low Frequency
 
-|**Default value:**|100 Hz|**Parameter type:**|Range, 0 - 110000 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100 Hz</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 110000 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the low frequency corresponding to the low motor shaft speed (that is low reference value) in parameter 5-57 Term. 33 Low Ref./ Feedb. Value.
 
 ## 5-56 Term. 33 High Frequency
 
-|**Default value:**|100 Hz|**Parameter type:**|Range, 0 - 110000 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100 Hz</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 110000 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-179"></span>
 
@@ -80,32 +97,37 @@ Enter the high frequency corresponding to the high motor shaft speed (that is hi
 
 ## 5-57 Term. 33 Low Ref./Feedb. Value
 
-|**Default value:**|0 ReferenceFeedbackUnit|**Parameter type:**|Range, -999999.999|
-|---|---|---|---|
-||||- 999999.999|
-||||ReferenceFeedbackUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ReferenceFeedbackUnit</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999<br>- 999999.999 ReferenceFeedbackUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the low reference value [RPM] for the motor shaft speed. This is also the low feedback value, see also parameter 5-52 Term. 29 Low Ref./Feedb. Value.
 
 ## 5-58 Term. 33 High Ref./Feedb. Value
 
-|**Default value:**|100 ReferenceFeedbackUnit|**Parameter type:**|Range, -999999.999|
-|---|---|---|---|
-||||- 999999.999|
-||||ReferenceFeedbackUnit|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100 ReferenceFeedbackUnit</td><td><strong>Parameter type:</strong></td><td>Range, -999999.999<br>- 999999.999 ReferenceFeedbackUnit</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the high reference value [RPM] for the motor shaft speed. See also parameter 5-53 Term. 29 High Ref./Feedb. Value.
 
 ## 5-59 Pulse Filter Time Constant #33
 
-|**Default value:**|100 ms|**Parameter type:**|Range, 5 - 1000 ms|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-3|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100 ms</td><td><strong>Parameter type:</strong></td><td>Range, 5 - 1000 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter cannot be adjusted while the motor is running.
 

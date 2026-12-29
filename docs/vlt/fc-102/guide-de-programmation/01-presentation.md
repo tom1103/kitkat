@@ -24,9 +24,12 @@ Ce guide est régulièrement révisé et mis à jour. Toutes les suggestions d�
 
 L’original de ce guide a été rédigé en anglais.
 
-|**Version**|**Remarques**|**Version logicielle**|
-|---|---|---|
-|AU430028034214, version 02|Dernière mise à jour de la version logicielle|7.61|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarques</strong></th><th><strong>Version logicielle</strong></th></tr>
+<tr><td>AU430028034214, version 02</td><td>Dernière mise à jour de la version logicielle</td><td>7.61</td></tr>
+</table>
+</div>
 
 ## 1.4 Homologations et certifications
 

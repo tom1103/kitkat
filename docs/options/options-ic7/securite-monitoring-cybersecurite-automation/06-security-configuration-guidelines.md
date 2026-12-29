@@ -78,30 +78,36 @@ There is a Service Access service on TCP port 23 that can be used for debugging 
 
 **Table 11: List of Services, Ports, and Interfaces**
 
-|**Service/port/interface**|**Ports**|**Default setting**|**Can be disabled**|
-|---|---|---|---|
-|DHCP|UDP 67, 68|Disabled (Enabled with EIP)|Yes|
-|Audit Log (Syslog)|TCP 6514|Disabled|Yes|
-|DNS|UDP 53|Disabled|Yes|
-|NTP|UDP 123|Disabled|Yes|
-|SNMP v2|UDP 161|Enabled|Yes|
-|Device Recovery (netboot)<sup>(1)</sup>|TCP 30201, UDP 9951|Enabled|No|
-|HMI|TCP/TLS 2021|Enabled|No|
-|ARP|–|Enabled|No|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Service/port/interface</strong></th><th><strong>Ports</strong></th><th><strong>Default setting</strong></th><th><strong>Can be disabled</strong></th></tr>
+<tr><td>DHCP</td><td>UDP 67, 68</td><td>Disabled (Enabled with EIP)</td><td>Yes</td></tr>
+<tr><td>Audit Log (Syslog)</td><td>TCP 6514</td><td>Disabled</td><td>Yes</td></tr>
+<tr><td>DNS</td><td>UDP 53</td><td>Disabled</td><td>Yes</td></tr>
+<tr><td>NTP</td><td>UDP 123</td><td>Disabled</td><td>Yes</td></tr>
+<tr><td>SNMP v2</td><td>UDP 161</td><td>Enabled</td><td>Yes</td></tr>
+<tr><td>Device Recovery (netboot)<sup>(1)</sup></td><td>TCP 30201, UDP 9951</td><td>Enabled</td><td>No</td></tr>
+<tr><td>HMI</td><td>TCP/TLS 2021</td><td>Enabled</td><td>No</td></tr>
+<tr><td>ARP</td><td>–</td><td>Enabled</td><td>No</td></tr>
+</table>
+</div>
 
 <span id="page-57"></span>
 
 **Table 11: List of Services, Ports, and Interfaces  -** (continued)
 
-|**Service/port/interface**|**Ports**|**Default setting**|**Can be disabled**|
-|---|---|---|---|
-|ICMP|–|Enabled|No|
-|IGMP|–|Enabled|No|
-|LLDP|–|Enabled|No|
-|mDNS|–|Enabled|No|
-|Fieldbus protocol on X1, X2|–|Enabled|No|
-|Physical Ports X0, X1, X2|–|Enabled|Yes|
-|Control Panel serial port|–|Enabled|No|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Service/port/interface</strong></th><th><strong>Ports</strong></th><th><strong>Default setting</strong></th><th><strong>Can be disabled</strong></th></tr>
+<tr><td>ICMP</td><td>–</td><td>Enabled</td><td>No</td></tr>
+<tr><td>IGMP</td><td>–</td><td>Enabled</td><td>No</td></tr>
+<tr><td>LLDP</td><td>–</td><td>Enabled</td><td>No</td></tr>
+<tr><td>mDNS</td><td>–</td><td>Enabled</td><td>No</td></tr>
+<tr><td>Fieldbus protocol on X1, X2</td><td>–</td><td>Enabled</td><td>No</td></tr>
+<tr><td>Physical Ports X0, X1, X2</td><td>–</td><td>Enabled</td><td>Yes</td></tr>
+<tr><td>Control Panel serial port</td><td>–</td><td>Enabled</td><td>No</td></tr>
+</table>
+</div>
 
 _1) Netboot is only active during boot-up, it is not active when the drive firmware is running._
 

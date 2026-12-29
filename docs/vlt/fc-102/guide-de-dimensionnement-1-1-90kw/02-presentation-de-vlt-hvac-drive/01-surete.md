@@ -52,15 +52,17 @@ Veiller également à déconnecter d'autres entrées de tension comme l'alimenta
 
 **Les condensateurs du circuit intermédiaire du restent chargés après que l'alimentation a été déconnectée. Pour éviter tout risque d'électrocution, déconnecter le du secteur avant de commencer l'entretien. Attendre au moins pendant le temps indiqué ci-dessous avant de procéder à l'entretien du variateur de fréquence :**
 
-|**Tension [V]**<br>**Temps d'attente**|**min. (minutes)**|
-|---|---|
-|**4**|**15**|
-|200-240<br>1,1-3,7 kW|5,5-45 kW|
-|380-480<br>1,1-7,5 kW|11-90 kW|
-|525-600<br>1,1-7,5 kW|11-90 kW|
-|525-690|11-90 kW|
-|Noter que le circuit intermédiaire peut être|soumis à une haute|
-|tension même si les voyants sont éteints.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Tension [V]</strong></th><th colspan="2"><strong>Temps d'attente min. (minutes)</strong></th></tr>
+<tr><td><strong>4</strong></td><td><strong>15</strong></td></tr>
+<tr><td>200-240</td><td>1,1-3,7 kW</td><td>5,5-45 kW</td></tr>
+<tr><td>380-480</td><td>1,1-7,5 kW</td><td>11-90 kW</td></tr>
+<tr><td>525-600</td><td>1,1-7,5 kW</td><td>11-90 kW</td></tr>
+<tr><td>525-690</td><td></td><td>11-90 kW</td></tr>
+<tr><td colspan="3">Noter que le circuit intermédiaire peut être soumis à une haute tension même si les voyants sont éteints.</td></tr>
+</table>
+</div>
 
 **Tableau 2.1 Temps de décharge**
 

@@ -4,48 +4,63 @@
 
 ### 8-01 Control Site
 
-|**Default value:**|[0] Digital and ctrl. word|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Digital and ctrl. word</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The setting in this parameter overrides the settings in parameter 8-50 Coasting Select to parameter 8-56 Preset Reference Select.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Digital and ctrl.word|Use both digital input and control word.|
-|[1]|Digital only|Use digital inputs only.|
-|[2]|Controlword only|Use control word only.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Digital and ctrl.word</td><td>Use both digital input and control word.</td></tr>
+<tr><td>[1]</td><td>Digital only</td><td>Use digital inputs only.</td></tr>
+<tr><td>[2]</td><td>Controlword only</td><td>Use control word only.</td></tr>
+</table>
+</div>
 
 ### 8-02 Control Word Source
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter cannot be adjusted while the motor is running.
 
 Select the source of the control word: 1 of 2 serial interfaces or 4 installed options. During initial power-up, the drive automatically sets this parameter to [3] Option A if it detects a valid fieldbus option installed in slot A. When the option is removed, the drive detects a configuration change, sets parameter 8-02 Control Word Source to default setting [1] FC port, and trips. If an option is installed after initial power-up, the setting of parameter 8-02 Control Word Source does not change, but the drive trips and shows: _Alarm 67, Option Changed_ . When retrofitting a bus option into a drive that did not have a bus option installed earlier, change the control to bus-based. This change is required for safety reasons to avoid an unintended change.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|None|Control via serial communication is disabled.|
-|[1]|FC port||
-|[2]|USB port|Control via USB on the control card.|
-|[3]|Option A|Control via option A.|
-|[4]|Option B|Control via option B.|
-|[5]|Option C0|Control via option C.|
-|[6]|Option C1|Control via option D.|
-|[30]|External can|Internal|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>None</td><td>Control via serial communication is disabled.</td></tr>
+<tr><td>[1]</td><td>FC port</td><td></td></tr>
+<tr><td>[2]</td><td>USB port</td><td>Control via USB on the control card.</td></tr>
+<tr><td>[3]</td><td>Option A</td><td>Control via option A.</td></tr>
+<tr><td>[4]</td><td>Option B</td><td>Control via option B.</td></tr>
+<tr><td>[5]</td><td>Option C0</td><td>Control via option C.</td></tr>
+<tr><td>[6]</td><td>Option C1</td><td>Control via option D.</td></tr>
+<tr><td>[30]</td><td>External can</td><td>Internal</td></tr>
+</table>
+</div>
 
 ![](../_img/p0212-12.png){width=362px}
 
 ### 8-03 Control Word Timeout Time
 
-|**Default value:**|Size related|**Parameter type:**|Range,|1 - 18000 s|
-|---|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|-1||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 18000 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+</table>
+</div>
 
 ![](../_img/p0212-15.png){width=701px}
 
@@ -57,10 +72,13 @@ Enter the maximum time expected to pass between the reception of 2 consecutive t
 
 ### 8-04 Control Word Timeout Function
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the timeout function. The timeout function activates when the control word and reference fails to be updated within the time period specified in parameter 8-03 Control Word Timeout Time.
 
@@ -70,27 +88,30 @@ To change the setup after a timeout, configure as follows:
 
 **2.** Select the relevant link in parameter 0-12 This Set-up Linked to.
 
-|**Option**|**Name**|**Description**|||
-|---|---|---|---|---|
-|[0]*|Off|Resumes control via fieldbus (fieldbus or standard), using the<br>most recent control word.|||
-|[1]|Freeze output|Freezes output frequency until communication resumes.|||
-|[2]|Stop|Stops with auto restart when communication resumes.|||
-|[3]|Jogging|Runs the motor at jog frequency until communication resumes.|||
-|[4]|Max. speed|Runs the motor at maximum frequency until communication<br>resumes.|||
-|[5]|Stop and trip|Stops the motor, then resets the drive to restart:<br>l<br>l<br>l|Via the fieldbus.<br>Via [ Reset ].<br>Via a digital input.||
-|[7]|Select setup 1|Changes the setup after a control word timeout. If communication<br>resumes after a timeout, parameter 8-05 End-of-Timeout Function<br>either resumes the setup used before the timeout, or retains the<br>setup endorsed by the timeout function.|||
-|[8]|Select setup 2|See [7] Select set-up 1 .|||
-|[9]|Select setup 3|See [7] Select set-up 1 .|||
-|[10]|Select setup 4|See [7] Select set-up 1 .|||
-|[20]|N2 Override release||||
-|[27]|Forced stop and trip||||
-|[30]|Warning only||||
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]*|Off|Resumes control via fieldbus (fieldbus or standard), using the<br>most recent control word.||
+|[1]|Freeze output|Freezes output frequency until communication resumes.||
+|[2]|Stop|Stops with auto restart when communication resumes.||
+|[3]|Jogging|Runs the motor at jog frequency until communication resumes.||
+|[4]|Max. speed|Runs the motor at maximum frequency until communication<br>resumes.||
+|[5]|Stop and trip|Stops the motor, then resets the drive to restart:<br>l<br>l<br>l|Via the fieldbus.<br>Via [ Reset ].<br>Via a digital input.|
+|[7]|Select setup 1|Changes the setup after a control word timeout. If communication<br>resumes after a timeout, parameter 8-05 End-of-Timeout Function<br>either resumes the setup used before the timeout, or retains the<br>setup endorsed by the timeout function.||
+|[8]|Select setup 2|See [7] Select set-up 1 .||
+|[9]|Select setup 3|See [7] Select set-up 1 .||
+|[10]|Select setup 4|See [7] Select set-up 1 .||
+|[20]|N2 Override release|||
+|[27]|Forced stop and trip|||
+|[30]|Warning only|||
 
 ### 8-05 End-of-Timeout Function
 
-|**Default value:**|[1] Resume set-up|**Parameter type:**||Option|
-|---|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**||–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Resume set-up</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-214"></span>
 
@@ -104,17 +125,23 @@ Select the action after receiving a valid control word following a timeout. This
 
 - [10] Setup 4
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]|Hold set-up|Retains the setup selected in parameter 8-04 Control Word<br>Timeout Function and shows a warning until parameter 8-06 Reset<br>Control Word Timeout toggles. Then the drive resumes its original<br>setup.||
-|[1]*|Resume setup|Resumes the setup that was active before the timeout.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Hold set-up</td><td>Retains the setup selected in parameter 8-04 Control Word Timeout Function and shows a warning until parameter 8-06 Reset Control Word Timeout toggles. Then the drive resumes its original setup.</td></tr>
+<tr><td>[1]*</td><td>Resume setup</td><td>Resumes the setup that was active before the timeout.</td></tr>
+</table>
+</div>
 
 ### 8-06 Reset Control Word Timeout
 
-|**Default value:**|[0] Do not reset|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Do not reset</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter is active only when [0] Hold set-up has been selected in parameter 8-05 End-of-Timeout Function.
 
@@ -122,350 +149,410 @@ This parameter is active only when [0] Hold set-up has been selected in paramete
 
 ### 8-07 Diagnosis Trigger
 
-|**Default value:**|[0] Disable|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Disable</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0214-13.png){width=362px}
 
 This parameter has no function for DeviceNet.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Disable||
-|[1]|Trigger on alarms||
-|[2]|Trigger alarm/warn.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disable</td><td></td></tr>
+<tr><td>[1]</td><td>Trigger on alarms</td><td></td></tr>
+<tr><td>[2]</td><td>Trigger alarm/warn.</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0214-16.png){width=362px}
 
 ### 8-08 Readout Filtering
 
-|**Default value:**<br>–|**Parameter type:**|Option, Array [1]|
-|---|---|---|
-|**Setup:**<br>All setups|**Conversion index:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [1]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0214-19.png){width=701px}
 
 <span id="page-215"></span>
 
-|**Data type:**|Uint8|**Change during operation:**||True|
-|---|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Use this function if the speed feedback value readouts on the fieldbus fluctuate. Select [1] Motor Data LP-Filter if the function is required. A power cycle is required for changes to take effect.
 
-|**Option**|**Name**|**Description**|||
-|---|---|---|---|---|
-|[0]|Motor data Std-Filt.|Normal fieldbus readouts.|||
-|[1]|Motor data LP-Filter|Filtered fieldbus readouts of the following parameters:<br>l<br>l<br>l<br>l<br>l<br>l<br>l<br>l|Parameter 16-10 Power [kW]<br>Parameter 16-11 Power [hp]<br>Parameter 16-12 Motor Voltage<br>Parameter 16-14 Motor current<br>Parameter 16-16 Torque [Nm]<br>Parameter 16-17 Speed [RPM]<br>Parameter 16-22 Torque [%]<br>Parameter 16-25 Torque [Nm] High||
+|**Option**|**Name**|**Description**||
+|---|---|---|---|
+|[0]|Motor data Std-Filt.|Normal fieldbus readouts.||
+|[1]|Motor data LP-Filter|Filtered fieldbus readouts of the following parameters:<br>l<br>l<br>l<br>l<br>l<br>l<br>l<br>l|Parameter 16-10 Power [kW]<br>Parameter 16-11 Power [hp]<br>Parameter 16-12 Motor Voltage<br>Parameter 16-14 Motor current<br>Parameter 16-16 Torque [Nm]<br>Parameter 16-17 Speed [RPM]<br>Parameter 16-22 Torque [%]<br>Parameter 16-25 Torque [Nm] High|
 
 ### 8-09 Communication Charset
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0215-05.png){width=362px}
 
 Select the communication character set to be supported.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|ISO 8859-1||
-|[1]|ANSI X3.4||
-|[2]|UTF-8||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>ISO 8859-1</td><td></td></tr>
+<tr><td>[1]</td><td>ANSI X3.4</td><td></td></tr>
+<tr><td>[2]</td><td>UTF-8</td><td></td></tr>
+</table>
+</div>
 
 ## 5.10.2 8-1* Ctrl. Word Settings
 
 ### 8-10 Control Word Profile
 
-|**Default value:**|[0] FC profile|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] FC profile</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the interpretation of the control and status words corresponding to the installed fieldbus. Only the selections valid for the fieldbus installed in slot A are visible in the LCP display. For guidelines in selection of [0] FC profile and [1] PROFIdrive profile, refer to the productspecific design guide. For more guidelines in the selection of [1] PROFIdrive profile, refer to the installation guide for the installed fieldbus.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|FC profile||
-|[1]|PROFIdrive profile||
-|[5]|ODVA|Available only with VLT® DeviceNet MCA 104 and VLT® EtherNet/IP|
-|||MCA 121.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>FC profile</td><td></td></tr>
+<tr><td>[1]</td><td>PROFIdrive profile</td><td></td></tr>
+<tr><td>[5]</td><td>ODVA</td><td>Available only with VLT® DeviceNet MCA 104 and VLT® EtherNet/IP MCA 121.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0215-13.png){width=702px}
 
 <span id="page-216"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[7]|CANopen DSP 402||
-|[22]|PROFIdrive v4_2 profile||
-|[24]|VIK-NAMUR||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[7]</td><td>CANopen DSP 402</td><td></td></tr>
+<tr><td>[22]</td><td>PROFIdrive v4_2 profile</td><td></td></tr>
+<tr><td>[24]</td><td>VIK-NAMUR</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0216-02.png){width=362px}
 
 ### 8–13 Configurable Status Word STW
 
-|**Default value:**|[1] Profile default|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Profile default</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the interpretation of the control and status words corresponding to the installed fieldbus. Only the selections valid for the fieldbus installed in slot A are visible in the LCP display. For more guidelines in the selection of [1] PROFIdrive profile, refer to the installation guide for the installed fieldbus.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|No function|The input is always low.|
-|[1]*|Profile default|Dependent on the profile set in parameter8–10 Control Profile.|
-|[2]|Alarm 68 Only|The input goes high whenever_Alarm 68 Safe Stop Activated_is<br>active and goes low whenever_Alarm 68 Safe Stop Activated_is not<br>activated.|
-|[3]|Trip excl Alarm 68|Set if a trip occurs, unless alarm 68, Safe Torque Off is set to<br>execute the trip.|
-|[9]|Vir. master on ref.||
-|[10]|T18DI status|The bit indicates the status of terminal 18. 0 indicates that the<br>terminal is low. 1 indicates that the terminal is high.|
-|[11]|T19DI status|The bit indicates the status of terminal 19. 0 indicates that the<br>terminal is low. 1 indicates that the terminal is high.|
-|[12]|T27DI status|The bit indicates the status of terminal 27. 0 indicates that the<br>terminal is low. 1 indicates that the terminal is high.|
-|[13]|T29DI status|The bit indicates the status of terminal 29. 0 indicates that the<br>terminal is low. 1 indicates that the terminal is high.|
-|[14]|T32DI status|The bit indicates the status of terminal 32. 0 indicates that the<br>terminal is low. 1 indicates that the terminal is high.|
-|[15]|T33DI status|The bit indicates the status of terminal 33. 0 indicates that the<br>terminal is low. 1 indicates that the terminal is high.|
-|[16]|T37DI status|The input goes high whenever T37 has 0 V and goes low<br>whenever T37 has 24 V.|
-|[17]|X30/2 DI status||
-|[18]|X30/3 DI status||
-|[19]|X30/4 DI status||
-|[20]|CTW timeout toggle inverse||
-|[21]|Thermal warning|The thermal warning turns on when the temperature exceeds the|
-|||limit in the motor, drive, brake resistor, or thermistor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>No function</td><td>The input is always low.</td></tr>
+<tr><td>[1]*</td><td>Profile default</td><td>Dependent on the profile set in parameter 8–10 Control Profile.</td></tr>
+<tr><td>[2]</td><td>Alarm 68 Only</td><td>The input goes high whenever Alarm 68 Safe Stop Activated is active and goes low whenever Alarm 68 Safe Stop Activated is not activated.</td></tr>
+<tr><td>[3]</td><td>Trip excl Alarm 68</td><td>Set if a trip occurs, unless alarm 68, Safe Torque Off is set to execute the trip.</td></tr>
+<tr><td>[9]</td><td>Vir. master on ref.</td><td></td></tr>
+<tr><td>[10]</td><td>T18DI status</td><td>The bit indicates the status of terminal 18. 0 indicates that the terminal is low. 1 indicates that the terminal is high.</td></tr>
+<tr><td>[11]</td><td>T19DI status</td><td>The bit indicates the status of terminal 19. 0 indicates that the terminal is low. 1 indicates that the terminal is high.</td></tr>
+<tr><td>[12]</td><td>T27DI status</td><td>The bit indicates the status of terminal 27. 0 indicates that the terminal is low. 1 indicates that the terminal is high.</td></tr>
+<tr><td>[13]</td><td>T29DI status</td><td>The bit indicates the status of terminal 29. 0 indicates that the terminal is low. 1 indicates that the terminal is high.</td></tr>
+<tr><td>[14]</td><td>T32DI status</td><td>The bit indicates the status of terminal 32. 0 indicates that the terminal is low. 1 indicates that the terminal is high.</td></tr>
+<tr><td>[15]</td><td>T33DI status</td><td>The bit indicates the status of terminal 33. 0 indicates that the terminal is low. 1 indicates that the terminal is high.</td></tr>
+<tr><td>[16]</td><td>T37DI status</td><td>The input goes high whenever T37 has 0 V and goes low whenever T37 has 24 V.</td></tr>
+<tr><td>[17]</td><td>X30/2 DI status</td><td></td></tr>
+<tr><td>[18]</td><td>X30/3 DI status</td><td></td></tr>
+<tr><td>[19]</td><td>X30/4 DI status</td><td></td></tr>
+<tr><td>[20]</td><td>CTW timeout toggle inverse</td><td></td></tr>
+<tr><td>[21]</td><td>Thermal warning</td><td>The thermal warning turns on when the temperature exceeds the limit in the motor, drive, brake resistor, or thermistor.</td></tr>
+</table>
+</div>
 
 <span id="page-217"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[30]|Brake fault (IGBT)|Output is logic 1 when the brake IGBT is short-circuited. Use<br>this function to protect the drive if there is a fault on the brake<br>modules. Use the output/ relay to cut out the main voltage from<br>the drive.|
-|[40]|Out of ref range||
-|[54]|Running||
-|[59]|On reference||
-|[60]|Comparator 0|See parameter group13-1* Comparators. If comparator 0 is<br>evaluated as true, the output goes high. Otherwise, it is low.|
-|[61]|Comparator 1|See parameter group13-1* Comparators. If comparator 1 is<br>evaluated as true, the output goes high. Otherwise, it is low.|
-|[62]|Comparator 2|See parameter group13-1* Comparators. If comparator 2 is<br>evaluated as true, the output goes high. Otherwise, it is low.|
-|[63]|Comparator 3|See parameter group13-1* Comparators. If comparator 3 is<br>evaluated as true, the output goes high. Otherwise, it is low.|
-|[64]|Comparator 4|See parameter group13-1* Comparators. If comparator 4 is<br>evaluated as true, the output goes high. Otherwise, it is low.|
-|[65]|Comparator 5|See parameter group13-1* Comparators. If comparator 5 is<br>evaluated as true, the output goes high. Otherwise, it is low.|
-|[66]|Comparator 6|See parameter group13-1* Comparators. If comparator 6 is<br>evaluated as true, the output goes high. Otherwise, it is low.|
-|[67]|Comparator 7|See parameter group13-1* Comparators. If comparator 7 is<br>evaluated as true, the output goes high. Otherwise, it is low.|
-|[68]|Comparator 8|See parameter group13-1* Comparators. If comparator 8 is<br>evaluated as true, the output goes high. Otherwise, it is low.|
-|[69]|Comparator 9|See parameter group13-1* Comparators. If comparator 9 is<br>evaluated as true, the output goes high. Otherwise, it is low.|
-|[70]|Logic rule 0|See parameter group13-4* Logic Rules. If logic rule 0 is evaluated<br>as true, the output goes high. Otherwise, it is low.|
-|[71]|Logic rule 1|See parameter group13-4* Logic Rules. If logic rule 1 is evaluated<br>as true, the output goes high. Otherwise, it is low.|
-|[72]|Logic rule 2|See parameter group13-4* Logic Rules. If logic rule 2 is evaluated<br>as true, the output goes high. Otherwise, it is low.|
-|[73]|Logic rule 3|See parameter group13-4* Logic Rules. If logic rule 3 is evaluated<br>as true, the output goes high. Otherwise, it is low.|
-|[74]|Logic rule 4|See parameter group13-4* Logic Rules. If logic rule 4 is evaluated<br>as true, the output goes high. Otherwise, it is low.|
-|[75]|Logic rule 5|See parameter group13-4* Logic Rules. If logic rule 5 is evaluated<br>as true, the output goes high. Otherwise, it is low.|
-|[76]|Logic rule 6|See parameter group13-4* Logic Rules. If logic rule 6 is evaluated<br>as true, the output goes high. Otherwise, it is low.|
-|[77]|Logic rule 7|See parameter group13-4* Logic Rules. If logic rule 7 is evaluated<br>as true, the output goes high. Otherwise, it is low.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[30]</td><td>Brake fault (IGBT)</td><td>Output is logic 1 when the brake IGBT is short-circuited. Use<br>this function to protect the drive if there is a fault on the brake modules. Use the output/ relay to cut out the main voltage from the drive.</td></tr>
+<tr><td>[40]</td><td>Out of ref range</td><td></td></tr>
+<tr><td>[54]</td><td>Running</td><td></td></tr>
+<tr><td>[59]</td><td>On reference</td><td></td></tr>
+<tr><td>[60]</td><td>Comparator 0</td><td>See parameter group 13-1* Comparators. If comparator 0 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[61]</td><td>Comparator 1</td><td>See parameter group 13-1* Comparators. If comparator 1 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[62]</td><td>Comparator 2</td><td>See parameter group 13-1* Comparators. If comparator 2 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[63]</td><td>Comparator 3</td><td>See parameter group 13-1* Comparators. If comparator 3 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[64]</td><td>Comparator 4</td><td>See parameter group 13-1* Comparators. If comparator 4 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[65]</td><td>Comparator 5</td><td>See parameter group 13-1* Comparators. If comparator 5 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[66]</td><td>Comparator 6</td><td>See parameter group 13-1* Comparators. If comparator 6 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[67]</td><td>Comparator 7</td><td>See parameter group 13-1* Comparators. If comparator 7 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[68]</td><td>Comparator 8</td><td>See parameter group 13-1* Comparators. If comparator 8 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[69]</td><td>Comparator 9</td><td>See parameter group 13-1* Comparators. If comparator 9 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[70]</td><td>Logic rule 0</td><td>See parameter group 13-4* Logic Rules. If logic rule 0 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[71]</td><td>Logic rule 1</td><td>See parameter group 13-4* Logic Rules. If logic rule 1 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[72]</td><td>Logic rule 2</td><td>See parameter group 13-4* Logic Rules. If logic rule 2 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[73]</td><td>Logic rule 3</td><td>See parameter group 13-4* Logic Rules. If logic rule 3 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[74]</td><td>Logic rule 4</td><td>See parameter group 13-4* Logic Rules. If logic rule 4 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[75]</td><td>Logic rule 5</td><td>See parameter group 13-4* Logic Rules. If logic rule 5 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[76]</td><td>Logic rule 6</td><td>See parameter group 13-4* Logic Rules. If logic rule 6 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[77]</td><td>Logic rule 7</td><td>See parameter group 13-4* Logic Rules. If logic rule 7 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+</table>
+</div>
 
 <span id="page-218"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[78]|Logic rule 8|See parameter group13-4* Logic Rules. If logic rule 8 is evaluated<br>as true, the output goes high. Otherwise, it is low.|
-|[79]|Logic rule 9|See parameter group13-4* Logic Rules. If logic rule 8 is evaluated<br>as true, the output goes high. Otherwise, it is low.|
-|[80]|SL digital out A|See parameter13-52 SL Controller Action. The output goes high<br>whenever the smart logic action[38] Set digital out A highis<br>executed. The output goes low whenever the smart logic action<br>[32] Set digital out A lowis executed.|
-|[81]|SL digital out B|See parameter13-52 SL Controller Action. The output goes high<br>whenever the smart logic action[39] Set digital out B highis<br>executed. The output goes low whenever the smart logic action<br>[33] Set digital out B lowis executed.|
-|[82]|SL digital out C|See parameter13-52 SL Controller Action. The output goes high<br>whenever the smart logic action[40] Set digital out C highis<br>executed. The output goes low whenever the smart logic action<br>[34] Set digital out C lowis executed.|
-|[83]|SL digital out D|See parameter13-52 SL Controller Action. The output goes high<br>whenever the smart logic action[41] Set digital out D highis<br>executed. The output goes low whenever the smart logic action<br>[35] Set digital out Dlow is executed.|
-|[84]|SL digital out E|See parameter13-52 SL Controller Action. The output goes high<br>whenever the smart logic action[42] Set digital out E highis<br>executed. The output goes low whenever the smart logic action<br>[36] Set digital out E lowis executed.|
-|[85]|SL digital out F|See parameter13-52 SL Controller Action. The output goes high<br>whenever the smart logic action[43] Set digital out F highis<br>executed. The output goes low whenever the smart logic action|
-|||[37] Set digital out Flow is executed.|
-|[86]|ATEX ETR cur. alarm||
-|[87]|ATEX ETR freq. alarm||
-|[88]|ATEX ETR cur. warning||
-|[89]|ATEX ETR freq. warning||
-|[121]|Cavitation||
-|[122]|Cavitation S2||
-|[123]|Cavitation thld at min/max||
-|[181]|Prev. maintenance||
-|[182]|Deragging||
-|[183]|Port/pre lube||
-|[190]|No-flow||
-|[191]|Dry pump||
-|[192]|End of curve||
-|[193]|Sleep mode||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[78]</td><td>Logic rule 8</td><td>See parameter group 13-4* Logic Rules. If logic rule 8 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[79]</td><td>Logic rule 9</td><td>See parameter group 13-4* Logic Rules. If logic rule 8 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
+<tr><td>[80]</td><td>SL digital out A</td><td>See parameter 13-52 SL Controller Action. The output goes high whenever the smart logic action [38] Set digital out A high is executed. The output goes low whenever the smart logic action [32] Set digital out A low is executed.</td></tr>
+<tr><td>[81]</td><td>SL digital out B</td><td>See parameter 13-52 SL Controller Action. The output goes high whenever the smart logic action [39] Set digital out B high is executed. The output goes low whenever the smart logic action [33] Set digital out B low is executed.</td></tr>
+<tr><td>[82]</td><td>SL digital out C</td><td>See parameter 13-52 SL Controller Action. The output goes high whenever the smart logic action [40] Set digital out C high is executed. The output goes low whenever the smart logic action [34] Set digital out C low is executed.</td></tr>
+<tr><td>[83]</td><td>SL digital out D</td><td>See parameter 13-52 SL Controller Action. The output goes high whenever the smart logic action [41] Set digital out D high is executed. The output goes low whenever the smart logic action [35] Set digital out D low is executed.</td></tr>
+<tr><td>[84]</td><td>SL digital out E</td><td>See parameter 13-52 SL Controller Action. The output goes high whenever the smart logic action [42] Set digital out E high is executed. The output goes low whenever the smart logic action [36] Set digital out E low is executed.</td></tr>
+<tr><td>[85]</td><td>SL digital out F</td><td>See parameter 13-52 SL Controller Action. The output goes high whenever the smart logic action [43] Set digital out F high is executed. The output goes low whenever the smart logic action [37] Set digital out F low is executed.</td></tr>
+<tr><td>[86]</td><td>ATEX ETR cur. alarm</td><td></td></tr>
+<tr><td>[87]</td><td>ATEX ETR freq. alarm</td><td></td></tr>
+<tr><td>[88]</td><td>ATEX ETR cur. warning</td><td></td></tr>
+<tr><td>[89]</td><td>ATEX ETR freq. warning</td><td></td></tr>
+<tr><td>[121]</td><td>Cavitation</td><td></td></tr>
+<tr><td>[122]</td><td>Cavitation S2</td><td></td></tr>
+<tr><td>[123]</td><td>Cavitation thld at min/max</td><td></td></tr>
+<tr><td>[181]</td><td>Prev. maintenance</td><td></td></tr>
+<tr><td>[182]</td><td>Deragging</td><td></td></tr>
+<tr><td>[183]</td><td>Port/pre lube</td><td></td></tr>
+<tr><td>[190]</td><td>No-flow</td><td></td></tr>
+<tr><td>[191]</td><td>Dry pump</td><td></td></tr>
+<tr><td>[192]</td><td>End of curve</td><td></td></tr>
+<tr><td>[193]</td><td>Sleep mode</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-219"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[194]|Broken belt|||
-|[196]|Emcy mode is active|||
-|[197]|Emcy mode was active|||
-|[198]|Emcy mode limits|||
-|[199]|Pipe filling|||
-|[200]|User defined alerts|||
-|[234]|Emcy M. OPR unexpected|||
-|[254]|Testing emcy mode|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[194]</td><td>Broken belt</td><td></td></tr>
+<tr><td>[196]</td><td>Emcy mode is active</td><td></td></tr>
+<tr><td>[197]</td><td>Emcy mode was active</td><td></td></tr>
+<tr><td>[198]</td><td>Emcy mode limits</td><td></td></tr>
+<tr><td>[199]</td><td>Pipe filling</td><td></td></tr>
+<tr><td>[200]</td><td>User defined alerts</td><td></td></tr>
+<tr><td>[234]</td><td>Emcy M. OPR unexpected</td><td></td></tr>
+<tr><td>[254]</td><td>Testing emcy mode</td><td></td></tr>
+</table>
+</div>
 
 ### 8-14 Configurable Control Word CTW
 
-|**Default value:**|[1] Profile default|**Parameter type:**|Option, Array [16]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Profile default</td><td><strong>Parameter type:</strong></td><td>Option, Array [16]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This is an array parameter with 16 elements, 1 element for each bit in range 0–15. Each of the bits can be configured to any of the following options.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|None|The drive ignores the information in this bit.|
-|[1]*|Profile default|Dependent on the profile set in parameter8–10 Control Profile.|
-|[2]|CTW valid, active low|If set to 1, the drive ignores the remaining bits of the control word.|
-|[7]|External interlock||
-|[10]|Bit 10=0 >CTW timeout||
-|[15]|Relay 1||
-|[16]|Relay 2||
-|[20]|Control word toggle command|Changes the sign of the set target position. For example, if the set<br>target is to 1000, the activation of this option changes the value to<br>-1000.|
-|[22]|Digital out 27||
-|[23]|Digital out 29||
-|[24]|Digital out X30/6||
-|[25]|Digital out X39/7||
-|[33]|Bit 10=0 >CTW TO always||
-|[66]|Sleep mode||
-|[78]|Reset preventive maintenance word||
-|[85]|Latched pump derag||
-|[86]|Flow confirmation||
-|[189]|Emergency mode||
-|[190]|Emcy mode ref bit 0|Enables a choice between 1 of the 8 preset references.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>None</td><td>The drive ignores the information in this bit.</td></tr>
+<tr><td>[1]*</td><td>Profile default</td><td>Dependent on the profile set in parameter 8–10 Control Profile.</td></tr>
+<tr><td>[2]</td><td>CTW valid, active low</td><td>If set to 1, the drive ignores the remaining bits of the control word.</td></tr>
+<tr><td>[7]</td><td>External interlock</td><td></td></tr>
+<tr><td>[10]</td><td>Bit 10=0 &gt;CTW timeout</td><td></td></tr>
+<tr><td>[15]</td><td>Relay 1</td><td></td></tr>
+<tr><td>[16]</td><td>Relay 2</td><td></td></tr>
+<tr><td>[20]</td><td>Control word toggle command</td><td>Changes the sign of the set target position. For example, if the set target is to 1000, the activation of this option changes the value to -1000.</td></tr>
+<tr><td>[22]</td><td>Digital out 27</td><td></td></tr>
+<tr><td>[23]</td><td>Digital out 29</td><td></td></tr>
+<tr><td>[24]</td><td>Digital out X30/6</td><td></td></tr>
+<tr><td>[25]</td><td>Digital out X39/7</td><td></td></tr>
+<tr><td>[33]</td><td>Bit 10=0 &gt;CTW TO always</td><td></td></tr>
+<tr><td>[66]</td><td>Sleep mode</td><td></td></tr>
+<tr><td>[78]</td><td>Reset preventive maintenance word</td><td></td></tr>
+<tr><td>[85]</td><td>Latched pump derag</td><td></td></tr>
+<tr><td>[86]</td><td>Flow confirmation</td><td></td></tr>
+<tr><td>[189]</td><td>Emergency mode</td><td></td></tr>
+<tr><td>[190]</td><td>Emcy mode ref bit 0</td><td>Enables a choice between 1 of the 8 preset references.</td></tr>
+</table>
+</div>
 
 <span id="page-220"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[191]|Emcy mode ref bit 1|Enables a choice between 1 of the 8 preset references.||
-|[192]|Emcy mode ref bit 2|Enables a choice between 1 of the 8 preset references.||
-|[193]|Emergency setup bit 0|||
-|[194]|Emergency setup bit 1|||
-|[195]|Test emcy mode|Emergency mode is activated in a special test mode where the<br>drive stops on all alarms.||
-|[235]|Setup bit 0|||
-|[236]|Setup bit 1|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[191]</td><td>Emcy mode ref bit 1</td><td>Enables a choice between 1 of the 8 preset references.</td></tr>
+<tr><td>[192]</td><td>Emcy mode ref bit 2</td><td>Enables a choice between 1 of the 8 preset references.</td></tr>
+<tr><td>[193]</td><td>Emergency setup bit 0</td><td></td></tr>
+<tr><td>[194]</td><td>Emergency setup bit 1</td><td></td></tr>
+<tr><td>[195]</td><td>Test emcy mode</td><td>Emergency mode is activated in a special test mode where the drive stops on all alarms.</td></tr>
+<tr><td>[235]</td><td>Setup bit 0</td><td></td></tr>
+<tr><td>[236]</td><td>Setup bit 1</td><td></td></tr>
+</table>
+</div>
 
 ### 8-17 Configurable Alarm and Warning Word
 
-|**Default value:**|–|**Parameter type:**|Option, Array [16]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [16]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This is an array parameter with 16 elements, 1 element for each bit in range 0–15. Each of the bits can be configured to any of the following options.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Off||
-|[1]|10 Volts low warning||
-|[2]|Live zero warning||
-|[3]|No motor warning||
-|[4]|Mains phase loss warning||
-|[5]|DC link voltage high warning||
-|[6]|DC link voltage low warning||
-|[7]|DC overvoltage warning||
-|[8]|DC undervoltage warning||
-|[9]|Inverter overloaded warning||
-|[10]|Motor ETR overtemp warning||
-|[11]|Motor thermistor overtemp warning||
-|[12]|Torque limit warning||
-|[13]|Over current warning||
-|[14]|Earth fault warning||
-|[17]|Controlword timeout warning||
-|[19]|Discharge temp high warning||
-|[23]|Internal fans warning||
-|[24]|External fans warning||
-|[25]|Brake resistor short circuit warning||
-|[26]|Brake powerlimit warning||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Off</td><td></td></tr>
+<tr><td>[1]</td><td>10 Volts low warning</td><td></td></tr>
+<tr><td>[2]</td><td>Live zero warning</td><td></td></tr>
+<tr><td>[3]</td><td>No motor warning</td><td></td></tr>
+<tr><td>[4]</td><td>Mains phase loss warning</td><td></td></tr>
+<tr><td>[5]</td><td>DC link voltage high warning</td><td></td></tr>
+<tr><td>[6]</td><td>DC link voltage low warning</td><td></td></tr>
+<tr><td>[7]</td><td>DC overvoltage warning</td><td></td></tr>
+<tr><td>[8]</td><td>DC undervoltage warning</td><td></td></tr>
+<tr><td>[9]</td><td>Inverter overloaded warning</td><td></td></tr>
+<tr><td>[10]</td><td>Motor ETR overtemp warning</td><td></td></tr>
+<tr><td>[11]</td><td>Motor thermistor overtemp warning</td><td></td></tr>
+<tr><td>[12]</td><td>Torque limit warning</td><td></td></tr>
+<tr><td>[13]</td><td>Over current warning</td><td></td></tr>
+<tr><td>[14]</td><td>Earth fault warning</td><td></td></tr>
+<tr><td>[17]</td><td>Controlword timeout warning</td><td></td></tr>
+<tr><td>[19]</td><td>Discharge temp high warning</td><td></td></tr>
+<tr><td>[23]</td><td>Internal fans warning</td><td></td></tr>
+<tr><td>[24]</td><td>External fans warning</td><td></td></tr>
+<tr><td>[25]</td><td>Brake resistor short circuit warning</td><td></td></tr>
+<tr><td>[26]</td><td>Brake powerlimit warning</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0220-05.png){width=701px}
 
 <span id="page-221"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[27]|Brake chopper short circuit warning||
-|[28]|Brake check warning||
-|[29]|Heatsink temperature warning||
-|[30]|Motor phase U warning||
-|[31]|Motor phase V warning||
-|[32]|Motor phase W warning||
-|[34]|Fieldbus communication warning||
-|[36]|Mains failure warning||
-|[40]|T27 overload warning||
-|[41]|T29 overload warning||
-|[45]|Earth fault 2 warning||
-|[47]|24V supply low warning||
-|[58]|AMA internal fault warning||
-|[59]|Current limit warning||
-|[60]|External interlock warning||
-|[61]|Feedback error warning||
-|[62]|Frequency max warning||
-|[64]|Voltage limit warning||
-|[65]|Controlboard overtemp warning||
-|[66]|Heatsink temp low warning||
-|[68]|Safe stop warning||
-|[73]|Safe stop autorestart warning||
-|[76]|Power unit setup warning||
-|[77]|Reduced powermode warning||
-|[163]|ATEX ETR cur limit warning||
-|[165]|ATEX ETR freq limit warning||
-|[10002]|Live zero error alarm||
-|[10003]|No motor alarm||
-|[10004]|Mains phase loss alarm||
-|[10007]|DC overvoltage alarm||
-|[10008]|DC undervoltage alarm||
-|[10009]|Inverter overload alarm||
-|[10010]|ETR overtemperature alarm||
-|[10011]|Thermistor overtemp alarm||
-|[10012]|Torque limit alarm||
-|[10013]|Overcurrent alarm||
-|[10014]|Earth fault alarm||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[27]</td><td>Brake chopper short circuit warning</td><td></td></tr>
+<tr><td>[28]</td><td>Brake check warning</td><td></td></tr>
+<tr><td>[29]</td><td>Heatsink temperature warning</td><td></td></tr>
+<tr><td>[30]</td><td>Motor phase U warning</td><td></td></tr>
+<tr><td>[31]</td><td>Motor phase V warning</td><td></td></tr>
+<tr><td>[32]</td><td>Motor phase W warning</td><td></td></tr>
+<tr><td>[34]</td><td>Fieldbus communication warning</td><td></td></tr>
+<tr><td>[36]</td><td>Mains failure warning</td><td></td></tr>
+<tr><td>[40]</td><td>T27 overload warning</td><td></td></tr>
+<tr><td>[41]</td><td>T29 overload warning</td><td></td></tr>
+<tr><td>[45]</td><td>Earth fault 2 warning</td><td></td></tr>
+<tr><td>[47]</td><td>24V supply low warning</td><td></td></tr>
+<tr><td>[58]</td><td>AMA internal fault warning</td><td></td></tr>
+<tr><td>[59]</td><td>Current limit warning</td><td></td></tr>
+<tr><td>[60]</td><td>External interlock warning</td><td></td></tr>
+<tr><td>[61]</td><td>Feedback error warning</td><td></td></tr>
+<tr><td>[62]</td><td>Frequency max warning</td><td></td></tr>
+<tr><td>[64]</td><td>Voltage limit warning</td><td></td></tr>
+<tr><td>[65]</td><td>Controlboard overtemp warning</td><td></td></tr>
+<tr><td>[66]</td><td>Heatsink temp low warning</td><td></td></tr>
+<tr><td>[68]</td><td>Safe stop warning</td><td></td></tr>
+<tr><td>[73]</td><td>Safe stop autorestart warning</td><td></td></tr>
+<tr><td>[76]</td><td>Power unit setup warning</td><td></td></tr>
+<tr><td>[77]</td><td>Reduced powermode warning</td><td></td></tr>
+<tr><td>[163]</td><td>ATEX ETR cur limit warning</td><td></td></tr>
+<tr><td>[165]</td><td>ATEX ETR freq limit warning</td><td></td></tr>
+<tr><td>[10002]</td><td>Live zero error alarm</td><td></td></tr>
+<tr><td>[10003]</td><td>No motor alarm</td><td></td></tr>
+<tr><td>[10004]</td><td>Mains phase loss alarm</td><td></td></tr>
+<tr><td>[10007]</td><td>DC overvoltage alarm</td><td></td></tr>
+<tr><td>[10008]</td><td>DC undervoltage alarm</td><td></td></tr>
+<tr><td>[10009]</td><td>Inverter overload alarm</td><td></td></tr>
+<tr><td>[10010]</td><td>ETR overtemperature alarm</td><td></td></tr>
+<tr><td>[10011]</td><td>Thermistor overtemp alarm</td><td></td></tr>
+<tr><td>[10012]</td><td>Torque limit alarm</td><td></td></tr>
+<tr><td>[10013]</td><td>Overcurrent alarm</td><td></td></tr>
+<tr><td>[10014]</td><td>Earth fault alarm</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0221-02.png){width=702px}
 
 <span id="page-222"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[10016]|Short circuit alarm||
-|[10017]|CTW timeout alarm||
-|[10026]|Brake powerlimit alarm||
-|[10027]|Brakechopper shortcircuit alarm||
-|[10028]|Brake check alarm||
-|[10029]|Heatsink temp alarm||
-|[10030]|Phase U missing alarm||
-|[10031]|Phase V missing alarm||
-|[10032]|Phase W missing alarm||
-|[10033]|Inrush fault alarm||
-|[10034]|Fieldbus com faul alarm||
-|[10036]|Mains failure alarm||
-|[10037]|Phase imbalance alarm||
-|[10038]|Internal fault||
-|[10039]|Heatsink sensor alarm||
-|[10045]|Earth fault 2 alarm||
-|[10046]|Powercard supply alarm||
-|[10047]|24V supply low alarm||
-|[10048]|1.8V supply low alarm||
-|[10049]|Speed limit alarm||
-|[10060]|Ext interlock alarm||
-|[10061]|Feedback error alarm||
-|[10063]|Mech brake low alarm||
-|[10065]|Controlboard overtemp alarm||
-|[10067]|Option config changed alarm||
-|[10068]|Safe stop alarm||
-|[10069]|Power card temp alarm||
-|[10073]|Safestop auto restart alarm||
-|[10074]|PTC thermistor alarm||
-|[10079]|Illegal PS config alarm||
-|[10081]|CSIV corrupt alarm||
-|[10082]|CSIV param error alarm||
-|[10090]|Feedback monitor alarm||
-|[10091]|AI54 settings alarm||
-|[10164]|ATEX ETR current lim alarm||
-|[10166]|ATEX ETR freq limit alarm||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[10016]</td><td>Short circuit alarm</td><td></td></tr>
+<tr><td>[10017]</td><td>CTW timeout alarm</td><td></td></tr>
+<tr><td>[10026]</td><td>Brake powerlimit alarm</td><td></td></tr>
+<tr><td>[10027]</td><td>Brakechopper shortcircuit alarm</td><td></td></tr>
+<tr><td>[10028]</td><td>Brake check alarm</td><td></td></tr>
+<tr><td>[10029]</td><td>Heatsink temp alarm</td><td></td></tr>
+<tr><td>[10030]</td><td>Phase U missing alarm</td><td></td></tr>
+<tr><td>[10031]</td><td>Phase V missing alarm</td><td></td></tr>
+<tr><td>[10032]</td><td>Phase W missing alarm</td><td></td></tr>
+<tr><td>[10033]</td><td>Inrush fault alarm</td><td></td></tr>
+<tr><td>[10034]</td><td>Fieldbus com faul alarm</td><td></td></tr>
+<tr><td>[10036]</td><td>Mains failure alarm</td><td></td></tr>
+<tr><td>[10037]</td><td>Phase imbalance alarm</td><td></td></tr>
+<tr><td>[10038]</td><td>Internal fault</td><td></td></tr>
+<tr><td>[10039]</td><td>Heatsink sensor alarm</td><td></td></tr>
+<tr><td>[10045]</td><td>Earth fault 2 alarm</td><td></td></tr>
+<tr><td>[10046]</td><td>Powercard supply alarm</td><td></td></tr>
+<tr><td>[10047]</td><td>24V supply low alarm</td><td></td></tr>
+<tr><td>[10048]</td><td>1.8V supply low alarm</td><td></td></tr>
+<tr><td>[10049]</td><td>Speed limit alarm</td><td></td></tr>
+<tr><td>[10060]</td><td>Ext interlock alarm</td><td></td></tr>
+<tr><td>[10061]</td><td>Feedback error alarm</td><td></td></tr>
+<tr><td>[10063]</td><td>Mech brake low alarm</td><td></td></tr>
+<tr><td>[10065]</td><td>Controlboard overtemp alarm</td><td></td></tr>
+<tr><td>[10067]</td><td>Option config changed alarm</td><td></td></tr>
+<tr><td>[10068]</td><td>Safe stop alarm</td><td></td></tr>
+<tr><td>[10069]</td><td>Power card temp alarm</td><td></td></tr>
+<tr><td>[10073]</td><td>Safestop auto restart alarm</td><td></td></tr>
+<tr><td>[10074]</td><td>PTC thermistor alarm</td><td></td></tr>
+<tr><td>[10079]</td><td>Illegal PS config alarm</td><td></td></tr>
+<tr><td>[10081]</td><td>CSIV corrupt alarm</td><td></td></tr>
+<tr><td>[10082]</td><td>CSIV param error alarm</td><td></td></tr>
+<tr><td>[10090]</td><td>Feedback monitor alarm</td><td></td></tr>
+<tr><td>[10091]</td><td>AI54 settings alarm</td><td></td></tr>
+<tr><td>[10164]</td><td>ATEX ETR current lim alarm</td><td></td></tr>
+<tr><td>[10166]</td><td>ATEX ETR freq limit alarm</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0222-02.png){width=701px}
 
@@ -480,18 +567,23 @@ This is an array parameter with 16 elements, 1 element for each bit in range 0�
 
 This parameter specifies whether to use the fieldbus reference in reference calculations.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|No|The fieldbus reference is ignored, and only the fieldbus control|
-|||word is used for reference calculations.|
-|[1]*|Yes|The fieldbus reference is used for reference calculations.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>No</td><td>The fieldbus reference is ignored, and only the fieldbus control word is used for reference calculations.</td></tr>
+<tr><td>[1]*</td><td>Yes</td><td>The fieldbus reference is used for reference calculations.</td></tr>
+</table>
+</div>
 
 ### 8-19 Product Code
 
-|**Default value:**|Size related|**Parameter type:**|Array [2]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [2]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select 0 to read out the actual fieldbus product code according to the mounted fieldbus option. Select 1 to read out the actual vendor ID.
 
@@ -499,10 +591,13 @@ Select 0 to read out the actual fieldbus product code according to the mounted f
 
 ### 8-20 Invalid Memory Write Counter
 
-|**Default value:**|0 N/A|**Parameter type:**|Range, 0 - 65535|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 N/A</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 65535</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 The error counter is incremented each time the Ethernet-based fieldbus options writes to an invalid memory.
 
@@ -510,173 +605,231 @@ The error counter is incremented each time the Ethernet-based fieldbus options w
 
 ### 8-30 Protocol
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the protocol to be used. Changing protocol is not effective until after powering off the drive.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|FC|Communication according to the FC Protocol as described in the<br>product-specific design guide.|
-|[1]|FC MC|Same as [0] FC but to be used when downloading SW to the<br>drive or uploading a DLL file (covering information regarding<br>parameters available in the drive and their inter-dependencies) to<br>MCT 10 Setup software.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>FC</td><td>Communication according to the FC Protocol as described in the product-specific design guide.</td></tr>
+<tr><td>[1]</td><td>FC MC</td><td>Same as [0] FC but to be used when downloading SW to the drive or uploading a DLL file (covering information regarding parameters available in the drive and their inter-dependencies) to MCT 10 Setup software.</td></tr>
+</table>
+</div>
 
 <span id="page-224"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Modbus RTU|Communication according to the Modbus RTU protocol as<br>described in the product-specific design guide.|
-|[3]|Metasys N2|Communication protocol. The N2 software protocol is general in<br>nature to accommodate the unique properties each device may<br>have.|
-|[9]|FC option|To be used when a gateway is connected to the integrated RS-485<br>port.|
-|[23]|Modbus multi master||
-|**8-31 Address**|||
-|**Default value:**|Size related|**Parameter type:**<br>Range, 1 - 255|
-|**Setup:**|1 setup|**Conversion index:**<br>0|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Modbus RTU</td><td>Communication according to the Modbus RTU protocol as described in the product-specific design guide.</td></tr>
+<tr><td>[3]</td><td>Metasys N2</td><td>Communication protocol. The N2 software protocol is general in nature to accommodate the unique properties each device may have.</td></tr>
+<tr><td>[9]</td><td>FC option</td><td>To be used when a gateway is connected to the integrated RS-485 port.</td></tr>
+<tr><td>[23]</td><td>Modbus multi master</td><td></td></tr>
+<tr><td><strong>8-31 Address</strong></td><td></td><td></td></tr>
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong> Range, 1 - 255</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong> 0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong> True</td></tr>
+</table>
+</div>
 
 Enter the address for the drive (standard) port. Valid range: Depends on the selected protocol.
 
 ### 8-32 FC Port Baud Rate
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]|2400 Baud|Baud rate selection for the FC (|standard) port.|
-|[1]|4800 Baud|||
-|[2]|9600 Baud|||
-|[3]|19200 Baud|||
-|[4]|38400 Baud|||
-|[5]|57600 Baud|||
-|[6]|76800 Baud|||
-|[7]|115200 Baud|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>2400 Baud</td><td>Baud rate selection for the FC (standard) port.</td></tr>
+<tr><td>[1]</td><td>4800 Baud</td><td></td></tr>
+<tr><td>[2]</td><td>9600 Baud</td><td></td></tr>
+<tr><td>[3]</td><td>19200 Baud</td><td></td></tr>
+<tr><td>[4]</td><td>38400 Baud</td><td></td></tr>
+<tr><td>[5]</td><td>57600 Baud</td><td></td></tr>
+<tr><td>[6]</td><td>76800 Baud</td><td></td></tr>
+<tr><td>[7]</td><td>115200 Baud</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0224-05.png){width=362px}
 
 ### 8-33 Parity/Stop Bits
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]|Even parity, 1 stop bit|||
-|[1]|Odd parity, 1 stop bit|||
-|[2]|No parity, 1 stop bit|||
-|[3]|No parity, 2 stop bits|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Even parity, 1 stop bit</td><td></td></tr>
+<tr><td>[1]</td><td>Odd parity, 1 stop bit</td><td></td></tr>
+<tr><td>[2]</td><td>No parity, 1 stop bit</td><td></td></tr>
+<tr><td>[3]</td><td>No parity, 2 stop bits</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-225"></span>
 
 ### 8-34 Estimated Cycle Time
 
-|**Default value:**|0 ms|**Parameter type:**|Range, 0 - 1000000 ms|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion:**|-3|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0 ms</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 1000000 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 In noisy environments, the interface may be blocked due to overload or bad frames. This parameter specifies the time between 2 consecutive frames on the network. If the interface does not detect valid frames in that time, it flushes the receive buffer.
 
 ### 8-35 Minimum Response Delay
 
-|**Default value:**|10 ms|**Parameter type:**|Range, 5 - 10000 ms|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|-3|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>10 ms</td><td><strong>Parameter type:</strong></td><td>Range, 5 - 10000 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Specify the minimum delay time between receiving a request and transmitting a response. This is used for overcoming modem turnaround delays.
 
 ### 8-36 Max Response Delay
 
-|**Default value:**|Size related|**Parameter type:**|Range, 1|1 - 10001 ms|
-|---|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|-3||
-|**Data type:**|Uint16|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 11 - 10001 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Specify the maximum allowed delay time between transmitting a request and receiving a response. If a response from the drive exceeds the time setting, it is discarded.
 
 ### 8-37 Max Inter-Char Delay
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.00 - 35.00 ms|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|-5|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.00 - 35.00 ms</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>-5</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Specify the maximum allowed time interval between receipt of 2 bytes. This parameter activates timeout if transmission is interrupted. This parameter is active only when parameter 8-30 Protocol is set to [1] FC MC protocol.
 
 ### 8-39 Protocol/Profile Firmware Version
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [8]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|VisStr [10]|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [8]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>VisStr [10]</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 This parameter shows the firmware revision as follows:
 
-|**Index**|**Name**|
-|---|---|
-|[0]|FC|
-|[1]|Modbus|
-|[2]|Metasys N2|
-|[3]|FLN|
-|[4]|BACnet|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th></tr>
+<tr><td>[0]</td><td>FC</td></tr>
+<tr><td>[1]</td><td>Modbus</td></tr>
+<tr><td>[2]</td><td>Metasys N2</td></tr>
+<tr><td>[3]</td><td>FLN</td></tr>
+<tr><td>[4]</td><td>BACnet</td></tr>
+</table>
+</div>
 
 ![](../_img/p0225-17.png){width=702px}
 
 <span id="page-226"></span>
 
-|**Index**|**Name**|
-|---|---|
-|[5]|Future native protocol|
-|[6]|PROFIdrive profile|
-|[7]|DS402 profile|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Name</strong></th></tr>
+<tr><td>[5]</td><td>Future native protocol</td></tr>
+<tr><td>[6]</td><td>PROFIdrive profile</td></tr>
+<tr><td>[7]</td><td>DS402 profile</td></tr>
+</table>
+</div>
 
 ## 5.10.5 8-4* Telegram Selection
 
 ### 8-40 Telegram Selection
 
-|**Default value:**|[1] Standard telegram 1|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Standard telegram 1</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enables use of freely configurable telegrams or standard telegrams for the FC port.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[1]*|Standard telegram 1||
-|[20]|Standard telegram 20||
-|[100]|None||
-|[101]|PPO 1||
-|[102]|PPO 2||
-|[103]|PPO 3||
-|[104]|PPO 4||
-|[105]|PPO 5||
-|[106]|PPO 6||
-|[107]|PPO 7||
-|[108]|PPO 8||
-|[109]|PPO 9||
-|[200]|Custom telegram 1||
-|[202]|Custom telegram 3||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[1]*</td><td>Standard telegram 1</td><td></td></tr>
+<tr><td>[20]</td><td>Standard telegram 20</td><td></td></tr>
+<tr><td>[100]</td><td>None</td><td></td></tr>
+<tr><td>[101]</td><td>PPO 1</td><td></td></tr>
+<tr><td>[102]</td><td>PPO 2</td><td></td></tr>
+<tr><td>[103]</td><td>PPO 3</td><td></td></tr>
+<tr><td>[104]</td><td>PPO 4</td><td></td></tr>
+<tr><td>[105]</td><td>PPO 5</td><td></td></tr>
+<tr><td>[106]</td><td>PPO 6</td><td></td></tr>
+<tr><td>[107]</td><td>PPO 7</td><td></td></tr>
+<tr><td>[108]</td><td>PPO 8</td><td></td></tr>
+<tr><td>[109]</td><td>PPO 9</td><td></td></tr>
+<tr><td>[200]</td><td>Custom telegram 1</td><td></td></tr>
+<tr><td>[202]</td><td>Custom telegram 3</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0226-07.png){width=362px}
 
 ### 8-42 PCD Write Configuration
 
-|**Default value:**|Size related|**Parameter type:**|Array [64]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [64]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the parameters to be assigned to the telegrams of the PCD. The number of available PCDs depends on the telegram type. The values in the PCDs are then written to the selected parameters as data values.
 
 ### 8-43 PCD Read Configuration
 
-|**Default value:**|Size related|**Parameter type:**|Array [64]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [64]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0226-13.png){width=701px}
 
@@ -686,46 +839,63 @@ Select the parameters to be assigned to the PCDs of the telegrams. The number of
 
 ### 8-45 BTM Transaction Command
 
-|**Default value.**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value.</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter cannot be adjusted while the motor is running.
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]*|Off|||
-|[1]|Write to active setup|||
-|[2]|Commit transaction|Commit all parameters that have been sent during BTM mode.||
-|[3]|Clear error|When parameter 8-46 BTM Transaction Status shows an error (3–<br>8), the parameter must be cleared by setting this value.||
-|[4]|Write to setup 1|||
-|[5]|Write to setup 2|||
-|[6]|Write to setup 3|||
-|[7]|Write to setup 4|||
-|[8]|Cancel BTM transaction|Abort any BTM activity. Parameters are not committed.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td></td></tr>
+<tr><td>[1]</td><td>Write to active setup</td><td></td></tr>
+<tr><td>[2]</td><td>Commit transaction</td><td>Commit all parameters that have been sent during BTM mode.</td></tr>
+<tr><td>[3]</td><td>Clear error</td><td>When parameter 8-46 BTM Transaction Status shows an error (3– 8), the parameter must be cleared by setting this value.</td></tr>
+<tr><td>[4]</td><td>Write to setup 1</td><td></td></tr>
+<tr><td>[5]</td><td>Write to setup 2</td><td></td></tr>
+<tr><td>[6]</td><td>Write to setup 3</td><td></td></tr>
+<tr><td>[7]</td><td>Write to setup 4</td><td></td></tr>
+<tr><td>[8]</td><td>Cancel BTM transaction</td><td>Abort any BTM activity. Parameters are not committed.</td></tr>
+</table>
+</div>
 
 ### 8-46 BTM Transaction Status
 
-|**Default value:**|[0] Off|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|Off|||
-|[1]|Transaction started|||
-|[2]|Transaction committing|||
-|[3]|Transaction timeout|||
-|[4]|Err. non-existing par.|||
-|[5]|Err. par. out of range|||
-|[6]|Transaction failed|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td></td></tr>
+<tr><td>[1]</td><td>Transaction started</td><td></td></tr>
+<tr><td>[2]</td><td>Transaction committing</td><td></td></tr>
+<tr><td>[3]</td><td>Transaction timeout</td><td></td></tr>
+<tr><td>[4]</td><td>Err. non-existing par.</td><td></td></tr>
+<tr><td>[5]</td><td>Err. par. out of range</td><td></td></tr>
+<tr><td>[6]</td><td>Transaction failed</td><td></td></tr>
+</table>
+</div>
 
 ### 8-47 BTM Timeout
 
-|**Default value:**|60 s|**Parameter type:**|Range, 1 - 360 s|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>60 s</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 360 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 ![](../_img/p0227-09.png){width=701px}
 
@@ -735,19 +905,25 @@ Select the BTM timeout after a BTM transaction has been started. Timeout is betw
 
 ### 8-48 BTM Maximum Errors
 
-|**Default value:**|21|**Parameter type:**|Range, 0 - 21|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>21</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 21</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the maximum allowed number of bulk transfer mode errors before aborting. If it is set to maximum, there is no abort.
 
 ### 8-49 BTM Error Log
 
-|**Defaul value:**|Size related|**Parameter type:**|Array [22]|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|-3|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Defaul value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Array [22]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 List of parameters that failed during bulk transfer mode. The value after the decimal break is the fault code (255 stands for no error).
 
@@ -759,133 +935,178 @@ Parameters for configuring the control word merging.
 
 ### 8-50 Coasting Select
 
-|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[3] Logic OR</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the trigger for the coasting function.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input|A digital input triggers the coasting function.|
-|[1]|Bus|A serial communication port or the fieldbus triggers the coasting<br>function.|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the coasting function.|
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the coasting function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>A digital input triggers the coasting function.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>A serial communication port or the fieldbus triggers the coasting function.</td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>The fieldbus/serial communication port and a digital input trigger the coasting function.</td></tr>
+<tr><td>[3]*</td><td>Logic OR</td><td>The fieldbus/serial communication port or a digital input triggers the coasting function.</td></tr>
+</table>
+</div>
 
 ### 8-51 Quick Stop Select
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the control of the quick stop function via the terminals and/or via the bus.
 
 <span id="page-229"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]|Digital input|||
-|[1]|Bus|||
-|[2]|Logic AND|||
-|[3]|Logic OR|||
-|[4]|Disabled|The quick stop function is disabled.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td></td></tr>
+<tr><td>[1]</td><td>Bus</td><td></td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td></td></tr>
+<tr><td>[3]</td><td>Logic OR</td><td></td></tr>
+<tr><td>[4]</td><td>Disabled</td><td>The quick stop function is disabled.</td></tr>
+</table>
+</div>
 
 ### 8-52 DC Brake Select
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select control of the DC brake via the terminals (digital input) and/or via the fieldbus.
 
 **NOTE:** When parameter 1-10 Motor Construction is set to [1] PM non-salient SPM, only selection [0] Digital input is available.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input|Activate a start command via a digital input.|
-|[1]|Bus|Activate a start command via a serial communication port or<br>fieldbus option.|
-|[2]|Logic AND|Activate a start command via the fieldbus/serial communication<br>port and also via 1 of the digital inputs.|
-|[3]|Logic OR|Activate a start command via the fieldbus/serial communication<br>port or via 1 of the digital inputs.|
-|**8-53 Start Select**|||
-|**Default value:**|[3] Logic OR|**Parameter type:**<br>Option|
-|**Setup:**|All setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>Activate a start command via a digital input.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>Activate a start command via a serial communication port or fieldbus option.</td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>Activate a start command via the fieldbus/serial communication port and also via 1 of the digital inputs.</td></tr>
+<tr><td>[3]</td><td>Logic OR</td><td>Activate a start command via the fieldbus/serial communication port or via 1 of the digital inputs.</td></tr>
+<tr><td><strong>8-53 Start Select</strong></td><td></td><td></td></tr>
+<tr><td><strong>Default value:</strong></td><td>[3] Logic OR</td><td><strong>Parameter type:</strong> Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong> –</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong> True</td></tr>
+</table>
+</div>
 
 Select the trigger for the start function.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Digital input|A digital input triggers the start function.|
-|[1]|Bus|A serial communication port or the fieldbus triggers the start<br>function.|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the start function.|
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the start function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>A digital input triggers the start function.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>A serial communication port or the fieldbus triggers the start function.</td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>The fieldbus/serial communication port and a digital input trigger the start function.</td></tr>
+<tr><td>[3]*</td><td>Logic OR</td><td>The fieldbus/serial communication port or a digital input triggers the start function.</td></tr>
+</table>
+</div>
 
 <span id="page-230"></span>
 
 ### 8-54 Reversing Select
 
-|**Default value:**|–|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the trigger for the reversing function.
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]|Digital input|A digital input triggers the reversing function.||
-|[1]|Bus|A serial communication port or the fieldbus triggers the reversing<br>function.||
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the reversing function.||
-|[3]|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the reversing function.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>A digital input triggers the reversing function.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>A serial communication port or the fieldbus triggers the reversing function.</td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>The fieldbus/serial communication port and a digital input trigger the reversing function.</td></tr>
+<tr><td>[3]</td><td>Logic OR</td><td>The fieldbus/serial communication port or a digital input triggers the reversing function.</td></tr>
+</table>
+</div>
 
 ### 8-55 Set-up Select
 
-|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[3] Logic OR</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the trigger for the setup selection.
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]|Digital input|A digital input triggers the setup selection.||
-|[1]|Bus|A serial communication port or the fieldbus triggers the setup<br>selection.||
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the setup selection.||
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the setup selection.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>A digital input triggers the setup selection.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>A serial communication port or the fieldbus triggers the setup selection.</td></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>The fieldbus/serial communication port and a digital input trigger the setup selection.</td></tr>
+<tr><td>[3]*</td><td>Logic OR</td><td>The fieldbus/serial communication port or a digital input triggers the setup selection.</td></tr>
+</table>
+</div>
 
 ### 8-56 Preset Reference Select
 
-|**Default value:**|[3] Logic OR|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[3] Logic OR</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the trigger for the preset reference selection.
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[0]|Digital input|A digital input triggers the preset reference selection.||
-|[1]|Bus|A serial communication port or the fieldbus triggers the preset<br>reference selection.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Digital input</td><td>A digital input triggers the preset reference selection.</td></tr>
+<tr><td>[1]</td><td>Bus</td><td>A serial communication port or the fieldbus triggers the preset reference selection.</td></tr>
+</table>
+</div>
 
 <span id="page-231"></span>
 
-|**Option**|**Name**|**Description**||
-|---|---|---|---|
-|[2]|Logic AND|The fieldbus/serial communication port and a digital input trigger<br>the preset reference selection.||
-|[3]*|Logic OR|The fieldbus/serial communication port or a digital input triggers<br>the preset reference selection.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Logic AND</td><td>The fieldbus/serial communication port and a digital input trigger the preset reference selection.</td></tr>
+<tr><td>[3]*</td><td>Logic OR</td><td>The fieldbus/serial communication port or a digital input triggers the preset reference selection.</td></tr>
+</table>
+</div>
 
 ## 5.10.7 8-7* BACnet
 
 ### 8-70 BACnet Device Instance
 
-|**Default value:**|1|**Parameter type:**|Range, 0 - 4194302|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1</td><td><strong>Parameter type:</strong></td><td>Range, 0 - 4194302</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter is active only when parameter 8-30 Protocol is set to [5] BACnet or [9] FC Option.
 
@@ -893,10 +1114,13 @@ Enter a unique ID number for the BACnet device.
 
 ### 8-72 MS/TP Max Masters
 
-|**Default value:**|127|**Parameter type:**|Range, 1 - 127|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>127</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 127</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter is active only when parameter 8-30 Protocol is set to [5] BACnet or [9] FC Option.
 
@@ -904,10 +1128,13 @@ Define the address of the master which holds the highest address in this network
 
 ### 8-73 MS/TP Max Info Frames
 
-|**Default value:**|1|**Parameter type:**|Range, 1|- 65534|
-|---|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0||
-|**Data type:**|Uint16|**Change during operation:**|True||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 65534</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter is active only when parameter 8-30 Protocol is set to [5] BACnet or [9] FC Option.
 
@@ -915,10 +1142,13 @@ Define how many info/data frames the device is allowed to send while holding the
 
 ### 8-74 I-AM Service
 
-|**Default value:**|[0] Send at power-up|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Send at power-up</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter is active only when parameter 8-30 Protocol is set to [5] BACnet or [9] FC Option.
 
@@ -926,19 +1156,25 @@ Define how many info/data frames the device is allowed to send while holding the
 
 Choose whether the device should send the "I-Am" service message only at power-up or continuously with an interval of approximately 1 minute.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|*[0]|Send at power-up||
-|[1]|Continuously||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>*[0]</td><td>Send at power-up</td><td></td></tr>
+<tr><td>[1]</td><td>Continuously</td><td></td></tr>
+</table>
+</div>
 
 ![](../_img/p0232-03.png){width=362px}
 
 ### 8-75 Initialization Password
 
-|**Default value:**|Size related|**Parameter type:**|Range, 1 - 20|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|VisStr [20]|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 20</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>VisStr [20]</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter is active only when parameter 8-30 Protocol is set to [5] BACnet or [9] FC Option.
 
@@ -950,37 +1186,49 @@ These parameters are used for monitoring the bus communication via the FC port.
 
 ### 8-80 Bus Message Count
 
-|**Default value:**|0|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the number of valid telegrams detected on the bus.
 
 ### 8-81 Bus Error Count
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [6]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [6]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the number of telegrams with faults (for example, CRC fault) detected on the bus.
 
 ### Parameter 8-82 Slave Messages Rcvd
 
-|**Default value:**|0|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter shows the number of valid telegrams addressed to the follower sent by the drive.
 
 ### 8-83 Slave Error Count
 
-|**Default value:**|0|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 ![](../_img/p0232-21.png){width=701px}
 
@@ -992,55 +1240,73 @@ This parameter shows the number of error telegrams which are not executed by the
 
 ### 8-90 Bus Jog 1 Speed
 
-|**Default value:**|100 RPM|**Parameter type:**|Range, 0 - Par. 4-13 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>100 RPM</td><td><strong>Parameter type:</strong></td><td>Range, 0 - Par. 4-13 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the jog speed. This is a fixed jog speed activated via the serial port or fieldbus option.
 
 ### 8-91 Bus Jog 2 Speed
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0 - par. 4-13 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0 - par. 4-13 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Enter the jog speed. Activate this fixed jog speed via the serial port or fieldbus option.
 
 ### 8-94 Bus Feedback 1
 
-|**Default value:**|0|**Parameter type:**|Range, -200 - 200|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|N2|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, -200 - 200</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>N2</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter allows setting of a bus feedback value via the serial communication port or options. The feedback value forms part of the feedback handling. Bus feedback may be selected as feedback source.
 
 ### 8-95 Bus Feedback 2
 
-|**Default value:**|0|**Parameter type:**|Range, -200 - 200|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|N2|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, -200 - 200</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>N2</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter allows setting of a bus feedback value via the serial communication port or options. The feedback value forms part of the feedback handling. Bus feedback may be selected as feedback source.
 
 ### 8-96 Bus Feedback 3
 
-|**Default value:**|0|**Parameter type:**|Range, -200 - 200|
-|---|---|---|---|
-|**Setup:**|1 setup|**Conversion index:**|0|
-|**Data type:**|N2|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Range, -200 - 200</td></tr>
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>N2</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter allows setting of a bus feedback value via the serial communication port or options. The feedback value forms part of the feedback handling. Bus feedback may be selected as feedback source.
 
 ### 8-97 Response Error Codes
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [10]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [10]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-234"></span>
 

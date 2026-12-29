@@ -38,21 +38,26 @@ D’autres fonctions d’E/S peuvent être ajoutées aux variateurs de fréquenc
 
 **Tableau 5: Options d’extension fonctionnelle pour variateurs de fréquence iC7-Automation**
 
-|**Option**|**Description**|
-|---|---|
-|General Purpose I/O OC7C0|L’option General Purpose I/O ajoute trois entrées digitales, deux sorties digitales, deux entrées ana-<br>logiques, une sortie analogique et un dispositif de prise en charge de la mesure de la température<br>(Pt1000, Ni1000 et KTY81).|
-|Relay Option OC7R0|L’option Relais offre trois relais supplémentaires : 2 NO/NF et 1 NO nominal jusqu’à 250 V CA/2 A.|
-|Encoder/Resolver Option<br>OC7M0|L’option Encoder/Resolver permet de connecter un ou deux dispositifs comme retour de vitesse/po-<br>sition ou référence. Les types de dispositifs suivants sont pris en charge :<br>l<br>Codeur incrémental (TTL, HTL et SinCos)<br>l<br>Codeur absolu (SSI, HIPERFACE®, HIPERFACE DSL®, EnDat, BiSS C)<br>l<br>Résolveur<br>Les codeurs rotatifs et linéaires sont pris en charge. En outre, une sortie de simulation de codeur TTL<br>peut être utilisée pour dupliquer l’une des entrées de codeur/résolveur ou d’autres signaux de posi-<br>tion.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>General Purpose I/O OC7C0</td><td>L’option General Purpose I/O ajoute trois entrées digitales, deux sorties digitales, deux entrées ana-logiques, une sortie analogique et un dispositif de prise en charge de la mesure de la température (Pt1000, Ni1000 et KTY81).</td></tr>
+<tr><td>Relay Option OC7R0</td><td>L’option Relais offre trois relais supplémentaires : 2 NO/NF et 1 NO nominal jusqu’à 250 V CA/2 A.</td></tr>
+<tr><td>Encoder/Resolver Option OC7M0</td><td>L’option Encoder/Resolver permet de connecter un ou deux dispositifs comme retour de vitesse/po-sition ou référence. Les types de dispositifs suivants sont pris en charge :<br>• Codeur incrémental (TTL, HTL et SinCos)<br>• Codeur absolu (SSI, HIPERFACE®, HIPERFACE DSL®, EnDat, BiSS C)<br>• Résolveur<br>Les codeurs rotatifs et linéaires sont pris en charge. En outre, une sortie de simulation de codeur TTL peut être utilisée pour dupliquer l’une des entrées de codeur/résolveur ou d’autres signaux de posi-tion.</td></tr>
+</table>
+</div>
 
 <span id="page-40"></span>
 
 **Tableau 5: Options d’extension fonctionnelle pour variateurs de fréquence iC7-Automation  - (suite)**
 
-|**Option**|**Description**|
-|---|---|
-|Temperature Measurement|L’option Temperature Measurement ajoute cinq entrées de capteur de température avec entrée de|
-|OC7T0|compensation. Les capteurs pris en charge sont Pt100, Pt1000, Ni1000 et KTY81.|
-|Digital 230 V AC Input OC7D0|L’option Digital 230 V AC Input ajoute cinq entrées digitales 42-240 V CA isolées galvaniquement.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Temperature Measurement OC7T0</td><td>L’option Temperature Measurement ajoute cinq entrées de capteur de température avec entrée de compensation. Les capteurs pris en charge sont Pt100, Pt1000, Ni1000 et KTY81.</td></tr>
+<tr><td>Digital 230 V AC Input OC7D0</td><td>L’option Digital 230 V AC Input ajoute cinq entrées digitales 42-240 V CA isolées galvaniquement.</td></tr>
+</table>
+</div>
 
 ### 7.3.2 Emplacements d’option
 
@@ -70,15 +75,18 @@ Les options se trouvent dans les emplacements A-E. Pour plus d’informations su
 
 **Tableau 6: Nombre d’extensions fonctionnelles par châssis**
 
-|**Châssis**|**Nombre d’options**|**Emplacement d’option**|
-|---|---|---|
-|FA02a-FA05a|1|A|
-|FA02b|2|A, B|
-|FA03b-FA04b|3|A, B, C|
-|FA05b|4|A, B, C, D|
-|FA06-FA12|4|A, C, D, E|
-|FB09-FB12|||
-|FK06-FK12|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Nombre d’options</strong></th><th><strong>Emplacement d’option</strong></th></tr>
+<tr><td>FA02a-FA05a</td><td>1</td><td>A</td></tr>
+<tr><td>FA02b</td><td>2</td><td>A, B</td></tr>
+<tr><td>FA03b-FA04b</td><td>3</td><td>A, B, C</td></tr>
+<tr><td>FA05b</td><td>4</td><td>A, B, C, D</td></tr>
+<tr><td>FA06-FA12</td><td rowspan="3">4</td><td rowspan="3">A, C, D, E</td></tr>
+<tr><td>FB09-FB12</td></tr>
+<tr><td>FK06-FK12</td></tr>
+</table>
+</div>
 
 <span id="page-41"></span>
 
@@ -194,12 +202,14 @@ Pmoteur doit être saisie en watts. Voir le <u>Tableau 7</u> pour la valeur nomi
 
 **Tableau 7: Valeur nominale UCC pour les calculs**
 
-|**Tension d’alimentation**|**Tension réseau dans le**|**Réglage de la classe de ten-**|**Valeur UCC (V)**|
-|---|---|---|---|
-||**code du modèle**|**sion de l’unité**||
-|380-500 V|05|Basse|705|
-|||Moyenne|770|
-|||Haute|780|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension d’alimentation</strong></th><th><strong>Tension réseau dans le code du modèle</strong></th><th><strong>Réglage de la classe de ten-sion de l’unité</strong></th><th><strong>Valeur UCC (V)</strong></th></tr>
+<tr><td rowspan="3">380-500 V</td><td rowspan="3">05</td><td>Basse</td><td>705</td></tr>
+<tr><td>Moyenne</td><td>770</td></tr>
+<tr><td>Haute</td><td>780</td></tr>
+</table>
+</div>
 
 Mbr(%) est le couple pendant le freinage. Lors du freinage au-dessus du couple nominal (couple de 100 %), la courbe de charge appliquée (LO, HO1 ou HO2) du variateur doit être respectée.
 
@@ -233,48 +243,54 @@ En cas de freinage continu avec les châssis Fx02-Fx08, la puissance nominale du
 
 **Tableau 8: Valeurs nominales de la résistance de freinage pour les variateurs 380-500 V**
 
-|**Code produit**<sup>(1)</sup>|**Rmin [Ω]**|**Rmax [Ω]**|
-|---|---|---|
-|05-01A3|418|4650|
-|05-01A8|418|4650|
-|05-02A4|408|4650|
-|05-03A0|201|2240|
-|05-04A0|198|2240|
-|05-05A6|98|1090|
-|05-07A2|98|1090|
-|05-09A2|52|580|
-|05-12A5|52|580|
-|05-16A0|37|420|
-|05-24A0|25|280|
-|05-31A0|18|200|
-|05-38A0|12,6|140|
-|05-43A0|12,6|140|
-|05-61A0|8|89|
-|05-73A0|8|89|
-|05-90A0|5,3|59|
-|05-106A|5,3|59|
-|05-147A|3,2|36|
-|05-170A|3,2|36|
-|05-206A|3,6|36|
-|05-245A|2,9|29|
-|05-302A|2,4|24|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code produit</strong><sup>(1)</sup></th><th><strong>Rmin [Ω]</strong></th><th><strong>Rmax [Ω]</strong></th></tr>
+<tr><td>05-01A3</td><td>418</td><td>4650</td></tr>
+<tr><td>05-01A8</td><td>418</td><td>4650</td></tr>
+<tr><td>05-02A4</td><td>408</td><td>4650</td></tr>
+<tr><td>05-03A0</td><td>201</td><td>2240</td></tr>
+<tr><td>05-04A0</td><td>198</td><td>2240</td></tr>
+<tr><td>05-05A6</td><td>98</td><td>1090</td></tr>
+<tr><td>05-07A2</td><td>98</td><td>1090</td></tr>
+<tr><td>05-09A2</td><td>52</td><td>580</td></tr>
+<tr><td>05-12A5</td><td>52</td><td>580</td></tr>
+<tr><td>05-16A0</td><td>37</td><td>420</td></tr>
+<tr><td>05-24A0</td><td>25</td><td>280</td></tr>
+<tr><td>05-31A0</td><td>18</td><td>200</td></tr>
+<tr><td>05-38A0</td><td>12,6</td><td>140</td></tr>
+<tr><td>05-43A0</td><td>12,6</td><td>140</td></tr>
+<tr><td>05-61A0</td><td>8</td><td>89</td></tr>
+<tr><td>05-73A0</td><td>8</td><td>89</td></tr>
+<tr><td>05-90A0</td><td>5,3</td><td>59</td></tr>
+<tr><td>05-106A</td><td>5,3</td><td>59</td></tr>
+<tr><td>05-147A</td><td>3,2</td><td>36</td></tr>
+<tr><td>05-170A</td><td>3,2</td><td>36</td></tr>
+<tr><td>05-206A</td><td>3,6</td><td>36</td></tr>
+<tr><td>05-245A</td><td>2,9</td><td>29</td></tr>
+<tr><td>05-302A</td><td>2,4</td><td>24</td></tr>
+</table>
+</div>
 
 <span id="page-46"></span>
 
 **Tableau 8: Valeurs nominales de la résistance de freinage pour les variateurs 380-500 V - (suite)**
 
-|**Code produit**<sup>(1)</sup>|**Rmin [Ω]**|**Rmax [Ω]**|
-|---|---|---|
-|05-395A|2|20|
-|05-480A|1,6|16|
-|05-588A|1,4|14|
-|05-658A|1,5|15|
-|05-736A|0,8|8|
-|05-799A|0,9|9|
-|05-893A|2,0|20|
-|05-1 000|0,85|8,5|
-|05-1 120|0,9|9|
-|05-1 260|0,8|8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code produit</strong><sup>(1)</sup></th><th><strong>Rmin [Ω]</strong></th><th><strong>Rmax [Ω]</strong></th></tr>
+<tr><td>05-395A</td><td>2</td><td>20</td></tr>
+<tr><td>05-480A</td><td>1,6</td><td>16</td></tr>
+<tr><td>05-588A</td><td>1,4</td><td>14</td></tr>
+<tr><td>05-658A</td><td>1,5</td><td>15</td></tr>
+<tr><td>05-736A</td><td>0,8</td><td>8</td></tr>
+<tr><td>05-799A</td><td>0,9</td><td>9</td></tr>
+<tr><td>05-893A</td><td>2,0</td><td>20</td></tr>
+<tr><td>05-1 000</td><td>0,85</td><td>8,5</td></tr>
+<tr><td>05-1 120</td><td>0,9</td><td>9</td></tr>
+<tr><td>05-1 260</td><td>0,8</td><td>8</td></tr>
+</table>
+</div>
 
 _1) Le code produit se compose du code de tension réseau et du code de courant nominal du code du modèle. Pour plus d’informations, voir 12.2.1 Vue d’ensemble._
 

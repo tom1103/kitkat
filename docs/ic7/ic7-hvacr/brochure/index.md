@@ -659,27 +659,30 @@ Pour connaître les produits disponibles dans votre région, veuillez contacter 
 |iC7-HAVCR|THDi < 40 % à pleine charge<br>conformément à CEI 61 000-3-12|
 |iC7-HVACR ULH|THDi < 3 % à pleine charge et < 5 %<br>à charge partielle|
 
-|**Protection CEM**<br>**(classe de conformité**<br>**EN/CEI 61800-3)**<sup>**2]**</sup>|**Longueur de câble**<sup>**3]**</sup>|
-|---|---|
-|C1|Jusqu’à 50 m|
-|C2|Jusqu’à 150 m|
-|C3|Jusqu’à 300 m|
-|**Conformité**||
-|Classe de rendement|IE2 conformément à la norme<br>CEI 61800-9-2. Reportez-vous à<br>la directive sur l’écoconception<br>pour une liste complète des pertes<br>au point de fonctionnement souhaité.<br>L’outil MyDrive®Energy fournit<br>également des données sur l’efficacité<br>à charge partielle.|
-|Homologations|UL 61800-5-1 ed 3. EN CEI61800-5-1.<br>Pour d’autres approbations,<br>contactez Danfoss|
-|**E/S de sécurité fonctionnelle**||
-|STO|SIL3, PL e|
-|**E/S de commande – standard**||
-|Entrées analogiques (AI)|2|
-|– Mode tension|0-10 V, échelonnable|
-|– Mode courant|0/4-20 mA|
-|–  Prise en charge du capteur<br>de température|Pt1000, Ni1000, KTY81, KTY82, KTY84|
-|Sorties analogiques (AO)|1 ( 0/4-20 mA)|
-|Entrées digitales (DI)|4+2 (0/24 V, PNP ou NPN<br>sélectionnable)|
-|Sorties digitales (DO)|2 (0/24 V)<br>Les sorties digitales sont reconfigurées<br>à partir des entrées digitales|
-|Sorties relais (RO)|2 (NO/NF), 250 V CA/2 A, 24 V CC/2 A|
-|Tensions auxiliaires|Sortie 10 V (10 mA), sortie 24 V (150 mA)|
-|Alimentation externe|Entrée d’alimentation externe 24 V (2 A)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Protection CEM</strong><br><strong>(classe de conformité</strong><br><strong>EN/CEI 61800-3) <sup>2]</sup></strong></th><th><strong>Longueur de câble <sup>3]</sup></strong></th></tr>
+<tr><td>C1</td><td>Jusqu’à 50 m</td></tr>
+<tr><td>C2</td><td>Jusqu’à 150 m</td></tr>
+<tr><td>C3</td><td>Jusqu’à 300 m</td></tr>
+<tr><td><strong>Conformité</strong></td><td></td></tr>
+<tr><td>Classe de rendement</td><td>IE2 conformément à la norme<br>CEI 61800-9-2. Reportez-vous à<br>la directive sur l’écoconception<br>pour une liste complète des pertes<br>au point de fonctionnement souhaité. L’outil MyDrive® Energy fournit également des données sur l’eﬃcacité à charge partielle.</td></tr>
+<tr><td>Homologations</td><td>UL 61800-5-1 ed 3. EN CEI61800-5-1. Pour d’autres approbations,<br>contactez Danfoss</td></tr>
+<tr><td><strong>E/S de sécurité fonctionnelle</strong></td><td></td></tr>
+<tr><td>STO</td><td>SIL3, PL e</td></tr>
+<tr><td><strong>E/S de commande – standard</strong></td><td></td></tr>
+<tr><td>Entrées analogiques (AI)</td><td>2</td></tr>
+<tr><td>– Mode tension</td><td>0-10 V, échelonnable</td></tr>
+<tr><td>– Mode courant</td><td>0/4-20 mA</td></tr>
+<tr><td>– P rise en charge du capteur<br>de température</td><td>Pt1000, Ni1000, KTY81, KTY82, KTY84</td></tr>
+<tr><td>Sorties analogiques (AO)</td><td>1 ( 0/4-20 mA)</td></tr>
+<tr><td>Entrées digitales (DI)</td><td>4+2 (0/24 V, PNP ou NPN sélectionnable)</td></tr>
+<tr><td>Sorties digitales (DO)</td><td>2 (0/24 V)<br>Les sorties digitales sont reconﬁgurées à partir des entrées digitales</td></tr>
+<tr><td>Sorties relais (RO)</td><td>2 (NO/NF), 250 V CA/2 A, 24 V CC/2 A</td></tr>
+<tr><td>Tensions auxiliaires</td><td>Sortie 10 V (10 mA), sortie 24 V (150 mA)</td></tr>
+<tr><td>Alimentation externe</td><td>Entrée d’alimentation externe 24 V (2 A)</td></tr>
+</table>
+</div>
 
 1] La température nominale de fonctionnement varie selon les produits
 
@@ -710,20 +713,23 @@ C1 : destinée aux installations résidentielles, commerciales et industrielles 
 |– Affichage|Graphique 2,8", 9 lignes, niveaux<br>de gris, haute résolution|
 |– Boutons|« Back », « manuel embarqué »,<br>REM/LOC (HOA), etc.<br>Boutons tactile pour le fonctionne-<br>ment, la commande locale/à distance<br>(HOA) et une navigation aisée|
 
-|Mise en service|Configuration guidée et assistant<br>de configuration|
-|---|---|
-|Sauvegarde et restauration<br>des paramètres||
-|Journal des événements|Effacement de défauts et messages<br>d’avertissement|
-|Outils de mise en service|MyDrive® Insight*|
-|Outils techniques|MyDrive® Harmonics, MyDrive®<br>Select, MyDrive® Energy|
-|Raccordement facile du câble<br>d’alimentation|Bornes glissantes pour unités<br>de 30-90 kW.<br>Bornes débrochables pour unités<br>IP20 jusqu’à 22 kW.|
-|**Fonctions HVAC dédiées**||
-|Protection mode incendie|Protection mode incendie de base<br>et avancé|
-|Optimisation tour<br>de refroidissement|Algorithme intégré|
-|Enthalpie|Conversion point de rosée et<br>température du bulbe humide|
-|Boucles PID|4|
-|Surveillance conditionnelle|Enroulements du stator, enveloppe<br>de charge, surveillance des vibrations|
-|Surveillance de la puissance<br>et de l’énergie|Compteur kWh, heures<br>de fonctionnement, kW|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Mise en service</td><td>Conﬁguration guidée et assistant de conﬁguration</td></tr>
+<tr><td>Sauvegarde et restauration<br>des paramètres</td><td></td></tr>
+<tr><td>Journal des événements</td><td>Eﬀacement de défauts et messages d’avertissement</td></tr>
+<tr><td>Outils de mise en service</td><td>MyDrive® Insight*</td></tr>
+<tr><td>Outils techniques</td><td>MyDrive® Harmonics, MyDrive® Select, MyDrive® Energy</td></tr>
+<tr><td>Raccordement facile du câble d’alimentation</td><td>Bornes glissantes pour unités<br>de 30-90 kW.<br>Bornes débrochables pour unités IP20 jusqu’à 22 kW.</td></tr>
+<tr><td><strong>Fonctions HVAC dédiées</strong></td><td></td></tr>
+<tr><td>Protection mode incendie</td><td>Protection mode incendie de base et avancé</td></tr>
+<tr><td>Optimisation tour<br>de refroidissement</td><td>Algorithme intégré</td></tr>
+<tr><td>Enthalpie</td><td>Conversion point de rosée et température du bulbe humide</td></tr>
+<tr><td>Boucles PID</td><td>4</td></tr>
+<tr><td>Surveillance conditionnelle</td><td>Enroulements du stator, enveloppe de charge, surveillance des vibrations</td></tr>
+<tr><td>Surveillance de la puissance<br>et de l’énergie</td><td>Compteur kWh, heures<br>de fonctionnement, kW</td></tr>
+</table>
+</div>
 
 |**Catégorie CEM (code du modèle)**|**Châssis**||**Classe de conformité EN/CEI 61800**|||**-3**||
 |---|---|---|---|---|---|---|---|
@@ -1117,43 +1123,57 @@ E/S standard et panneau de commande. Configurations présélectionnées, voir ta
 
 Châssis FA02b à FA05b : Ajoutez 26 mm (1 po) à la profondeur. Les dimensions extérieures comprennent la bride de montage, sans les plaques de blindage CEM. Le poids est le poids maximum.
 
-|**Classe**|**de protection**|**IP20**|**IP21**|**IP55**|**IP20**|**IP21**|**IP55**|**IP20**|**IP21**|**IP55**|
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Châssis**||**FA06**|**FK06**|**FB06**|**FA07**|**FK07**|**FB07**|**FA08**|**FK08**|**FB08**|
-|[mm]|Largeur|200|209|216|230|239|246|255|267|274|
-||Hauteur|555|671|672|600|770|771|743|980|982|
-||Profondeur|294|303|303|308|327|327|368|367|367|
-|[kg]|Poids|26|28|29|35|38|38|55|62|62|
-|[po]|Largeur|7,9|8,2|8,5|9,1|9,4|9,6|10,0|10,5|10,8|
-||Hauteur|21,9|26,4|26,5|23,6|30,3|30,4|29,3|38,6|38,7|
-||Profondeur|11,6|11,9|11,9|12,1|12,9|12,9|14,0|14,4|14,4|
-|[lb]|Poids|57|61|64|77|84|84|121|137|137|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Classe de protection</strong></th><th><strong>IP20</strong></th><th><strong>IP21</strong></th><th><strong>IP55</strong></th><th><strong>IP20</strong></th><th><strong>IP21</strong></th><th><strong>IP55</strong></th><th><strong>IP20</strong></th><th><strong>IP21</strong></th><th><strong>IP55</strong></th></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>FA06</strong></td><td><strong>FK06</strong></td><td><strong>FB06</strong></td><td><strong>FA07</strong></td><td><strong>FK07</strong></td><td><strong>FB07</strong></td><td><strong>FA08</strong></td><td><strong>FK08</strong></td><td><strong>FB08</strong></td></tr>
+<tr><td>[mm] Largeur</td><td>200</td><td>209</td><td>216</td><td>230</td><td>239</td><td>246</td><td>255</td><td>267</td><td>274</td></tr>
+<tr><td>Hauteur</td><td>555</td><td>671</td><td>672</td><td>600</td><td>770</td><td>771</td><td>743</td><td>980</td><td>982</td></tr>
+<tr><td>Profondeur</td><td>294</td><td>303</td><td>303</td><td>308</td><td>327</td><td>327</td><td>368</td><td>367</td><td>367</td></tr>
+<tr><td>[kg] Poids</td><td>26</td><td>28</td><td>29</td><td>35</td><td>38</td><td>38</td><td>55</td><td>62</td><td>62</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[po]</td><td>Largeur<br>Hauteur<br>Profondeur</td><td>7,9<br>21,9<br>11,6</td><td>8,2<br>26,4<br>11,9</td><td>8,5<br>26,5<br>11,9</td><td>9,1<br>23,6<br>12,1</td><td>9,4<br>30,3<br>12,9</td><td>9,6<br>30,4<br>12,9</td><td>10,0<br>29,3<br>14,0</td><td>10,5<br>38,6<br>14,4</td><td>10,8 38,7 14,4</td></tr>
+<tr><td>[lb]</td><td>Poids</td><td>57</td><td>61</td><td>64</td><td>77</td><td>84</td><td>84</td><td>121</td><td>137</td><td>137</td></tr>
+</table>
+</div>
 
 Les dimensions extérieures comprennent la bride de montage, sans les plaques de blindage CEM. Le poids est le poids maximum.
 
-|**Classe**|**de protection**|**IP20**|**IP21/IP54**|**IP21/IP54**|**IP20**|**IP21/IP54**|**IP21/IP54**|**IP20**|**IP21/IP54**|**IP20**|**IP21/IP54**|
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Châssis**||**FA09**|**FK09a/**<br>**FB09a**|**FK09c/**<br>**FB09c**|**FA10**|**FK10a/**<br>**FB10a**|**FK10c/**<br>**FB10c**|**FA11**|**FK11/FB11**|**FA12**|**FK12/FB12**|
-|[mm]|Largeur|250|327|327|350|422|436|508|602|604|698|
-||Hauteur|889|999|1423|1096|1230|1779|1578|2043|1578|2043|
-||Profondeur|370|378|378|370|378|378|482|510|482|510|
-|[kg]|Poids|81|89|107|127|139|174|225|244|298|327|
-|[po]|Largeur|9,8|12,9|12,9|13,8|16,6|17,2|20|23,7|23,9|27,5|
-||Hauteur|35|39,3|56|43,1|48,4|77,8|62,1|80,4|62,1|80,4|
-||Profondeur|14,6|14,9|14,9|14,6|14,9|14,9|19|20,1|19|20,1|
-|[lb]|Poids|179|196|236|280|306|384|496|538|654|721|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Classe de protection Châssis</strong></th><th><strong>IP20 FA09</strong></th><th><strong>IP21/IP54 FK09a/FB09a</strong></th><th><strong>IP21/IP54 FK09c/FB09c</strong></th><th><strong>IP20 FA10</strong></th><th><strong>IP21/IP54 FK10a/FB10a</strong></th><th><strong>IP21/IP54 FK10c/FB10c</strong></th><th><strong>IP20 FA11</strong></th><th><strong>IP21/IP54 FK11/FB11</strong></th><th><strong>IP20 FA12</strong></th><th><strong>IP21/IP54 FK12/FB12</strong></th></tr>
+<tr><td>[mm] Largeur</td><td>250</td><td>327</td><td>327</td><td>350</td><td>422</td><td>436</td><td>508</td><td>602</td><td>604</td><td>698</td></tr>
+<tr><td>Hauteur</td><td>889</td><td>999</td><td>1423</td><td>1096</td><td>1230</td><td>1779</td><td>1578</td><td>2043</td><td>1578</td><td>2043</td></tr>
+<tr><td>Profondeur</td><td>370</td><td>378</td><td>378</td><td>370</td><td>378</td><td>378</td><td>482</td><td>510</td><td>482</td><td>510</td></tr>
+<tr><td>[kg] Poids</td><td>81</td><td>89</td><td>107</td><td>127</td><td>139</td><td>174</td><td>225</td><td>244</td><td>298</td><td>327</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>[po]</td><td>Largeur<br>Hauteur<br>Profondeur</td><td>9,8<br>35<br>14,6</td><td>12,9<br>39,3<br>14,9</td><td>12,9<br>56<br>14,9</td><td>13,8<br>43,1<br>14,6</td><td>16,6<br>48,4<br>14,9</td><td>17,2<br>77,8<br>14,9</td><td>20<br>62,1<br>19</td><td>23,7<br>80,4<br>20,1</td><td>23,9<br>62,1<br>19</td><td>27,5 80,4 20,1</td></tr>
+<tr><td>[lb]</td><td>Poids</td><td>179</td><td>196</td><td>236</td><td>280</td><td>306</td><td>384</td><td>496</td><td>538</td><td>654</td><td>721</td></tr>
+</table>
+</div>
 
 Le poids est le poids maximum.
 
 #### Variateur de fréquence iC7-HVACR ULH
 
-|**Classe de protection**||**IP20**|**IP21**|**IP55**|**IP21/IP54**|
-|---|---|---|---|---|---|
-|**Châssis**||**FA10b**|**FK07**|**FB07**|**FK10b/FB10b**|
-|[mm/po]|Largeur|351/13,8|239/9,4|246/9,6|422/16,6|
-||Hauteur|1183/46,6|770/30,3|771/30,4|1183/46,6|
-||Profondeur|500/19,7|327/12,9|327/12,9|535/21,1|
-|[kg/lb]|Poids|155/342|38/83|38/84|158/348|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Classe de protection</strong></th><th><strong>IP20</strong></th><th><strong>IP21</strong></th><th><strong>IP55</strong></th><th><strong>IP21/IP54</strong></th></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>FA10b</strong></td><td><strong>FK07</strong></td><td><strong>FB07</strong></td><td><strong>FK10b/FB10b</strong></td></tr>
+<tr><td>[mm/po] Largeur</td><td>351/13,8</td><td>239/9,4</td><td>246/9,6</td><td>422/16,6</td></tr>
+<tr><td>Hauteur</td><td>1183/46,6</td><td>770/30,3</td><td>771/30,4</td><td>1183/46,6</td></tr>
+<tr><td>Profondeur</td><td>500/19,7</td><td>327/12,9</td><td>327/12,9</td><td>535/21,1</td></tr>
+<tr><td>[kg/lb] Poids</td><td>155/342</td><td>38/83</td><td>38/84</td><td>158/348</td></tr>
+</table>
+</div>
 
 Le poids est le poids maximum.
 
@@ -1302,12 +1322,15 @@ Description du code produit : Code du modèle iC7-HVACR et variantes ULH Pour pl
 
 ## Options
 
-|**Extensions fonctionnelles**|**Description**|
-|---|---|
-|E/S à usage général OC7C0|Carte d’extension E/S à usage général<br>3 entrées digitales<br>2 sorties digitales<br>2 entrées analogiques<br>1 sortie analogique|
-|Relay Option OC7R0|Carte d’extension d’E/S de relais, avec 3 relais|
-|Temperature Measurement OC7T0|L’option Temperature Measurement ajoute cinq entrées de capteur de température<br>avec entrée de compensation.<br>Les capteurs pris en charge sont Pt100, Pt1000, Ni1000 et KTY81|
-|Température et E/S analogique OC7T2|Mesure de la température et carte optionnelle d’E/S analogiques 3 entrées analogiques<br>3 sorties analogiques<br>3 entrées de température<br>Les capteurs de température compatibles sont Pt1000, NTC 3 kΩ et NTC type II 10 kΩ.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Extensions fonctionnelles</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>E/S à usage général OC7C0</td><td>Carte d’extension E/S à usage général<br>3 entrées digitales<br>2 sorties digitales<br>2 entrées analogiques<br>1 sortie analogique</td></tr>
+<tr><td>Relay Option OC7R0</td><td>Carte d’extension d’E/S de relais, avec 3 relais</td></tr>
+<tr><td>Temperature Measurement OC7T0</td><td>L’option Temperature Measurement ajoute cinq entrées de capteur de température avec entrée de compensation.<br>Les capteurs pris en charge sont Pt100, Pt1000, Ni1000 et KTY81</td></tr>
+<tr><td>Température et E/S analogique OC7T2</td><td>Mesure de la température et carte optionnelle d’E/S analogiques 3 entrées analogiques 3 sorties analogiques<br>3 entrées de température<br>Les capteurs de température compatibles sont Pt1000, NTC 3 kΩ et NTC type II 10 kΩ.</td></tr>
+</table>
+</div>
 
 ## Bus de terrain
 

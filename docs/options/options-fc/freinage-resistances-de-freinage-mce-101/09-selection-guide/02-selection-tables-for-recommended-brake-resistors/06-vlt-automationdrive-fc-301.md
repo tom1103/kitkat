@@ -4,162 +4,187 @@
 
 **Table 40: Code Numbers for Brake Resistors, T2, Horizontal Braking 10% Duty Cycle**
 
-|**FC 301**||||**Horizontal braking 10% duty cycle**|||||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Drive data**||||**Brake**|**resistor data**||||**Installation**||
-|**Mains**|**Pm**|**Rmin**|**Rbr.nom**|**Rrec**|**Pbr.cont.**|**Code number**|||**Cable**|**Thermo**|
-|**type**|**[kW (hp)]**|**[Ω]**|**[Ω]**|**[Ω]**|**[kW]**|**Wire IP54**|**Screw termi-**<br>**nal IP65**|**Bolt connec-**<br>**tion IP20**|**cross-sec-**<br>**tion [mm**<sup>**2**</sup><br>**(AWG)]**|**relay [A]**|
-|T2|0.25 (0.34)|368|415.9|410|0.100|175U3004|–|–|1.5 (16)|0.5|
-|T2|0.37 (0.50)|248|280.7|300|0.100|175U3006|–|–|1.5 (16)|0.6|
-|T2|0.55 (0.75)|166|188.7|200|0.100|175U3011|–|–|1.5 (16)|0.7|
-|T2|0.75 (1.0)|121|138.4|145|0.100|175U3016|–|–|1.5 (16)|0.8|
-|T2|1.1 (1.5)|81|92|100|0.100|175U3021|–|–|1.5 (16)|0.9|
-|T2|1.5 (2.0)|58.5|66.5|70|0.200|175U3026|–|–|1.5 (16)|1.6|
-|T2|2.2 (3.0)|40.2|44.6|48|0.200|175U3031|–|–|1.5 (16)|1.9|
-|T2|3.0 (4.0)|29.1|32.3|35|0.300|175U3325|–|–|1.5 (16)|2.7|
-|T2|3.7 (5.0)|22.5|25.9|27|0.360|175U3326|–|–|1.5 (16)|3.5|
-|T2|5.5 (7.5)|17.7|19.7|18|0.570|175U3327|–|–|1.5 (16)|5.3|
-|T2|7.5 (10)|12.6|14.3|13|0.680|175U3328|–|–|1.5 (16)|6.8|
-|T2|11 (15)|8.7|9.7|9|1.130|175U3329|–|–|2.5 (14)|10.5|
-|T2|15 (20)|5.3|7.5|5.7|1.400|175U3330|–|–|4 (12)|15|
-|T2|18.5 (25)|5.1|6.0|5.7|1.700|175U3331|–|–|4 (12)|16|
-|T2|22 (30)|3.2|5.0|3.5|2.200|175U3332|–|–|6 (10)|24|
-|T2|30 (40)|3.0|3.7|3.5|2.800|175U3333|–|–|10 (8)|27|
-|T2|37 (50)|2.4|3.0|2.8|3.200|175U3334|–|–|16 (6)|32|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>FC 301</strong></th><th colspan="7"><strong>Horizontal braking 10% duty cycle</strong></th></tr>
+<tr><td colspan="4"><strong>Drive data</strong></td><td colspan="5"><strong>Brake resistor data</strong></td><td colspan="2"><strong>Installation</strong></td></tr>
+<tr><td rowspan="2"><strong>Mains type</strong></td><td rowspan="2"><strong>Pm</strong><br><strong>[kW (hp)]</strong></td><td rowspan="2"><strong>Rmin [Ω]</strong></td><td rowspan="2"><strong>Rbr.nom [Ω]</strong></td><td rowspan="2"><strong>Rrec [Ω]</strong></td><td rowspan="2"><strong>Pbr.cont. [kW]</strong></td><td colspan="3"><strong>Code number</strong></td><td rowspan="2"><strong>Cable cross-sec-tion [mm<sup>2</sup> (AWG)]</strong></td><td rowspan="2"><strong>Thermo relay [A]</strong></td></tr>
+<tr><td><strong>Wire IP54</strong></td><td><strong>Screw termi-nal IP65</strong></td><td><strong>Bolt connec-tion IP20</strong></td></tr>
+<tr><td>T2</td><td>0.25 (0.34)</td><td>368</td><td>415.9</td><td>410</td><td>0.100</td><td>175U3004</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.5</td></tr>
+<tr><td>T2</td><td>0.37 (0.50)</td><td>248</td><td>280.7</td><td>300</td><td>0.100</td><td>175U3006</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.6</td></tr>
+<tr><td>T2</td><td>0.55 (0.75)</td><td>166</td><td>188.7</td><td>200</td><td>0.100</td><td>175U3011</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.7</td></tr>
+<tr><td>T2</td><td>0.75 (1.0)</td><td>121</td><td>138.4</td><td>145</td><td>0.100</td><td>175U3016</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.8</td></tr>
+<tr><td>T2</td><td>1.1 (1.5)</td><td>81</td><td>92</td><td>100</td><td>0.100</td><td>175U3021</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.9</td></tr>
+<tr><td>T2</td><td>1.5 (2.0)</td><td>58.5</td><td>66.5</td><td>70</td><td>0.200</td><td>175U3026</td><td>–</td><td>–</td><td>1.5 (16)</td><td>1.6</td></tr>
+<tr><td>T2</td><td>2.2 (3.0)</td><td>40.2</td><td>44.6</td><td>48</td><td>0.200</td><td>175U3031</td><td>–</td><td>–</td><td>1.5 (16)</td><td>1.9</td></tr>
+<tr><td>T2</td><td>3.0 (4.0)</td><td>29.1</td><td>32.3</td><td>35</td><td>0.300</td><td>175U3325</td><td>–</td><td>–</td><td>1.5 (16)</td><td>2.7</td></tr>
+<tr><td>T2</td><td>3.7 (5.0)</td><td>22.5</td><td>25.9</td><td>27</td><td>0.360</td><td>175U3326</td><td>–</td><td>–</td><td>1.5 (16)</td><td>3.5</td></tr>
+<tr><td>T2</td><td>5.5 (7.5)</td><td>17.7</td><td>19.7</td><td>18</td><td>0.570</td><td>175U3327</td><td>–</td><td>–</td><td>1.5 (16)</td><td>5.3</td></tr>
+<tr><td>T2</td><td>7.5 (10)</td><td>12.6</td><td>14.3</td><td>13</td><td>0.680</td><td>175U3328</td><td>–</td><td>–</td><td>1.5 (16)</td><td>6.8</td></tr>
+<tr><td>T2</td><td>11 (15)</td><td>8.7</td><td>9.7</td><td>9</td><td>1.130</td><td>175U3329</td><td>–</td><td>–</td><td>2.5 (14)</td><td>10.5</td></tr>
+<tr><td>T2</td><td>15 (20)</td><td>5.3</td><td>7.5</td><td>5.7</td><td>1.400</td><td>175U3330</td><td>–</td><td>–</td><td>4 (12)</td><td>15</td></tr>
+<tr><td>T2</td><td>18.5 (25)</td><td>5.1</td><td>6.0</td><td>5.7</td><td>1.700</td><td>175U3331</td><td>–</td><td>–</td><td>4 (12)</td><td>16</td></tr>
+<tr><td>T2</td><td>22 (30)</td><td>3.2</td><td>5.0</td><td>3.5</td><td>2.200</td><td>175U3332</td><td>–</td><td>–</td><td>6 (10)</td><td>24</td></tr>
+<tr><td>T2</td><td>30 (40)</td><td>3.0</td><td>3.7</td><td>3.5</td><td>2.800</td><td>175U3333</td><td>–</td><td>–</td><td>10 (8)</td><td>27</td></tr>
+<tr><td>T2</td><td>37 (50)</td><td>2.4</td><td>3.0</td><td>2.8</td><td>3.200</td><td>175U3334</td><td>–</td><td>–</td><td>16 (6)</td><td>32</td></tr>
+</table>
+</div>
 
 ## 9.2.6.2 Code Numbers for Brake Resistors, FC 301, T2, Vertical Braking 40% Duty Cycle
 
 **Table 41: Code Numbers for Brake Resistors, T2, Vertical Braking 40% Duty Cycle**
 
-|**FC 301**||||**Vertical braking 4**||**0% duty cycle**|||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Drive data**||||**Brake**|**resistor data**||||**Installation**||
-|**Mains**<br>**type**|**Pm**<br>**[kW (hp)]**|**Rmin**<br>**[Ω]**|**Rbr.nom**<br>**[Ω]**|**Rrec**<br>**[Ω]**|**Pbr.cont.**<br>**[kW]**|**Code number**<br>**Wire IP54**|**Screw termi-**<br>**nal IP65**|**Bolt connec-**<br>**tion IP20**|**Cable**<br>**cross-sec-**<br>**tion [mm**<sup>**2**</sup><br>**(AWG)]**|**Thermo**<br>**relay [A]**|
-|T2|0.25 (0.34)|368|415.9|410|0.100|175U3004|–|–|1.5 (16)|0.5|
-|T2|0.37 (0.50)|248|280.7|300|0.200|175U3096|–|–|1.5 (16)|0.8|
-|T2|0.55 (0.75)|166|188.7|200|0.200|175U3008|–|–|1.5 (16)|0.9|
-|T2|0.75 (1.0)|121|138.4|145|0.300|175U3300|–|–|1.5 (16)|1.3|
-|T2|1.1 (1.5)|81|92|100|0.450|175U3301|–|–|1.5 (16)|2.0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>FC 301</strong></th><th colspan="7"><strong>Vertical braking 40% duty cycle</strong></th></tr>
+<tr><td colspan="4"><strong>Drive data</strong></td><td colspan="5"><strong>Brake resistor data</strong></td><td colspan="2"><strong>Installation</strong></td></tr>
+<tr><td rowspan="2"><strong>Mains type</strong></td><td rowspan="2"><strong>Pm</strong><br><strong>[kW (hp)]</strong></td><td rowspan="2"><strong>Rmin [Ω]</strong></td><td rowspan="2"><strong>Rbr.nom [Ω]</strong></td><td rowspan="2"><strong>Rrec [Ω]</strong></td><td rowspan="2"><strong>Pbr.cont. [kW]</strong></td><td colspan="3"><strong>Code number</strong></td><td rowspan="2"><strong>Cable cross-sec-tion [mm<sup>2</sup> (AWG)]</strong></td><td rowspan="2"><strong>Thermo relay [A]</strong></td></tr>
+<tr><td><strong>Wire IP54</strong></td><td><strong>Screw termi-nal IP65</strong></td><td><strong>Bolt connec-tion IP20</strong></td></tr>
+<tr><td>T2</td><td>0.25 (0.34)</td><td>368</td><td>415.9</td><td>410</td><td>0.100</td><td>175U3004</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.5</td></tr>
+<tr><td>T2</td><td>0.37 (0.50)</td><td>248</td><td>280.7</td><td>300</td><td>0.200</td><td>175U3096</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.8</td></tr>
+<tr><td>T2</td><td>0.55 (0.75)</td><td>166</td><td>188.7</td><td>200</td><td>0.200</td><td>175U3008</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.9</td></tr>
+<tr><td>T2</td><td>0.75 (1.0)</td><td>121</td><td>138.4</td><td>145</td><td>0.300</td><td>175U3300</td><td>–</td><td>–</td><td>1.5 (16)</td><td>1.3</td></tr>
+<tr><td>T2</td><td>1.1 (1.5)</td><td>81</td><td>92</td><td>100</td><td>0.450</td><td>175U3301</td><td>–</td><td>–</td><td>1.5 (16)</td><td>2.0</td></tr>
+</table>
+</div>
 
 <span id="page-84"></span>
 
-|**FC 301**||||**Vertical braking 4**||**0% duty cycle**|||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Drive data**||||**Brake**|**resistor data**||||**Installation**||
-|**Mains**|**Pm**<br>|**Rmin**<br>|**Rbr.nom**<br>|**Rrec**<br>|**Pbr.cont.**<br>|**Code number**|||**Cable**|**Thermo**|
-|**type**|**[kW (hp)]**|**[Ω]**|**[Ω]**|**[Ω]**|**[kW]**|**Wire IP54**|**Screw termi-**<br>**nal IP65**|**Bolt connec-**<br>**tion IP20**|**cross-sec-**<br>**tion [mm**<sup>**2**</sup><br>**(AWG)]**|**relay [A]**|
-|T2|1.5 (2.0)|58.5|66.5|70|0.570|175U3302|–|–|1.5 (16)|2.7|
-|T2|2.2 (3.0)|40.2|44.6|48|0.960|175U3303|–|–|1.5 (16)|4.2|
-|T2|3.0 (4.0)|29.1|32.3|35|1.130|175U3304|–|–|1.5 (16)|5.4|
-|T2|3.7 (4.0)|22.5|25.9|27|1.400|175U3305|–|–|1.5 (16)|6.7|
-|T2|5.5 (7.5)|17.7|19.7|18|2.200|175U3306|–|–|1.5 (16)|10.4|
-|T2|7.5 (10)|12.6|14.3|13|3.200|175U3307|–|–|2.5 (14)|14.7|
-|T2|11 (15)|8.7|9.7|9.0|5.500|–|175U3177|–|4 (12)|23|
-|T2|15 (20)|5.3|7.5|5.7|6.000|–|–|175U3233|10 (8)|33|
-|T2|18.5 (25)|5.1|6.0|5.7|8.000|–|–|175U3234|10 (8)|38|
-|T2|22 (30)|3.2|5.0|3.5|9.000|–|–|175U3235|16 (6)|51|
-|T2|30 (40)|3.0|3.7|3.5|14.000|–|–|175U3224|25 (4)|63|
-|T2|37 (50)|2.4|3.0|2.8|17.000|–|–|175U3227|35 (2)|78|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>FC 301</strong></th><th colspan="7"><strong>Vertical braking 40% duty cycle</strong></th></tr>
+<tr><td colspan="4"><strong>Drive data</strong></td><td colspan="5"><strong>Brake resistor data</strong></td><td colspan="2"><strong>Installation</strong></td></tr>
+<tr><td rowspan="2"><strong>Mains type</strong></td><td rowspan="2"><strong>Pm</strong><br><strong>[kW (hp)]</strong></td><td rowspan="2"><strong>Rmin [Ω]</strong></td><td rowspan="2"><strong>Rbr.nom [Ω]</strong></td><td rowspan="2"><strong>Rrec [Ω]</strong></td><td rowspan="2"><strong>Pbr.cont. [kW]</strong></td><td colspan="3"><strong>Code number</strong></td><td rowspan="2"><strong>Cable cross-sec-tion [mm<sup>2</sup> (AWG)]</strong></td><td rowspan="2"><strong>Thermo relay [A]</strong></td></tr>
+<tr><td><strong>Wire IP54</strong></td><td><strong>Screw termi-nal IP65</strong></td><td><strong>Bolt connec-tion IP20</strong></td></tr>
+<tr><td>T2</td><td>1.5 (2.0)</td><td>58.5</td><td>66.5</td><td>70</td><td>0.570</td><td>175U3302</td><td>–</td><td>–</td><td>1.5 (16)</td><td>2.7</td></tr>
+<tr><td>T2</td><td>2.2 (3.0)</td><td>40.2</td><td>44.6</td><td>48</td><td>0.960</td><td>175U3303</td><td>–</td><td>–</td><td>1.5 (16)</td><td>4.2</td></tr>
+<tr><td>T2</td><td>3.0 (4.0)</td><td>29.1</td><td>32.3</td><td>35</td><td>1.130</td><td>175U3304</td><td>–</td><td>–</td><td>1.5 (16)</td><td>5.4</td></tr>
+<tr><td>T2</td><td>3.7 (4.0)</td><td>22.5</td><td>25.9</td><td>27</td><td>1.400</td><td>175U3305</td><td>–</td><td>–</td><td>1.5 (16)</td><td>6.7</td></tr>
+<tr><td>T2</td><td>5.5 (7.5)</td><td>17.7</td><td>19.7</td><td>18</td><td>2.200</td><td>175U3306</td><td>–</td><td>–</td><td>1.5 (16)</td><td>10.4</td></tr>
+<tr><td>T2</td><td>7.5 (10)</td><td>12.6</td><td>14.3</td><td>13</td><td>3.200</td><td>175U3307</td><td>–</td><td>–</td><td>2.5 (14)</td><td>14.7</td></tr>
+<tr><td>T2</td><td>11 (15)</td><td>8.7</td><td>9.7</td><td>9.0</td><td>5.500</td><td>–</td><td>175U3177</td><td>–</td><td>4 (12)</td><td>23</td></tr>
+<tr><td>T2</td><td>15 (20)</td><td>5.3</td><td>7.5</td><td>5.7</td><td>6.000</td><td>–</td><td>–</td><td>175U3233</td><td>10 (8)</td><td>33</td></tr>
+<tr><td>T2</td><td>18.5 (25)</td><td>5.1</td><td>6.0</td><td>5.7</td><td>8.000</td><td>–</td><td>–</td><td>175U3234</td><td>10 (8)</td><td>38</td></tr>
+<tr><td>T2</td><td>22 (30)</td><td>3.2</td><td>5.0</td><td>3.5</td><td>9.000</td><td>–</td><td>–</td><td>175U3235</td><td>16 (6)</td><td>51</td></tr>
+<tr><td>T2</td><td>30 (40)</td><td>3.0</td><td>3.7</td><td>3.5</td><td>14.000</td><td>–</td><td>–</td><td>175U3224</td><td>25 (4)</td><td>63</td></tr>
+<tr><td>T2</td><td>37 (50)</td><td>2.4</td><td>3.0</td><td>2.8</td><td>17.000</td><td>–</td><td>–</td><td>175U3227</td><td>35 (2)</td><td>78</td></tr>
+</table>
+</div>
 
 ## 9.2.6.3 Code Numbers for Brake Resistors FC 301, T2, Flat-pack for Horizontal Conveyors
 
 **Table 42: Flat-pack IP65 Brake Resistors for Horizontal Conveyors, FC 301 T2, 200–240 V**
 
-|**FC 301 T2**|**Pm**<br>|**Rmin**<br>|**Flat-pack IP6**|**5 for horizontal conveyors**|||
-|---|---|---|---|---|---|---|
-||**[kW (hp)]**|**[Ω]**|||||
-||||**Rbr,nom**<br>**[Ω]**|**Rrec per item**<br>**[Ω/W]**|**Duty cycle**<br>**[%]**|**Code number**|
-|PK25|0.25|368|416|430/100|40|175U1002|
-|PK37|0.37|248|281|330/100 or<br>310/200|27 or 55|175U1003 or<br>175U0984|
-|PK55|0.55|166|189|220/100 or<br>210/200|20 or 37|175U1004 or<br>175U0987|
-|PK75|0.75|121|138|150/100 or<br>150/200|14 or 27|175U1005 or<br>175U0989|
-|P1K1|1.1|81|92|100/100 or<br>100/200|10 or 19|175U1006 or<br>175U0991|
-|P1K5|1.5|58.5|66.5|72/200|14|175U0992|
-|P2K2|2.2|40.2|44.6|50/200|10|175U0993|
-|P3K0|3.0|29.1|32.3|35/200 or 72/200|7 or 14|175U0994 or 2 x<br>175U0992|
-|P3K7|3.7|22.5|25.9|60/200|11|2 x 175U0996|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>FC 301 T2</strong></th><th rowspan="2"><strong>Pm</strong><br><strong>[kW (hp)]</strong></th><th rowspan="2"><strong>Rmin</strong><br><strong>[Ω]</strong></th><th colspan="4"><strong>Flat-pack IP65 for horizontal conveyors</strong></th></tr>
+<tr><td><strong>Rbr,nom</strong><br><strong>[Ω]</strong></td><td><strong>Rrec per item [Ω/W]</strong></td><td><strong>Duty cycle</strong><br><strong>[%]</strong></td><td><strong>Code number</strong></td></tr>
+<tr><td>PK25</td><td>0.25</td><td>368</td><td>416</td><td>430/100</td><td>40</td><td>175U1002</td></tr>
+<tr><td>PK37</td><td>0.37</td><td>248</td><td>281</td><td>330/100 or 310/200</td><td>27 or 55</td><td>175U1003 or 175U0984</td></tr>
+<tr><td>PK55</td><td>0.55</td><td>166</td><td>189</td><td>220/100 or 210/200</td><td>20 or 37</td><td>175U1004 or 175U0987</td></tr>
+<tr><td>PK75</td><td>0.75</td><td>121</td><td>138</td><td>150/100 or 150/200</td><td>14 or 27</td><td>175U1005 or 175U0989</td></tr>
+<tr><td>P1K1</td><td>1.1</td><td>81</td><td>92</td><td>100/100 or 100/200</td><td>10 or 19</td><td>175U1006 or 175U0991</td></tr>
+<tr><td>P1K5</td><td>1.5</td><td>58.5</td><td>66.5</td><td>72/200</td><td>14</td><td>175U0992</td></tr>
+<tr><td>P2K2</td><td>2.2</td><td>40.2</td><td>44.6</td><td>50/200</td><td>10</td><td>175U0993</td></tr>
+<tr><td>P3K0</td><td>3.0</td><td>29.1</td><td>32.3</td><td>35/200 or 72/200</td><td>7 or 14</td><td>175U0994 or 2 x 175U0992</td></tr>
+<tr><td>P3K7</td><td>3.7</td><td>22.5</td><td>25.9</td><td>60/200</td><td>11</td><td>2 x 175U0996</td></tr>
+</table>
+</div>
 
 <span id="page-85"></span>
 
 ## 9.2.6.4 Code Numbers for Brake Resistors FC 301, T4, Horizontal Braking 10% Duty Cycle
 
-|**FC 301**||||**Horizontal braking 10% duty cycle**|||||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Drive data**||||**Brake resistor data**|||||**Installation**||
-|**Mains**|**Pm**|**Rmin**|**Rbr.nom**|**Rrec**|**Pbr.cont.**|**Code number**|||**Cable**|**Thermo**|
-|**type**|**[kW (hp)]**|**[Ω]**|**[Ω]**|**[Ω]**|**[kW]**|**Wire IP54**|**Screw termi-**<br>**nal IP65**|**Bolt connec-**<br>**tion IP20**|**cross-sec-**<br>**tion [mm**<sup>**2**</sup><br>**(AWG)]**|**relay [A]**|
-|T4|0.37 (0.50)|1000|1121.4|1200|0.100|175U3000|–|–|1.5 (16)|0.3|
-|T4|0.55 (0.75)|620|749.8|850|0.100|175U3001|–|–|1.5 (16)|0.4|
-|T4|0.75 (1.0)|485|547.6|630|0.100|175U3002|–|–|1.5 (16)|0.4|
-|T4|1.1 (1.5)|329|365.3|410|0.100|175U3004|–|–|1.5 (16)|0.5|
-|T4|1.5 (2.0)|240|263|270|0.200|175U3007|–|–|1.5 (16)|0.8|
-|T4|2.2 (3.0)|161|176.5|200|0.200|175U3008|–|–|1.5 (16)|0.9|
-|T4|3.0 (4.0)|117|127.9|145|0.300|175U3300|–|–|1.5 (16)|1.3|
-|T4|4.0 (5.0)|86.9|94.6|110|0.450|175U3335|–|–|1.5 (16)|1.9|
-|T4|5.5 (7.5)|62.5|68.2|80|0.570|175U3336|–|–|1.5 (16)|2.5|
-|T4|7.5 (10)|45.3|49.6|56|0.680|175U3337|–|–|1.5 (16)|3.3|
-|T4|11 (15)|34.9|38|38|1.130|175U3338|–|–|1.5 (16)|5.2|
-|T4|15 (20)|25.3|27.7|28|1.400|175U3339|–|–|1.5 (16)|6.7|
-|T4|18.5 (25)|20.3|22.3|22|1.700|175U3340|–|–|1.5 (16)|8.3|
-|T4|22 (30)|16.9|18.7|19|2.200|175U3357|–|–|1.5 (16)|10.1|
-|T4|30 (40)|13.2|14.5|14|2.800|175U3341|–|–|2.5 (14)|13.3|
-|T4|37 (50)|10.6|11.7|12|3.200|175U3359|–|–|2.5 (14)|15.3|
-|T4|45 (60)|8.7|9.6|9.5|4.200|–|175U3066|–|4 (12)|20|
-|T4|55 (75)|6.6|7.8|7.0|5.500|–|175U3071|–|6 (10)|26|
-|T4|75 (100)|4.2|5.7|5.5|7.000|–|–|175U3231|10 (8)|36|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>FC 301</strong></th><th colspan="7"><strong>Horizontal braking 10% duty cycle</strong></th></tr>
+<tr><td colspan="4"><strong>Drive data</strong></td><td colspan="5"><strong>Brake resistor data</strong></td><td colspan="2"><strong>Installation</strong></td></tr>
+<tr><td rowspan="2"><strong>Mains type</strong></td><td rowspan="2"><strong>Pm</strong><br><strong>[kW (hp)]</strong></td><td rowspan="2"><strong>Rmin [Ω]</strong></td><td rowspan="2"><strong>Rbr.nom [Ω]</strong></td><td rowspan="2"><strong>Rrec [Ω]</strong></td><td rowspan="2"><strong>Pbr.cont. [kW]</strong></td><td colspan="3"><strong>Code number</strong></td><td rowspan="2"><strong>Cable cross-sec-tion [mm<sup>2</sup> (AWG)]</strong></td><td rowspan="2"><strong>Thermo relay [A]</strong></td></tr>
+<tr><td><strong>Wire IP54</strong></td><td><strong>Screw termi-nal IP65</strong></td><td><strong>Bolt connec-tion IP20</strong></td></tr>
+<tr><td>T4</td><td>0.37 (0.50)</td><td>1000</td><td>1121.4</td><td>1200</td><td>0.100</td><td>175U3000</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.3</td></tr>
+<tr><td>T4</td><td>0.55 (0.75)</td><td>620</td><td>749.8</td><td>850</td><td>0.100</td><td>175U3001</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.4</td></tr>
+<tr><td>T4</td><td>0.75 (1.0)</td><td>485</td><td>547.6</td><td>630</td><td>0.100</td><td>175U3002</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.4</td></tr>
+<tr><td>T4</td><td>1.1 (1.5)</td><td>329</td><td>365.3</td><td>410</td><td>0.100</td><td>175U3004</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.5</td></tr>
+<tr><td>T4</td><td>1.5 (2.0)</td><td>240</td><td>263</td><td>270</td><td>0.200</td><td>175U3007</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.8</td></tr>
+<tr><td>T4</td><td>2.2 (3.0)</td><td>161</td><td>176.5</td><td>200</td><td>0.200</td><td>175U3008</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.9</td></tr>
+<tr><td>T4</td><td>3.0 (4.0)</td><td>117</td><td>127.9</td><td>145</td><td>0.300</td><td>175U3300</td><td>–</td><td>–</td><td>1.5 (16)</td><td>1.3</td></tr>
+<tr><td>T4</td><td>4.0 (5.0)</td><td>86.9</td><td>94.6</td><td>110</td><td>0.450</td><td>175U3335</td><td>–</td><td>–</td><td>1.5 (16)</td><td>1.9</td></tr>
+<tr><td>T4</td><td>5.5 (7.5)</td><td>62.5</td><td>68.2</td><td>80</td><td>0.570</td><td>175U3336</td><td>–</td><td>–</td><td>1.5 (16)</td><td>2.5</td></tr>
+<tr><td>T4</td><td>7.5 (10)</td><td>45.3</td><td>49.6</td><td>56</td><td>0.680</td><td>175U3337</td><td>–</td><td>–</td><td>1.5 (16)</td><td>3.3</td></tr>
+<tr><td>T4</td><td>11 (15)</td><td>34.9</td><td>38</td><td>38</td><td>1.130</td><td>175U3338</td><td>–</td><td>–</td><td>1.5 (16)</td><td>5.2</td></tr>
+<tr><td>T4</td><td>15 (20)</td><td>25.3</td><td>27.7</td><td>28</td><td>1.400</td><td>175U3339</td><td>–</td><td>–</td><td>1.5 (16)</td><td>6.7</td></tr>
+<tr><td>T4</td><td>18.5 (25)</td><td>20.3</td><td>22.3</td><td>22</td><td>1.700</td><td>175U3340</td><td>–</td><td>–</td><td>1.5 (16)</td><td>8.3</td></tr>
+<tr><td>T4</td><td>22 (30)</td><td>16.9</td><td>18.7</td><td>19</td><td>2.200</td><td>175U3357</td><td>–</td><td>–</td><td>1.5 (16)</td><td>10.1</td></tr>
+<tr><td>T4</td><td>30 (40)</td><td>13.2</td><td>14.5</td><td>14</td><td>2.800</td><td>175U3341</td><td>–</td><td>–</td><td>2.5 (14)</td><td>13.3</td></tr>
+<tr><td>T4</td><td>37 (50)</td><td>10.6</td><td>11.7</td><td>12</td><td>3.200</td><td>175U3359</td><td>–</td><td>–</td><td>2.5 (14)</td><td>15.3</td></tr>
+<tr><td>T4</td><td>45 (60)</td><td>8.7</td><td>9.6</td><td>9.5</td><td>4.200</td><td>–</td><td>175U3066</td><td>–</td><td>4 (12)</td><td>20</td></tr>
+<tr><td>T4</td><td>55 (75)</td><td>6.6</td><td>7.8</td><td>7.0</td><td>5.500</td><td>–</td><td>175U3071</td><td>–</td><td>6 (10)</td><td>26</td></tr>
+<tr><td>T4</td><td>75 (100)</td><td>4.2</td><td>5.7</td><td>5.5</td><td>7.000</td><td>–</td><td>–</td><td>175U3231</td><td>10 (8)</td><td>36</td></tr>
+</table>
+</div>
 
 ## 9.2.6.5 Code Numbers for Brake Resistors FC 301, T4, Vertical Braking 40% Duty Cycle
 
 **Table 44: Code Numbers for Brake Resistors, T4, Vertical Braking 40% Duty Cycle**
 
-|**FC 301**||||**Vertical braking 4**||**0% duty cycle**||||||
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|**Drive data**||||**Brake resistor data**||||||**Installation**||
-|**Mains**<br>**type**|**Pm**<br>**[kW (hp)]**|**Rmin**<br>**[Ω]**|**Rbr.nom**<br>**[Ω]**|**Rrec**<br>**[Ω]**|**Pbr.cont.**<br>**[kW]**|**Code numbe**<br>**Wire IP54**|**rs**|<br>**Screw termi-**<br>**nal IP65**|**Bolt connec-**<br>**tion IP20**|**Cable**<br>**cross-sec-**<br>**tion [mm**<sup>**2**</sup><br>**(AWG)]**|**Thermo**<br>**relay [A]**|
-|T4|0.37 (0.50)|1000|1121.4|1200|0.200|175U3101||–|–|1.5 (16)|0.4|
-|T4|0.55 (0.75)|620|749.8|850|0.200|175U3308||–|–|1.5 (16)|0.5|
-|T4|0.75 (1.0)|485|547.6|630|0.300|175U3309||–|–|1.5 (16)|0.7|
-|T4|1.1 (1.5)|329|365.3|410|0.450|175U3310||–|–|1.5 (16)|1.0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>FC 301</strong></th><th colspan="7"><strong>Vertical braking 40% duty cycle</strong></th></tr>
+<tr><td colspan="4"><strong>Drive data</strong></td><td colspan="5"><strong>Brake resistor data</strong></td><td colspan="2"><strong>Installation</strong></td></tr>
+<tr><td rowspan="2"><strong>Mains type</strong></td><td rowspan="2"><strong>Pm</strong><br><strong>[kW (hp)]</strong></td><td rowspan="2"><strong>Rmin [Ω]</strong></td><td rowspan="2"><strong>Rbr.nom [Ω]</strong></td><td rowspan="2"><strong>Rrec [Ω]</strong></td><td rowspan="2"><strong>Pbr.cont. [kW]</strong></td><td colspan="3"><strong>Code numbers</strong></td><td rowspan="2"><strong>Cable cross-sec-tion [mm<sup>2</sup> (AWG)]</strong></td><td rowspan="2"><strong>Thermo relay [A]</strong></td></tr>
+<tr><td><strong>Wire IP54</strong></td><td><strong>Screw termi-nal IP65</strong></td><td><strong>Bolt connec-tion IP20</strong></td></tr>
+<tr><td>T4</td><td>0.37 (0.50)</td><td>1000</td><td>1121.4</td><td>1200</td><td>0.200</td><td>175U3101</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.4</td></tr>
+<tr><td>T4</td><td>0.55 (0.75)</td><td>620</td><td>749.8</td><td>850</td><td>0.200</td><td>175U3308</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.5</td></tr>
+<tr><td>T4</td><td>0.75 (1.0)</td><td>485</td><td>547.6</td><td>630</td><td>0.300</td><td>175U3309</td><td>–</td><td>–</td><td>1.5 (16)</td><td>0.7</td></tr>
+<tr><td>T4</td><td>1.1 (1.5)</td><td>329</td><td>365.3</td><td>410</td><td>0.450</td><td>175U3310</td><td>–</td><td>–</td><td>1.5 (16)</td><td>1.0</td></tr>
+</table>
+</div>
 
 <span id="page-86"></span>
 
-|**FC 301**||||**Vertical braking 4**||**0% duty cycle**|||||
-|---|---|---|---|---|---|---|---|---|---|---|
-|**Drive data**||||**Brake**|**resistor data**||||**Installation**||
-|**Mains**|**Pm**|**Rmin**|**Rbr.nom**|**Rrec**|**Pbr.cont.**|**Code numbers**|||**Cable**|**Thermo**|
-|**type**|**[kW (hp)]**|**[Ω]**|**[Ω]**|**[Ω]**|**[kW]**|**Wire IP54**|**Screw termi-**<br>**nal IP65**|**Bolt connec-**<br>**tion IP20**|**cross-sec-**<br>**tion [mm**<sup>**2**</sup><br>**(AWG)]**|**relay [A]**|
-|T4|1.5 (2.0)|240|263|270|0.570|175U3311|–|–|1.5 (16)|1.4|
-|T4|2.2 (3.0)|161|176.5|200|0.960|175U3312|–|–|1.5 (16)|2.1|
-|T4|3.0 (4.0)|117|127.9|145|1.130|175U3313|–|–|1.5 (16)|2.7|
-|T4|4.0 (5.0)|86.9|94.6|110|1.700|175U3314|–|–|1.5 (16)|3.7|
-|T4|5.5 (7.5)|62.5|68.2|80|2.200|175U3315|–|–|1.5 (16)|5.0|
-|T4|7.5 (10)|45.3|49.6|56|3.200|175U3316|–|–|1.5 (16)|7.1|
-|T4|11 (15)|34.9|38|38|5.000|–|–|175U3236|1.5 (16)|11.5|
-|T4|15 (20)|25.3|27.7|28|6.000|–|–|175U3237|2.5 (14)|14.7|
-|T4|18.5(25)|20.3|22.3|22|8.000|–|–|175U3238|4 (12)|19|
-|T4|22 (30)|16.9|18.7|19|10.000|–|–|175U3203|4 (12)|23|
-|T4|30 (40)|13.2|14.5|14|14.000|–|–|175U3206|10 (8)|32|
-|T4|37 (50)|10.6|11.7|12|17.000|–|–|175U3210|10 (8)|38|
-|T4|45 (60)|8.7|9.6|9.5|21.000|–|–|175U3213|16|47|
-|T4|55 (75)|6.6|7.8|7.0|26.000|–|–|175U3216|25 (4)|61|
-|T4|75 (100)|4.2|5.7|5.5|36.000|–|–|175U3219|35 (2)|81|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>FC 301</strong></th><th colspan="7"><strong>Vertical braking 40% duty cycle</strong></th></tr>
+<tr><td colspan="4"><strong>Drive data</strong></td><td colspan="5"><strong>Brake resistor data</strong></td><td colspan="2"><strong>Installation</strong></td></tr>
+<tr><td rowspan="2"><strong>Mains type</strong></td><td rowspan="2"><strong>Pm</strong><br><strong>[kW (hp)]</strong></td><td rowspan="2"><strong>Rmin [Ω]</strong></td><td rowspan="2"><strong>Rbr.nom [Ω]</strong></td><td rowspan="2"><strong>Rrec [Ω]</strong></td><td rowspan="2"><strong>Pbr.cont. [kW]</strong></td><td colspan="3"><strong>Code numbers</strong></td><td rowspan="2"><strong>Cable cross-sec-tion [mm<sup>2</sup> (AWG)]</strong></td><td rowspan="2"><strong>Thermo relay [A]</strong></td></tr>
+<tr><td><strong>Wire IP54</strong></td><td><strong>Screw termi-nal IP65</strong></td><td><strong>Bolt connec-tion IP20</strong></td></tr>
+<tr><td>T4</td><td>1.5 (2.0)</td><td>240</td><td>263</td><td>270</td><td>0.570</td><td>175U3311</td><td>–</td><td>–</td><td>1.5 (16)</td><td>1.4</td></tr>
+<tr><td>T4</td><td>2.2 (3.0)</td><td>161</td><td>176.5</td><td>200</td><td>0.960</td><td>175U3312</td><td>–</td><td>–</td><td>1.5 (16)</td><td>2.1</td></tr>
+<tr><td>T4</td><td>3.0 (4.0)</td><td>117</td><td>127.9</td><td>145</td><td>1.130</td><td>175U3313</td><td>–</td><td>–</td><td>1.5 (16)</td><td>2.7</td></tr>
+<tr><td>T4</td><td>4.0 (5.0)</td><td>86.9</td><td>94.6</td><td>110</td><td>1.700</td><td>175U3314</td><td>–</td><td>–</td><td>1.5 (16)</td><td>3.7</td></tr>
+<tr><td>T4</td><td>5.5 (7.5)</td><td>62.5</td><td>68.2</td><td>80</td><td>2.200</td><td>175U3315</td><td>–</td><td>–</td><td>1.5 (16)</td><td>5.0</td></tr>
+<tr><td>T4</td><td>7.5 (10)</td><td>45.3</td><td>49.6</td><td>56</td><td>3.200</td><td>175U3316</td><td>–</td><td>–</td><td>1.5 (16)</td><td>7.1</td></tr>
+<tr><td>T4</td><td>11 (15)</td><td>34.9</td><td>38</td><td>38</td><td>5.000</td><td>–</td><td>–</td><td>175U3236</td><td>1.5 (16)</td><td>11.5</td></tr>
+<tr><td>T4</td><td>15 (20)</td><td>25.3</td><td>27.7</td><td>28</td><td>6.000</td><td>–</td><td>–</td><td>175U3237</td><td>2.5 (14)</td><td>14.7</td></tr>
+<tr><td>T4</td><td>18.5(25)</td><td>20.3</td><td>22.3</td><td>22</td><td>8.000</td><td>–</td><td>–</td><td>175U3238</td><td>4 (12)</td><td>19</td></tr>
+<tr><td>T4</td><td>22 (30)</td><td>16.9</td><td>18.7</td><td>19</td><td>10.000</td><td>–</td><td>–</td><td>175U3203</td><td>4 (12)</td><td>23</td></tr>
+<tr><td>T4</td><td>30 (40)</td><td>13.2</td><td>14.5</td><td>14</td><td>14.000</td><td>–</td><td>–</td><td>175U3206</td><td>10 (8)</td><td>32</td></tr>
+<tr><td>T4</td><td>37 (50)</td><td>10.6</td><td>11.7</td><td>12</td><td>17.000</td><td>–</td><td>–</td><td>175U3210</td><td>10 (8)</td><td>38</td></tr>
+<tr><td>T4</td><td>45 (60)</td><td>8.7</td><td>9.6</td><td>9.5</td><td>21.000</td><td>–</td><td>–</td><td>175U3213</td><td>16</td><td>47</td></tr>
+<tr><td>T4</td><td>55 (75)</td><td>6.6</td><td>7.8</td><td>7.0</td><td>26.000</td><td>–</td><td>–</td><td>175U3216</td><td>25 (4)</td><td>61</td></tr>
+<tr><td>T4</td><td>75 (100)</td><td>4.2</td><td>5.7</td><td>5.5</td><td>36.000</td><td>–</td><td>–</td><td>175U3219</td><td>35 (2)</td><td>81</td></tr>
+</table>
+</div>
 
 ## 9.2.6.6 Code Numbers for Brake Resistors, FC 301, T4, Flat-pack for Horizontal Conveyors
 
 **Table 45: Flat-pack IP65 Brake Resistors for Horizontal Conveyors, FC 301 T4, 380–480 V**
 
-|**FC 301 T4**|**Pm**<br>|**Rmin**<br>|**Flat-pack IP6**|**5 for horizontal conveyors**|||
-|---|---|---|---|---|---|---|
-||**[kW]**|**[Ω]**|**Rbr,nom**<br>**[Ω]**|**Rrec per item**<br>**[Ω/W]**|**Duty cycle**<br>**[%]**|**Code number**|
-|PK37|0.37|620|1121|830/100|30|175U1000|
-|PK55|0.55|620|750|830/100|20|175U1000|
-|PK75|0.75|485|548|620/100 or<br>620/200|14 or 27|175U1001 or<br>175U0982|
-|P1K1|1.1|329|365|430/100 or<br>430/200|10 or 20|175U1002 or<br>175U0983|
-|P1K5|1.5|240|263|310/200|14|175U0984|
-|P2K2|2.2|161|176.5|210/200|10|175U0987|
-|P3K0|3.0|117|127.9|150/200 or<br>300/200|7 or 14|175U0989 or 2 x<br>175U0985|
-|P4K0|4.0|87|95|240/200|10|2 x 175U0986|
-|P5K5|5.5|63|68|160/200|8|2 x175U0988|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>FC 301 T4</strong></th><th rowspan="2"><strong>Pm</strong><br><strong>[kW]</strong></th><th rowspan="2"><strong>Rmin</strong><br><strong>[Ω]</strong></th><th colspan="4"><strong>Flat-pack IP65 for horizontal conveyors</strong></th></tr>
+<tr><td><strong>Rbr,nom</strong><br><strong>[Ω]</strong></td><td><strong>Rrec per item [Ω/W]</strong></td><td><strong>Duty cycle</strong><br><strong>[%]</strong></td><td><strong>Code number</strong></td></tr>
+<tr><td>PK37</td><td>0.37</td><td>620</td><td>1121</td><td>830/100</td><td>30</td><td>175U1000</td></tr>
+<tr><td>PK55</td><td>0.55</td><td>620</td><td>750</td><td>830/100</td><td>20</td><td>175U1000</td></tr>
+<tr><td>PK75</td><td>0.75</td><td>485</td><td>548</td><td>620/100 or 620/200</td><td>14 or 27</td><td>175U1001 or 175U0982</td></tr>
+<tr><td>P1K1</td><td>1.1</td><td>329</td><td>365</td><td>430/100 or 430/200</td><td>10 or 20</td><td>175U1002 or 175U0983</td></tr>
+<tr><td>P1K5</td><td>1.5</td><td>240</td><td>263</td><td>310/200</td><td>14</td><td>175U0984</td></tr>
+<tr><td>P2K2</td><td>2.2</td><td>161</td><td>176.5</td><td>210/200</td><td>10</td><td>175U0987</td></tr>
+<tr><td>P3K0</td><td>3.0</td><td>117</td><td>127.9</td><td>150/200 or 300/200</td><td>7 or 14</td><td>175U0989 or 2 x 175U0985</td></tr>
+<tr><td>P4K0</td><td>4.0</td><td>87</td><td>95</td><td>240/200</td><td>10</td><td>2 x 175U0986</td></tr>
+<tr><td>P5K5</td><td>5.5</td><td>63</td><td>68</td><td>160/200</td><td>8</td><td>2 x175U0988</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0086-06.png){width=701px}
 
@@ -167,9 +192,12 @@
 
 **Table 45: Flat-pack IP65 Brake Resistors for Horizontal Conveyors, FC 301 T4, 380–480 V -** (continued)
 
-|**FC 301 T4**|**Pm**|**Rmin**|**Flat-pack IP6**|**5 for horizontal conveyors**|||
-|---|---|---|---|---|---|---|
-||**[kW]**|**[Ω]**|**Rbr,nom**<br>**[Ω]**|**Rrec per item**<br>**[Ω/W]**|**Duty cycle**<br>**[%]**|**Code number**|
-|P7K5|7.5|45|50|130/200|6|2 x 175U0990|
-|P11K|11|34.9|38|80/240|5|2 x 175U0090|
-|P15K|15|25.3|27.7|72/240|4|2 x 175U0091|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>FC 301 T4</strong></th><th rowspan="2"><strong>Pm</strong><br><strong>[kW]</strong></th><th rowspan="2"><strong>Rmin</strong><br><strong>[Ω]</strong></th><th colspan="4"><strong>Flat-pack IP65 for horizontal conveyors</strong></th></tr>
+<tr><td><strong>Rbr,nom</strong><br><strong>[Ω]</strong></td><td><strong>Rrec per item [Ω/W]</strong></td><td><strong>Duty cycle</strong><br><strong>[%]</strong></td><td><strong>Code number</strong></td></tr>
+<tr><td>P7K5</td><td>7.5</td><td>45</td><td>50</td><td>130/200</td><td>6</td><td>2 x 175U0990</td></tr>
+<tr><td>P11K</td><td>11</td><td>34.9</td><td>38</td><td>80/240</td><td>5</td><td>2 x 175U0090</td></tr>
+<tr><td>P15K</td><td>15</td><td>25.3</td><td>27.7</td><td>72/240</td><td>4</td><td>2 x 175U0091</td></tr>
+</table>
+</div>

@@ -54,32 +54,35 @@ The following table describes the control panel elements:
 
 **Table 1: Control Panel Elements Description**
 
-|**Legend**|**Name of Element**|**Description**|
-|---|---|---|
-|1|Fieldbus Indicators|The LEDs indicate the status of the communication interface X1 and X2.<br>l<br>**[ST]**|
-|||<br>Green blinking LED indicates that the communication interfaces are in normal operating<br>state.<br><br>Red blinking LED indicates that an error has occurred and communication is not possible.<br>l<br>**[X1]**|
-|||<br>Green blinking LED indicates data exchange on communication interface X1.<br><br>Red blinking LED indicates an error during data exchange on communication interface<br>X1.|
-|||l<br>**[X2]**|
-|||<br>Green blinking LED indicates data exchange on communication interface X2.<br><br>Red blinking LED indicates an error during data exchange on communication interface<br>X2.|
-|2|Display|Enables access to content and settings. The display provides detailed information about the sta-<br>tus of the converter.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Legend</strong></th><th><strong>Name of Element</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Fieldbus Indicators</td><td>The LEDs indicate the status of the communication interface X1 and X2.<br>• <strong>[ST]</strong><br>• Green blinking LED indicates that the communication interfaces are in normal operating state.<br>• Red blinking LED indicates that an error has occurred and communication is not possible.<br>• <strong>[X1]</strong><br>• Green blinking LED indicates data exchange on communication interface X1.<br>• Red blinking LED indicates an error during data exchange on communication interface X1.<br>• <strong>[X2]</strong><br>• Green blinking LED indicates data exchange on communication interface X2.<br>• Red blinking LED indicates an error during data exchange on communication interface X2.</td></tr>
+<tr><td>2</td><td>Display</td><td>Enables access to content and settings. The display provides detailed information about the sta-tus of the converter.</td></tr>
+</table>
+</div>
 
 <span id="page-17"></span>
 
 **Table 1: Control Panel Elements Description -** (continued)
 
-|**Legend**|**Name of Element**|**Description**|
-|---|---|---|
-|3|Converter Status Indi-<br>cators|The LEDs indicate the status of the converter.<br>l<br>**[WARN]**<br><br>When this text is lit in yellow, it indicates a warning-level event.<br>l<br>**[READY]**<br><br>When this text is lit in white, it indicates that the converter is ready for operation.<br><br>When this text is blinking white (1 Hz), it indicates that the converter is powered on but is<br>not ready.<br>l<br>**[FAULT]**<br><br>When this text is lit in red, it indicates a fault.<br>The status of the converter is also indicated by the Halo, which has the same color indicators as<br>the converter status texts on the control panel.|
-|4|Back button|Navigates to the previously viewed screen or a menu level above the current menu.|
-|5|REM/LOC|Toggles the converter between remote and local operation.|
-|6|Run button|Starts the operation of the converter.|
-|7|RUN LED|The indicator has the following states:<br>l<br>**On**: Start command is applied and the converter is modulating.<br>l<br>**Off**: The converter has stopped and the start command is not applied.|
-|8|OFF LED|The indicator has the following states:<br>l<br>**Steadily on**: The indicator is in this state because of either of the following 2 reasons:<br><br>The converter is not modulating and is coasted.<br><br>The stop signal is applied, output is active, and the converter is ramping down until coast<br>or restart. Ramp times, protections, and stopping functions prolong this state.<br>l<br>**Flashes for 3 s**: The start command is initiated, but the converter is not able to start.<br>l<br>**Off**: The converter is in operation, a start signal is applied, and the output is active. This also<br>includes ramping, running on reference, and AMA.|
-|||IMPORTANT: When a fault has occurred in the converter, the LED is on though the start command is<br>available. If there is a fault event, and the start command is disabled and reinitiated again, the Off LED<br>blinks.|
-|9|Stop button|Stops the operation of the converter.|
-|10|Info button|Provides more detailed information about an event that has occurred in the converter. Pressing<br>[_Info_] also shows a context sensitive help for parameters.|
-|11|Arrow buttons and OK<br>button|l<br>**Arrow buttons**: Used to navigate within the different screens and menus.<br>l<br>[_OK_]: Primarily used to confirm selections and data in the control panel display.|
-|12|Home/Menu button|Toggles between Home screen and the current parameter menu to allow quick access to key sta-<br>tus information during parameter setup.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Legend</strong></th><th><strong>Name of Element</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3</td><td>Converter Status Indi-cators</td><td>The LEDs indicate the status of the converter.<br>• <strong>[WARN]</strong><br>• When this text is lit in yellow, it indicates a warning-level event.<br>• <strong>[READY]</strong><br>• When this text is lit in white, it indicates that the converter is ready for operation.<br>• When this text is blinking white (1 Hz), it indicates that the converter is powered on but is not ready.<br>• <strong>[FAULT]</strong><br>• When this text is lit in red, it indicates a fault.<br>The status of the converter is also indicated by the Halo, which has the same color indicators as the converter status texts on the control panel.</td></tr>
+<tr><td>4</td><td>Back button</td><td>Navigates to the previously viewed screen or a menu level above the current menu.</td></tr>
+<tr><td>5</td><td>REM/LOC</td><td>Toggles the converter between remote and local operation.</td></tr>
+<tr><td>6</td><td>Run button</td><td>Starts the operation of the converter.</td></tr>
+<tr><td>7</td><td>RUN LED</td><td>The indicator has the following states:<br>• <strong>On</strong>: Start command is applied and the converter is modulating.<br>• <strong>Off</strong>: The converter has stopped and the start command is not applied.</td></tr>
+<tr><td rowspan="3">8</td><td rowspan="3">OFF LED</td><td>The indicator has the following states:<br>• <strong>Steadily on</strong>: The indicator is in this state because of either of the following 2 reasons:<br>• The converter is not modulating and is coasted.<br>• The stop signal is applied, output is active, and the converter is ramping down until coast or restart. Ramp times, protections, and stopping functions prolong this state.<br>• <strong>Flashes for 3 s</strong>: The start command is initiated, but the converter is not able to start.<br>• <strong>Off</strong>: The converter is in operation, a start signal is applied, and the output is active. This also includes ramping, running on reference, and AMA.</td></tr>
+<tr><td>IMPORTANT: When a fault has occurred in the converter, the LED is on though the start command is available. If there is a fault event, and the start command is disabled and reinitiated again, the Off LED blinks.</td></tr>
+<tr><td></td></tr>
+<tr><td>9</td><td>Stop button</td><td>Stops the operation of the converter.</td></tr>
+<tr><td>10</td><td>Info button</td><td>Provides more detailed information about an event that has occurred in the converter. Pressing [Info] also shows a context sensitive help for parameters.</td></tr>
+<tr><td>11</td><td>Arrow buttons and OK button</td><td>• <strong>Arrow buttons</strong>: Used to navigate within the different screens and menus.<br>• [OK]: Primarily used to confirm selections and data in the control panel display.</td></tr>
+<tr><td>12</td><td>Home/Menu button</td><td>Toggles between Home screen and the current parameter menu to allow quick access to key sta-tus information during parameter setup.</td></tr>
+</table>
+</div>
 
 ### Control Panel Basic Configurations
 
@@ -123,62 +126,67 @@ The status line of the control panel shows the status of the drive. The status l
 
 **Table 2: Drive Status Texts**
 
-|**Drive status in the panel**|**Description**|
-|---|---|
-|Drive Ready|The drive is powered and ready to start.|
-|Running at Reference|The drive is running at the selected reference.|
-|Running at Standstill|The drive is running with 0 reference.|
-|Stopping|The drive is running towards stop.|
-|Stopped|The drive is stopped due to an active stop command.|
-|Coasted|The drive is coasting due to an active coast command.|
-|Quick Stop|The drive is stopped due to an active quick stop command.|
-|Start Interlock|The drive is stopped while a start command is active. To restart after the block is re-<br>moved, the start command must be removed and given again.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive status in the panel</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Drive Ready</td><td>The drive is powered and ready to start.</td></tr>
+<tr><td>Running at Reference</td><td>The drive is running at the selected reference.</td></tr>
+<tr><td>Running at Standstill</td><td>The drive is running with 0 reference.</td></tr>
+<tr><td>Stopping</td><td>The drive is running towards stop.</td></tr>
+<tr><td>Stopped</td><td>The drive is stopped due to an active stop command.</td></tr>
+<tr><td>Coasted</td><td>The drive is coasting due to an active coast command.</td></tr>
+<tr><td>Quick Stop</td><td>The drive is stopped due to an active quick stop command.</td></tr>
+<tr><td>Start Interlock</td><td>The drive is stopped while a start command is active. To restart after the block is re-moved, the start command must be removed and given again.</td></tr>
+</table>
+</div>
 
 <span id="page-19"></span>
 
 **Table 2: Drive Status Texts -** (continued)
 
-|**Drive status in the panel**|**Description**|
-|---|---|
-|Start Blocked|The drive is in a state that is preventing start. All start commands are ignored.|
-|Disabled Reference|The drive setpoint has been disabled with the PROFIdrive Control Word.|
-|Reversing|The drive is reversing due to an active reverse command.|
-|Reversing at Reference|The drive is reversing at the selected reference.|
-|Motor Disconnected|The drive has detected a disconnected motor (see parameter4.5.3 Disconnected Motor<br>Responsein<br>Group 4.5 Protection<br>).|
-|Fault !|The drive has detected a fault. The fault condition is no longer present, and the fault can<br>be reset.|
-|Fault Active !|The drive has detected an active fault. The fault cannot be reset while the fault condition<br>remains present.|
-|Protected Fault !|The drive has detected a fault that requires human interaction. Resetting the fault re-<br>quires a power cycle before the drive is operational again.|
-|Fault ! Stopping|The drive has detected a fault and is running towards stop.|
-|Fault ! Derating|The drive is derating its output to thermally protect the Advanced Harmonic Filter (see<br>parameter3.4.3 Thermal Switch Responsein<br>Group 3.4 Advanced Harmonic Filter<br>).|
-|Safe Torque Off (STO)|The drive is coasting due to an active STO command.|
-|Safe Stop (SS1/SS2)|The drive is stopping on a safe stop command.|
-|Jogging|The drive is jogging.|
-|Jogging at Standstill|The drive is jogging with 0 reference.|
-|Jogging at Reference|The drive is jogging with the selected jogging reference.|
-|Running Frozen Reference|The drive is running at frozen reference due to an active frozen reference command.|
-|Stopping Frozen Reference|The drive is running towards stop due to an active stop command with a frozen reference<br>command.|
-|Running/Stopping/Jogging with:<br>l<br>Power Limit|The drive is running, stopping, or jogging, and has exceeded the limit that is shown. For<br>example,_Running - Power Limit_.|
-|l<br>Undervoltage Limit|Some possible limits are listed in the cell on the left.|
-|l<br>Overvoltage Limit||
-|l<br>Torque Limit<br>l<br>Current Limit||
-|l<br>Speed Limit||
-|AMA Ready|Advanced Motor Adaptation is activated and is waiting for the start command.|
-|AMA in Progress|Advanced Motor Adaptation is running, measuring motor data.|
-|AMA Finished|Advanced Motor Adaptation is finished. To restart the drive, remove and then reapply the<br>start command.|
-|Inertia Est. Ready|Inertia Estimation is activated and is waiting for the start command.|
-|Inertia Est. in Progress|Inertia Estimation is running, measuring system inertia.|
-|Inertia Est. Finished|Inertia Estimation is finished. To restart the drive, remove and then reapply the start com-<br>mand.|
-|24V Backup Mode|The drive is powered with the 24 V backup supply. The power unit of the drive is disabled.|
-|Motor Feedback Test Ready|Motor Feedback Test is activated and is waiting for the start command.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive status in the panel</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Start Blocked</td><td>The drive is in a state that is preventing start. All start commands are ignored.</td></tr>
+<tr><td>Disabled Reference</td><td>The drive setpoint has been disabled with the PROFIdrive Control Word.</td></tr>
+<tr><td>Reversing</td><td>The drive is reversing due to an active reverse command.</td></tr>
+<tr><td>Reversing at Reference</td><td>The drive is reversing at the selected reference.</td></tr>
+<tr><td>Motor Disconnected</td><td>The drive has detected a disconnected motor (see parameter 4.5.3 Disconnected Motor Response in Group 4.5 Protection).</td></tr>
+<tr><td>Fault !</td><td>The drive has detected a fault. The fault condition is no longer present, and the fault can be reset.</td></tr>
+<tr><td>Fault Active !</td><td>The drive has detected an active fault. The fault cannot be reset while the fault condition remains present.</td></tr>
+<tr><td>Protected Fault !</td><td>The drive has detected a fault that requires human interaction. Resetting the fault re-quires a power cycle before the drive is operational again.</td></tr>
+<tr><td>Fault ! Stopping</td><td>The drive has detected a fault and is running towards stop.</td></tr>
+<tr><td>Fault ! Derating</td><td>The drive is derating its output to thermally protect the Advanced Harmonic Filter (see parameter 3.4.3 Thermal Switch Response in Group 3.4 Advanced Harmonic Filter).</td></tr>
+<tr><td>Safe Torque Off (STO)</td><td>The drive is coasting due to an active STO command.</td></tr>
+<tr><td>Safe Stop (SS1/SS2)</td><td>The drive is stopping on a safe stop command.</td></tr>
+<tr><td>Jogging</td><td>The drive is jogging.</td></tr>
+<tr><td>Jogging at Standstill</td><td>The drive is jogging with 0 reference.</td></tr>
+<tr><td>Jogging at Reference</td><td>The drive is jogging with the selected jogging reference.</td></tr>
+<tr><td>Running Frozen Reference</td><td>The drive is running at frozen reference due to an active frozen reference command.</td></tr>
+<tr><td>Stopping Frozen Reference</td><td>The drive is running towards stop due to an active stop command with a frozen reference command.</td></tr>
+<tr><td>Running/Stopping/Jogging with:<br>• Power Limit<br>• Undervoltage Limit<br>• Overvoltage Limit<br>• Torque Limit<br>• Current Limit<br>• Speed Limit</td><td>The drive is running, stopping, or jogging, and has exceeded the limit that is shown. For example, Running - Power Limit.<br>Some possible limits are listed in the cell on the left.</td></tr>
+<tr><td>AMA Ready</td><td>Advanced Motor Adaptation is activated and is waiting for the start command.</td></tr>
+<tr><td>AMA in Progress</td><td>Advanced Motor Adaptation is running, measuring motor data.</td></tr>
+<tr><td>AMA Finished</td><td>Advanced Motor Adaptation is finished. To restart the drive, remove and then reapply the start command.</td></tr>
+<tr><td>Inertia Est. Ready</td><td>Inertia Estimation is activated and is waiting for the start command.</td></tr>
+<tr><td>Inertia Est. in Progress</td><td>Inertia Estimation is running, measuring system inertia.</td></tr>
+<tr><td>Inertia Est. Finished</td><td>Inertia Estimation is finished. To restart the drive, remove and then reapply the start com-mand.</td></tr>
+<tr><td>24V Backup Mode</td><td>The drive is powered with the 24 V backup supply. The power unit of the drive is disabled.</td></tr>
+<tr><td>Motor Feedback Test Ready</td><td>Motor Feedback Test is activated and is waiting for the start command.</td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
 **Table 2: Drive Status Texts -** (continued)
 
-|**Drive status in the panel**|**Description**|
-|---|---|
-|Motor Feedback Test Running|Motor Feedback Test is running, checking feedback settings.|
-|Auto Tuning in Progress|The Autotuning of the Process Controller is running, measuring the plant characteristics.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Drive status in the panel</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Motor Feedback Test Running</td><td>Motor Feedback Test is running, checking feedback settings.</td></tr>
+<tr><td>Auto Tuning in Progress</td><td>The Autotuning of the Process Controller is running, measuring the plant characteristics.</td></tr>
+</table>
+</div>
 
 ### Adjusting Display Backlight and Contrast
 
@@ -240,40 +248,37 @@ The main menu has 4 selections
 
 **Table 3: Main Menu Contents -** (continued)
 
-|**Selection**|**Function**||
-|---|---|---|
-|Setup & Service|Access parameters, backup and restore, and the guided setup.||
-||Setup and Service Screen||
-||iC7_Application<br>REM|10.10|
-||0.00 A<br>0.0 rpm<br>0.0 rpm|0bn4|
-||**Setup & Service**<br>Guided Setup|e3|
-||Smart Setups<br>All Parameters<br>Backup & Restore||
-||Guided Setup|Perform a guided setup of the drive.|
-||Smart Setups|Access the Smart Setups of the drive (see<br>Configuring the Drive with Smart Setups<br>).|
-||All Parameters|Access all the parameters of the drive.|
-||Backup & Restore|Back up the system or restore a previous<br>backup (see <br>Making a System Backup Us-<br>ing the Control Panel<br>,<br>Restoring the Sys-<br>tem Configuration Using the Control Panel<br>,<br>and<br>Managing Backups with the Control<br>Panel<br>).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection</strong></th><th colspan="2"><strong>Function</strong></th></tr>
+<tr><td rowspan="5">Setup &amp; Service</td><td colspan="2">Access parameters, backup and restore, and the guided setup.<br>Setup and Service Screen<br>i0C.07 _rpAmpplicati<strong>S</strong>o<strong>e</strong>n<strong>tu</strong>0<strong>p</strong>.0 <strong>&amp;</strong> r p<strong>S</strong>m<strong>ervice</strong> REM e30bn410.10<br>0.00 A<br>Guided Setup<br>Smart Setups<br>All Parameters<br>Backup &amp; Restore</td></tr>
+<tr><td>Guided Setup</td><td>Perform a guided setup of the drive.</td></tr>
+<tr><td>Smart Setups</td><td>Access the Smart Setups of the drive (see Configuring the Drive with Smart Setups).</td></tr>
+<tr><td>All Parameters</td><td>Access all the parameters of the drive.</td></tr>
+<tr><td>Backup &amp; Restore</td><td>Back up the system or restore a previous backup (see Making a System Backup Us-ing the Control Panel, Restoring the Sys-tem Configuration Using the Control Panel, and Managing Backups with the Control Panel).</td></tr>
+</table>
+</div>
 
 <span id="page-23"></span>
 
 **Table 3: Main Menu Contents -** (continued)
 
-|**Selection**|**Function**|||
-|---|---|---|---|
-|Control Panel|iC7_Application|REM|87.10|
-||0.0 rpm<br>0.0 rpm|0.00 A|0bn3|
-||**Control Panel**||e3|
-||Language|||
-||Brightness & Contrast<br>Time & Date Settings<br>Status Line|||
-||Status Screen 1|||
-||**Figure 7: Control Panel Screen**|||
-||Language||Select the language of the control panel|
-||Brightness & Contrast||Configure the brightness and contrast set-<br>tings of the control panel screen.|
-||Time & Date Settings||Configure the time zone and the format in<br>which the time and date are shown.|
-||Status Line||Configure the 3 status values on the status<br>line.|
-||Status Screen 1||Configure status screen 1 with up to 5 sta-<br>tus values.|
-||Status Screen 2||Configure status screen 2 with up to 5 sta-<br>tus values.|
-||IMPORTANT: These settings are also accessible||through parameter group8.3 Control Panel.|
-|About this Device|View the device information, including the control panel software version.|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection</strong></th><th colspan="2"><strong>Function</strong></th></tr>
+<tr><td rowspan="10">Control Panel</td><td>iC7_Application REM 0.0 rpm 0.0 rpm 0.00 A <strong>Control Panel</strong><br>Language<br>Brightness &amp; Contrast<br>Time &amp; Date Settings<br>Status Line<br>Status Screen 1<br><strong>Figure 7: Control Panel Screen</strong></td><td>e30bn387.10</td></tr>
+<tr><td>Language</td><td>Select the language of the control panel</td></tr>
+<tr><td>Brightness &amp; Contrast</td><td>Configure the brightness and contrast set-tings of the control panel screen.</td></tr>
+<tr><td>Time &amp; Date Settings</td><td>Configure the time zone and the format in which the time and date are shown.</td></tr>
+<tr><td>Status Line</td><td>Configure the 3 status values on the status line.</td></tr>
+<tr><td>Status Screen 1</td><td>Configure status screen 1 with up to 5 sta-tus values.</td></tr>
+<tr><td>Status Screen 2</td><td>Configure status screen 2 with up to 5 sta-tus values.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td colspan="2">IMPORTANT: These settings are also accessible through parameter group 8.3 Control Panel.</td></tr>
+<tr><td colspan="2"></td></tr>
+<tr><td>About this Device</td><td colspan="2">View the device information, including the control panel software version.</td></tr>
+</table>
+</div>
 
 ### Changing the Selections of a Parameter
 
@@ -349,13 +354,16 @@ The following table lists the navigation shortcuts in the control panel.
 
 **Table 4: Control Panel Shortcuts**
 
-|**Action**|**Precondition**|**Buttons**|**Activation time**|
-|---|---|---|---|
-|Fast scroll|When in a menu or list of<br>choices|Up and down arrows|1 s to activate|
-|Keypad lock||[_Back_]|3 s to activate or deactivate|
-|Reference set point editing|l<br>_Home_screen is active<br>l<br>LOC mode is active<br>l<br>Control is allowed|[_OK_]|Single press|
-|Adjusting screen contrast and<br>brightness|_Home_screen is active|[_Info_] + arrows|Continuous simultaneous press|
-|Change the language of the<br>control panel|_Home_screen is active|[_Info_]+[_Back_]|Single press|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Action</strong></th><th><strong>Precondition</strong></th><th><strong>Buttons</strong></th><th><strong>Activation time</strong></th></tr>
+<tr><td>Fast scroll</td><td>When in a menu or list of choices</td><td>Up and down arrows</td><td>1 s to activate</td></tr>
+<tr><td>Keypad lock</td><td></td><td>[Back]</td><td>3 s to activate or deactivate</td></tr>
+<tr><td>Reference set point editing</td><td>• Home screen is active<br>• LOC mode is active<br>• Control is allowed</td><td>[OK]</td><td>Single press</td></tr>
+<tr><td>Adjusting screen contrast and brightness</td><td>Home screen is active</td><td>[Info] + arrows</td><td>Continuous simultaneous press</td></tr>
+<tr><td>Change the language of the control panel</td><td>Home screen is active</td><td>[Info]+[Back]</td><td>Single press</td></tr>
+</table>
+</div>
 
 ### Backup and Restore
 
@@ -683,9 +691,12 @@ Cannot be deselected. This selection covers all writable parameters not mentione
 
 **Table 5: Drive Identity Parameter**
 
-|**Parameter index**|**Parameter name**|**Parameter number**|
-|---|---|---|
-|10.2.1.1|Fully Qualified Domain Name|7036|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>10.2.1.1</td><td>Fully Qualified Domain Name</td><td>7036</td></tr>
+</table>
+</div>
 
 Port X0 Interface
 
@@ -693,10 +704,13 @@ Port X0 Interface
 
 **Table 6: Port X0 Interface Parameters**
 
-|**Parameter index**|**Parameter name**|**Parameter number**|
-|---|---|---|
-|10.2.4.2.5|Link Configuration X0|7047|
-|10.2.4.2.6|Enable Ethernet Port X0|7053|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>10.2.4.2.5</td><td>Link Configuration X0</td><td>7047</td></tr>
+<tr><td>10.2.4.2.6</td><td>Enable Ethernet Port X0</td><td>7053</td></tr>
+</table>
+</div>
 
 All X0 IPv4 Settings except the MAC address:
 
@@ -708,12 +722,15 @@ Port X1/X2 Interface
 
 **Table 7: Port X1/X2 Interface Parameters**
 
-|**Parameter index**|**Parameter name**|**Parameter number**|
-|---|---|---|
-|10.2.5.2.5|Link Configuration X1|7048|
-|10.2.6.2.5|Link ConfigurationX2|7049|
-|10.2.5.2.6|Enable Ethernet Port X1|7054|
-|10.2.6.2.6|Enable Ethernet Port X2|7055|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>10.2.5.2.5</td><td>Link Configuration X1</td><td>7048</td></tr>
+<tr><td>10.2.6.2.5</td><td>Link ConfigurationX2</td><td>7049</td></tr>
+<tr><td>10.2.5.2.6</td><td>Enable Ethernet Port X1</td><td>7054</td></tr>
+<tr><td>10.2.6.2.6</td><td>Enable Ethernet Port X2</td><td>7055</td></tr>
+</table>
+</div>
 
 All X1/X2 IPv4 Settings except the MAC address:
 
@@ -727,41 +744,46 @@ Power and Motor Dependent Parameters
 
 **Table 8: Power and Motor Dependent Parameters**
 
-|**Para-**|**Parameter name**|**Parameter number**|**Para-**|**Parameter name**|**Parameter number**|
-|---|---|---|---|---|---|
-|**meter**<br>**index**|||**meter**<br>**index**|||
-|G3.5|Output Filter|5501, 5502, 5503, 5499|4.3.3.7|I/f Control Speed Thresh-<br>old|2818|
-|G4.2|Motor Data|407, 406, 432, 425, 431,<br>405, 400, 402, 403, 401,<br>9951, 408, 409, 413, 440,<br>441, 442, 415, 417, 418,<br>426, 427, 422, 424|4.3.3.8|I/f Control Slip Compensa-<br>tion|2885|
-|G4.3.1|Motor Control General Set-<br>tings|2503, 2930, 2502, 421,<br>5433, 4620|4.5.12|Demagnetization Protec-<br>tion|2368|
-|G4.3.2|U/f Settings|2600, 2601, 2602, 2603,<br>2604, 2605, 2610, 2611,<br>2612, 2613, 2614, 2615|5.3.3.3|AEO Minimum Magnetiza-<br>tion|2811|
-|G4.3.4|VVC+ & U/f Settings|2804, 2820, 2844, 2845,<br>3193, 3194, 2805, 2803,<br>2802, 2806, 2807, 2808,<br>2819|5.6.3.1|Sync. Motor Start Mode|2322|
-|G5.3.2|Inertia|668, 669, 667|5.7.2.3|DC-brake Speed|2268|
-|G5.8.2|Speed Controller|5005, 4020, 4021, 4022,<br>4039, 4080, 4081, 4549,<br>4079, 5434, 5020, 4070,<br>4071, 4072, 4073, 4074,<br>4075, 4077, 4078|5.8.1.11|Control Panel Speed Refer-<br>ence|6153|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Para-meter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th><th><strong>Para-meter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>G3.5</td><td>Output Filter</td><td>5501, 5502, 5503, 5499</td><td>4.3.3.7</td><td>I/f Control Speed Thresh-old</td><td>2818</td></tr>
+<tr><td>G4.2</td><td>Motor Data</td><td>407, 406, 432, 425, 431, 405, 400, 402, 403, 401, 9951, 408, 409, 413, 440, 441, 442, 415, 417, 418, 426, 427, 422, 424</td><td>4.3.3.8</td><td>I/f Control Slip Compensa-tion</td><td>2885</td></tr>
+<tr><td>G4.3.1</td><td>Motor Control General Set-tings</td><td>2503, 2930, 2502, 421, 5433, 4620</td><td>4.5.12</td><td>Demagnetization Protec-tion</td><td>2368</td></tr>
+<tr><td>G4.3.2</td><td>U/f Settings</td><td>2600, 2601, 2602, 2603, 2604, 2605, 2610, 2611, 2612, 2613, 2614, 2615</td><td>5.3.3.3</td><td>AEO Minimum Magnetiza-tion</td><td>2811</td></tr>
+<tr><td>G4.3.4</td><td>VVC+ &amp; U/f Settings</td><td>2804, 2820, 2844, 2845, 3193, 3194, 2805, 2803, 2802, 2806, 2807, 2808, 2819</td><td>5.6.3.1</td><td>Sync. Motor Start Mode</td><td>2322</td></tr>
+<tr><td>G5.3.2</td><td>Inertia</td><td>668, 669, 667</td><td>5.7.2.3</td><td>DC-brake Speed</td><td>2268</td></tr>
+<tr><td>G5.8.2</td><td>Speed Controller</td><td>5005, 4020, 4021, 4022, 4039, 4080, 4081, 4549, 4079, 5434, 5020, 4070, 4071, 4072, 4073, 4074, 4075, 4077, 4078</td><td>5.8.1.11</td><td>Control Panel Speed Refer-ence</td><td>6153</td></tr>
+</table>
+</div>
 
 <span id="page-39"></span>
 
 **Table 8: Power and Motor Dependent Parameters -** (continued)
 
-|**Para-**<br>**meter**<br>**index**|**Parameter name**|**Parameter number**|**Para-**<br>**meter**<br>**index**|**Parameter name**|**Parameter number**|
-|---|---|---|---|---|---|
-|G5.8.8|Speed Bypass|4520, 4521, 4522, 4523,<br>4524, 4525, 4526, 4527|5.8.3.1|Positive Speed Limit|1729|
-|2.1.1|Unit Nominal Voltage|2830|5.8.3.2|Negative Speed Limit|1728|
-|2.1.2|Unit Nominal Current|2831|5.8.3.3|Minimum Speed Limit|1722|
-|2.2.1.1|Unit Voltage Class|2832|5.8.3.4|High Speed Warning|1200|
-|2.2.1.2|Overload Mode|2833|5.8.3.9|Low Speed Monitor Limit|1205|
-|2.3.1.2|Smart Derate Mode|2345|5.8.4.3|Speed Reference 1 Max.|1724|
-|2.3.2.5|Overvoltage Control Upper<br>limit|1816|5.8.4.4|Speed Reference 1 Min.|1725|
-|2.3.3.5|Undervoltage Control Kp|1806|5.8.4.5|Speed Reference 2 Max.|1726|
-|2.3.3.6|Undervoltage Control Ti|1807|5.8.4.6|Speed Reference 2 Min.|1727|
-|2.3.3.8|Undervoltage Control Acti-<br>vation Level|1817|5.8.7.1|Speed Feedback Filter Tc|4544|
-|2.4.1|Max. Switching Frequency|2924|5.8.7.2|Estimated Speed Filter Tc|4545|
-|2.4.2|Min. Switching Frequency|2925|5.8.9.16|Enhanced Lower Transition<br>Speed|676|
-|2.4.3|Switching Frequency|2920|5.8.9.17|Enhanced Higher Transi-<br>tion Speed|677|
-|2.4.4|Control Frequency Request|2921|5.9.2.26|Speed Limit Setpoint|1336|
-|3.2.1|Brake Chopper|2935|5.9.3.3|Torque Reference 1 Max.|4530|
-|3.3.2|Brake Resistor Resistance|2936|5.9.3.4|Torque Reference 1 Min.|4531|
-|3.3.3|Brake Resistor Power Limit|2937|5.9.3.5|Torque Reference 2 Max.|4532|
-|4.3.3.11|Minimum Current Speed<br>Threshold|2838|5.9.3.6|Torque Reference 2 Min.|4533|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Para-meter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th><th><strong>Para-meter index</strong></th><th><strong>Parameter name</strong></th><th><strong>Parameter number</strong></th></tr>
+<tr><td>G5.8.8</td><td>Speed Bypass</td><td>4520, 4521, 4522, 4523, 4524, 4525, 4526, 4527</td><td>5.8.3.1</td><td>Positive Speed Limit</td><td>1729</td></tr>
+<tr><td>2.1.1</td><td>Unit Nominal Voltage</td><td>2830</td><td>5.8.3.2</td><td>Negative Speed Limit</td><td>1728</td></tr>
+<tr><td>2.1.2</td><td>Unit Nominal Current</td><td>2831</td><td>5.8.3.3</td><td>Minimum Speed Limit</td><td>1722</td></tr>
+<tr><td>2.2.1.1</td><td>Unit Voltage Class</td><td>2832</td><td>5.8.3.4</td><td>High Speed Warning</td><td>1200</td></tr>
+<tr><td>2.2.1.2</td><td>Overload Mode</td><td>2833</td><td>5.8.3.9</td><td>Low Speed Monitor Limit</td><td>1205</td></tr>
+<tr><td>2.3.1.2</td><td>Smart Derate Mode</td><td>2345</td><td>5.8.4.3</td><td>Speed Reference 1 Max.</td><td>1724</td></tr>
+<tr><td>2.3.2.5</td><td>Overvoltage Control Upper limit</td><td>1816</td><td>5.8.4.4</td><td>Speed Reference 1 Min.</td><td>1725</td></tr>
+<tr><td>2.3.3.5</td><td>Undervoltage Control Kp</td><td>1806</td><td>5.8.4.5</td><td>Speed Reference 2 Max.</td><td>1726</td></tr>
+<tr><td>2.3.3.6</td><td>Undervoltage Control Ti</td><td>1807</td><td>5.8.4.6</td><td>Speed Reference 2 Min.</td><td>1727</td></tr>
+<tr><td>2.3.3.8</td><td>Undervoltage Control Acti-vation Level</td><td>1817</td><td>5.8.7.1</td><td>Speed Feedback Filter Tc</td><td>4544</td></tr>
+<tr><td>2.4.1</td><td>Max. Switching Frequency</td><td>2924</td><td>5.8.7.2</td><td>Estimated Speed Filter Tc</td><td>4545</td></tr>
+<tr><td>2.4.2</td><td>Min. Switching Frequency</td><td>2925</td><td>5.8.9.16</td><td>Enhanced Lower Transition Speed</td><td>676</td></tr>
+<tr><td>2.4.3</td><td>Switching Frequency</td><td>2920</td><td>5.8.9.17</td><td>Enhanced Higher Transi-tion Speed</td><td>677</td></tr>
+<tr><td>2.4.4</td><td>Control Frequency Request</td><td>2921</td><td>5.9.2.26</td><td>Speed Limit Setpoint</td><td>1336</td></tr>
+<tr><td>3.2.1</td><td>Brake Chopper</td><td>2935</td><td>5.9.3.3</td><td>Torque Reference 1 Max.</td><td>4530</td></tr>
+<tr><td>3.3.2</td><td>Brake Resistor Resistance</td><td>2936</td><td>5.9.3.4</td><td>Torque Reference 1 Min.</td><td>4531</td></tr>
+<tr><td>3.3.3</td><td>Brake Resistor Power Limit</td><td>2937</td><td>5.9.3.5</td><td>Torque Reference 2 Max.</td><td>4532</td></tr>
+<tr><td>4.3.3.11</td><td>Minimum Current Speed Threshold</td><td>2838</td><td>5.9.3.6</td><td>Torque Reference 2 Min.</td><td>4533</td></tr>
+</table>
+</div>
 
 ## Using the Logic Feature in MyDrive® Insight
 

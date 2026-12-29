@@ -6,64 +6,76 @@ Ce chapitre décrit la disposition générale de la plage de communication POWER
 
 ## 6.2 1000-1FFF Plage des objets de communication
 
-|Indice [hex]|Objets (nom|Nom|Type|Lecture/écriture|
-|---|---|---|---|---|
-||symbolique)||||
-|1000|VAR|Type de dispositif|UNSIGNED32|ro|
-|1001|VAR|Registre d'erreur|UNSIGNED8|ro|
-|1006|VAR|Durée du cycle de communication|UNSIGNED32|rw|
-|1008|VAR|Nom du dispositif du fabricant|VISIBLE_STRING|ro|
-|1009|VAR|Version du matériel du fabricant|VISIBLE_STRING|ro|
-|100A|VAR|Version du logiciel du fabricant|VISIBLE_STRING|ro|
-|1010|ARRAY|Enregistrer lesparamètres|UNSIGNED32|rw|
-|1011|ARRAY|Restaurer lesparamètrespar défaut|UNSIGNED32|rw|
-|0x1C14|VAR|DLL_CNLossOfSocTolerance_U32|UNSIGNED32|rw|
-|0x1E40|RECORD|NWL_IpAddrTable_1_REC|NWL_IpAddrTable_TYPE|ro/rw|
-|0x1E4A|RECORD|RECORD NWL_IpGroup_REC|NWL_IpGroup_TYPE|ro/rw|
-|1018|RECORD|Objet identité|Identité (23h)|ro|
-|1020|RECORD|CFM_VerifyConfiguration_REC|CFM_VerifyConfiguration_TYPE|ro|
-|1030|RECORD|NMT_InterfaceGroup_0h_REC|NMT_InterfaceGroup_0h_TYPE|ro|
-|1031|RECORD|NMT_InterfaceGroup_1h_REC|NMT_InterfaceGroup_0h_TYPE|ro|
-|1300|VAR|SDO_SequLayerTimeout_U32|UNSIGNED32|rw|
-|1400|RECORD|PDO_RxCommParam_16h_REC|UNSIGNED8|ro|
-|1600|ARRAY|PDO_RxMappParam_00h_AU64|UNSIGNED64|rw|
-|1800|ARRAY|PDO_TxCommParam_16h_REC|UNSIGNED8|ro|
-|1A00|ARRAY|PDO_TxMappParam_00h_AU64|UNSIGNED64|rw|
-|1C0A|RECORD|DLL_CNCollision_REC|UNSIGNED32|rw|
-|1C0B|RECORD|DLL_CNLossSoC_REC|UNSIGNED32|rw|
-|1C0F|RECORD|DLL_CNCRCError_REC|UNSIGNED32|rw|
-|1C14|VAR|DLL_CNLossOfSocTolerance_U32|UNSIGNED32|rw|
-|1E40|RECORD|NWL_IPAddrTable_1_REC|NWL_IpAddrTable_TYPE|ro/rw|
-|1E4A|RECORD|RECORD NWL_IpGroup_REC|NWL_IpGroup_TYPE|ro/rw|
-|1F81|VAR|NMT_NodeAssignment_AU32|||
-|1F82|VAR|NMT_FeatureFlags_U32|UNSIGNED32|ro|
-|1F83|VAR|NMT_EPLVersion_U8|UNSIGNED8|ro|
-|1F8C|VAR|NMT_CurrNMTState_U8|UNSIGNED8|ro|
-|1F93|RECORD|NMT_EPLNodeID_REC|UNSIGNED8|ro|
-|1F98|VAR|NMT_CycleTiming_REC|UNSIGNED32|ro|
-|1F99|VAR|NMT_CNBasicEthernetTimeout_U32|UNSIGNED32|rw|
-|1F9A|VAR|NMT_HostName_VSTR|VISIBLE_STRING32|rw|
-|1F9B|VAR|NMT_MultiplCycleAssign_AU8|UNSIGNED8|rw|
-|1F9E|VAR|NMT_ResetCmd_U8|UNSIGNED8|rw|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice [hex]</td><td>Objets (nom symbolique)</td><td>Nom</td><td>Type</td><td>Lecture/écriture</td></tr>
+<tr><td>1000</td><td>VAR</td><td>Type de dispositif</td><td>UNSIGNED32</td><td>ro</td></tr>
+<tr><td>1001</td><td>VAR</td><td>Registre d'erreur</td><td>UNSIGNED8</td><td>ro</td></tr>
+<tr><td>1006</td><td>VAR</td><td>Durée du cycle de communication</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1008</td><td>VAR</td><td>Nom du dispositif du fabricant</td><td>VISIBLE_STRING</td><td>ro</td></tr>
+<tr><td>1009</td><td>VAR</td><td>Version du matériel du fabricant</td><td>VISIBLE_STRING</td><td>ro</td></tr>
+<tr><td>100A</td><td>VAR</td><td>Version du logiciel du fabricant</td><td>VISIBLE_STRING</td><td>ro</td></tr>
+<tr><td>1010</td><td>ARRAY</td><td>Enregistrer les paramètres</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>1011</td><td>ARRAY</td><td>Restaurer les paramètres par défaut</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>0x1C14</td><td>VAR</td><td>DLL_CNLossOfSocTolerance_U32</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>0x1E40</td><td>RECORD</td><td>NWL_IpAddrTable_1_REC</td><td>NWL_IpAddrTable_TYPE</td><td>ro/rw</td></tr>
+<tr><td>0x1E4A</td><td>RECORD</td><td>RECORD NWL_IpGroup_REC</td><td>NWL_IpGroup_TYPE</td><td>ro/rw</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1018</td><td>RECORD</td><td>Objet identité</td><td>Identité (23h)</td><td>ro</td></tr>
+<tr><td>1020</td><td>RECORD</td><td>CFM_VerifyConfiguration_REC</td><td>CFM_VerifyConfiguration_TYPE</td><td>ro</td></tr>
+<tr><td>1030</td><td>RECORD</td><td>NMT_InterfaceGroup_0h_REC</td><td>NMT_InterfaceGroup_0h_TYPE</td><td>ro</td></tr>
+<tr><td>1031</td><td>RECORD</td><td>NMT_InterfaceGroup_1h_REC</td><td>NMT_InterfaceGroup_0h_TYPE</td><td>ro</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1300</td><td>VAR</td><td>SDO_SequLayerTimeout_U32</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>1400</td><td>RECORD</td><td>PDO_RxCommParam_16h_REC</td><td>UNSIGNED8</td><td>ro</td></tr>
+<tr><td>1600</td><td>ARRAY</td><td>PDO_RxMappParam_00h_AU64</td><td>UNSIGNED64</td><td>rw</td></tr>
+<tr><td>1800</td><td>ARRAY</td><td>PDO_TxCommParam_16h_REC</td><td>UNSIGNED8</td><td>ro</td></tr>
+<tr><td>1A00</td><td>ARRAY</td><td>PDO_TxMappParam_00h_AU64</td><td>UNSIGNED64</td><td>rw</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>1C0A</td><td>RECORD</td><td>DLL_CNCollision_REC</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>1C0B</td><td>RECORD</td><td>DLL_CNLossSoC_REC</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>1C0F</td><td>RECORD</td><td>DLL_CNCRCError_REC</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>1C14</td><td>VAR</td><td>DLL_CNLossOfSocTolerance_U32</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>1E40</td><td>RECORD</td><td>NWL_IPAddrTable_1_REC</td><td>NWL_IpAddrTable_TYPE</td><td>ro/rw</td></tr>
+<tr><td>1E4A</td><td>RECORD</td><td>RECORD NWL_IpGroup_REC</td><td>NWL_IpGroup_TYPE</td><td>ro/rw</td></tr>
+<tr><td>1F81</td><td>VAR</td><td>NMT_NodeAssignment_AU32</td><td></td><td></td></tr>
+<tr><td>1F82</td><td>VAR</td><td>NMT_FeatureFlags_U32</td><td>UNSIGNED32</td><td>ro</td></tr>
+<tr><td>1F83</td><td>VAR</td><td>NMT_EPLVersion_U8</td><td>UNSIGNED8</td><td>ro</td></tr>
+<tr><td>1F8C</td><td>VAR</td><td>NMT_CurrNMTState_U8</td><td>UNSIGNED8</td><td>ro</td></tr>
+<tr><td>1F93</td><td>RECORD</td><td>NMT_EPLNodeID_REC</td><td>UNSIGNED8</td><td>ro</td></tr>
+<tr><td>1F98</td><td>VAR</td><td>NMT_CycleTiming_REC</td><td>UNSIGNED32</td><td>ro</td></tr>
+<tr><td>1F99</td><td>VAR</td><td>NMT_CNBasicEthernetTimeout_U32</td><td>UNSIGNED32</td><td>rw</td></tr>
+<tr><td>1F9A</td><td>VAR</td><td>NMT_HostName_VSTR</td><td>VISIBLE_STRING32</td><td>rw</td></tr>
+<tr><td>1F9B</td><td>VAR</td><td>NMT_MultiplCycleAssign_AU8</td><td>UNSIGNED8</td><td>rw</td></tr>
+<tr><td>1F9E</td><td>VAR</td><td>NMT_ResetCmd_U8</td><td>UNSIGNED8</td><td>rw</td></tr>
+</table>
+</div>
 
 <span id="page-31"></span>
 
-|Indice [hex]|Objets (nom<br>symbolique)|Nom|Type|Lecture/écriture|
-|---|---|---|---|---|
-|2000-5FFF||Plage spécifique au fournisseur|Voir6.3 2000h-5FFFh Plage des objets<br>spécifiques à Danfoss||
-|603F|VAR|Code d'erreur|UNSIGNED16|ro|
-|6040|VAR|Mot de contrôle|UNSIGNED16|rw|
-|6041|VAR|Mot d'état|UNSIGNED16|ro|
-|6042|VAR|vl_target_velocity|SIGNED16|rw|
-|6043|VAR|vl_velocity_demand|SIGNED16|ro|
-|6044|VAR|vl_velocity_actual_value|SIGNED16|ro|
-|6046|ARRAY|vl_velocity_min_max_amount|UNSIGNED32|ro|
-|6048|RECORD|vl_velocity_acceleration|Voir la description|ro|
-|6049|RECORD|vl_velocity_deceleration|Voir la description|ro|
-|6060|VAR|Modes d'exploitation|SIGNED8|rw|
-|6061|VAR|Modes d'affichage d'exploitation|SIGNED8|ro|
-|6502|VAR|Mode variateurpris en charge|UNSIGNED32|ro|
-|6504|VAR|Fabricant du variateur|VISIBLE_STRING|ro|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice [hex]</td><td>Objets (nom symbolique)</td><td>Nom</td><td>Type</td><td>Lecture/écriture</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2000-5FFF</td><td></td><td>Plage spécifique au fournisseur</td><td>Voir 6.3 2000h-5FFFh Plage des objets spécifiques à Danfoss</td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>603F</td><td>VAR</td><td>Code d'erreur</td><td>UNSIGNED16</td><td>ro</td></tr>
+<tr><td>6040</td><td>VAR</td><td>Mot de contrôle</td><td>UNSIGNED16</td><td>rw</td></tr>
+<tr><td>6041</td><td>VAR</td><td>Mot d'état</td><td>UNSIGNED16</td><td>ro</td></tr>
+<tr><td>6042</td><td>VAR</td><td>vl_target_velocity</td><td>SIGNED16</td><td>rw</td></tr>
+<tr><td>6043</td><td>VAR</td><td>vl_velocity_demand</td><td>SIGNED16</td><td>ro</td></tr>
+<tr><td>6044</td><td>VAR</td><td>vl_velocity_actual_value</td><td>SIGNED16</td><td>ro</td></tr>
+<tr><td>6046</td><td>ARRAY</td><td>vl_velocity_min_max_amount</td><td>UNSIGNED32</td><td>ro</td></tr>
+<tr><td>6048</td><td>RECORD</td><td>vl_velocity_acceleration</td><td>Voir la description</td><td>ro</td></tr>
+<tr><td>6049</td><td>RECORD</td><td>vl_velocity_deceleration</td><td>Voir la description</td><td>ro</td></tr>
+<tr><td>6060</td><td>VAR</td><td>Modes d'exploitation</td><td>SIGNED8</td><td>rw</td></tr>
+<tr><td>6061</td><td>VAR</td><td>Modes d'affichage d'exploitation</td><td>SIGNED8</td><td>ro</td></tr>
+<tr><td>6502</td><td>VAR</td><td>Mode variateur pris en charge</td><td>UNSIGNED32</td><td>ro</td></tr>
+<tr><td>6504</td><td>VAR</td><td>Fabricant du variateur</td><td>VISIBLE_STRING</td><td>ro</td></tr>
+</table>
+</div>
 
 Tableau 6.1 Aperçu des objets de communication
 
@@ -73,28 +85,32 @@ Tableau 6.1 Aperçu des objets de communication
 
 Cet objet décrit le type de dispositif et sa fonctionnalité. Il comporte un champ de 16 bits décrivant le profil de dispositif utilisé et un autre champ de 16 bits fournissant des informations complémentaires sur la fonctionnalité optionnelle du dispositif.
 
-|Informations complémentaires|||Numéro de profil de|
-|---|---|---|---|
-||||dispositif|
-|Bits de|mode|Bits de type|Bits|
-|31..|24|23..<br>16|15..<br>0|
-|0||1 (variateurs de|0 = Profil FC|
-|||fréquence)|402 = DS 402|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td colspan="4">Informations complémentaires</td><td colspan="2">Numéro de profil de dispositif</td></tr>
+<tr><td colspan="2">Bits de mode</td><td colspan="2">Bits de type</td><td colspan="2">Bits</td></tr>
+<tr><td>31..</td><td>24</td><td>23..</td><td>16</td><td>15..</td><td>0</td></tr>
+<tr><td colspan="2">0</td><td colspan="2">1 (variateurs de fréquence)</td><td colspan="2">0 = Profil FC<br>402 = DS 402</td></tr>
+</table>
+</div>
 
 Tableau 6.2 1000h Type de dispositif
 
 Cet objet est le registre d'erreur du dispositif. Seuls les bits 0 et 5 sont pris en charge. Les deux bits sont actifs (haut) si une alarme est active dans le mot d'alarme 1 ou le mot d'alarme 2.
 
-|Bit|Signification|
-|---|---|
-|0|Erreurgénérique|
-|1|Courant|
-|2|Tension|
-|3|Température|
-|4|Erreur de communication (débordement, état d'erreur)|
-|5|Profil de dispositif spécifique|
-|6|Réservé (toujours zéro)|
-|7|Fabricant spécifique|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit</td><td>Signification</td></tr>
+<tr><td>0</td><td>Erreur générique</td></tr>
+<tr><td>1</td><td>Courant</td></tr>
+<tr><td>2</td><td>Tension</td></tr>
+<tr><td>3</td><td>Température</td></tr>
+<tr><td>4</td><td>Erreur de communication (débordement, état d'erreur)</td></tr>
+<tr><td>5</td><td>Profil de dispositif spécifique</td></tr>
+<tr><td>6</td><td>Réservé (toujours zéro)</td></tr>
+<tr><td>7</td><td>Fabricant spécifique</td></tr>
+</table>
+</div>
 
 Tableau 6.3 1001h Registre d'erreur
 
@@ -108,8 +124,12 @@ Cet objet définit l'intervalle de temps de cycle de communication en μs. Cet o
 
 Cet objet contient le nom du dispositif tel que défini au par. 15-40 Type. FC.
 
-|Indice<br>1008h|Signification<br>par exemple, FC 302|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice</td><td>Signification</td></tr>
+<tr><td>1008h</td><td>par exemple, FC 302</td></tr>
+</table>
+</div>
 
 Tableau 6.4 1008h Nom du dispositif du fabricant
 
@@ -137,22 +157,27 @@ Cet objet contient la version du logiciel Danfoss telle qu'indiquée au par. 15-
 
 En configuration standard, le contenu des paramètres écrits via le bus de terrain est enregistré dans la mémoire volatile. Les données modifiées seront perdues après un cycle de puissance. Cet indice permet le stockage non volatile de l'ensemble des paramètres modifiés du variateur de fréquence. L'écriture sur l'un des indices règle le par. 12-28 Stock.val.données.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1010h 0|Nombre de sous-indicespris en charge|
-|1010h 1|Enregistrer lesparamètres de l'option|
-|1010h 2|Tout|
-|1010h 3|Nonpris en charge|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1010h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1010h 1</td><td>Enregistrer les paramètres de l'option</td></tr>
+<tr><td>1010h 2</td><td>Tout</td></tr>
+<tr><td>1010h 3</td><td>Non pris en charge</td></tr>
+</table>
+</div>
 
 Tableau 6.5 1010h Enregistrer les paramètres
 
 En écrivant la valeur « save » (0x65766173) dans le sousindice 1, tous les paramètres du variateur de fréquence de l'ensemble des process sont sauvegardés dans la mémoire non volatile et toutes les autres valeurs sont rejetées.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1011h 0|Nombre de sous-indicespris en charge|
-|1011h 1|Restaurer tous les paramètres par défaut et|
-||redémarrer|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1011h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1011h 1</td><td>Restaurer tous les paramètres par défaut et redémarrer</td></tr>
+</table>
+</div>
 
 Tableau 6.6 1011h Restaurer les paramètres par défaut
 
@@ -168,14 +193,16 @@ Le code produit spécifique au fabricant (sous-indice 2h) identifie une version 
 
 Le numéro de révision spécifique au fabricant (sous-indice 3h) comporte un numéro de révision majeur et un numéro de révision mineur.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1018h 0|Nombre d'entrées|
-|1018h 1|Identifiant du fournisseur|
-|1018h 2|Codeproduit|
-|1018h 3|Numéro de révision (numéro de révision|
-||majeur et numéro de révision mineur)|
-|1018h 4|Numéro de série|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1018h 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1018h 1</td><td>Identifiant du fournisseur</td></tr>
+<tr><td>1018h 2</td><td>Code produit</td></tr>
+<tr><td>1018h 3</td><td>Numéro de révision (numéro de révision majeur et numéro de révision mineur)</td></tr>
+<tr><td>1018h 4</td><td>Numéro de série</td></tr>
+</table>
+</div>
 
 Tableau 6.7 1018h Objet identité
 
@@ -185,13 +212,16 @@ Tableau 6.7 1018h Objet identité
 
 Cet objet contient la date et l'heure locales de la configuration des dispositifs. Les valeurs de l'objet sontdéfinies par le nœud gestionnaire ou l'outil de configuration.
 
-|Indice, sous-<br>indice|Signification|
-|---|---|
-|1020h 0|Nombre d'entrées|
-|1020h 1|ConfDate_U32,jours depuis le 1erjanvier 1984|
-|1020h 2|ConfTime_U32, millisecondes après minuit|
-|1020h 3|ConfId_U32, attribuépar l'outil de configuration|
-|1020h 4|VerifyConfInvalid_BOOL, la valeur FAUX indique<br>que la configuration n'a pas été modifiée<br>depuis le dernier enregistrement de ConfId_U32|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1020h 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1020h 1</td><td>ConfDate_U32, jours depuis le 1er janvier 1984</td></tr>
+<tr><td>1020h 2</td><td>ConfTime_U32, millisecondes après minuit</td></tr>
+<tr><td>1020h 3</td><td>ConfId_U32, attribué par l'outil de configuration</td></tr>
+<tr><td>1020h 4</td><td>VerifyConfInvalid_BOOL, la valeur FAUX indique que la configuration n'a pas été modifiée depuis le dernier enregistrement de ConfId_U32</td></tr>
+</table>
+</div>
 
 Tableau 6.8 1020h CFM_VerifyConfiguration_REC
 
@@ -205,9 +235,12 @@ Cet objet fournit une valeur de temporisation en [ms] pour la reconnaissance de 
 
 Cet objet décrit les attributs de la communication par PDO pour RPDO. Les indices de l'objet décrivent l'identifiant du nœud et la version de mappage PDO. La version de mappage doitêtredéfiniepar l'outil de configuration en fonction du mappage PDO.
 
-|Nibble depoids fort|Nibble depoids faible|
-|---|---|
-|Versionprincipale|Sous-version|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Nibble de poids fort</td><td>Nibble de poids faible</td></tr>
+<tr><td>Version principale</td><td>Sous-version</td></tr>
+</table>
+</div>
 
 ### 6.2.11 1030h NMT_InterfaceGroup_0h_REC
 
@@ -215,26 +248,32 @@ Tableau 6.11 Structure de la version de mappage
 
 Cet objet sert à configurer et à récupérer les paramètres des interfaces du réseau (physique ou virtuel) par SDO.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1030h 0|Nombre d'entrées|
-|1030h 1|InterfaceIndex_U16|
-|1030h 2|InterfaceDescription_VSTR t|
-|1030h 3|InterfaceType_U8|
-|1030h 4|InterfaceMtu_U16|
-|1030h 5|InterfacePhysAddress_OSTR|
-|1030h 6|InterfaceName_VSTR|
-|1030h 7|InterfaceOperStatus_U8|
-|1030h 8|InterfaceAdminState_U8|
-|1030h 9|Valid_BOOL|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1030h 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1030h 1</td><td>InterfaceIndex_U16</td></tr>
+<tr><td>1030h 2</td><td>InterfaceDescription_VSTR t</td></tr>
+<tr><td>1030h 3</td><td>InterfaceType_U8</td></tr>
+<tr><td>1030h 4</td><td>InterfaceMtu_U16</td></tr>
+<tr><td>1030h 5</td><td>InterfacePhysAddress_OSTR</td></tr>
+<tr><td>1030h 6</td><td>InterfaceName_VSTR</td></tr>
+<tr><td>1030h 7</td><td>InterfaceOperStatus_U8</td></tr>
+<tr><td>1030h 8</td><td>InterfaceAdminState_U8</td></tr>
+<tr><td>1030h 9</td><td>Valid_BOOL</td></tr>
+</table>
+</div>
 
 Les versions principales différentes des PDO sontrejetées. Les sous-versions différentes des PDO sont acceptées. La version 0 du mappage indique qu'aucune version de mappage n'est disponible.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1400h 0|Nombre de sous-indicespris en charge|
-|1400h 1|NodeID_U8|
-|1400h 2|MappingVersion_U8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1400h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1400h 1</td><td>NodeID_U8</td></tr>
+<tr><td>1400h 2</td><td>MappingVersion_U8</td></tr>
+</table>
+</div>
 
 Tableau 6.12 1400h PDO_RxCommParam_16h_REC
 
@@ -246,34 +285,40 @@ Tableau 6.9 1030h NMT_InterfaceGroup_0h_REC
 
 Cet objet sert à configurer et à récupérer les paramètres des interfaces du réseau (physique ou virtuel) par SDO.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1031h 0|Nombre d'entrées|
-|1031h 1|InterfaceIndex_U16|
-|1031h 2|InterfaceDescription_VSTR t|
-|1031h 3|InterfaceType_U8|
-|1031h 4|InterfaceMtu_U16|
-|1031h 5|InterfacePhysAddress_OSTR|
-|1031h 6|InterfaceName_VSTR|
-|1031h 7|InterfaceOperStatus_U8|
-|1031h 8|InterfaceAdminState_U8|
-|1031h 9|Valid_BOOL|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1031h 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1031h 1</td><td>InterfaceIndex_U16</td></tr>
+<tr><td>1031h 2</td><td>InterfaceDescription_VSTR t</td></tr>
+<tr><td>1031h 3</td><td>InterfaceType_U8</td></tr>
+<tr><td>1031h 4</td><td>InterfaceMtu_U16</td></tr>
+<tr><td>1031h 5</td><td>InterfacePhysAddress_OSTR</td></tr>
+<tr><td>1031h 6</td><td>InterfaceName_VSTR</td></tr>
+<tr><td>1031h 7</td><td>InterfaceOperStatus_U8</td></tr>
+<tr><td>1031h 8</td><td>InterfaceAdminState_U8</td></tr>
+<tr><td>1031h 9</td><td>Valid_BOOL</td></tr>
+</table>
+</div>
 
 Ces indices d'objet décrivent le mappage de l'objet contenu dans la charge utile du RPDO aux entrées du dictionnaire d'objets.
 
-|Indice, sous-indice<br>Signification||
-|---|---|
-|1600h 0<br>Nombre de sous-indicespris en charge||
-|1600h 1<br>12-21|Proc./Ecrit.config.données, Indice [0]|
-|1600h 2<br>12-21|Proc./Ecrit.config.données, Indice [1]|
-|1600h 3<br>12-21|Proc./Ecrit.config.données, Indice [2]|
-|1600h 4<br>12-21|Proc./Ecrit.config.données, Indice [3]|
-|1600h 5<br>12-21|Proc./Ecrit.config.données, Indice [4]|
-|1600h 6<br>12-21|Proc./Ecrit.config.données, Indice [5]|
-|1600h 7<br>12-21|Proc./Ecrit.config.données, Indice [6]|
-|1600h 8<br>12-21|Proc./Ecrit.config.données, Indice [7]|
-|1600h 9<br>12-21|Proc./Ecrit.config.données, Indice [8]|
-|1600h 10<br>12-21|Proc./Ecrit.config.données, Indice [9]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1600h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1600h 1</td><td>12-21 Proc./Ecrit.config.données, Indice [0]</td></tr>
+<tr><td>1600h 2</td><td>12-21 Proc./Ecrit.config.données, Indice [1]</td></tr>
+<tr><td>1600h 3</td><td>12-21 Proc./Ecrit.config.données, Indice [2]</td></tr>
+<tr><td>1600h 4</td><td>12-21 Proc./Ecrit.config.données, Indice [3]</td></tr>
+<tr><td>1600h 5</td><td>12-21 Proc./Ecrit.config.données, Indice [4]</td></tr>
+<tr><td>1600h 6</td><td>12-21 Proc./Ecrit.config.données, Indice [5]</td></tr>
+<tr><td>1600h 7</td><td>12-21 Proc./Ecrit.config.données, Indice [6]</td></tr>
+<tr><td>1600h 8</td><td>12-21 Proc./Ecrit.config.données, Indice [7]</td></tr>
+<tr><td>1600h 9</td><td>12-21 Proc./Ecrit.config.données, Indice [8]</td></tr>
+<tr><td>1600h 10</td><td>12-21 Proc./Ecrit.config.données, Indice [9]</td></tr>
+</table>
+</div>
 
 Tableau 6.13 1600h PDO_RxCommParam_00h _AU64
 
@@ -285,25 +330,31 @@ Pour chaque canal PDO, il est possible de mapper jusqu'à dix objets.
 
 L'écart lié à l'adresse de démarrage de la charge utile du PDO et la longueur des données sont fournis pour chaque objet mappé.
 
-|Écart d'octet|Nom|Description|
-|---|---|---|
-|0-1|Indice|Indice de l'objet à mapper|
-|2|Sous-indice|Sous-indice de l'objet à mapper|
-|3|Réservé||
-|4-5|Écart|Écart lié au début de la charge utile<br>du PDO (compte de bit)|
-|6-7|Longueur|Longueur de l'objet mappé (compte<br>de bit)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Écart d'octet</td><td>Nom</td><td>Description</td></tr>
+<tr><td>0-1</td><td>Indice</td><td>Indice de l'objet à mapper</td></tr>
+<tr><td>2</td><td>Sous-indice</td><td>Sous-indice de l'objet à mapper</td></tr>
+<tr><td>3</td><td>Réservé</td><td></td></tr>
+<tr><td>4-5</td><td>Écart</td><td>Écart lié au début de la charge utile du PDO (compte de bit)</td></tr>
+<tr><td>6-7</td><td>Longueur</td><td>Longueur de l'objet mappé (compte de bit)</td></tr>
+</table>
+</div>
 
 Tableau 6.14 Description de l'écart d'octet
 
-||MSB||||
-|---|---|---|---|---|
-|Bits|63 .. 48|47 .. 32|31 .. 24|23 .. 16|
-|Nom|Longueur|Écart|Réservé|Sous-indice|
-|Codage|UNSIGNED16|UNSIGNED16|-|UNSIGNED8|
-||LSB||||
-|Bits|15 .. 0||||
-|Nom|Indice||||
-|Codage|UNSIGNED16||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>MSB</td><td></td><td></td><td></td></tr>
+<tr><td>Bits</td><td>63 .. 48</td><td>47 .. 32</td><td>31 .. 24</td><td>23 .. 16</td></tr>
+<tr><td>Nom</td><td>Longueur</td><td>Écart</td><td>Réservé</td><td>Sous-indice</td></tr>
+<tr><td>Codage</td><td>UNSIGNED16</td><td>UNSIGNED16</td><td>-</td><td>UNSIGNED8</td></tr>
+<tr><td></td><td>LSB</td><td></td><td></td><td></td></tr>
+<tr><td>Bits</td><td>15 .. 0</td><td></td><td></td><td></td></tr>
+<tr><td>Nom</td><td>Indice</td><td></td><td></td><td></td></tr>
+<tr><td>Codage</td><td>UNSIGNED16</td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 ### 6.2.17 1A00h
 
@@ -311,19 +362,22 @@ Tableau 6.14 Description de l'écart d'octet
 
 Ces indices d'objet décrivent le mappage de l'objet contenu dans la charge utile du RPDO aux entrées du dictionnaire d'objets.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1A00h0|Nombre de sous-indicespris en charge|
-|1A00h1|12-22 Proc./Lect.config.données, Indice [0]|
-|1A00h2|12-22 Proc./Lect.config.données, Indice [1]|
-|1A00h3|12-22 Proc./Lect.config.données, Indice [2]|
-|1A00h4|12-22 Proc./Lect.config.données, Indice [3]|
-|1A00h5|12-22 Proc./Lect.config.données, Indice [4]|
-|1A00h6|12-22 Proc./Lect.config.données, Indice [5]|
-|1A00h7|12-22 Proc./Lect.config.données, Indice [6]|
-|1A00h8|12-22 Proc./Lect.config.données, Indice [7]|
-|1A00h9|12-22 Proc./Lect.config.données, Indice [8]|
-|1A00h10|12-22 Proc./Lect.config.données, Indice [9]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1A00h0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1A00h1</td><td>12-22 Proc./Lect.config.données, Indice [0]</td></tr>
+<tr><td>1A00h2</td><td>12-22 Proc./Lect.config.données, Indice [1]</td></tr>
+<tr><td>1A00h3</td><td>12-22 Proc./Lect.config.données, Indice [2]</td></tr>
+<tr><td>1A00h4</td><td>12-22 Proc./Lect.config.données, Indice [3]</td></tr>
+<tr><td>1A00h5</td><td>12-22 Proc./Lect.config.données, Indice [4]</td></tr>
+<tr><td>1A00h6</td><td>12-22 Proc./Lect.config.données, Indice [5]</td></tr>
+<tr><td>1A00h7</td><td>12-22 Proc./Lect.config.données, Indice [6]</td></tr>
+<tr><td>1A00h8</td><td>12-22 Proc./Lect.config.données, Indice [7]</td></tr>
+<tr><td>1A00h9</td><td>12-22 Proc./Lect.config.données, Indice [8]</td></tr>
+<tr><td>1A00h10</td><td>12-22 Proc./Lect.config.données, Indice [9]</td></tr>
+</table>
+</div>
 
 Tableau 6.17 1A00h PDO_TxMappParam_00h_AU64
 
@@ -337,33 +391,42 @@ Tableau 6.15  Mappage interne de l'entrée de mappage PDO
 
 Cet objet décrit les attributs de la communication par PDO pour RPDO. Les indices de l'objet décrivent l'identifiant du nœud et la version de mappage PDO. La version de mappage doitêtredéfiniepar l'outil de configuration en fonction du mappage PDO. L'accès est en lecture/écriture. La version 0 du mappage indique qu'aucune version de mappage n'est disponible.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1400h 0|Nombre de sous-indicespris en charge|
-|1400h 1|NodeID_U8|
-|1400h 2|MappingVersion_U8|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1400h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1400h 1</td><td>NodeID_U8</td></tr>
+<tr><td>1400h 2</td><td>MappingVersion_U8</td></tr>
+</table>
+</div>
 
 Tableau 6.16 1800h PDO_TxCommParam_16h_REC
 
-|Écart d'octet|Nom|Description|
-|---|---|---|
-|0-1|Indice|Indice de l'objet à mapper|
-|2|Sous-indice|Sous-indice de l'objet à mapper|
-|3|Réservé||
-|4-5|Écart|Écart lié au début de la charge utile<br>du PDO (compte de bit)|
-|6-7|Longueur|Longueur de l'objet mappé (compte<br>de bit)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Écart d'octet</td><td>Nom</td><td>Description</td></tr>
+<tr><td>0-1</td><td>Indice</td><td>Indice de l'objet à mapper</td></tr>
+<tr><td>2</td><td>Sous-indice</td><td>Sous-indice de l'objet à mapper</td></tr>
+<tr><td>3</td><td>Réservé</td><td></td></tr>
+<tr><td>4-5</td><td>Écart</td><td>Écart lié au début de la charge utile du PDO (compte de bit)</td></tr>
+<tr><td>6-7</td><td>Longueur</td><td>Longueur de l'objet mappé (compte de bit)</td></tr>
+</table>
+</div>
 
 Tableau 6.18 Description de l'écart d'octet
 
-||MSB||||
-|---|---|---|---|---|
-|Bits|63 .. 48|47 .. 32|31 .. 24|23 .. 16|
-|Nom|Longueur|Écart|Réservé|Sous-indice|
-|Codage|UNSIGNED16|UNSIGNED16|-|UNSIGNED8|
-||LSB||||
-||15 .. 0||||
-||Indice||||
-||UNSIGNED16||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>MSB</td><td></td><td></td><td></td></tr>
+<tr><td>Bits</td><td>63 .. 48</td><td>47 .. 32</td><td>31 .. 24</td><td>23 .. 16</td></tr>
+<tr><td>Nom</td><td>Longueur</td><td>Écart</td><td>Réservé</td><td>Sous-indice</td></tr>
+<tr><td>Codage</td><td>UNSIGNED16</td><td>UNSIGNED16</td><td>-</td><td>UNSIGNED8</td></tr>
+<tr><td></td><td>LSB</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>15 .. 0</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>Indice</td><td></td><td></td><td></td></tr>
+<tr><td></td><td>UNSIGNED16</td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 Tableau 6.19 Mappage interne de l'entrée de mappage PDO
 
@@ -373,12 +436,15 @@ Tableau 6.19 Mappage interne de l'entrée de mappage PDO
 
 Cet objet contient des informations concernant les collisions sur le réseau.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1C0Ah 0|Nombre d'entrées|
-|1C0Ah 1|CumulativeCnt_U32|
-|1C0Ah 2|12-68 Cumulative Counters|
-|1C0Ah 3|12-68 Cumulative Counters|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1C0Ah 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1C0Ah 1</td><td>CumulativeCnt_U32</td></tr>
+<tr><td>1C0Ah 2</td><td>12-68 Cumulative Counters</td></tr>
+<tr><td>1C0Ah 3</td><td>12-68 Cumulative Counters</td></tr>
+</table>
+</div>
 
 Tableau 6.20 1C0Ah DLL_CNCollision_REC
 
@@ -386,38 +452,42 @@ Tableau 6.20 1C0Ah DLL_CNCollision_REC
 
 Cet objet contient des informations concernant la perte de SoC sur le réseau.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1C0Bh 0|Nombre d'entrées|
-|1C0Bh 1|CumulativeCnt_U32, [2]12-68 Cumulative|
-||Counters|
-|1C0Bh 2|ThresholdCnt_U32, [2]12-67 Threshold|
-||Counters|
-|1C0Bh 3|Threshold_U32, [2]12-66 Threshold|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1C0Bh 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1C0Bh 1</td><td>CumulativeCnt_U32, [2] 12-68 Cumulative Counters</td></tr>
+<tr><td>1C0Bh 2</td><td>ThresholdCnt_U32, [2] 12-67 Threshold Counters</td></tr>
+<tr><td>1C0Bh 3</td><td>Threshold_U32, [2] 12-66 Threshold</td></tr>
+</table>
+</div>
 
 ### 6.2.21 1F82 NMT_FeatureFlags_U32
 
 Les drapeaux de fonction indiquent les propriétés spécifiques du profil de communication du variateur de fréquence.
 
-|Bit|Nom|Remarque|
-|---|---|---|
-|0|Isochrone||
-|1|SDOpar UDP/IP|Nonpris en charge|
-|2|SDOpar ASnd||
-|3|SDOpar PDO|Nonpris en charge|
-|4|Service info NMT|Nonpris en charge|
-|5|Ordres d'état NMT élargi|Nonpris en charge|
-|6|Mappage PDO dynamique||
-|7|Service NMTpar UDP/IP|Nonpris en charge|
-|8|Gestionnaire de configuration|Nonpris en charge|
-|9|Accès en multiplex||
-|10|Configuration de l'ID nœudpar SW|Nonpris en charge|
-|11|Mode Ethernet de base MN|Nonpris en charge|
-|12|Prise en charge du type 1 de routage|Nonpris en charge|
-|13|Prise en charge du type 2 de routage|Nonpris en charge|
-|14|Lecture/écriture SDO de tous par<br>indice|Non pris en charge|
-|15|Lecture/écriture SDO de plusieurs<br>paramètrespar indice|Non pris en charge|
-|16..31|Réservé||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Bit</td><td>Nom</td><td>Remarque</td></tr>
+<tr><td>0</td><td>Isochrone</td><td></td></tr>
+<tr><td>1</td><td>SDO par UDP/IP</td><td>Non pris en charge</td></tr>
+<tr><td>2</td><td>SDO par ASnd</td><td></td></tr>
+<tr><td>3</td><td>SDO par PDO</td><td>Non pris en charge</td></tr>
+<tr><td>4</td><td>Service info NMT</td><td>Non pris en charge</td></tr>
+<tr><td>5</td><td>Ordres d'état NMT élargi</td><td>Non pris en charge</td></tr>
+<tr><td>6</td><td>Mappage PDO dynamique</td><td></td></tr>
+<tr><td>7</td><td>Service NMT par UDP/IP</td><td>Non pris en charge</td></tr>
+<tr><td>8</td><td>Gestionnaire de configuration</td><td>Non pris en charge</td></tr>
+<tr><td>9</td><td>Accès en multiplex</td><td></td></tr>
+<tr><td>10</td><td>Configuration de l'ID nœud par SW</td><td>Non pris en charge</td></tr>
+<tr><td>11</td><td>Mode Ethernet de base MN</td><td>Non pris en charge</td></tr>
+<tr><td>12</td><td>Prise en charge du type 1 de routage</td><td>Non pris en charge</td></tr>
+<tr><td>13</td><td>Prise en charge du type 2 de routage</td><td>Non pris en charge</td></tr>
+<tr><td>14</td><td>Lecture/écriture SDO de tous par indice</td><td>Non pris en charge</td></tr>
+<tr><td>15</td><td>Lecture/écriture SDO de plusieurs paramètres par indice</td><td>Non pris en charge</td></tr>
+<tr><td>16..31</td><td>Réservé</td><td></td></tr>
+</table>
+</div>
 
 Tableau 6.21 1C0Bh DLL_CNLossSoC_REC
 
@@ -431,20 +501,24 @@ Cet objet contient des informations concernant les « erreurs CRC » sur le rés
 
 L'objet contient la version du profil de communication POWERLINK mis en œuvre.
 
-|Nibble depoids fort|Nibble depoids faible|
-|---|---|
-|Versionprincipale POWERLINK|Sous-version POWERLINK|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Nibble de poids fort</td><td>Nibble de poids faible</td></tr>
+<tr><td>Version principale POWERLINK</td><td>Sous-version POWERLINK</td></tr>
+</table>
+</div>
 
 Tableau 6.24 Profil de communication mis en œuvre
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1C0Fh 0|Nombre d'entrées|
-|1C0Fh 1|CumulativeCnt_U32, [5]12-68 Cumulative|
-||Counters|
-|1C0Fh 2|ThresholdCnt_U32, [5]12-67 Threshold|
-||Counters|
-|1C0Fh 3|Threshold_U32, [5]12-66 Threshold|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1C0Fh 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1C0Fh 1</td><td>CumulativeCnt_U32, [5] 12-68 Cumulative Counters</td></tr>
+<tr><td>1C0Fh 2</td><td>ThresholdCnt_U32, [5] 12-67 Threshold Counters</td></tr>
+<tr><td>1C0Fh 3</td><td>Threshold_U32, [5] 12-66 Threshold</td></tr>
+</table>
+</div>
 
 Tableau 6.22 1C0Fh DLL_CNCRCError_REC
 
@@ -452,15 +526,18 @@ Tableau 6.22 1C0Fh DLL_CNCRCError_REC
 
 Cet objet contient l'état NMT actuel du nœud.
 
-|Valeur binaire|État NMT|
-|---|---|
-|0001 1100|NMT_CS_NOT_ACTIVE (par défaut)|
-|0001 1101|NMT_CS_PRE_OPERATIONAL_1|
-|0101 1101|NMT_CS_PRE_OPERATIONAL_2|
-|0110 1101|NMT_CS_READY_TO_OPERATE|
-|1111 1101|NMT_CS_OPERATIONAL|
-|0100 1101|NMT_CS_STOPPED|
-|0001 1110|NMT_CS_BASIC_ETHERNET|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur binaire</td><td>État NMT</td></tr>
+<tr><td>0001 1100</td><td>NMT_CS_NOT_ACTIVE (par défaut)</td></tr>
+<tr><td>0001 1101</td><td>NMT_CS_PRE_OPERATIONAL_1</td></tr>
+<tr><td>0101 1101</td><td>NMT_CS_PRE_OPERATIONAL_2</td></tr>
+<tr><td>0110 1101</td><td>NMT_CS_READY_TO_OPERATE</td></tr>
+<tr><td>1111 1101</td><td>NMT_CS_OPERATIONAL</td></tr>
+<tr><td>0100 1101</td><td>NMT_CS_STOPPED</td></tr>
+<tr><td>0001 1110</td><td>NMT_CS_BASIC_ETHERNET</td></tr>
+</table>
+</div>
 
 Tableau 6.25 État NMT
 
@@ -474,11 +551,14 @@ Tableau 6.25 État NMT
 
 Cet objet contient l'identifiant du nœud POWERLINK.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1F93h 0|Nombre d'entrées|
-|1F93h 1|NodeID_U8, [5]12-68 Cumulative Counters|
-|1F93h 2|NodeIDByHW_BOOL, affichage commutateur<br>DIP|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1F93h 0</td><td>Nombre d'entrées</td></tr>
+<tr><td>1F93h 1</td><td>NodeID_U8, [5] 12-68 Cumulative Counters</td></tr>
+<tr><td>1F93h 2</td><td>NodeIDByHW_BOOL, affichage commutateur DIP</td></tr>
+</table>
+</div>
 
 Tableau 6.26 1F93h NMT_EPLNodeID_REC
 
@@ -488,33 +568,40 @@ Cet objet contient les paramètres de minutage spécifiques au nœud, qui influe
 
 Cet objet spécifie le temps en µs pendant lequel l'option doit attendre SoC avant de passer au mode Ethernet de base.
 
-|Indice, sous-indice|Signification|Remarque|
-|---|---|---|
-|1F99|NMT_CNBasicE-<br>thernetTimeout_U3<br>2|Temps en microse-<br>condes avant de<br>passer au mode<br>Ethernet de base.<br>5000000 (5 s) par<br>défaut mappé au<br>par.12-63 Basic<br>Ethernet Timeout|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td><td>Remarque</td></tr>
+<tr><td>1F99</td><td>NMT_CNBasicE-thernetTimeout_U3 2</td><td>Temps en microse-condes avant de passer au mode Ethernet de base. 5000000 (5 s) par défaut mappé au par. 12-63 Basic Ethernet Timeout</td></tr>
+</table>
+</div>
 
 Tableau 6.28 Temporisation Ethernet de base
 
-|Indice,<br>sous-indice|Signification|Remarque|
-|---|---|---|
-|1F98h 0|Nombre d'entrées||
-|1F98h 1|IsochrTxMax-<br>Payload_U16|Nombre de bits transmis,<br>320 = 10 signaux, 32 bits<br>chacun|
-|1F98h 2|IsochrRxMax-<br>Payload_U16|Nombre de bits reçus, 320 =<br>10 signaux, 32 bits chacun|
-|1F98h 3|PResMaxLatency_U32|Latence, fixée à 10 (nS)|
-|1F98h 4|PReqActPay-<br>loadLimit_U16|Défini par le MN pendant la<br>configuration|
-|1F98h 5|PResActPay-<br>loadLimit_U16|Défini par le MN pendant la<br>configuration|
-|1F98h 6|ASndMaxLatency_U32|Latence, fixée à 10 (nS)|
-|1F98h 7|MultiplCycleCnt_U8|Défini par le MN pendant la<br>configuration|
-|1F98h 8|AsyncMTU_U16|Configurable sur une plage<br>de 300 à 1500|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td><td>Remarque</td></tr>
+<tr><td>1F98h 0</td><td>Nombre d'entrées</td><td></td></tr>
+<tr><td>1F98h 1</td><td>IsochrTxMax-Payload_U16</td><td>Nombre de bits transmis, 320 = 10 signaux, 32 bits chacun</td></tr>
+<tr><td>1F98h 2</td><td>IsochrRxMax-Payload_U16</td><td>Nombre de bits reçus, 320 = 10 signaux, 32 bits chacun</td></tr>
+<tr><td>1F98h 3</td><td>PResMaxLatency_U32</td><td>Latence, fixée à 10 (nS)</td></tr>
+<tr><td>1F98h 4</td><td>PReqActPay-loadLimit_U16</td><td>Défini par le MN pendant la configuration</td></tr>
+<tr><td>1F98h 5</td><td>PResActPay-loadLimit_U16</td><td>Défini par le MN pendant la configuration</td></tr>
+<tr><td>1F98h 6</td><td>ASndMaxLatency_U32</td><td>Latence, fixée à 10 (nS)</td></tr>
+<tr><td>1F98h 7</td><td>MultiplCycleCnt_U8</td><td>Défini par le MN pendant la configuration</td></tr>
+<tr><td>1F98h 8</td><td>AsyncMTU_U16</td><td>Configurable sur une plage de 300 à 1500</td></tr>
+</table>
+</div>
 
 Tableau 6.27 Paramètres de minutage spécifiques au nœud
 
 ### 6.2.27 1F9Ah NMT_HostName_VSTR _U32
 
-|Indice, sous-|Signification|Signification|
-|---|---|---|
-|indice|||
-|1F9A|NMT_HostName_VSTR|Mappé au par.|
-|||12-08 Nom d'hôte|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td><td>Signification</td></tr>
+<tr><td>1F9A</td><td>NMT_HostName_VSTR</td><td>Mappé au par.<br>12-08 Nom d'hôte</td></tr>
+</table>
+</div>
 
 Tableau 6.29 Nom d'hôte DNS
 
@@ -522,13 +609,16 @@ Tableau 6.29 Nom d'hôte DNS
 
 Cet objet sert à réinitialiser le variateur de fréquence, la communication ou la configuration.
 
-|Valeur hex|Service NMT|
-|---|---|
-|FFh|NMTInvalidService|
-|2Bh|NMTSwReset|
-|28h|NMTResetNode|
-|2Ah|NMTResetConfiguration|
-|29h|NMTResetCommunication|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur hex</td><td>Service NMT</td></tr>
+<tr><td>FFh</td><td>NMTInvalidService</td></tr>
+<tr><td>2Bh</td><td>NMTSwReset</td></tr>
+<tr><td>28h</td><td>NMTResetNode</td></tr>
+<tr><td>2Ah</td><td>NMTResetConfiguration</td></tr>
+<tr><td>29h</td><td>NMTResetCommunication</td></tr>
+</table>
+</div>
 
 Tableau 6.30 Ordre de reset
 
@@ -548,35 +638,41 @@ La plage 6000h à 9FFFh contient les indices spécifiés par la CEI pour divers 
 
 Le Tableau 6.32 présente les indices pris en charge en fonction du réglage du par. 8-10 Profil mot contrôle (indice 6060h).
 
-|Indice|Paramètre|
-|---|---|
-|2001h|0-01 Langue|
-|2002h|0-02 Unité vit. mot.|
-|2003h|0-03 Réglages régionaux|
-|..||
-|2078h|1-20 Puissance moteur [kW]|
-|2079h|1-22 Tension moteur|
-|..||
-|24B1h|12-01 Adresse IP|
-|24B2h|12-02 Masque sous-réseau|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice</td><td>Paramètre</td></tr>
+<tr><td>2001h</td><td>0-01 Langue</td></tr>
+<tr><td>2002h</td><td>0-02 Unité vit. mot.</td></tr>
+<tr><td>2003h</td><td>0-03 Réglages régionaux</td></tr>
+<tr><td>..</td><td></td></tr>
+<tr><td>2078h</td><td>1-20 Puissance moteur [kW]</td></tr>
+<tr><td>2079h</td><td>1-22 Tension moteur</td></tr>
+<tr><td>..</td><td></td></tr>
+<tr><td>24B1h</td><td>12-01 Adresse IP</td></tr>
+<tr><td>24B2h</td><td>12-02 Masque sous-réseau</td></tr>
+</table>
+</div>
 
 Tableau 6.31 2000h-5FFFh Plage des objets spécifiques au fournisseur
 
-|Indice|Nom|8-10 Profil mot contrôle<br>= Profil FC|8-10 Profil mot contrôle=<br>MCO|8-10 Profil mot contrôle=<br>DS 402|
-|---|---|---|---|---|
-|603Fh|Code d'erreur|-|-|√|
-|6040h|Mot de contrôle|-|-|√|
-|6041h|Mot d'état|-|-|√|
-|6042h|Vl_target_velocity|-|-|√|
-|6043h|Vl_velocity_demand|-|-|√|
-|6044h|Vl_velocity_actual_value|-|-|√|
-|6046h|Vl_velocity_min_max_amount|-|-|√|
-|6048h|Vl_velocity_acceleration|-|-|√|
-|6049h|Vl_velocity_deceleration|-|-|√|
-|6060h|Modes d'exploitation|√|√|√|
-|6061h|Modes d'affichage d'exploitation|√|√|√|
-|6502h|Mode de variateur de fréquencepris en charge|√|√|√|
-|6504h|Fabricant du variateur de fréquence|√|√|√|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice</td><td>Nom</td><td>8-10 Profil mot contrôle = Profil FC</td><td>8-10 Profil mot contrôle= MCO</td><td>8-10 Profil mot contrôle= DS 402</td></tr>
+<tr><td>603Fh</td><td>Code d'erreur</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6040h</td><td>Mot de contrôle</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6041h</td><td>Mot d'état</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6042h</td><td>Vl_target_velocity</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6043h</td><td>Vl_velocity_demand</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6044h</td><td>Vl_velocity_actual_value</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6046h</td><td>Vl_velocity_min_max_amount</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6048h</td><td>Vl_velocity_acceleration</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6049h</td><td>Vl_velocity_deceleration</td><td>-</td><td>-</td><td>√</td></tr>
+<tr><td>6060h</td><td>Modes d'exploitation</td><td>√</td><td>√</td><td>√</td></tr>
+<tr><td>6061h</td><td>Modes d'affichage d'exploitation</td><td>√</td><td>√</td><td>√</td></tr>
+<tr><td>6502h</td><td>Mode de variateur de fréquence pris en charge</td><td>√</td><td>√</td><td>√</td></tr>
+<tr><td>6504h</td><td>Fabricant du variateur de fréquence</td><td>√</td><td>√</td><td>√</td></tr>
+</table>
+</div>
 
 Tableau 6.32 6000h-9FFFh Plage du profil standard du dispositif
 
@@ -602,11 +698,14 @@ L'indice vl_target_velocity est la vitesse requise du système. La vitesse est e
 
 L'indice vl_velocity_min_max_amount représente les vitesses minimale et maximale en tr/min au niveau de l'arbre moteur. Ces deux valeurs sont obtenues à partir des par. 3-02 Référence minimale et 3-03 Réf. max.. Les valeurs affichées aux par. 3-02 Référence minimale et 3-03 Réf. max. sont tronquées.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1046h 0|Nombre de sous-indicespris en charge|
-|1046h 1|vl_velocity_min_max_amount|
-|1046h 2|vl_velocity_min_amount|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1046h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1046h 1</td><td>vl_velocity_min_max_amount</td></tr>
+<tr><td>1046h 2</td><td>vl_velocity_min_amount</td></tr>
+</table>
+</div>
 
 Tableau 6.33 Tr/min minimum/maximum au niveau de l'arbre moteur
 
@@ -614,11 +713,14 @@ Tableau 6.33 Tr/min minimum/maximum au niveau de l'arbre moteur
 
 L'indice vl_velocity_acceleration spécifie la pente de la rampe d'accélération. Elle est calculée comme le quotient de la différence de vitesse et de la différence de temps. La différence de temps est enregistrée au par. 3-41 Temps d'accél. rampe 1 et celle de vitesse est sauvegardée localement dans la mémoire non volatile des options. Après une mise hors tension, la différence de vitesse est calculée à partir du par. 1-25 Vit.nom.moteur du variateur de fréquence.La valeur affichée peut donc différer de celle du variateur de fréquence mais la valeur de la pente reste la même.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1048h 0|Nombre de sous-indicespris en charge|
-|1048h 1|Différence de vitesse|
-|1048h 2|Différence de temps|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1048h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1048h 1</td><td>Différence de vitesse</td></tr>
+<tr><td>1048h 2</td><td>Différence de temps</td></tr>
+</table>
+</div>
 
 Tableau 6.34 6048h vl_velocity_acceleration
 
@@ -636,11 +738,14 @@ L'indice vl_actual_velocity_value est la vitesse au niveau de l'arbre moteur. El
 
 L'indice vl_velocity_deceleration spécifie la pente de la rampe de décélération. Elle est calculée comme le quotient de la différence de vitesse et de la différence de temps. La différence de temps est enregistrée au par. 3-42 Temps décél. rampe 1 et celle de vitesse est sauvegardée localement dans la mémoire non volatile des options. Après une mise hors tension, la différence de vitesse est calculée à partir du par. 1-25 Vit.nom.moteur du variateur de fréquence. La valeur affichée peut donc différer de celle du variateur de fréquence mais la valeur de la pente reste la même.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|1049h 0|Nombre de sous-indicespris en charge|
-|1049h 1|Différence de vitesse|
-|1049h 2|Différence de temps|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>1049h 0</td><td>Nombre de sous-indices pris en charge</td></tr>
+<tr><td>1049h 1</td><td>Différence de vitesse</td></tr>
+<tr><td>1049h 2</td><td>Différence de temps</td></tr>
+</table>
+</div>
 
 ### 6.4.13 6502h Mode de variateur de fréquence pris en charge
 
@@ -650,9 +755,12 @@ Cet indice signale à l'utilisateur le mode d'exploitation que le variateur de f
 
 Cet indice affiche le nom du fabricant du variateur de fréquence. Les données sont codées sous forme de chaîne.
 
-|Indice, sous-indice|Signification|
-|---|---|
-|6504Ch 0|Fabricant DANFOSS DRIVES|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, sous-indice</td><td>Signification</td></tr>
+<tr><td>6504Ch 0</td><td>Fabricant DANFOSS DRIVES</td></tr>
+</table>
+</div>
 
 Tableau 6.38 6504h Fabricant du variateur (lecture seule)
 
@@ -662,13 +770,14 @@ Tableau 6.35 6049h vl_velocity_deceleration
 
 Cet indice sert à sélectionner le profil Danfoss FC, le profil MCO ou le profil DS 402. Il est lié directement au par. 8-10 Profil mot contrôle. Si cette valeur est modifiée en cours de fonctionnement, l'option indique l'état « Erreur PREOP ».
 
-|Indice, valeur|Signification|
-|---|---|
-|6060h||
-|-2|Profil MCO (possible uniquement si MCO305|
-||est monté)|
-|-1|Profil FC|
-|2|Profil DS 402|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, valeur 6060h</td><td>Signification</td></tr>
+<tr><td>-2</td><td>Profil MCO (possible uniquement si MCO305 est monté)</td></tr>
+<tr><td>-1</td><td>Profil FC</td></tr>
+<tr><td>2</td><td>Profil DS 402</td></tr>
+</table>
+</div>
 
 Tableau 6.36 6060h Modes d'exploitation
 
@@ -676,13 +785,14 @@ Tableau 6.36 6060h Modes d'exploitation
 
 Cet indice sert à afficher le mode du variateur de fréquence. Ce mode peut être modifié via l'indice 6060. Les valeurs sont identiques à celles utilisées pour l'indice 6060.
 
-|Indice, valeur|Signification|
-|---|---|
-|6061h||
-|-2|Profil MCO (possible uniquement si MCO305|
-||est monté)|
-|-1|Profil FC|
-|2|Profil DS 402|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Indice, valeur 6061h</td><td>Signification</td></tr>
+<tr><td>-2</td><td>Profil MCO (possible uniquement si MCO305 est monté)</td></tr>
+<tr><td>-1</td><td>Profil FC</td></tr>
+<tr><td>2</td><td>Profil DS 402</td></tr>
+</table>
+</div>
 
 Tableau 6.37 6061h Modes d'affichage d'exploitation
 

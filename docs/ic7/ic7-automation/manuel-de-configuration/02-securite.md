@@ -28,10 +28,13 @@ Donne des informations considérées comme importantes, mais ne présentant pas 
 
 Le guide comprend également des symboles d’avertissement ISO relatifs aux surfaces chaudes et au risque de brûlure, à la haute tension et aux chocs électriques, ainsi que des références aux instructions.
 
-|Symbole d’avertissement ISO pour les surfaces chaudes et le risque de brûlure|
-|---|
-|Symbole d’avertissement ISO pour la haute tension et les chocs électriques|
-|Symbole d’action ISO pour référence aux instructions|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td></td><td>Symbole d’avertissement ISO pour les surfaces chaudes et le risque de brûlure</td></tr>
+<tr><td></td><td>Symbole d’avertissement ISO pour la haute tension et les chocs électriques</td></tr>
+<tr><td></td><td>Symbole d’action ISO pour référence aux instructions</td></tr>
+</table>
+</div>
 
 ## 2.3 Dispositifs médicaux
 

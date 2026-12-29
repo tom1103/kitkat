@@ -8,13 +8,16 @@ BACnet facilitates the integration of diverse building systems from various manu
 
 **Table 3: Technical Data**
 
-|**Feature**|**Technical data**|
-|---|---|
-|Protocol name|BACnet|
-|Governing standards|ANSI/ASHRAE Standard 135-2024|
-|Supported node|MS/TP Manager|
-|Supported baud rates|9600, 19200, 38400, 76800, 115200 bps|
-|BACnet protocol revision|24|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Feature</strong></th><th><strong>Technical data</strong></th></tr>
+<tr><td>Protocol name</td><td>BACnet</td></tr>
+<tr><td>Governing standards</td><td>ANSI/ASHRAE Standard 135-2024</td></tr>
+<tr><td>Supported node</td><td>MS/TP Manager</td></tr>
+<tr><td>Supported baud rates</td><td>9600, 19200, 38400, 76800, 115200 bps</td></tr>
+<tr><td>BACnet protocol revision</td><td>24</td></tr>
+</table>
+</div>
 
 ## 2.2 MS/TP Frame
 
@@ -54,59 +57,71 @@ Each of these areas has several interoperable functions, which are prescribed in
 
 **Table 4: Supported Data Sharing BIBBs**
 
-|**BIBB**|**Abbreviation**|**Description**|
-|---|---|---|
-|Data Sharing Read Property-B|DS-RP-B|Retrieve the value of a property from a device.|
-|Data Sharing Read Property Multiple-B|DS-RPM-B|Retrieve the value of multiple properties from a device with in 1<br>request.|
-|Data Sharing Write Property-B|DS-WP-B|Writes the value of a property to a device.|
-|Data Sharing Write Property Multiple-B|DS-WPM-B|Write the value to multiple properties to a device with in 1 re-<br>quest.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>BIBB</strong></th><th><strong>Abbreviation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Data Sharing Read Property-B</td><td>DS-RP-B</td><td>Retrieve the value of a property from a device.</td></tr>
+<tr><td>Data Sharing Read Property Multiple-B</td><td>DS-RPM-B</td><td>Retrieve the value of multiple properties from a device with in 1 request.</td></tr>
+<tr><td>Data Sharing Write Property-B</td><td>DS-WP-B</td><td>Writes the value of a property to a device.</td></tr>
+<tr><td>Data Sharing Write Property Multiple-B</td><td>DS-WPM-B</td><td>Write the value to multiple properties to a device with in 1 re-quest.</td></tr>
+</table>
+</div>
 
 **Table 5: Supported Device and Network Management BIBBs**
 
-|**BIBB**|**Abbreviation**|**Description**|
-|---|---|---|
-|Device Management - Dynamic Device<br>Binding-B|DM-DDB-B|Responds to Who-Is with I-am.<br>The I-Am service can be sent without receiving a Who-Is request,<br>depending on the I-Am Service parameter setting. When config-<br>ured toPower-UporContinuously, the device automatically sends<br>an I-Am message at startup or periodically every 60 s, respectively.|
-|Device Management Dynamic Object<br>Binding-B|DM-DOB-B|Responds to I-Have.|
-|Device Management Device Communica-<br>tion Control-B|DM-DCC-B|Supports Disable initialization and Enable with an optional pass-<br>word.|
-|Device Management UTC Time<br>Synchronization-B|DM-UTC-B|Supports UTC time synchronization with time offset and daylight<br>saving with an optional password.|
-|Device Management Reinitialize Device-B|DM-RD-B|Supports cold start, warm start, and Activate Changes with an op-<br>tional password.|
-|Device Management Time<br>Synchronization-B|DM-TS-B|Supports time synchronization with an optional password.|
-|Device Management-Dynamic Device<br>Binding-A|DM-DDB-A|Seeks information about device attributes of other devices and in-<br>terprets device announcements.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>BIBB</strong></th><th><strong>Abbreviation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Device Management - Dynamic Device Binding-B</td><td>DM-DDB-B</td><td>Responds to Who-Is with I-am.<br>The I-Am service can be sent without receiving a Who-Is request, depending on the I-Am Service parameter setting. When config-ured to Power-Up or Continuously, the device automatically sends an I-Am message at startup or periodically every 60 s, respectively.</td></tr>
+<tr><td>Device Management Dynamic Object Binding-B</td><td>DM-DOB-B</td><td>Responds to I-Have.</td></tr>
+<tr><td>Device Management Device Communica-tion Control-B</td><td>DM-DCC-B</td><td>Supports Disable initialization and Enable with an optional pass-word.</td></tr>
+<tr><td>Device Management UTC Time Synchronization-B</td><td>DM-UTC-B</td><td>Supports UTC time synchronization with time offset and daylight saving with an optional password.</td></tr>
+<tr><td>Device Management Reinitialize Device-B</td><td>DM-RD-B</td><td>Supports cold start, warm start, and Activate Changes with an op-tional password.</td></tr>
+<tr><td>Device Management Time Synchronization-B</td><td>DM-TS-B</td><td>Supports time synchronization with an optional password.</td></tr>
+<tr><td>Device Management-Dynamic Device Binding-A</td><td>DM-DDB-A</td><td>Seeks information about device attributes of other devices and in-terprets device announcements.</td></tr>
+</table>
+</div>
 
 **Table 6: Supported Scheduling BIBBs**
 
-|**BIBB**|**Abbreviation**|**Description**|
-|---|---|---|
-|Scheduling-Internal-B|SCHED-I-B|Automatically control and update objects within the same device|
-|||based on configured weekly and exception schedules.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>BIBB</strong></th><th><strong>Abbreviation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Scheduling-Internal-B</td><td>SCHED-I-B</td><td>Automatically control and update objects within the same device based on configured weekly and exception schedules.</td></tr>
+</table>
+</div>
 
 **Table 7: Supported Alarm and Event Management BIBBs**
 
-|**BIBB**|**Abbreviation**|**Description**|
-|---|---|---|
-|Alarm and Event Management Notification-|AE-N-I-B|Generates and reports alarms/events from locally monitored BAC-|
-|Internal-B||net objects.|
-|Alarm and Event Management|AE-ACK-B|Processes and records acknowledgment of BACnet alarms and|
-|Acknowledge-B||events.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>BIBB</strong></th><th><strong>Abbreviation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Alarm and Event Management Notification-Internal-B</td><td>AE-N-I-B</td><td>Generates and reports alarms/events from locally monitored BAC-net objects.</td></tr>
+<tr><td>Alarm and Event Management Acknowledge-B</td><td>AE-ACK-B</td><td>Processes and records acknowledgment of BACnet alarms and events.</td></tr>
+</table>
+</div>
 
 <span id="page-12"></span>
 
 **Table 7: Supported Alarm and Event Management BIBBs -** (continued)
 
-|**BIBB**|**Abbreviation**|**Description**|
-|---|---|---|
-|Alarm and Event Management Information-|AE-INFO-B|Provides current BACnet alarm and event status information to re-|
-|B||questing devices.|
-|Alarm and Event Management Config-|AE-CRL-B|Supports dynamic configuration of BACnet alarm and event notifi-|
-|urable Recipient Lists-B||cation recipients.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>BIBB</strong></th><th><strong>Abbreviation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Alarm and Event Management Information-B</td><td>AE-INFO-B</td><td>Provides current BACnet alarm and event status information to re-questing devices.</td></tr>
+<tr><td>Alarm and Event Management Config-urable Recipient Lists-B</td><td>AE-CRL-B</td><td>Supports dynamic configuration of BACnet alarm and event notifi-cation recipients.</td></tr>
+</table>
+</div>
 
 **Table 8: Supported Trending BIBBs**
 
-|**BIBB**|**Abbreviation**|**Description**|
-|---|---|---|
-|Trending-Automated Trend Retrieval-B|T-ATR-B|Notifies the A device that a trending buffer has acquired a prede-<br>termined number of data samples.|
-|Trending-Viewing and Modifying Trends-|T-VMT-I-B|Collects the trend log data records in an internal buffer.|
-|Internal-B|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>BIBB</strong></th><th><strong>Abbreviation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Trending-Automated Trend Retrieval-B</td><td>T-ATR-B</td><td>Notifies the A device that a trending buffer has acquired a prede-termined number of data samples.</td></tr>
+<tr><td>Trending-Viewing and Modifying Trends-Internal-B</td><td>T-VMT-I-B</td><td>Collects the trend log data records in an internal buffer.</td></tr>
+</table>
+</div>
 
 ## 2.4 BACnet Segmentation
 
@@ -114,12 +129,14 @@ To provide for messages that are longer than the maximum length supported by a c
 
 **Table 9: BACnet Message Specifications**
 
-|**Data**|**Value**|**Description**|
-|---|---|---|
-|Maximum APDU length|480 bytes|Specifies the maximum length for application protocol data units.|
-|Maximum segments ac-|16|Specifies the maximum number of segments transmitted in a Confirmed-Re-|
-|cepted||quest or Complex ACK message.|
-|Proposed window size|8|Specifies the maximum segmentation window size acceptable to a requester<br>sending a segmented BACnet-Confirmed-Request-PDU.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Data</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Maximum APDU length</td><td>480 bytes</td><td>Specifies the maximum length for application protocol data units.</td></tr>
+<tr><td>Maximum segments ac-cepted</td><td>16</td><td>Specifies the maximum number of segments transmitted in a Confirmed-Re-quest or Complex ACK message.</td></tr>
+<tr><td>Proposed window size</td><td>8</td><td>Specifies the maximum segmentation window size acceptable to a requester sending a segmented BACnet-Confirmed-Request-PDU.</td></tr>
+</table>
+</div>
 
 ## 2.5 BACnet Services
 
@@ -147,15 +164,18 @@ Calendar objects define holidays, special dates, and exception periods, while Sc
 
 **Table 10: Calendar Object Properties**
 
-|**Serial**<br>**number**|**Properties**|**Access**<sup>(1)</sup>|**Default value**|**Range**|
-|---|---|---|---|---|
-|1|Present_Value|R|FALSE|FALSE or TRUE|
-|2|Date_List|W|NULL|0–50 date entries|
-|3|Description|W|Default Calendar Object 0|0–255 characters|
-|4|Object identifier|R|{Calendar,0}|Not applicable|
-|5|Object name|W|Calendar Object 0|1–50 characters<sup>(2)</sup>|
-|6|Property list|R|present-value, date list, description|Not applicable|
-|7|Object type|R|Calendar|Not applicable|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Serial number</strong></th><th><strong>Properties</strong></th><th><strong>Access</strong><sup>(1)</sup></th><th><strong>Default value</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>1</td><td>Present_Value</td><td>R</td><td>FALSE</td><td>FALSE or TRUE</td></tr>
+<tr><td>2</td><td>Date_List</td><td>W</td><td>NULL</td><td>0–50 date entries</td></tr>
+<tr><td>3</td><td>Description</td><td>W</td><td>Default Calendar Object 0</td><td>0–255 characters</td></tr>
+<tr><td>4</td><td>Object identifier</td><td>R</td><td>{Calendar,0}</td><td>Not applicable</td></tr>
+<tr><td>5</td><td>Object name</td><td>W</td><td>Calendar Object 0</td><td>1–50 characters<sup>(2)</sup></td></tr>
+<tr><td>6</td><td>Property list</td><td>R</td><td>present-value, date list, description</td><td>Not applicable</td></tr>
+<tr><td>7</td><td>Object type</td><td>R</td><td>Calendar</td><td>Not applicable</td></tr>
+</table>
+</div>
 
 _1)_ • . _R: Read-only_
 
@@ -165,31 +185,37 @@ _2) Allowed characters: printable and English upper and lowercase letters, punct
 
 **Table 11: Schedule Object Properties**
 
-|**Serial**<br>**number**|**Property**|**Access**<sup>(1)</sup>|**Default value**|**Range**|
-|---|---|---|---|---|
-|1|Description|W|Default Schedule Object X<sup>(2)(2)</sup>|0–255 characters|
-|2|Effective period|W|Start Date = Any Date, End Date =<br>Any Date|Not applicable|
-|3|Exception schedule|W|(([1] (calendar,0),((00:00:00.00,[0]<br>NULL)),16))|0–12 entries per day<br>0–12 list of time values|
-|4|List of object property references|W|NULL|Real, Enumerated data type of<br>Same Drive Object Instances<br>Present Value|
-|5|Object identifier|R|{Schedule,0}|Not applicable|
-|6|Object name|W|Schedule Object X<sup>(2)</sup>|0–50 characters<sup>(2)</sup>|
-|7|Object type|R|Schedule|Not applicable|
-|8|Out of service|W|FALSE|FALSE or TRUE|
-|9|Present value|R|NULL|Not applicable|
-|10|Priority for writing|W|16 (Default)|1–16|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Serial number</strong></th><th><strong>Property</strong></th><th><strong>Access</strong><sup>(1)</sup></th><th><strong>Default value</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>1</td><td>Description</td><td>W</td><td>Default Schedule Object X<sup>(2)(2)</sup></td><td>0–255 characters</td></tr>
+<tr><td>2</td><td>Effective period</td><td>W</td><td>Start Date = Any Date, End Date = Any Date</td><td>Not applicable</td></tr>
+<tr><td>3</td><td>Exception schedule</td><td>W</td><td>(([1] (calendar,0),((00:00:00.00,[0] NULL)),16))</td><td>0–12 entries per day<br>0–12 list of time values</td></tr>
+<tr><td>4</td><td>List of object property references</td><td>W</td><td>NULL</td><td>Real, Enumerated data type of Same Drive Object Instances Present Value</td></tr>
+<tr><td>5</td><td>Object identifier</td><td>R</td><td>{Schedule,0}</td><td>Not applicable</td></tr>
+<tr><td>6</td><td>Object name</td><td>W</td><td>Schedule Object X<sup>(2)</sup></td><td>0–50 characters<sup>(2)</sup></td></tr>
+<tr><td>7</td><td>Object type</td><td>R</td><td>Schedule</td><td>Not applicable</td></tr>
+<tr><td>8</td><td>Out of service</td><td>W</td><td>FALSE</td><td>FALSE or TRUE</td></tr>
+<tr><td>9</td><td>Present value</td><td>R</td><td>NULL</td><td>Not applicable</td></tr>
+<tr><td>10</td><td>Priority for writing</td><td>W</td><td>16 (Default)</td><td>1–16</td></tr>
+</table>
+</div>
 
 <span id="page-14"></span>
 
 **Table 11: Schedule Object Properties -** (continued)
 
-|**Serial**<br>**number**|**Property**|**Access**<sup>(1)</sup>|**Default value**|**Range**|
-|---|---|---|---|---|
-|11|Property list|R|Present-value, out-of-service,<br>schedule-default, effective-period,<br>priority-for-writing, status-flags, re-<br>liability, list-of-object-property-ref-<br>erences, description, weekly-<br>schedule, exception-schedule,<br>write-every-scheduled-action|Not applicable|
-|12|Reliability|R|0 (No Fault Detected)|Not applicable|
-|13|Schedule default|W|0 (NULL)|Not applicable|
-|14|Status flags|R|IN_ALARM - False<br>FAULT - False<br>OVERRIDDEN - False<br>OUT_OF_SERVICE - False|Not applicable|
-|15|Weekly schedule|W|All 7 days|0–12 entries per day|
-|16|Write every scheduled action|W|FALSE|FALSE or TRUE|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Serial number</strong></th><th><strong>Property</strong></th><th><strong>Access</strong><sup>(1)</sup></th><th><strong>Default value</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>11</td><td>Property list</td><td>R</td><td>Present-value, out-of-service, schedule-default, effective-period, priority-for-writing, status-flags, re-liability, list-of-object-property-ref-erences, description, weekly-schedule, exception-schedule, write-every-scheduled-action</td><td>Not applicable</td></tr>
+<tr><td>12</td><td>Reliability</td><td>R</td><td>0 (No Fault Detected)</td><td>Not applicable</td></tr>
+<tr><td>13</td><td>Schedule default</td><td>W</td><td>0 (NULL)</td><td>Not applicable</td></tr>
+<tr><td>14</td><td>Status flags</td><td>R</td><td>IN_ALARM - False<br>FAULT - False<br>OVERRIDDEN - False OUT_OF_SERVICE - False</td><td>Not applicable</td></tr>
+<tr><td>15</td><td>Weekly schedule</td><td>W</td><td>All 7 days</td><td>0–12 entries per day</td></tr>
+<tr><td>16</td><td>Write every scheduled action</td><td>W</td><td>FALSE</td><td>FALSE or TRUE</td></tr>
+</table>
+</div>
 
 _1)_ • . _R: Read-only_
 
@@ -203,32 +229,38 @@ BACnet alarm and event management provides a standardized mechanism for monitori
 
 **Table 12: Event Enrollment Object Properties**
 
-|**Serial**<br>**number**|**Object property**|**Access**<sup>(1)</sup>|**Default value**|**Range**|
-|---|---|---|---|---|
-|1|Acked_Transitions|R|To-Offnormal - True<br>To-Fault - True<br>To-Normal - True|Not applicable|
-|2|Description|W|Default Event Enrollment Object 0|0–255 characters|
-|3|Event_Detection_En<br>able|W|FALSE|FALSE or TRUE|
-|4|Event_Enable|W|To-Offnormal - False<br>To-Fault - False<br>To-Normal - False|Not applicable|
-|5|Event_Parameters|W|Choice: None|Out_Of_Range, Change_Of_State,<br>Buffer_Ready|
-|6|Event_State|R|0 (Normal)|0 (Normal)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Serial number</strong></th><th><strong>Object property</strong></th><th><strong>Access</strong><sup>(1)</sup></th><th><strong>Default value</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>1</td><td>Acked_Transitions</td><td>R</td><td>To-Offnormal - True<br>To-Fault - True<br>To-Normal - True</td><td>Not applicable</td></tr>
+<tr><td>2</td><td>Description</td><td>W</td><td>Default Event Enrollment Object 0</td><td>0–255 characters</td></tr>
+<tr><td>3</td><td>Event_Detection_En able</td><td>W</td><td>FALSE</td><td>FALSE or TRUE</td></tr>
+<tr><td>4</td><td>Event_Enable</td><td>W</td><td>To-Offnormal - False<br>To-Fault - False<br>To-Normal - False</td><td>Not applicable</td></tr>
+<tr><td>5</td><td>Event_Parameters</td><td>W</td><td>Choice: None</td><td>Out_Of_Range, Change_Of_State, Buffer_Ready</td></tr>
+<tr><td>6</td><td>Event_State</td><td>R</td><td>0 (Normal)</td><td>0 (Normal)</td></tr>
+</table>
+</div>
 
 <span id="page-15"></span>
 
 **Table 12: Event Enrollment Object Properties -** (continued)
 
-|**Serial**<br>**number**|**Object property**|**Access**<sup>(1)</sup>|**Default value**|**Range**|
-|---|---|---|---|---|
-|7|Event_Time_Stamps|R|To-Offnormal - ((Thursday, 1-<br>January-1970),01:00:00.00)<br>To-Fault - ((Thursday, 1-<br>January-1970),01:00:00.00)<br>To-Normal - ((Thursday, 1-<br>January-1970),01:00:00.00))|Not applicable|
-|8|Event_Type|R|20→None|Not applicable|
-|9|Notification_Class|W|1|0–6|
-|10|Notify_Type|W|1 (Event)|ALARM (0), or EVENT (1) or<br>ACK_NOTIFICATION (2)|
-|11|Object identifier|R|{Event_Enrollment,0}|Not applicable|
-|12|Object name|W|Event Enrollment Object 0|1–50 characters<sup>(2)</sup>|
-|13|Object type|R|Event Enrollment|Not applicable|
-|14|Object_Property_Re<br>ference|W|AnalogValue 1, PresentValue|Present value of Analog Input Object,<br>Analog Output object, and Analog Value<br>Object<br>Present value of Binary Input Object, Binary<br>Output Object, and Binary Value Object<br>Log buffer of the Trend Log Object|
-|15|Property list|R|Event-detection-enable, event-type, notify-<br>type, event-state, object-property-ref-<br>erence, event-enable, acked-transitions,<br>notification-class, event-time-stamps, reli-<br>ability, status-flags, event-parameters, de-<br>scription|Not applicable|
-|16|Reliability|R|0→NoFaultDetected|Not applicable|
-|17|Status_Flags|R|IN_ALARM – False<br>FAULT – False<br>OVERRIDDEN – False<br>OUT_OF_SERVICE - False|Not applicable|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Serial number</strong></th><th><strong>Object property</strong></th><th><strong>Access</strong><sup>(1)</sup></th><th><strong>Default value</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>7</td><td>Event_Time_Stamps</td><td>R</td><td>To-Offnormal - ((Thursday, 1-January-1970),01:00:00.00)<br>To-Fault - ((Thursday, 1-January-1970),01:00:00.00)<br>To-Normal - ((Thursday, 1-January-1970),01:00:00.00))</td><td>Not applicable</td></tr>
+<tr><td>8</td><td>Event_Type</td><td>R</td><td>20 → None</td><td>Not applicable</td></tr>
+<tr><td>9</td><td>Notification_Class</td><td>W</td><td>1</td><td>0–6</td></tr>
+<tr><td>10</td><td>Notify_Type</td><td>W</td><td>1 (Event)</td><td>ALARM (0), or EVENT (1) or ACK_NOTIFICATION (2)</td></tr>
+<tr><td>11</td><td>Object identifier</td><td>R</td><td>{Event_Enrollment,0}</td><td>Not applicable</td></tr>
+<tr><td>12</td><td>Object name</td><td>W</td><td>Event Enrollment Object 0</td><td>1–50 characters<sup>(2)</sup></td></tr>
+<tr><td>13</td><td>Object type</td><td>R</td><td>Event Enrollment</td><td>Not applicable</td></tr>
+<tr><td>14</td><td>Object_Property_Re ference</td><td>W</td><td>AnalogValue 1, PresentValue</td><td>Present value of Analog Input Object, Analog Output object, and Analog Value Object<br>Present value of Binary Input Object, Binary Output Object, and Binary Value Object Log buffer of the Trend Log Object</td></tr>
+<tr><td>15</td><td>Property list</td><td>R</td><td>Event-detection-enable, event-type, notify-type, event-state, object-property-ref-erence, event-enable, acked-transitions, notification-class, event-time-stamps, reli-ability, status-flags, event-parameters, de-scription</td><td>Not applicable</td></tr>
+<tr><td>16</td><td>Reliability</td><td>R</td><td>0 → NoFaultDetected</td><td>Not applicable</td></tr>
+<tr><td>17</td><td>Status_Flags</td><td>R</td><td>IN_ALARM – False<br>FAULT – False<br>OVERRIDDEN – False<br>OUT_OF_SERVICE - False</td><td>Not applicable</td></tr>
+</table>
+</div>
 
 _1)_ • . _R: Read-only_
 
@@ -238,28 +270,29 @@ _2) Allowed characters: printable and English upper and lowercase letters, punct
 
 **Table 13: Notification Class Object Properties**
 
-|**Serial**|**Object property**|**Access**<sup>(1)</sup>|**Default value**|**Range**|
-|---|---|---|---|---|
-|**number**|||||
-|1|Ack_Required|W|To-Offnormal - False|FALSE or True|
-||||To-Fault - False||
-||||To-Normal - False||
-|2|Description|W|Default Notification Class Object 0|0–255 characters|
-|3|Object identifier|R|NotificationClass,0|Not applicable|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Serial number</strong></th><th><strong>Object property</strong></th><th><strong>Access</strong><sup>(1)</sup></th><th><strong>Default value</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>1</td><td>Ack_Required</td><td>W</td><td>To-Offnormal - False<br>To-Fault - False<br>To-Normal - False</td><td>FALSE or True</td></tr>
+<tr><td>2</td><td>Description</td><td>W</td><td>Default Notification Class Object 0</td><td>0–255 characters</td></tr>
+<tr><td>3</td><td>Object identifier</td><td>R</td><td>NotificationClass,0</td><td>Not applicable</td></tr>
+</table>
+</div>
 
 <span id="page-16"></span>
 
 **Table 13: Notification Class Object Properties -** (continued)
 
-|**Serial**<br>**number**|**Object property**|**Access**<sup>(1)</sup>|**Default value**|**Range**|
-|---|---|---|---|---|
-|4|Object name|W|Notification Class Object 0|1–50 characters<sup>(2)</sup>|
-|5|Object type|R|Notification Class|Not applicable|
-|6|Priority|W|To-Offnormal - 0|To-Offnormal - 0–255|
-||||To-Fault - 0|To-Fault - 0–255|
-||||To-Normal - 0|To-Normal - 0–255|
-|7|Property list|R|priority, ack-required, recipient-list, de-<br>scription|Not applicable|
-|8|Recipient_List|W|Null|0–8 recipients|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Serial number</strong></th><th><strong>Object property</strong></th><th><strong>Access</strong><sup>(1)</sup></th><th><strong>Default value</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>4</td><td>Object name</td><td>W</td><td>Notification Class Object 0</td><td>1–50 characters<sup>(2)</sup></td></tr>
+<tr><td>5</td><td>Object type</td><td>R</td><td>Notification Class</td><td>Not applicable</td></tr>
+<tr><td>6</td><td>Priority</td><td>W</td><td>To-Offnormal - 0<br>To-Fault - 0<br>To-Normal - 0</td><td>To-Offnormal - 0–255<br>To-Fault - 0–255<br>To-Normal - 0–255</td></tr>
+<tr><td>7</td><td>Property list</td><td>R</td><td>priority, ack-required, recipient-list, de-scription</td><td>Not applicable</td></tr>
+<tr><td>8</td><td>Recipient_List</td><td>W</td><td>Null</td><td>0–8 recipients</td></tr>
+</table>
+</div>
 
 _1)_ • . _R: Read-only_
 
@@ -291,35 +324,39 @@ A BACnet device logs selected object property values at configured time interval
 
 **Table 14: Trend Log Properties**
 
-|**Serial**|**Object property**|**Access**<sup>(1)</sup>|**Default value**|**Range**|
-|---|---|---|---|---|
-|**number**|||||
-|1|Buffer_Size|R|750 Records|Not applicable|
-|2|Description|W|Logging Device object for BACnet|0–255 characters|
-||||properties||
-|3|Enable|W|FALSE|FALSE or TRUE|
-|4|Event_State|R|0 (Normal)|Not applicable|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Serial number</strong></th><th><strong>Object property</strong></th><th><strong>Access</strong><sup>(1)</sup></th><th><strong>Default value</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>1</td><td>Buffer_Size</td><td>R</td><td>750 Records</td><td>Not applicable</td></tr>
+<tr><td>2</td><td>Description</td><td>W</td><td>Logging Device object for BACnet properties</td><td>0–255 characters</td></tr>
+<tr><td>3</td><td>Enable</td><td>W</td><td>FALSE</td><td>FALSE or TRUE</td></tr>
+<tr><td>4</td><td>Event_State</td><td>R</td><td>0 (Normal)</td><td>Not applicable</td></tr>
+</table>
+</div>
 
 <span id="page-17"></span>
 
 **Table 14: Trend Log Properties -** (continued)
 
-|**Serial**<br>**number**|**Object property**|**Access**<sup>(1)</sup>|**Default value**|**Range**|
-|---|---|---|---|---|
-|5|Log_Buffer|R|Empty|750 records|
-|6|Log_Device_Object_Pro<br>perty|W|AnalogValue,1, PresentValue|Present value of Analog Input, Analog<br>Output, Analog Value, Binary Input, Bi-<br>nary Output, or Binary Value object.|
-|7|Log_Interval|W|100 (1 s)|100–100000000|
-|8|Logging_Type|W|0 (Polled)|Polled|
-|9|Object identifier|R|TrendLog, 0|Not applicable|
-|10|Object name|W|Trend Log Object 0|1–50 characters<sup>(2)</sup>|
-|11|Object type|R|Trendlog|Not applicable|
-|12|Property list|R|(Event-state, buffer-size, logging-<br>type, status-flags, total-record-count,<br>record-count, enable, stop-when-full,<br>log-buffer, description, log-interval,<br>start-time, stop-time, log-device-ob-<br>ject-property)|Not applicable|
-|13|Record_Count|W|0|0|
-|14|Start_Time|W|..* * / ::. (Not configured)|Not applicable|
-|15|Status_Flags|R|IN_ALARM – False<br>FAULT – False<br>OVERRIDDEN – False<br>OUT_OF_SERVICE - False|Not applicable|
-|16|Stop_Time|W|..* * / ::. (Not configured)|Not applicable|
-|17|Stop_When_Full|W|FALSE|FALSE or TRUE|
-|18|Total_Record_Count|R|0|Not applicable|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Serial number</strong></th><th><strong>Object property</strong></th><th><strong>Access</strong><sup>(1)</sup></th><th><strong>Default value</strong></th><th><strong>Range</strong></th></tr>
+<tr><td>5</td><td>Log_Buffer</td><td>R</td><td>Empty</td><td>750 records</td></tr>
+<tr><td>6</td><td>Log_Device_Object_Pro perty</td><td>W</td><td>AnalogValue,1, PresentValue</td><td>Present value of Analog Input, Analog Output, Analog Value, Binary Input, Bi-nary Output, or Binary Value object.</td></tr>
+<tr><td>7</td><td>Log_Interval</td><td>W</td><td>100 (1 s)</td><td>100–100000000</td></tr>
+<tr><td>8</td><td>Logging_Type</td><td>W</td><td>0 (Polled)</td><td>Polled</td></tr>
+<tr><td>9</td><td>Object identifier</td><td>R</td><td>TrendLog, 0</td><td>Not applicable</td></tr>
+<tr><td>10</td><td>Object name</td><td>W</td><td>Trend Log Object 0</td><td>1–50 characters<sup>(2)</sup></td></tr>
+<tr><td>11</td><td>Object type</td><td>R</td><td>Trendlog</td><td>Not applicable</td></tr>
+<tr><td>12</td><td>Property list</td><td>R</td><td>(Event-state, buffer-size, logging-type, status-flags, total-record-count, record-count, enable, stop-when-full, log-buffer, description, log-interval, start-time, stop-time, log-device-ob-ject-property)</td><td>Not applicable</td></tr>
+<tr><td>13</td><td>Record_Count</td><td>W</td><td>0</td><td>0</td></tr>
+<tr><td>14</td><td>Start_Time</td><td>W</td><td>..* * / ::. (Not configured)</td><td>Not applicable</td></tr>
+<tr><td>15</td><td>Status_Flags</td><td>R</td><td>IN_ALARM – False<br>FAULT – False<br>OVERRIDDEN – False OUT_OF_SERVICE - False</td><td>Not applicable</td></tr>
+<tr><td>16</td><td>Stop_Time</td><td>W</td><td>..* * / ::. (Not configured)</td><td>Not applicable</td></tr>
+<tr><td>17</td><td>Stop_When_Full</td><td>W</td><td>FALSE</td><td>FALSE or TRUE</td></tr>
+<tr><td>18</td><td>Total_Record_Count</td><td>R</td><td>0</td><td>Not applicable</td></tr>
+</table>
+</div>
 
 _1)_ • . _R: Read-only_
 
@@ -367,14 +404,17 @@ The BACnet parameters which are excluded from the cold start operation are liste
 
 **Table 15: Excluded Parameters in BACnet MS/TP**
 
-|**Parameter index number**|**Parameter name**|
-|---|---|
-|10.3.7.2.1|BACnet Device instance|
-|10.3.7.2.2|BACnet Max Manager|
-|10.3.7.2.3|BACnet Max Info Frames|
-|10.2.8|Port Address|
-|10.2.8|Baud Rate|
-|10.2.8|Data Format – Data bits, Parity and Stop bits|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter index number</strong></th><th><strong>Parameter name</strong></th></tr>
+<tr><td>10.3.7.2.1</td><td>BACnet Device instance</td></tr>
+<tr><td>10.3.7.2.2</td><td>BACnet Max Manager</td></tr>
+<tr><td>10.3.7.2.3</td><td>BACnet Max Info Frames</td></tr>
+<tr><td>10.2.8</td><td>Port Address</td></tr>
+<tr><td>10.2.8</td><td>Baud Rate</td></tr>
+<tr><td>10.2.8</td><td>Data Format – Data bits, Parity and Stop bits</td></tr>
+</table>
+</div>
 
 #### 2.5.6.4 Activate Changes
 
@@ -404,45 +444,51 @@ In iC7 drives with BACnet, it is possible to change the units to compatible unit
 
 **Table 16: Standard Engineering Units**
 
-|**Unit group**|**Unit**|**Enumeration**|
-|---|---|---|
-|Rotational speed and frequency|RPM|104|
-||Hz|27|
-|Electric current|mA|2|
-||A (default)|3|
-|Electric potential or voltage|V (default)|5|
-||kV|6|
-||mV|124|
-|Energy|Wh|18|
-||kWh (default)|19|
-||MWh|146|
-|Power|W|47|
-||kW (default)|48|
-||MW|49|
-||hp|51|
-||mW|132|
-|Pressure|Pa (default)|53|
-||kPa|54|
-||bar|55|
-||psi|56|
-||hPa|133|
-||mbar|134|
-|Temperature|°C (default)|62|
-||°F|64|
-|Time|h (default)|71|
-||s|72|
-|Volumetric flow rate|m<sup>3</sup>/s|85|
-||l/s|87|
-||m<sup>3</sup>/h (default)|135|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Unit group</strong></th><th><strong>Unit</strong></th><th><strong>Enumeration</strong></th></tr>
+<tr><td rowspan="2">Rotational speed and frequency</td><td>RPM</td><td>104</td></tr>
+<tr><td>Hz</td><td>27</td></tr>
+<tr><td rowspan="2">Electric current</td><td>mA</td><td>2</td></tr>
+<tr><td>A (default)</td><td>3</td></tr>
+<tr><td rowspan="3">Electric potential or voltage</td><td>V (default)</td><td>5</td></tr>
+<tr><td>kV</td><td>6</td></tr>
+<tr><td>mV</td><td>124</td></tr>
+<tr><td rowspan="3">Energy</td><td>Wh</td><td>18</td></tr>
+<tr><td>kWh (default)</td><td>19</td></tr>
+<tr><td>MWh</td><td>146</td></tr>
+<tr><td rowspan="5">Power</td><td>W</td><td>47</td></tr>
+<tr><td>kW (default)</td><td>48</td></tr>
+<tr><td>MW</td><td>49</td></tr>
+<tr><td>hp</td><td>51</td></tr>
+<tr><td>mW</td><td>132</td></tr>
+<tr><td rowspan="6">Pressure</td><td>Pa (default)</td><td>53</td></tr>
+<tr><td>kPa</td><td>54</td></tr>
+<tr><td>bar</td><td>55</td></tr>
+<tr><td>psi</td><td>56</td></tr>
+<tr><td>hPa</td><td>133</td></tr>
+<tr><td>mbar</td><td>134</td></tr>
+<tr><td rowspan="2">Temperature</td><td>°C (default)</td><td>62</td></tr>
+<tr><td>°F</td><td>64</td></tr>
+<tr><td rowspan="2">Time</td><td>h (default)</td><td>71</td></tr>
+<tr><td>s</td><td>72</td></tr>
+<tr><td rowspan="3">Volumetric flow rate</td><td>m<sup>3</sup>/s</td><td>85</td></tr>
+<tr><td>l/s</td><td>87</td></tr>
+<tr><td>m<sup>3</sup>/h (default)</td><td>135</td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
 **Table 16: Standard Engineering Units -** (continued)
 
-|**Unit group**|**Unit**|**Enumeration**|
-|---|---|---|
-|Fraction of 100|%|98|
-|No unit|-|95|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Unit group</strong></th><th><strong>Unit</strong></th><th><strong>Enumeration</strong></th></tr>
+<tr><td>Fraction of 100</td><td>%</td><td>98</td></tr>
+<tr><td>No unit</td><td>-</td><td>95</td></tr>
+</table>
+</div>
 
 IMPORTANT: The assigned engineering unit retains its latest value when a power cycle or a warm start occurs in the drive. The cold start service resets the engineering unit to the default value. For more information, see <u>2.5.6.2 Warm Start and 2.5.6.3 Cold Start.</u>
 
@@ -458,57 +504,72 @@ iC7 drives have custom units to handle this functionality. For more information 
 
 **Table 17: Control Word Bits in BACnet**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0+1|Preset reference selector|00 = Preset Reference 1<br>01 = Preset Reference 2<br>10 = Preset Reference 3<br>11 = Preset Reference 4.|
-|2|Reserved (should be kept 0)|Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to<br>ensure compatibility with future extensions of the control word.|
-|3|No Coast/Coast|0 = Causes the frequency converter immediately to coast the mo-<br>tor.<br>1 = No function.|
-|4|Reserved (should be kept 0)|Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to<br>ensure compatibility with future extensions of the control word.|
-|5|Reserved (should be kept 0)|Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to<br>ensure compatibility with future extensions of the control word.|
-|6|Start/No Start|0 = Stops the frequency converter and the motor speed ramps<br>down to stop via the selected ramp-down parameter.<br>1 = Allows the frequency converter to start the motor if the other<br>starting conditions have been fulfilled.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0+1</td><td>Preset reference selector</td><td>00 = Preset Reference 1<br>01 = Preset Reference 2<br>10 = Preset Reference 3<br>11 = Preset Reference 4.</td></tr>
+<tr><td>2</td><td>Reserved (should be kept 0)</td><td>Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to ensure compatibility with future extensions of the control word.</td></tr>
+<tr><td>3</td><td>No Coast/Coast</td><td>0 = Causes the frequency converter immediately to coast the mo-tor.<br>1 = No function.</td></tr>
+<tr><td>4</td><td>Reserved (should be kept 0)</td><td>Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to ensure compatibility with future extensions of the control word.</td></tr>
+<tr><td>5</td><td>Reserved (should be kept 0)</td><td>Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to ensure compatibility with future extensions of the control word.</td></tr>
+<tr><td>6</td><td>Start/No Start</td><td>0 = Stops the frequency converter and the motor speed ramps down to stop via the selected ramp-down parameter.<br>1 = Allows the frequency converter to start the motor if the other starting conditions have been fulfilled.</td></tr>
+</table>
+</div>
 
 <span id="page-21"></span>
 
 **Table 17: Control Word Bits in BACnet -** (continued)
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|7|Fault Acknowledge|0 = No function.<br>0→1 = Acknowledge faults.<br>Acknowledge is triggered by the edge when changing from logic<br>0 to logic 1. Faults can only be acknowledged if the trigger condi-<br>tion has been removed and any required acknowledge has been<br>done.|
-|8|Reserved (should be kept 0)|Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to<br>ensure compatibility with future extensions of the control word.|
-|9|Ramp select|0 = Ramp 1 is active.<br>1 = Ramp 2 is active.|
-|10|Reserved (should be kept 0)|Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to<br>ensure compatibility with future extensions of the control word.|
-|11|Reverse|0 = Normal running.<br>1 = Reversing.|
-|12<br>13<br>14<br>15|User-defined|These bits enable mapping the application functionality of the<br>drive to the control word. Mapping is done through parameters.<br>For details, refer to the application guide.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>7</td><td>Fault Acknowledge</td><td>0 = No function.<br>0 → 1 = Acknowledge faults.<br>Acknowledge is triggered by the edge when changing from logic 0 to logic 1. Faults can only be acknowledged if the trigger condi-tion has been removed and any required acknowledge has been done.</td></tr>
+<tr><td>8</td><td>Reserved (should be kept 0)</td><td>Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to ensure compatibility with future extensions of the control word.</td></tr>
+<tr><td>9</td><td>Ramp select</td><td>0 = Ramp 1 is active.<br>1 = Ramp 2 is active.</td></tr>
+<tr><td>10</td><td>Reserved (should be kept 0)</td><td>Reserved for future use.<br>Any control words sent to the device should keep this bit at 0 to ensure compatibility with future extensions of the control word.</td></tr>
+<tr><td>11</td><td>Reverse</td><td>0 = Normal running.<br>1 = Reversing.</td></tr>
+<tr><td>12</td><td rowspan="4">User-defined</td><td rowspan="4">These bits enable mapping the application functionality of the drive to the control word. Mapping is done through parameters. For details, refer to the application guide.</td></tr>
+<tr><td>13</td></tr>
+<tr><td>14</td></tr>
+<tr><td>15</td></tr>
+</table>
+</div>
 
 ### 2.7.2 Status Word
 
 **Table 18: Status Word Bits in BACnet**
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|0|Control ready/Control not ready|0 = The device controls are not ready and do not react to process<br>data.<br>1 = The device controls are ready and reacts to process data.|
-|1|Frequency converter ready/Frequency con-<br>verter not ready|0 = The frequency converter is not ready for operation. This does<br>not involve faults and warnings as they are indicated in their re-<br>spective bits elsewhere.<br>1 = The frequency converter is ready for operation.|
-|2|Coasting/No Coast|0 = The frequency converter has an active coast signal and has re-<br>leased the motor.<br>1 = There are no active coast signals. The drive can start when the<br>start signal is given.|
-|3|Fault/No Fault|0 = The frequency converter is not in fault mode.<br>1 = The frequency converter is faulted, and an acknowledge signal<br>is required to re-establish operation.|
-|4|Reserved|Reserved.|
-|5|Reserved|Reserved.|
-|6|Reserved|Reserved.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>Control ready/Control not ready</td><td>0 = The device controls are not ready and do not react to process data.<br>1 = The device controls are ready and reacts to process data.</td></tr>
+<tr><td>1</td><td>Frequency converter ready/Frequency con-verter not ready</td><td>0 = The frequency converter is not ready for operation. This does not involve faults and warnings as they are indicated in their re-spective bits elsewhere.<br>1 = The frequency converter is ready for operation.</td></tr>
+<tr><td>2</td><td>Coasting/No Coast</td><td>0 = The frequency converter has an active coast signal and has re-leased the motor.<br>1 = There are no active coast signals. The drive can start when the start signal is given.</td></tr>
+<tr><td>3</td><td>Fault/No Fault</td><td>0 = The frequency converter is not in fault mode.<br>1 = The frequency converter is faulted, and an acknowledge signal is required to re-establish operation.</td></tr>
+<tr><td>4</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>5</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>6</td><td>Reserved</td><td>Reserved.</td></tr>
+</table>
+</div>
 
 <span id="page-22"></span>
 
 **Table 18: Status Word Bits in BACnet -** (continued)
 
-|**Bit number**|**Name**|**Description**|
-|---|---|---|
-|7|Warning/No warning|0 = There are no warnings.<br>1 = A warning has occurred.|
-|8|Speed=reference/Speed<>reference|0 = The motor runs, but the present speed is different from the<br>present speed reference. It could, for example, be the case while<br>the speed ramps up/down during start/stop.<br>1 = The present motor speed matches the present speed refer-<br>ence within a given tolerance. The tolerance is product specific.|
-|9|Bus control/Local operation|0 = The HMI has taken over the control and the device is right now<br>not reacting to control requests coming from the process data<br>and/or I/Os.<br>1 = The device is controlled and reacting to I/O and process data.|
-|10|SpeedMonitorActive|0 = The speed monitor is not active (for example, the motor speed<br>is within the defined warning limits).<br>1 = The speed monitor is active (for example, the motor speed ex-<br>ceeds the defined warning limits).|
-|11|In operation/No operation|0 = There are no active start requests and the process does not<br>run. The motor is in a coasted state and the motor is not started.<br>1 = The process is running and the motor could be running or<br>starting at any time.|
-|12|Reserved|Reserved for intermittent problem.|
-|13|Reserved|Reserved.|
-|14|Vendor-specific 2.|Vendor-specific 2.|
-|15|Vendor-specific 1.|Vendor-specific 1.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>7</td><td>Warning/No warning</td><td>0 = There are no warnings.<br>1 = A warning has occurred.</td></tr>
+<tr><td>8</td><td>Speed=reference/Speed&lt;&gt;reference</td><td>0 = The motor runs, but the present speed is different from the present speed reference. It could, for example, be the case while the speed ramps up/down during start/stop.<br>1 = The present motor speed matches the present speed refer-ence within a given tolerance. The tolerance is product specific.</td></tr>
+<tr><td>9</td><td>Bus control/Local operation</td><td>0 = The HMI has taken over the control and the device is right now not reacting to control requests coming from the process data and/or I/Os.<br>1 = The device is controlled and reacting to I/O and process data.</td></tr>
+<tr><td>10</td><td>SpeedMonitorActive</td><td>0 = The speed monitor is not active (for example, the motor speed is within the defined warning limits).<br>1 = The speed monitor is active (for example, the motor speed ex-ceeds the defined warning limits).</td></tr>
+<tr><td>11</td><td>In operation/No operation</td><td>0 = There are no active start requests and the process does not run. The motor is in a coasted state and the motor is not started.<br>1 = The process is running and the motor could be running or starting at any time.</td></tr>
+<tr><td>12</td><td>Reserved</td><td>Reserved for intermittent problem.</td></tr>
+<tr><td>13</td><td>Reserved</td><td>Reserved.</td></tr>
+<tr><td>14</td><td>Vendor-specific 2.</td><td>Vendor-specific 2.</td></tr>
+<tr><td>15</td><td>Vendor-specific 1.</td><td>Vendor-specific 1.</td></tr>
+</table>
+</div>
 
 ## 2.8 Network Topology
 

@@ -6,20 +6,25 @@
 
 Shows the actual position in position units.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-2147483648 —|
-|---|---|---|---|
-||||2147483647)|
-|**Parameter Number:**|729|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-2147483648 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>729</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.13.1.3 Actual Position Output
 
 Select an analog output to represent the actual position. The signal is scaled between Min. Position Limit and Max. Position Limit.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>735|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>735</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -27,11 +32,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Shows the demanded position (output of the profile generator).
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-2147483648 —|
-|---|---|---|---|
-||||2147483647)|
-|**Parameter Number:**|741|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-2147483648 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>741</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.13.1.6 Actual Position Error
 
@@ -39,20 +46,25 @@ Shows the position error (difference between actual position and demanded positi
 
 <span id="page-273"></span>
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-2147483648 —|
-|---|---|---|---|
-||||2147483647)|
-|**Parameter Number:**|737|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-2147483648 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>737</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.13.1.7 Actual Position Error Output
 
 Select an analog output to represent the position error. The signal is scaled between Min. Position Limit and Max. Position Limit.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>738|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>738</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -60,10 +72,13 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select a digital output to signal that the maximum allowed position error is exceeded.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>739|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>739</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -71,28 +86,37 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Shows the set positioning speed reference in position units per second.
 
-|**Default Value:**|NA|**Parameter Type:**|Range (-16777216 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|769|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (-16777216 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>769</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.13.1.11 Position Acceleration
 
 Shows the set positioning acceleration in position units per second².
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|761|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>761</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ### P 5.13.1.12 Position Deceleration
 
 Shows the set positioning deceleration in position units per second².
 
-|**Default Value:**|NA|**Parameter Type:**|Range (0 — 16777216)|
-|---|---|---|---|
-|**Parameter Number:**|762|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read Only|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 16777216)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>762</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0273-19.png){width=720px}
 
@@ -104,21 +128,26 @@ Shows the set positioning deceleration in position units per second².
 
 Select the source of the feedback signal for position control.
 
-|**Default Value:**|0 (Inherit from motor feedback mode)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|740|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Inherit from motor feedback mode)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>740</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Inherit from motor feedback mode|The selected motor feedback source is also used as position|
-|||feedback.|
-|1|Sensorless|Position feedback is based on rotor position estimated by the<br>motor control.|
-|2|Feedback Device 1|Source is device 1 of Encoder/Resolver Option OC7M0.|
-|3|Feedback Device 2|Source is device 2 of Encoder/Resolver Option OC7M0.|
-|4|Basic I/O Feedback|The source is basic I/O feedback.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Inherit from motor feedback mode</td><td>The selected motor feedback source is also used as position feedback.</td></tr>
+<tr><td>1</td><td>Sensorless</td><td>Position feedback is based on rotor position estimated by the motor control.</td></tr>
+<tr><td>2</td><td>Feedback Device 1</td><td>Source is device 1 of Encoder/Resolver Option OC7M0.</td></tr>
+<tr><td>3</td><td>Feedback Device 2</td><td>Source is device 2 of Encoder/Resolver Option OC7M0.</td></tr>
+<tr><td>4</td><td>Basic I/O Feedback</td><td>The source is basic I/O feedback.</td></tr>
+</table>
+</div>
 
 ## 8.7.13.3 Group 5.13.3 Position Controller
 
@@ -126,41 +155,56 @@ The following are the selections for the parameter.
 
 Set the proportional gain of the position controller.
 
-|**Default Value:**|2|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|4030|**Unit:**|–|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>2</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4030</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.13.3.2 Integral Time Ti
 
 Set the integral time of the position controller.
 
-|**Default Value:**|1000|**Parameter Type:**|Range (0.001 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|4032|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1000</td><td><strong>Parameter Type:</strong></td><td>Range (0.001 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4032</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.13.3.3 Derivative Time Td
 
 Set the derivative time of the position controller. 0 = off.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 1)|
-|---|---|---|---|
-|**Parameter Number:**|4031|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4031</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.13.3.4 Speed Feedforward Gain
 
 Set the speed feedforward gain to improve ability to follow dynamic speed profiles.
 
-|**Default Value:**<br>100|**Parameter Type:**|Range (0 — 200)|
-|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 200)</td></tr>
+</table>
+</div>
 
 <span id="page-275"></span>
 
-|**Parameter Number:**|4033|**Unit:**|%|
-|---|---|---|---|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Parameter Number:</strong></td><td>4033</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## 8.7.13.4 Group 5.13.4 Position Scaling
 
@@ -168,81 +212,106 @@ Set the speed feedforward gain to improve ability to follow dynamic speed profil
 
 Select Linear for linear axis without wraparound. Select Rotary for endless operation with wraparound at minimum and maximum position.
 
-|**Default Value:**|0 (Linear Axis)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4029|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Linear Axis)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4029</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Linear Axis|Select for linear axis without wraparound.|
-|1|Rotary Axis|Select for endless operation with wraparound at minimum and<br>maximum position.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Linear Axis</td><td>Select for linear axis without wraparound.</td></tr>
+<tr><td>1</td><td>Rotary Axis</td><td>Select for endless operation with wraparound at minimum and maximum position.</td></tr>
+</table>
+</div>
 
 ### P 5.13.4.2 Position Recovery at Power-up
 
 The actual position is stored at power down and used again when powered up.
 
-|**Default Value:**|False|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7051|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>False</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7051</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ### P 5.13.4.4 Position Unit Numerator
 
 Set the distance moved in the desired unit per number of motor rotations set as Position Unit Denominator.
 
-|**Default Value:**|360|**Parameter Type:**|Range (-2147483648 —|
-|---|---|---|---|
-||||2147483647)|
-|**Parameter Number:**|770|**Unit:**|–|
-|**Data Type:**|DINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>360</td><td><strong>Parameter Type:</strong></td><td>Range (-2147483648 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>770</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 ### P 5.13.4.5 Position Unit Denominator
 
 Set the number of motor rotations for moving the distance set as Position Unit Numerator.
 
-|**Default Value:**<br>1|**Parameter Type:**|Range (-2147483648 —|
-|---|---|---|
-|||2147483647)|
-|**Parameter Number:**<br>771|**Unit:**|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1</td><td><strong>Parameter Type:</strong></td><td>Range (-2147483648 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>771</td><td><strong>Unit:</strong></td><td>–</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0275-19.png){width=720px}
 
 <span id="page-276"></span>
 
-|**Data Type:**|DINT|**Access Type:**|Read/Conditional Write|
-|---|---|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 ### P 5.13.4.6 Position Unit
 
 Unit of position references and feedbacks (no automatic conversion is done when the value of this parameter is changed).
 
-|**Default Value:**|0 (pu)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|7052|**Unit:**|–|
-|**Data Type:**|USINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (pu)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>7052</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>USINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|pu||
-|1|m||
-|2|mm|Millimeter.|
-|3|inc|Increments.|
-|4|°|Degrees.|
-|5|rad|Radian.|
-|6|%|Percent.|
-|7|qc|Quad count.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>pu</td><td></td></tr>
+<tr><td>1</td><td>m</td><td></td></tr>
+<tr><td>2</td><td>mm</td><td>Millimeter.</td></tr>
+<tr><td>3</td><td>inc</td><td>Increments.</td></tr>
+<tr><td>4</td><td>°</td><td>Degrees.</td></tr>
+<tr><td>5</td><td>rad</td><td>Radian.</td></tr>
+<tr><td>6</td><td>%</td><td>Percent.</td></tr>
+<tr><td>7</td><td>qc</td><td>Quad count.</td></tr>
+</table>
+</div>
 
 ## 8.7.13.5 Group 5.13.5 Limit handling/Protection
 
@@ -250,81 +319,107 @@ The following are the selections for the parameter.
 
 Set window for maximum tolerated position error (difference between demanded and actual position).
 
-|**Default Value:**|10|**Parameter Type:**|Range (0 — 2147483647)|
-|---|---|---|---|
-|**Parameter Number:**|772|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>772</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.13.5.2 Position Error Delay
 
 Set the time where the actual position error must be outside the position error window before the position error response is activated.
 
-|**Default Value:**|100.00|**Parameter Type:**|Range (0.00 —|
-|---|---|---|---|
-||||16777216000.00)|
-|**Parameter Number:**|773|**Unit:**|ms|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100.00</td><td><strong>Parameter Type:</strong></td><td>Range (0.00 — 16777216000.00)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>773</td><td><strong>Unit:</strong></td><td>ms</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.13.5.3 Position Error Response
 
 Select the reaction of the drive when the actual position error is outside the position error window for the position error delay time.
 
-|**Default Value:**|0 (Ignore)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|774|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Ignore)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>774</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-277"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Ignore||
-|3|Warning|The drive issues a warning.|
-|17|Fault, Ramp down to stop||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Ignore</td><td></td></tr>
+<tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>17</td><td>Fault, Ramp down to stop</td><td></td></tr>
+</table>
+</div>
 
 ### P 5.13.5.4 Min. Position Limit
 
 Set the minimum position limit. Minimum position limit and maximum position limit define the allowed range of movement in linearaxis mode and the rotary range in rotary-axis mode.
 
-|**Default Value:**|-100000|**Parameter Type:**|Range (-2147483648 — \*)|
-|---|---|---|---|
-|**Parameter Number:**|766|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>-100000</td><td><strong>Parameter Type:</strong></td><td>Range (-2147483648 — \*)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>766</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 ### P 5.13.5.5 Max. Position Limit
 
 Set the maximum position limit. Minimum position limit and maximum position limit define the allowed range of movement in linearaxis mode and the rotary range in rotary-axis mode.
 
-|**Default Value:**|100000|**Parameter Type:**|Range (\* — 2147483647)|
-|---|---|---|---|
-|**Parameter Number:**|767|**Unit:**|CustomPositionUnit|
-|**Data Type:**|DINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100000</td><td><strong>Parameter Type:</strong></td><td>Range (\* — 2147483647)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>767</td><td><strong>Unit:</strong></td><td>CustomPositionUnit</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>DINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 ### P 5.13.5.6 Position Limit Response
 
 Select the reaction of the drive when exceeding the configured position limits. This reaction applies for linear-axis mode.
 
-|**Default Value:**|0 (Disabled)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|777|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Disabled)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>777</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled||
-|3|Warning|The drive issues a warning.|
-|16|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td></td></tr>
+<tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
+<tr><td>16</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>
 
 ### P 5.13.5.7 Negative Limit Switch Inverted Input
 
 Select a digital input for the inverted negative limit switch.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|841|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>841</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 <span id="page-278"></span>
 
@@ -332,10 +427,13 @@ Select a digital input for the inverted negative limit switch.
 
 Select a digital input for the inverted positive limit switch.
 
-|**Default Value:**|–|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|842|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Conditional Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>842</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
+</table>
+</div>
 
 Selection lists with inputs and/or outputs consist of the name of the hardware option and the numbers of the terminals. For example, terminal number 13 of the Basic I/O is called Basic I/O T13 in the selection list. For more information on selecting inputs and outputs, see <u>8.2.5 I/O Addressing.</u>
 
@@ -343,20 +441,26 @@ Selection lists with inputs and/or outputs consist of the name of the hardware o
 
 Select the reaction of the drive when a limit switch is activated.
 
-|**Default Value:**|7 (Fault)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|843|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>7 (Fault)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>843</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled||
-|1|Ramp down to stand still Warning|Ramp to stop with a warning (position control remains active with<br>zero speed after ramp down).|
-|2|Ramp Stop with Warning|Ramp to stop and coast with a warning (coast after ramp down).|
-|3|Ramp stop with Fault|Ramp to stop with a fault (fault after ramp down).|
-|4|Quick stop with Warning|Quick stop and coast with a warning (coast after quick stop).|
-|5|Quick stop with Fault|Quick stop with a fault (fault after quick stop).|
-|6|Coast with Warning|Drive coasts, shows a warning, no reset required.|
-|7|Fault|The drive issues a fault and coasts the motor.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td></td></tr>
+<tr><td>1</td><td>Ramp down to stand still Warning</td><td>Ramp to stop with a warning (position control remains active with zero speed after ramp down).</td></tr>
+<tr><td>2</td><td>Ramp Stop with Warning</td><td>Ramp to stop and coast with a warning (coast after ramp down).</td></tr>
+<tr><td>3</td><td>Ramp stop with Fault</td><td>Ramp to stop with a fault (fault after ramp down).</td></tr>
+<tr><td>4</td><td>Quick stop with Warning</td><td>Quick stop and coast with a warning (coast after quick stop).</td></tr>
+<tr><td>5</td><td>Quick stop with Fault</td><td>Quick stop with a fault (fault after quick stop).</td></tr>
+<tr><td>6</td><td>Coast with Warning</td><td>Drive coasts, shows a warning, no reset required.</td></tr>
+<tr><td>7</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
+</table>
+</div>

@@ -138,26 +138,32 @@ There are 2 types of commissioning tests based on whether the STO parameter is c
 
 **Table 1: Commissioning Test for STO Functionality**
 
-|**Type of test**|**Commissioning steps**<br>**X**|
-|---|---|
-|M/A|Power on the frequency converter.|
-|M/A|Verify that no safety faults are present.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type of test</strong></th><th><strong>Commissioning steps</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Power on the frequency converter.</td><td></td></tr>
+<tr><td>M/A</td><td>Verify that no safety faults are present.</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-6"></span>
 
 **Table 1: Commissioning Test for STO Functionality** (continued)
 
-|**Type of test**|**Commissioning steps**<br>**X**|
-|---|---|
-|M/A|Start the motor.|
-|M/A|Without interrupting the mains supply, remove the 24 V DC voltage supply to both STO input<br>terminals using the safety device.|
-|M/A|Verify that the motor coasts. This process can take some time.|
-|M/A|Verify that STO activated is shown on the control panel or in the event log.|
-|M/A|If the STO feedback is used, verify that STO is activated by checking the state of the STO Feed-<br>back.|
-|M/A|Reapply 24 V DC supply to both the STO input terminals.|
-|M/–|Verify that the motor remains in the coasted state and any connected relays remain activated.|
-|M/–|Send a reset signal via fieldbus, digital I/O, or the control panel.|
-|M/A|Verify that the motor starts up and runs within the original speed range.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type of test</strong></th><th><strong>Commissioning steps</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Start the motor.</td><td></td></tr>
+<tr><td>M/A</td><td>Without interrupting the mains supply, remove the 24 V DC voltage supply to both STO input terminals using the safety device.</td><td></td></tr>
+<tr><td>M/A</td><td>Verify that the motor coasts. This process can take some time.</td><td></td></tr>
+<tr><td>M/A</td><td>Verify that STO activated is shown on the control panel or in the event log.</td><td></td></tr>
+<tr><td>M/A</td><td>If the STO feedback is used, verify that STO is activated by checking the state of the STO Feed-back.</td><td></td></tr>
+<tr><td>M/A</td><td>Reapply 24 V DC supply to both the STO input terminals.</td><td></td></tr>
+<tr><td>M/–</td><td>Verify that the motor remains in the coasted state and any connected relays remain activated.</td><td></td></tr>
+<tr><td>M/–</td><td>Send a reset signal via fieldbus, digital I/O, or the control panel.</td><td></td></tr>
+<tr><td>M/A</td><td>Verify that the motor starts up and runs within the original speed range.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Power Losses and Efficiency
 

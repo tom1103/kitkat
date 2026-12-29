@@ -19,17 +19,32 @@ recherches, sans rien télécharger.
 | Numéros de page d'origine | ancre `#page-N` dans chaque page du site |
 | PDF officiel | lien en tête de chaque document (il reste la référence) |
 
-Deux corrections automatiques des tableaux (`tablefix.py`) :
+Corrections automatiques des tableaux :
 
-- **Tableaux fusionnés** : quand deux tableaux sans traits verticaux se suivent, séparés
-  par une phrase et un titre (fiches de paramètres des guides de programmation VLT), le
-  modèle de mise en page les détecte comme un seul tableau. La zone est redécoupée à
-  partir de la position des mots dans le PDF, et la phrase et le titre sont remis entre
-  les deux tableaux (~500 tableaux concernés).
-- **Cellules sur plusieurs colonnes** : un en-tête comme « Sortie nominale 400 V » placé
-  au-dessus de deux colonnes est coupé à l'extraction (« Sortie no | minale 400 V »).
-  Le Markdown ne permet pas de fusionner des cellules : le texte est recollé dans la
-  première cellule, et les suivantes restent vides.
+- **Grille d'origine** (`tablegrid.py`) : les traits du PDF sont relus et chaque caractère est
+  rangé dans sa cellule, avec les cellules fusionnées (en lignes et en colonnes). Sans traits
+  verticaux, les colonnes viennent de l'alignement du texte. Un tableau n'est remplacé que si
+  la grille contient au moins 98,5 % de son texte ; sinon la version Markdown est gardée,
+  sans ses colonnes vides.
+- **Tableaux fusionnés** (`tablefix.py`) : quand le modèle de mise en page prend deux tableaux
+  et le texte qui les sépare pour un seul tableau, la zone est redécoupée.
+
+Sont aussi écartés les signets « Blank Page » et les sommaires en double. Quand les signets
+d'un PDF sont inutilisables, le sommaire est reconstitué depuis les titres numérotés.
+
+## Rubriques
+
+Dès quatre documents, `build_docs.py` range une gamme en rubriques (brochures, fiches
+techniques, choix et dimensionnement, installation, utilisation et programmation, listes de
+guides d'application, notes de version) d'après le type et le nom donnés dans le catalogue :
+voir `RUBRICS`. Les options gardent les groupes du catalogue. L'adresse des documents ne
+dépend pas de leur rubrique.
+
+## Consultation hors ligne
+
+La page `hors-ligne.md` enregistre les gammes choisies dans le navigateur
+(`_static/offline.js`) et `_extra/sw.js` les sert sans réseau. Les listes de fichiers sont
+écrites à chaque construction par l'extension Sphinx `offline_index.py`.
 
 Sont retirés car remplacés par le site : les en-têtes et pieds de page répétés, le
 sommaire imprimé (remplacé par le menu) et l'index alphabétique final (remplacé par la
@@ -42,8 +57,9 @@ Prérequis : Python 3.10+ et `pip install -r tools/pdf2docs/requirements.txt`.
 ```bash
 python tools/pdf2docs/fetch.py        # 1. télécharge les PDF du catalogue (~600 Mo) dans .pdfcache/pdf
 python tools/pdf2docs/convert.py      # 2. conversion page par page (≈ 45 min la 1re fois, puis seulement les PDF modifiés)
-python tools/pdf2docs/build_docs.py   # 3. assemble docs/ : gammes, documents, chapitres, images
-python -m sphinx -b html -j auto docs docs/_build/html   # 4. (optionnel) aperçu local
+python tools/pdf2docs/tablegrid.py    # 3. relit la grille des tableaux (≈ 5 min)
+python tools/pdf2docs/build_docs.py   # 4. assemble docs/ : gammes, rubriques, documents, chapitres, images
+python -m sphinx -b html -j auto docs docs/_build/html   # 5. (optionnel) aperçu local
 ```
 
 Puis commiter `docs/` : Read the Docs reconstruit le site à chaque push
@@ -57,7 +73,7 @@ Options :
 - `convert.py --jobs N` : nombre de processus (par défaut : nombre de cœurs − 2).
 
 Ajouter un document = l'ajouter dans `data/catalog.yaml` (comme pour le portail), puis
-relancer les étapes 1 à 3. Le cache `.pdfcache/` (hors dépôt) évite de tout refaire.
+relancer les étapes 1 à 4. Le cache `.pdfcache/` (hors dépôt) évite de tout refaire.
 
 ## Publier sur Read the Docs
 
@@ -82,8 +98,10 @@ docs/
   index.md                         accueil : familles de produits
   <famille>/index.md               ex. ic7/ : gammes iC7 Automation, iC7 AQUA, iC7-HVACR
   <famille>/<gamme>/index.md       documentations de la gamme
+  <famille>/<gamme>/<rubrique>/    liste des documents d'une rubrique
   <famille>/<gamme>/<document>/    un dossier par PDF : index.md (fiche, couverture, sommaire),
                                    NN-chapitre.md, _img/ (images et schémas)
+  hors-ligne.md, _extra/sw.js      consultation hors ligne
   conf.py, _static/                configuration et habillage (ne sont pas régénérés,
                                    sauf _static/doc-titles.js)
 ```
@@ -97,9 +115,8 @@ La conversion est automatique (PyMuPDF + modèle de mise en page de `pymupdf4llm
 
 - les mises en page en colonnes très chargées (brochures commerciales) peuvent mélanger
   l'ordre de certains paragraphes ;
-- une cellule qui couvre plusieurs **lignes** (ex. châssis « FK03 » commun à plusieurs
-  références) n'apparaît que sur une ligne du tableau ; ses valeurs sur deux lignes
-  (« 9,0 » / « (19,8) ») peuvent tomber sur deux rangées différentes ;
+- les quelques tableaux dont la grille n'a pas pu être relue restent en Markdown : leurs cellules
+  fusionnées peuvent y être coupées ou décalées ;
 - le texte écrit *dans* un schéma fait partie de l'image (il n'est pas recherchable).
 
 Pour toute valeur critique, le lien vers le PDF officiel est en tête de chaque document.

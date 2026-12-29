@@ -8,25 +8,34 @@ Use parameter 0-51 Set-up Copy to copy a setup to 1 or all other setups. Stop th
 
 ### 0-10 Active Set-up
 
-|**Default value:**<br>[1] Set-up 1|**Parameter type:**<br>Option|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Set-up 1</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+</table>
+</div>
 
 <span id="page-48"></span>
 
-|**Setup:**|1 setup|**Conversion index:**|–|
-|---|---|---|---|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the setup to control the drive functions.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Factory setup|Cannot be changed. It contains the data set and can be used as a<br>data source when returning the other setups to a known state.|
-|[1]*|Set-up 1|[1] Set-up 1to[4] Set-up 4are the 4 separate parameter setups<br>within which all parameters can be programmed.|
-|[2]|Set-up 2||
-|[3]|Set-up 3||
-|[4]|Set-up 4||
-|[9]|Multi Set-up|Remote setup selections using digital inputs and the serial<br>communication port. This setup used the settings from parameter<br>0-12 This Set-up Linked to. Stop the drive before making changes<br>to open-loop and closed-loop functions.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Factory setup</td><td>Cannot be changed. It contains the data set and can be used as a data source when returning the other setups to a known state.</td></tr>
+<tr><td>[1]*</td><td>Set-up 1</td><td>[1] Set-up 1 to [4] Set-up 4 are the 4 separate parameter setups within which all parameters can be programmed.</td></tr>
+<tr><td>[2]</td><td>Set-up 2</td><td></td></tr>
+<tr><td>[3]</td><td>Set-up 3</td><td></td></tr>
+<tr><td>[4]</td><td>Set-up 4</td><td></td></tr>
+<tr><td>[9]</td><td>Multi Set-up</td><td>Remote setup selections using digital inputs and the serial communication port. This setup used the settings from parameter 0-12 This Set-up Linked to. Stop the drive before making changes to open-loop and closed-loop functions.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0048-04.png){width=682px}
 
@@ -36,38 +45,50 @@ Select the setup to control the drive functions.
 
 ### 0-11 Edit Set-up
 
-|**Default value:**|[1] Set-up 1|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[1] Set-up 1</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the setup to be edited (programmed) during operation, either the active setup or 1 of the inactive setups.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|Factory setup|Cannot be edited, but it is useful as a data source to return the<br>other setups to a known state.|
-|[1]*|Set-up 1|[1] Set-up 1to[4] Set-up 4can be edited freely during operation,<br>independently of the active setup.|
-|[2]|Set-up 2||
-|[3]|Set-up 3||
-|[4]|Set-up 4||
-|[9]|Active Set-up|Can also be edited during operation. Edit the selected setup from<br>a range of sources: LCP, FC RS-485, FC USB, or up to 5 fieldbus sites.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Factory setup</td><td>Cannot be edited, but it is useful as a data source to return the other setups to a known state.</td></tr>
+<tr><td>[1]*</td><td>Set-up 1</td><td>[1] Set-up 1 to [4] Set-up 4 can be edited freely during operation, independently of the active setup.</td></tr>
+<tr><td>[2]</td><td>Set-up 2</td><td></td></tr>
+<tr><td>[3]</td><td>Set-up 3</td><td></td></tr>
+<tr><td>[4]</td><td>Set-up 4</td><td></td></tr>
+<tr><td>[9]</td><td>Active Set-up</td><td>Can also be edited during operation. Edit the selected setup from a range of sources: LCP, FC RS-485, FC USB, or up to 5 fieldbus sites.</td></tr>
+</table>
+</div>
 
 ### 0-12 This Set-up Linked to
 
-|**Default value:**|[0] Not linked|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Not linked</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 To enable conflict-free changes from 1 setup to another during operation, link setups containing parameters which are not changeable during operation. The link ensures synchronizing of the not changeable during operation-parameter values when moving from 1 setup to another during operation. Not changeable during operation-parameters can be identified by the label FALSE in the _Change during operation_ field. Parameter 0-12 This Set-up Linked to is used by [9] Multi set-up in parameter 0-10 Active Set-up. Multi setup is used to move from 1 setup to another during operation.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Not linked||
-|[1]|Set-up 1||
-|[2]|Set-up 2||
-|[3]|Set-up 3||
-|[4]|Set-up 4||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Not linked</td><td></td></tr>
+<tr><td>[1]</td><td>Set-up 1</td><td></td></tr>
+<tr><td>[2]</td><td>Set-up 2</td><td></td></tr>
+<tr><td>[3]</td><td>Set-up 3</td><td></td></tr>
+<tr><td>[4]</td><td>Set-up 4</td><td></td></tr>
+</table>
+</div>
 
 #### Example
 
@@ -93,29 +114,38 @@ l While still in setup 1, copy setup 1 to setup 2. Then set parameter 0-12 This 
 
 ### 0-13 Readout: Linked Set-ups
 
-|**Default value:**|0|**Parameter type:**|Readout, Array [5]|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout, Array [5]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 View a list of all the setups linked by parameter 0-12 This Set-up Linked to. The parameter has 1 index for each parameter setup. The value for each index shows which setups are linked to that parameter setup.
 
 **Table 9: Setup Link Example**
 
-|**Index**|**LCP value**|
-|---|---|
-|0|{0}|
-|1|{1,2}|
-|2|{1,2}|
-|3|{3}|
-|4|{4}|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>LCP value</strong></th></tr>
+<tr><td>0</td><td>{0}</td></tr>
+<tr><td>1</td><td>{1,2}</td></tr>
+<tr><td>2</td><td>{1,2}</td></tr>
+<tr><td>3</td><td>{3}</td></tr>
+<tr><td>4</td><td>{4}</td></tr>
+</table>
+</div>
 
 ### 0-14 Readout: Edit Set-ups/Channel
 
-|**Default value:**|0|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Int32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 <span id="page-51"></span>
 
@@ -133,9 +163,12 @@ The number AAAAAA21h means the following:
 
 ## 0-15 Readout: Actual Setup
 
-|**Default value:**|0|**Parameter type:**|Readout|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>0</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 Makes it possible to read out the active setup, also when [9] Multi Set-up is selected in parameter 0-10 Active Set-up.

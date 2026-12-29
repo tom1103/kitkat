@@ -44,30 +44,33 @@ Le tableau suivant décrit les éléments du panneau de commande :
 
 **Tableau 8: Description des éléments du panneau de commande**
 
-|**Légende**|**Nom de l’élément**|**Description**|
-|---|---|---|
-|1|Indicateurs du bus de<br>terrain|Les LED indiquent l’état des interfaces de communication X1 et X2.<br>l<br>**[ST]**<br><br>Une LED verte clignotante indique que les interfaces de communication sont en état<br>d’exploitation normal.<br><br>La LED rouge clignotante indique qu’une erreur s’est produite et que la communication<br>est impossible.|
-|||l<br>**[X1]**<br><br>La LED verte clignotante indique un échange de données sur l’interface de<br>communication X1.|
-|||<br>La LED rouge clignotante indique une erreur lors de l’échange de données sur l’interface<br>de communication X1.|
-|||l<br>**[X2]**<br><br>La LED verte clignotante indique un échange de données sur l’interface de<br>communication X2.<br><br>La LED rouge clignotante indique une erreur lors de l’échange de données sur l’interface<br>de communication X2.|
-|2|Écran|Permet d’accéder au contenu et aux réglages. L’écran fournit des informations détaillées sur l’état<br>du convertisseur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Légende</strong></th><th><strong>Nom de l’élément</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Indicateurs du bus de terrain</td><td>Les LED indiquent l’état des interfaces de communication X1 et X2.<br>• <strong>[ST]</strong><br>• Une LED verte clignotante indique que les interfaces de communication sont en état d’exploitation normal.<br>• La LED rouge clignotante indique qu’une erreur s’est produite et que la communication est impossible.<br>• <strong>[X1]</strong><br>• La LED verte clignotante indique un échange de données sur l’interface de communication X1.<br>• La LED rouge clignotante indique une erreur lors de l’échange de données sur l’interface de communication X1.<br>• <strong>[X2]</strong><br>• La LED verte clignotante indique un échange de données sur l’interface de communication X2.<br>• La LED rouge clignotante indique une erreur lors de l’échange de données sur l’interface de communication X2.</td></tr>
+<tr><td>2</td><td>Écran</td><td>Permet d’accéder au contenu et aux réglages. L’écran fournit des informations détaillées sur l’état du convertisseur.</td></tr>
+</table>
+</div>
 
 <span id="page-37"></span>
 
 **Tableau 8: Description des éléments du panneau de commande - (suite)**
 
-|**Légende**|**Nom de l’élément**|**Description**|
-|---|---|---|
-|3|Indicateurs d’état du<br>convertisseur|Les LED indiquent l’état du convertisseur.<br>l<br>**[WARN]**<br><br>Lorsque ce texte est allumé en jaune, il indique un événement de niveau avertissement.<br>l<br>**[READY]**<br><br>Lorsque ce texte est allumé en blanc, cela indique que le convertisseur est prêt à<br>fonctionner.<br><br>Lorsque ce texte clignote en blanc (1 Hz), cela indique que le convertisseur est sous<br>tension mais n’est pas prêt.<br>l<br>**[FAULT]**<br><br>Lorsque ce texte s’allume en rouge, il indique un défaut.<br>L’état du convertisseur est également indiqué par le Halo, dont les indicateurs de couleur sont les<br>mêmes que les textes d’état du convertisseur sur le panneau de commande.|
-|4|Bouton retour|Permet de naviguer vers l’écran affiché précédemment ou vers un niveau de menu supérieur au<br>menu actuel.|
-|5|REM/LOC|Permet d’alterner le mode de fonctionnement du convertisseur entre distant et local.|
-|6|Bouton Run|Lance le fonctionnement du convertisseur.|
-|7|LED RUN|Le voyant présente les états suivants :<br>l<br>**On**: La commande de démarrage est appliquée et le convertisseur est en modulation.<br>l<br>**Off**: Le convertisseur s’est arrêté et la commande de démarrage n’est pas appliquée.|
-|8|LED OFF|Le voyant présente les états suivants :<br>l<br>**Allumé en continu**: L’indicateur est dans cet état pour l’une des deux raisons suivantes :<br><br>Le convertisseur n’est pas en modulation et fonctionne en roue libre.<br><br>Le signal d’arrêt est appliqué, la sortie est active et le convertisseur suit la rampe de<br>décélération jusqu’à ce qu’il soit en roue libre ou qu’il redémarre. Les temps de rampe, les<br>protections et les fonctions d’arrêt prolongent cet état.<br>l<br>**Clignote pendant 3 secondes**: Indique que la commande de démarrage est lancée, mais que<br>le convertisseur ne parvient pas à démarrer.<br>l<br>**Off**: Le convertisseur fonctionne, un signal de démarrage est appliqué, et la sortie est active.<br>Cela inclut également la rampe, le fonctionnement sur référence et l’AMA.<br>**Remarque**: Lorsqu’un défaut se produit sur le convertisseur, la LED est allumée même si la com-<br>mande de démarrage est disponible. En cas d’événement de type défaut, si la commande de dé-<br>marrage est désactivée et réactivée, la LED Off clignote.|
-|9|Bouton Stop|Arrête le fonctionnement du convertisseur.|
-|10|Bouton Info|Fournit des informations plus détaillées sur un événement survenu dans le convertisseur. La<br>touche Info affiche également une aide contextuelle pour les paramètres.|
-|11|Boutons fléchés et<br>bouton OK|l<br>**Boutons fléchés**: Permettent de naviguer entre les différents écrans et menus.<br>l<br>**[OK]**: Principalement utilisé pour confirmer les sélections et les données sur l’écran du<br>panneau de commande.|
-|12|Bouton Home/Menu|Permet de basculer entre l’écran d’accueil et le menu du paramètre en cours afin de permettre un<br>accès rapide aux informations d’état clés pendant la configuration des paramètres.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Légende</strong></th><th><strong>Nom de l’élément</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3</td><td>Indicateurs d’état du convertisseur</td><td>Les LED indiquent l’état du convertisseur.<br>• <strong>[WARN]</strong><br>• Lorsque ce texte est allumé en jaune, il indique un événement de niveau avertissement.<br>• <strong>[READY]</strong><br>• Lorsque ce texte est allumé en blanc, cela indique que le convertisseur est prêt à fonctionner.<br>• Lorsque ce texte clignote en blanc (1 Hz), cela indique que le convertisseur est sous tension mais n’est pas prêt.<br>• <strong>[FAULT]</strong><br>• Lorsque ce texte s’allume en rouge, il indique un défaut.<br>L’état du convertisseur est également indiqué par le Halo, dont les indicateurs de couleur sont les mêmes que les textes d’état du convertisseur sur le panneau de commande.</td></tr>
+<tr><td>4</td><td>Bouton retour</td><td>Permet de naviguer vers l’écran affiché précédemment ou vers un niveau de menu supérieur au menu actuel.</td></tr>
+<tr><td>5</td><td>REM/LOC</td><td>Permet d’alterner le mode de fonctionnement du convertisseur entre distant et local.</td></tr>
+<tr><td>6</td><td>Bouton Run</td><td>Lance le fonctionnement du convertisseur.</td></tr>
+<tr><td>7</td><td>LED RUN</td><td>Le voyant présente les états suivants :<br>• <strong>On</strong> : La commande de démarrage est appliquée et le convertisseur est en modulation.<br>• <strong>Off</strong> : Le convertisseur s’est arrêté et la commande de démarrage n’est pas appliquée.</td></tr>
+<tr><td>8</td><td>LED OFF</td><td>Le voyant présente les états suivants :<br>• <strong>Allumé en continu</strong> : L’indicateur est dans cet état pour l’une des deux raisons suivantes :<br>• Le convertisseur n’est pas en modulation et fonctionne en roue libre.<br>• Le signal d’arrêt est appliqué, la sortie est active et le convertisseur suit la rampe de décélération jusqu’à ce qu’il soit en roue libre ou qu’il redémarre. Les temps de rampe, les protections et les fonctions d’arrêt prolongent cet état.<br>• <strong>Clignote pendant 3 secondes</strong> : Indique que la commande de démarrage est lancée, mais que le convertisseur ne parvient pas à démarrer.<br>• <strong>Off</strong> : Le convertisseur fonctionne, un signal de démarrage est appliqué, et la sortie est active. Cela inclut également la rampe, le fonctionnement sur référence et l’AMA.<br><strong>Remarque</strong> : Lorsqu’un défaut se produit sur le convertisseur, la LED est allumée même si la com-mande de démarrage est disponible. En cas d’événement de type défaut, si la commande de dé-marrage est désactivée et réactivée, la LED Off clignote.</td></tr>
+<tr><td>9</td><td>Bouton Stop</td><td>Arrête le fonctionnement du convertisseur.</td></tr>
+<tr><td>10</td><td>Bouton Info</td><td>Fournit des informations plus détaillées sur un événement survenu dans le convertisseur. La touche Info affiche également une aide contextuelle pour les paramètres.</td></tr>
+<tr><td>11</td><td>Boutons fléchés et bouton OK</td><td>• <strong>Boutons fléchés</strong> : Permettent de naviguer entre les différents écrans et menus.<br>• <strong>[OK]</strong> : Principalement utilisé pour confirmer les sélections et les données sur l’écran du panneau de commande.</td></tr>
+<tr><td>12</td><td>Bouton Home/Menu</td><td>Permet de basculer entre l’écran d’accueil et le menu du paramètre en cours afin de permettre un accès rapide aux informations d’état clés pendant la configuration des paramètres.</td></tr>
+</table>
+</div>
 
 ## 3.2.3 Configurations de base du panneau de commande
 
@@ -111,44 +114,49 @@ La ligne d’état du panneau de commande indique l’état du variateur. Les te
 
 **Tableau 9: Textes d’état du variateur**
 
-|**État du variateur sur le panneau**|**Description**|
-|---|---|
-|Variateur prêt|Le variateur est sous tension et prêt à démarrer.|
-|Fonctionnement sur référence|Le variateur fonctionne à la référence sélectionnée.|
-|Fonctionnement à l’arrêt|Le variateur fonctionne avec la référence 0.|
-|En cours d’arrêt|Le variateur se prépare à s’arrêter.|
-|Arrêté|Le variateur est arrêté suite à une commande d’arrêt active.|
-|En roue libre|Le variateur tourne en roue libre suite à une commande de roue libre active.|
-|Arrêt rapide|Le variateur s’arrête suite à une commande d’arrêt rapide active.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>État du variateur sur le panneau</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Variateur prêt</td><td>Le variateur est sous tension et prêt à démarrer.</td></tr>
+<tr><td>Fonctionnement sur référence</td><td>Le variateur fonctionne à la référence sélectionnée.</td></tr>
+<tr><td>Fonctionnement à l’arrêt</td><td>Le variateur fonctionne avec la référence 0.</td></tr>
+<tr><td>En cours d’arrêt</td><td>Le variateur se prépare à s’arrêter.</td></tr>
+<tr><td>Arrêté</td><td>Le variateur est arrêté suite à une commande d’arrêt active.</td></tr>
+<tr><td>En roue libre</td><td>Le variateur tourne en roue libre suite à une commande de roue libre active.</td></tr>
+<tr><td>Arrêt rapide</td><td>Le variateur s’arrête suite à une commande d’arrêt rapide active.</td></tr>
+</table>
+</div>
 
 <span id="page-39"></span>
 
 **Tableau 9: Textes d’état du variateur - (suite)**
 
-|**État du variateur sur le panneau**|**Description**|
-|---|---|
-|Interverrouillage de démarrage|Le variateur est arrêté alors qu’une commande de démarrage est active. Pour redémarrer<br>après le retrait du blocage, la commande de démarrage doit être supprimée et relancée.|
-|Démarrage bloqué|Le variateur est dans un état empêchant le démarrage. Toutes les commandes de démar-<br>rage sont ignorées.|
-|Référence désactivée|La consigne du variateur a été désactivée avec le mot de contrôle PROFIdrive (voir 2.12.2<br>Mot de contrôle<br>).|
-|Inversion|Le variateur est en inversion suite à une commande d’inversion active.|
-|Inversion sur référence|Le variateur est en inversion à la référence sélectionnée.|
-|Moteur déconnecté|Le variateur a détecté un moteur déconnecté (voir le paramètre4.5.3 Réponse moteur<br>déconnectédans 6.5.5<br>Protection (indice de menu 4.5)<br>).|
-|Défaut !|Le variateur a détecté un défaut. La condition de défaut n’est plus présente et le défaut<br>peut être réinitialisé.|
-|Défaut actif !|Le variateur a détecté un défaut actif. Le défaut ne peut pas être réinitialisé tant que la<br>condition du défaut reste présente.|
-|Défaut bloquant !|Le variateur a détecté un défaut nécessitant une intervention humaine. La réinitialisation<br>du défaut nécessite un cycle de puissance avant que le variateur ne puisse être à nou-<br>veau opérationnel.|
-|Défaut ! En cours d’arrêt|Le variateur a détecté un défaut et va s’arrêter.|
-|Défaut ! Déclassement|Le variateur déclasse sa sortie pour assurer la protection thermique du filtre harmonique<br>avancé (voir le paramètre3.4.3 Réponse commutateur thermiquedans6.4.5<br>Filtre harmo-<br>nique avancé (indice de menu 3.4)<br>).|
-|Safe Torque Off (STO)|Le variateur tourne en roue libre suite à une commande STO active.|
-|Arrêt de sécurité (SS1/SS2)|Le variateur s’arrête sur un ordre d’arrêt de sécurité.|
-|Marche par à-coups|Le variateur fonctionne en mode marche par à-coups ou jogging.|
-|Marche par à-coups à l’arrêt|Le variateur fonctionne en mode marche par à-coups avec la référence 0.|
-|Marche par à-coups sur référence|Le variateur fonctionne en mode par à-coups avec la référence correspondante sélection-<br>née.|
-|Fonctionnement sur référence gelée|Le variateur fonctionne en mode référence gelée suite à un ordre de référence gelée actif.|
-|Arrêt de la référence gelée en cours|Le variateur se met en mode arrêt suite à une commande d’arrêt active avec un ordre de<br>référence gelée.|
-|Fonctionnement/En cours d’arrêt/Marche<br>par à-coups avec :|Le variateur est en marche, en cours d’arrêt ou en marche par à-coups et a dépassé la li-<br>mite indiquée. Par exemple,_Fonctionnement – Limite de puissance_.|
-|l<br>Limite de puissance<br>l<br>Limite de sous-tension<br>l<br>Limite de surtension<br>l<br>Limite de couple<br>l<br>Limite de courant<br>l<br>Vitesse limite|Certaines limites possibles sont indiquées dans la cellule de gauche.|
-|AMA prêt|L’adaptation avancée au moteur est activée et attend la commande de démarrage.|
-|AMA en cours|L’adaptation avancée au moteur fonctionne, mesurant les données du moteur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>État du variateur sur le panneau</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Interverrouillage de démarrage</td><td>Le variateur est arrêté alors qu’une commande de démarrage est active. Pour redémarrer après le retrait du blocage, la commande de démarrage doit être supprimée et relancée.</td></tr>
+<tr><td>Démarrage bloqué</td><td>Le variateur est dans un état empêchant le démarrage. Toutes les commandes de démar-rage sont ignorées.</td></tr>
+<tr><td>Référence désactivée</td><td>La consigne du variateur a été désactivée avec le mot de contrôle PROFIdrive (voir 2.12.2 Mot de contrôle).</td></tr>
+<tr><td>Inversion</td><td>Le variateur est en inversion suite à une commande d’inversion active.</td></tr>
+<tr><td>Inversion sur référence</td><td>Le variateur est en inversion à la référence sélectionnée.</td></tr>
+<tr><td>Moteur déconnecté</td><td>Le variateur a détecté un moteur déconnecté (voir le paramètre 4.5.3 Réponse moteur déconnecté dans 6.5.5 Protection (indice de menu 4.5)).</td></tr>
+<tr><td>Défaut !</td><td>Le variateur a détecté un défaut. La condition de défaut n’est plus présente et le défaut peut être réinitialisé.</td></tr>
+<tr><td>Défaut actif !</td><td>Le variateur a détecté un défaut actif. Le défaut ne peut pas être réinitialisé tant que la condition du défaut reste présente.</td></tr>
+<tr><td>Défaut bloquant !</td><td>Le variateur a détecté un défaut nécessitant une intervention humaine. La réinitialisation du défaut nécessite un cycle de puissance avant que le variateur ne puisse être à nou-veau opérationnel.</td></tr>
+<tr><td>Défaut ! En cours d’arrêt</td><td>Le variateur a détecté un défaut et va s’arrêter.</td></tr>
+<tr><td>Défaut ! Déclassement</td><td>Le variateur déclasse sa sortie pour assurer la protection thermique du filtre harmonique avancé (voir le paramètre 3.4.3 Réponse commutateur thermique dans 6.4.5 Filtre harmo-nique avancé (indice de menu 3.4)).</td></tr>
+<tr><td>Safe Torque Off (STO)</td><td>Le variateur tourne en roue libre suite à une commande STO active.</td></tr>
+<tr><td>Arrêt de sécurité (SS1/SS2)</td><td>Le variateur s’arrête sur un ordre d’arrêt de sécurité.</td></tr>
+<tr><td>Marche par à-coups</td><td>Le variateur fonctionne en mode marche par à-coups ou jogging.</td></tr>
+<tr><td>Marche par à-coups à l’arrêt</td><td>Le variateur fonctionne en mode marche par à-coups avec la référence 0.</td></tr>
+<tr><td>Marche par à-coups sur référence</td><td>Le variateur fonctionne en mode par à-coups avec la référence correspondante sélection-née.</td></tr>
+<tr><td>Fonctionnement sur référence gelée</td><td>Le variateur fonctionne en mode référence gelée suite à un ordre de référence gelée actif.</td></tr>
+<tr><td>Arrêt de la référence gelée en cours</td><td>Le variateur se met en mode arrêt suite à une commande d’arrêt active avec un ordre de référence gelée.</td></tr>
+<tr><td>Fonctionnement/En cours d’arrêt/Marche par à-coups avec :<br>• Limite de puissance<br>• Limite de sous-tension<br>• Limite de surtension<br>• Limite de couple<br>• Limite de courant<br>• Vitesse limite</td><td>Le variateur est en marche, en cours d’arrêt ou en marche par à-coups et a dépassé la li-mite indiquée. Par exemple, Fonctionnement – Limite de puissance.<br>Certaines limites possibles sont indiquées dans la cellule de gauche.</td></tr>
+<tr><td>AMA prêt</td><td>L’adaptation avancée au moteur est activée et attend la commande de démarrage.</td></tr>
+<tr><td>AMA en cours</td><td>L’adaptation avancée au moteur fonctionne, mesurant les données du moteur.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0039-04.png){width=702px}
 
@@ -156,16 +164,19 @@ La ligne d’état du panneau de commande indique l’état du variateur. Les te
 
 **Tableau 9: Textes d’état du variateur - (suite)**
 
-|**État du variateur sur le panneau**|**Description**|
-|---|---|
-|AMA terminée|L’adaptation avancée au moteur est terminée. Pour redémarrer le variateur, retirez-le, puis<br>relancez la commande de démarrage.|
-|Est. inertie prêt|L’estimation d’inertie est activée et attend la commande de démarrage.|
-|Est. de l’inertie en cours|L’estimation d’inertie est en train de mesurer l’inertie du système.|
-|Est. de l’inertie terminée|L’estimation de l’inertie est terminée. Pour redémarrer le variateur, retirez-le et relancez la<br>commande de démarrage.|
-|Mode sauvegarde 24 V|Le variateur est alimenté par l’alimentation de secours 24 V. Le module de puissance du<br>variateur est désactivé.|
-|Test de retour du moteur prêt|Le test de retour du moteur est activé et attend la commande de démarrage.|
-|Test de retour du moteur en cours|Test de retour du moteur en cours, vérification des réglages de retour.|
-|Réglage automatique en cours|Le réglage automatique du contrôleur de process est en cours, mesure les caractéris-<br>tiques de l’installation.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>État du variateur sur le panneau</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>AMA terminée</td><td>L’adaptation avancée au moteur est terminée. Pour redémarrer le variateur, retirez-le, puis relancez la commande de démarrage.</td></tr>
+<tr><td>Est. inertie prêt</td><td>L’estimation d’inertie est activée et attend la commande de démarrage.</td></tr>
+<tr><td>Est. de l’inertie en cours</td><td>L’estimation d’inertie est en train de mesurer l’inertie du système.</td></tr>
+<tr><td>Est. de l’inertie terminée</td><td>L’estimation de l’inertie est terminée. Pour redémarrer le variateur, retirez-le et relancez la commande de démarrage.</td></tr>
+<tr><td>Mode sauvegarde 24 V</td><td>Le variateur est alimenté par l’alimentation de secours 24 V. Le module de puissance du variateur est désactivé.</td></tr>
+<tr><td>Test de retour du moteur prêt</td><td>Le test de retour du moteur est activé et attend la commande de démarrage.</td></tr>
+<tr><td>Test de retour du moteur en cours</td><td>Test de retour du moteur en cours, vérification des réglages de retour.</td></tr>
+<tr><td>Réglage automatique en cours</td><td>Le réglage automatique du contrôleur de process est en cours, mesure les caractéris-tiques de l’installation.</td></tr>
+</table>
+</div>
 
 ## 3.2.6 Ajustage du rétroéclairage et du contraste de l’écran
 
@@ -301,14 +312,17 @@ Le tableau ci-après énumère les raccourcis permettant de naviguer dans le pan
 
 **Tableau 11: Raccourcis du panneau de commande**
 
-|**Action**|**Conditions préalables**|**Boutons**|**Temps d’activation**|
-|---|---|---|---|
-|Défilement rapide|Dans un menu ou une liste de<br>choix|Flèches haut et bas|1 s pour s’activer|
-|Réinitialiser aux réglages<br>d’usine||_Home_+_Retour_+ flèche bas|3 s pour s’activer|
-|Verrouillage du clavier||Back|3 s pour s’activer ou se désacti-<br>ver|
-|Modification du point de<br>consigne de référence|l<br>L’écran d’_Accueil_est actif<br>l<br>Le mode LOC est actif<br>l<br>Contrôle autorisé|_[OK]_|Une seule pression|
-|Réglage du contraste et de la lu-<br>minosité de l’écran|L’écran d’_Accueil_est actif|_Info_+ flèches|Pression simultanée en continu|
-|Modifier la langue utilisée dans<br>le panneau de commande|L’écran d’_Accueil_est actif|_Info_+_Back_|Une seule pression|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Action</strong></th><th><strong>Conditions préalables</strong></th><th><strong>Boutons</strong></th><th><strong>Temps d’activation</strong></th></tr>
+<tr><td>Défilement rapide</td><td>Dans un menu ou une liste de choix</td><td>Flèches haut et bas</td><td>1 s pour s’activer</td></tr>
+<tr><td>Réinitialiser aux réglages d’usine</td><td></td><td>Home + Retour + flèche bas</td><td>3 s pour s’activer</td></tr>
+<tr><td>Verrouillage du clavier</td><td></td><td>Back</td><td>3 s pour s’activer ou se désacti-ver</td></tr>
+<tr><td>Modification du point de consigne de référence</td><td>• L’écran d’Accueil est actif<br>• Le mode LOC est actif<br>• Contrôle autorisé</td><td>[OK]</td><td>Une seule pression</td></tr>
+<tr><td>Réglage du contraste et de la lu-minosité de l’écran</td><td>L’écran d’Accueil est actif</td><td>Info + flèches</td><td>Pression simultanée en continu</td></tr>
+<tr><td>Modifier la langue utilisée dans le panneau de commande</td><td>L’écran d’Accueil est actif</td><td>Info+Back</td><td>Une seule pression</td></tr>
+</table>
+</div>
 
 ## 3.2.13 Sauvegarde et restauration
 

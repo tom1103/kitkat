@@ -90,12 +90,15 @@ When line topology is used, take precautions to avoid timeout in the BMS when mo
 
 **Table 2: Minimum Update Time**
 
-|**Number of drives connected in series**|**Minimum update time [ms]**|
-|---|---|
-|<8|2|
-|8–16|4|
-|16–32|8|
-|>32|Large jitter can occur|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number of drives connected in series</strong></th><th><strong>Minimum update time [ms]</strong></th></tr>
+<tr><td>&lt;8</td><td>2</td></tr>
+<tr><td>8–16</td><td>4</td></tr>
+<tr><td>16–32</td><td>8</td></tr>
+<tr><td>&gt;32</td><td>Large jitter can occur</td></tr>
+</table>
+</div>
 
 <span id="page-13"></span>
 
@@ -157,12 +160,15 @@ IMPORTANT: For ring/redundant topology, ensure that the redundancy manager switc
 
 **Table 3: Connector Signals**
 
-|**Signal**|**M12 PIN#**|**RJ45**|
-|---|---|---|
-|RX +|1|1|
-|TX +|2|3|
-|RX -|3|2|
-|TX -|4|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Signal</strong></th><th><strong>M12 PIN#</strong></th><th><strong>RJ45</strong></th></tr>
+<tr><td>RX +</td><td>1</td><td>1</td></tr>
+<tr><td>TX +</td><td>2</td><td>3</td></tr>
+<tr><td>RX -</td><td>3</td><td>2</td></tr>
+<tr><td>TX -</td><td>4</td><td>4</td></tr>
+</table>
+</div>
 
 1. Check whether the fieldbus option is already mounted in the drive. If the option is already mounted, go to step 6.
 

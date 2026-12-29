@@ -148,21 +148,24 @@ Les 4 canaux du codeur (A, B, Z et D) sont surveillés : circuit ouvert et court
 
 L'option codeur ne prend pas en charge les variateurs de fréquence FC 302 fabriqués avant la semaine 50 de l'année 2004. Version logiciel min. : 2.03 (15-43 Version logiciel)
 
-|**Connector**<br>**Designation**<br>**X31**|**Codeur**<br>**incrémental**<br>**(se reporter à**<br>**l'Illustration 11.3)**|**Codeur SinCos**<br>**Hiperface**<sup>®</sup><br>**(se reporter à**<br>**l'Illustration 11.4)**|**Codeur EnDat**|**Codeur SSI**|**Description**|
-|---|---|---|---|---|---|
-|1|NF|||24 V*|Sortie 24 V (21-25 V, Imax: 125 mA)|
-|2|NF|8 V CC|||Sortie 8 V (7-12 V, Imax: 200 mA)|
-|3|5 V CC||5 V CC|5 V*|Sortie 5 V (5 V ±5 %, Imax: 200 mA)|
-|4|GND||GND|GND|GND|
-|5|Entrée A|+COS|+COS||Entrée A|
-|6|Entrée inv A|REFCOS|REFCOS||Entrée inv A|
-|7|Entrée B|+SIN|+SIN||Entrée B|
-|8|Entrée inv B|REFSIN|REFSIN||Entrée inv B|
-|9|Entrée Z|+Données RS-485|Horloge sortie|Horloge sortie|Entrée Z OU +Données RS-485|
-|10|Entrée inv Z|-Données RS-485|Horloge sortie<br>inv.|Horloge sortie inv.|Entrée Z OU -Données RS-485|
-|11|NF|NF|Entrée données|Entrée données|Usage ultérieur|
-|12|NF|NF|Entrée données<br>inv.|Entrée données inv.|Usage ultérieur|
-|Max. 5 V sur X|31.5-12|||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Connector Designation X31</strong></th><th><strong>Codeur incrémental</strong><br><strong>(se reporter à l'Illustration 11.3)</strong></th><th><strong>Codeur SinCos Hiperface</strong><sup>®</sup><br><strong>(se reporter à l'Illustration 11.4)</strong></th><th><strong>Codeur EnDat</strong></th><th><strong>Codeur SSI</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>NF</td><td></td><td></td><td>24 V*</td><td>Sortie 24 V (21-25 V, Imax : 125 mA)</td></tr>
+<tr><td>2</td><td>NF</td><td>8 V CC</td><td></td><td></td><td>Sortie 8 V (7-12 V, Imax : 200 mA)</td></tr>
+<tr><td>3</td><td>5 V CC</td><td></td><td>5 V CC</td><td>5 V*</td><td>Sortie 5 V (5 V ±5 %, Imax : 200 mA)</td></tr>
+<tr><td>4</td><td>GND</td><td></td><td>GND</td><td>GND</td><td>GND</td></tr>
+<tr><td>5</td><td>Entrée A</td><td>+COS</td><td>+COS</td><td></td><td>Entrée A</td></tr>
+<tr><td>6</td><td>Entrée inv A</td><td>REFCOS</td><td>REFCOS</td><td></td><td>Entrée inv A</td></tr>
+<tr><td>7</td><td>Entrée B</td><td>+SIN</td><td>+SIN</td><td></td><td>Entrée B</td></tr>
+<tr><td>8</td><td>Entrée inv B</td><td>REFSIN</td><td>REFSIN</td><td></td><td>Entrée inv B</td></tr>
+<tr><td>9</td><td>Entrée Z</td><td>+Données RS-485</td><td>Horloge sortie</td><td>Horloge sortie</td><td>Entrée Z OU +Données RS-485</td></tr>
+<tr><td>10</td><td>Entrée inv Z</td><td>-Données RS-485</td><td>Horloge sortie inv.</td><td>Horloge sortie inv.</td><td>Entrée Z OU -Données RS-485</td></tr>
+<tr><td>11</td><td>NF</td><td>NF</td><td>Entrée données</td><td>Entrée données</td><td>Usage ultérieur</td></tr>
+<tr><td>12</td><td>NF</td><td>NF</td><td>Entrée données inv.</td><td>Entrée données inv.</td><td>Usage ultérieur</td></tr>
+<tr><td colspan="2">Max. 5 V sur X31.5-12</td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 **Tableau 11.1 Connexions du codeur**
 
@@ -254,24 +257,27 @@ La longueur de câble est de 150 m maximum lorsque l'on utilise une paire torsad
 
 **Toujours utiliser des câbles de moteur et de hacheur de freinage blindés.**
 
-|1-00 Mode Config.|[1] Boucle fermée vit.|
-|---|---|
-|1-01 Principe Contrôle<br>Moteur|[3] Flux retour codeur|
-|1-10 Construction moteur|[1] PM, SPM non saillant|
-|1-24 Courant moteur|Plaque signalétique|
-|1-25 Vit.nom.moteur|Plaque signalétique|
-|1-26 Couple nominal cont.<br>moteur|Plaque signalétique|
-|L'AMA est impossible sur les moteurs PM||
-|1-30 Résistance stator (Rs)|Fiche technique du moteur|
-|30-80 Inductance axe d<br>(Ld)|Fiche technique du moteur (mH)|
-|1-39 Pôles moteur|Fiche technique du moteur|
-|1-40 FCEM à 1000 tr/min.|Fiche technique du moteur|
-|1-41 Décalage angle<br>moteur|Fiche technique du moteur<br>(généralement zéro)|
-|17-50 Pôles|Fiche technique du résolveur|
-|17-51 Tension d'entrée|Fiche technique du résolveur|
-|17-52 Fréquence d'entrée|Fiche technique du résolveur|
-|17-53 Rapport de transfor-<br>mation|Fiche technique du résolveur|
-|17-59 Interface résolveur|[1] Activé|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1-00 Mode Config.</td><td>[1] Boucle fermée vit.</td></tr>
+<tr><td>1-01 Principe Contrôle Moteur</td><td>[3] Flux retour codeur</td></tr>
+<tr><td>1-10 Construction moteur</td><td>[1] PM, SPM non saillant</td></tr>
+<tr><td>1-24 Courant moteur</td><td>Plaque signalétique</td></tr>
+<tr><td>1-25 Vit.nom.moteur</td><td>Plaque signalétique</td></tr>
+<tr><td>1-26 Couple nominal cont. moteur</td><td>Plaque signalétique</td></tr>
+<tr><td colspan="2">L'AMA est impossible sur les moteurs PM</td></tr>
+<tr><td>1-30 Résistance stator (Rs)</td><td>Fiche technique du moteur</td></tr>
+<tr><td>30-80 Inductance axe d (Ld)</td><td>Fiche technique du moteur (mH)</td></tr>
+<tr><td>1-39 Pôles moteur</td><td>Fiche technique du moteur</td></tr>
+<tr><td>1-40 FCEM à 1000 tr/min.</td><td>Fiche technique du moteur</td></tr>
+<tr><td>1-41 Décalage angle moteur</td><td>Fiche technique du moteur (généralement zéro)</td></tr>
+<tr><td>17-50 Pôles</td><td>Fiche technique du résolveur</td></tr>
+<tr><td>17-51 Tension d'entrée</td><td>Fiche technique du résolveur</td></tr>
+<tr><td>17-52 Fréquence d'entrée</td><td>Fiche technique du résolveur</td></tr>
+<tr><td>17-53 Rapport de transfor-mation</td><td>Fiche technique du résolveur</td></tr>
+<tr><td>17-59 Interface résolveur</td><td>[1] Activé</td></tr>
+</table>
+</div>
 
 **Tableau 11.3 Paramètres à régler**
 
@@ -493,29 +499,31 @@ Pour configurer la MCB 113, utiliser les groupes de paramètres 5-1* Entrée dig
 
 #### Données électriques
 
-|Relais|
-|---|
-|Nombre<br>4 interrupteurs unipolaires bidirectionnels|
-|Charge à 250 V CA/30 V CC<br>8 A|
-|Charge à 250 V CA/30 V CC avec cos = 0,4<br>3,5 A|
-|Catégorie de surtension(contact-terre)<br>III|
-|Catégorie de surtension(contact-contact)<br>II|
-|Combinaison de signaux 250 V et 24 V<br>Possible avec un relais intermédiaire inutilisé|
-|Retard débit max<br>10 ms|
-|Isolé de la terre/du châssispour une utilisation sur des systèmes de réseau IT|
-|Entrées digitales|
-|Nombre<br>7|
-|Plage<br>0/24 V|
-|Mode<br>PNP/NPN|
-|Impédance d'entrée<br>4 kW|
-|Bas niveau de déclenchement<br>6,4 V|
-|Haut niveau de déclenchement<br>17 V|
-|Retard débit max<br>10 ms|
-|Sorties analogiques|
-|Nombre<br>2|
-|Plage<br>0/4 -20 mA|
-|codeur<br>11 bits|
-|Linéarité<br><0,2%|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Nombre</td><td>4 interrupteurs unipolaires bidirectionnels</td></tr>
+<tr><td>Charge à 250 V CA/30 V CC</td><td>8 A</td></tr>
+<tr><td>Charge à 250 V CA/30 V CC avec cos = 0,4</td><td>3,5 A</td></tr>
+<tr><td>Catégorie de surtension (contact-terre)</td><td>III</td></tr>
+<tr><td>Catégorie de surtension (contact-contact)</td><td>II</td></tr>
+<tr><td>Combinaison de signaux 250 V et 24 V</td><td>Possible avec un relais intermédiaire inutilisé</td></tr>
+<tr><td>Retard débit max</td><td>10 ms</td></tr>
+<tr><td>Isolé de la terre/du châssis pour une utilisation sur des systèmes de réseau IT</td><td></td></tr>
+<tr><td>Entrées digitales</td><td></td></tr>
+<tr><td>Nombre</td><td>7</td></tr>
+<tr><td>Plage</td><td>0/24 V</td></tr>
+<tr><td>Mode</td><td>PNP/NPN</td></tr>
+<tr><td>Impédance d'entrée</td><td>4 kW</td></tr>
+<tr><td>Bas niveau de déclenchement</td><td>6,4 V</td></tr>
+<tr><td>Haut niveau de déclenchement</td><td>17 V</td></tr>
+<tr><td>Retard débit max</td><td>10 ms</td></tr>
+<tr><td>Sorties analogiques</td><td></td></tr>
+<tr><td>Nombre</td><td>2</td></tr>
+<tr><td>Plage</td><td>0/4 -20 mA</td></tr>
+<tr><td>codeur</td><td>11 bits</td></tr>
+<tr><td>Linéarité</td><td>&lt;0,2%</td></tr>
+</table>
+</div>
 
 <span id="page-166"></span>
 
@@ -737,16 +745,19 @@ Pour plus d'informations, consulter le Manuel d'installation de l'adaptateur d'o
 
 Les options de contrôle du mouvement (MCO) sont fournies sous la forme de cartes d'option pour l'installation sur site ou d'options intégrées. Pour toute adaptation, acheter un kit de montage. Chaque protection comporte son propre kit de montage. MCO 3xx doit être utilisé dans l'emplacement C0 mais peut être combiné à une autre option dans l'emplacement C1.
 
-|**Kit de montage selon le type de protection**|**Nº de**<br>**commande**|
-|---|---|
-|**Armoire**||
-|A2 et A3 (40 mmpour une option C)|130B7530|
-|A2 et A3 (60 mmpour l'option C0 + C1)|130B7531|
-|B3 (40 mmpour une option C)|130B1413|
-|B3 (60 mmpour l'option C0 + C1)|130B1414|
-|**Compact**||
-|A5|130B7532|
-|B, C, D, E et F (sauf B3)|130B7533|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Kit de montage selon le type de protection</strong></th><th><strong>Nº de commande</strong></th></tr>
+<tr><td colspan="2"><strong>Armoire</strong></td></tr>
+<tr><td>A2 et A3 (40 mm pour une option C)</td><td>130B7530</td></tr>
+<tr><td>A2 et A3 (60 mm pour l'option C0 + C1)</td><td>130B7531</td></tr>
+<tr><td>B3 (40 mm pour une option C)</td><td>130B1413</td></tr>
+<tr><td>B3 (60 mm pour l'option C0 + C1)</td><td>130B1414</td></tr>
+<tr><td colspan="2"><strong>Compact</strong></td></tr>
+<tr><td>A5</td><td>130B7532</td></tr>
+<tr><td>B, C, D, E et F (sauf B3)</td><td>130B7533</td></tr>
+</table>
+</div>
 
 **Tableau 11.4 Numéros de commande du kit de montage**
 
@@ -756,16 +767,19 @@ Pour les protections A5, B1 et B2, toutes les bornes MCO 3xx sont situées à c�
 
 ![](_img/p0171-13.png){width=305px}
 
-|1|Bornierpour format armoire|
-|---|---|
-|2|Bornierpour format compact|
-|X55|Codeur 2|
-|X56|Codeur 1|
-|X57|Entrées digitales|
-|X58|Alimentation 24 V CC|
-|X59|Sorties digitales|
-|X62|MCO CAN Bus|
-|X60|Connexions débogage (RS-485)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Bornier pour format armoire</td></tr>
+<tr><td>2</td><td>Bornier pour format compact</td></tr>
+<tr><td>X55</td><td>Codeur 2</td></tr>
+<tr><td>X56</td><td>Codeur 1</td></tr>
+<tr><td>X57</td><td>Entrées digitales</td></tr>
+<tr><td>X58</td><td>Alimentation 24 V CC</td></tr>
+<tr><td>X59</td><td>Sorties digitales</td></tr>
+<tr><td>X62</td><td>MCO CAN Bus</td></tr>
+<tr><td>X60</td><td>Connexions débogage (RS-485)</td></tr>
+</table>
+</div>
 
 **Illustration 11.22 Emplacement des borniers**
 
@@ -775,68 +789,83 @@ Les bornes de commande du MCO sont des connecteurs embrochables avec des bornes 
 
 #### Aperçu des bornes
 
-|**N° de borne**|**Description nom codeur 2 (retour)**|
-|---|---|
-|1|Alim. +24 V|
-|2|Alim. +8 V|
-|3|Alim. +5 V|
-|4|GND|
-|5|A|
-|6|Pas A|
-|7|B|
-|8|Pas B|
-|9|Z/horloge|
-|10|pas de Z/pas d'horloge|
-|11|DONNÉES|
-|12|pas de DONNÉES|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° de borne</strong></th><th><strong>Description nom codeur 2 (retour)</strong></th></tr>
+<tr><td>1</td><td>Alim. +24 V</td></tr>
+<tr><td>2</td><td>Alim. +8 V</td></tr>
+<tr><td>3</td><td>Alim. +5 V</td></tr>
+<tr><td>4</td><td>GND</td></tr>
+<tr><td>5</td><td>A</td></tr>
+<tr><td>6</td><td>Pas A</td></tr>
+<tr><td>7</td><td>B</td></tr>
+<tr><td>8</td><td>Pas B</td></tr>
+<tr><td>9</td><td>Z/horloge</td></tr>
+<tr><td>10</td><td>pas de Z/pas d'horloge</td></tr>
+<tr><td>11</td><td>DONNÉES</td></tr>
+<tr><td>12</td><td>pas de DONNÉES</td></tr>
+</table>
+</div>
 
 **Tableau 11.5 Bloc de raccordement X55**
 
-|**N° de borne**|**Description nom codeur 1 (maître)**|
-|---|---|
-|1|Alim. +24 V|
-|2|N/A|
-|3|Alim. +5 V|
-|4|GND|
-|5|A|
-|6|Pas A|
-|7|B|
-|8|Pas B|
-|9|Z/horloge|
-|10|pas de Z/pas d'horloge|
-|11|DONNÉES|
-|12|pas de DONNÉES|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° de borne</strong></th><th><strong>Description nom codeur 1 (maître)</strong></th></tr>
+<tr><td>1</td><td>Alim. +24 V</td></tr>
+<tr><td>2</td><td>N/A</td></tr>
+<tr><td>3</td><td>Alim. +5 V</td></tr>
+<tr><td>4</td><td>GND</td></tr>
+<tr><td>5</td><td>A</td></tr>
+<tr><td>6</td><td>Pas A</td></tr>
+<tr><td>7</td><td>B</td></tr>
+<tr><td>8</td><td>Pas B</td></tr>
+<tr><td>9</td><td>Z/horloge</td></tr>
+<tr><td>10</td><td>pas de Z/pas d'horloge</td></tr>
+<tr><td>11</td><td>DONNÉES</td></tr>
+<tr><td>12</td><td>pas de DONNÉES</td></tr>
+</table>
+</div>
 
-|**N° de borne**|**Description nom sorties digitales**|
-|---|---|
-|1|Entrée/Sortie digitale|
-|2|Entrée/Sortie digitale|
-|3|Sortie digitale|
-|4|Sortie digitale|
-|5|Sortie digitale|
-|6|Sortie digitale|
-|7|Sortie digitale|
-|8|Sortie digitale|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° de borne</strong></th><th><strong>Description nom sorties digitales</strong></th></tr>
+<tr><td>1</td><td>Entrée/Sortie digitale</td></tr>
+<tr><td>2</td><td>Entrée/Sortie digitale</td></tr>
+<tr><td>3</td><td>Sortie digitale</td></tr>
+<tr><td>4</td><td>Sortie digitale</td></tr>
+<tr><td>5</td><td>Sortie digitale</td></tr>
+<tr><td>6</td><td>Sortie digitale</td></tr>
+<tr><td>7</td><td>Sortie digitale</td></tr>
+<tr><td>8</td><td>Sortie digitale</td></tr>
+</table>
+</div>
 
 **Tableau 11.9 Bloc de raccordement X59**
 
-|**N° de borne**|**MCO débogage (RS 485)**|
-|---|---|
-|1CS|Sélection de la commande|
-|62|RxD/TxD - P|
-|63|RxD/TxD - N|
-|66|0 V|
-|67|+5 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° de borne</strong></th><th><strong>MCO débogage (RS 485)</strong></th></tr>
+<tr><td>1CS</td><td>Sélection de la commande</td></tr>
+<tr><td>62</td><td>RxD/TxD - P</td></tr>
+<tr><td>63</td><td>RxD/TxD - N</td></tr>
+<tr><td>66</td><td>0 V</td></tr>
+<tr><td>67</td><td>+5 V</td></tr>
+</table>
+</div>
 
 **Tableau 11.10 Bloc de raccordement X60**
 
-|**N° de borne**|**MCO CAN Bus**|
-|---|---|
-|1|N/A|
-|2|CAN - L|
-|3|DRAIN|
-|4|CAN - H|
-|5|N/A|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° de borne</strong></th><th><strong>MCO CAN Bus</strong></th></tr>
+<tr><td>1</td><td>N/A</td></tr>
+<tr><td>2</td><td>CAN - L</td></tr>
+<tr><td>3</td><td>DRAIN</td></tr>
+<tr><td>4</td><td>CAN - H</td></tr>
+<tr><td>5</td><td>N/A</td></tr>
+</table>
+</div>
 
 **Tableau 11.11 Bloc de raccordement X62**
 
@@ -844,25 +873,31 @@ Les bornes de commande du MCO sont des connecteurs embrochables avec des bornes 
 
 **Tableau 11.6 Bloc de raccordement X56**
 
-|**N° de borne**|**Description nom des entrées digitales**|
-|---|---|
-|1|Entrée digitale|
-|2|Entrée digitale|
-|3|Entrée digitale|
-|4|Entrée digitale|
-|5|Entrée digitale|
-|6|Entrée digitale|
-|7|Entrée digitale|
-|8|Entrée digitale|
-|9|Entrée digitale|
-|10|Entrée digitale|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° de borne</strong></th><th><strong>Description nom des entrées digitales</strong></th></tr>
+<tr><td>1</td><td>Entrée digitale</td></tr>
+<tr><td>2</td><td>Entrée digitale</td></tr>
+<tr><td>3</td><td>Entrée digitale</td></tr>
+<tr><td>4</td><td>Entrée digitale</td></tr>
+<tr><td>5</td><td>Entrée digitale</td></tr>
+<tr><td>6</td><td>Entrée digitale</td></tr>
+<tr><td>7</td><td>Entrée digitale</td></tr>
+<tr><td>8</td><td>Entrée digitale</td></tr>
+<tr><td>9</td><td>Entrée digitale</td></tr>
+<tr><td>10</td><td>Entrée digitale</td></tr>
+</table>
+</div>
 
 **Tableau 11.7 Bloc de raccordement X57**
 
-|**N° de borne**|**Description nom alimentation**|
-|---|---|
-|1|Alim. +24 V|
-|2|GND|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N° de borne</strong></th><th><strong>Description nom alimentation</strong></th></tr>
+<tr><td>1</td><td>Alim. +24 V</td></tr>
+<tr><td>2</td><td>GND</td></tr>
+</table>
+</div>
 
 Le MCO 305 est un contrôleur de mouvement librement programmable intégré, prévu pour les FC 301 et FC 302. Pour plus d'informations, consulter le chapitre 11.3.1 Options de contrôle de mouvement.
 
@@ -952,12 +987,15 @@ La protection IP4X peut s'appliquer à toutes les variantes IP20 FC 30X standard
 
 **Illustration 11.24 Protection de type A3**
 
-|A|Couvercle supérieur|
-|---|---|
-|B|Bord|
-|C|Base|
-|D|Couvercle inférieur|
-|E|Vis|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>A</td><td>Couvercle supérieur</td></tr>
+<tr><td>B</td><td>Bord</td></tr>
+<tr><td>C</td><td>Base</td></tr>
+<tr><td>D</td><td>Couvercle inférieur</td></tr>
+<tr><td>E</td><td>Vis</td></tr>
+</table>
+</div>
 
 **Tableau 11.12 Légende de l'Illustration 11.23 et de**
 
@@ -977,14 +1015,17 @@ Orifices pour presse-étoupes :
 
 #### Options et accessoires
 
-|**Type de protection**|**Hauteur A**<br>**[mm]**|**Largeur B**<br>**[mm]**|**Profondeur C***<br>**[mm]**|
-|---|---|---|---|
-|A2|372|90|205|
-|A3|372|130|205|
-|B3|475|165|249|
-|B4|670|255|246|
-|C3|755|329|337|
-|C4|950|391|337|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de protection</strong></th><th><strong>Hauteur A [mm]</strong></th><th><strong>Largeur B [mm]</strong></th><th><strong>Profondeur C* [mm]</strong></th></tr>
+<tr><td>A2</td><td>372</td><td>90</td><td>205</td></tr>
+<tr><td>A3</td><td>372</td><td>130</td><td>205</td></tr>
+<tr><td>B3</td><td>475</td><td>165</td><td>249</td></tr>
+<tr><td>B4</td><td>670</td><td>255</td><td>246</td></tr>
+<tr><td>C3</td><td>755</td><td>329</td><td>337</td></tr>
+<tr><td>C4</td><td>950</td><td>391</td><td>337</td></tr>
+</table>
+</div>
 
 **Tableau 11.13 Dimensions**
 
@@ -1020,10 +1061,13 @@ Le LCP peut être déplacé vers l'avant d'une armoire à l'aide du kit de monta
 
 La protection LCP est classée IP66
 
-|**Protection**|**avant, IP66**|
-|---|---|
-|Longueur de câble max. entre et unité|3 m|
-|Norme de communication|RS-485|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Protection</strong></th><th><strong>avant, IP66</strong></th></tr>
+<tr><td>Longueur de câble max. entre et unité</td><td>3 m</td></tr>
+<tr><td>Norme de communication</td><td>RS-485</td></tr>
+</table>
+</div>
 
 ![](_img/p0176-10.png){width=285px}
 
@@ -1057,13 +1101,16 @@ Positionner le support inférieur et le fixer à l'aide des vis. Ne pas serrer t
 
 Mesurer la distance A ou B et positionner le support supérieur mais ne pas le serrer. Voir les dimensions dans le Tableau 11.16.
 
-|**Protection**|**IP**|**A [mm] **|**B [mm] **|**Numéro de commande**|
-|---|---|---|---|---|
-|A5|55/66|480|495|130B1080|
-|B1|21/55/66|535|550|130B1081|
-|B2|21/55/66|705|720|130B1082|
-|B3|21/55/66|730|745|130B1083|
-|B4|21/55/66|820|835|130B1084|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Protection</strong></th><th><strong>IP</strong></th><th><strong>A [mm]</strong></th><th><strong>B [mm]</strong></th><th><strong>Numéro de commande</strong></th></tr>
+<tr><td>A5</td><td>55/66</td><td>480</td><td>495</td><td>130B1080</td></tr>
+<tr><td>B1</td><td>21/55/66</td><td>535</td><td>550</td><td>130B1081</td></tr>
+<tr><td>B2</td><td>21/55/66</td><td>705</td><td>720</td><td>130B1082</td></tr>
+<tr><td>B3</td><td>21/55/66</td><td>730</td><td>745</td><td>130B1083</td></tr>
+<tr><td>B4</td><td>21/55/66</td><td>820</td><td>835</td><td>130B1084</td></tr>
+</table>
+</div>
 
 **Tableau 11.16 Détails**
 

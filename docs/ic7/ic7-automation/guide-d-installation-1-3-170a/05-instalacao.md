@@ -26,11 +26,14 @@ Certifique-se de que os itens fornecidos e as informações contidas na etiqueta
 
 **Figura 1: Exemplo de uma etiqueta de produto**
 
-|**1**|Código do modelo (o código 2D mostra o código<br>completo do modelo)|**2**|Código, número de série, data de fabricação (AASS)|
-|---|---|---|---|
-|**3**|Valor nominal da potência|**4**|Tensão, frequência e corrente de entrada e saída|
-|**5**|Tipo de chassi|**6**|Código de conformidade|
-|**7**|Código 2D – acessível utilizando-se um leitor de código de<br>barras compatível com Datamatrix ECC 200 – contendo o<br>código do modelo, o código, o número de série e a data de<br>fabricação|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>1</strong></td><td>Código do modelo (o código 2D mostra o código <strong>2</strong> completo do modelo)</td><td>Código, número de série, data de fabricação (AASS)</td></tr>
+<tr><td><strong>3</strong></td><td>Valor nominal da potência <strong>4</strong></td><td>Tensão, frequência e corrente de entrada e saída</td></tr>
+<tr><td><strong>5</strong></td><td>Tipo de chassi <strong>6</strong></td><td>Código de conformidade</td></tr>
+<tr><td><strong>7</strong></td><td>Código 2D – acessível utilizando-se um leitor de código de<br>barras compatível com Datamatrix ECC 200 – contendo o<br>código do modelo, o código, o número de série e a data de fabricação</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
@@ -140,19 +143,22 @@ Há dois tipos de testes de colocação em funcionamento com base em se o parâm
 
 **Tabela 1: Teste de colocação em funcionamento da funcionalidade de STO**
 
-|**Tipo de teste**|**Etapas de comissionamento**<br>**X**|
-|---|---|
-|M/A|Ligue o conversor de frequência.|
-|M/A|Verifique se não há falhas de segurança presentes.|
-|M/A|Dê a partida no motor.|
-|M/A|Sem interromper a alimentação de rede elétrica, remova a alimentação de tensão de 24 V CC dos<br>terminais de entrada de STO por meio do dispositivo de segurança.|
-|M/A|Verifique se o motor para por inércia. Esse processo pode levar algum tempo.|
-|M/A|Verifique se STO ativado é mostrado no painel de controle ou no registro de eventos.|
-|M/A|Se o feedback do STO for usado, verifique se o STO está ativo verificando o estado do feedback<br>do STO.|
-|M/A|Reaplique a alimentação de 24 V CC nos dois terminais de entrada de STO.|
-|M/–|Verifique se o motor permanece no estado de parada por inércia e se todos os relés conectados<br>permanecem ativados.|
-|M/–|Envie um sinal de reset via fieldbus, E/S digital ou painel de controle.|
-|M/A|Verifique se o motor dá partida e funciona dentro da faixa de velocidade original.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tipo de teste</strong></th><th><strong>Etapas de comissionamento</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Ligue o conversor de frequência.</td><td></td></tr>
+<tr><td>M/A</td><td>Verifique se não há falhas de segurança presentes.</td><td></td></tr>
+<tr><td>M/A</td><td>Dê a partida no motor.</td><td></td></tr>
+<tr><td>M/A</td><td>Sem interromper a alimentação de rede elétrica, remova a alimentação de tensão de 24 V CC dos terminais de entrada de STO por meio do dispositivo de segurança.</td><td></td></tr>
+<tr><td>M/A</td><td>Verifique se o motor para por inércia. Esse processo pode levar algum tempo.</td><td></td></tr>
+<tr><td>M/A</td><td>Verifique se STO ativado é mostrado no painel de controle ou no registro de eventos.</td><td></td></tr>
+<tr><td>M/A</td><td>Se o feedback do STO for usado, verifique se o STO está ativo verificando o estado do feedback do STO.</td><td></td></tr>
+<tr><td>M/A</td><td>Reaplique a alimentação de 24 V CC nos dois terminais de entrada de STO.</td><td></td></tr>
+<tr><td>M/–</td><td>Verifique se o motor permanece no estado de parada por inércia e se todos os relés conectados permanecem ativados.</td><td></td></tr>
+<tr><td>M/–</td><td>Envie um sinal de reset via fieldbus, E/S digital ou painel de controle.</td><td></td></tr>
+<tr><td>M/A</td><td>Verifique se o motor dá partida e funciona dentro da faixa de velocidade original.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Perdas de energia e eficiência
 

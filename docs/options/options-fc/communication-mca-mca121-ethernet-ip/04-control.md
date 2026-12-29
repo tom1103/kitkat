@@ -8,18 +8,21 @@ It is not possible to mix instances across profiles, for example, 20/100. Assemb
 
 **Table 2: I/O Assembly Instance Options for Controlling and Monitoring the Drive**
 
-|**Profile (parameter 8-10**<br>**Control Word Profile)**|**Direction**|**Instances**<br>**(decimal)**|**Size**<br>**(bytes)**|**Data**|||||
-|---|---|---|---|---|---|---|---|---|
-|ODVA|Originator⇒Target|20|4|CTW (20)|REF||||
-|||21|4|CTW (21)|REF||||
-||Target⇒Originator|70|4|STW (70)|MAV||||
-|||71|4|STW (71)|MAV||||
-|Drive|Originator⇒Target|100|4|CTW (FC)|REF||||
-|||101|8|CTW (FC)|REF|PCD [2]|PCD [3]||
-|||103|20|CTW (FC)|REF|PCD [2]|....|PCD [9]|
-||Target⇒Originator|150|4|STW (FC)|MAV||||
-|||151|8|STW (FC)|MAV|PCD [2]|PCD [9]||
-|||153|20|STW (FC)|MAV|PCD [2]|....|PCD [9]|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Profile (parameter 8-10 Control Word Profile)</strong></th><th><strong>Direction</strong></th><th><strong>Instances (decimal)</strong></th><th><strong>Size (bytes)</strong></th><th><strong>Data</strong></th></tr>
+<tr><td rowspan="4">ODVA</td><td rowspan="2">Originator⇒Target</td><td>20</td><td>4</td><td>CTW (20) REF</td></tr>
+<tr><td>21</td><td>4</td><td>CTW (21) REF</td></tr>
+<tr><td rowspan="2">Target⇒Originator</td><td>70</td><td>4</td><td>STW (70) MAV</td></tr>
+<tr><td>71</td><td>4</td><td>STW (71) MAV</td></tr>
+<tr><td rowspan="6">Drive</td><td rowspan="3">Originator⇒Target</td><td>100</td><td>4</td><td>CTW (FC) REF</td></tr>
+<tr><td>101</td><td>8</td><td>CTW (FC) REF PCD [2] PCD [3]</td></tr>
+<tr><td>103</td><td>20</td><td>CTW (FC) REF PCD [2] .... PCD [9]</td></tr>
+<tr><td rowspan="3">Target⇒Originator</td><td>150</td><td>4</td><td>STW (FC) MAV</td></tr>
+<tr><td>151</td><td>8</td><td>STW (FC) MAV PCD [2] PCD [9]</td></tr>
+<tr><td>153</td><td>20</td><td>STW (FC) MAV PCD [2] .... PCD [9]</td></tr>
+</table>
+</div>
 
 NOTE: Use of 32-bit process data: To configure a 2-word (32-bit) parameter read/write, use 2 consecutive arrays in parameter 12-21 Process Data Config Write and parameter 12-22 Process Data Config Read, like [2]+[3], [4]+[5], [6]+[7], and so on. Read/write of 2-word values in arrays like [3]+[4], [5]+[6], [7]+[8] is not possible.
 
@@ -97,12 +100,15 @@ The data size depends on the assembly instance selected in Table 3.
 
 **Table 3: Data Size**
 
-|**Instances (decimal)**||**Data size (bytes)**|
-|---|---|---|
-|**Originator**⇒**target**|**Target**⇒**originator**||
-|20, 21, 100|70, 71, 150|4|
-|101|151|8|
-|103|153|20|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Instances (decimal)</strong></th><th rowspan="2"><strong>Data size (bytes)</strong></th></tr>
+<tr><td><strong>Originator</strong>⇒<strong>target</strong></td><td><strong>Target</strong>⇒<strong>originator</strong></td></tr>
+<tr><td>20, 21, 100</td><td>70, 71, 150</td><td>4</td></tr>
+<tr><td>101</td><td>151</td><td>8</td></tr>
+<tr><td>103</td><td>153</td><td>20</td></tr>
+</table>
+</div>
 
 #### Packet rate
 
@@ -128,13 +134,15 @@ Specified for both directions: Originator⇒target/Target⇒originator.
 
 **Table 4: Connection Points**
 
-|**Profile (parameter 8-10 Control Word Pro-**|**Direction**|**Connection points (decimal)**|
-|---|---|---|
-|**file**|||
-|ODVA|Originator⇒target|20, 21|
-||Target⇒originator|70, 71|
-|Drive|Originator⇒target|100, 101, 103|
-||Target⇒originator|150, 151, 153|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Profile (parameter 8-10 Control Word Pro-file</strong></th><th><strong>Direction</strong></th><th><strong>Connection points (decimal)</strong></th></tr>
+<tr><td rowspan="2">ODVA</td><td>Originator⇒target</td><td>20, 21</td></tr>
+<tr><td>Target⇒originator</td><td>70, 71</td></tr>
+<tr><td rowspan="2">Drive</td><td>Originator⇒target</td><td>100, 101, 103</td></tr>
+<tr><td>Target⇒originator</td><td>150, 151, 153</td></tr>
+</table>
+</div>
 
 ### 4.3.2 Class-3 Connection
 
@@ -222,31 +230,37 @@ To avoid that the device produces heavy network traffic when a value changes fre
 
 **Table 5: Control Word Bits**
 
-|**Bit**|**Bit value=0**|**Bit value=1**|
-|---|---|---|
-|00|Reference value|External selection lsb|
-|01|Reference value|External selection msb|
-|02|DC brake|Ramp|
-|03|Coasting|No coasting|
-|04|Quick stop|Ramp|
-|05|Hold output frequency|Use ramp|
-|06|Ramp stop|Start|
-|07|No function|Reset|
-|08|No function|Jog|
-|09|Ramp 1|Ramp 2|
-|10|Data invalid|Data valid|
-|11|No function|Relay 01 active|
-|12|No function|Relay 04 active|
-|13|Parameter setup|Selection lsb|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value=0</strong></th><th><strong>Bit value=1</strong></th></tr>
+<tr><td>00</td><td>Reference value</td><td>External selection lsb</td></tr>
+<tr><td>01</td><td>Reference value</td><td>External selection msb</td></tr>
+<tr><td>02</td><td>DC brake</td><td>Ramp</td></tr>
+<tr><td>03</td><td>Coasting</td><td>No coasting</td></tr>
+<tr><td>04</td><td>Quick stop</td><td>Ramp</td></tr>
+<tr><td>05</td><td>Hold output frequency</td><td>Use ramp</td></tr>
+<tr><td>06</td><td>Ramp stop</td><td>Start</td></tr>
+<tr><td>07</td><td>No function</td><td>Reset</td></tr>
+<tr><td>08</td><td>No function</td><td>Jog</td></tr>
+<tr><td>09</td><td>Ramp 1</td><td>Ramp 2</td></tr>
+<tr><td>10</td><td>Data invalid</td><td>Data valid</td></tr>
+<tr><td>11</td><td>No function</td><td>Relay 01 active</td></tr>
+<tr><td>12</td><td>No function</td><td>Relay 04 active</td></tr>
+<tr><td>13</td><td>Parameter setup</td><td>Selection lsb</td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
 **Table 5: Control Word Bits -** (continued)
 
-|**Bit**|**Bit value=0**|**Bit value=1**|
-|---|---|---|
-|14|Parameter setup|Selection msb|
-|15|No function|Reverse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value=0</strong></th><th><strong>Bit value=1</strong></th></tr>
+<tr><td>14</td><td>Parameter setup</td><td>Selection msb</td></tr>
+<tr><td>15</td><td>No function</td><td>Reverse</td></tr>
+</table>
+</div>
 
 ### 4.4.2 Explanation of the Control Word Bits
 
@@ -256,12 +270,15 @@ Bits 00 and 01 are used for selecting between the 4 reference values, which are 
 
 **Table 6: Reference Values**
 
-|**Programmed reference value**|**Parameter number**|**Bit 01**|**Bit 02**|
-|---|---|---|---|
-|1|3-10 [0]|0|0|
-|2|3-10 [1]|0|1|
-|3|3-10 [2]|1|0|
-|4|3-10 [3]|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Programmed reference value</strong></th><th><strong>Parameter number</strong></th><th><strong>Bit 01</strong></th><th><strong>Bit 02</strong></th></tr>
+<tr><td>1</td><td>3-10 [0]</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>3-10 [1]</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>3-10 [2]</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>3-10 [3]</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 NOTE: In parameter 8-56 Preset Reference Select, select to define how bits 00/01 are linked with the corresponding function on the digital inputs.
 
@@ -357,12 +374,15 @@ Bits 13 and 14 are used for selecting between the 4 parameter setups according t
 
 **Table 7: Parameter Setups**
 
-|**Setup**|**Bit 13**|**Bit 13**|
-|---|---|---|
-|1|0|0|
-|2|1|0|
-|3|0|1|
-|4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Setup</strong></th><th><strong>Bit 13</strong></th><th><strong>Bit 13</strong></th></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>1</td><td>0</td></tr>
+<tr><td>3</td><td>0</td><td>1</td></tr>
+<tr><td>4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 Bit 15, No Function/Reverse
 
@@ -380,31 +400,37 @@ The status word is used to notify a master, for example, a PC, about the status 
 
 **Table 8: Status Word Bits**
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|00|Control not ready|Control ready|
-|01|Drive not ready|Drive ready|
-|02|Coasting|Enable|
-|03|No error|Trip|
-|04|No error|Error (no trip)|
-|05|Reserved|–|
-|06|No error|Trip lock|
-|07|No warning|Warning|
-|08|Speed ≠ reference|Speed = reference|
-|09|Local operation|Bus control|
-|10|Out of frequency limit|Frequency limit OK|
-|11|No operation|In operation|
-|12|Drive OK|Stopped, autostart|
-|13|Voltage OK|Voltage exceeded|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>00</td><td>Control not ready</td><td>Control ready</td></tr>
+<tr><td>01</td><td>Drive not ready</td><td>Drive ready</td></tr>
+<tr><td>02</td><td>Coasting</td><td>Enable</td></tr>
+<tr><td>03</td><td>No error</td><td>Trip</td></tr>
+<tr><td>04</td><td>No error</td><td>Error (no trip)</td></tr>
+<tr><td>05</td><td>Reserved</td><td>–</td></tr>
+<tr><td>06</td><td>No error</td><td>Trip lock</td></tr>
+<tr><td>07</td><td>No warning</td><td>Warning</td></tr>
+<tr><td>08</td><td>Speed ≠ reference</td><td>Speed = reference</td></tr>
+<tr><td>09</td><td>Local operation</td><td>Bus control</td></tr>
+<tr><td>10</td><td>Out of frequency limit</td><td>Frequency limit OK</td></tr>
+<tr><td>11</td><td>No operation</td><td>In operation</td></tr>
+<tr><td>12</td><td>Drive OK</td><td>Stopped, autostart</td></tr>
+<tr><td>13</td><td>Voltage OK</td><td>Voltage exceeded</td></tr>
+</table>
+</div>
 
 <span id="page-35"></span>
 
 **Table 8: Status Word Bits -** (continued)
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|14|Torque OK|Torque exceeded|
-|15|Thermal OK|Timer exceeded|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>14</td><td>Torque OK</td><td>Torque exceeded</td></tr>
+<tr><td>15</td><td>Thermal OK</td><td>Timer exceeded</td></tr>
+</table>
+</div>
 
 ### 4.4.4 Explanation of the Status Word Bits
 
@@ -514,17 +540,20 @@ Same meaning as bit 00, however, there is a supply of the power unit. The drive 
 
 **Table 9: Control Word Bits in Instances 20 and 21**
 
-|**Bit**|**Instance 20**||**Instance 21**||
-|---|---|---|---|---|
-||**Bit value=0**|**Bit value=1**|**Bit value=0**|**Bit value=1**|
-|00|Stop|Run|Fwd stop|Run fwd|
-|01|–|–|Stop|Run rev|
-|02|No function|Fault reset|No function|Fault reset|
-|03|–|–|–|–|
-|04|–|–|–|–|
-|05|–|–|–|Net ctrl|
-|06|–|–|–|Net ref|
-|07–15|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th colspan="2"><strong>Instance 20</strong></th><th colspan="2"><strong>Instance 21</strong></th></tr>
+<tr><td><strong>Bit value=0</strong></td><td><strong>Bit value=1</strong></td><td><strong>Bit value=0</strong></td><td><strong>Bit value=1</strong></td></tr>
+<tr><td>00</td><td>Stop</td><td>Run</td><td>Fwd stop</td><td>Run fwd</td></tr>
+<tr><td>01</td><td>–</td><td>–</td><td>Stop</td><td>Run rev</td></tr>
+<tr><td>02</td><td>No function</td><td>Fault reset</td><td>No function</td><td>Fault reset</td></tr>
+<tr><td>03</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>04</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>05</td><td>–</td><td>–</td><td>–</td><td>Net ctrl</td></tr>
+<tr><td>06</td><td>–</td><td>–</td><td>–</td><td>Net ref</td></tr>
+<tr><td>07–15</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 ### 4.5.2 Explanation of the Control Word Bits
 
@@ -582,18 +611,21 @@ NOTE: Bits 00 and 02 in instance 70 are identical to bits 00 and 02 in the more 
 
 **Table 10: Status Word Bits in Instances 20 and 21**
 
-|**Bit**|**Instance 70**||**Instance 71**||
-|---|---|---|---|---|
-||**Bit value=0**|**Bit value=1**|**Bit value=0**|**Bit value=1**|
-|00|No fault|Fault|No fault|Fault|
-|01|–|–|No warning|Warning|
-|02|–|Running 1 fwd|–|Running 1 fwd|
-|03|–|–|–|Running 2 rev|
-|04|–|–|–|Ready|
-|05|–|–|–|Ctrl from net|
-|06|–|–|–|Ref. from net|
-|07|–|–|–|At reference|
-|08–15|–|–|State attribute||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Bit</strong></th><th colspan="2"><strong>Instance 70</strong></th><th colspan="2"><strong>Instance 71</strong></th></tr>
+<tr><td><strong>Bit value=0</strong></td><td><strong>Bit value=1</strong></td><td><strong>Bit value=0</strong></td><td><strong>Bit value=1</strong></td></tr>
+<tr><td>00</td><td>No fault</td><td>Fault</td><td>No fault</td><td>Fault</td></tr>
+<tr><td>01</td><td>–</td><td>–</td><td>No warning</td><td>Warning</td></tr>
+<tr><td>02</td><td>–</td><td>Running 1 fwd</td><td>–</td><td>Running 1 fwd</td></tr>
+<tr><td>03</td><td>–</td><td>–</td><td>–</td><td>Running 2 rev</td></tr>
+<tr><td>04</td><td>–</td><td>–</td><td>–</td><td>Ready</td></tr>
+<tr><td>05</td><td>–</td><td>–</td><td>–</td><td>Ctrl from net</td></tr>
+<tr><td>06</td><td>–</td><td>–</td><td>–</td><td>Ref. from net</td></tr>
+<tr><td>07</td><td>–</td><td>–</td><td>–</td><td>At reference</td></tr>
+<tr><td>08–15</td><td>–</td><td>–</td><td colspan="2">State attribute</td></tr>
+</table>
+</div>
 
 ### 4.5.4 Explanation of the Status Word Bits
 
@@ -655,16 +687,19 @@ These bits show the state attribute of the drive as indicated in following table
 
 **Table 11: State Attribute of the Drive**
 
-|**Bit**|**Meaning**|
-|---|---|
-|8|Not used|
-|9|Start up|
-|10|Not ready|
-|11|Ready|
-|12|Enabled|
-|13|Stopping|
-|14|Fault stop|
-|15|Faulted|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Meaning</strong></th></tr>
+<tr><td>8</td><td>Not used</td></tr>
+<tr><td>9</td><td>Start up</td></tr>
+<tr><td>10</td><td>Not ready</td></tr>
+<tr><td>11</td><td>Ready</td></tr>
+<tr><td>12</td><td>Enabled</td></tr>
+<tr><td>13</td><td>Stopping</td></tr>
+<tr><td>14</td><td>Fault stop</td></tr>
+<tr><td>15</td><td>Faulted</td></tr>
+</table>
+</div>
 
 For more details of the actual output speed, see 4.6.2 <u>Bus Speed Reference Value under Instances 20/70 and 21/71.</u>
 

@@ -326,11 +326,14 @@ En fonction de la tension et de la longueur du câble, un filtre ou une isolatio
 
 **Tableau 70: Protection recommandée pour l’enroulement du moteur**
 
-|**Tension (V)**|**Longueur de câble (m [pi])**|**Protection**|
-|---|---|---|
-|500-600|<150 (492)|Isolation et filtre dU/dt|
-|>600|<150 (492)|Isolation et filtre dU/dt|
-|>600|>150 (492)|Isolation|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension (V)</strong></th><th><strong>Longueur de câble (m [pi])</strong></th><th><strong>Protection</strong></th></tr>
+<tr><td>500-600</td><td>&lt;150 (492)</td><td>Isolation et filtre dU/dt</td></tr>
+<tr><td>&gt;600</td><td>&lt;150 (492)</td><td>Isolation et filtre dU/dt</td></tr>
+<tr><td>&gt;600</td><td>&gt;150 (492)</td><td>Isolation</td></tr>
+</table>
+</div>
 
 <span id="page-162"></span>
 
@@ -428,38 +431,47 @@ Les raccordements doivent être serrés au couple correct. Voir le <u>Tableau 71
 
 **Tableau 71: Exigences de couple pour les châssis IP20/UL type ouvert**
 
-|**Châssis**|**Réseau/moteur [Nm (po-lb)]**|**CC/frein [Nm (po-lb)]**|**Mise à la terre [Nm (po-lb)]**|
-|---|---|---|---|
-|FA02|0,7 (6,2)|0,7 (6,2)|2-3 (17,7-26,5)|
-|FA03|0,7 (6,2)|0,7 (6,2)|2-3 (17,7-26,5)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Réseau/moteur [Nm (po-lb)]</strong></th><th><strong>CC/frein [Nm (po-lb)]</strong></th><th><strong>Mise à la terre [Nm (po-lb)]</strong></th></tr>
+<tr><td>FA02</td><td>0,7 (6,2)</td><td>0,7 (6,2)</td><td>2-3 (17,7-26,5)</td></tr>
+<tr><td>FA03</td><td>0,7 (6,2)</td><td>0,7 (6,2)</td><td>2-3 (17,7-26,5)</td></tr>
+</table>
+</div>
 
 <span id="page-164"></span>
 
 **Tableau 71: Exigences de couple pour les châssis IP20/UL type ouvert - (suite)**
 
-|**Châssis**|**Réseau/moteur [Nm (po-lb)]**|**CC/frein [Nm (po-lb)]**|**Mise à la terre [Nm (po-lb)]**|
-|---|---|---|---|
-|FA04|1,2-1,5 (10,6-13,3)|1,2-1,5 (10,6-13,3)|2-3 (17,7-26,5)|
-|FA05|2,0-2,5 (17,7-22,1)|2,0-2,5 (17,7-22,1)|2-3 (17,7-26,5)|
-|FA06|14 (124)|14 (124)|2-3 (17,7-26,5)|
-|FA07|14 (124)|14 (124)|2-3 (17,7-26,5)|
-|FA08|20 (177)|14 (124)|2-3 (17,7-26,5)|
-|FA09|19 (168)|19 (168)|9,6 (84)|
-|FA10|19 (168)|19 (168)|19 (168)|
-|FA11|19 (168)/35 (310)|19 (168)|9,6 (84)/19 (168)|
-|FA12|19 (168)/35 (310)|19 (168)|9,6 (84)/19 (168)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Réseau/moteur [Nm (po-lb)]</strong></th><th><strong>CC/frein [Nm (po-lb)]</strong></th><th><strong>Mise à la terre [Nm (po-lb)]</strong></th></tr>
+<tr><td>FA04</td><td>1,2-1,5 (10,6-13,3)</td><td>1,2-1,5 (10,6-13,3)</td><td>2-3 (17,7-26,5)</td></tr>
+<tr><td>FA05</td><td>2,0-2,5 (17,7-22,1)</td><td>2,0-2,5 (17,7-22,1)</td><td>2-3 (17,7-26,5)</td></tr>
+<tr><td>FA06</td><td>14 (124)</td><td>14 (124)</td><td>2-3 (17,7-26,5)</td></tr>
+<tr><td>FA07</td><td>14 (124)</td><td>14 (124)</td><td>2-3 (17,7-26,5)</td></tr>
+<tr><td>FA08</td><td>20 (177)</td><td>14 (124)</td><td>2-3 (17,7-26,5)</td></tr>
+<tr><td>FA09</td><td>19 (168)</td><td>19 (168)</td><td>9,6 (84)</td></tr>
+<tr><td>FA10</td><td>19 (168)</td><td>19 (168)</td><td>19 (168)</td></tr>
+<tr><td>FA11</td><td>19 (168)/35 (310)</td><td>19 (168)</td><td>9,6 (84)/19 (168)</td></tr>
+<tr><td>FA12</td><td>19 (168)/35 (310)</td><td>19 (168)</td><td>9,6 (84)/19 (168)</td></tr>
+</table>
+</div>
 
 **Tableau 72: Exigences de couple pour les châssis IP21/UL type 1**
 
-|**Châssis**|**Réseau/moteur [Nm (po-lb)]**|**CC/frein [Nm (po-lb)]**|**Mise à la terre [Nm (po-lb)]**|
-|---|---|---|---|
-|FK06|14 (124)|14 (124)|2-3 (17,7-26,5)|
-|FK07|14 (124)|14 (124)|2-3 (17,7-26,5)|
-|FK08|20 (177)|14 (124)|2-3 (17,7-26,5)|
-|FK09<sup>(1)</sup>|19 (168)|19 (168)|9,6 (84)|
-|FK10<sup>(2)</sup>|19 (168)|19 (168)|9,6 (84)|
-|FK11|19 (168)/35 (310)|19 (168)|19 (168)|
-|FK12|19 (168)/35 (310)|19 (168)|19 (168)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Réseau/moteur [Nm (po-lb)]</strong></th><th><strong>CC/frein [Nm (po-lb)]</strong></th><th><strong>Mise à la terre [Nm (po-lb)]</strong></th></tr>
+<tr><td>FK06</td><td>14 (124)</td><td>14 (124)</td><td>2-3 (17,7-26,5)</td></tr>
+<tr><td>FK07</td><td>14 (124)</td><td>14 (124)</td><td>2-3 (17,7-26,5)</td></tr>
+<tr><td>FK08</td><td>20 (177)</td><td>14 (124)</td><td>2-3 (17,7-26,5)</td></tr>
+<tr><td>FK09<sup>(1)</sup></td><td>19 (168)</td><td>19 (168)</td><td>9,6 (84)</td></tr>
+<tr><td>FK10<sup>(2)</sup></td><td>19 (168)</td><td>19 (168)</td><td>9,6 (84)</td></tr>
+<tr><td>FK11</td><td>19 (168)/35 (310)</td><td>19 (168)</td><td>19 (168)</td></tr>
+<tr><td>FK12</td><td>19 (168)/35 (310)</td><td>19 (168)</td><td>19 (168)</td></tr>
+</table>
+</div>
 
 _1) S’applique aux modèles FK09a et FK09c._
 
@@ -467,12 +479,15 @@ _2) S’applique aux modèles FK10a et FK10c._
 
 **Tableau 73: Exigences de couple pour les châssis IP54/IP55/UL type 12**
 
-|**Châssis**|**Réseau/moteur [Nm (po-lb)]**|**CC/frein [Nm (po-lb)]**|**Mise à la terre [Nm (po-lb)]**|
-|---|---|---|---|
-|FB09|19 (168)|19 (168)|9,6 (84)|
-|FB10|19 (168)|19 (168)|9,6 (84)|
-|FB11|19 (168)/35 (310)|19 (168)|19 (168)|
-|FB12|19 (168)/35 (310)|19 (168)|19 (168)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Réseau/moteur [Nm (po-lb)]</strong></th><th><strong>CC/frein [Nm (po-lb)]</strong></th><th><strong>Mise à la terre [Nm (po-lb)]</strong></th></tr>
+<tr><td>FB09</td><td>19 (168)</td><td>19 (168)</td><td>9,6 (84)</td></tr>
+<tr><td>FB10</td><td>19 (168)</td><td>19 (168)</td><td>9,6 (84)</td></tr>
+<tr><td>FB11</td><td>19 (168)/35 (310)</td><td>19 (168)</td><td>19 (168)</td></tr>
+<tr><td>FB12</td><td>19 (168)/35 (310)</td><td>19 (168)</td><td>19 (168)</td></tr>
+</table>
+</div>
 
 ## 11.6 Connexions des câbles de commande
 
@@ -503,15 +518,18 @@ Les raccordements de commande dans les variateurs iC7-Automation sont disponible
 
 **Tableau 75: Connecteurs E/S**
 
-|**Emplacement**|**Nom de connecteur**|**Fonction**|**Couleur**|
-|---|---|---|---|
-|Carte de commande|X31|Connecteur de sécurité fonctionnelle|Jaune|
-||X32|Connecteur de sécurité fonctionnelle|Jaune|
-||X61|Alimentation externe 24 V|Gris|
-|E/S de base (+BDBA)|X11|Connecteur E/S digitale|Gris|
-||X12|Connecteur E/S analogique|Gris|
-||X101|Relais 1|Noir|
-||X102|Relais 2|Noir|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Emplacement</strong></th><th><strong>Nom de connecteur</strong></th><th><strong>Fonction</strong></th><th><strong>Couleur</strong></th></tr>
+<tr><td rowspan="3">Carte de commande</td><td>X31</td><td>Connecteur de sécurité fonctionnelle</td><td>Jaune</td></tr>
+<tr><td>X32</td><td>Connecteur de sécurité fonctionnelle</td><td>Jaune</td></tr>
+<tr><td>X61</td><td>Alimentation externe 24 V</td><td>Gris</td></tr>
+<tr><td rowspan="4">E/S de base (+BDBA)</td><td>X11</td><td>Connecteur E/S digitale</td><td>Gris</td></tr>
+<tr><td>X12</td><td>Connecteur E/S analogique</td><td>Gris</td></tr>
+<tr><td>X101</td><td>Relais 1</td><td>Noir</td></tr>
+<tr><td>X102</td><td>Relais 2</td><td>Noir</td></tr>
+</table>
+</div>
 
 Les variateurs de fréquence peuvent être équipés d’une à quatre options d’extension fonctionnelle. Le nombre d’options dépend du châssis. Pour plus d’informations sur le nombre d’emplacements d’option dans chaque châssis, voir 7.3.1 <u>Vue d’ensemble.</u>
 
@@ -527,15 +545,16 @@ Si **STO, non évolutif** (+BEF1) a été sélectionné, la carte de commande ne
 
 **Tableau 76: Fonctions d’E/S de sécurité fonctionnelle**
 
-|**X31**|||**X32**|||
-|---|---|---|---|---|---|
-|**Borne**|**Nom de la borne**|**Fonction**|**Borne**|**Nom de la borne**|**Fonction**|
-|41|24 V|+ Sortie 24 V CC|45|GND|0 V/GND|
-|42|S.INA+|+ Entrée de sécurité|46|S.INA-|– Entrée de sécurité|
-|||canal A|||canal A|
-|43|S.INB+|+ Entrée de sécurité|47|S.INB-|– Entrée de sécurité|
-|||canal B|||canal B|
-|44|S.FB+|+ Retour STO|48|S.FB-|– Retour STO|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>X31</strong></th><th colspan="3"><strong>X32</strong></th></tr>
+<tr><td><strong>Borne</strong></td><td><strong>Nom de la borne</strong></td><td><strong>Fonction</strong></td><td><strong>Borne</strong></td><td><strong>Nom de la borne</strong></td><td><strong>Fonction</strong></td></tr>
+<tr><td>41</td><td>24 V</td><td>+ Sortie 24 V CC</td><td>45</td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>42</td><td>S.INA+</td><td>+ Entrée de sécurité canal A</td><td>46</td><td>S.INA-</td><td>– Entrée de sécurité canal A</td></tr>
+<tr><td>43</td><td>S.INB+</td><td>+ Entrée de sécurité canal B</td><td>47</td><td>S.INB-</td><td>– Entrée de sécurité canal B</td></tr>
+<tr><td>44</td><td>S.FB+</td><td>+ Retour STO</td><td>48</td><td>S.FB-</td><td>– Retour STO</td></tr>
+</table>
+</div>
 
 ### 11.6.3 Alimentation externe 24 V (X61)
 
@@ -543,10 +562,13 @@ Le variateur offre la possibilité de connecter une alimentation externe 24 V CC
 
 **Tableau 77: Externe 24 V (X61)**
 
-|**Borne**|**Fonction**|
-|---|---|
-|61|Alimentation externe +24 V|
-|62|GND|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>61</td><td>Alimentation externe +24 V</td></tr>
+<tr><td>62</td><td>GND</td></tr>
+</table>
+</div>
 
 <span id="page-167"></span>
 
@@ -560,30 +582,36 @@ Le connecteur X12 prend en charge les E/S analogiques et les capteurs de tempér
 
 **Tableau 78: Connecteur E/S X11 : E/S impulsions et digitale**
 
-|**Numéro de borne**|**Nom de la borne**<sup>(1)</sup>|**Fonction**|
-|---|---|---|
-|11|–|+24 V|
-|12|–|+24 V|
-|13|T13|Entrée digitale 1|
-|14|T14|Entrée digitale 2|
-|15|T15|Entrée digitale/Sortie digitale 1|
-|16|T16|Entrée digitale/Sortie digitale 2 (prend également en charge une<br>sortie impulsions ou une entrée impulsions)|
-|17|T17|Entrée digitale 3 (prend également en charge l’entrée codeur A)|
-|18|T18|Entrée digitale 4 (prend également en charge l’entrée codeur B)|
-|19|–|GND|
-|20|–|GND|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de borne</strong></th><th><strong>Nom de la borne</strong> <sup>(1)</sup></th><th><strong>Fonction</strong></th></tr>
+<tr><td>11</td><td>–</td><td>+24 V</td></tr>
+<tr><td>12</td><td>–</td><td>+24 V</td></tr>
+<tr><td>13</td><td>T13</td><td>Entrée digitale 1</td></tr>
+<tr><td>14</td><td>T14</td><td>Entrée digitale 2</td></tr>
+<tr><td>15</td><td>T15</td><td>Entrée digitale/Sortie digitale 1</td></tr>
+<tr><td>16</td><td>T16</td><td>Entrée digitale/Sortie digitale 2 (prend également en charge une sortie impulsions ou une entrée impulsions)</td></tr>
+<tr><td>17</td><td>T17</td><td>Entrée digitale 3 (prend également en charge l’entrée codeur A)</td></tr>
+<tr><td>18</td><td>T18</td><td>Entrée digitale 4 (prend également en charge l’entrée codeur B)</td></tr>
+<tr><td>19</td><td>–</td><td>GND</td></tr>
+<tr><td>20</td><td>–</td><td>GND</td></tr>
+</table>
+</div>
 
 _1) Le nom de la borne est utilisée dans l’application logicielle pour identifier la borne._
 
 **Tableau 79: Connecteur E/S X12 : E/S analogiques**
 
-|**Numéro de borne**|**Nom de la borne**|**Fonction**|
-|---|---|---|
-|31|T31|Sortie analogique (0-10 V, 0/4-20 mA)|
-|32|–|Référence +10 V|
-|33|T33|Entrée analogique 1 (±10 V, 0/4-20 mA)|
-|34|T34|Entrée analogique 2 (±10 V, 0/4-20 mA)|
-|35|–|GND|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de borne</strong></th><th><strong>Nom de la borne</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>31</td><td>T31</td><td>Sortie analogique (0-10 V, 0/4-20 mA)</td></tr>
+<tr><td>32</td><td>–</td><td>Référence +10 V</td></tr>
+<tr><td>33</td><td>T33</td><td>Entrée analogique 1 (±10 V, 0/4-20 mA)</td></tr>
+<tr><td>34</td><td>T34</td><td>Entrée analogique 2 (±10 V, 0/4-20 mA)</td></tr>
+<tr><td>35</td><td>–</td><td>GND</td></tr>
+</table>
+</div>
 
 **ATTENTION**
 
@@ -605,12 +633,15 @@ La carte d’E/S de base comporte deux relais. Chaque relais est isolé galvaniq
 
 **Tableau 80: Fonctions des connecteurs X101 et X102**
 
-|**Borne X101**<br>**(Nom de la borne : T2)**<sup>(1)</sup> <sup>(1)</sup>||**Borne X102**<br>**(Nom de la borne : T5)**<sup>(1)</sup>||
-|---|---|---|---|
-|**Numérotation**|**Fonction**|**Numéro**|**Fonction**|
-|1|Commun|4|Commun|
-|2|Normalement ouvert (NO)|5|Normalement ouvert (NO)|
-|3|Normalement fermé (NF)|6|Normalement fermé (NF)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Borne X101</strong><br><strong>(Nom de la borne : T2)</strong><sup>(1) (1)</sup></th><th colspan="2"><strong>Borne X102</strong><br><strong>(Nom de la borne : T5)</strong><sup>(1)</sup></th></tr>
+<tr><td><strong>Numérotation</strong></td><td><strong>Fonction</strong></td><td><strong>Numéro</strong></td><td><strong>Fonction</strong></td></tr>
+<tr><td>1</td><td>Commun</td><td>4</td><td>Commun</td></tr>
+<tr><td>2</td><td>Normalement ouvert (NO)</td><td>5</td><td>Normalement ouvert (NO)</td></tr>
+<tr><td>3</td><td>Normalement fermé (NF)</td><td>6</td><td>Normalement fermé (NF)</td></tr>
+</table>
+</div>
 
 _1) Le nom de la borne est utilisée dans l’application logicielle pour identifier la borne._
 
@@ -698,20 +729,22 @@ L’ajout d’options supplémentaires augmente la profondeur du variateur de fr
 
 **Tableau 81: Nombre d’options disponibles pour différents châssis**
 
-|**Châssis**||**Nb. d’options**|**Emplacement**|**Emplacement**|**Emplacement**|**Emplacement**|**Emplacement**|
-|---|---|---|---|---|---|---|---|
-||||**A**|**B**|**C**|**D**|**E**|
-|IP20/UL type|FA02a|1|O|–|–|–|–|
-|ouvert|FA02b|2|O|O|–|–|–|
-||FA03a|1|O|–|–|–|–|
-||FA03b|3|O|O|O|–|–|
-||FA04a|1|O|–|–|–|–|
-||FA04b|3|O|O|O|–|–|
-||FA05a|1|O|–|–|–|–|
-||FA05b|4|O|O|O|O|–|
-||FA06-FA12|4|O|–|O|O|O|
-|IP21/UL type 1|FK06-FK12|4|O|–|O|O|O|
-|IP54/IP55/UL<br>type 12|FB09-FB12|4|O|–|O|O|O|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Châssis</strong></th><th><strong>Nb. d’options</strong></th><th><strong>Emplacement A</strong></th><th><strong>Emplacement B</strong></th><th><strong>Emplacement C</strong></th><th><strong>Emplacement D</strong></th><th><strong>Emplacement E</strong></th></tr>
+<tr><td rowspan="9">IP20/UL type ouvert</td><td>FA02a</td><td>1</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FA02b</td><td>2</td><td>O</td><td>O</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FA03a</td><td>1</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FA03b</td><td>3</td><td>O</td><td>O</td><td>O</td><td>–</td><td>–</td></tr>
+<tr><td>FA04a</td><td>1</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FA04b</td><td>3</td><td>O</td><td>O</td><td>O</td><td>–</td><td>–</td></tr>
+<tr><td>FA05a</td><td>1</td><td>O</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FA05b</td><td>4</td><td>O</td><td>O</td><td>O</td><td>O</td><td>–</td></tr>
+<tr><td>FA06-FA12</td><td>4</td><td>O</td><td>–</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>IP21/UL type 1</td><td>FK06-FK12</td><td>4</td><td>O</td><td>–</td><td>O</td><td>O</td><td>O</td></tr>
+<tr><td>IP54/IP55/UL type 12</td><td>FB09-FB12</td><td>4</td><td>O</td><td>–</td><td>O</td><td>O</td><td>O</td></tr>
+</table>
+</div>
 
 <span id="page-172"></span>
 
@@ -743,36 +776,39 @@ Les connexions s’effectuent en enfonçant un fil solide dans le connecteur. En
 
 **Tableau 82: Dimensionnement des câbles pour les connecteurs X31, X32**
 
-|**Type de fil**|**Section [mm**<sup>**2**</sup>**(AWG)]**|**Longueur de dénudage [mm (po)]**|
-|---|---|---|
-|Solide|0,2-1,5 (24-16)|10 (0,4)|
-|Flexible|0,2-1,5 (24-16)|10 (0,4)|
-|Flexible avec embout sans manchon en|0,5-1,5 (20-16)|10 (0,4)|
-|plastique|||
-|Flexible avec embout et manchon en plas-|0,5 (24)|10 (0,4)|
-|tique|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de fil</strong></th><th><strong>Section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Longueur de dénudage [mm (po)]</strong></th></tr>
+<tr><td>Solide</td><td>0,2-1,5 (24-16)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible</td><td>0,2-1,5 (24-16)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible avec embout sans manchon en plastique</td><td>0,5-1,5 (20-16)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible avec embout et manchon en plas-tique</td><td>0,5 (24)</td><td>10 (0,4)</td></tr>
+</table>
+</div>
 
 **Tableau 83: Dimensionnement des câbles pour les connecteurs X11, X12, X61**
 
-|**Type de fil**|**Section [mm**<sup>**2**</sup>**(AWG)]**|**Longueur de dénudage [mm (po)]**|
-|---|---|---|
-|Solide|0,2-2,5 (24-14)|10 (0,4)|
-|Flexible|0,2-2,5 (24-14)|10 (0,4)|
-|Flexible avec embout sans manchon en|0,5-2,5 (20-14)|10 (0,4)|
-|plastique|||
-|Flexible sans embout avec manchon en|0,5-1 (20-17)|10 (0,4)|
-|plastique|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de fil</strong></th><th><strong>Section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Longueur de dénudage [mm (po)]</strong></th></tr>
+<tr><td>Solide</td><td>0,2-2,5 (24-14)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible</td><td>0,2-2,5 (24-14)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible avec embout sans manchon en plastique</td><td>0,5-2,5 (20-14)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible sans embout avec manchon en plastique</td><td>0,5-1 (20-17)</td><td>10 (0,4)</td></tr>
+</table>
+</div>
 
 **Tableau 84: Dimensionnement des câbles pour les connecteurs X101, X102**
 
-|**Type de fil**|**Section [mm**<sup>**2**</sup>**(AWG)]**|**Longueur de dénudage [mm (po)]**|
-|---|---|---|
-|Solide|0,2-2,5 (24-14)|10 (0,4)|
-|Flexible|0,2-2,5 (24-14)|10 (0,4)|
-|Flexible avec embout sans manchon en|0,25-2,5 (24-14)|10 (0,4)|
-|plastique|||
-|Flexible sans embout avec manchon en|0,25-2,5 (24-14)|10 (0,4)|
-|plastique|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de fil</strong></th><th><strong>Section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Longueur de dénudage [mm (po)]</strong></th></tr>
+<tr><td>Solide</td><td>0,2-2,5 (24-14)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible</td><td>0,2-2,5 (24-14)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible avec embout sans manchon en plastique</td><td>0,25-2,5 (24-14)</td><td>10 (0,4)</td></tr>
+<tr><td>Flexible sans embout avec manchon en plastique</td><td>0,25-2,5 (24-14)</td><td>10 (0,4)</td></tr>
+</table>
+</div>
 
 ### 11.6.11 Raccordement du blindage de câble
 

@@ -30,47 +30,56 @@ Le code du modèle dans l’exemple contient les éléments suivants :
 
 **Tableau 85: Exemple de code du modèle final**
 
-|**Code du modèle**|**Fonction**|
-|---|---|
-|iC7-60|Groupe de produits : iC7-60|
-|FA|Catégorie de produits : Var. fréq., refroid. air|
-|3N|Type de produit : 3~ (alimentation triphasée)|
-|05|Tension réseau : 380-500 V CA|
-|43A0|Courant nominal : 43 A|
-|E20|Classe de protection : IP20/UL type ouvert|
-|F1|Catégorie CEM : Catégories C1 et C2 (filtre CEM intégré)|
-|+ACBC|Hacheur de freinage intégré|
-|+ALDC|Bornes CC|
-|+BAPR|Interface comm., X1/X2 : Carte de commande avec PROFINET RT OS7PR|
-|+BDBA|E/S standard : 4xDI, 2xDI/O, 2xAI, 1xAO, 2xRO|
-|+BEF1|Safe Torque Off, non évolutif|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>iC7-60</td><td>Groupe de produits : iC7-60</td></tr>
+<tr><td>FA</td><td>Catégorie de produits : Var. fréq., refroid. air</td></tr>
+<tr><td>3N</td><td>Type de produit : 3~ (alimentation triphasée)</td></tr>
+<tr><td>05</td><td>Tension réseau : 380-500 V CA</td></tr>
+<tr><td>43A0</td><td>Courant nominal : 43 A</td></tr>
+<tr><td>E20</td><td>Classe de protection : IP20/UL type ouvert</td></tr>
+<tr><td>F1</td><td>Catégorie CEM : Catégories C1 et C2 (filtre CEM intégré)</td></tr>
+<tr><td>+ACBC</td><td>Hacheur de freinage intégré</td></tr>
+<tr><td>+ALDC</td><td>Bornes CC</td></tr>
+<tr><td>+BAPR</td><td>Interface comm., X1/X2 : Carte de commande avec PROFINET RT OS7PR</td></tr>
+<tr><td>+BDBA</td><td>E/S standard : 4xDI, 2xDI/O, 2xAI, 1xAO, 2xRO</td></tr>
+<tr><td>+BEF1</td><td>Safe Torque Off, non évolutif</td></tr>
+</table>
+</div>
 
 <span id="page-177"></span>
 
 **Tableau 85: Exemple de code du modèle final - (suite)**
 
-|**Code du modèle**|**Fonction**|
-|---|---|
-|+BF20|Control Panel 2.8 OPX20|
-|+CAC0|General Purpose I/O OC7C0 à l’emplacement A|
-|+CBR0|Relay Option OC7R0 à l’emplacement B|
-|+CCT0|Temperature Measurement OC7T0 à l’emplacement C|
-|+DAAU|iC7-Automation|
-|+DD11|Application Motion ajoutée à l’application logicielle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code du modèle</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>+BF20</td><td>Control Panel 2.8 OPX20</td></tr>
+<tr><td>+CAC0</td><td>General Purpose I/O OC7C0 à l’emplacement A</td></tr>
+<tr><td>+CBR0</td><td>Relay Option OC7R0 à l’emplacement B</td></tr>
+<tr><td>+CCT0</td><td>Temperature Measurement OC7T0 à l’emplacement C</td></tr>
+<tr><td>+DAAU</td><td>iC7-Automation</td></tr>
+<tr><td>+DD11</td><td>Application Motion ajoutée à l’application logicielle</td></tr>
+</table>
+</div>
 
 Le code du modèle se compose d’une section obligatoire qui décrit le matériel électrique de base (22 caractères), et d’une section qui indique d’autres catégories de fonctionnalités (identifiée comme « code plus »). Les sélections dans la partie obligatoire du code du modèle ont des positions fixes.
 
 **Tableau 86: Éléments obligatoires dans le code du modèle**
 
-|**Position**|**Exemple**|**Fonction**|
-|---|---|---|
-|1-6|iC7-60|Groupe de produits|
-|7-8|FA|Catégorie de produits|
-|9-10|3N|Type de produit|
-|11-12|05|Tension réseau|
-|14-17|43A0|Courant nominal|
-|18-20|E20|Classe de protection|
-|21-22|F1|Catégorie CEM|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Position</strong></th><th><strong>Exemple</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>1-6</td><td>iC7-60</td><td>Groupe de produits</td></tr>
+<tr><td>7-8</td><td>FA</td><td>Catégorie de produits</td></tr>
+<tr><td>9-10</td><td>3N</td><td>Type de produit</td></tr>
+<tr><td>11-12</td><td>05</td><td>Tension réseau</td></tr>
+<tr><td>14-17</td><td>43A0</td><td>Courant nominal</td></tr>
+<tr><td>18-20</td><td>E20</td><td>Classe de protection</td></tr>
+<tr><td>21-22</td><td>F1</td><td>Catégorie CEM</td></tr>
+</table>
+</div>
 
 D’autres sélections sont indiquées sous forme de chaînes de caractères fixes avec un signe plus (+) comme séparateur entre chaque chaîne spécifique à une fonctionnalité. Les deux premiers caractères après le signe plus indiquent le groupe de fonctionnalités, et les caractères restants indiquent la sélection. Une fois configurés, les codes sont classés par ordre alphabétique. Une sélection standard est définie pour les produits et indiquée dans ce guide en **gras** , mais n’est pas indiquée dans le code du modèle. Ce n’est que si une autre sélection est effectuée qu’elle s’affiche dans le code du modèle.
 
@@ -78,13 +87,16 @@ Les groupes de catégories de caractéristiques sont présentés dans le <u>Tabl
 
 **Tableau 87: Groupes de codes plus dans le code du modèle**
 
-|**Groupe de code plus**|**Description**|
-|---|---|
-|+Axxx|Fonctionnalités de matériel électrique en option|
-|+Bxxx|Matériel de commande|
-|+Cxxx|Options de commande|
-|+Dxxx|Application logicielle et fonctionnalités supplémentaires|
-|+Exxx|Réglages personnalisés (pour référence uniquement)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Groupe de code plus</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>+Axxx</td><td>Fonctionnalités de matériel électrique en option</td></tr>
+<tr><td>+Bxxx</td><td>Matériel de commande</td></tr>
+<tr><td>+Cxxx</td><td>Options de commande</td></tr>
+<tr><td>+Dxxx</td><td>Application logicielle et fonctionnalités supplémentaires</td></tr>
+<tr><td>+Exxx</td><td>Réglages personnalisés (pour référence uniquement)</td></tr>
+</table>
+</div>
 
 Pour plus d’informations sur les dépendances générales dans les groupes de code plus de code du modèle, consulter les sections dédiées à chaque groupe de code plus. Dans les sections décrivant chacun des groupes de codes plus, les symboles suivants sont utilisés pour indiquer la disponibilité :
 
@@ -104,18 +116,20 @@ Lors de la commande d’un variateur, une sélection doit être effectuée pour 
 
 **Tableau 88: Éléments de matériel électrique obligatoires pour les variateurs IP20/UL type ouvert (FA02-FA12)**
 
-|**Élément**|**Code**|**Description**|**FA02-FA05**|**FA06-FA08**|**FA09-FA12**|
-|---|---|---|---|---|---|
-|Groupe de produits|iC7-60|iC7-60|X|X|X|
-|Catégorie de pro-<br>duits|FA|Variateur de fré-<br>quence, refroidi par<br>air|X|X|X|
-|Type de produit|3N|3~ (triphasé)|X|X|X|
-|Tension réseau<sup>(1)(1)</sup>|05|380-500 V CA|X|X|X|
-|Courant nominal<sup>(1)</sup>|01A3-1260|Puissance nominale|Voir8.2.2<br>Valeurs|nominales pour les variateurs de fréquence avec||
-|||du variateur en am-<br>pères.|une tension d’ali|mentation de 380-500 V<br>.||
-|Classe de protection|E20|IP20/UL type ouvert|X|X|X|
-|Catégorie CEM<sup>(2)(2)</sup>|F1|Catégories C1 et C2|X|X|–|
-||F2|Catégorie C2|X|X|X|
-||F3|Catégorie C3|X|X|X|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Élément</strong></th><th><strong>Code</strong></th><th><strong>Description</strong></th><th><strong>FA02-FA05</strong></th><th><strong>FA06-FA08</strong></th><th><strong>FA09-FA12</strong></th></tr>
+<tr><td>Groupe de produits</td><td>iC7-60</td><td>iC7-60</td><td>X</td><td>X</td><td>X</td></tr>
+<tr><td>Catégorie de pro-duits</td><td>FA</td><td>Variateur de fré-quence, refroidi par air</td><td>X</td><td>X</td><td>X</td></tr>
+<tr><td>Type de produit</td><td>3N</td><td>3~ (triphasé)</td><td>X</td><td>X</td><td>X</td></tr>
+<tr><td>Tension réseau<sup>(1)(1)</sup></td><td>05</td><td>380-500 V CA</td><td>X</td><td>X</td><td>X</td></tr>
+<tr><td>Courant nominal<sup>(1)</sup></td><td>01A3-1260</td><td>Puissance nominale du variateur en am-pères.</td><td colspan="3">Voir 8.2.2 Valeurs nominales pour les variateurs de fréquence avec une tension d’alimentation de 380-500 V.</td></tr>
+<tr><td>Classe de protection</td><td>E20</td><td>IP20/UL type ouvert</td><td>X</td><td>X</td><td>X</td></tr>
+<tr><td rowspan="3">Catégorie CEM<sup>(2)(2)</sup></td><td>F1</td><td>Catégories C1 et C2</td><td>X</td><td>X</td><td>–</td></tr>
+<tr><td>F2</td><td>Catégorie C2</td><td>X</td><td>X</td><td>X</td></tr>
+<tr><td>F3</td><td>Catégorie C3</td><td>X</td><td>X</td><td>X</td></tr>
+</table>
+</div>
 
 _1) Les codes de tension réseau et de courant nominal forment le code produit utilisé pour identifier un châssis, par exemple, sur l’étiquette du produit et dans les spécifications techniques de ce guide._
 
@@ -123,17 +137,20 @@ _2) Pour plus d’informations sur le niveau de conformité et les longueurs de 
 
 **Tableau 89: Éléments de matériel électrique obligatoires pour les variateurs IP21/UL type 1 (FK06-FK12)**
 
-|**Élément**|**Code**|**Description**|**FK06-FK08**|**FK09-FK12**|
-|---|---|---|---|---|
-|Groupe de produits|iC7-60|iC7-60|X|X|
-|Catégorie de produits|FA|Variateur de fréquence,<br>refroidi par air|X|X|
-|Type de produit|3N|3~ (triphasé)|X|X|
-|Tension réseau<sup>(1)(1)</sup>|05|380-500 V CA|X|X|
-|Courant nominal<sup>(1)</sup>|01A3-1260|Puissance nominale du<br>variateur en ampères.|Voir8.2.2<br>Valeurs no<br>de fréquence avec u<br>380-500 V<br>.|minales pour les variateurs<br>ne tension d’alimentation de|
-|Classe de protection|E21|IP21/UL type 1|X|X|
-|Catégorie CEM<sup>(2)(2)</sup>|F1|Catégories C1 et C2|X|–|
-||F2|Catégorie C2|X|X|
-||F3|Catégorie C3|X|X|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Élément</strong></th><th><strong>Code</strong></th><th><strong>Description</strong></th><th><strong>FK06-FK08</strong></th><th><strong>FK09-FK12</strong></th></tr>
+<tr><td>Groupe de produits</td><td>iC7-60</td><td>iC7-60</td><td>X</td><td>X</td></tr>
+<tr><td>Catégorie de produits</td><td>FA</td><td>Variateur de fréquence, refroidi par air</td><td>X</td><td>X</td></tr>
+<tr><td>Type de produit</td><td>3N</td><td>3~ (triphasé)</td><td>X</td><td>X</td></tr>
+<tr><td>Tension réseau<sup>(1)(1)</sup></td><td>05</td><td>380-500 V CA</td><td>X</td><td>X</td></tr>
+<tr><td>Courant nominal<sup>(1)</sup></td><td>01A3-1260</td><td>Puissance nominale du variateur en ampères.</td><td colspan="2">Voir 8.2.2 Valeurs nominales pour les variateurs<br>de fréquence avec une tension d’alimentation de 380-500 V.</td></tr>
+<tr><td>Classe de protection</td><td>E21</td><td>IP21/UL type 1</td><td>X</td><td>X</td></tr>
+<tr><td rowspan="3">Catégorie CEM<sup>(2)(2)</sup></td><td>F1</td><td>Catégories C1 et C2</td><td>X</td><td>–</td></tr>
+<tr><td>F2</td><td>Catégorie C2</td><td>X</td><td>X</td></tr>
+<tr><td>F3</td><td>Catégorie C3</td><td>X</td><td>X</td></tr>
+</table>
+</div>
 
 _1) Les codes de tension réseau et de courant nominal forment le code produit utilisé pour identifier un châssis, par exemple, sur l’étiquette du produit et dans les spécifications techniques de ce guide._
 
@@ -143,17 +160,20 @@ _2) Pour plus d’informations sur le niveau de conformité et les longueurs de 
 
 **Tableau 90: Éléments de matériel électrique obligatoires pour les variateurs IP54/IP55/UL type 12 (FB09-FB12)**
 
-|**Élément**|**Code**|**Description**|**FB09-FB12**|
-|---|---|---|---|
-|Groupe de produits|iC7-60|iC7-60|X|
-|Catégorie de produits|FA|Variateur de fréquence, refroidi<br>par air|X|
-|Type de produit|3N|3~ (triphasé)|X|
-|Tension réseau<sup>(1)(1)</sup>|05|380-500 V CA|X|
-|Courant nominal<sup>(1)</sup>|01A3-1260|Puissance nominale du varia-<br>teur en ampères.|Voir8.2.2<br>Valeurs nominales<br>pour les variateurs de fréquence<br>avec une tension d’alimentation<br>de 380-500 V<br>.|
-|Classe de protection|E54|IP54/UL type 12|X|
-|Catégorie CEM<sup>(2)(2)</sup>|F1|Catégories C1 et C2|–|
-||F2|Catégorie C2|X|
-||F3|Catégorie C3|X|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Élément</strong></th><th><strong>Code</strong></th><th><strong>Description</strong></th><th><strong>FB09-FB12</strong></th></tr>
+<tr><td>Groupe de produits</td><td>iC7-60</td><td>iC7-60</td><td>X</td></tr>
+<tr><td>Catégorie de produits</td><td>FA</td><td>Variateur de fréquence, refroidi par air</td><td>X</td></tr>
+<tr><td>Type de produit</td><td>3N</td><td>3~ (triphasé)</td><td>X</td></tr>
+<tr><td>Tension réseau<sup>(1)(1)</sup></td><td>05</td><td>380-500 V CA</td><td>X</td></tr>
+<tr><td>Courant nominal<sup>(1)</sup></td><td>01A3-1260</td><td>Puissance nominale du varia-teur en ampères.</td><td>Voir 8.2.2 Valeurs nominales pour les variateurs de fréquence avec une tension d’alimentation de 380-500 V.</td></tr>
+<tr><td>Classe de protection</td><td>E54</td><td>IP54/UL type 12</td><td>X</td></tr>
+<tr><td rowspan="3">Catégorie CEM<sup>(2)(2)</sup></td><td>F1</td><td>Catégories C1 et C2</td><td>–</td></tr>
+<tr><td>F2</td><td>Catégorie C2</td><td>X</td></tr>
+<tr><td>F3</td><td>Catégorie C3</td><td>X</td></tr>
+</table>
+</div>
 
 _1) Les codes de tension réseau et de courant nominal forment le code produit utilisé pour identifier un châssis, par exemple, sur l’étiquette du produit et dans les spécifications techniques de ce guide._
 
@@ -165,18 +185,21 @@ Des fonctionnalités matérielles supplémentaires peuvent être sélectionnées
 
 **Tableau 91: Composants de matériel électrique en option (catégorie +Axxx) pour variateurs IP20/UL type ouvert (FA02-FA12)**
 
-|**Fonction**|**Code du**<br>**modèle**|**Description de la sélection**|**FA02-FA05**|**FA06-FA08**|**FA09-FA12**|
-|---|---|---|---|---|---|
-|Hacheur de freinage intégré|**+ACXX**|Aucun|–|X|X|
-||+ACBC|Oui<sup>(1)(1)</sup>|X|O|O<sup>(2)(2)</sup>|
-|Protection environnement|**+AGXX**|Aucun|X|X|–|
-|supp.|+AGCX|Cartes tropicalisées|O|O|X|
-|Dispositif d’alimentation réseau|**+AJXX**|Aucun|X|X|X|
-||+AJFX|Fusibles CA|–|–|O|
-|Bornes CC|**+ALXX**|Aucun|–|X|X|
-||+ALDC|Oui|X|O|O<sup>(2)</sup>|
-|Panneau d’accès au radiateur|**+APXX**|Aucun|X|X|X|
-||+APHS|Oui|–|–|O|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th><th><strong>FA02-FA05</strong></th><th><strong>FA06-FA08</strong></th><th><strong>FA09-FA12</strong></th></tr>
+<tr><td rowspan="2">Hacheur de freinage intégré</td><td><strong>+ACXX</strong></td><td>Aucun</td><td>–</td><td>X</td><td>X</td></tr>
+<tr><td>+ACBC</td><td>Oui<sup>(1)(1)</sup></td><td>X</td><td>O</td><td>O<sup>(2)(2)</sup></td></tr>
+<tr><td rowspan="2">Protection environnement supp.</td><td><strong>+AGXX</strong></td><td>Aucun</td><td>X</td><td>X</td><td>–</td></tr>
+<tr><td>+AGCX</td><td>Cartes tropicalisées</td><td>O</td><td>O</td><td>X</td></tr>
+<tr><td rowspan="2">Dispositif d’alimentation réseau</td><td><strong>+AJXX</strong></td><td>Aucun</td><td>X</td><td>X</td><td>X</td></tr>
+<tr><td>+AJFX</td><td>Fusibles CA</td><td>–</td><td>–</td><td>O</td></tr>
+<tr><td rowspan="2">Bornes CC</td><td><strong>+ALXX</strong></td><td>Aucun</td><td>–</td><td>X</td><td>X</td></tr>
+<tr><td>+ALDC</td><td>Oui</td><td>X</td><td>O</td><td>O<sup>(2)</sup></td></tr>
+<tr><td rowspan="2">Panneau d’accès au radiateur</td><td><strong>+APXX</strong></td><td>Aucun</td><td>X</td><td>X</td><td>X</td></tr>
+<tr><td>+APHS</td><td>Oui</td><td>–</td><td>–</td><td>O</td></tr>
+</table>
+</div>
 
 _1) Non applicable au modèle 05-385A._
 
@@ -184,10 +207,13 @@ _2) Les bornes CC et le hacheur de freinage ne peuvent pas être combinés. Les 
 
 **Tableau 92: Composants de matériel électrique en option (catégorie +Axxx) pour variateurs IP21/UL type 1 (FK06-FK12)**
 
-|**Fonction**|**Code du modèle**|**Description de la sélection**|**FK06-FK08**|**FK09-FK12**|
-|---|---|---|---|---|
-|Hacheur de freinage intégré|**+ACXX**|Aucun|X|X|
-||+ACBC|Oui<sup>(1)(1)</sup>|O<sup>(2)(2)</sup>|O<sup>(3)(3)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th><th><strong>FK06-FK08</strong></th><th><strong>FK09-FK12</strong></th></tr>
+<tr><td rowspan="2">Hacheur de freinage intégré</td><td><strong>+ACXX</strong></td><td>Aucun</td><td>X</td><td>X</td></tr>
+<tr><td>+ACBC</td><td>Oui<sup>(1)(1)</sup></td><td>O<sup>(2)(2)</sup></td><td>O<sup>(3)(3)</sup></td></tr>
+</table>
+</div>
 
 ![](_img/p0179-13.png){width=703px}
 
@@ -195,24 +221,27 @@ _2) Les bornes CC et le hacheur de freinage ne peuvent pas être combinés. Les 
 
 **Tableau 92: Composants de matériel électrique en option (catégorie +Axxx) pour variateurs IP21/UL type 1 (FK06-FK12) - (suite)**
 
-|**Fonction**|**Code du modèle**|**Description de la sélection**|**FK06-FK08**|**FK09-FK12**|
-|---|---|---|---|---|
-|Protection environnement supp.|**+AGXX**|Aucun|X|–|
-||+AGCX|Cartes tropicalisées|O|X|
-|Disp. protect. contre l’hum.|**+AHXX**|Aucun|X|X|
-||+AHHS|Résistance de réchauffage|–|O|
-|Filtre de mode commun intégré|**+AIXX**|Aucun|X|X|
-||+AIC1|Oui|–|X<sup>(4)(4)</sup>|
-|Dispositif d’alimentation réseau|**+AJXX**|Aucun|X|–|
-||+AJFX|Fusibles CA|O|X|
-||+AJXD|Interrupteur d’alimentation|O<sup>(2)</sup>|–|
-||+AJFD|Fusibles CA et inter. aliment.|O<sup>(2)</sup>|O|
-|Bornes CC|**+ALXX**|Aucun|X|X|
-||+ALDC|Oui|O<sup>(2)</sup>|O<sup>(3)</sup>|
-|Protection contre les contacts|**+AMXX**|Aucun|X|X|
-||+AMMX|Oui|–|O|
-|Panneau d’accès au radiateur|**+APXX**|Aucun|X|X|
-||+APHS|Oui|–|O|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th><th><strong>FK06-FK08</strong></th><th><strong>FK09-FK12</strong></th></tr>
+<tr><td rowspan="2">Protection environnement supp.</td><td><strong>+AGXX</strong></td><td>Aucun</td><td>X</td><td>–</td></tr>
+<tr><td>+AGCX</td><td>Cartes tropicalisées</td><td>O</td><td>X</td></tr>
+<tr><td rowspan="2">Disp. protect. contre l’hum.</td><td><strong>+AHXX</strong></td><td>Aucun</td><td>X</td><td>X</td></tr>
+<tr><td>+AHHS</td><td>Résistance de réchauffage</td><td>–</td><td>O</td></tr>
+<tr><td rowspan="2">Filtre de mode commun intégré</td><td><strong>+AIXX</strong></td><td>Aucun</td><td>X</td><td>X</td></tr>
+<tr><td>+AIC1</td><td>Oui</td><td>–</td><td>X<sup>(4)(4)</sup></td></tr>
+<tr><td rowspan="4">Dispositif d’alimentation réseau</td><td><strong>+AJXX</strong></td><td>Aucun</td><td>X</td><td>–</td></tr>
+<tr><td>+AJFX</td><td>Fusibles CA</td><td>O</td><td>X</td></tr>
+<tr><td>+AJXD</td><td>Interrupteur d’alimentation</td><td>O<sup>(2)</sup></td><td>–</td></tr>
+<tr><td>+AJFD</td><td>Fusibles CA et inter. aliment.</td><td>O<sup>(2)</sup></td><td>O</td></tr>
+<tr><td rowspan="2">Bornes CC</td><td><strong>+ALXX</strong></td><td>Aucun</td><td>X</td><td>X</td></tr>
+<tr><td>+ALDC</td><td>Oui</td><td>O<sup>(2)</sup></td><td>O<sup>(3)</sup></td></tr>
+<tr><td rowspan="2">Protection contre les contacts</td><td><strong>+AMXX</strong></td><td>Aucun</td><td>X</td><td>X</td></tr>
+<tr><td>+AMMX</td><td>Oui</td><td>–</td><td>O</td></tr>
+<tr><td rowspan="2">Panneau d’accès au radiateur</td><td><strong>+APXX</strong></td><td>Aucun</td><td>X</td><td>X</td></tr>
+<tr><td>+APHS</td><td>Oui</td><td>–</td><td>O</td></tr>
+</table>
+</div>
 
 _1) Non applicable au modèle 05-385A._
 
@@ -224,33 +253,39 @@ _4) S’applique uniquement aux modèles FK09c et FK10c._
 
 **Tableau 93: Composants de matériel électrique en option (catégorie +Axxx) pour variateurs IP54/IP55/UL type 12 (FB09-FB12)**
 
-|**Fonction**|**Code du modèle**|**Description de la sélection**|**FB09-FB12**|
-|---|---|---|---|
-|Hacheur de freinage intégré|**+ACXX**|Aucun|X|
-||+ACBC|Oui<sup>(1)(3)</sup>|O<sup>(2)(3)</sup>|
-|Protection environnement supp.|**+AGXX**|Aucun|–|
-||+AGCX|Cartes tropicalisées|X|
-|Disp. protect. contre l’hum.|**+AHXX**|Aucun|X|
-||+AHHS|Résistance de réchauffage|O|
-|Filtre de mode commun intégré|**+AIXX**|Aucun|X|
-||+AIC1|Oui|X<sup>(3)(3)</sup>|
-|Dispositif d’alimentation réseau|**+AJXX**|Aucun|X|
-||+AJFX|Fusibles CA|O|
-||+AJXD|Interrupteur d’alimentation|–|
-||+AJFD|Fusibles CA et inter. aliment.|O|
-|Bornes CC|**+ALXX**|Aucun|X|
-||+ALDC|Oui|O<sup>(3)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th><th><strong>FB09-FB12</strong></th></tr>
+<tr><td rowspan="2">Hacheur de freinage intégré</td><td><strong>+ACXX</strong></td><td>Aucun</td><td>X</td></tr>
+<tr><td>+ACBC</td><td>Oui<sup>(1)(3)</sup></td><td>O<sup>(2)(3)</sup></td></tr>
+<tr><td rowspan="2">Protection environnement supp.</td><td><strong>+AGXX</strong></td><td>Aucun</td><td>–</td></tr>
+<tr><td>+AGCX</td><td>Cartes tropicalisées</td><td>X</td></tr>
+<tr><td rowspan="2">Disp. protect. contre l’hum.</td><td><strong>+AHXX</strong></td><td>Aucun</td><td>X</td></tr>
+<tr><td>+AHHS</td><td>Résistance de réchauffage</td><td>O</td></tr>
+<tr><td rowspan="2">Filtre de mode commun intégré</td><td><strong>+AIXX</strong></td><td>Aucun</td><td>X</td></tr>
+<tr><td>+AIC1</td><td>Oui</td><td>X<sup>(3)(3)</sup></td></tr>
+<tr><td rowspan="4">Dispositif d’alimentation réseau</td><td><strong>+AJXX</strong></td><td>Aucun</td><td>X</td></tr>
+<tr><td>+AJFX</td><td>Fusibles CA</td><td>O</td></tr>
+<tr><td>+AJXD</td><td>Interrupteur d’alimentation</td><td>–</td></tr>
+<tr><td>+AJFD</td><td>Fusibles CA et inter. aliment.</td><td>O</td></tr>
+<tr><td rowspan="2">Bornes CC</td><td><strong>+ALXX</strong></td><td>Aucun</td><td>X</td></tr>
+<tr><td>+ALDC</td><td>Oui</td><td>O<sup>(3)</sup></td></tr>
+</table>
+</div>
 
 <span id="page-181"></span>
 
 **Tableau 93: Composants de matériel électrique en option (catégorie +Axxx) pour variateurs IP54/IP55/UL type 12 (FB09-FB12) - (suite)**
 
-|**Fonction**|**Code du modèle**|**Description de la sélection**|**FB09-FB12**|
-|---|---|---|---|
-|Protection contre les contacts|**+AMXX**|Aucun|X|
-||+AMMX|Oui|O|
-|Panneau d’accès au radiateur|**+APXX**|Aucun|X|
-||+APHS|Oui|O|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th><th><strong>FB09-FB12</strong></th></tr>
+<tr><td rowspan="2">Protection contre les contacts</td><td><strong>+AMXX</strong></td><td>Aucun</td><td>X</td></tr>
+<tr><td>+AMMX</td><td>Oui</td><td>O</td></tr>
+<tr><td rowspan="2">Panneau d’accès au radiateur</td><td><strong>+APXX</strong></td><td>Aucun</td><td>X</td></tr>
+<tr><td>+APHS</td><td>Oui</td><td>O</td></tr>
+</table>
+</div>
 
 _1) Non applicable au modèle 05-385A._
 
@@ -264,20 +299,23 @@ Les sélections disponibles pour les fonctionnalités de la carte de commande so
 
 **Tableau 94: Caractéristiques de la carte de commande dans le code du modèle**
 
-|**Fonction**|**Code du modèle**|**Description de la sélection**|
-|---|---|---|
-|Interface communication, X1/X2|+BAMT|Modbus TCP OS7MT|
-||+BAPR|PROFINET RT OS7PR|
-||+BAIP|EtherNet/IP OS7IP|
-||+BAEC|EtherCAT OS7EC|
-|Interface communication, X0|**+BBEL**|Port Ethernet, sans protocole|
-||+BBUC|OPC UA OS7UC|
-|E/S standard|**+BDXX**|**Aucun**|
-||+BDBA|E/S de base (4 x DI, 2 x DI/DO combinées, 2 x AI, 1 x<br>AO, 2 x relais)|
-|Sécurité fonctionnelle|+BEF1|Safe Torque Off – Non évolutif|
-||+BEF2|STO, SS1-t, bus de terrain<sup>(1)</sup>|
-|Panneau de commande|**+BF00**<sup>(2)</sup>|**Blind Panel OPX00**|
-||+BF20|Control Panel 2.8 OPX20|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td rowspan="4">Interface communication, X1/X2</td><td>+BAMT</td><td>Modbus TCP OS7MT</td></tr>
+<tr><td>+BAPR</td><td>PROFINET RT OS7PR</td></tr>
+<tr><td>+BAIP</td><td>EtherNet/IP OS7IP</td></tr>
+<tr><td>+BAEC</td><td>EtherCAT OS7EC</td></tr>
+<tr><td rowspan="2">Interface communication, X0</td><td><strong>+BBEL</strong></td><td>Port Ethernet, sans protocole</td></tr>
+<tr><td>+BBUC</td><td>OPC UA OS7UC</td></tr>
+<tr><td rowspan="2">E/S standard</td><td><strong>+BDXX</strong></td><td><strong>Aucun</strong></td></tr>
+<tr><td>+BDBA</td><td>E/S de base (4 x DI, 2 x DI/DO combinées, 2 x AI, 1 x AO, 2 x relais)</td></tr>
+<tr><td rowspan="2">Sécurité fonctionnelle</td><td>+BEF1</td><td>Safe Torque Off – Non évolutif</td></tr>
+<tr><td>+BEF2</td><td>STO, SS1-t, bus de terrain<sup>(1)</sup></td></tr>
+<tr><td rowspan="2">Panneau de commande</td><td><strong>+BF00</strong><sup>(2)</sup></td><td><strong>Blind Panel OPX00</strong></td></tr>
+<tr><td>+BF20</td><td>Control Panel 2.8 OPX20</td></tr>
+</table>
+</div>
 
 _1) Les variateurs de fréquence iC7-Automation prennent en charge PROFIsafe. D’autres bus de terrain seront pris en charge dans les prochaines versions._
 
@@ -293,17 +331,19 @@ Le code final de la sélection dépend de l’emplacement où l’option est ins
 
 **Tableau 95: Codes du modèle d’extension fonctionnelle**
 
-|**Code du modèle**|||||**Fonction**|
-|---|---|---|---|---|---|
-|**Emplacement**|**Emplacement**|**Emplacement**|**Emplacement**|**Emplacement**||
-|**A**|**B**|**C**|**D**|**E**||
-|–|**+CBXX**|–|–|–|Aucun – Non évolutif<sup>(1)</sup>|
-|**+CAXO**|+CBX0|**+CCX0**|**+CDX0**|**+CEX0**|Aucun|
-|+CAC0|+CBC0|+CCC0|+CDC0|+CEC0|General Purpose I/O OC7C0|
-|+CAR0|+CBR0|+CCR0|+CDR0|+CER0|Relay Option OC7R0|
-|+CAM0|–|–|–|–|Encoder/Resolver Option OC7M0|
-|+CAT0|+CBT0|+CCT0|+CDT0|+CET0|Temperature Measurement OC7T0|
-|+CAD0|+CBD0|+CCD0|+CDD0|+CED0|Digital 230 V AC Input OC7D0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Code du modèle</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td><strong>Emplacement A</strong></td><td><strong>Emplacement B</strong></td><td><strong>Emplacement C</strong></td><td><strong>Emplacement D</strong></td><td><strong>Emplacement E</strong></td><td></td></tr>
+<tr><td>–</td><td><strong>+CBXX</strong></td><td>–</td><td>–</td><td>–</td><td>Aucun – Non évolutif<sup>(1)</sup></td></tr>
+<tr><td><strong>+CAXO</strong></td><td>+CBX0</td><td><strong>+CCX0</strong></td><td><strong>+CDX0</strong></td><td><strong>+CEX0</strong></td><td>Aucun</td></tr>
+<tr><td>+CAC0</td><td>+CBC0</td><td>+CCC0</td><td>+CDC0</td><td>+CEC0</td><td>General Purpose I/O OC7C0</td></tr>
+<tr><td>+CAR0</td><td>+CBR0</td><td>+CCR0</td><td>+CDR0</td><td>+CER0</td><td>Relay Option OC7R0</td></tr>
+<tr><td>+CAM0</td><td>–</td><td>–</td><td>–</td><td>–</td><td>Encoder/Resolver Option OC7M0</td></tr>
+<tr><td>+CAT0</td><td>+CBT0</td><td>+CCT0</td><td>+CDT0</td><td>+CET0</td><td>Temperature Measurement OC7T0</td></tr>
+<tr><td>+CAD0</td><td>+CBD0</td><td>+CCD0</td><td>+CDD0</td><td>+CED0</td><td>Digital 230 V AC Input OC7D0</td></tr>
+</table>
+</div>
 
 _1) Si une seule option est requise pour les châssis FA02-FA05, sélectionner_ +CBXX _. Les désignations du châssis sont FA02a-FA05a._
 
@@ -313,13 +353,16 @@ Les sélections disponibles pour l’application logicielle et les fonctionnalit
 
 **Tableau 96: Application logicielle et sélections de fonctions supplémentaires dans le code du modèle**
 
-|**Fonction**|**Code du modèle**|**Description de la sélection**|
-|---|---|---|
-|Série de produits|+DAAU|iC7-Automation|
-|Caractérist. supp. variateur 1|**+DD1X**|**Aucun**|
-||+DD11|Motion|
-|Vitesse élevée activée|**+DI6X**|Aucun|
-||+DI61|Activé<sup>(1)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>Série de produits</td><td>+DAAU</td><td>iC7-Automation</td></tr>
+<tr><td rowspan="2">Caractérist. supp. variateur 1</td><td><strong>+DD1X</strong></td><td><strong>Aucun</strong></td></tr>
+<tr><td>+DD11</td><td>Motion</td></tr>
+<tr><td rowspan="2">Vitesse élevée activée</td><td><strong>+DI6X</strong></td><td>Aucun</td></tr>
+<tr><td>+DI61</td><td>Activé<sup>(1)</sup></td></tr>
+</table>
+</div>
 
 _1) Uniquement avec un accord spécial en raison des restrictions de double usage._
 
@@ -329,14 +372,17 @@ Les sélections des paramètres personnalisés se basent généralement sur des 
 
 **Tableau 97: Paramètres personnalisés dans le code du modèle**
 
-|**Fonction**|**Code du modèle**|**Description de la sélection**|
-|---|---|---|
-|ID package personnalisation|**+EAXXXXXX**|Paramètres personnalisés du variateur indiqués par une valeur al-<br>phanumérique à 6 chiffres|
-|ID logiciel produit|**+ECXX**|Dernière version publiée<sup>(1)</sup>|
-|Documentation technique|+EGXX|Aucun<sup>(2)</sup>|
-||**+EGIN**|**Guide d’installation inclus**|
-|Étiquette spécifique au client|**+EJXX**|**Non**|
-||+EJCL|Oui|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Code du modèle</strong></th><th><strong>Description de la sélection</strong></th></tr>
+<tr><td>ID package personnalisation</td><td><strong>+EAXXXXXX</strong></td><td>Paramètres personnalisés du variateur indiqués par une valeur al-phanumérique à 6 chiffres</td></tr>
+<tr><td>ID logiciel produit</td><td><strong>+ECXX</strong></td><td>Dernière version publiée<sup>(1)</sup></td></tr>
+<tr><td rowspan="2">Documentation technique</td><td>+EGXX</td><td>Aucun<sup>(2)</sup></td></tr>
+<tr><td><strong>+EGIN</strong></td><td><strong>Guide d’installation inclus</strong></td></tr>
+<tr><td rowspan="2">Étiquette spécifique au client</td><td><strong>+EJXX</strong></td><td><strong>Non</strong></td></tr>
+<tr><td>+EJCL</td><td>Oui</td></tr>
+</table>
+</div>
 
 _1) Par défaut, les variateurs sont livrés avec la dernière version du logiciel (+ECXX). S’ils sont livrés avec une version différente, le code est différent et peut être lu dans les informations du code du modèle du variateur._
 
@@ -360,291 +406,335 @@ Danfoss recommande d’utiliser des filtres Danfoss avec des variateurs de fréq
 
 **Tableau 98: Terminologie utilisée dans le tableau de sélection de l’Advanced Harmonic Filter**
 
-|**Terme**|**Description**|
-|---|---|
-|Code produit|Code produit du variateur de fréquence. Le code produit se compose du code de tension réseau et<br>du code de courant nominal du code du modèle.|
-|Courant nominal d’entrée|Courant nominal d’entrée du variateur de fréquence en RMS et valeur fondamentale théorique de<br>la capacité de surcharge sélectionnée. La valeur RMS est la valeur effective des courants d’entrée, y<br>compris les harmoniques, au-dessus du courant fondamental ou de la fréquence du réseau. Le cou-<br>rant nominal d’entrée du variateur de fréquence correspond à la valeur fondamentale lorsqu’il est<br>combiné à un filtre harmonique avancé.|
-|Nº de code|Numéro de code produit du filtre qui correspond aux conditions de fonctionnement du variateur<br>de fréquence. Les classes de protection sont IP20 et UL type ouvert. Un kit de mise à niveau IP21/UL<br>type 1 est disponible en option pour une meilleure protection. Le kit IP21/UL type 1 en option est<br>disponible en deux versions : avec et sans circuit intégré de déconnexion de condensateurs.|
-|Châssis|Désignation du châssis du filtre. La désignation du châssis sert de référence lors de la sélection des<br>kits IP21/UL type 1 en option.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terme</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Code produit</td><td>Code produit du variateur de fréquence. Le code produit se compose du code de tension réseau et du code de courant nominal du code du modèle.</td></tr>
+<tr><td>Courant nominal d’entrée</td><td>Courant nominal d’entrée du variateur de fréquence en RMS et valeur fondamentale théorique de<br>la capacité de surcharge sélectionnée. La valeur RMS est la valeur effective des courants d’entrée, y compris les harmoniques, au-dessus du courant fondamental ou de la fréquence du réseau. Le cou-rant nominal d’entrée du variateur de fréquence correspond à la valeur fondamentale lorsqu’il est combiné à un filtre harmonique avancé.</td></tr>
+<tr><td>Nº de code</td><td>Numéro de code produit du filtre qui correspond aux conditions de fonctionnement du variateur<br>de fréquence. Les classes de protection sont IP20 et UL type ouvert. Un kit de mise à niveau IP21/UL type 1 est disponible en option pour une meilleure protection. Le kit IP21/UL type 1 en option est disponible en deux versions : avec et sans circuit intégré de déconnexion de condensateurs.</td></tr>
+<tr><td>Châssis</td><td>Désignation du châssis du filtre. La désignation du châssis sert de référence lors de la sélection des kits IP21/UL type 1 en option.</td></tr>
+</table>
+</div>
 
 **Tableau 99: Tableau de sélection pour Advanced Harmonic Filter OF7P2, 380-415 V, réseau 50 Hz**
 
-|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter O**||**F7P2**|||
-|---|---|---|---|---|---|---|---|---|
-|**Code pro-**<br>**duit**|**Surcharge**<br>**nominale**|**Courant d’en**<br>**380–440 V**|**trée nominal**|**Courant**<br>**nominal**|**IP20/UL type**|**ouvert**|||
-|||**RMS [A]**|**Fondamen-**<br>**tal [A]**|**380-415 V**<br>**50 Hz [A]**|**THDi : 5 %**<br>**Châssis**|**Nº de code**|**THDi : 10 %**<br>**Châssis**|**Nº de code**|
-|05-01A3|Tous|1,1|–|–|P2AX1i|132N6802|P2AX1i|132N6818|
-|05-01A8|Tous|1,5|–|–|P2AX1i|132N6802|P2AX1i|132N6818|
-|05-02A4|Tous|2,0|–|–|P2AX1i|132N6802|P2AX1i|132N6818|
-|05-003A|Tous|2,6|–|–|P2AX1i|132N6802|P2AX1i|132N6818|
-|05-004A|Tous|3,5|–|–|P2AX1i|132N6802|P2AX1i|132N6818|
-|05-05A6|Tous|5,0|–|–|P2AX1i|132N6802|P2AX1i|132N6818|
-|05-07A2|Tous|6,5|–|–|P2AX1i|132N6802|P2AX1i|132N6818|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Variateur de fréquence</strong></th><th colspan="5"><strong>Advanced Harmonic Filter OF7P2</strong></th></tr>
+<tr><td rowspan="3"><strong>Code pro-duit</strong></td><td rowspan="3"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant d’entrée nominal 380–440 V</strong></td><td rowspan="3"><strong>Courant nominal 380-415 V 50 Hz [A]</strong></td><td colspan="4"><strong>IP20/UL type ouvert</strong></td></tr>
+<tr><td rowspan="2"><strong>RMS [A]</strong></td><td rowspan="2"><strong>Fondamen-tal [A]</strong></td><td colspan="2"><strong>THDi : 5 %</strong></td><td colspan="2"><strong>THDi : 10 %</strong></td></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td></tr>
+<tr><td>05-01A3</td><td>Tous</td><td>1,1</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6802</td><td>P2AX1i</td><td>132N6818</td></tr>
+<tr><td>05-01A8</td><td>Tous</td><td>1,5</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6802</td><td>P2AX1i</td><td>132N6818</td></tr>
+<tr><td>05-02A4</td><td>Tous</td><td>2,0</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6802</td><td>P2AX1i</td><td>132N6818</td></tr>
+<tr><td>05-003A</td><td>Tous</td><td>2,6</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6802</td><td>P2AX1i</td><td>132N6818</td></tr>
+<tr><td>05-004A</td><td>Tous</td><td>3,5</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6802</td><td>P2AX1i</td><td>132N6818</td></tr>
+<tr><td>05-05A6</td><td>Tous</td><td>5,0</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6802</td><td>P2AX1i</td><td>132N6818</td></tr>
+<tr><td>05-07A2</td><td>Tous</td><td>6,5</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6802</td><td>P2AX1i</td><td>132N6818</td></tr>
+</table>
+</div>
 
 <span id="page-184"></span>
 
 **Tableau 99: Tableau de sélection pour Advanced Harmonic Filter OF7P2, 380-415 V, réseau 50 Hz - (suite)**
 
-|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter**||**OF7P2**|||
-|---|---|---|---|---|---|---|---|---|
-|**Code pro-**|**Surcharge**|**Courant d’en**|**trée nominal**|**Courant**|**IP20/UL type**|**ouvert**|||
-|**duit**|**nominale**|**380–440 V**||**nominal**<br>|||||
-|||**RMS [A]**|**Fondamen-**<br>|**380-415 V**<br>**50 Hz [A]**|**THDi : 5 %**||**THDi : 10 %**||
-||||**tal [A]**||**Châssis**|**Nº de code**|**Châssis**|**Nº de code**|
-|05-09A2|Tous|8,8|–|–|P2AX1i|132N6802|P2AX1i|132N6818|
-|05-12A5|Tous|11,2|–|–|P2AX1i|132N6802|P2AX1i|132N6818|
-|05-16A0|Tous|15,3|–|–|P2AX1e|132N6803|P2AX1e|132N6819|
-|05-24A0|Tous|22,0|–|–|P2AX2e|132N6804|P2AX2i|132N6820|
-|05-31A0|Tous|30,0|–|–|P2AX2e|132N6805|P2AX2i|132N6821|
-|05-38A0|Tous|36,0|–|–|P2AX3i|132N6806|P2AX3i|132N6822|
-|05-43A0|Tous|43,0|–|–|P2AX3i|132N6807|P2AX3i|132N6823|
-|05-61A0|Tous|57,0|–|–|P2AX3i|132N6808|P2AX3i|132N6824|
-|05-73A0|Tous|70,0|–|–|P2AX4i|132N6809|P2AX4i|132N6825|
-|05-90A0|Tous|85,0|–|–|P2AX4e|132N6810|P2AX4e|132N6826|
-|05-106A|Tous|103,0|–|–|P2AX5e|132N6811|P2AX5e|132N6827|
-|05-147A|Tous|139,0|–|–|P2AX5e|132N6812|P2AX5e|132N6828|
-|05-170A|Tous|167,0|–|–|P2AX6e|132N6813|P2AX6i|132N6829|
-|05-206A|LO|198,0|–|–|P2AX6e|132N6814|P2AX6i|132N6831|
-||HO1|164,0|–|–|P2AX6e|132N6813|P2AX6i|132N6829|
-|05-245A|LO|236,0|–|–|P2AX7i|132N6815|P2AX7i|132N6832|
-||HO1|198,0|–|–|P2AX6e|132N6814|P2AX6i|132N6831|
-|05-302A|LO|291,0|–|–|P2AX7i|132N6816|P2AX7i|132N6833|
-||HO1|236,0|–|–|P2AX7i|132N6815|P2AX7i|132N6832|
-|05-385A|LO|371,0|–|–|P2AX8e|132N9618|P2AX7i|132N9620|
-||HO1|291,0|–|–|P2AX7i|132N6816|P2AX7i|132N6833|
-|05-395A|LO|380,0|–|–|P2AX8e|132N9618|P2AX7i|132N9620|
-||HO1|291,0|–|–|P2AX7i|132N6816|P2AX7i|132N6833|
-|05-480A|LO|462,0|–|–|P2AX8e|132N9619|P2AX8e|132N9621|
-||HO1|371,0|–|–|P2AX8e|132N9618|P2AX7i|132N9620|
-|05-588A|LO|566,0|–|–|P2AX7i|2 x<br>132N6816|P2AX7i|2 x<br>132N6833|
-||HO1|462,0|–|–|P2AX8e|132N9619|P2AX8e|132N9621|
-|05-685A|LO|633,0|–|–|P2AX8i|2 x<br>132N6817|P2AX7i|2 x<br>132N6834|
-||HO1|566,0|–|–|P2AX7i|2 x<br>132N6816|P2AX7i|2 x<br>132N6833|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Variateur de fréquence</strong></th><th colspan="5"><strong>Advanced Harmonic Filter OF7P2</strong></th></tr>
+<tr><td rowspan="3"><strong>Code pro-duit</strong></td><td rowspan="3"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant d’entrée nominal 380–440 V</strong></td><td rowspan="3"><strong>Courant nominal 380-415 V 50 Hz [A]</strong></td><td colspan="4"><strong>IP20/UL type ouvert</strong></td></tr>
+<tr><td rowspan="2"><strong>RMS [A]</strong></td><td rowspan="2"><strong>Fondamen-tal [A]</strong></td><td colspan="2"><strong>THDi : 5 %</strong></td><td colspan="2"><strong>THDi : 10 %</strong></td></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td></tr>
+<tr><td>05-09A2</td><td>Tous</td><td>8,8</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6802</td><td>P2AX1i</td><td>132N6818</td></tr>
+<tr><td>05-12A5</td><td>Tous</td><td>11,2</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6802</td><td>P2AX1i</td><td>132N6818</td></tr>
+<tr><td>05-16A0</td><td>Tous</td><td>15,3</td><td>–</td><td>–</td><td>P2AX1e</td><td>132N6803</td><td>P2AX1e</td><td>132N6819</td></tr>
+<tr><td>05-24A0</td><td>Tous</td><td>22,0</td><td>–</td><td>–</td><td>P2AX2e</td><td>132N6804</td><td>P2AX2i</td><td>132N6820</td></tr>
+<tr><td>05-31A0</td><td>Tous</td><td>30,0</td><td>–</td><td>–</td><td>P2AX2e</td><td>132N6805</td><td>P2AX2i</td><td>132N6821</td></tr>
+<tr><td>05-38A0</td><td>Tous</td><td>36,0</td><td>–</td><td>–</td><td>P2AX3i</td><td>132N6806</td><td>P2AX3i</td><td>132N6822</td></tr>
+<tr><td>05-43A0</td><td>Tous</td><td>43,0</td><td>–</td><td>–</td><td>P2AX3i</td><td>132N6807</td><td>P2AX3i</td><td>132N6823</td></tr>
+<tr><td>05-61A0</td><td>Tous</td><td>57,0</td><td>–</td><td>–</td><td>P2AX3i</td><td>132N6808</td><td>P2AX3i</td><td>132N6824</td></tr>
+<tr><td>05-73A0</td><td>Tous</td><td>70,0</td><td>–</td><td>–</td><td>P2AX4i</td><td>132N6809</td><td>P2AX4i</td><td>132N6825</td></tr>
+<tr><td>05-90A0</td><td>Tous</td><td>85,0</td><td>–</td><td>–</td><td>P2AX4e</td><td>132N6810</td><td>P2AX4e</td><td>132N6826</td></tr>
+<tr><td>05-106A</td><td>Tous</td><td>103,0</td><td>–</td><td>–</td><td>P2AX5e</td><td>132N6811</td><td>P2AX5e</td><td>132N6827</td></tr>
+<tr><td>05-147A</td><td>Tous</td><td>139,0</td><td>–</td><td>–</td><td>P2AX5e</td><td>132N6812</td><td>P2AX5e</td><td>132N6828</td></tr>
+<tr><td>05-170A</td><td>Tous</td><td>167,0</td><td>–</td><td>–</td><td>P2AX6e</td><td>132N6813</td><td>P2AX6i</td><td>132N6829</td></tr>
+<tr><td rowspan="2">05-206A</td><td>LO</td><td>198,0</td><td>–</td><td>–</td><td>P2AX6e</td><td>132N6814</td><td>P2AX6i</td><td>132N6831</td></tr>
+<tr><td>HO1</td><td>164,0</td><td>–</td><td>–</td><td>P2AX6e</td><td>132N6813</td><td>P2AX6i</td><td>132N6829</td></tr>
+<tr><td rowspan="2">05-245A</td><td>LO</td><td>236,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6815</td><td>P2AX7i</td><td>132N6832</td></tr>
+<tr><td>HO1</td><td>198,0</td><td>–</td><td>–</td><td>P2AX6e</td><td>132N6814</td><td>P2AX6i</td><td>132N6831</td></tr>
+<tr><td rowspan="2">05-302A</td><td>LO</td><td>291,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6816</td><td>P2AX7i</td><td>132N6833</td></tr>
+<tr><td>HO1</td><td>236,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6815</td><td>P2AX7i</td><td>132N6832</td></tr>
+<tr><td rowspan="2">05-385A</td><td>LO</td><td>371,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N9618</td><td>P2AX7i</td><td>132N9620</td></tr>
+<tr><td>HO1</td><td>291,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6816</td><td>P2AX7i</td><td>132N6833</td></tr>
+<tr><td rowspan="2">05-395A</td><td>LO</td><td>380,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N9618</td><td>P2AX7i</td><td>132N9620</td></tr>
+<tr><td>HO1</td><td>291,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6816</td><td>P2AX7i</td><td>132N6833</td></tr>
+<tr><td rowspan="2">05-480A</td><td>LO</td><td>462,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N9619</td><td>P2AX8e</td><td>132N9621</td></tr>
+<tr><td>HO1</td><td>371,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N9618</td><td>P2AX7i</td><td>132N9620</td></tr>
+<tr><td rowspan="2">05-588A</td><td>LO</td><td>566,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>2 x 132N6816</td><td>P2AX7i</td><td>2 x 132N6833</td></tr>
+<tr><td>HO1</td><td>462,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N9619</td><td>P2AX8e</td><td>132N9621</td></tr>
+<tr><td rowspan="2">05-685A</td><td>LO</td><td>633,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>2 x 132N6817</td><td>P2AX7i</td><td>2 x 132N6834</td></tr>
+<tr><td>HO1</td><td>566,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>2 x 132N6816</td><td>P2AX7i</td><td>2 x 132N6833</td></tr>
+</table>
+</div>
 
 <span id="page-185"></span>
 
 **Tableau 99: Tableau de sélection pour Advanced Harmonic Filter OF7P2, 380-415 V, réseau 50 Hz - (suite)**
 
-|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter O**||**F7P2**|||
-|---|---|---|---|---|---|---|---|---|
-|**Code pro-**<br>**duit**|**Surcharge**<br>**nominale**|**Courant d’en**<br>**380–440 V**|**trée nominal**|**Courant**<br>**nominal**<br>|**IP20/UL type**|**ouvert**|||
-|||**RMS [A]**|**Fondamen-**<br>**tal [A]**|**380-415 V**<br>**50 Hz [A]**|**THDi : 5 %**<br>**Châssis**|**Nº de code**|**THDi : 10 %**<br>**Châssis**|**Nº de code**|
-|05-736A|LO|709,0|–|–|P2AX8e|2 x<br>132N9618|P2AX7i|2 x<br>132N9620|
-||HO1|633,0|–|–|P2AX8i|2 x<br>132N6817|P2AX7i|2 x<br>132N6834|
-|05-799A|LO|769,0|–|–|P2AX8e|2 x<br>132N9618|P2AX7i|2 x<br>132N9620|
-||HO1|669,0|–|–|P2AX8e|2 x<br>132N9618|P2AX7i|2 x<br>132N9620|
-|05-893A|LO|860,0|–|–|P2AX8e|2 x<br>132N9619|P2AX8e|2 x<br>132N9621|
-||HO1|769,0|–|–|P2AX8e|2 x<br>132N9618|P2AX7i|2 x<br>132N9620|
-|05-1 000|LO|963,0|–|–|P2AX8e|2 x<br>132N9619|P2AX8e|2 x<br>132N9621|
-||HO1|847,0|–|–|P2AX8e|2 x<br>132N9619|P2AX8e|2 x<br>132N9621|
-|05-1 120|LO|1 078,0|–|–|P2AX8e|3 x<br>132N9618|P2AX7i|3 x<br>132N9620|
-||HO1|963,0|–|–|P2AX8e|2 x<br>132N9619|P2AX8e|2 x<br>132N9621|
-|05-1 260|LO|1200,0|–|–|P2AX8e|3 x<br>132N9619|P2AX8e|3 x<br>132N9621|
-||HO1|1 059,0|–|–|P2AX8e|3 x<br>132N9618|P2AX7i|3 x<br>132N9620|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Variateur de fréquence</strong></th><th colspan="5"><strong>Advanced Harmonic Filter OF7P2</strong></th></tr>
+<tr><td rowspan="3"><strong>Code pro-duit</strong></td><td rowspan="3"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant d’entrée nominal 380–440 V</strong></td><td rowspan="3"><strong>Courant nominal 380-415 V 50 Hz [A]</strong></td><td colspan="4"><strong>IP20/UL type ouvert</strong></td></tr>
+<tr><td rowspan="2"><strong>RMS [A]</strong></td><td rowspan="2"><strong>Fondamen-tal [A]</strong></td><td colspan="2"><strong>THDi : 5 %</strong></td><td colspan="2"><strong>THDi : 10 %</strong></td></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td></tr>
+<tr><td rowspan="2">05-736A</td><td>LO</td><td>709,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9618</td><td>P2AX7i</td><td>2 x 132N9620</td></tr>
+<tr><td>HO1</td><td>633,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>2 x 132N6817</td><td>P2AX7i</td><td>2 x 132N6834</td></tr>
+<tr><td rowspan="2">05-799A</td><td>LO</td><td>769,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9618</td><td>P2AX7i</td><td>2 x 132N9620</td></tr>
+<tr><td>HO1</td><td>669,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9618</td><td>P2AX7i</td><td>2 x 132N9620</td></tr>
+<tr><td rowspan="2">05-893A</td><td>LO</td><td>860,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9619</td><td>P2AX8e</td><td>2 x 132N9621</td></tr>
+<tr><td>HO1</td><td>769,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9618</td><td>P2AX7i</td><td>2 x 132N9620</td></tr>
+<tr><td rowspan="2">05-1 000</td><td>LO</td><td>963,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9619</td><td>P2AX8e</td><td>2 x 132N9621</td></tr>
+<tr><td>HO1</td><td>847,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9619</td><td>P2AX8e</td><td>2 x 132N9621</td></tr>
+<tr><td rowspan="2">05-1 120</td><td>LO</td><td>1 078,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>3 x 132N9618</td><td>P2AX7i</td><td>3 x 132N9620</td></tr>
+<tr><td>HO1</td><td>963,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9619</td><td>P2AX8e</td><td>2 x 132N9621</td></tr>
+<tr><td rowspan="2">05-1 260</td><td>LO</td><td>1200,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>3 x 132N9619</td><td>P2AX8e</td><td>3 x 132N9621</td></tr>
+<tr><td>HO1</td><td>1 059,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>3 x 132N9618</td><td>P2AX7i</td><td>3 x 132N9620</td></tr>
+</table>
+</div>
 
 #### 12.3.1.3 Advanced Harmonic Filter OF7P2, 380-415 V, alimentation 60 Hz
 
 **Tableau 100: Terminologie utilisée dans le tableau de sélection de l’Advanced Harmonic Filter**
 
-|**Terme**|**Description**|
-|---|---|
-|Code produit|Code produit du variateur de fréquence. Le code produit se compose du code de tension réseau et<br>du code de courant nominal du code du modèle.|
-|Courant nominal d’entrée|Courant nominal d’entrée du variateur de fréquence en RMS et valeur fondamentale théorique de<br>la capacité de surcharge sélectionnée. La valeur RMS est la valeur effective des courants d’entrée, y<br>compris les harmoniques, au-dessus du courant fondamental ou de la fréquence du réseau. Le cou-<br>rant nominal d’entrée du variateur de fréquence correspond à la valeur fondamentale lorsqu’il est<br>combiné à un filtre harmonique avancé.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terme</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Code produit</td><td>Code produit du variateur de fréquence. Le code produit se compose du code de tension réseau et du code de courant nominal du code du modèle.</td></tr>
+<tr><td>Courant nominal d’entrée</td><td>Courant nominal d’entrée du variateur de fréquence en RMS et valeur fondamentale théorique de<br>la capacité de surcharge sélectionnée. La valeur RMS est la valeur effective des courants d’entrée, y compris les harmoniques, au-dessus du courant fondamental ou de la fréquence du réseau. Le cou-rant nominal d’entrée du variateur de fréquence correspond à la valeur fondamentale lorsqu’il est combiné à un filtre harmonique avancé.</td></tr>
+</table>
+</div>
 
 <span id="page-186"></span>
 
 **Tableau 100: Terminologie utilisée dans le tableau de sélection de l’Advanced Harmonic Filter - (suite)**
 
-|**Terme**|**Description**|
-|---|---|
-|Nº de code|Numéro de code produit du filtre qui correspond aux conditions de fonctionnement du variateur|
-||de fréquence. Les classes de protection sont IP20 et UL type ouvert. Un kit de mise à niveau IP21/UL<br>type 1 est disponible en option pour une meilleure protection. Le kit IP21/UL type 1 en option est<br>disponible en deux versions : avec et sans circuit intégré de déconnexion de condensateurs.|
-|Châssis|Désignation du châssis du filtre. La désignation du châssis sert de référence lors de la sélection des|
-||kits IP21/UL type 1 en option.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terme</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Nº de code</td><td>Numéro de code produit du filtre qui correspond aux conditions de fonctionnement du variateur<br>de fréquence. Les classes de protection sont IP20 et UL type ouvert. Un kit de mise à niveau IP21/UL type 1 est disponible en option pour une meilleure protection. Le kit IP21/UL type 1 en option est disponible en deux versions : avec et sans circuit intégré de déconnexion de condensateurs.</td></tr>
+<tr><td>Châssis</td><td>Désignation du châssis du filtre. La désignation du châssis sert de référence lors de la sélection des kits IP21/UL type 1 en option.</td></tr>
+</table>
+</div>
 
 **Tableau 101: Tableau de sélection pour Advanced Harmonic Filter OF7P2, 380-415 V, alimentation 60 Hz**
 
-|**Variateur de**<br>**Code pro-**<br>**duit**|**fréquence**<br>**Surcharge**<br>**nominale**|**Courant d’en**<br>**380-440 V**|**trée nominal**|**Courant**<br>**nominal**<br>|**Advanced H**<br>**IP20/UL type**|**armonic Filter O**<br>**ouvert**|**F7P2**||
-|---|---|---|---|---|---|---|---|---|
-|||**RMS [A]**|**Fondamen-**<br>**tal [A]**|**380-415 V**<br>**60 Hz [A]**|**THDi : 5 %**<br>**Châssis**|**Nº de code**|**THDi : 10 %**<br>**Châssis**|**Nº de code**|
-|05-01A3|Tous|1,1|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-01A8|Tous|1,5|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-02A4|Tous|2,0|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-003A|Tous|2,6|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-004A|Tous|3,5|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-05A6|Tous|5,0|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-07A2|Tous|6,5|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-09A2|Tous|8,8|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-12A5|Tous|11,2|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-16A0|Tous|15,3|–|–|P2AX1e|132N6492|P2AX1e|132N6786|
-|05-24A0|Tous|22,0|–|–|P2AX2e|132N6496|P2AX2i|132N6787|
-|05-31A0|Tous|30,0|–|–|P2AX2e|132N6497|P2AX2i|132N6788|
-|05-38A0|Tous|36,0|–|–|P2AX3i|132N6498|P2AX3i|132N6789|
-|05-43A0|Tous|43,0|–|–|P2AX3i|132N6499|P2AX3i|132N6790|
-|05-61A0|Tous|57,0|–|–|P2AX3i|132N6500|P2AX3i|132N6791|
-|05-73A0|Tous|70,0|–|–|P2AX4i|132N6501|P2AX4i|132N6792|
-|05-90A0|Tous|85,0|–|–|P2AX4e|132N6502|P2AX4e|132N6793|
-|05-106A|Tous|103,0|–|–|P2AX5e|132N6503|P2AX5e|132N6794|
-|05-147A|Tous|139,0|–|–|P2AX5e|132N6506|P2AX5e|132N6795|
-|05-170A|Tous|167,0|–|–|P2AX6e|132N6510|P2AX6i|132N6796|
-|05-206A|LO|198,0|–|–|P2AX7i|132N6511|P2AX6i|132N6798|
-||HO1|164,0|–|–|P2AX6e|132N6510|P2AX6i|132N6796|
-|05-245A|LO|236,0|–|–|P2AX7i|132N6512|P2AX7i|132N6799|
-||HO1|198,0|–|–|P2AX7i|132N6511|P2AX6i|132N6798|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Variateur de fréquence</strong></th><th colspan="4"><strong>Advanced Harmonic Filter OF7P2</strong></th></tr>
+<tr><td rowspan="3"><strong>Code pro-duit</strong></td><td rowspan="3"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant d’entrée nominal 380-440 V</strong></td><td rowspan="3"><strong>Courant nominal 380-415 V 60 Hz [A]</strong></td><td colspan="4"><strong>IP20/UL type ouvert</strong></td></tr>
+<tr><td rowspan="2"><strong>RMS [A]</strong></td><td rowspan="2"><strong>Fondamen-tal [A]</strong></td><td colspan="2"><strong>THDi : 5 %</strong></td><td colspan="2"><strong>THDi : 10 %</strong></td></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td></tr>
+<tr><td>05-01A3</td><td>Tous</td><td>1,1</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-01A8</td><td>Tous</td><td>1,5</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-02A4</td><td>Tous</td><td>2,0</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-003A</td><td>Tous</td><td>2,6</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-004A</td><td>Tous</td><td>3,5</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-05A6</td><td>Tous</td><td>5,0</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-07A2</td><td>Tous</td><td>6,5</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-09A2</td><td>Tous</td><td>8,8</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-12A5</td><td>Tous</td><td>11,2</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-16A0</td><td>Tous</td><td>15,3</td><td>–</td><td>–</td><td>P2AX1e</td><td>132N6492</td><td>P2AX1e</td><td>132N6786</td></tr>
+<tr><td>05-24A0</td><td>Tous</td><td>22,0</td><td>–</td><td>–</td><td>P2AX2e</td><td>132N6496</td><td>P2AX2i</td><td>132N6787</td></tr>
+<tr><td>05-31A0</td><td>Tous</td><td>30,0</td><td>–</td><td>–</td><td>P2AX2e</td><td>132N6497</td><td>P2AX2i</td><td>132N6788</td></tr>
+<tr><td>05-38A0</td><td>Tous</td><td>36,0</td><td>–</td><td>–</td><td>P2AX3i</td><td>132N6498</td><td>P2AX3i</td><td>132N6789</td></tr>
+<tr><td>05-43A0</td><td>Tous</td><td>43,0</td><td>–</td><td>–</td><td>P2AX3i</td><td>132N6499</td><td>P2AX3i</td><td>132N6790</td></tr>
+<tr><td>05-61A0</td><td>Tous</td><td>57,0</td><td>–</td><td>–</td><td>P2AX3i</td><td>132N6500</td><td>P2AX3i</td><td>132N6791</td></tr>
+<tr><td>05-73A0</td><td>Tous</td><td>70,0</td><td>–</td><td>–</td><td>P2AX4i</td><td>132N6501</td><td>P2AX4i</td><td>132N6792</td></tr>
+<tr><td>05-90A0</td><td>Tous</td><td>85,0</td><td>–</td><td>–</td><td>P2AX4e</td><td>132N6502</td><td>P2AX4e</td><td>132N6793</td></tr>
+<tr><td>05-106A</td><td>Tous</td><td>103,0</td><td>–</td><td>–</td><td>P2AX5e</td><td>132N6503</td><td>P2AX5e</td><td>132N6794</td></tr>
+<tr><td>05-147A</td><td>Tous</td><td>139,0</td><td>–</td><td>–</td><td>P2AX5e</td><td>132N6506</td><td>P2AX5e</td><td>132N6795</td></tr>
+<tr><td>05-170A</td><td>Tous</td><td>167,0</td><td>–</td><td>–</td><td>P2AX6e</td><td>132N6510</td><td>P2AX6i</td><td>132N6796</td></tr>
+<tr><td rowspan="2">05-206A</td><td>LO</td><td>198,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6511</td><td>P2AX6i</td><td>132N6798</td></tr>
+<tr><td>HO1</td><td>164,0</td><td>–</td><td>–</td><td>P2AX6e</td><td>132N6510</td><td>P2AX6i</td><td>132N6796</td></tr>
+<tr><td rowspan="2">05-245A</td><td>LO</td><td>236,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6512</td><td>P2AX7i</td><td>132N6799</td></tr>
+<tr><td>HO1</td><td>198,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6511</td><td>P2AX6i</td><td>132N6798</td></tr>
+</table>
+</div>
 
 <span id="page-187"></span>
 
-|**Variateur de**<br>**Code pro-**<br>**duit**|**fréquence**<br>**Surcharge**<br>**nominale**|**Courant d’en**<br>**380-440 V**|**trée nominal**|**Courant**<br>**nominal**|**Advanced H**<br>**IP20/UL type**|**armonic Filter O**<br>**ouvert**|**F7P2**||
-|---|---|---|---|---|---|---|---|---|
-|||**RMS [A]**|**Fondamen-**<br>|**380-415 V**<br>**60 Hz [A]**|**THDi : 5 %**||**THDi : 10 %**||
-||||**tal [A]**||**Châssis**|**Nº de code**|**Châssis**|**Nº de code**|
-|05-302A|LO|291,0|–|–|P2AX8i|132N6513|P2AX7i|132N6800|
-||HO1|236,0|–|–|P2AX7i|132N6512|P2AX7i|132N6799|
-|05-385A|LO|371,0|–|–|P2AX8e|132N6514|P2AX7e|132N6801|
-||HO1|291,0|–|–|P2AX8i|132N6513|P2AX7i|132N6800|
-|05-395A|LO|380,0|–|–|P2AX8e|132N6514|P2AX7e|132N6801|
-||HO1|291,0|–|–|P2AX8i|132N6513|P2AX7i|132N6800|
-|05-480A|LO|462,0|–|–|P2AX8e|132N9615|P2AX8e|132N9617|
-||HO1|371,0|–|–|P2AX8e|132N6514|P2AX7e|132N6801|
-|05-588A|LO|566,0|–|–|P2AX8i|2 x<br>132N6513|P2AX7i|2 x<br>132N6800|
-||HO1|462,0|–|–|P2AX8e|132N9615|P2AX8e|132N9617|
-|05-685A|LO|633,0|–|–|P2AX8e|2 x<br>132N6514|P2AX7e|2 x<br>132N6801|
-||HO1|566,0|–|–|P2AX8i|2 x<br>132N6513|P2AX7i|2 x<br>132N6800|
-|05-736A|LO|709,0|–|–|P2AX8e|2 x<br>132N6514|P2AX7e|2 x<br>132N6801|
-||HO1|633,0|–|–|P2AX8e|2 x<br>132N6514|P2AX7e|2 x<br>132N6801|
-|05-799A|LO|769,0|–|–|P2AX8e|2 x<br>132N9614|P2AX7e|2 x<br>132N9616|
-||HO1|669,0|–|–|P2AX8e|2 x<br>132N9614|P2AX7e|2 x<br>132N9616|
-|05-893A|LO|860,0|–|–|P2AX8e|2 x<br>132N9615|P2AX8e|2 x<br>132N9617|
-||HO1|769,0|–|–|P2AX8e|2 x<br>132N9614|P2AX7e|2 x<br>132N9616|
-|05-1 000|LO|963,0|–|–|P2AX8e|2 x<br>132N9615|P2AX8e|2 x<br>132N9617|
-||HO1|847,0|–|–|P2AX8e|2 x<br>132N9615|P2AX8e|2 x<br>132N9617|
-|05-1 120|LO|1 078,0|–|–|P2AX8e|3 x<br>132N9614|P2AX7e|3 x<br>132N9616|
-||HO1|963,0|–|–|P2AX8e|2 x<br>132N9615|P2AX8e|2 x<br>132N9617|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Variateur de fréquence</strong></th><th colspan="4"><strong>Advanced Harmonic Filter OF7P2</strong></th></tr>
+<tr><td rowspan="3"><strong>Code pro-duit</strong></td><td rowspan="3"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant d’entrée nominal 380-440 V</strong></td><td rowspan="3"><strong>Courant nominal 380-415 V 60 Hz [A]</strong></td><td colspan="4"><strong>IP20/UL type ouvert</strong></td></tr>
+<tr><td rowspan="2"><strong>RMS [A]</strong></td><td rowspan="2"><strong>Fondamen-tal [A]</strong></td><td colspan="2"><strong>THDi : 5 %</strong></td><td colspan="2"><strong>THDi : 10 %</strong></td></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td></tr>
+<tr><td rowspan="2">05-302A</td><td>LO</td><td>291,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>132N6513</td><td>P2AX7i</td><td>132N6800</td></tr>
+<tr><td>HO1</td><td>236,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6512</td><td>P2AX7i</td><td>132N6799</td></tr>
+<tr><td rowspan="2">05-385A</td><td>LO</td><td>371,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N6514</td><td>P2AX7e</td><td>132N6801</td></tr>
+<tr><td>HO1</td><td>291,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>132N6513</td><td>P2AX7i</td><td>132N6800</td></tr>
+<tr><td rowspan="2">05-395A</td><td>LO</td><td>380,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N6514</td><td>P2AX7e</td><td>132N6801</td></tr>
+<tr><td>HO1</td><td>291,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>132N6513</td><td>P2AX7i</td><td>132N6800</td></tr>
+<tr><td rowspan="2">05-480A</td><td>LO</td><td>462,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N9615</td><td>P2AX8e</td><td>132N9617</td></tr>
+<tr><td>HO1</td><td>371,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N6514</td><td>P2AX7e</td><td>132N6801</td></tr>
+<tr><td rowspan="2">05-588A</td><td>LO</td><td>566,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>2 x 132N6513</td><td>P2AX7i</td><td>2 x 132N6800</td></tr>
+<tr><td>HO1</td><td>462,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N9615</td><td>P2AX8e</td><td>132N9617</td></tr>
+<tr><td rowspan="2">05-685A</td><td>LO</td><td>633,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N6514</td><td>P2AX7e</td><td>2 x 132N6801</td></tr>
+<tr><td>HO1</td><td>566,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>2 x 132N6513</td><td>P2AX7i</td><td>2 x 132N6800</td></tr>
+<tr><td rowspan="2">05-736A</td><td>LO</td><td>709,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N6514</td><td>P2AX7e</td><td>2 x 132N6801</td></tr>
+<tr><td>HO1</td><td>633,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N6514</td><td>P2AX7e</td><td>2 x 132N6801</td></tr>
+<tr><td rowspan="2">05-799A</td><td>LO</td><td>769,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9614</td><td>P2AX7e</td><td>2 x 132N9616</td></tr>
+<tr><td>HO1</td><td>669,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9614</td><td>P2AX7e</td><td>2 x 132N9616</td></tr>
+<tr><td rowspan="2">05-893A</td><td>LO</td><td>860,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9615</td><td>P2AX8e</td><td>2 x 132N9617</td></tr>
+<tr><td>HO1</td><td>769,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9614</td><td>P2AX7e</td><td>2 x 132N9616</td></tr>
+<tr><td rowspan="2">05-1 000</td><td>LO</td><td>963,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9615</td><td>P2AX8e</td><td>2 x 132N9617</td></tr>
+<tr><td>HO1</td><td>847,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9615</td><td>P2AX8e</td><td>2 x 132N9617</td></tr>
+<tr><td rowspan="2">05-1 120</td><td>LO</td><td>1 078,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>3 x 132N9614</td><td>P2AX7e</td><td>3 x 132N9616</td></tr>
+<tr><td>HO1</td><td>963,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9615</td><td>P2AX8e</td><td>2 x 132N9617</td></tr>
+</table>
+</div>
 
 <span id="page-188"></span>
 
-|**Variateur de**|**fréquence**||||**Advanced Harmonic Filter O**||**F7P2**||
-|---|---|---|---|---|---|---|---|---|
-|**Code pro-**|**Surcharge**|**Courant d’en**|**trée nominal**|**Courant**|**IP20/UL type**|**ouvert**|||
-|**duit**|**nominale**|**380-440 V**||**nominal**|||||
-|||**RMS [A]**|**Fondamen-**<br>**tal [A]**|**380-415 V**<br>**60 Hz [A]**|**THDi : 5 %**<br>**Châssis**|**Nº de code**|**THDi : 10 %**<br>**Châssis**|**Nº de code**|
-|05-1 260|LO|1200,0|–|–|P2AX8e|3 x|P2AX8e|3 x|
-|||||||132N9615||132N9617|
-||HO1|1 059,0|–|–|P2AX8e|3 x|P2AX7e|3 x|
-|||||||132N9614||132N9616|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Variateur de fréquence</strong></th><th colspan="4"><strong>Advanced Harmonic Filter OF7P2</strong></th></tr>
+<tr><td rowspan="3"><strong>Code pro-duit</strong></td><td rowspan="3"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant d’entrée nominal 380-440 V</strong></td><td rowspan="3"><strong>Courant nominal 380-415 V 60 Hz [A]</strong></td><td colspan="4"><strong>IP20/UL type ouvert</strong></td></tr>
+<tr><td rowspan="2"><strong>RMS [A]</strong></td><td rowspan="2"><strong>Fondamen-tal [A]</strong></td><td colspan="2"><strong>THDi : 5 %</strong></td><td colspan="2"><strong>THDi : 10 %</strong></td></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td></tr>
+<tr><td rowspan="2">05-1 260</td><td>LO</td><td>1200,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>3 x 132N9615</td><td>P2AX8e</td><td>3 x 132N9617</td></tr>
+<tr><td>HO1</td><td>1 059,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>3 x 132N9614</td><td>P2AX7e</td><td>3 x 132N9616</td></tr>
+</table>
+</div>
 
 #### 12.3.1.4 Advanced Harmonic Filter OF7P2, 440-480 V, alimentation 60 Hz
 
 **Tableau 102: Terminologie utilisée dans le tableau de sélection de l’Advanced Harmonic Filter**
 
-|**Terme**|**Description**|
-|---|---|
-|Code produit|Code produit du variateur de fréquence. Le code produit se compose du code de tension réseau et<br>du code de courant nominal du code du modèle.|
-|Courant nominal d’entrée|Courant nominal d’entrée du variateur de fréquence en RMS et valeur fondamentale théorique de<br>la capacité de surcharge sélectionnée. La valeur RMS est la valeur effective des courants d’entrée, y<br>compris les harmoniques, au-dessus du courant fondamental ou de la fréquence du réseau. Le cou-<br>rant nominal d’entrée du variateur de fréquence correspond à la valeur fondamentale lorsqu’il est<br>combiné à un filtre harmonique avancé.|
-|Nº de code|Numéro de code produit du filtre qui correspond aux conditions de fonctionnement du variateur<br>de fréquence. Les classes de protection sont IP20 et UL type ouvert. Un kit de mise à niveau IP21/UL<br>type 1 est disponible en option pour une meilleure protection. Le kit IP21/UL type 1 en option est<br>disponible en deux versions : avec et sans circuit intégré de déconnexion de condensateurs.|
-|Châssis|Désignation du châssis du filtre. La désignation du châssis sert de référence lors de la sélection des<br>kits IP21/UL type 1 en option.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terme</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Code produit</td><td>Code produit du variateur de fréquence. Le code produit se compose du code de tension réseau et du code de courant nominal du code du modèle.</td></tr>
+<tr><td>Courant nominal d’entrée</td><td>Courant nominal d’entrée du variateur de fréquence en RMS et valeur fondamentale théorique de<br>la capacité de surcharge sélectionnée. La valeur RMS est la valeur effective des courants d’entrée, y compris les harmoniques, au-dessus du courant fondamental ou de la fréquence du réseau. Le cou-rant nominal d’entrée du variateur de fréquence correspond à la valeur fondamentale lorsqu’il est combiné à un filtre harmonique avancé.</td></tr>
+<tr><td>Nº de code</td><td>Numéro de code produit du filtre qui correspond aux conditions de fonctionnement du variateur<br>de fréquence. Les classes de protection sont IP20 et UL type ouvert. Un kit de mise à niveau IP21/UL type 1 est disponible en option pour une meilleure protection. Le kit IP21/UL type 1 en option est disponible en deux versions : avec et sans circuit intégré de déconnexion de condensateurs.</td></tr>
+<tr><td>Châssis</td><td>Désignation du châssis du filtre. La désignation du châssis sert de référence lors de la sélection des kits IP21/UL type 1 en option.</td></tr>
+</table>
+</div>
 
 **Tableau 103: Tableau de sélection pour Advanced Harmonic Filter OF7P2, 440-480 V, alimentation 60 Hz**
 
-|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter O**||**F7P2**|||
-|---|---|---|---|---|---|---|---|---|
-|**Code pro-**|**Surcharge**|**Courant d’en**|**trée nominal**|**Courant**|**IP20/UL type**|**ouvert**|||
-|**duit**|**nominale**|**441-500 V**||**nominal**|||||
-|||**RMS [A]**|**Fondamen-**|**440-480 V**<br>|**THDi : 5 %**||**THDi : 10 %**||
-||||**tal [A]**|**60 Hz [A]**|**Châssis**|**Nº de code**|**Châssis**|**Nº de code**|
-|05-01A3|Tous|0,9|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-01A8|Tous|1,3|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-02A4|Tous|1,8|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-003A|Tous|2,3|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-004A|Tous|3,1|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-05A6|Tous|4,3|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-07A2|Tous|5,7|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-09A2|Tous|7,4|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
-|05-12A5|Tous|9,8|–|–|P2AX1i|132N6491|P2AX1i|132N6785|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Variateur de fréquence</strong></th><th colspan="5"><strong>Advanced Harmonic Filter OF7P2</strong></th></tr>
+<tr><td rowspan="3"><strong>Code pro-duit</strong></td><td rowspan="3"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant d’entrée nominal 441-500 V</strong></td><td rowspan="3"><strong>Courant nominal 440-480 V 60 Hz [A]</strong></td><td colspan="4"><strong>IP20/UL type ouvert</strong></td></tr>
+<tr><td rowspan="2"><strong>RMS [A]</strong></td><td rowspan="2"><strong>Fondamen-tal [A]</strong></td><td colspan="2"><strong>THDi : 5 %</strong></td><td colspan="2"><strong>THDi : 10 %</strong></td></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td></tr>
+<tr><td>05-01A3</td><td>Tous</td><td>0,9</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-01A8</td><td>Tous</td><td>1,3</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-02A4</td><td>Tous</td><td>1,8</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-003A</td><td>Tous</td><td>2,3</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-004A</td><td>Tous</td><td>3,1</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-05A6</td><td>Tous</td><td>4,3</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-07A2</td><td>Tous</td><td>5,7</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-09A2</td><td>Tous</td><td>7,4</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+<tr><td>05-12A5</td><td>Tous</td><td>9,8</td><td>–</td><td>–</td><td>P2AX1i</td><td>132N6491</td><td>P2AX1i</td><td>132N6785</td></tr>
+</table>
+</div>
 
 <span id="page-189"></span>
 
-|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter**||**OF7P2**|||
-|---|---|---|---|---|---|---|---|---|
-|**Code pro-**<br>**duit**|**Surcharge**<br>**nominale**|**Courant d’en**<br>**441-500 V**|**trée nominal**|**Courant**<br>**nominal**|**IP20/UL type**|**ouvert**|||
-|||**RMS [A]**|**Fondamen-**|**440-480 V**<br>**60 H [A]**|**THDi : 5 %**||**THDi : 10 %**||
-||||**tal [A]**|**z**|**Châssis**|**Nº de code**|**Châssis**|**Nº de code**|
-|05-16A0|Tous|13,4|–|–|P2AX1e|132N6492|P2AX1e|132N6786|
-|05-24A0|Tous|20,0|–|–|P2AX2e|132N6496|P2AX2i|132N6787|
-|05-31A0|Tous|26,0|–|–|P2AX2e|132N6497|P2AX2i|132N6788|
-|05-38A0|Tous|31,0|–|–|P2AX3i|132N6498|P2AX3i|132N6789|
-|05-43A0|Tous|37,0|–|–|P2AX3i|132N6499|P2AX3i|132N6790|
-|05-61A0|Tous|50,0|–|–|P2AX3i|132N6500|P2AX3i|132N6791|
-|05-73A0|Tous|61,0|–|–|P2AX4i|132N6501|P2AX4i|132N6792|
-|05-90A0|Tous|74,0|–|–|P2AX4e|132N6502|P2AX4e|132N6793|
-|05-106A|Tous|90,0|–|–|P2AX5e|132N6503|P2AX5e|132N6794|
-|05-147A|Tous|122,0|–|–|P2AX5e|132N6506|P2AX5e|132N6795|
-|05-170A|Tous|145,0|–|–|P2AX6e|132N6510|P2AX6i|132N6796|
-|05-206A|LO|189,0|–|–|P2AX7i|132N6511|P2AX6i|132N6798|
-||HO1|160,0|–|–|P2AX6e|132N6510|P2AX6i|132N6796|
-|05-245A|LO|231,0|–|–|P2AX7i|132N6512|P2AX7i|132N6799|
-||HO1|189,0|–|–|P2AX7i|132N6511|P2AX6i|132N6798|
-|05-302A|LO|291,0|–|–|P2AX8i|132N6513|P2AX7i|132N6800|
-||HO1|231,0|–|–|P2AX7i|132N6512|P2AX7i|132N6799|
-|05-385A|LO|350,0|–|–|P2AX8e|132N6514|P2AX7e|132N6801|
-||HO1|291,0|–|–|P2AX8i|132N6513|P2AX7i|132N6800|
-|05-395A|LO|350,0|–|–|P2AX8e|132N6514|P2AX7e|132N6801|
-||HO1|291,0|–|–|P2AX8i|132N6513|P2AX7i|132N6800|
-|05-480A|LO|439,0|–|–|P2AX8e|132N9615|P2AX8e|132N9617|
-||HO1|350,0|–|–|P2AX8e|132N6514|P2AX7e|132N6801|
-|05-588A|LO|501,0|–|–|P2AX8i|2 x<br>132N6513|P2AX7i|2 x<br>132N6800|
-||HO1|439,0|–|–|P2AX8e|132N9615|P2AX8e|132N9617|
-|05-685A|LO|568,0|–|–|P2AX8i|2 x<br>132N6513|P2AX7i|2 x<br>132N6800|
-||HO1|501,0|–|–|P2AX8i|2 x<br>132N6513|P2AX7i|2 x<br>132N6800|
-|05-736A|LO|633,0|–|–|P2AX8e|2 x<br>132N6514|P2AX7e|2 x<br>132N6801|
-||HO1|568,0|–|–|P2AX8i|2 x<br>132N6513|P2AX7i|2 x<br>132N6800|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Variateur de fréquence</strong></th><th colspan="5"><strong>Advanced Harmonic Filter OF7P2</strong></th></tr>
+<tr><td rowspan="3"><strong>Code pro-duit</strong></td><td rowspan="3"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant d’entrée nominal 441-500 V</strong></td><td rowspan="3"><strong>Courant nominal 440-480 V 60 Hz [A]</strong></td><td colspan="4"><strong>IP20/UL type ouvert</strong></td></tr>
+<tr><td rowspan="2"><strong>RMS [A]</strong></td><td rowspan="2"><strong>Fondamen-tal [A]</strong></td><td colspan="2"><strong>THDi : 5 %</strong></td><td colspan="2"><strong>THDi : 10 %</strong></td></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td></tr>
+<tr><td>05-16A0</td><td>Tous</td><td>13,4</td><td>–</td><td>–</td><td>P2AX1e</td><td>132N6492</td><td>P2AX1e</td><td>132N6786</td></tr>
+<tr><td>05-24A0</td><td>Tous</td><td>20,0</td><td>–</td><td>–</td><td>P2AX2e</td><td>132N6496</td><td>P2AX2i</td><td>132N6787</td></tr>
+<tr><td>05-31A0</td><td>Tous</td><td>26,0</td><td>–</td><td>–</td><td>P2AX2e</td><td>132N6497</td><td>P2AX2i</td><td>132N6788</td></tr>
+<tr><td>05-38A0</td><td>Tous</td><td>31,0</td><td>–</td><td>–</td><td>P2AX3i</td><td>132N6498</td><td>P2AX3i</td><td>132N6789</td></tr>
+<tr><td>05-43A0</td><td>Tous</td><td>37,0</td><td>–</td><td>–</td><td>P2AX3i</td><td>132N6499</td><td>P2AX3i</td><td>132N6790</td></tr>
+<tr><td>05-61A0</td><td>Tous</td><td>50,0</td><td>–</td><td>–</td><td>P2AX3i</td><td>132N6500</td><td>P2AX3i</td><td>132N6791</td></tr>
+<tr><td>05-73A0</td><td>Tous</td><td>61,0</td><td>–</td><td>–</td><td>P2AX4i</td><td>132N6501</td><td>P2AX4i</td><td>132N6792</td></tr>
+<tr><td>05-90A0</td><td>Tous</td><td>74,0</td><td>–</td><td>–</td><td>P2AX4e</td><td>132N6502</td><td>P2AX4e</td><td>132N6793</td></tr>
+<tr><td>05-106A</td><td>Tous</td><td>90,0</td><td>–</td><td>–</td><td>P2AX5e</td><td>132N6503</td><td>P2AX5e</td><td>132N6794</td></tr>
+<tr><td>05-147A</td><td>Tous</td><td>122,0</td><td>–</td><td>–</td><td>P2AX5e</td><td>132N6506</td><td>P2AX5e</td><td>132N6795</td></tr>
+<tr><td>05-170A</td><td>Tous</td><td>145,0</td><td>–</td><td>–</td><td>P2AX6e</td><td>132N6510</td><td>P2AX6i</td><td>132N6796</td></tr>
+<tr><td rowspan="2">05-206A</td><td>LO</td><td>189,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6511</td><td>P2AX6i</td><td>132N6798</td></tr>
+<tr><td>HO1</td><td>160,0</td><td>–</td><td>–</td><td>P2AX6e</td><td>132N6510</td><td>P2AX6i</td><td>132N6796</td></tr>
+<tr><td rowspan="2">05-245A</td><td>LO</td><td>231,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6512</td><td>P2AX7i</td><td>132N6799</td></tr>
+<tr><td>HO1</td><td>189,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6511</td><td>P2AX6i</td><td>132N6798</td></tr>
+<tr><td rowspan="2">05-302A</td><td>LO</td><td>291,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>132N6513</td><td>P2AX7i</td><td>132N6800</td></tr>
+<tr><td>HO1</td><td>231,0</td><td>–</td><td>–</td><td>P2AX7i</td><td>132N6512</td><td>P2AX7i</td><td>132N6799</td></tr>
+<tr><td rowspan="2">05-385A</td><td>LO</td><td>350,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N6514</td><td>P2AX7e</td><td>132N6801</td></tr>
+<tr><td>HO1</td><td>291,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>132N6513</td><td>P2AX7i</td><td>132N6800</td></tr>
+<tr><td rowspan="2">05-395A</td><td>LO</td><td>350,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N6514</td><td>P2AX7e</td><td>132N6801</td></tr>
+<tr><td>HO1</td><td>291,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>132N6513</td><td>P2AX7i</td><td>132N6800</td></tr>
+<tr><td rowspan="2">05-480A</td><td>LO</td><td>439,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N9615</td><td>P2AX8e</td><td>132N9617</td></tr>
+<tr><td>HO1</td><td>350,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N6514</td><td>P2AX7e</td><td>132N6801</td></tr>
+<tr><td rowspan="2">05-588A</td><td>LO</td><td>501,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>2 x 132N6513</td><td>P2AX7i</td><td>2 x 132N6800</td></tr>
+<tr><td>HO1</td><td>439,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>132N9615</td><td>P2AX8e</td><td>132N9617</td></tr>
+<tr><td rowspan="2">05-685A</td><td>LO</td><td>568,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>2 x 132N6513</td><td>P2AX7i</td><td>2 x 132N6800</td></tr>
+<tr><td>HO1</td><td>501,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>2 x 132N6513</td><td>P2AX7i</td><td>2 x 132N6800</td></tr>
+<tr><td rowspan="2">05-736A</td><td>LO</td><td>633,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N6514</td><td>P2AX7e</td><td>2 x 132N6801</td></tr>
+<tr><td>HO1</td><td>568,0</td><td>–</td><td>–</td><td>P2AX8i</td><td>2 x 132N6513</td><td>P2AX7i</td><td>2 x 132N6800</td></tr>
+</table>
+</div>
 
 <span id="page-190"></span>
 
-|**Variateur de**|**fréquence**|||**Advanced Harmonic Filter O**||**F7P2**|||
-|---|---|---|---|---|---|---|---|---|
-|**Code pro-**|**Surcharge**|**Courant d’en**|**trée nominal**|**Courant**|**IP20/UL type**|**ouvert**|||
-|**duit**|**nominale**|**441-500 V**||**nominal**|||||
-|||**RMS [A]**|**Fondamen-**<br>**tal [A]**|**440-480 V**<br>**60 Hz [A]**|**THDi : 5 %**<br>**Châssis**|**Nº de code**|**THDi : 10 %**<br>**Châssis**|**Nº de code**|
-|05-799A|LO|703,0|–|–|P2AX8e|2 x<br>132N6514|P2AX7e|2 x<br>132N6801|
-||HO1|629,0|–|–|P2AX8e|2 x<br>132N6514|P2AX7e|2 x<br>132N6801|
-|05-893A|LO|755,0|–|–|P2AX8e|2 x<br>132N9614|P2AX7e|2 x<br>132N9616|
-||HO1|674,0|–|–|P2AX8e|2 x<br>132N6514|P2AX7e|2 x<br>132N6801|
-|05-1 000|LO|863,0|–|–|P2AX8e|2 x<br>132N9615|P2AX8e|2 x<br>132N9617|
-||HO1|755,0|–|–|P2AX8e|2 x<br>132N9614|P2AX7e|2 x<br>132N9616|
-|05-1 120|LO|990,0|–|–|P2AX8e|3 x<br>132N6514|P2AX7e|3 x<br>132N6801|
-||HO1|863,0|–|–|P2AX8e|2 x<br>132N9615|P2AX8e|2 x<br>132N9617|
-|05-1 260|LO|1 107,0|–|–|P2AX8e|3 x<br>132N9614|P2AX7e|3 x<br>132N9616|
-||HO1|990,0|–|–|P2AX8e|3 x<br>132N6514|P2AX7e|3 x<br>132N6801|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Variateur de fréquence</strong></th><th colspan="5"><strong>Advanced Harmonic Filter OF7P2</strong></th></tr>
+<tr><td rowspan="3"><strong>Code pro-duit</strong></td><td rowspan="3"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant d’entrée nominal 441-500 V</strong></td><td rowspan="3"><strong>Courant nominal 440-480 V 60 Hz [A]</strong></td><td colspan="4"><strong>IP20/UL type ouvert</strong></td></tr>
+<tr><td rowspan="2"><strong>RMS [A]</strong></td><td rowspan="2"><strong>Fondamen-tal [A]</strong></td><td colspan="2"><strong>THDi : 5 %</strong></td><td colspan="2"><strong>THDi : 10 %</strong></td></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td></tr>
+<tr><td rowspan="2">05-799A</td><td>LO</td><td>703,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N6514</td><td>P2AX7e</td><td>2 x 132N6801</td></tr>
+<tr><td>HO1</td><td>629,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N6514</td><td>P2AX7e</td><td>2 x 132N6801</td></tr>
+<tr><td rowspan="2">05-893A</td><td>LO</td><td>755,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9614</td><td>P2AX7e</td><td>2 x 132N9616</td></tr>
+<tr><td>HO1</td><td>674,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N6514</td><td>P2AX7e</td><td>2 x 132N6801</td></tr>
+<tr><td rowspan="2">05-1 000</td><td>LO</td><td>863,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9615</td><td>P2AX8e</td><td>2 x 132N9617</td></tr>
+<tr><td>HO1</td><td>755,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9614</td><td>P2AX7e</td><td>2 x 132N9616</td></tr>
+<tr><td rowspan="2">05-1 120</td><td>LO</td><td>990,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>3 x 132N6514</td><td>P2AX7e</td><td>3 x 132N6801</td></tr>
+<tr><td>HO1</td><td>863,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>2 x 132N9615</td><td>P2AX8e</td><td>2 x 132N9617</td></tr>
+<tr><td rowspan="2">05-1 260</td><td>LO</td><td>1 107,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>3 x 132N9614</td><td>P2AX7e</td><td>3 x 132N9616</td></tr>
+<tr><td>HO1</td><td>990,0</td><td>–</td><td>–</td><td>P2AX8e</td><td>3 x 132N6514</td><td>P2AX7e</td><td>3 x 132N6801</td></tr>
+</table>
+</div>
 
 #### 12.3.1.5 Kits IP21/UL type 1 et plaques arrière pour Advanced Harmonic Filter OF7P2
 
 **Tableau 104: Terminologie utilisée dans les tableaux de sélection du kit IP21/UL type 1 pour Advanced Harmonic Filter OF7P2**
 
-|**Terme**|**Description**|
-|---|---|
-|Châssis|Désignation de l’armoire du filtre avec classe de protection IP20/UL type 1.|
-|Kit IP21/type 1|Les kits en option sont conçus comme des kits génériques qui correspondent aux ar-<br>moires individuelles du filtre harmonique. Le kit de mise à niveau est destiné à une instal-<br>lation sur site.|
-|Kit de base|Kit de base sans circuit intégré pour déconnecter les condensateurs du filtre. Ce kit fait<br>passer la classe de protection du filtre à IP21/UL type 1.|
-|Avec circuit intégré|Kit de base avec circuit intégré pour déconnecter les condensateurs du filtre. Ce kit fait<br>passer le filtre à une classe de protection IP21/UL type 1, et comprend un circuit intégré<br>pour déconnecter les condensateurs du filtre au moyen d’une fonction de commande<br>dédiée du variateur de fréquence. Il s’agit de kits génériques qui prennent en charge le<br>programme complet de filtre harmonique avec des réglages individuels correspondant à<br>la tension d’alimentation du réseau.|
-|Châssis IP21/type 1|Désignation de l’armoire du filtre complet avec le kit IP21/UL type 1 monté.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terme</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Châssis</td><td>Désignation de l’armoire du filtre avec classe de protection IP20/UL type 1.</td></tr>
+<tr><td>Kit IP21/type 1</td><td>Les kits en option sont conçus comme des kits génériques qui correspondent aux ar-moires individuelles du filtre harmonique. Le kit de mise à niveau est destiné à une instal-lation sur site.</td></tr>
+<tr><td>Kit de base</td><td>Kit de base sans circuit intégré pour déconnecter les condensateurs du filtre. Ce kit fait passer la classe de protection du filtre à IP21/UL type 1.</td></tr>
+<tr><td>Avec circuit intégré</td><td>Kit de base avec circuit intégré pour déconnecter les condensateurs du filtre. Ce kit fait passer le filtre à une classe de protection IP21/UL type 1, et comprend un circuit intégré pour déconnecter les condensateurs du filtre au moyen d’une fonction de commande dédiée du variateur de fréquence. Il s’agit de kits génériques qui prennent en charge le programme complet de filtre harmonique avec des réglages individuels correspondant à la tension d’alimentation du réseau.</td></tr>
+<tr><td>Châssis IP21/type 1</td><td>Désignation de l’armoire du filtre complet avec le kit IP21/UL type 1 monté.</td></tr>
+</table>
+</div>
 
 <span id="page-191"></span>
 
 **Tableau 105: Accessoires pour Advanced Harmonic Filter OF7P2**
 
-|**Kit de mise à niveau IP21 (accessoire)**||||**Plaque arrière**|
-|---|---|---|---|---|
-|**Kit de base**||**Kit avec circuit de découplage des c**<br>**gré**|**ondensateurs inté-**||
-|**Nom**|**Code produit**|**Nom**|**Code produit**|**Code produit**|
-|Kit IP21/UL type 1 – P2KX1b|136B3119|Kit IP21/UL type 1 + contacteur –<br>P2KX1b|136B3132|130B3283|
-|Kit IP21/UL type 1 – P2KX2b|136B3120|Kit IP21/UL type 1 + contacteur –<br>P2KX2b|136B3133|130B3284|
-|Kit IP21/UL type 1 – P2KX3b|136B3121|Kit IP21/UL type 1 + contacteur –<br>P2KX3b|136B3134|130B3285|
-|Kit IP21/UL type 1 – P2KX4b|136B3122|Kit IP21/UL type 1 + contacteur –<br>P2KX4b|136B3135|130B3286|
-|Kit IP21/UL type 1 – P2KX5b|136B3123|Kit IP21/UL type 1 + contacteur –<br>P2KX5b|136B3136|130B3287|
-|Kit IP21/UL type 1 – P2KX6b|136B3124|Kit IP21/UL type 1 + contacteur –<br>P2KX6b|136B3137|130B3287|
-|Kit IP21/UL type 1 – P2KX7b|136B3125|Kit IP21/UL type 1 + contacteur –<br>P2KX7b|136B3138|130B3288|
-|Kit IP21/UL type 1 – P2KX8b|136B3126|Kit IP21/UL type 1 + contacteur –<br>P2KX8b|136B3139|130B3288|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Kit de mise à niveau IP21 (accessoire)</strong></th><th rowspan="2"><strong>Plaque arrière</strong></th></tr>
+<tr><td colspan="2"><strong>Kit de base</strong></td><td colspan="2"><strong>Kit avec circuit de découplage des condensateurs inté-gré</strong></td></tr>
+<tr><td><strong>Nom</strong></td><td><strong>Code produit</strong></td><td><strong>Nom</strong></td><td><strong>Code produit</strong></td><td><strong>Code produit</strong></td></tr>
+<tr><td>Kit IP21/UL type 1 – P2KX1b</td><td>136B3119</td><td>Kit IP21/UL type 1 + contacteur – P2KX1b</td><td>136B3132</td><td>130B3283</td></tr>
+<tr><td>Kit IP21/UL type 1 – P2KX2b</td><td>136B3120</td><td>Kit IP21/UL type 1 + contacteur – P2KX2b</td><td>136B3133</td><td>130B3284</td></tr>
+<tr><td>Kit IP21/UL type 1 – P2KX3b</td><td>136B3121</td><td>Kit IP21/UL type 1 + contacteur – P2KX3b</td><td>136B3134</td><td>130B3285</td></tr>
+<tr><td>Kit IP21/UL type 1 – P2KX4b</td><td>136B3122</td><td>Kit IP21/UL type 1 + contacteur – P2KX4b</td><td>136B3135</td><td>130B3286</td></tr>
+<tr><td>Kit IP21/UL type 1 – P2KX5b</td><td>136B3123</td><td>Kit IP21/UL type 1 + contacteur – P2KX5b</td><td>136B3136</td><td>130B3287</td></tr>
+<tr><td>Kit IP21/UL type 1 – P2KX6b</td><td>136B3124</td><td>Kit IP21/UL type 1 + contacteur – P2KX6b</td><td>136B3137</td><td>130B3287</td></tr>
+<tr><td>Kit IP21/UL type 1 – P2KX7b</td><td>136B3125</td><td>Kit IP21/UL type 1 + contacteur – P2KX7b</td><td>136B3138</td><td>130B3288</td></tr>
+<tr><td>Kit IP21/UL type 1 – P2KX8b</td><td>136B3126</td><td>Kit IP21/UL type 1 + contacteur – P2KX8b</td><td>136B3139</td><td>130B3288</td></tr>
+</table>
+</div>
 
 ### 12.3.2 Filtres sinus
 
@@ -662,124 +752,141 @@ Pour plus d’informations sur l’installation des filtres, voir le _Guide d’
 
 **Tableau 106: Terminologie utilisée dans le tableau de sélection des filtres sinus**
 
-|**Terme**|**Description**|
-|---|---|
-|Code produit|Code produit du variateur de fréquence. Le code produit se compose du code de tension<br>réseau et du code de courant nominal du code du modèle.|
-|Réglage de surcharge|Réglage de surcharge du variateur de fréquence.|
-|Courant nominal de sortie|Courant nominal de sortie du variateur de fréquence dans la plage de tension<br>d’alimentation donnée et selon la capacité de surcharge sélectionnée.|
-|Courant nominal|Courant nominal du filtre dans la plage de tension d’alimentation donnée, fréquence du<br>moteur 0-70 Hz.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terme</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Code produit</td><td>Code produit du variateur de fréquence. Le code produit se compose du code de tension réseau et du code de courant nominal du code du modèle.</td></tr>
+<tr><td>Réglage de surcharge</td><td>Réglage de surcharge du variateur de fréquence.</td></tr>
+<tr><td>Courant nominal de sortie</td><td>Courant nominal de sortie du variateur de fréquence dans la plage de tension d’alimentation donnée et selon la capacité de surcharge sélectionnée.</td></tr>
+<tr><td>Courant nominal</td><td>Courant nominal du filtre dans la plage de tension d’alimentation donnée, fréquence du moteur 0-70 Hz.</td></tr>
+</table>
+</div>
 
 <span id="page-192"></span>
 
 **Tableau 106: Terminologie utilisée dans le tableau de sélection des filtres sinus - (suite)**
 
-|**Terme**|**Description**|
-|---|---|
-|N° de code|Numéro de code produit du filtre sinus qui correspond aux conditions de fonctionne-<br>ment du variateur de fréquence. Les classes de protection sont IP00 ou IP20 et UL type<br>ouvert. Un kit de mise à niveau IP21/UL type 1 est disponible en option.|
-|Châssis|Désignation du châssis du filtre, également utilisée comme référence dans les schémas<br>mécaniques.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terme</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>N° de code</td><td>Numéro de code produit du filtre sinus qui correspond aux conditions de fonctionne-ment du variateur de fréquence. Les classes de protection sont IP00 ou IP20 et UL type ouvert. Un kit de mise à niveau IP21/UL type 1 est disponible en option.</td></tr>
+<tr><td>Châssis</td><td>Désignation du châssis du filtre, également utilisée comme référence dans les schémas mécaniques.</td></tr>
+</table>
+</div>
 
 **Tableau 107: Tableau de sélection pour le Sine-wave Filter OF7S1**
 
-|**Variateur d**<br>**Code pro-**|**e fréquence**<br>**Surcharge**|**Courant nominal de sor-**||**Sine-wave F**<br>**Courant no**|**ilter**<br>**minal**|**IP00/UL type ouvert**||**IP20/UL type ouvert<sup>(1)</sup>**||
-|---|---|---|---|---|---|---|---|---|---|
-|**duit**|**nominale**|**tie**||||||||
-|||**380-440 V**<br>**[A]**|**441-500 V**<br>**[A]**|**380-440 V**<br>**[A]**|**441-500 V**<br>**[A]**|**N° de code**|**Châssis**|**N° de code**|**Châssis**|
-|05-01A3|LO|1,3|1,2|2,4|2,1|132H4239|S1C02|132H5070|S1A02|
-||HO1|1,3|1,2|2,4|2,1|132H4239|S1C02|132H5070|S1A02|
-||HO2|0,9|0,8|2,4|2,1|132H4239|S1C02|132H5070|S1A02|
-|05-01A8|LO|1,8|1,6|2,4|2,1|132H4239|S1C02|132H5070|S1A02|
-||HO1|1,8|1,6|2,4|2,1|132H4239|S1C02|132H5070|S1A02|
-||HO2|1,3|1,1|2,4|2,1|132H4239|S1C02|132H5070|S1A02|
-|05-02A4|LO|2,4|2,1|2,4|2,1|132H4239|S1C02|132H5070|S1A02|
-||HO1|2,4|2,1|2,4|2,1|132H4239|S1C02|132H5070|S1A02|
-||HO2|1,8|1,6|2,4|2,1|132H4239|S1C02|132H5070|S1A02|
-|05-03A0|LO|3,0|2,1|4,0|3,4|132H5061|S1C02|132H5071|S1A02|
-||HO1|3,0|2,7|4,0|3,4|132H5061|S1C02|132H5071|S1A02|
-||HO2|2,4|2,1|4,0|3,4|132H5061|S1C02|132H5071|S1A02|
-|05-04A0|LO|4,0|3,4|4,0|3,4|132H5061|S1C02|132H5071|S1A02|
-||HO1|4,0|3,4|4,0|3,4|132H5061|S1C02|132H5071|S1A02|
-||HO2|3,4|3,0|4,0|3,4|132H5061|S1C02|132H5071|S1A02|
-|05-05A6|LO|5,6|4,8|7,2|6,3|132H5062|S1C02|132H5072|S1A02|
-||HO1|5,6|4,8|7,2|6,3|132H5062|S1C02|132H5072|S1A02|
-||HO2|4,3|3,4|7,2|6,3|132H5062|S1C02|132H5072|S1A02|
-|05-07A2|LO|7,2|6,3|7,2|6,3|132H5062|S1C02|132H5072|S1A02|
-||HO1|7,2|6,3|7,2|6,3|132H5062|S1C02|132H5072|S1A02|
-||HO2|5,6|4,8|7,2|6,3|132H5062|S1C02|132H5072|S1A02|
-|05-09A2|LO|9,2|8,2|12,5|11|132H5063|S1C02|132H5073|S1A02|
-||HO1|9,2|8,2|12,5|11|132H5063|S1C02|132H5073|S1A02|
-||HO2|8|6,3|12,5|11|132H5063|S1C02|132H5073|S1A02|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Variateur de fréquence</strong></th><th colspan="6"><strong>Sine-wave Filter</strong></th></tr>
+<tr><td rowspan="2"><strong>Code pro-duit</strong></td><td rowspan="2"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant nominal de sor-tie</strong></td><td colspan="2"><strong>Courant nominal</strong></td><td colspan="2"><strong>IP00/UL type ouvert</strong></td><td colspan="2"><strong>IP20/UL type ouvert</strong> <sup>(1)</sup></td></tr>
+<tr><td><strong>380-440 V [A]</strong></td><td><strong>441-500 V [A]</strong></td><td><strong>380-440 V [A]</strong></td><td><strong>441-500 V [A]</strong></td><td><strong>N° de code</strong></td><td><strong>Châssis</strong></td><td><strong>N° de code</strong></td><td><strong>Châssis</strong></td></tr>
+<tr><td rowspan="3">05-01A3</td><td>LO</td><td>1,3</td><td>1,2</td><td>2,4</td><td>2,1</td><td>132H4239</td><td>S1C02</td><td>132H5070</td><td>S1A02</td></tr>
+<tr><td>HO1</td><td>1,3</td><td>1,2</td><td>2,4</td><td>2,1</td><td>132H4239</td><td>S1C02</td><td>132H5070</td><td>S1A02</td></tr>
+<tr><td>HO2</td><td>0,9</td><td>0,8</td><td>2,4</td><td>2,1</td><td>132H4239</td><td>S1C02</td><td>132H5070</td><td>S1A02</td></tr>
+<tr><td rowspan="3">05-01A8</td><td>LO</td><td>1,8</td><td>1,6</td><td>2,4</td><td>2,1</td><td>132H4239</td><td>S1C02</td><td>132H5070</td><td>S1A02</td></tr>
+<tr><td>HO1</td><td>1,8</td><td>1,6</td><td>2,4</td><td>2,1</td><td>132H4239</td><td>S1C02</td><td>132H5070</td><td>S1A02</td></tr>
+<tr><td>HO2</td><td>1,3</td><td>1,1</td><td>2,4</td><td>2,1</td><td>132H4239</td><td>S1C02</td><td>132H5070</td><td>S1A02</td></tr>
+<tr><td rowspan="3">05-02A4</td><td>LO</td><td>2,4</td><td>2,1</td><td>2,4</td><td>2,1</td><td>132H4239</td><td>S1C02</td><td>132H5070</td><td>S1A02</td></tr>
+<tr><td>HO1</td><td>2,4</td><td>2,1</td><td>2,4</td><td>2,1</td><td>132H4239</td><td>S1C02</td><td>132H5070</td><td>S1A02</td></tr>
+<tr><td>HO2</td><td>1,8</td><td>1,6</td><td>2,4</td><td>2,1</td><td>132H4239</td><td>S1C02</td><td>132H5070</td><td>S1A02</td></tr>
+<tr><td rowspan="3">05-03A0</td><td>LO</td><td>3,0</td><td>2,1</td><td>4,0</td><td>3,4</td><td>132H5061</td><td>S1C02</td><td>132H5071</td><td>S1A02</td></tr>
+<tr><td>HO1</td><td>3,0</td><td>2,7</td><td>4,0</td><td>3,4</td><td>132H5061</td><td>S1C02</td><td>132H5071</td><td>S1A02</td></tr>
+<tr><td>HO2</td><td>2,4</td><td>2,1</td><td>4,0</td><td>3,4</td><td>132H5061</td><td>S1C02</td><td>132H5071</td><td>S1A02</td></tr>
+<tr><td rowspan="3">05-04A0</td><td>LO</td><td>4,0</td><td>3,4</td><td>4,0</td><td>3,4</td><td>132H5061</td><td>S1C02</td><td>132H5071</td><td>S1A02</td></tr>
+<tr><td>HO1</td><td>4,0</td><td>3,4</td><td>4,0</td><td>3,4</td><td>132H5061</td><td>S1C02</td><td>132H5071</td><td>S1A02</td></tr>
+<tr><td>HO2</td><td>3,4</td><td>3,0</td><td>4,0</td><td>3,4</td><td>132H5061</td><td>S1C02</td><td>132H5071</td><td>S1A02</td></tr>
+<tr><td rowspan="3">05-05A6</td><td>LO</td><td>5,6</td><td>4,8</td><td>7,2</td><td>6,3</td><td>132H5062</td><td>S1C02</td><td>132H5072</td><td>S1A02</td></tr>
+<tr><td>HO1</td><td>5,6</td><td>4,8</td><td>7,2</td><td>6,3</td><td>132H5062</td><td>S1C02</td><td>132H5072</td><td>S1A02</td></tr>
+<tr><td>HO2</td><td>4,3</td><td>3,4</td><td>7,2</td><td>6,3</td><td>132H5062</td><td>S1C02</td><td>132H5072</td><td>S1A02</td></tr>
+<tr><td rowspan="3">05-07A2</td><td>LO</td><td>7,2</td><td>6,3</td><td>7,2</td><td>6,3</td><td>132H5062</td><td>S1C02</td><td>132H5072</td><td>S1A02</td></tr>
+<tr><td>HO1</td><td>7,2</td><td>6,3</td><td>7,2</td><td>6,3</td><td>132H5062</td><td>S1C02</td><td>132H5072</td><td>S1A02</td></tr>
+<tr><td>HO2</td><td>5,6</td><td>4,8</td><td>7,2</td><td>6,3</td><td>132H5062</td><td>S1C02</td><td>132H5072</td><td>S1A02</td></tr>
+<tr><td rowspan="3">05-09A2</td><td>LO</td><td>9,2</td><td>8,2</td><td>12,5</td><td>11</td><td>132H5063</td><td>S1C02</td><td>132H5073</td><td>S1A02</td></tr>
+<tr><td>HO1</td><td>9,2</td><td>8,2</td><td>12,5</td><td>11</td><td>132H5063</td><td>S1C02</td><td>132H5073</td><td>S1A02</td></tr>
+<tr><td>HO2</td><td>8</td><td>6,3</td><td>12,5</td><td>11</td><td>132H5063</td><td>S1C02</td><td>132H5073</td><td>S1A02</td></tr>
+</table>
+</div>
 
 <span id="page-193"></span>
 
 **Tableau 107: Tableau de sélection pour le Sine-wave Filter OF7S1 - (suite)**
 
-|**Variateur d**<br>**Code pro-**|**e fréquence**<br>**Surcharge**|**Courant nominal de sor-**||**Sine-wave F**<br>**Courant no**|**ilter**<br>**minal**|**IP00/UL type ouvert**||**IP20/UL type ouvert<sup>(1)</sup>**||
-|---|---|---|---|---|---|---|---|---|---|
-|**duit**|**nominale**|**tie**<br>**380-440 V**<br>**[A]**|**441-500 V**<br>**[A]**|**380-440 V**<br>**[A]**|**441-500 V**<br>**[A]**|**N° de code**|**Châssis**|<br>**N° de code**|<br>**Châssis**|
-|05-12A5|LO|12,5|11|12,5|11|132H5063|S1C02|132H5073|S1A02|
-||HO1|12,5|11|12,5|11|132H5063|S1C02|132H5073|S1A02|
-||HO2|10|7,6|12,5|11|132H5063|S1C02|132H5073|S1A02|
-|05-16A0|LO|16|14,5|16|14,5|132H5064|S1C03|132H5074|S1A03|
-||HO1|16|14,5|16|14,5|132H5064|S1C03|132H5074|S1A03|
-||HO2|13|11|16|14,5|132H5064|S1C03|132H5074|S1A03|
-|05-24A0|LO|24|21|31|27|132H5065|S1C04|132H5075|S1A04|
-||HO1|24|21|31|27|132H5065|S1C04|132H5075|S1A04|
-||HO2|17|14,5|31|27|132H5065|S1C04|132H5075|S1A04|
-|05-31A0|LO|31|27|31|27|132H5065|S1C04|132H5075|S1A04|
-||HO1|31|27|31|27|132H5065|S1C04|132H5075|S1A04|
-||HO2|25|21|31|27|132H5065|S1C04|132H5075|S1A04|
-|05-38A0|LO|38|34|43|40|132H5066|S1C05|132H5077|S1A05|
-||HO1|38|34|43|40|132H5066|S1C05|132H5077|S1A05|
-||HO2|32|27|43|40|132H5066|S1C05|132H5077|S1A05|
-|05-43A0|LO|43|40|43|40|132H5066|S1C05|132H5077|S1A05|
-||HO1|43|40|43|40|132H5066|S1C05|132H5077|S1A05|
-||HO2|38|34|43|40|132H5066|S1C05|132H5077|S1A05|
-|05-61A0|LO|61|55|73|66|132H5067|S1C05|132H5078|S1A06|
-||HO1|61|55|73|66|132H5067|S1C05|132H5078|S1A06|
-||HO2|46|40|73|66|132H5067|S1C05|132H5078|S1A06|
-|05-73A0|LO|73|66|73|66|132H5067|S1C05|132H5078|S1A06|
-||HO1|73|66|73|66|132H5067|S1C05|132H5078|S1A06|
-||HO2|61|55|73|66|132H5067|S1C05|132H5078|S1A06|
-|05-90A0|LO|90|81|106|96|132H5068|S1C07|132H5080|S1A07|
-||HO1|90|81|106|96|132H5068|S1C07|132H5080|S1A07|
-||HO2|73|66|106|96|132H5068|S1C07|132H5080|S1A07|
-|05-106A|LO|106|96|106|96|132H5068|S1C07|132H5080|S1A07|
-||HO1|106|96|106|96|132H5068|S1C07|132H5080|S1A07|
-||HO2|90|81|106|96|132H5068|S1C07|132H5080|S1A07|
-|05-147A|LO|147|133|170|156|132H5069|S1C08|132H5081|S1A08|
-||HO1|147|133|170|156|132H5069|S1C08|132H5081|S1A08|
-||HO2|106|96|170|156|132H5069|S1C08|132H5081|S1A08|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Variateur de fréquence</strong></th><th colspan="6"><strong>Sine-wave Filter</strong></th></tr>
+<tr><td rowspan="2"><strong>Code pro-duit</strong></td><td rowspan="2"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant nominal de sor-tie</strong></td><td colspan="2"><strong>Courant nominal</strong></td><td colspan="2"><strong>IP00/UL type ouvert</strong></td><td colspan="2"><strong>IP20/UL type ouvert</strong> <sup>(1)</sup></td></tr>
+<tr><td><strong>380-440 V [A]</strong></td><td><strong>441-500 V [A]</strong></td><td><strong>380-440 V [A]</strong></td><td><strong>441-500 V [A]</strong></td><td><strong>N° de code</strong></td><td><strong>Châssis</strong></td><td><strong>N° de code</strong></td><td><strong>Châssis</strong></td></tr>
+<tr><td rowspan="3">05-12A5</td><td>LO</td><td>12,5</td><td>11</td><td>12,5</td><td>11</td><td>132H5063</td><td>S1C02</td><td>132H5073</td><td>S1A02</td></tr>
+<tr><td>HO1</td><td>12,5</td><td>11</td><td>12,5</td><td>11</td><td>132H5063</td><td>S1C02</td><td>132H5073</td><td>S1A02</td></tr>
+<tr><td>HO2</td><td>10</td><td>7,6</td><td>12,5</td><td>11</td><td>132H5063</td><td>S1C02</td><td>132H5073</td><td>S1A02</td></tr>
+<tr><td rowspan="3">05-16A0</td><td>LO</td><td>16</td><td>14,5</td><td>16</td><td>14,5</td><td>132H5064</td><td>S1C03</td><td>132H5074</td><td>S1A03</td></tr>
+<tr><td>HO1</td><td>16</td><td>14,5</td><td>16</td><td>14,5</td><td>132H5064</td><td>S1C03</td><td>132H5074</td><td>S1A03</td></tr>
+<tr><td>HO2</td><td>13</td><td>11</td><td>16</td><td>14,5</td><td>132H5064</td><td>S1C03</td><td>132H5074</td><td>S1A03</td></tr>
+<tr><td rowspan="3">05-24A0</td><td>LO</td><td>24</td><td>21</td><td>31</td><td>27</td><td>132H5065</td><td>S1C04</td><td>132H5075</td><td>S1A04</td></tr>
+<tr><td>HO1</td><td>24</td><td>21</td><td>31</td><td>27</td><td>132H5065</td><td>S1C04</td><td>132H5075</td><td>S1A04</td></tr>
+<tr><td>HO2</td><td>17</td><td>14,5</td><td>31</td><td>27</td><td>132H5065</td><td>S1C04</td><td>132H5075</td><td>S1A04</td></tr>
+<tr><td rowspan="3">05-31A0</td><td>LO</td><td>31</td><td>27</td><td>31</td><td>27</td><td>132H5065</td><td>S1C04</td><td>132H5075</td><td>S1A04</td></tr>
+<tr><td>HO1</td><td>31</td><td>27</td><td>31</td><td>27</td><td>132H5065</td><td>S1C04</td><td>132H5075</td><td>S1A04</td></tr>
+<tr><td>HO2</td><td>25</td><td>21</td><td>31</td><td>27</td><td>132H5065</td><td>S1C04</td><td>132H5075</td><td>S1A04</td></tr>
+<tr><td rowspan="3">05-38A0</td><td>LO</td><td>38</td><td>34</td><td>43</td><td>40</td><td>132H5066</td><td>S1C05</td><td>132H5077</td><td>S1A05</td></tr>
+<tr><td>HO1</td><td>38</td><td>34</td><td>43</td><td>40</td><td>132H5066</td><td>S1C05</td><td>132H5077</td><td>S1A05</td></tr>
+<tr><td>HO2</td><td>32</td><td>27</td><td>43</td><td>40</td><td>132H5066</td><td>S1C05</td><td>132H5077</td><td>S1A05</td></tr>
+<tr><td rowspan="3">05-43A0</td><td>LO</td><td>43</td><td>40</td><td>43</td><td>40</td><td>132H5066</td><td>S1C05</td><td>132H5077</td><td>S1A05</td></tr>
+<tr><td>HO1</td><td>43</td><td>40</td><td>43</td><td>40</td><td>132H5066</td><td>S1C05</td><td>132H5077</td><td>S1A05</td></tr>
+<tr><td>HO2</td><td>38</td><td>34</td><td>43</td><td>40</td><td>132H5066</td><td>S1C05</td><td>132H5077</td><td>S1A05</td></tr>
+<tr><td rowspan="3">05-61A0</td><td>LO</td><td>61</td><td>55</td><td>73</td><td>66</td><td>132H5067</td><td>S1C05</td><td>132H5078</td><td>S1A06</td></tr>
+<tr><td>HO1</td><td>61</td><td>55</td><td>73</td><td>66</td><td>132H5067</td><td>S1C05</td><td>132H5078</td><td>S1A06</td></tr>
+<tr><td>HO2</td><td>46</td><td>40</td><td>73</td><td>66</td><td>132H5067</td><td>S1C05</td><td>132H5078</td><td>S1A06</td></tr>
+<tr><td rowspan="3">05-73A0</td><td>LO</td><td>73</td><td>66</td><td>73</td><td>66</td><td>132H5067</td><td>S1C05</td><td>132H5078</td><td>S1A06</td></tr>
+<tr><td>HO1</td><td>73</td><td>66</td><td>73</td><td>66</td><td>132H5067</td><td>S1C05</td><td>132H5078</td><td>S1A06</td></tr>
+<tr><td>HO2</td><td>61</td><td>55</td><td>73</td><td>66</td><td>132H5067</td><td>S1C05</td><td>132H5078</td><td>S1A06</td></tr>
+<tr><td rowspan="3">05-90A0</td><td>LO</td><td>90</td><td>81</td><td>106</td><td>96</td><td>132H5068</td><td>S1C07</td><td>132H5080</td><td>S1A07</td></tr>
+<tr><td>HO1</td><td>90</td><td>81</td><td>106</td><td>96</td><td>132H5068</td><td>S1C07</td><td>132H5080</td><td>S1A07</td></tr>
+<tr><td>HO2</td><td>73</td><td>66</td><td>106</td><td>96</td><td>132H5068</td><td>S1C07</td><td>132H5080</td><td>S1A07</td></tr>
+<tr><td rowspan="3">05-106A</td><td>LO</td><td>106</td><td>96</td><td>106</td><td>96</td><td>132H5068</td><td>S1C07</td><td>132H5080</td><td>S1A07</td></tr>
+<tr><td>HO1</td><td>106</td><td>96</td><td>106</td><td>96</td><td>132H5068</td><td>S1C07</td><td>132H5080</td><td>S1A07</td></tr>
+<tr><td>HO2</td><td>90</td><td>81</td><td>106</td><td>96</td><td>132H5068</td><td>S1C07</td><td>132H5080</td><td>S1A07</td></tr>
+<tr><td rowspan="3">05-147A</td><td>LO</td><td>147</td><td>133</td><td>170</td><td>156</td><td>132H5069</td><td>S1C08</td><td>132H5081</td><td>S1A08</td></tr>
+<tr><td>HO1</td><td>147</td><td>133</td><td>170</td><td>156</td><td>132H5069</td><td>S1C08</td><td>132H5081</td><td>S1A08</td></tr>
+<tr><td>HO2</td><td>106</td><td>96</td><td>170</td><td>156</td><td>132H5069</td><td>S1C08</td><td>132H5081</td><td>S1A08</td></tr>
+</table>
+</div>
 
 <span id="page-194"></span>
 
 **Tableau 107: Tableau de sélection pour le Sine-wave Filter OF7S1 - (suite)**
 
-|**Variateur de fréquence**||||**Sine-wave Filter**||||||
-|---|---|---|---|---|---|---|---|---|---|
-|**Code pro-**|**Surcharge**|**Courant nominal de sor-**||**Courant nominal**||**IP00/UL type ouvert**||**IP20/UL type ouvert<sup>(1)</sup>**||
-|**duit**|**nominale**|**tie**||||||||
-|||**380-440 V**|**441-500 V**|**380-440 V**|**441-500 V**|**N° de code**|**Châssis**|**N° de code**|**Châssis**|
-|||**[A]**|**[A]**|**[A]**|**[A]**|||||
-|05-170A|LO|170|156|170|156|132H5069|S1C08|132H5081|S1A08|
-||HO1|170|156|170|156|132H5069|S1C08|132H5081|S1A08|
-||HO2|147|133|170|156|132H5069|S1C08|132H5081|S1A08|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="4"><strong>Variateur de fréquence</strong></th><th colspan="6"><strong>Sine-wave Filter</strong></th></tr>
+<tr><td rowspan="2"><strong>Code pro-duit</strong></td><td rowspan="2"><strong>Surcharge nominale</strong></td><td colspan="2"><strong>Courant nominal de sor-tie</strong></td><td colspan="2"><strong>Courant nominal</strong></td><td colspan="2"><strong>IP00/UL type ouvert</strong></td><td colspan="2"><strong>IP20/UL type ouvert</strong> <sup>(1)</sup></td></tr>
+<tr><td><strong>380-440 V [A]</strong></td><td><strong>441-500 V [A]</strong></td><td><strong>380-440 V [A]</strong></td><td><strong>441-500 V [A]</strong></td><td><strong>N° de code</strong></td><td><strong>Châssis</strong></td><td><strong>N° de code</strong></td><td><strong>Châssis</strong></td></tr>
+<tr><td rowspan="3">05-170A</td><td>LO</td><td>170</td><td>156</td><td>170</td><td>156</td><td>132H5069</td><td>S1C08</td><td>132H5081</td><td>S1A08</td></tr>
+<tr><td>HO1</td><td>170</td><td>156</td><td>170</td><td>156</td><td>132H5069</td><td>S1C08</td><td>132H5081</td><td>S1A08</td></tr>
+<tr><td>HO2</td><td>147</td><td>133</td><td>170</td><td>156</td><td>132H5069</td><td>S1C08</td><td>132H5081</td><td>S1A08</td></tr>
+</table>
+</div>
 
 _1) Kit IP21/UL type 1 disponible en option._
 
 **Tableau 108: Valeurs caractéristiques des filtres sinus Danfoss**
 
-|**Code**|**L [mH]**|**C [µF]**|**R [Ω]**|**Fres [Hz]**|**Fcom min [kHz]**|
-|---|---|---|---|---|---|
-|132H4239, 132H5070|22,0|1,5|1,04|876|3|
-|132H5061, 132H5071|12,3|3,3|0,734|790|3|
-|132H5062, 132H5072|6,89|4,95|0,17|862|3|
-|132H5063, 132H5073|4,4|10,2|0,0862|751|3|
-|132H5064, 132H5074|3,24|12,3|0,0624|797|3|
-|132H5065, 132H5075|1,76|18|0,0235|894|3|
-|132H5066, 132H5077|1,15|27|0,0214|903|2,7|
-|132H5067, 132H5078|0,74|90|0,00107|617|2|
-|132H5068, 132H5080|0,48|135|0,00339|625|2|
-|132H5069, 132H5081|0,32|210|0,0023|614|2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>L [mH]</strong></th><th><strong>C [µF]</strong></th><th><strong>R [Ω]</strong></th><th><strong>Fres [Hz]</strong></th><th><strong>Fcom min [kHz]</strong></th></tr>
+<tr><td>132H4239, 132H5070</td><td>22,0</td><td>1,5</td><td>1,04</td><td>876</td><td>3</td></tr>
+<tr><td>132H5061, 132H5071</td><td>12,3</td><td>3,3</td><td>0,734</td><td>790</td><td>3</td></tr>
+<tr><td>132H5062, 132H5072</td><td>6,89</td><td>4,95</td><td>0,17</td><td>862</td><td>3</td></tr>
+<tr><td>132H5063, 132H5073</td><td>4,4</td><td>10,2</td><td>0,0862</td><td>751</td><td>3</td></tr>
+<tr><td>132H5064, 132H5074</td><td>3,24</td><td>12,3</td><td>0,0624</td><td>797</td><td>3</td></tr>
+<tr><td>132H5065, 132H5075</td><td>1,76</td><td>18</td><td>0,0235</td><td>894</td><td>3</td></tr>
+<tr><td>132H5066, 132H5077</td><td>1,15</td><td>27</td><td>0,0214</td><td>903</td><td>2,7</td></tr>
+<tr><td>132H5067, 132H5078</td><td>0,74</td><td>90</td><td>0,00107</td><td>617</td><td>2</td></tr>
+<tr><td>132H5068, 132H5080</td><td>0,48</td><td>135</td><td>0,00339</td><td>625</td><td>2</td></tr>
+<tr><td>132H5069, 132H5081</td><td>0,32</td><td>210</td><td>0,0023</td><td>614</td><td>2</td></tr>
+</table>
+</div>
 
 Pour les filtres non inclus dans le tableau <u>Tableau 108, contacter Danfoss.</u>
 
@@ -787,15 +894,18 @@ Pour les filtres non inclus dans le tableau <u>Tableau 108, contacter Danfoss.</
 
 **Tableau 109: Tableau de sélection des kits de mise à niveau IP21/UL type 1**
 
-|**Filtre sinus (IP20/U**|**L type ouvert)**|**Kits d’accessoires I**|**P21/UL type 1**||
-|---|---|---|---|---|
-|**Nº de code**|**Châssis**|**Nº de code**|**Description**|**Châssis**|
-|132H5070|S1A02|136B2782|Kit IP21/UL type 1 –<br>S1K02b|S1K02b|
-|132H5071|S1A02|136B2782|Kit IP21/UL type 1 –<br>S1K02b|S1K02b|
-|132H5072|S1A02|136B2782|Kit IP21/UL type 1 –<br>S1K02b|S1K02b|
-|132H5073|S1A02|136B2782|Kit IP21/UL type 1 –<br>S1K02b|S1K02b|
-|132H5074|S1A03|136B2783|Kit IP21/UL type 1 –<br>S1K03b|S1K03b|
-|132H5075|S1A04|136B2784|Kit IP21/UL type 1–<br>S1K04b|S1K04b|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Filtre sinus (IP20/UL type ouvert)</strong></th><th colspan="3"><strong>Kits d’accessoires IP21/UL type 1</strong></th></tr>
+<tr><td><strong>Nº de code</strong></td><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td><td><strong>Description</strong></td><td><strong>Châssis</strong></td></tr>
+<tr><td>132H5070</td><td>S1A02</td><td>136B2782</td><td>Kit IP21/UL type 1 – S1K02b</td><td>S1K02b</td></tr>
+<tr><td>132H5071</td><td>S1A02</td><td>136B2782</td><td>Kit IP21/UL type 1 – S1K02b</td><td>S1K02b</td></tr>
+<tr><td>132H5072</td><td>S1A02</td><td>136B2782</td><td>Kit IP21/UL type 1 – S1K02b</td><td>S1K02b</td></tr>
+<tr><td>132H5073</td><td>S1A02</td><td>136B2782</td><td>Kit IP21/UL type 1 – S1K02b</td><td>S1K02b</td></tr>
+<tr><td>132H5074</td><td>S1A03</td><td>136B2783</td><td>Kit IP21/UL type 1 – S1K03b</td><td>S1K03b</td></tr>
+<tr><td>132H5075</td><td>S1A04</td><td>136B2784</td><td>Kit IP21/UL type 1– S1K04b</td><td>S1K04b</td></tr>
+</table>
+</div>
 
 ![](_img/p0194-10.png){width=703px}
 
@@ -803,13 +913,16 @@ Pour les filtres non inclus dans le tableau <u>Tableau 108, contacter Danfoss.</
 
 **Tableau 109: Tableau de sélection des kits de mise à niveau IP21/UL type 1 - (suite)**
 
-|**Filtre sinus (IP20/U**|**L type ouvert)**|**Kits d’accessoires I**|**P21/UL type 1**||
-|---|---|---|---|---|
-|**Nº de code**|**Châssis**|**Nº de code**|**Description**|**Châssis**|
-|132H5077|S1A05|136B2785|Kit IP21/UL type 1 –<br>S1K05b|S1K05b|
-|132H5078|S1A06|136B2786|Kit IP21/UL type 1 –<br>S1K06b|S1K06b|
-|132H5080|S1A07|136B2787|Kit IP21/UL type 1 –<br>S1K07b|S1K07b|
-|132H5081|S1A08|136B2788|Kit IP21/UL type 1 –<br>S1K08b|S1K08b|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Filtre sinus (IP20/UL type ouvert)</strong></th><th colspan="3"><strong>Kits d’accessoires IP21/UL type 1</strong></th></tr>
+<tr><td><strong>Nº de code</strong></td><td><strong>Châssis</strong></td><td><strong>Nº de code</strong></td><td><strong>Description</strong></td><td><strong>Châssis</strong></td></tr>
+<tr><td>132H5077</td><td>S1A05</td><td>136B2785</td><td>Kit IP21/UL type 1 – S1K05b</td><td>S1K05b</td></tr>
+<tr><td>132H5078</td><td>S1A06</td><td>136B2786</td><td>Kit IP21/UL type 1 – S1K06b</td><td>S1K06b</td></tr>
+<tr><td>132H5080</td><td>S1A07</td><td>136B2787</td><td>Kit IP21/UL type 1 – S1K07b</td><td>S1K07b</td></tr>
+<tr><td>132H5081</td><td>S1A08</td><td>136B2788</td><td>Kit IP21/UL type 1 – S1K08b</td><td>S1K08b</td></tr>
+</table>
+</div>
 
 ### 12.3.3 Filtres de noyau de mode commun haute fréquence
 
@@ -829,30 +942,34 @@ Pour plus d’informations sur l’installation des filtres HF CM, se reporter a
 
 **Tableau 110: Tableau de sélection des filtres de noyau HF-CM**
 
-|**Variateur**||**N° de code de filtre**|**Nombre de n**<br>**de câble**|**oyaux en fonction de la longueur**||
-|---|---|---|---|---|---|
-|**Châssis**|**Valeur nominale**||**≤50 m**<br>**(≤164 pi)**|**≤100 m**<br>**(≤328 pi)**|**≤150 m**<br>**(≤492 pi)**|
-|Fx02|05-01A3 à 05-12A5|130B3257|2|4|6|
-|Fx03|05-16A0|130B3257|2|4|6|
-|Fx04|05-24A0 à 05-31A0|130B3257|2|4|6|
-|Fx05|05-38A0 à 05-43A0|130B3257|2|4|6|
-|Fx06|05-61A0 à 05-73A0|Contacter Danfoss.||||
-|Fx07|05-90A0 à 05-106A|||||
-|Fx08|05-147A à 05-170A|||||
-|Fx09|05-206A à 05-385A|||||
-|Fx10|05-395A à 05-588A|130B3259|2|4<sup>(1)(1)</sup>|4<sup>(1)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Variateur</strong></th><th rowspan="2"><strong>N° de code de filtre</strong></th><th colspan="3"><strong>Nombre de noyaux en fonction de la longueur de câble</strong></th></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>Valeur nominale</strong></td><td><strong>≤50 m</strong><br><strong>(≤164 pi)</strong></td><td><strong>≤100 m</strong><br><strong>(≤328 pi)</strong></td><td><strong>≤150 m</strong><br><strong>(≤492 pi)</strong></td></tr>
+<tr><td>Fx02</td><td>05-01A3 à 05-12A5</td><td>130B3257</td><td>2</td><td>4</td><td>6</td></tr>
+<tr><td>Fx03</td><td>05-16A0</td><td>130B3257</td><td>2</td><td>4</td><td>6</td></tr>
+<tr><td>Fx04</td><td>05-24A0 à 05-31A0</td><td>130B3257</td><td>2</td><td>4</td><td>6</td></tr>
+<tr><td>Fx05</td><td>05-38A0 à 05-43A0</td><td>130B3257</td><td>2</td><td>4</td><td>6</td></tr>
+<tr><td>Fx06</td><td>05-61A0 à 05-73A0</td><td rowspan="4" colspan="4">Contacter Danfoss.</td></tr>
+<tr><td>Fx07</td><td>05-90A0 à 05-106A</td></tr>
+<tr><td>Fx08</td><td>05-147A à 05-170A</td></tr>
+<tr><td>Fx09</td><td>05-206A à 05-385A</td></tr>
+<tr><td>Fx10</td><td>05-395A à 05-588A</td><td>130B3259</td><td>2</td><td>4<sup>(1)(1)</sup></td><td>4<sup>(1)</sup></td></tr>
+</table>
+</div>
 
 <span id="page-196"></span>
 
 **Tableau 110: Tableau de sélection des filtres de noyau HF-CM - (suite)**
 
-|**Variateur**||**N° de code de filtre**|**Nombre de noyaux en fonction de la longueur**|||
-|---|---|---|---|---|---|
-||||**de câble**|||
-|**Châssis**|**Valeur nominale**||**≤50 m**|**≤100 m**|**≤150 m**|
-||||**(≤164 pi)**|**(≤328 pi)**|**(≤492 pi)**|
-|Fx11|05-658A à 05-799A|130B3260|2|2|4<sup>(1)</sup>|
-|Fx12|05-893A à 05-1260|130B3260|2|2|4<sup>(1)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Variateur</strong></th><th rowspan="2"><strong>N° de code de filtre</strong></th><th colspan="3"><strong>Nombre de noyaux en fonction de la longueur de câble</strong></th></tr>
+<tr><td><strong>Châssis</strong></td><td><strong>Valeur nominale</strong></td><td><strong>≤50 m</strong><br><strong>(≤164 pi)</strong></td><td><strong>≤100 m</strong><br><strong>(≤328 pi)</strong></td><td><strong>≤150 m</strong><br><strong>(≤492 pi)</strong></td></tr>
+<tr><td>Fx11</td><td>05-658A à 05-799A</td><td>130B3260</td><td>2</td><td>2</td><td>4<sup>(1)</sup></td></tr>
+<tr><td>Fx12</td><td>05-893A à 05-1260</td><td>130B3260</td><td>2</td><td>2</td><td>4<sup>(1)</sup></td></tr>
+</table>
+</div>
 
 _1) Applicable aux installations IP20. Les châssis FK09-FK12 et FB09-FB12 n’ont pas d’espace pour loger quatre noyaux._
 
@@ -860,78 +977,86 @@ _1) Applicable aux installations IP20. Les châssis FK09-FK12 et FB09-FB12 n’o
 
 **Tableau 111: Codes produit pour la commande d’options et d’accessoires**
 
-|**Catégorie**|**Nom de la pièce**|**Compatibilité**|**N° de code**|
-|---|---|---|---|
-|**Options et acces-**|Blind Panel OPX00|Fx02-Fx08|136B2055|
-|**soires du panneau**<br>**de commande**|Control Panel 2.8 OPX20|Fx02-Fx12|136B3128|
-||Kit de montage aligné du panneau de commande|Fx02-Fx12|136B2082|
-||Kit de montage sur porte du panneau de commande|Fx02-Fx12|136B2083|
-||Câble du panneau de commande – 2,5 m|Fx02-Fx12|136B2084|
-||Câble du panneau de commande – 5 m|Fx02-Fx12|136B2085|
-||Câble du panneau de commande – 10 m|Fx02-Fx12|136B2086|
-|**Extensions fonc-**|General Purpose I/O OC7C0|Fx02-Fx12|136B1568|
-|**tionnelles**|Relay Option OC7R0|Fx02-Fx12|136B1567|
-||Encoder/Resolver Option OC7M0|Fx02-Fx12|136B1569|
-||Temperature Measurement OC7T0|Fx02-Fx12|181B6143|
-||Digital 230 V AC Input OC7D0|Fx02-Fx12|136F3568|
-|**Kits de refroidisse-**|Kit de refroidissement avec entrée en bas et sortie en haut, FA09|FA09|176F4038|
-|**ment pour protec-**<br>**tions Rittal TS8 et**|Kit de refroidissement avec entrée en bas et sortie à l’arrière, FA09|FA09|176F4040|
-|**VX25**|Kit de refroidissement avec entrée à l’arrière et sortie en haut,<br>FA09|FA09|176F4042|
-||Kit de refroidissement avec entrée et sortie à l’arrière, FA09|FA09|176F4045|
-||Kit de refroidissement avec entrée et sortie à l’arrière, FK09a/FB09a|FK09a/FB09a|176F4184|
-||Kit de refroidissement avec entrée et sortie à l’arrière, FK09c/FB09c|FK09c/FB09c|176F4190|
-||Kit de refroidissement avec entrée en bas et sortie en haut, FA10|FA10|176F4039|
-||Kit de refroidissement avec entrée en bas et sortie à l’arrière, FA10|FA10|176F4041|
-||Kit de refroidissement avec entrée arrière et sortie en haut, FA10|FA10|176F4043|
-||Kit de refroidissement avec entrée et sortie à l’arrière, FA10|FA10|176F4046|
-||Kit de refroidissement avec entrée et sortie à l’arrière, FK10a/FB10a|FK10a/FB10a|176F4185|
-||Kit de refroidissement avec entrée et sortie à l’arrière, FK10c/FB10c|FK10c/FB10c|176F4191|
-||Kit de refroidissement avec entrée en bas et sortie en haut pour<br>variateurs de fréquence FA11 – Armoire de 600 mm|FA11|176F4047|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Nom de la pièce</strong></th><th><strong>Compatibilité</strong></th><th><strong>N° de code</strong></th></tr>
+<tr><td rowspan="7"><strong>Options et acces-soires du panneau de commande</strong></td><td>Blind Panel OPX00</td><td>Fx02-Fx08</td><td>136B2055</td></tr>
+<tr><td>Control Panel 2.8 OPX20</td><td>Fx02-Fx12</td><td>136B3128</td></tr>
+<tr><td>Kit de montage aligné du panneau de commande</td><td>Fx02-Fx12</td><td>136B2082</td></tr>
+<tr><td>Kit de montage sur porte du panneau de commande</td><td>Fx02-Fx12</td><td>136B2083</td></tr>
+<tr><td>Câble du panneau de commande – 2,5 m</td><td>Fx02-Fx12</td><td>136B2084</td></tr>
+<tr><td>Câble du panneau de commande – 5 m</td><td>Fx02-Fx12</td><td>136B2085</td></tr>
+<tr><td>Câble du panneau de commande – 10 m</td><td>Fx02-Fx12</td><td>136B2086</td></tr>
+<tr><td rowspan="5"><strong>Extensions fonc-tionnelles</strong></td><td>General Purpose I/O OC7C0</td><td>Fx02-Fx12</td><td>136B1568</td></tr>
+<tr><td>Relay Option OC7R0</td><td>Fx02-Fx12</td><td>136B1567</td></tr>
+<tr><td>Encoder/Resolver Option OC7M0</td><td>Fx02-Fx12</td><td>136B1569</td></tr>
+<tr><td>Temperature Measurement OC7T0</td><td>Fx02-Fx12</td><td>181B6143</td></tr>
+<tr><td>Digital 230 V AC Input OC7D0</td><td>Fx02-Fx12</td><td>136F3568</td></tr>
+<tr><td rowspan="13"><strong>Kits de refroidisse-ment pour protec-tions Rittal TS8 et VX25</strong></td><td>Kit de refroidissement avec entrée en bas et sortie en haut, FA09</td><td>FA09</td><td>176F4038</td></tr>
+<tr><td>Kit de refroidissement avec entrée en bas et sortie à l’arrière, FA09</td><td>FA09</td><td>176F4040</td></tr>
+<tr><td>Kit de refroidissement avec entrée à l’arrière et sortie en haut, FA09</td><td>FA09</td><td>176F4042</td></tr>
+<tr><td>Kit de refroidissement avec entrée et sortie à l’arrière, FA09</td><td>FA09</td><td>176F4045</td></tr>
+<tr><td>Kit de refroidissement avec entrée et sortie à l’arrière, FK09a/FB09a</td><td>FK09a/FB09a</td><td>176F4184</td></tr>
+<tr><td>Kit de refroidissement avec entrée et sortie à l’arrière, FK09c/FB09c</td><td>FK09c/FB09c</td><td>176F4190</td></tr>
+<tr><td>Kit de refroidissement avec entrée en bas et sortie en haut, FA10</td><td>FA10</td><td>176F4039</td></tr>
+<tr><td>Kit de refroidissement avec entrée en bas et sortie à l’arrière, FA10</td><td>FA10</td><td>176F4041</td></tr>
+<tr><td>Kit de refroidissement avec entrée arrière et sortie en haut, FA10</td><td>FA10</td><td>176F4043</td></tr>
+<tr><td>Kit de refroidissement avec entrée et sortie à l’arrière, FA10</td><td>FA10</td><td>176F4046</td></tr>
+<tr><td>Kit de refroidissement avec entrée et sortie à l’arrière, FK10a/FB10a</td><td>FK10a/FB10a</td><td>176F4185</td></tr>
+<tr><td>Kit de refroidissement avec entrée et sortie à l’arrière, FK10c/FB10c</td><td>FK10c/FB10c</td><td>176F4191</td></tr>
+<tr><td>Kit de refroidissement avec entrée en bas et sortie en haut pour variateurs de fréquence FA11 – Armoire de 600 mm</td><td>FA11</td><td>176F4047</td></tr>
+</table>
+</div>
 
 <span id="page-197"></span>
 
 **Tableau 111: Codes produit pour la commande d’options et d’accessoires - (suite)**
 
-|**Catégorie**|**Nom de la pièce**|**Compatibilité**|**N° de code**|
-|---|---|---|---|
-||Kit de refroidissement avec entrée en bas et sortie en haut pour<br>variateurs de fréquence FA11 – Armoire de 800 mm|FA11|176F4192|
-||Kit de refroidissement avec entrée en bas et sortie arrière pour va-<br>riateurs de fréquence FA11 – Armoire de 600 mm|FA11|176F4059|
-||Kit de refroidissement avec entrée en bas et sortie arrière pour va-<br>riateurs de fréquence FA11 – Armoire de 800 mm|FA11|176F4193|
-||Kit de refroidissement avec entrée arrière et sortie en haut pour<br>variateurs de fréquence FA11|FA11|176F4061|
-||Kit de refroidissement avec entrée arrière et sortie arrière pour va-<br>riateurs de fréquence FA11|FA11|176F4057|
-||Kit de refroidissement avec entrée en bas et sortie en haut pour<br>variateurs de fréquence FA12|FA12|176F4048|
-||Kit de refroidissement avec entrée en bas et sortie arrière pour va-<br>riateurs de fréquence FA12|FA12|176F4060|
-||Kit de refroidissement avec entrée arrière et sortie en haut pour<br>variateurs de fréquence FA12|FA12|176F4062|
-||Kit de refroidissement avec entrée arrière et sortie arrière pour va-<br>riateurs de fréquence FA12|FA12|176F4058|
-|**Kits de socle**|Kit de socle 400 mm pour variateurs de fréquence FK09a/FB09a|FK09a/FB09a|176F4034|
-||Kit de socle 200 mm pour variateurs de fréquence FK09c/FB09c|FK09c/FB09c|176F4036|
-||Kit de socle 400 mm pour variateurs de fréquence FK10a/FB10a|FK10a/FB10a|176F4035|
-||Kit de socle 400 mm pour variateurs de fréquence FK11/FB11|FK11/FB11|176F4044|
-||Kit de socle 400 mm pour variateurs de fréquence FK12/FB12|FK12/FB12|176F4037|
-|**Kits de noyaux de**|Kit de noyaux de mode commun HF, FK09a/FB09a|FK09a/FB09a|176F4174|
-|**mode commun**|Kit de noyaux de mode commun HF, FK10a/FB10a|FK10a/FB10a|176F4175|
-||Kit de noyaux de mode commun HF, FK11/FB11|FK11/FB11|176F4176|
-||Kit de noyaux de mode commun HF pour FK12/FB12|FK12/FB12|176F4177|
-|**Kits de protection**|Kit de protection contre les contacts, FK09a/FB09a|FK09a/FB09a|176F4164|
-|**contre les contacts**|Kit de protection contre les contacts, FK09c/FB09c|FK09c/FB09c|176F4163|
-||Kit de protection contre les contacts, FK10a/FB10a|FK10a/FB10a|176F4161|
-||Kit de protection contre les contacts, FK10c/FB10c|FK10c/FB10c|176F4162|
-||Kit de protection contre les contacts, FK11/FB11|FK11/FB11|176F4132|
-||Kit de protection contre les contacts, FK12/FB12|FK12/FB12|176F4135|
-|**Kits de barre de**|Kit de barre de mise à la terre, FK09a/FB09a<sup>(1)(1)</sup>|FK09a/FB09a|176F4170|
-|**mise à la terre**|Kit de barre de mise à la terre, FK09c/FB09c|FK09c/FB09c|176F4186|
-||Kit de barre de mise à la terre, FK10a/FB10a<sup>(1)</sup>|FK10a/FB10a|176F4171|
-||Kit de barre de mise à la terre, FK10c/FB10c|FK10c/FB10c|176F4187|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Nom de la pièce</strong></th><th><strong>Compatibilité</strong></th><th><strong>N° de code</strong></th></tr>
+<tr><td rowspan="9"></td><td>Kit de refroidissement avec entrée en bas et sortie en haut pour variateurs de fréquence FA11 – Armoire de 800 mm</td><td>FA11</td><td>176F4192</td></tr>
+<tr><td>Kit de refroidissement avec entrée en bas et sortie arrière pour va-riateurs de fréquence FA11 – Armoire de 600 mm</td><td>FA11</td><td>176F4059</td></tr>
+<tr><td>Kit de refroidissement avec entrée en bas et sortie arrière pour va-riateurs de fréquence FA11 – Armoire de 800 mm</td><td>FA11</td><td>176F4193</td></tr>
+<tr><td>Kit de refroidissement avec entrée arrière et sortie en haut pour variateurs de fréquence FA11</td><td>FA11</td><td>176F4061</td></tr>
+<tr><td>Kit de refroidissement avec entrée arrière et sortie arrière pour va-riateurs de fréquence FA11</td><td>FA11</td><td>176F4057</td></tr>
+<tr><td>Kit de refroidissement avec entrée en bas et sortie en haut pour variateurs de fréquence FA12</td><td>FA12</td><td>176F4048</td></tr>
+<tr><td>Kit de refroidissement avec entrée en bas et sortie arrière pour va-riateurs de fréquence FA12</td><td>FA12</td><td>176F4060</td></tr>
+<tr><td>Kit de refroidissement avec entrée arrière et sortie en haut pour variateurs de fréquence FA12</td><td>FA12</td><td>176F4062</td></tr>
+<tr><td>Kit de refroidissement avec entrée arrière et sortie arrière pour va-riateurs de fréquence FA12</td><td>FA12</td><td>176F4058</td></tr>
+<tr><td rowspan="5"><strong>Kits de socle</strong></td><td>Kit de socle 400 mm pour variateurs de fréquence FK09a/FB09a</td><td>FK09a/FB09a</td><td>176F4034</td></tr>
+<tr><td>Kit de socle 200 mm pour variateurs de fréquence FK09c/FB09c</td><td>FK09c/FB09c</td><td>176F4036</td></tr>
+<tr><td>Kit de socle 400 mm pour variateurs de fréquence FK10a/FB10a</td><td>FK10a/FB10a</td><td>176F4035</td></tr>
+<tr><td>Kit de socle 400 mm pour variateurs de fréquence FK11/FB11</td><td>FK11/FB11</td><td>176F4044</td></tr>
+<tr><td>Kit de socle 400 mm pour variateurs de fréquence FK12/FB12</td><td>FK12/FB12</td><td>176F4037</td></tr>
+<tr><td rowspan="4"><strong>Kits de noyaux de mode commun</strong></td><td>Kit de noyaux de mode commun HF, FK09a/FB09a</td><td>FK09a/FB09a</td><td>176F4174</td></tr>
+<tr><td>Kit de noyaux de mode commun HF, FK10a/FB10a</td><td>FK10a/FB10a</td><td>176F4175</td></tr>
+<tr><td>Kit de noyaux de mode commun HF, FK11/FB11</td><td>FK11/FB11</td><td>176F4176</td></tr>
+<tr><td>Kit de noyaux de mode commun HF pour FK12/FB12</td><td>FK12/FB12</td><td>176F4177</td></tr>
+<tr><td rowspan="6"><strong>Kits de protection contre les contacts</strong></td><td>Kit de protection contre les contacts, FK09a/FB09a</td><td>FK09a/FB09a</td><td>176F4164</td></tr>
+<tr><td>Kit de protection contre les contacts, FK09c/FB09c</td><td>FK09c/FB09c</td><td>176F4163</td></tr>
+<tr><td>Kit de protection contre les contacts, FK10a/FB10a</td><td>FK10a/FB10a</td><td>176F4161</td></tr>
+<tr><td>Kit de protection contre les contacts, FK10c/FB10c</td><td>FK10c/FB10c</td><td>176F4162</td></tr>
+<tr><td>Kit de protection contre les contacts, FK11/FB11</td><td>FK11/FB11</td><td>176F4132</td></tr>
+<tr><td>Kit de protection contre les contacts, FK12/FB12</td><td>FK12/FB12</td><td>176F4135</td></tr>
+<tr><td rowspan="4"><strong>Kits de barre de mise à la terre</strong></td><td>Kit de barre de mise à la terre, FK09a/FB09a<sup>(1)(1)</sup></td><td>FK09a/FB09a</td><td>176F4170</td></tr>
+<tr><td>Kit de barre de mise à la terre, FK09c/FB09c</td><td>FK09c/FB09c</td><td>176F4186</td></tr>
+<tr><td>Kit de barre de mise à la terre, FK10a/FB10a<sup>(1)</sup></td><td>FK10a/FB10a</td><td>176F4171</td></tr>
+<tr><td>Kit de barre de mise à la terre, FK10c/FB10c</td><td>FK10c/FB10c</td><td>176F4187</td></tr>
+</table>
+</div>
 
 <span id="page-198"></span>
 
 **Tableau 111: Codes produit pour la commande d’options et d’accessoires - (suite)**
 
-|**Catégorie**|**Nom de la pièce**|**Compatibilité**|**N° de code**|
-|---|---|---|---|
-||Kit de barre de mise à la terre pour FK11/FB11, FK12/FB12<sup>(2)(2)</sup>|FK11/FB11, FK12/|176F4188|
-|||FB12||
-|**Kits à fils multiples**|Kit à fils multiples, Fx09-Fx10|Fx09-Fx10|176F4189|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Catégorie</strong></th><th><strong>Nom de la pièce</strong></th><th><strong>Compatibilité</strong></th><th><strong>N° de code</strong></th></tr>
+<tr><td></td><td>Kit de barre de mise à la terre pour FK11/FB11, FK12/FB12<sup>(2)(2)</sup></td><td>FK11/FB11, FK12/FB12</td><td>176F4188</td></tr>
+<tr><td><strong>Kits à fils multiples</strong></td><td>Kit à fils multiples, Fx09-Fx10</td><td>Fx09-Fx10</td><td>176F4189</td></tr>
+</table>
+</div>
 
 _1) Si un kit de filtre de mode commun est utilisé, il n’est pas possible d’utiliser un kit de barre de mise à la terre._
 
@@ -943,62 +1068,68 @@ Les pièces qu’il peut être nécessaire de remplacer pendant la durée de vie
 
 **Tableau 112: Liste des pièces self-service**
 
-|**Type de pièce**|**Nom de la pièce**|**Utilisée dans**|**Code produit**|
-|---|---|---|---|
-|**Caches de commande**|Cache du bornier pour iC7, châssis FA02a|FA02a|136B2056|
-||Cache du bornier pour iC7, châssis FA02b|FA02b|136B2059|
-||Cache du bornier pour iC7, châssis FA03a|FA03a|136B2057|
-||Cache du bornier pour iC7, châssis FA03b|FA03b|136B2060|
-||Cache du bornier iC7 FA04a-FA05a|FA04a, FA05a|136B2058|
-||Cache du bornier iC7 FA04b-FA05b|FA04b, FA05b|136B2061|
-||Cache latéral FA03a|FA03a|136B2066|
-||Cache latéral FA03b|FA03b|136B2069|
-||Cache latéral FA04a|FA04a|136B2067|
-||Cache latéral FA04b|FA04b|136B2070|
-||Cache latéral FA05a|FA05a|136B2068|
-||Cache latéral FA05b|FA05b|136B2071|
-|**Supports du panneau de commande**|Support du panneau de commande FA02a|FA02a|136B2062|
-||Support du panneau de commande FA02b|FA02b|136B2064|
-||Support panneau de commande FA03a-<br>FA05a|FA03a-FA05a|136B2063|
-||Support panneau de commande FA03b-<br>FA05b|FA03b-FA05b|136B2065|
-||Support du panneau de commande Fx06-<br>Fx08|Fx06-Fx08|136B2943|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de pièce</strong></th><th><strong>Nom de la pièce</strong></th><th><strong>Utilisée dans</strong></th><th><strong>Code produit</strong></th></tr>
+<tr><td rowspan="12"><strong>Caches de commande</strong></td><td>Cache du bornier pour iC7, châssis FA02a</td><td>FA02a</td><td>136B2056</td></tr>
+<tr><td>Cache du bornier pour iC7, châssis FA02b</td><td>FA02b</td><td>136B2059</td></tr>
+<tr><td>Cache du bornier pour iC7, châssis FA03a</td><td>FA03a</td><td>136B2057</td></tr>
+<tr><td>Cache du bornier pour iC7, châssis FA03b</td><td>FA03b</td><td>136B2060</td></tr>
+<tr><td>Cache du bornier iC7 FA04a-FA05a</td><td>FA04a, FA05a</td><td>136B2058</td></tr>
+<tr><td>Cache du bornier iC7 FA04b-FA05b</td><td>FA04b, FA05b</td><td>136B2061</td></tr>
+<tr><td>Cache latéral FA03a</td><td>FA03a</td><td>136B2066</td></tr>
+<tr><td>Cache latéral FA03b</td><td>FA03b</td><td>136B2069</td></tr>
+<tr><td>Cache latéral FA04a</td><td>FA04a</td><td>136B2067</td></tr>
+<tr><td>Cache latéral FA04b</td><td>FA04b</td><td>136B2070</td></tr>
+<tr><td>Cache latéral FA05a</td><td>FA05a</td><td>136B2068</td></tr>
+<tr><td>Cache latéral FA05b</td><td>FA05b</td><td>136B2071</td></tr>
+<tr><td rowspan="5"><strong>Supports du panneau de commande</strong></td><td>Support du panneau de commande FA02a</td><td>FA02a</td><td>136B2062</td></tr>
+<tr><td>Support du panneau de commande FA02b</td><td>FA02b</td><td>136B2064</td></tr>
+<tr><td>Support panneau de commande FA03a-FA05a</td><td>FA03a-FA05a</td><td>136B2063</td></tr>
+<tr><td>Support panneau de commande FA03b-FA05b</td><td>FA03b-FA05b</td><td>136B2065</td></tr>
+<tr><td>Support du panneau de commande Fx06-Fx08</td><td>Fx06-Fx08</td><td>136B2943</td></tr>
+</table>
+</div>
 
 <span id="page-199"></span>
 
 **Tableau 112: Liste des pièces self-service - (suite)**
 
-|**Type de pièce**|**Nom de la pièce**|**Utilisée dans**|**Code produit**|
-|---|---|---|---|
-|**Connecteurs de commande**|Connecteurs de carte de commande (X31,<br>X32, X61)|Carte de commande|136B1927|
-||Connecteurs E/S (X11, X12, X101, X102)|Carte d’E/S de base|136B1924|
-||Connecteurs E/S (X101, X102, X103)|Relay Option OC7R0|136B3162|
-||Connecteur E/S (X14)|General Purpose I/O<br>OC7C0|136B3160|
-||Connecteur E/S (X15)|Encoder/Resolver<br>Option OC7M0|136B3161|
-||Connecteur E/S (X54)|Temperature Measu-<br>rement OC7T0|181B6557|
-||Connecteur E/S (X20)|Digital 230 V AC In-<br>put OC7D0|136B4606|
-||Connecteur de l’option|Options|136B1570|
-|**Connecteurs d’alimentation**|Connecteurs d’alimentation FA02-FA03|FA02, FA03|136B2072|
-||Connecteurs d’alimentation FA04|FA04|136B2073|
-||Connecteurs d’alimentation FA05|FA05|136B2074|
-|**Plaques d’entrée**|Plaque d’entrée FK06|FK06|136B2939|
-||Plaque d’entrée FK07|FK07|136B2940|
-||Plaque d’entrée FK08|FK08|136B2941|
-|**Plaques CEM**|Connecteurs d’alimentation et plaque CEM<br>FA02-FA03|FA02-FA03|136B1921|
-||Connecteurs d’alimentation et plaque CEM<br>FA04|FA04|136B1922|
-||Connecteurs d’alimentation et plaque CEM<br>FA05|FA05|136B1923|
-||Plaque CEM FA06|FA06|136B3507|
-||Plaque CEM FA07|FA07|136B3508|
-||Plaque CEM FA08|FA08|136B3509|
-|**Plaque CEM pour commande**|Emplacement A de la plaque CEM|Fx02-Fx12|136B2076|
-||Emplacement B de la plaque CEM|FA02-FA05|136B1925|
-||Emplacement C-E de la plaque CEM|Fx03-Fx12|136B1928|
-||Plaque CEM pour bus de terrain FA02-FA08|FA02-FA08|136B1926|
-||Plaque CEM pour bus de terrain FA09-FA12|FA09-FA12|176F3529|
-|**Ventilateurs**|Ventilateur principal FA02|FA02|136B2077|
-||Ventilateur principal FA03|FA03|136B2078|
-||Ventilateur principal FA04|FA04|136B2079|
-||Ventilateur principal FA05|FA05|136B2080|
-|**Filtre de porte**|Filtre de porte pour FK09-FK12/FB09-FB12|FK09-FK12/FB09-<br>FB12|176F3353|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type de pièce</strong></th><th><strong>Nom de la pièce</strong></th><th><strong>Utilisée dans</strong></th><th><strong>Code produit</strong></th></tr>
+<tr><td rowspan="8"><strong>Connecteurs de commande</strong></td><td>Connecteurs de carte de commande (X31, X32, X61)</td><td>Carte de commande</td><td>136B1927</td></tr>
+<tr><td>Connecteurs E/S (X11, X12, X101, X102)</td><td>Carte d’E/S de base</td><td>136B1924</td></tr>
+<tr><td>Connecteurs E/S (X101, X102, X103)</td><td>Relay Option OC7R0</td><td>136B3162</td></tr>
+<tr><td>Connecteur E/S (X14)</td><td>General Purpose I/O OC7C0</td><td>136B3160</td></tr>
+<tr><td>Connecteur E/S (X15)</td><td>Encoder/Resolver Option OC7M0</td><td>136B3161</td></tr>
+<tr><td>Connecteur E/S (X54)</td><td>Temperature Measu-rement OC7T0</td><td>181B6557</td></tr>
+<tr><td>Connecteur E/S (X20)</td><td>Digital 230 V AC In-put OC7D0</td><td>136B4606</td></tr>
+<tr><td>Connecteur de l’option</td><td>Options</td><td>136B1570</td></tr>
+<tr><td rowspan="3"><strong>Connecteurs d’alimentation</strong></td><td>Connecteurs d’alimentation FA02-FA03</td><td>FA02, FA03</td><td>136B2072</td></tr>
+<tr><td>Connecteurs d’alimentation FA04</td><td>FA04</td><td>136B2073</td></tr>
+<tr><td>Connecteurs d’alimentation FA05</td><td>FA05</td><td>136B2074</td></tr>
+<tr><td rowspan="3"><strong>Plaques d’entrée</strong></td><td>Plaque d’entrée FK06</td><td>FK06</td><td>136B2939</td></tr>
+<tr><td>Plaque d’entrée FK07</td><td>FK07</td><td>136B2940</td></tr>
+<tr><td>Plaque d’entrée FK08</td><td>FK08</td><td>136B2941</td></tr>
+<tr><td rowspan="6"><strong>Plaques CEM</strong></td><td>Connecteurs d’alimentation et plaque CEM FA02-FA03</td><td>FA02-FA03</td><td>136B1921</td></tr>
+<tr><td>Connecteurs d’alimentation et plaque CEM FA04</td><td>FA04</td><td>136B1922</td></tr>
+<tr><td>Connecteurs d’alimentation et plaque CEM FA05</td><td>FA05</td><td>136B1923</td></tr>
+<tr><td>Plaque CEM FA06</td><td>FA06</td><td>136B3507</td></tr>
+<tr><td>Plaque CEM FA07</td><td>FA07</td><td>136B3508</td></tr>
+<tr><td>Plaque CEM FA08</td><td>FA08</td><td>136B3509</td></tr>
+<tr><td rowspan="5"><strong>Plaque CEM pour commande</strong></td><td>Emplacement A de la plaque CEM</td><td>Fx02-Fx12</td><td>136B2076</td></tr>
+<tr><td>Emplacement B de la plaque CEM</td><td>FA02-FA05</td><td>136B1925</td></tr>
+<tr><td>Emplacement C-E de la plaque CEM</td><td>Fx03-Fx12</td><td>136B1928</td></tr>
+<tr><td>Plaque CEM pour bus de terrain FA02-FA08</td><td>FA02-FA08</td><td>136B1926</td></tr>
+<tr><td>Plaque CEM pour bus de terrain FA09-FA12</td><td>FA09-FA12</td><td>176F3529</td></tr>
+<tr><td rowspan="4"><strong>Ventilateurs</strong></td><td>Ventilateur principal FA02</td><td>FA02</td><td>136B2077</td></tr>
+<tr><td>Ventilateur principal FA03</td><td>FA03</td><td>136B2078</td></tr>
+<tr><td>Ventilateur principal FA04</td><td>FA04</td><td>136B2079</td></tr>
+<tr><td>Ventilateur principal FA05</td><td>FA05</td><td>136B2080</td></tr>
+<tr><td><strong>Filtre de porte</strong></td><td>Filtre de porte pour FK09-FK12/FB09-FB12</td><td>FK09-FK12/FB09-FB12</td><td>176F3353</td></tr>
+</table>
+</div>
 
 <span id="page-200"></span>
 

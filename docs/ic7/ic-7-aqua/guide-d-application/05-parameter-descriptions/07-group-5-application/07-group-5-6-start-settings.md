@@ -46,35 +46,47 @@ Synchronous motor start from zero speed with DC-Start and parking is shown in th
 
 Set a delay to magnetize the motor or synchronize parallel motors before starting ramping. Set to -1 for automatic calculation.
 
-|**Default Value:**|-1|**Parameter Type:**|Range (-1 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|2328|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>-1</td><td><strong>Parameter Type:</strong></td><td>Range (-1 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2328</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.6.1.2 Flying Start
 
 Enables a flying start. The drive will detect its current speed at the moment the start signal is given, and start to ramp towards the given reference.
 
-|**Default Value:**|False|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4025|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>False</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4025</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ### P 5.6.1.5 Run Enable Input
 
 Select an input enabling the drive to run.
 
-|**Default Value:**<br>–|**Parameter Type:**|Selection|
-|---|---|---|
-|**Parameter Number:**<br>103|**Unit:**|–|
-|**Data Type:**<br>UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>103</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.6.1.11 Flying Start Search Direction
 
@@ -82,17 +94,23 @@ Select whether the search direction for flying start can be limited by speed lim
 
 <span id="page-171"></span>
 
-|**Default Value:**|0 (Based on speed limits)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|4622|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (Based on speed limits)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>4622</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Based on speed limits|Flying start does not search for the motor in rotating directions<br>limited by speed limit parameters.|
-|1|Both directions|Flying start searches for the motor in both rotating directions<br>regardless of any speed limits.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Based on speed limits</td><td>Flying start does not search for the motor in rotating directions limited by speed limit parameters.</td></tr>
+<tr><td>1</td><td>Both directions</td><td>Flying start searches for the motor in both rotating directions regardless of any speed limits.</td></tr>
+</table>
+</div>
 
 ## Group 5.6.2 DC Start
 
@@ -100,28 +118,37 @@ The following are the selections for the parameter.
 
 Set the duration of the current injection during DC start.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|2264|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2264</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.6.2.2 DC Start Current Rise Time
 
 Set the time to ramp the current from 0 to the specified injection level.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|2265|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2265</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.6.2.3 DC Start Current
 
 Set the DC current in % of nominal motor current. This current is injected during the DC start time.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|2263|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2263</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ## Group 5.6.3 Synchronous Motor Start
 
@@ -129,62 +156,83 @@ Set the DC current in % of nominal motor current. This current is injected durin
 
 Set the synchronous motor initial postion handling.
 
-|**Default Value:**|1 (Rotor angle detection)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|2322|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>1 (Rotor angle detection)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2322</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-172"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Drive will not try to obtain motor angle.|
-|1|Rotor angle detection|The drive will force the motor to be at the angle set as motor<br>parking angle.|
-|2|Rotor angle parking|The drive will force the motor to be at the angle set as motor<br>parking angle.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Drive will not try to obtain motor angle.</td></tr>
+<tr><td>1</td><td>Rotor angle detection</td><td>The drive will force the motor to be at the angle set as motor parking angle.</td></tr>
+<tr><td>2</td><td>Rotor angle parking</td><td>The drive will force the motor to be at the angle set as motor parking angle.</td></tr>
+</table>
+</div>
 
 ### P 5.6.3.2 Sync. Motor Detection Current
 
 Set the rotor angle detection gain in % of the nominal motor current.
 
-|**Default Value:**|150|**Parameter Type:**|Range (0 — 200)|
-|---|---|---|---|
-|**Parameter Number:**|2323|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>150</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 200)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2323</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.6.3.3 Sync. Motor Parking Time
 
 Set the duration of the rotor parking.
 
-|**Default Value:**|3|**Parameter Type:**|Range (0 — 10000)|
-|---|---|---|---|
-|**Parameter Number:**|2324|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>3</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 10000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2324</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.6.3.4 Sync. Motor Parking Current
 
 Set the rotor angle parking current in % of the nominal motor current.
 
-|**Default Value:**|100|**Parameter Type:**|Range (0 — 1000)|
-|---|---|---|---|
-|**Parameter Number:**|2325|**Unit:**|%|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>100</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 1000)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2325</td><td><strong>Unit:</strong></td><td>%</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.6.3.5 Sync. Motor Parking Angle
 
 Set the electrical parking angle for the rotor.
 
-|**Default Value:**|–|**Parameter Type:**|Range (0 — 360)|
-|---|---|---|---|
-|**Parameter Number:**|2326|**Unit:**|°|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>–</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 360)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2326</td><td><strong>Unit:</strong></td><td>°</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 5.6.3.6 Sync. Motor Parking Current Rise Time
 
 Set the ramp-up time of the current applied during the motor parking function. A longer time provides a smoother hold, reducing mechanical stress and audible noise at standstill.
 
-|**Default Value:**|0|**Parameter Type:**|Range (0 — 100)|
-|---|---|---|---|
-|**Parameter Number:**|2327|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 100)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>2327</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-173"></span>

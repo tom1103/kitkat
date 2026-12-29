@@ -110,16 +110,14 @@ The optional 24 V DC back-up power supply keeps the fieldbus communication on, w
 
 ![](_img/p0002-18.png){width=435px}
 
-|**Enclosure IP20**||||**K1**||||**K2**||**K3**|**K4**|**K5**||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-||**Single-phase 200-240 V**|0.37|0.55|0.75|1.1|1.|5|2.2||||||
-|**Power size**<br>**[kW]**|**3-phase 200-240 V**|0.37|0.55|0.75|1.1|1.|5|2.2||3.7||||
-||**3-phase 380-480 V**|0.37|0.55|0.75|1.1|1.5|2.2|3<br>4|5.5|7.5|11<br>15|18.5|22|
-||**Height A**|||210||||272.5||272.5|320|410||
-|**Dimensions**<br>**[mm]**|**Width B**|||75||||90||115|135|150||
-||**Depth C**|||168||||168||168|245|245||
-|**Mounting**|**a**|||198||||260||260|297.5|390||
-|**holes**|**b**|||60||||70||90|105|120||
-|**Weight [kg]**|**IP20**|||2.3|||2.5|3.6||4.1|9.4<br>9.5|12.3<br>1|2.5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Enclosure IP20</strong></th><th><strong>K1</strong></th><th><strong>K2</strong></th><th><strong>K3</strong></th><th><strong>K4</strong></th><th><strong>K5</strong></th></tr>
+<tr><td><strong>Power size [kW]</strong></td><td rowspan="4"><strong>Single-phase 200-240 V</strong> 0.37 0.55 0.75 1.1 1.5 <strong>3-phase 200-240 V</strong> 0.37 0.55 0.75 1.1 1.5 <strong>3-phase 380-480 V</strong> 0.37 0.55 0.75 1.1 1.5 2.2 <strong>Height A</strong> 210<br><strong>Width B</strong> 75<br><strong>Depth C</strong> 168<br><strong>a</strong> 198<br><strong>b</strong> 60<br><strong>IP20</strong> 2.3 2.5</td><td rowspan="4">2.2<br>2.2<br>3 4 5.5 272.5<br>90<br>168<br>260<br>70<br>3.6</td><td rowspan="4">3.7 7.5 272.5 115 168 260 90 4.1</td><td rowspan="4">11 15 320 135 245 297.5 105 9.4 9.5</td><td rowspan="4">18.5 22 410 150 245 390 120 12.3 12.5</td></tr>
+<tr><td><strong>Dimensions [mm]</strong></td></tr>
+<tr><td><strong>Mounting holes</strong></td></tr>
+<tr><td><strong>Weight [kg]</strong></td></tr>
+</table>
+</div>
 
 **Danfoss Drives** [, Ulsnaes 1, DK-6300 Graasten, Denmark, Tel. +45 74 88 22 22, Fax +45 74 65 25 80, drives.danfoss.com, E-mail: info@danfoss.com](http://drives.danfoss.com)

@@ -42,10 +42,12 @@ The original language of this guide is English.
 
 **Table 1: Document and Software Versions**
 
-|**Edition**|**Remarks**|**Software version**|
-|---|---|---|
-|AU538129377712, version 0101|New programming guide based on the VLT®|7.00|
-||Modbus TCP Operating Guide.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Edition</strong></th><th><strong>Remarks</strong></th><th><strong>Software version</strong></th></tr>
+<tr><td>AU538129377712, version 0101</td><td>New programming guide based on the VLT® Modbus TCP Operating Guide.</td><td>7.00</td></tr>
+</table>
+</div>
 
 ## 1.5 Intended Use
 

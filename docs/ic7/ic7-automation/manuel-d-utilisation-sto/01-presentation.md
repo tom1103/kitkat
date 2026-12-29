@@ -30,25 +30,31 @@ Des ressources supplémentaires sont disponibles pour permettre de mieux compren
 
 **Tableau 1: Abréviations liées à la sécurité fonctionnelle**
 
-|**Abréviation**|**Référence**|**Description**|
-|---|---|---|
-|FIT|–|Taux de panne.<br>1 FIT correspond à une panne par 1E9 heures de fonctionnement.|
-|HFT|EN CEI 61508-4|Tolérance aux défauts du matériel : HFT = n signifie que n+1 dé-<br>fauts peuvent entraîner une perte de la fonction de sécurité.|
-|MTTFd|EN ISO 13849-1|Durée moyenne de fonctionnement avant une panne dangereuse.<br>Unité : Années. Années divisées en faible, moyenne et élevée.|
-|PFH|EN CEI 61508-4|Probabilité de panne dangereuse par heure.<br>Prendre en compte cette valeur si le dispositif de sécurité fonc-<br>tionne à forte sollicitation ou en mode de fonctionnement<br>continu, lorsque la fréquence des demandes de fonctionnement<br>sur un système lié à la sécurité est supérieure à une fois par an.|
-|PFD|EN CEI 61508-4|Probabilité moyenne de panne à la sollicitation : valeur utilisée<br>pour un fonctionnement à faible demande.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abréviation</strong></th><th><strong>Référence</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>FIT</td><td>–</td><td>Taux de panne.<br>1 FIT correspond à une panne par 1E9 heures de fonctionnement.</td></tr>
+<tr><td>HFT</td><td>EN CEI 61508-4</td><td>Tolérance aux défauts du matériel : HFT = n signifie que n+1 dé-fauts peuvent entraîner une perte de la fonction de sécurité.</td></tr>
+<tr><td>MTTFd</td><td>EN ISO 13849-1</td><td>Durée moyenne de fonctionnement avant une panne dangereuse. Unité : Années. Années divisées en faible, moyenne et élevée.</td></tr>
+<tr><td>PFH</td><td>EN CEI 61508-4</td><td>Probabilité de panne dangereuse par heure.<br>Prendre en compte cette valeur si le dispositif de sécurité fonc-tionne à forte sollicitation ou en mode de fonctionnement continu, lorsque la fréquence des demandes de fonctionnement sur un système lié à la sécurité est supérieure à une fois par an.</td></tr>
+<tr><td>PFD</td><td>EN CEI 61508-4</td><td>Probabilité moyenne de panne à la sollicitation : valeur utilisée pour un fonctionnement à faible demande.</td></tr>
+</table>
+</div>
 
 <span id="page-8"></span>
 
 **Tableau 1: Abréviations liées à la sécurité fonctionnelle -** (suite)
 
-|**Abréviation**|**Référence**|**Description**|
-|---|---|---|
-|PL|EN ISO 13849-1|Niveau de performance utilisé pour spécifier la capacité de pièces<br>liées à la sécurité des systèmes de contrôle à exécuter une fonc-<br>tion de sécurité dans des conditions prévisibles. Niveaux divisés<br>de a à e.|
-|PLr|EN ISO 13849-1|Niveau de performance requis (le niveau de performance requis<br>propre à une fonction de sécurité).|
-|SIL|EN CEI 61508-4|Niveau d’intégrité de sécurité|
-|STO|EN CEI 61800-5-2|Safe Torque Off|
-|SS1|EN CEI 61800-5-2|Arrêt de sécurité 1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abréviation</strong></th><th><strong>Référence</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>PL</td><td>EN ISO 13849-1</td><td>Niveau de performance utilisé pour spécifier la capacité de pièces liées à la sécurité des systèmes de contrôle à exécuter une fonc-tion de sécurité dans des conditions prévisibles. Niveaux divisés de a à e.</td></tr>
+<tr><td>PLr</td><td>EN ISO 13849-1</td><td>Niveau de performance requis (le niveau de performance requis propre à une fonction de sécurité).</td></tr>
+<tr><td>SIL</td><td>EN CEI 61508-4</td><td>Niveau d’intégrité de sécurité</td></tr>
+<tr><td>STO</td><td>EN CEI 61800-5-2</td><td>Safe Torque Off</td></tr>
+<tr><td>SS1</td><td>EN CEI 61800-5-2</td><td>Arrêt de sécurité 1</td></tr>
+</table>
+</div>
 
 ## 1.4 Marques
 
@@ -64,12 +70,15 @@ L’original de ce guide a été rédigé en anglais.
 
 **Tableau 2: Historique des versions**
 
-|**Version**|**Remarques**|
-|---|---|
-|AQ319741840653, version 0501|Mise à jour pour inclure plus d’informations sur les tests fonctionnels.|
-|AQ319741840653, version 0401|Mise à jour pour inclure l’option de sécurité fonctionnelle +BEF2 pour les variateurs de<br>fréquence iC7-Automation jusqu’à 1 260 A.|
-|AQ319741840653, version 0301|Mises à jour mineures. Les informations de cette version sont valables pour les variateurs<br>de fréquence iC7-Automation jusqu’à 1 260 A.|
-|AQ319741840653, version 0201|Mises à jour mineures. Les informations de cette version sont valables pour les variateurs<br>de fréquence iC7-Automation jusqu’à 106 A.|
-|AQ319741840653, version 0101|Première version. Les informations de cette version sont valables pour les variateurs de<br>fréquence iC7-Automation jusqu’à 43 A.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Version</strong></th><th><strong>Remarques</strong></th></tr>
+<tr><td>AQ319741840653, version 0501</td><td>Mise à jour pour inclure plus d’informations sur les tests fonctionnels.</td></tr>
+<tr><td>AQ319741840653, version 0401</td><td>Mise à jour pour inclure l’option de sécurité fonctionnelle +BEF2 pour les variateurs de fréquence iC7-Automation jusqu’à 1 260 A.</td></tr>
+<tr><td>AQ319741840653, version 0301</td><td>Mises à jour mineures. Les informations de cette version sont valables pour les variateurs de fréquence iC7-Automation jusqu’à 1 260 A.</td></tr>
+<tr><td>AQ319741840653, version 0201</td><td>Mises à jour mineures. Les informations de cette version sont valables pour les variateurs de fréquence iC7-Automation jusqu’à 106 A.</td></tr>
+<tr><td>AQ319741840653, version 0101</td><td>Première version. Les informations de cette version sont valables pour les variateurs de fréquence iC7-Automation jusqu’à 43 A.</td></tr>
+</table>
+</div>
 
 <span id="page-9"></span>

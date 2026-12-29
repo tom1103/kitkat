@@ -10,35 +10,41 @@ A type code defines a specific configuration of the drive. Use the Figure 119 to
 
 **Table 80: Type Code Description**
 
-|**Description**|**Position**|**Possible option**|
-|---|---|---|
-|Product group & FC series|1–6|FC 101|
-|Power rating|7–10|0.25–90 kW (0.34–120 hp) (PK25-P90K)|
-|Number of phases|11|3-phases (T)|
-|Mains voltage|11–12|T2: 3x200–240 V AC<br>T2: 3x200Y/115–240Y/139 V AC<sup>(1)</sup><br>T4: 3x380–480 V AC<br>T4: 3x380Y/220–480Y/277 V AC<sup>(1)</sup><br>T6: 3x525–600 V AC<sup>(2)</sup>|
-|Enclosure|13–15|E20: IP20/chassis<br>E20: IP20/Open type<sup>(1)</sup><br>P20: IP20/chassis with back plate<br>P20: IP20/Open type with back plate<sup>(1)</sup><br>E5A: IP54<br>P5A: IP54 with back plate|
-|RFI filter|16–17|H1: RFI filter class A1/B<br>H2: RFI filter class A2<br>H3: RFI filter class A1/B (reduced cable length)<br>H4: RFI filter class A1<br>HX: no RFI filter<sup>(3)</sup>|
-|Brake|18|X: No brake chopper included|
-|Display|19|A: Alphanumeric local control panel<br>X: No local control panel|
-|Coating PCB|20|X: No coated PCB<br>C: Coated PCB|
-|Mains option|21|X: No mains option|
-|Adaptation|22|X: No adaptation|
-|Adaptation|23|X: No adaptation<br>6: UL 61800-5-1 type<sup>(4), (5), (6)</sup>|
-|Software release|24–27|SXXX: Latest release - standard software<br>S600: UL61800-5-1 type|
-|Software language|28|X: Standard|
-|A option|29–30|AX: No A option|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description</strong></th><th><strong>Position</strong></th><th><strong>Possible option</strong></th></tr>
+<tr><td>Product group &amp; FC series</td><td>1–6</td><td>FC 101</td></tr>
+<tr><td>Power rating</td><td>7–10</td><td>0.25–90 kW (0.34–120 hp) (PK25-P90K)</td></tr>
+<tr><td>Number of phases</td><td>11</td><td>3-phases (T)</td></tr>
+<tr><td>Mains voltage</td><td>11–12</td><td>T2: 3x200–240 V AC<br>T2: 3x200Y/115–240Y/139 V AC<sup>(1)</sup><br>T4: 3x380–480 V AC<br>T4: 3x380Y/220–480Y/277 V AC<sup>(1)</sup><br>T6: 3x525–600 V AC<sup>(2)</sup></td></tr>
+<tr><td>Enclosure</td><td>13–15</td><td>E20: IP20/chassis<br>E20: IP20/Open type<sup>(1)</sup><br>P20: IP20/chassis with back plate<br>P20: IP20/Open type with back plate<sup>(1)</sup><br>E5A: IP54<br>P5A: IP54 with back plate</td></tr>
+<tr><td>RFI filter</td><td>16–17</td><td>H1: RFI filter class A1/B<br>H2: RFI filter class A2<br>H3: RFI filter class A1/B (reduced cable length)<br>H4: RFI filter class A1<br>HX: no RFI filter<sup>(3)</sup></td></tr>
+<tr><td>Brake</td><td>18</td><td>X: No brake chopper included</td></tr>
+<tr><td>Display</td><td>19</td><td>A: Alphanumeric local control panel<br>X: No local control panel</td></tr>
+<tr><td>Coating PCB</td><td>20</td><td>X: No coated PCB<br>C: Coated PCB</td></tr>
+<tr><td>Mains option</td><td>21</td><td>X: No mains option</td></tr>
+<tr><td>Adaptation</td><td>22</td><td>X: No adaptation</td></tr>
+<tr><td>Adaptation</td><td>23</td><td>X: No adaptation<br>6: UL 61800-5-1 type<sup>(4), (5), (6)</sup></td></tr>
+<tr><td>Software release</td><td>24–27</td><td>SXXX: Latest release - standard software<br>S600: UL61800-5-1 type</td></tr>
+<tr><td>Software language</td><td>28</td><td>X: Standard</td></tr>
+<tr><td>A option</td><td>29–30</td><td>AX: No A option</td></tr>
+</table>
+</div>
 
 <span id="page-135"></span>
 
 **Table 80: Type Code Description - (continued)**
 
-|**Description**|**Position**|**Possible option**|
-|---|---|---|
-|B option|31–32|BX: No B option|
-|C0 options MCO|33–34|CX: No C option|
-|C1 option|35|X: No C1 option|
-|C option software|36–37|XX: No option|
-|D option|38–39|DX: No D0 option|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description</strong></th><th><strong>Position</strong></th><th><strong>Possible option</strong></th></tr>
+<tr><td>B option</td><td>31–32</td><td>BX: No B option</td></tr>
+<tr><td>C0 options MCO</td><td>33–34</td><td>CX: No C option</td></tr>
+<tr><td>C1 option</td><td>35</td><td>X: No C1 option</td></tr>
+<tr><td>C option software</td><td>36–37</td><td>XX: No option</td></tr>
+<tr><td>D option</td><td>38–39</td><td>DX: No D0 option</td></tr>
+</table>
+</div>
 
 _1) Applies if position 23 in the type code = 6: UL 61800-5-1._
 
@@ -58,13 +64,16 @@ _6) UL 61800-5-1 is not valid for IT and delta grounded grids._
 
 **Table 81: Code number of LCP**
 
-|**Description**|**Code number**|
-|---|---|
-|VLT® Control Panel LCP 31<sup>(1)</sup>|132B0200|
-|VLT® Control Panel LCP 32<sup>(2)</sup>|132B9221|
-|LCP mounting kit IP55 including 3 m (9.8 ft) cable|132B0201|
-|LCP RJ45 Plug Converter|132B0203|
-|LCP mounting kit IP55 without 3 m (9.8 ft) cable|132B0206|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description</strong></th><th><strong>Code number</strong></th></tr>
+<tr><td>VLT® Control Panel LCP 31<sup>(1)</sup></td><td>132B0200</td></tr>
+<tr><td>VLT® Control Panel LCP 32<sup>(2)</sup></td><td>132B9221</td></tr>
+<tr><td>LCP mounting kit IP55 including 3 m (9.8 ft) cable</td><td>132B0201</td></tr>
+<tr><td>LCP RJ45 Plug Converter</td><td>132B0203</td></tr>
+<tr><td>LCP mounting kit IP55 without 3 m (9.8 ft) cable</td><td>132B0206</td></tr>
+</table>
+</div>
 
 _1) Supports 8 languages._
 
@@ -78,10 +87,13 @@ _1) Supports 8 languages._
 
 **Table 82: Technical Data of LCP**
 
-|Enclosure|IP55 Front-mounted|
-|---|---|
-|Maximum cable length to unit|3 m (10 ft)|
-|Communication standard|RS485|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Enclosure</td><td>IP55 Front-mounted</td></tr>
+<tr><td>Maximum cable length to unit</td><td>3 m (10 ft)</td></tr>
+<tr><td>Communication standard</td><td>RS485</td></tr>
+</table>
+</div>
 
 ### 11.2.2 Mounting of LCP in Front Panel
 
@@ -137,19 +149,22 @@ IP21/NEMA Type 1 is an optional enclosure element available for IP20/Open type u
 
 **Table 83: Code Number of IP21/NEMA Type 1 Enclosure Kit**
 
-|**Enclosure**|**Protection**|**Power [kW (**|**hp)]**||**Height**|**Width [mm**|**Depth**|**IP21**|**NEMA**|
-|---|---|---|---|---|---|---|---|---|---|
-|**size**|**rating**|**3x200-240**<br>**V [kW (hp)]**|**3x380-480**<br>**V [kW (hp)]**|**3x525-600**<br>**V [kW (hp)]**|**[mm (in)] A**|**(in)] B**|**[mm (in)] C**|**conversion**<br>**kit code**<br>**number**|**Type 1**<br>**kit code**<br>**number**|
-|H1|IP20/Open<br>type|0.25–1.5<br>(0.34–2.0)|0.37–1.5<br>(0.5–2.0)|–|293 (11.5)|81 (3.2)|173 (6.8)|132B0212|132B0222|
-|H2|IP20/Open<br>type|2.2 (3.0)|2.2–4.0<br>(3.0–5.5)|–|322 (12.7)|96 (3.8)|195 (7.7)|132B0213|132B0223|
-|H3|IP20/Open<br>type|3.7 (5.0)|5.5–7.5<br>(7.5–10)|–|346 (13.6)|106 (4.2)|210 (8.3)|132B0214|132B0224|
-|H4|IP20/Open<br>type|5.5–7.5<br>(7.5–10)|11–15 (15–<br>20)|–|374 (14.7)|141 (5.6)|245 (9.6)|132B0215|132B0225|
-|H5|IP20/Open<br>type|11 (15)|18.5–22<br>(25–30)|–|418 (16.5)|161 (6.3)|260 (10.2)|132B0216|132B0226|
-|H6|IP20/Open<br>type|15–18.5<br>(20–25)|30–45 (40–<br>60)|18.5–30<br>(25–40)|663 (26.1)|260 (10.2)|242 (9.5)|132B0217|132B0217|
-|H7|IP20/Open<br>type|22–30 (30–<br>40)|55–75 (74–<br>100)|37–55 (50–<br>74)|807 (31.8)|329 (13.0)|335 (13.2)|132B0218|132B0218|
-|H8|IP20/Open<br>type|37–45 (50–<br>60)|90 (120)|75–90<br>(100–120)|943 (37.1)|390 (15.3)|335 (13.2)|132B0219|132B0219|
-|H9|IP20/Open<br>type|–|–|2.2–7.5<br>(3.0–10)|372 (14.6)|130 (5.1)|205 (8.1)|132B0220|132B0220|
-|H10|IP20/Open<br>type|–|–|11–15 (15–<br>20)|475 (18.7)|165 (6.5)|249 (9.8)|132B0221|132B0221|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Enclosure size</strong></th><th rowspan="2"><strong>Protection rating</strong></th><th colspan="3"><strong>Power [kW (hp)]</strong></th><th rowspan="2"><strong>Height [mm (in)] A</strong></th><th rowspan="2"><strong>Width [mm (in)] B</strong></th><th rowspan="2"><strong>Depth [mm (in)] C</strong></th><th rowspan="2"><strong>IP21 conversion kit code number</strong></th><th rowspan="2"><strong>NEMA Type 1</strong><br><strong>kit code number</strong></th></tr>
+<tr><td><strong>3x200-240 V [kW (hp)]</strong></td><td><strong>3x380-480 V [kW (hp)]</strong></td><td><strong>3x525-600 V [kW (hp)]</strong></td></tr>
+<tr><td>H1</td><td>IP20/Open type</td><td>0.25–1.5 (0.34–2.0)</td><td>0.37–1.5 (0.5–2.0)</td><td>–</td><td>293 (11.5)</td><td>81 (3.2)</td><td>173 (6.8)</td><td>132B0212</td><td>132B0222</td></tr>
+<tr><td>H2</td><td>IP20/Open type</td><td>2.2 (3.0)</td><td>2.2–4.0 (3.0–5.5)</td><td>–</td><td>322 (12.7)</td><td>96 (3.8)</td><td>195 (7.7)</td><td>132B0213</td><td>132B0223</td></tr>
+<tr><td>H3</td><td>IP20/Open type</td><td>3.7 (5.0)</td><td>5.5–7.5 (7.5–10)</td><td>–</td><td>346 (13.6)</td><td>106 (4.2)</td><td>210 (8.3)</td><td>132B0214</td><td>132B0224</td></tr>
+<tr><td>H4</td><td>IP20/Open type</td><td>5.5–7.5 (7.5–10)</td><td>11–15 (15– 20)</td><td>–</td><td>374 (14.7)</td><td>141 (5.6)</td><td>245 (9.6)</td><td>132B0215</td><td>132B0225</td></tr>
+<tr><td>H5</td><td>IP20/Open type</td><td>11 (15)</td><td>18.5–22 (25–30)</td><td>–</td><td>418 (16.5)</td><td>161 (6.3)</td><td>260 (10.2)</td><td>132B0216</td><td>132B0226</td></tr>
+<tr><td>H6</td><td>IP20/Open type</td><td>15–18.5 (20–25)</td><td>30–45 (40– 60)</td><td>18.5–30 (25–40)</td><td>663 (26.1)</td><td>260 (10.2)</td><td>242 (9.5)</td><td>132B0217</td><td>132B0217</td></tr>
+<tr><td>H7</td><td>IP20/Open type</td><td>22–30 (30– 40)</td><td>55–75 (74– 100)</td><td>37–55 (50– 74)</td><td>807 (31.8)</td><td>329 (13.0)</td><td>335 (13.2)</td><td>132B0218</td><td>132B0218</td></tr>
+<tr><td>H8</td><td>IP20/Open type</td><td>37–45 (50– 60)</td><td>90 (120)</td><td>75–90 (100–120)</td><td>943 (37.1)</td><td>390 (15.3)</td><td>335 (13.2)</td><td>132B0219</td><td>132B0219</td></tr>
+<tr><td>H9</td><td>IP20/Open type</td><td>–</td><td>–</td><td>2.2–7.5 (3.0–10)</td><td>372 (14.6)</td><td>130 (5.1)</td><td>205 (8.1)</td><td>132B0220</td><td>132B0220</td></tr>
+<tr><td>H10</td><td>IP20/Open type</td><td>–</td><td>–</td><td>11–15 (15– 20)</td><td>475 (18.7)</td><td>165 (6.5)</td><td>249 (9.8)</td><td>132B0221</td><td>132B0221</td></tr>
+</table>
+</div>
 
 ### 11.2.4 Ordering Decoupling Plate
 
@@ -163,20 +178,22 @@ Use the decoupling plate for EMC-correct installation.
 
 **Table 84: Code Numbers of Decoupling Plate**
 
-|**Enclosure size**|**Protection rating**|**Power [kW(hp)]**|||**Decoupling plate**|
-|---|---|---|---|---|---|
-|||**3x200–240 V**|**3x380–480 V**|**3x525–600 V**|**code numbers**|
-|H1|IP20/Open type|0.25–1.5 (0.33–2.0)|0.37–1.5 (0.5–2.0)|–|132B0202|
-|H2|IP20/Open type|2.2 (3.0)|2.2–4.0 (3.0–5.5)|–|132B0202|
-|H3|IP20/Open type|3.7 (5.0)|5.5–7.5 (7.5–10)|–|132B0204|
-|H4|IP20/Open type|5.5–7.5 (7.5–10)|11–15 (15–20)|–|132B0205|
-|H5|IP20/Open type|11 (15)|18.5–22 (25–30)|–|132B0205|
-|H6|IP20/Open type|15–18.5 (20–25)|30 (40)|18.5–30 (25–40)|132B0207|
-|H6|IP20/Open type|–|37–45 (50–60)|–|132B0242|
-|H7|IP20/Open type|22–30 (30–40)|55 (75)|37–55 (50–75)|132B0208|
-|H7|IP20/Open type|–|75 (100)|–|132B0243|
-|H8|IP20/Open type|37–45 (50–60)|90 (125)|75–90 (100–125)|132B0209|
-|||**NOTICE**||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Enclosure size</strong></th><th rowspan="2"><strong>Protection rating</strong></th><th colspan="3"><strong>Power [kW(hp)]</strong></th><th rowspan="2"><strong>Decoupling plate code numbers</strong></th></tr>
+<tr><td><strong>3x200–240 V</strong></td><td><strong>3x380–480 V</strong></td><td><strong>3x525–600 V</strong></td></tr>
+<tr><td>H1</td><td>IP20/Open type</td><td>0.25–1.5 (0.33–2.0)</td><td>0.37–1.5 (0.5–2.0)</td><td>–</td><td>132B0202</td></tr>
+<tr><td>H2</td><td>IP20/Open type</td><td>2.2 (3.0)</td><td>2.2–4.0 (3.0–5.5)</td><td>–</td><td>132B0202</td></tr>
+<tr><td>H3</td><td>IP20/Open type</td><td>3.7 (5.0)</td><td>5.5–7.5 (7.5–10)</td><td>–</td><td>132B0204</td></tr>
+<tr><td>H4</td><td>IP20/Open type</td><td>5.5–7.5 (7.5–10)</td><td>11–15 (15–20)</td><td>–</td><td>132B0205</td></tr>
+<tr><td>H5</td><td>IP20/Open type</td><td>11 (15)</td><td>18.5–22 (25–30)</td><td>–</td><td>132B0205</td></tr>
+<tr><td>H6</td><td>IP20/Open type</td><td>15–18.5 (20–25)</td><td>30 (40)</td><td>18.5–30 (25–40)</td><td>132B0207</td></tr>
+<tr><td>H6</td><td>IP20/Open type</td><td>–</td><td>37–45 (50–60)</td><td>–</td><td>132B0242</td></tr>
+<tr><td>H7</td><td>IP20/Open type</td><td>22–30 (30–40)</td><td>55 (75)</td><td>37–55 (50–75)</td><td>132B0208</td></tr>
+<tr><td>H7</td><td>IP20/Open type</td><td>–</td><td>75 (100)</td><td>–</td><td>132B0243</td></tr>
+<tr><td>H8</td><td>IP20/Open type</td><td>37–45 (50–60)</td><td>90 (125)</td><td>75–90 (100–125)</td><td>132B0209</td></tr>
+</table>
+</div>
 
 For enclosure sizes H9 and H10, the decoupling plates are included in the accessory bag.
 
@@ -186,27 +203,33 @@ For enclosure sizes H9 and H10, the decoupling plates are included in the access
 
 **Table 85: AHF Filters (10% Current Distortion), 3x380–480 V 50 Hz**
 
-|**Power [kW (hp)]**|**Drive input current**<br>**continuous [A]**|**Default switching**<br>**frequency [kHz]**|**THDi level [%]**|**Code number filter**<br>**IP00**|**Code number filter**<br>**IP20/Open type**|
-|---|---|---|---|---|---|
-|22 (30)|41.5|4|6|130B1274|130B1111|
-|30 (40)|57|4|6|130B1275|130B1176|
-|37 (50)|70|4|9|130B1291|130B1201|
-|45 (60)|84|3|9|130B1291|130B1201|
-|55 (74)|103|3|9|130B1292|130B1204|
-|75 (100)|140|3|8|130B1294|130B1213|
-|90 (120)|176|3|8|130B1294|130B1213|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Power [kW (hp)]</strong></th><th><strong>Drive input current continuous [A]</strong></th><th><strong>Default switching frequency [kHz]</strong></th><th><strong>THDi level [%]</strong></th><th><strong>Code number filter IP00</strong></th><th><strong>Code number filter IP20/Open type</strong></th></tr>
+<tr><td>22 (30)</td><td>41.5</td><td>4</td><td>6</td><td>130B1274</td><td>130B1111</td></tr>
+<tr><td>30 (40)</td><td>57</td><td>4</td><td>6</td><td>130B1275</td><td>130B1176</td></tr>
+<tr><td>37 (50)</td><td>70</td><td>4</td><td>9</td><td>130B1291</td><td>130B1201</td></tr>
+<tr><td>45 (60)</td><td>84</td><td>3</td><td>9</td><td>130B1291</td><td>130B1201</td></tr>
+<tr><td>55 (74)</td><td>103</td><td>3</td><td>9</td><td>130B1292</td><td>130B1204</td></tr>
+<tr><td>75 (100)</td><td>140</td><td>3</td><td>8</td><td>130B1294</td><td>130B1213</td></tr>
+<tr><td>90 (120)</td><td>176</td><td>3</td><td>8</td><td>130B1294</td><td>130B1213</td></tr>
+</table>
+</div>
 
 **Table 86: AHF Filters (10% Current Distortion), 3x440–480 V 60 Hz**
 
-|**Power [kW (hp)]**|**Drive input current**<br>**continuous [A]**|**Default switching**<br>**frequency [kHz]**|**THDi level [%]**|**Code number filter**<br>**IP00**|**Code number filter**<br>**IP20/Open type**|
-|---|---|---|---|---|---|
-|22 (30)|34.6|4|6|130B1775|130B1487|
-|30 (40)|49|4|8|130B1776|130B1488|
-|37 (50)|61|4|7|130B1777|130B1491|
-|45 (60)|73|3|9|130B1778|130B1492|
-|55 (74)|89|3|8|130B1779|130B1493|
-|75 (100)|121|3|9|130B1780|130B1494|
-|90 (120)|143|3|10|130B1781|130B1495|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Power [kW (hp)]</strong></th><th><strong>Drive input current continuous [A]</strong></th><th><strong>Default switching frequency [kHz]</strong></th><th><strong>THDi level [%]</strong></th><th><strong>Code number filter IP00</strong></th><th><strong>Code number filter IP20/Open type</strong></th></tr>
+<tr><td>22 (30)</td><td>34.6</td><td>4</td><td>6</td><td>130B1775</td><td>130B1487</td></tr>
+<tr><td>30 (40)</td><td>49</td><td>4</td><td>8</td><td>130B1776</td><td>130B1488</td></tr>
+<tr><td>37 (50)</td><td>61</td><td>4</td><td>7</td><td>130B1777</td><td>130B1491</td></tr>
+<tr><td>45 (60)</td><td>73</td><td>3</td><td>9</td><td>130B1778</td><td>130B1492</td></tr>
+<tr><td>55 (74)</td><td>89</td><td>3</td><td>8</td><td>130B1779</td><td>130B1493</td></tr>
+<tr><td>75 (100)</td><td>121</td><td>3</td><td>9</td><td>130B1780</td><td>130B1494</td></tr>
+<tr><td>90 (120)</td><td>143</td><td>3</td><td>10</td><td>130B1781</td><td>130B1495</td></tr>
+</table>
+</div>
 
 ### 11.2.6 Ordering External RFI Filter
 
@@ -214,19 +237,22 @@ With external filters listed in <u>Table 87, the maximum shielded cable length o
 
 **Table 87: Code Numbers of RFI Filters**
 
-|**Power [kW (hp)]**<br>**380–480 V**|0.37–2.2 (0.5–3.0)|3.0–7.5 (4.0–10)|11–15 (15–20)|18.5–22 (25–30)|
-|---|---|---|---|---|
-|**Type**|FN3258-7-45|FN3258-16-45|FN3258-30-47|FN3258-42-47|
-|**A [mm (in)]**|190 (7.5)|250 (9.8)|270 (10.6)|310 (12.2)|
-|**B [mm (in)]**|40 (1.57)|45 (1.77)|50 (1.97)|50 (1.97)|
-|**C [mm (in)]**|70 (2.76)|70 (2.76)|85 (3.35)|85 (3.35)|
-|**D [mm (in)]**|160 (6.3)|220 (8.7)|240 (9.5)|280 (11)|
-|**E [mm (in)]**|180 (7.1)|235 (9.3)|255 (10)|295 (11.6)|
-|**F [mm (in)]**|20 (0.79)|25 (0.98)|30 (1.18)|30 (1.18)|
-|**G [mm (in)]**|4.5 (0.18)|4.5 (0.18)|5.4 (0.21)|5.4 (0.21)|
-|**H [mm (in)]**|1 (0.04)|1 (0.04)|1 (0.04)|1 (0.04)|
-|**I [mm (in)]**|10.6 (0.42)|10.6 (0.42)|10.6 (0.42)|10.6 (0.42)|
-|**J**|M5|M5|M5|M5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Power [kW (hp)] 380–480 V</strong></td><td>0.37–2.2 (0.5–3.0)</td><td>3.0–7.5 (4.0–10)</td><td>11–15 (15–20)</td><td>18.5–22 (25–30)</td></tr>
+<tr><td><strong>Type</strong></td><td>FN3258-7-45</td><td>FN3258-16-45</td><td>FN3258-30-47</td><td>FN3258-42-47</td></tr>
+<tr><td><strong>A [mm (in)]</strong></td><td>190 (7.5)</td><td>250 (9.8)</td><td>270 (10.6)</td><td>310 (12.2)</td></tr>
+<tr><td><strong>B [mm (in)]</strong></td><td>40 (1.57)</td><td>45 (1.77)</td><td>50 (1.97)</td><td>50 (1.97)</td></tr>
+<tr><td><strong>C [mm (in)]</strong></td><td>70 (2.76)</td><td>70 (2.76)</td><td>85 (3.35)</td><td>85 (3.35)</td></tr>
+<tr><td><strong>D [mm (in)]</strong></td><td>160 (6.3)</td><td>220 (8.7)</td><td>240 (9.5)</td><td>280 (11)</td></tr>
+<tr><td><strong>E [mm (in)]</strong></td><td>180 (7.1)</td><td>235 (9.3)</td><td>255 (10)</td><td>295 (11.6)</td></tr>
+<tr><td><strong>F [mm (in)]</strong></td><td>20 (0.79)</td><td>25 (0.98)</td><td>30 (1.18)</td><td>30 (1.18)</td></tr>
+<tr><td><strong>G [mm (in)]</strong></td><td>4.5 (0.18)</td><td>4.5 (0.18)</td><td>5.4 (0.21)</td><td>5.4 (0.21)</td></tr>
+<tr><td><strong>H [mm (in)]</strong></td><td>1 (0.04)</td><td>1 (0.04)</td><td>1 (0.04)</td><td>1 (0.04)</td></tr>
+<tr><td><strong>I [mm (in)]</strong></td><td>10.6 (0.42)</td><td>10.6 (0.42)</td><td>10.6 (0.42)</td><td>10.6 (0.42)</td></tr>
+<tr><td><strong>J</strong></td><td>M5</td><td>M5</td><td>M5</td><td>M5</td></tr>
+</table>
+</div>
 
 <span id="page-142"></span>
 

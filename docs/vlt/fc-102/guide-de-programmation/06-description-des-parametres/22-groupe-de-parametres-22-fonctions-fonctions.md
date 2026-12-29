@@ -4,20 +4,25 @@
 
 22-00 Retard verrouillage ext.
 
-|Valeur par défaut :|0 s|Type de paramètre :|Plage, 0 à 600 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 s</td><td>Type de paramètre :</td><td>Plage, 0 à 600 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler le retard de l’ordre de verrouillage externe.
 
 22-01 Tps filtre puissance
 
-|Valeur par défaut :|0.50 s|Type de paramètre :|Plage, 0,02 à 10 s|
-|---|---|---|---|
-|Process :|2 process|Indice de conversion :|-2|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0.50 s</td><td>Type de paramètre :</td><td>Plage, 0,02 à 10 s</td></tr>
+<tr><td>Process :</td><td>2 process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler constante de tps pour affichage puiss. filtrée. Une valeur plus élevée assure un affichage plus stable mais une réponse plus lente du système aux changements.
 
@@ -25,100 +30,125 @@ Régler constante de tps pour affichage puiss. filtrée. Une valeur plus élevé
 
 22-10 Air Pressure to Flow Signal Source
 
-|Valeur par défaut :|[0] Pas de fonction|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Pas de fonction</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-492"></span>
 
-|Type de données :<br>Uint8|Changement pendant|Vrai|
-|---|---|---|
-||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la source de signal à utiliser pour mesurer la différence de pression à partir de laquelle le débit d’air est calculé. En cas d’utilisation d’entrées analogiques, la mise à l’échelle doit être utilisée.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0*]|Pas de fonction||
-|[1]|Entrée ANA 53||
-|[2]|Entrée ANA 54||
-|[7]|Entrée ANA X30/11||
-|[8]|Entrée ANA X30/12||
-|[9]|Entrée ANA X42/1||
-|[10]|Entrée ANA X42/3||
-|[11]|Entrée ANA X42/5||
-|[15]|Entrée ANA X48/2||
-|[16]|Entrée ANA X49/1||
-|[17]|Entrée ANA X49/3||
-|[18]|Entrée ANA X49/5||
-|[19]|Pressure 3||
-|[20]|Pressure 4||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0*]</td><td>Pas de fonction</td><td></td></tr>
+<tr><td>[1]</td><td>Entrée ANA 53</td><td></td></tr>
+<tr><td>[2]</td><td>Entrée ANA 54</td><td></td></tr>
+<tr><td>[7]</td><td>Entrée ANA X30/11</td><td></td></tr>
+<tr><td>[8]</td><td>Entrée ANA X30/12</td><td></td></tr>
+<tr><td>[9]</td><td>Entrée ANA X42/1</td><td></td></tr>
+<tr><td>[10]</td><td>Entrée ANA X42/3</td><td></td></tr>
+<tr><td>[11]</td><td>Entrée ANA X42/5</td><td></td></tr>
+<tr><td>[15]</td><td>Entrée ANA X48/2</td><td></td></tr>
+<tr><td>[16]</td><td>Entrée ANA X49/1</td><td></td></tr>
+<tr><td>[17]</td><td>Entrée ANA X49/3</td><td></td></tr>
+<tr><td>[18]</td><td>Entrée ANA X49/5</td><td></td></tr>
+<tr><td>[19]</td><td>Pressure 3</td><td></td></tr>
+<tr><td>[20]</td><td>Pressure 4</td><td></td></tr>
+</table>
+</div>
 
 #### 22-11 Air Pressure to Flow Fan k-factor
 
-|Valeur par défaut :|1000|Type de paramètre :|Plage, 1 à 10000|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>1000</td><td>Type de paramètre :</td><td>Plage, 1 à 10000</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser le facteur k pour calculer le débit d’air. Saisir le facteur k du ventilateur conformément à la valeur fournie par le fabricant du ventilateur.
 
 #### 22-12 Air Pressure to Flow Air Density
 
-|Valeur par défaut :|1,2|Type de paramètre :|Plage, 0,001 à 10|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>1,2</td><td>Type de paramètre :</td><td>Plage, 0,001 à 10</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser la densité de l’air pour calculer le débit d’air. Saisir la densité de l’air dans les environnements avec flux d’air.
 
 #### 22-13 Air Pressure to Flow Fan Flow Unit
 
-|Valeur par défaut :|[0] m<sup>3</sup>/h|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] m<sup>3</sup>/h</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+</table>
+</div>
 
 ![](../_img/p0492-12.png){width=701px}
 
 <span id="page-493"></span>
 
-|Type de données :<br>Uint8|Changement pendant|Vrai|
-|---|---|---|
-||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’unité dans laquelle le débit d’air calculé est affiché.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0*]|m<sup>3</sup>/h||
-|[1]|m<sup>3</sup>/s||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0*]</td><td>m<sup>3</sup>/h</td><td></td></tr>
+<tr><td>[1]</td><td>m<sup>3</sup>/s</td><td></td></tr>
+</table>
+</div>
 
 #### 22-14 Air Pressure to Flow Signal Unit
 
-|Valeur par défaut :|[0] Aucun|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Aucun</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’unité de la source de signal à utiliser pour mesurer la différence de pression.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0*]|Aucun|Une unité de référence/retour est utilisée à la place d’une unité de<br>signal.|
-|[70]|mbar||
-|[71]|bar||
-|[72]|Pa||
-|[73]|kPa||
-|[74]|m WG||
-|[75]|mm Hg||
-|[170]|psi||
-|[171]|lb/po<sup>2</sup>||
-|[172]|po WG||
-|[173]|pi WG||
-|[174]|in Hg||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0*]</td><td>Aucun</td><td>Une unité de référence/retour est utilisée à la place d’une unité de signal.</td></tr>
+<tr><td>[70]</td><td>mbar</td><td></td></tr>
+<tr><td>[71]</td><td>bar</td><td></td></tr>
+<tr><td>[72]</td><td>Pa</td><td></td></tr>
+<tr><td>[73]</td><td>kPa</td><td></td></tr>
+<tr><td>[74]</td><td>m WG</td><td></td></tr>
+<tr><td>[75]</td><td>mm Hg</td><td></td></tr>
+<tr><td>[170]</td><td>psi</td><td></td></tr>
+<tr><td>[171]</td><td>lb/po<sup>2</sup></td><td></td></tr>
+<tr><td>[172]</td><td>po WG</td><td></td></tr>
+<tr><td>[173]</td><td>pi WG</td><td></td></tr>
+<tr><td>[174]</td><td>in Hg</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-494"></span>
 
@@ -208,100 +238,121 @@ Activer et mettre en service la détection d’absence de débit dans le paramè
 
 #### 22-20 Config. auto puiss.faible
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Faux|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 Démarrage de la configuration automatique des données de puissance pour régler la puissance sans débit.
 
 <span id="page-497"></span>
 
-|**Option**|**Nom**|**Description**|||
-|---|---|---|---|---|
-|[0*]|Inactif||||
-|[1]|Activé|atteint sa température de service normale.<br>limite supér. [tr/min] ou le paramètre 4-14 Vitesse moteur limite haute<br>[Hz] sur la vitesse de fonctionnement maximale du moteur.<br>le régulateur PI intégré car les réglages sont réinitialisés lors du passage<br>de boucle fermée à boucle ouverte au paramètre 1-00 Mode Config .<br>réglages dans le paramètre 1-03 Caract.couple que ceux pour<br>l’exploitation ultérieure.<br>Une séquence de configuration automatique est activée, réglant<br>automatiquement la vitesse à environ 50 % et 85 % de la vitesse<br>nominale du moteur ( paramètre 4-13 Vit.mot., limite supér. [tr/<br>min] et paramètre 4-14 Vitesse moteur limite haute [Hz] ). À ces 2<br>vitesses, la puissance consommée est automatiquement mesurée<br>et enregistrée.<br>Avant d’activer la configuration auto :<br>l<br>l|REMARQUE : Effectuer la configuration auto lorsque le système a<br>REMARQUE : Il est important de régler le paramètre 4-13 Vit.mot.,<br>REMARQUE : Effectuer la configuration auto avant de configurer<br>REMARQUE : Procéder à l’ajustement en utilisant les mêmes<br>Fermer les vannes afin de créer une condition d’absence de<br>débit.<br>Régler le variateur en boucle ouverte ( paramètre 1-00<br>Mode Config. ). Il est également important de configurer le<br>paramètre 1-03 Caract.couple .||
+|**Option**|**Nom**|**Description**||
+|---|---|---|---|
+|[0*]|Inactif|||
+|[1]|Activé|atteint sa température de service normale.<br>limite supér. [tr/min] ou le paramètre 4-14 Vitesse moteur limite haute<br>[Hz] sur la vitesse de fonctionnement maximale du moteur.<br>le régulateur PI intégré car les réglages sont réinitialisés lors du passage<br>de boucle fermée à boucle ouverte au paramètre 1-00 Mode Config .<br>réglages dans le paramètre 1-03 Caract.couple que ceux pour<br>l’exploitation ultérieure.<br>Une séquence de configuration automatique est activée, réglant<br>automatiquement la vitesse à environ 50 % et 85 % de la vitesse<br>nominale du moteur ( paramètre 4-13 Vit.mot., limite supér. [tr/<br>min] et paramètre 4-14 Vitesse moteur limite haute [Hz] ). À ces 2<br>vitesses, la puissance consommée est automatiquement mesurée<br>et enregistrée.<br>Avant d’activer la configuration auto :<br>l<br>l|REMARQUE : Effectuer la configuration auto lorsque le système a<br>REMARQUE : Il est important de régler le paramètre 4-13 Vit.mot.,<br>REMARQUE : Effectuer la configuration auto avant de configurer<br>REMARQUE : Procéder à l’ajustement en utilisant les mêmes<br>Fermer les vannes afin de créer une condition d’absence de<br>débit.<br>Régler le variateur en boucle ouverte ( paramètre 1-00<br>Mode Config. ). Il est également important de configurer le<br>paramètre 1-03 Caract.couple .|
 
 #### 22-21 Détect.puiss.faible
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :||Option|
-|---|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :||–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :||Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre pour activer/désactiver la détection d’absence de débit sur la base de la puissance du moteur mesurée.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé||
-|[1]|Activé|Pour régler les paramètres du_groupe de paramètres 22-3*_|
-|||_Régl.puiss.abs débit_à des fins d’exploitation correcte, mettre la|
-|||détection de faible puissance en service.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]</td><td>Activé</td><td>Pour régler les paramètres du groupe de paramètres 22-3* Régl.puiss.abs débit à des fins d’exploitation correcte, mettre la détection de faible puissance en service.</td></tr>
+</table>
+</div>
 
 #### 22-22 Détect. fréq. basse
 
-|Valeur par défaut :<br>[0] Désactivé|Type de paramètre :<br>Option|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+</table>
+</div>
 
 <span id="page-498"></span>
 
-|Process :|Tous les process|Indice de conversion :|–|
-|---|---|---|---|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre pour activer/désactiver la détection d’absence de débit en fonction du fonctionnement à la vitesse moteur limite basse.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé||
-|[1]|Activé|Détecte lorsque le moteur fonctionne à une vitesse définie au|
-|||paramètre 4-11 Vit. mot., limite infér. [tr/min]ou auparamètre|
-|||4-12 Vitesse moteur limite basse [Hz].|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td></td></tr>
+<tr><td>[1]</td><td>Activé</td><td>Détecte lorsque le moteur fonctionne à une vitesse définie au paramètre 4-11 Vit. mot., limite infér. [tr/min] ou au paramètre 4-12 Vitesse moteur limite basse [Hz].</td></tr>
+</table>
+</div>
 
 #### 22-23 Fonct. abs débit
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Actions communes à Détection de faible puissance et Détection de vitesse basse (sélections individuelles impossibles).
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0*]|Inactif|**REMARQUE**|
-|||Ne pas régler leparamètre 14-20 Mode resetsur[13] Reset<br>auto infinilorsque le_paramètre 22-23 Fonct. abs débit_est<br>réglé sur[3] Alarme. Cela entraîne un cycle continu de<br>fonctionnement et d’arrêt du variateur en cas de détection<br>d’absence de débit.|
-|||**REMARQUE**|
-|||Désactiver la fonction bipasse automatique du bipasse si<br>l le variateur dispose d’un bipasse à vitesse constante<br>avec une fonction de bipasse automatique qui<br>démarre le bipasse en cas de condition d’alarme<br>persistante, ET<br>l [3] Alarmeest sélectionnée en tant que fonction<br>d’absence de débit.|
-|[1]|Mode veille|Le variateur passe en mode veille et s’arrête lorsqu’une condition<br>d’absence de débit est détectée. Voir le_groupe de paramètres_<br>_22-4* Mode veille_pour connaître les options de programmation du<br>mode veille.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0*]</td><td>Inactif</td><td><strong>REMARQUE</strong><br>Ne pas régler le paramètre 14-20 Mode reset sur [13] Reset auto infini lorsque le paramètre 22-23 Fonct. abs débit est<br>réglé sur [3] Alarme. Cela entraîne un cycle continu de fonctionnement et d’arrêt du variateur en cas de détection d’absence de débit.<br><strong>REMARQUE</strong><br>Désactiver la fonction bipasse automatique du bipasse si<br>• le variateur dispose d’un bipasse à vitesse constante<br>avec une fonction de bipasse automatique qui<br>démarre le bipasse en cas de condition d’alarme persistante, ET<br>• [3] Alarme est sélectionnée en tant que fonction d’absence de débit.</td></tr>
+<tr><td>[1]</td><td>Mode veille</td><td>Le variateur passe en mode veille et s’arrête lorsqu’une condition d’absence de débit est détectée. Voir le groupe de paramètres 22-4* Mode veille pour connaître les options de programmation du mode veille.</td></tr>
+</table>
+</div>
 
 <span id="page-499"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[2]|Avertissement|Le variateur continue de fonctionner, mais émet un avertissement|
-|||d’absence de débit (avertissement 92, Abs. de débit). Une sortie<br>digitale ou un bus de communication série peut transmettre un<br>avertissement à un autre équipement.|
-|[3]|Alarme|Le variateur cesse de fonctionner et émet une alarme d’absence<br>de débit (alarme 92, Abs. de débit). Une sortie digitale du variateur<br>ou un bus de communication série peut transmettre une alarme à|
-|||un autre équipement.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Avertissement</td><td>Le variateur continue de fonctionner, mais émet un avertissement d’absence de débit (avertissement 92, Abs. de débit). Une sortie digitale ou un bus de communication série peut transmettre un avertissement à un autre équipement.</td></tr>
+<tr><td>[3]</td><td>Alarme</td><td>Le variateur cesse de fonctionner et émet une alarme d’absence de débit (alarme 92, Abs. de débit). Une sortie digitale du variateur ou un bus de communication série peut transmettre une alarme à un autre équipement.</td></tr>
+</table>
+</div>
 
 22-24 Retard abs. débit
 
-|Valeur par défaut :|10 s|Type de paramètre :|Plage, 1 à 600 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>10 s</td><td>Type de paramètre :</td><td>Plage, 1 à 600 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la durée de détection continue d’une puissance faible/vitesse basse avant activation d’un signal permettant de prendre des mesures. Si la détection disparaît avant la fin de la temporisation, cette dernière est réinitialisée.
 
 #### 22-26 Fonct.pompe à sec
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’action pour le fonctionnement à sec de la pompe. Pour utiliser la détection de pompe à sec :
 
@@ -317,47 +368,60 @@ Ne pas régler le paramètre 14-20 Mode reset sur [13] Reset auto. infini lorsqu
 
 Pour les variateurs équipés d’un bipasse à vitesse constante : Si une fonction de bipasse automatique démarre le bipasse dans des conditions d’alarme persistantes, désactiver la fonction de bipasse automatique si l’option _[2] Alarme_ ou _[3] Alarme reset man._ est sélectionnée comme fonction de pompe à sec.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif||
-|[1]|Avertissement|Le variateur continue de fonctionner, mais émet un avertissement<br>de pompe à sec (avertissement 93, Pompe à sec). Une sortie<br>digitale du variateur ou un bus de communication série peut<br>transmettre un avertissement à un autre équipement.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td></td></tr>
+<tr><td>[1]</td><td>Avertissement</td><td>Le variateur continue de fonctionner, mais émet un avertissement de pompe à sec (avertissement 93, Pompe à sec). Une sortie digitale du variateur ou un bus de communication série peut transmettre un avertissement à un autre équipement.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0499-15.png){width=720px}
 
 <span id="page-500"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[2]|Arrêt|Le variateur s’arrête et émet une alarme de pompe à sec.|
-|[3]|Alarme reset man.|Le variateur s’arrête et émet une alarme d’absence de débit<br>(alarme 92, Abs. de débit). Une sortie digitale du variateur ou un|
-|||bus de communication série peut transmettre une alarme à un|
-|||autre équipement.|
-|[4]|Arrêt et alarme||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Arrêt</td><td>Le variateur s’arrête et émet une alarme de pompe à sec.</td></tr>
+<tr><td>[3]</td><td>Alarme reset man.</td><td>Le variateur s’arrête et émet une alarme d’absence de débit (alarme 92, Abs. de débit). Une sortie digitale du variateur ou un bus de communication série peut transmettre une alarme à un autre équipement.</td></tr>
+<tr><td>[4]</td><td>Arrêt et alarme</td><td></td></tr>
+</table>
+</div>
 
 #### 22-27 Retar.pomp.à sec
 
-|Valeur par défaut :|10 s|Type de paramètre :|Plage, 0 à 600 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>10 s</td><td>Type de paramètre :</td><td>Plage, 0 à 600 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Ce paramètre définit la durée d’activation de la pompe à sec avant l’émission d’un avertissement ou d’une alarme. Le variateur attend que la temporisation d’absence de débit (paramètre 22-24 Retard abs. débit) expire avant le démarrage de la temporisation de la pompe à sec.
 
 #### 22-28 Vit. faible sans débit [tr/min]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, par. 4-11 à par. 4-13 [tr/<br>min]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, par. 4-11 à par. 4-13 [tr/min]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la référence de vitesse sans débit en tr/min.
 
 #### 22-29 Vit. faible sans débit [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, par. 4-12 à par. 4-14 [Hz]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, par. 4-12 à par. 4-14 [Hz]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la référence de vitesse sans débit en Hz.
 
@@ -419,20 +483,25 @@ Si le réglage automatique est désactivé au paramètre 22-20 Config. auto puis
 
 #### 22-30 Puiss. sans débit
 
-|Valeur par défaut :|0 kW|Type de paramètre :|Plage, 0 à 0 kW|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|1|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 kW</td><td>Type de paramètre :</td><td>Plage, 0 à 0 kW</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>1</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Lecture de puissance sans débit calculée à vitesse réelle. Si la puissance chute à la valeur affichée, le variateur considère la condition comme une situation d’absence de débit.
 
 #### 22-31 Correct. facteur puiss.
 
-|Valeur par défaut :|100 %|Type de paramètre :|Plage, 1 à 400 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>100 %</td><td>Type de paramètre :</td><td>Plage, 1 à 400 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Apporter des corrections à la puissance calculée au paramètre 22-30 Puiss. sans débit. Si l’absence de débit est détectée alors que cela ne devrait pas être le cas, diminuer le réglage. Cependant, si l’absence de débit n’est pas détectée alors que cela devrait être le cas, augmenter le réglage au-delà de 100 %.
 
@@ -440,49 +509,61 @@ Apporter des corrections à la puissance calculée au paramètre 22-30 Puiss. sa
 
 #### 22-32 Vit. faible [tr/min]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à par. 22-36 [tr/min]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à par. 22-36 [tr/min]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre si le paramètre 0-02 Unité vit. mot. est réglé sur [0] Tr/min (paramètre non visible si [1] Hz est sélectionné). Régler la vitesse utilisée à 50 %. Cette fonction permet de mémoriser les valeurs requises pour ajuster la détection d’absence de débit.
 
 #### 22-33 Vit. faible [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à par. 22-37 [Hz]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à par. 22-37 [Hz]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre si le paramètre 0-02 Unité vit. mot. est réglé sur [1] Hz (paramètre non visible si [0] Tr/min est sélectionné). Régler la vitesse utilisée à 50 %. Cette fonction permet de mémoriser les valeurs requises pour ajuster la détection d’absence de débit.
 
 #### 22-34 Puiss.vit.faible [kW]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 5,50 kW|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|1|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 5,50 kW</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>1</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre si le paramètre 0-03 Réglages régionaux est réglé sur [0] International (paramètre non visible si [1] Amérique Nord est sélectionné). Régler la puissance consommée au niveau de vitesse de 50 %. Cette fonction permet de mémoriser les valeurs requises pour ajuster la détection d’absence de débit.
 
 #### 22-35 Puiss.vit.faible [CV]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 7,50 CV|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Uint32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 7,50 CV</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre si le paramètre 0-03 Réglages régionaux est réglé sur [1] Amérique Nord (paramètre non visible si [0] International est sélectionné). Régler la puissance consommée au niveau de vitesse de 50 %. Cette fonction permet de mémoriser les valeurs requises pour ajuster la détection d’absence de débit.
 
 #### 22-36 Vit.élevée [tr/min]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à par. 4-13 [tr/min]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à par. 4-13 [tr/min]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-503"></span>
 
@@ -490,28 +571,37 @@ Utiliser ce paramètre si le paramètre 0-02 Unité vit. mot. est réglé sur [0
 
 #### 22-37 Vit.élevée [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à par. 4-14 [Hz]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à par. 4-14 [Hz]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre si le paramètre 0-02 Unité vit. mot. est réglé sur [1] Hz (paramètre non visible si [0] Tr/min est sélectionné). Régler la vitesse utilisée à 85 %. Cette fonction permet de mémoriser les valeurs requises pour ajuster la détection d’absence de débit.
 
 #### 22-38 Puiss.vit.élevée [kW]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 5,50 kW|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|1|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 5,50 kW</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>1</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre si le paramètre 0-03 Réglages régionaux est réglé sur [0] International (paramètre non visible si [1] Amérique Nord est sélectionné). Régler la puissance consommée au niveau de vitesse de 85 %. Cette fonction permet de mémoriser les valeurs requises pour ajuster la détection d’absence de débit.
 
 #### 22-39 Puiss.vit.élevée [CV]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 7,50 CV|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-2|
-|Type de données :|Uint32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 7,50 CV</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-2</td></tr>
+<tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Utiliser ce paramètre si le paramètre 0-03 Réglages régionaux est réglé sur [1] Amérique Nord (paramètre non visible si [0] International est sélectionné). Régler la puissance consommée au niveau de vitesse de 85 %. Cette fonction permet de mémoriser les valeurs requises pour ajuster la détection d’absence de débit.
 
@@ -567,17 +657,17 @@ Lors d’une détection de faible puissance ou de vitesse basse, le moteur est a
 
 **Tableau 49: Vue d’ensemble de la configuration**
 
-||**Régulateur PI interne (**p<br>Config. : boucle fermée**)**|aramètre 1-00 Mode|**Régulateur PI externe ou**<br>**(**paramètre 1-00 Mode Con|**contrôle manuel**<br>fig. : boucle ouverte**)**|
-|---|---|---|---|---|
-||**Mode veille**|**Réveil**|**Mode veille**|**Réveil**|
-|Détection d’absence de|Oui|–|Oui (sauf réglage manuel|–|
-|débit (pompes unique-<br>ment)|||de la vitesse)||
-|Détection de vitesse|Oui|–|Oui|–|
-|basse|||||
-|Signal externe|Oui|–|Oui|–|
-|Pression/température|–|Oui|–|Non|
-|(transmise)|||||
-|Fréquence de sortie|–|Non|–|Oui|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th colspan="2"><strong>Régulateur PI interne (</strong>paramètre 1-00 Mode Config. : boucle fermée<strong>)</strong></th><th colspan="2"><strong>Régulateur PI externe ou contrôle manuel (</strong>paramètre 1-00 Mode Config. : boucle ouverte<strong>)</strong></th></tr>
+<tr><td></td><td><strong>Mode veille</strong></td><td><strong>Réveil</strong></td><td><strong>Mode veille</strong></td><td><strong>Réveil</strong></td></tr>
+<tr><td>Détection d’absence de débit (pompes unique-ment)</td><td>Oui</td><td>–</td><td>Oui (sauf réglage manuel de la vitesse)</td><td>–</td></tr>
+<tr><td>Détection de vitesse basse</td><td>Oui</td><td>–</td><td>Oui</td><td>–</td></tr>
+<tr><td>Signal externe</td><td>Oui</td><td>–</td><td>Oui</td><td>–</td></tr>
+<tr><td>Pression/température (transmise)</td><td>–</td><td>Oui</td><td>–</td><td>Non</td></tr>
+<tr><td>Fréquence de sortie</td><td>–</td><td>Non</td><td>–</td><td>Oui</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -585,28 +675,37 @@ Le mode veille n’est pas actif tant que la référence locale l’est (régler
 
 #### 22-40 Tps de fct min.
 
-|Valeur par défaut :|10 s|Type de paramètre :|Plage, 0 à 600 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>10 s</td><td>Type de paramètre :</td><td>Plage, 0 à 600 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler la durée de fonctionnement minimale souhaitée pour le moteur après une commande de démarrage (entrée digitale ou bus de terrain) avant l’accès au mode veille.
 
 #### 22-41 Tps de veille min.
 
-|Valeur par défaut :|10 s|Type de paramètre :|Plage, 0 à 600 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>10 s</td><td>Type de paramètre :</td><td>Plage, 0 à 600 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler le temps de maintien minimum en mode veille. Ce réglage est prioritaire sur les conditions de réveil.
 
 #### 22-42 Vit. réveil [tr/min]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, par. 4-11 à par. 4.13 [tr/<br>min]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, par. 4-11 à par. 4.13 [tr/min]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-508"></span>
 
@@ -614,39 +713,49 @@ Régler le temps de maintien minimum en mode veille. Ce réglage est prioritaire
 
 #### 22-43 Vit. réveil [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, par. 4-12 à par. 4-14 [Hz]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, par. 4-12 à par. 4-14 [Hz]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 À utiliser si le paramètre 0-02 Unité vit. mot. a été réglé sur [1] Hz (paramètre non visible si [0] Tr/min est sélectionné). À utiliser uniquement si le paramètre 1-00 Mode Config. est réglé sur [0] Boucle ouverte et si la référence de vitesse est appliquée par un contrôleur externe chargé de la pression. Régler la vitesse de référence au niveau correspondant à l’annulation du mode veille.
 
 #### 22-44 Différence réf./ret. réveil
 
-|Valeur par défaut :|10 %|Type de paramètre :|Plage, 0 à 100 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>10 %</td><td>Type de paramètre :</td><td>Plage, 0 à 100 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 À utiliser uniquement si le paramètre 1-00 Mode Config. est réglé sur [3] Boucle fermée et si le régulateur PI intégré est utilisé pour contrôler la pression. Régler la chute de pression autorisée en pourcentage de la consigne de pression (Pset) avant d’annuler le mode veille.
 
 #### 22-45 Consign.surpres.
 
-|Valeur par défaut :|0 %|Type de paramètre :|Plage, -100 à 100 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Int8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 %</td><td>Type de paramètre :</td><td>Plage, -100 à 100 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Int8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 À utiliser uniquement si le paramètre 1-00 Mode Config. est réglé sur [3] Boucle fermée et si le régulateur PI intégré est utilisé. Dans un système avec contrôle permanent de la pression par exemple, il est intéressant d’augmenter la pression du système avant l’arrêt du moteur. Cela prolonge le temps d’arrêt du moteur et contribue à éviter les démarrages/arrêts fréquents. Régler la surpression/ surtempérature en pourcentage de la consigne de pression (Pset)/température avant d’accéder au mode veille. Si elle est réglée sur 5 %, la pression de suralimentation correspond à Pset x 1,05. Il est possible d’utiliser des valeurs négatives, pour le contrôle de tour de refroidissement par exemple, où un changement négatif est nécessaire.
 
 #### 22-46 Tps surpression max.
 
-|Valeur par défaut :|60 s|Type de paramètre :|Plage, 0 à 600 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>60 s</td><td>Type de paramètre :</td><td>Plage, 0 à 600 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 À utiliser uniquement si le paramètre 1-00 Mode Config. est réglé sur [3] Boucle fermée et si le régulateur PI intégré est utilisé pour contrôler la pression. Régler la durée maximum admissible du mode de suralimentation. Si la durée définie est dépassée, le mode veille s’active, sans attendre l’obtention de la pression de suralimentation établie.
 
@@ -658,11 +767,13 @@ Les conditions de fin de courbe se produisent lorsqu’une pompe produit un volu
 
 #### 22-50 Fonction fin courbe
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -680,29 +791,35 @@ Si le variateur est équipé d’un bipasse à vitesse constante avec une foncti
 
 <span id="page-510"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[3]|Alarme reset man.|Le variateur cesse de fonctionner et émet une alarme de fin de|
-|||courbe (alarme 94, Fin de courbe). Une sortie digitale du variateur<br>ou un bus de terrain peut transmettre une alarme à un autre|
-|||équipement.|
-|[4]|Arrêt et alarme||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[3]</td><td>Alarme reset man.</td><td>Le variateur cesse de fonctionner et émet une alarme de fin de courbe (alarme 94, Fin de courbe). Une sortie digitale du variateur ou un bus de terrain peut transmettre une alarme à un autre équipement.</td></tr>
+<tr><td>[4]</td><td>Arrêt et alarme</td><td></td></tr>
+</table>
+</div>
 
 #### 22-51 Retard fin courbe
 
-|Valeur par défaut :|10 s|Type de paramètre :|Plage, 0 à 600 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>10 s</td><td>Type de paramètre :</td><td>Plage, 0 à 600 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Lors de la détection d’une condition de fin de courbe, une temporisation est activée. À l’expiration de la temporisation définie dans ce paramètre, et lorsque la condition de fin de courbe est constante sur la totalité de la période, la fonction réglée au paramètre 22-50 Fonction fin courbe est activée. Si la condition disparaît avant l’expiration de la temporisation, cette dernière est réinitialisée.
 
 #### Paramètre 22-52 End of Curve Tolerance
 
-|Valeur par défaut :|2,5 %|Type de paramètre :|Plage, 0,5 à 20,0 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Int16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>2,5 %</td><td>Type de paramètre :</td><td>Plage, 0,5 à 20,0 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Int16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Définir la tolérance requise pour la fonction de fin de courbe.
 
@@ -712,10 +829,13 @@ La détection de courroie cassée peut être utilisée aussi bien dans des syst�
 
 #### 22-60 Fonct.courroi.cassée
 
-|Valeur par défaut :|[0] Inactif|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Inactif</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -727,28 +847,36 @@ Ne pas régler le paramètre 14-20 Mode reset sur [13] Reset auto. infini lorsqu
 
 Si le variateur est équipé d’un bipasse à vitesse constante avec une fonction de bipasse automatique activant le bipasse en cas de conditions d’alarme persistantes, désactiver la fonction de bipasse automatique si [2] Arrêt est sélectionné comme fonction de courroie cassée.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Inactif|Surveillance de fin de courbe inactive.|
-|[1]|Avertissement|Le variateur continue de fonctionner, mais il émet un<br>avertissement de courroie cassée (avertissement 95, Courroie<br>cassée). Une sortie digitale du variateur ou un bus de terrain peut<br>transmettre un avertissement à un autre équipement.|
-|[2]|Arrêt|Le variateur cesse de fonctionner et émet une alarme de courroie<br>cassée (alarme 95, Courroie cassée). Une sortie digitale du<br>variateur ou un bus de terrain peut transmettre une alarme à un<br>autre équipement.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Inactif</td><td>Surveillance de fin de courbe inactive.</td></tr>
+<tr><td>[1]</td><td>Avertissement</td><td>Le variateur continue de fonctionner, mais il émet un avertissement de courroie cassée (avertissement 95, Courroie cassée). Une sortie digitale du variateur ou un bus de terrain peut transmettre un avertissement à un autre équipement.</td></tr>
+<tr><td>[2]</td><td>Arrêt</td><td>Le variateur cesse de fonctionner et émet une alarme de courroie cassée (alarme 95, Courroie cassée). Une sortie digitale du variateur ou un bus de terrain peut transmettre une alarme à un autre équipement.</td></tr>
+</table>
+</div>
 
 #### 22-61 Coupl.courroi.cassée
 
-|Valeur par défaut :|10 %|Type de paramètre :|Plage, 0 à 100 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>10 %</td><td>Type de paramètre :</td><td>Plage, 0 à 100 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Règle le couple de courroie cassée sous forme de pourcentage du couple moteur nominal.
 
 #### 22-62 Retar.courroi.cassée
 
-|Valeur par défaut :|10 s|Type de paramètre :|Plage, 0 à 600 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>10 s</td><td>Type de paramètre :</td><td>Plage, 0 à 600 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Règle le temps pendant lequel les conditions de courroie cassée doivent être actives avant que l’action sélectionnée au paramètre 22-60 Fonct.courroi.cassée ne soit exécutée.
 
@@ -764,30 +892,43 @@ Un ordre de roue libre ou un signal d’autorisation de marche manquant annule l
 
 #### 22-75 Protect. court-circuit
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
-|**Option**|**Nom**|**Description**||
-|[0*]|Désactivé|La temporisation définie aupa<br>démarragesest désactivée.|ramètre 22-76 Tps entre 2|
-|[1]|Activé|La temporisation définie aupa<br>démarragesest activée.|ramètre 22-76 Tps entre 2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0*]</td><td>Désactivé</td><td>La temporisation définie au paramètre 22-76 Tps entre 2 démarrages est désactivée.</td></tr>
+<tr><td>[1]</td><td>Activé</td><td>La temporisation définie au paramètre 22-76 Tps entre 2 démarrages est activée.</td></tr>
+</table>
+</div>
 
 #### 22-76 Tps entre 2 démarrages
 
-|Valeur par défaut :|Réglages du par. 22-77|Type de paramètre :|Plage, par. 22-77 à 3600 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Réglages du par. 22-77</td><td>Type de paramètre :</td><td>Plage, par. 22-77 à 3600 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Régler l’intervalle minimum entre 2 démarrages. Toute commande de démarrage normal (démarrage/jogging/gel) est ignorée jusqu’à l’expiration de la temporisation.
 
 #### 22-77 Tps de fct min.
 
-|Valeur par défaut :|0 s|Type de paramètre :|Plage, 0 à par. 22-76 s|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0 s</td><td>Type de paramètre :</td><td>Plage, 0 à par. 22-76 s</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -797,11 +938,13 @@ Règle la durée de fonctionnement minimum après une commande de démarrage nor
 
 #### 22-78 Annul. tps de fct min.
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Faux|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
+</table>
+</div>
 
 ![](../_img/p0512-15.png){width=701px}
 
@@ -845,25 +988,30 @@ Deux méthodes peuvent être employées, selon que l’on connaît ou non la vit
 
 **Tableau 50: Consigne définie par le nombre de pompes**
 
-|**Paramètre utilisé**|**Vitesse au point de fonctionne-**<br>**ment CONNUE**|**Vitesse au point de fonctionne-**<br>**ment INCONNUE**|**Contrôleur de cascade**|
-|---|---|---|---|
-|Paramètre 22-80 Compensat.<br>débit|+|+|+|
-|Paramètre 22-81 Approx.<br>courbe linéaire-quadratique|+|+|–|
-|Paramètre 22-82 Calcul pt de<br>travail|+|+|–|
-|Paramètre 22-83 Vit abs débit<br>[tr/min]/paramètre 22-84 Vit.<br>abs. débit [Hz]|+|+|–|
-|Paramètre 22-85 Vit pt<br>de fonctionnement [tr/<br>min]/paramètre 22-86 Vit. à pt<br>de fonctionnement [Hz]|+|–|–|
-|Paramètre 22-87 Pression à vit.<br>ss débit|+|+|+|
-|Paramètre 22-88 Pression à vit.<br>nominal|–|+|–|
-|Paramètre 22-89 Débit pt de<br>fonctionnement|–|+|–|
-|Paramètre 22-90 Débit à vit.<br>nom.|–|+|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre utilisé</strong></th><th><strong>Vitesse au point de fonctionne-ment CONNUE</strong></th><th><strong>Vitesse au point de fonctionne-ment INCONNUE</strong></th><th><strong>Contrôleur de cascade</strong></th></tr>
+<tr><td>Paramètre 22-80 Compensat. débit</td><td>+</td><td>+</td><td>+</td></tr>
+<tr><td>Paramètre 22-81 Approx. courbe linéaire-quadratique</td><td>+</td><td>+</td><td>–</td></tr>
+<tr><td>Paramètre 22-82 Calcul pt de travail</td><td>+</td><td>+</td><td>–</td></tr>
+<tr><td>Paramètre 22-83 Vit abs débit [tr/min]/paramètre 22-84 Vit. abs. débit [Hz]</td><td>+</td><td>+</td><td>–</td></tr>
+<tr><td>Paramètre 22-85 Vit pt<br>de fonctionnement [tr/min]/paramètre 22-86 Vit. à pt de fonctionnement [Hz]</td><td>+</td><td>–</td><td>–</td></tr>
+<tr><td>Paramètre 22-87 Pression à vit. ss débit</td><td>+</td><td>+</td><td>+</td></tr>
+<tr><td>Paramètre 22-88 Pression à vit. nominal</td><td>–</td><td>+</td><td>–</td></tr>
+<tr><td>Paramètre 22-89 Débit pt de fonctionnement</td><td>–</td><td>+</td><td>–</td></tr>
+<tr><td>Paramètre 22-90 Débit à vit. nom.</td><td>–</td><td>+</td><td>–</td></tr>
+</table>
+</div>
 
 #### 22-80 Compensat. débit
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-515"></span>
 
@@ -874,10 +1022,13 @@ Deux méthodes peuvent être employées, selon que l’on connaît ou non la vit
 |||fonctionnement de la consigne à compensation de débit.|
 |22-81 Approx.|courbe linéaire-quadratique||
 
-|Valeur par défaut :|100 %|Type de paramètre :|Plage, 0 à 100 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|0|
-|Type de données :|Uint8|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>100 %</td><td>Type de paramètre :</td><td>Plage, 0 à 100 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>0</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -895,11 +1046,13 @@ Ce paramètre est invisible en mode cascade.
 
 #### 22-82 Calcul pt de travail
 
-|Valeur par défaut :|[0] Désactivé|Type de paramètre :|Option|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|–|
-|Type de données :|Uint8|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>[0] Désactivé</td><td>Type de paramètre :</td><td>Option</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
+<tr><td>Type de données :</td><td>Uint8</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 <span id="page-516"></span>
 
@@ -915,55 +1068,61 @@ Ce paramètre est invisible en mode cascade.
 
 La vitesse au point de travail de conception du système n’est pas connue : Lorsque la vitesse au point de travail de conception du système n’est pas connue, un autre point de référence sur la courbe de contrôle doit être déterminé à l’aide de la fiche technique. La vitesse nominale sur la courbe et le tracé de la pression de fonctionnement (HDESIGN, point C) permettent de déterminer le débit à cette pression, QRATED. De même, le tracé du débit de fonctionnement (QDESIGN, point D) permet de déterminer la pression HDESIGN à ce débit. À partir de ces deux points sur la courbe de la pompe, ainsi que de HMIN tel que décrit, le variateur peut calculer le point de référence B et donc tracer la courbe de contrôle qui inclut aussi le point de travail de conception du système A.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Désactivé|Le calcul du point de travail n’est pas actif. À utiliser si la vitesse au<br>point de conception est connue.|
-|[1]|Activé|Le calcul du point de travail est actif. L’activation de ce paramètre<br>permet de calculer le point de travail inconnu de conception du<br>système à la vitesse de 50/60 Hz, à partir des données d’entrée<br>définies aux :|
-|||l<br>Paramètre 22-83 Vit abs débit [tr/min]|
-|||l<br>Paramètre 22-84 Vit. abs. débit [Hz]|
-|||l<br>Paramètre 22-87 Pression à vit. ss débit|
-|||l<br>Paramètre 22-88 Pression à vit. nominal|
-|||l<br>Paramètre 22-89 Débit pt de fonctionnement|
-|||l<br>Paramètre 22-90 Débit à vit. nom.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Désactivé</td><td>Le calcul du point de travail n’est pas actif. À utiliser si la vitesse au point de conception est connue.</td></tr>
+<tr><td>[1]</td><td>Activé</td><td>Le calcul du point de travail est actif. L’activation de ce paramètre permet de calculer le point de travail inconnu de conception du système à la vitesse de 50/60 Hz, à partir des données d’entrée définies aux :<br>• Paramètre 22-83 Vit abs débit [tr/min]<br>• Paramètre 22-84 Vit. abs. débit [Hz]<br>• Paramètre 22-87 Pression à vit. ss débit<br>• Paramètre 22-88 Pression à vit. nominal<br>• Paramètre 22-89 Débit pt de fonctionnement<br>• Paramètre 22-90 Débit à vit. nom.</td></tr>
+</table>
+</div>
 
 <span id="page-517"></span>
 
 #### 22-83 Vit abs débit [tr/min]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à par. 22-85 [tr/min]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Modifications au cours du|Vrai|
-|||fonctionnement :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à par. 22-85 [tr/min]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Modifications au cours du fonctionnement :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Résolution 1 tr/min. Saisir la vitesse du moteur en tr/min, à laquelle le débit est nul et la pression minimale HMIN est obtenue. Sinon, saisir la vitesse en Hz dans le paramètre 22-84 Vit. abs. débit [Hz]. Si le paramètre 0-02 Unité vit. moteur est réglé sur Tr/min, le paramètre 22-85 Vit pt de fonctionnement [tr/min] doit également être utilisé. Fermer les vannes et réduire la vitesse jusqu’à ce que la pression minimale HMIN soit obtenue pour déterminer cette valeur.
 
 #### 22-84 Vit. abs. débit [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à par. 22-86 [Hz]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à par. 22-86 [Hz]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Résolution 0,033 Hz. Saisir la vitesse du moteur en Hz à laquelle le débit a effectivement cessé et la pression minimale HMIN est obtenue. Sinon, saisir la vitesse en tr/min au paramètre 22-83 Vit abs débit [tr/min]. Si le paramètre 0-02 Unité vit. mot. est réglé sur Hz, le paramètre 22-86 Vit. à pt de fonctionnement [Hz] doit également être utilisé. Fermer les vannes et réduire la vitesse jusqu’à ce que la pression minimale HMIN soit obtenue pour déterminer cette valeur.
 
 22-85 Vit pt de fonctionnement [tr/min]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, par. 22-83 à 60000 %|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|67|
-|Type de données :|Uint16|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, par. 22-83 à 60000 %</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>67</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Résolution 1 tr/min. Uniquement visible lorsque le paramètre 22-82 Calcul pt de travail est réglé sur [0] Désactivé. Saisir la vitesse moteur en tr/min à laquelle le point de travail de conception du système est obtenu. Sinon, saisir la vitesse en Hz dans le paramètre 22-86 Vit. à pt de fonctionnement [Hz]. Si le paramètre 0-02 Unité vit. mot. est réglé sur Tr/min, le paramètre 22-83 Vit abs débit [tr/min] doit également être utilisé.
 
 22-86 Vit. à pt de fonctionnement [Hz]
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, par. 22-84 à par. 4-19 [Hz]|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-1|
-|Type de données :|Uint16|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, par. 22-84 à par. 4-19 [Hz]</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-1</td></tr>
+<tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Résolution 0,033 Hz. Uniquement visible lorsque le paramètre 22-82 Calcul pt de travail est réglé sur [0] Désactivé. Saisir la vitesse moteur en Hz à laquelle le point de travail de conception du système est obtenu. Sinon, saisir la vitesse en tr/min dans le paramètre 22-85 Vit pt de fonctionnement [tr/min]. Si le paramètre 0-02 Unité vit. moteur est réglé sur Hz, le paramètre 22-83 Vit abs débit [tr/min] doit également être utilisé.
 
@@ -971,39 +1130,48 @@ Résolution 0,033 Hz. Uniquement visible lorsque le paramètre 22-82 Calcul pt d
 
 #### 22-87 Pression à vit. ss débit
 
-|Valeur par défaut|0|Type de paramètre :|Plage, 0 à par. 22-88|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Int32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à par. 22-88</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la pression HMIN correspondant à la vitesse sans débit en unités de référence/retour.
 
 #### 22-88 Pression à vit. nominal
 
-|Valeur par défaut :|999999,999|Type de paramètre :|Plage, par. 22-87 à 999999,999|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Int32|Changement pendant<br>l’exploitation :|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>999999,999</td><td>Type de paramètre :</td><td>Plage, par. 22-87 à 999999,999</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la valeur correspondant à la pression à vitesse nominale en unités de référence/retour. Cette valeur peut être définie à l’aide de la fiche technique de la pompe.
 
 #### 22-89 Débit pt de fonctionnement
 
-|Valeur par défaut :|0|Type de paramètre :|Plage, 0 à 999999,999|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Int32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>0</td><td>Type de paramètre :</td><td>Plage, 0 à 999999,999</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la valeur correspondant au débit au point de fonctionnement. Aucune unité n’est requise.
 
 22-90 Débit à vit. nom.
 
-|Valeur par défaut :|Dépend de la taille|Type de paramètre :|Plage, 0 à 999999999|
-|---|---|---|---|
-|Process :|Tous les process|Indice de conversion :|-3|
-|Type de données :|Int32|Changement pendant|Vrai|
-|||l’exploitation :||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Valeur par défaut :</td><td>Dépend de la taille</td><td>Type de paramètre :</td><td>Plage, 0 à 999999999</td></tr>
+<tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-3</td></tr>
+<tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la valeur correspondant au débit à vitesse nominale. Cette valeur peut être définie à l’aide de la fiche technique de la pompe.

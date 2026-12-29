@@ -10,16 +10,19 @@ A missing excitation signal is indicated by bit 2 of the Encoder Status Word sho
 
 **Table 6: Resolver/SinCos Signal Errors**
 
-|**Error**|**Standstill**|**In rotation**|
-|---|---|---|
-|Single track open wire|No|Yes|
-|Single track short to GND|No|Yes|
-|Single track short to supply|No|Yes|
-|Single track short between P and N wire|No|Yes|
-|Both tracks open wire|Yes|Yes|
-|Both tracks short to GND|Yes|Yes|
-|Both tracks short to supply|Yes|Yes|
-|Both tracks short between P and N wire|Yes|Yes|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error</strong></th><th><strong>Standstill</strong></th><th><strong>In rotation</strong></th></tr>
+<tr><td>Single track open wire</td><td>No</td><td>Yes</td></tr>
+<tr><td>Single track short to GND</td><td>No</td><td>Yes</td></tr>
+<tr><td>Single track short to supply</td><td>No</td><td>Yes</td></tr>
+<tr><td>Single track short between P and N wire</td><td>No</td><td>Yes</td></tr>
+<tr><td>Both tracks open wire</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Both tracks short to GND</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Both tracks short to supply</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Both tracks short between P and N wire</td><td>Yes</td><td>Yes</td></tr>
+</table>
+</div>
 
 Signal errors are indicated by the following bits of the Encoder Status Word shown in parameter 9.1.9 Encoder Status Word:
 
@@ -51,35 +54,44 @@ A single wire break on each track is not detected as an error, because both sing
 
 **Table 7: Differential TTL Encoder: Encoder Termination Enabled**
 
-|**Error**|**Standstill**|**In rotation**|
-|---|---|---|
-|Single open wire|Yes|Yes|
-|Single short to GND|Yes|Yes|
-|Single short to supply|Yes|Yes|
-|Both wires open|Yes|Yes|
-|Both wires short to GND|Yes|Yes|
-|Both wires short to supply|Yes|Yes|
-|Short between P and N wire|Yes|Yes|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error</strong></th><th><strong>Standstill</strong></th><th><strong>In rotation</strong></th></tr>
+<tr><td>Single open wire</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Single short to GND</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Single short to supply</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Both wires open</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Both wires short to GND</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Both wires short to supply</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Short between P and N wire</td><td>Yes</td><td>Yes</td></tr>
+</table>
+</div>
 
 **Table 8: Differential HTL Encoder: Encoder Termination Disabled**
 
-|**Error**|**Standstill**|**In rotation**|
-|---|---|---|
-|Single open wire|No|No|
-|Single short to GND|No|Yes|
-|Single short to supply|No|Yes|
-|Both wires open|Yes|Yes|
-|Both wires short to GND|Yes|Yes|
-|Both wires short to supply|Yes|Yes|
-|Short between P and N wire|Yes|Yes|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error</strong></th><th><strong>Standstill</strong></th><th><strong>In rotation</strong></th></tr>
+<tr><td>Single open wire</td><td>No</td><td>No</td></tr>
+<tr><td>Single short to GND</td><td>No</td><td>Yes</td></tr>
+<tr><td>Single short to supply</td><td>No</td><td>Yes</td></tr>
+<tr><td>Both wires open</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Both wires short to GND</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Both wires short to supply</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Short between P and N wire</td><td>Yes</td><td>Yes</td></tr>
+</table>
+</div>
 
 **Table 9: HTL and TTL Single Line Encoder: Encoder Termination Disabled**
 
-|**Error**|**Standstill**|**In rotation**|
-|---|---|---|
-|Open wire|Yes|Yes|
-|Short to GND|No|Yes|
-|Short to supply|No|Yes|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Error</strong></th><th><strong>Standstill</strong></th><th><strong>In rotation</strong></th></tr>
+<tr><td>Open wire</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Short to GND</td><td>No</td><td>Yes</td></tr>
+<tr><td>Short to supply</td><td>No</td><td>Yes</td></tr>
+</table>
+</div>
 
 Signal errors are indicated by the following bits of the Encoder Status Word shown in parameter 9.1.9 Encoder Status Word:
 

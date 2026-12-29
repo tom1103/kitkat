@@ -48,8 +48,11 @@ The original language of this guide is English.
 
 **Table 1: Version History**
 
-|**Edition**|**Remarks**|
-|---|---|
-|AJ275648114271, version 1201|For UL 61800-5-1 updates; TOC adjusted.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Edition</strong></th><th><strong>Remarks</strong></th></tr>
+<tr><td>AJ275648114271, version 1201</td><td>For UL 61800-5-1 updates; TOC adjusted.</td></tr>
+</table>
+</div>
 
 <span id="page-12"></span>

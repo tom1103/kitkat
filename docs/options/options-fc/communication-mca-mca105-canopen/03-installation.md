@@ -116,14 +116,17 @@ When switches 6–1 are set to ON, select node ID via parameter 10-02 MAC ID in 
 
 ### 3.7.1 Cable Specifications
 
-|**Baudrate**<br>**[kbps]**|**Maximum**<br>**cable**<br>**length [m]**|**Resistance**<br>**[m**Ω**/m]**|**Cable cross-**<br>**section**<br>**[mm**<sup>**2**</sup>**]**|**Termination**<br>**resistor [**Ω**]**|
-|---|---|---|---|---|
-|500|100|<60|0.34–0.6||
-|250|250|<40|05–06||
-|125|500||..|120|
-|50|1000||||
-|20|2500|<26|0.75–0.8||
-|10|5000||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Baudrate [kbps]</strong></th><th><strong>Maximum cable length [m]</strong></th><th><strong>Resistance [m</strong>Ω<strong>/m]</strong></th><th><strong>Cable cross-section [mm<sup>2</sup>]</strong></th><th><strong>Termination resistor [</strong>Ω<strong>]</strong></th></tr>
+<tr><td>500</td><td>100</td><td>&lt;60</td><td>0.34–0.6</td><td rowspan="6">120</td></tr>
+<tr><td>250</td><td>250</td><td rowspan="2">&lt;40</td><td rowspan="2">0.5–0.6</td></tr>
+<tr><td>125</td><td>500</td></tr>
+<tr><td>50</td><td>1000</td><td rowspan="3">&lt;26</td><td rowspan="3">0.75–0.8</td></tr>
+<tr><td>20</td><td>2500</td></tr>
+<tr><td>10</td><td>5000</td></tr>
+</table>
+</div>
 
 ### 3.7.2 Wiring Procedures
 
@@ -153,13 +156,16 @@ When switches 6–1 are set to ON, select node ID via parameter 10-02 MAC ID in 
 
 ![](_img/p0011-05.png){width=310px}
 
-|**Pin no.**|**Terminal**|**Colour**|**Name**|
-|---|---|---|---|
-|1|–|–|Not used|
-|2|CAN_L|Blue|CAN LOW|
-|3|Drain|(bare)|Screen|
-|4|CAN_H|White|CAN HIGH|
-|5|–|–|Not used|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Pin no.</strong></th><th><strong>Terminal</strong></th><th><strong>Colour</strong></th><th><strong>Name</strong></th></tr>
+<tr><td>1</td><td>–</td><td>–</td><td>Not used</td></tr>
+<tr><td>2</td><td>CAN_L</td><td>Blue</td><td>CAN LOW</td></tr>
+<tr><td>3</td><td>Drain</td><td>(bare)</td><td>Screen</td></tr>
+<tr><td>4</td><td>CAN_H</td><td>White</td><td>CAN HIGH</td></tr>
+<tr><td>5</td><td>–</td><td>–</td><td>Not used</td></tr>
+</table>
+</div>
 
 **Illustration 3.6 Fieldbus Cable Terminal Connections**
 

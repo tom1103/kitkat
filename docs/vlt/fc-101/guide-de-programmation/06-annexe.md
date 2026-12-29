@@ -4,54 +4,60 @@
 
 **Tableau 28: Abréviations et symboles**
 
-|°C|Degrés Celsius|
-|---|---|
-|°F|Degrés Fahrenheit|
-|A|Ampère|
-|CA|Courant alternatif|
-|AWG|American Wire Gauge (calibre américain des fils)|
-|AMA|Adaptation automatique au moteur|
-|CC|Courant continu|
-|D-TYPE|Dépend du variateur|
-|CEM|Compatibilité électromagnétique|
-|ETR|Relais thermique électronique|
-|fM,N|Fréquence nominale du moteur|
-|g|Gramme|
-|Hz|Hertz|
-|hp|Puissance (cv)|
-|ILIM|Limite de courant|
-|IINV|Courant de sortie nominal onduleur|
-|IM,N|Courant nominal du moteur|
-|IVLT,MAX|Courant de sortie maximal|
-|IVLT,N|Courant nominal de sortie fourni par le variateur|
-|kg|Kilogramme|
-|kHz|Kilohertz|
-|LCP|Panneau de commande local|
-|m|Mètre|
-|mH|Inductance en millihenry|
-|mA|Milliampère|
-|ms|Milliseconde|
-|min|Minute|
-|MCT|Outil de contrôle du mouvement|
-|nF|Nanofarad|
-|Nm|Newton-mètre|
-|ns|Vitesse synchrone du moteur|
-|PM,N|Puissance nominale du moteur|
-|PELV|Très basse tension de protection|
-|PCB|Carte électronique|
-|Moteur PM|Moteur à magnétisation permanente|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>°C</td><td>Degrés Celsius</td></tr>
+<tr><td>°F</td><td>Degrés Fahrenheit</td></tr>
+<tr><td>A</td><td>Ampère</td></tr>
+<tr><td>CA</td><td>Courant alternatif</td></tr>
+<tr><td>AWG</td><td>American Wire Gauge (calibre américain des fils)</td></tr>
+<tr><td>AMA</td><td>Adaptation automatique au moteur</td></tr>
+<tr><td>CC</td><td>Courant continu</td></tr>
+<tr><td>D-TYPE</td><td>Dépend du variateur</td></tr>
+<tr><td>CEM</td><td>Compatibilité électromagnétique</td></tr>
+<tr><td>ETR</td><td>Relais thermique électronique</td></tr>
+<tr><td>fM,N</td><td>Fréquence nominale du moteur</td></tr>
+<tr><td>g</td><td>Gramme</td></tr>
+<tr><td>Hz</td><td>Hertz</td></tr>
+<tr><td>hp</td><td>Puissance (cv)</td></tr>
+<tr><td>ILIM</td><td>Limite de courant</td></tr>
+<tr><td>IINV</td><td>Courant de sortie nominal onduleur</td></tr>
+<tr><td>IM,N</td><td>Courant nominal du moteur</td></tr>
+<tr><td>IVLT,MAX</td><td>Courant de sortie maximal</td></tr>
+<tr><td>IVLT,N</td><td>Courant nominal de sortie fourni par le variateur</td></tr>
+<tr><td>kg</td><td>Kilogramme</td></tr>
+<tr><td>kHz</td><td>Kilohertz</td></tr>
+<tr><td>LCP</td><td>Panneau de commande local</td></tr>
+<tr><td>m</td><td>Mètre</td></tr>
+<tr><td>mH</td><td>Inductance en millihenry</td></tr>
+<tr><td>mA</td><td>Milliampère</td></tr>
+<tr><td>ms</td><td>Milliseconde</td></tr>
+<tr><td>min</td><td>Minute</td></tr>
+<tr><td>MCT</td><td>Outil de contrôle du mouvement</td></tr>
+<tr><td>nF</td><td>Nanofarad</td></tr>
+<tr><td>Nm</td><td>Newton-mètre</td></tr>
+<tr><td>ns</td><td>Vitesse synchrone du moteur</td></tr>
+<tr><td>PM,N</td><td>Puissance nominale du moteur</td></tr>
+<tr><td>PELV</td><td>Très basse tension de protection</td></tr>
+<tr><td>PCB</td><td>Carte électronique</td></tr>
+<tr><td>Moteur PM</td><td>Moteur à magnétisation permanente</td></tr>
+</table>
+</div>
 
 <span id="page-224"></span>
 
 **Tableau 28: Abréviations et symboles - (suite)**
 
-|Régén.|Bornes régénératives|
-|---|---|
-|RPM|Tours par minute|
-|s|Seconde|
-|TLIM|Limite de couple|
-|UM,N|Tension nominale du moteur|
-|V|Volts|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Régén.</td><td>Bornes régénératives</td></tr>
+<tr><td>RPM</td><td>Tours par minute</td></tr>
+<tr><td>s</td><td>Seconde</td></tr>
+<tr><td>TLIM</td><td>Limite de couple</td></tr>
+<tr><td>UM,N</td><td>Tension nominale du moteur</td></tr>
+<tr><td>V</td><td>Volts</td></tr>
+</table>
+</div>
 
 ## 6.2 Définitions
 
@@ -83,9 +89,12 @@ Les fonctions sont réparties en deux groupes. Les fonctions du groupe 1 ont une
 
 **Tableau 29: Groupes de fonctions**
 
-|Groupe 1|Reset, coast stop, reset and coast stop, quick stop, DC brake, stop, et [Off].|
-|---|---|
-|Groupe 2|Start, pulse start, reversing, start reversing, jog, et freeze output.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Groupe 1</td><td>Reset, coast stop, reset and coast stop, quick stop, DC brake, stop, et [Off].</td></tr>
+<tr><td>Groupe 2</td><td>Start, pulse start, reversing, start reversing, jog, et freeze output.</td></tr>
+</table>
+</div>
 
 ### 6.2.3 Moteur
 

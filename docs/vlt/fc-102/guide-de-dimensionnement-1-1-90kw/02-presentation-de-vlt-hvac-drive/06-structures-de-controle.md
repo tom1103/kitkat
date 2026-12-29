@@ -88,20 +88,25 @@ Le courant (A) et la puissance nominale typique (kW) d'un moteur PM sont disponi
 
 - Secteur : 3 x 400 V
 
-|**Variateur de**|**Typique [kW]**|**Typique [HP] à**|**Continu [A] (3 x**|**Intermittent [A]**|**Continu [A] (3 x**|**Intermittent [A]**|
-|---|---|---|---|---|---|---|
-|**fréquence**||**460 V**|**380-440 V)**|**(3 x 380-440 V)**|**441-480 V)**|**(3 x 441-480 V)**|
-|P1K1|1,1|1,5|3,0|3,3|2,7|3,0|
-|P1K5|1,5|2,0|4,1|4,5|3,4|3,7|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Variateur de fréquence</strong></th><th><strong>Typique [kW]</strong></th><th><strong>Typique [HP] à 460 V</strong></th><th><strong>Continu [A] (3 x 380-440 V)</strong></th><th><strong>Intermittent [A] (3 x 380-440 V)</strong></th><th><strong>Continu [A] (3 x 441-480 V)</strong></th><th><strong>Intermittent [A] (3 x 441-480 V)</strong></th></tr>
+<tr><td>P1K1</td><td>1,1</td><td>1,5</td><td>3,0</td><td>3,3</td><td>2,7</td><td>3,0</td></tr>
+<tr><td>P1K5</td><td>1,5</td><td>2,0</td><td>4,1</td><td>4,5</td><td>3,4</td><td>3,7</td></tr>
+</table>
+</div>
 
 **Tableau 2.10 Données de dimensionnement de variateurs de fréquence 1,1 et 1,5 kW**
 
 Le courant nominal du moteur PM (2,9 A) correspond au courant nominal du variateur de fréquence 1,1 kW (3 A à 400 V) et du variateur de fréquence 1,5 kW (4,1 A à 400 V). Cependant, comme la puissance nominale du moteur est de 1,5 kW, le variateur de fréquence 1,5 kW constitue le bon choix.
 
-||**Moteur**|**Variateur de fréquence 1,5 kW**|
-|---|---|---|
-|Puissance|1,5 kW|1,5 kW|
-|Courant|2,9 A|4,1 A à 400 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Moteur</strong></th><th><strong>Variateur de fréquence 1,5 kW</strong></th></tr>
+<tr><td>Puissance</td><td>1,5 kW</td><td>1,5 kW</td></tr>
+<tr><td>Courant</td><td>2,9 A</td><td>4,1 A à 400 V</td></tr>
+</table>
+</div>
 
 **Tableau 2.11 Variateur de fréquence correctement dimensionné**
 
@@ -111,20 +116,25 @@ Le courant nominal du moteur PM (2,9 A) correspond au courant nominal du variate
 
 - Secteur : 3 x 400 V
 
-|**Variateur de**|**Typique [kW]**|**Typique [HP] à**|**Continu [A] (3 x**|**Intermittent [A]**|**Continu [A] (3 x**|**Intermittent [A]**|
-|---|---|---|---|---|---|---|
-|**fréquence**||**460 V**|**380-440 V)**|**(3 x 380-440 V)**|**441-480 V)**|**(3 x 441-480 V)**|
-|P4K0|4,0|5,0|10,0|11,0|8,2|9,0|
-|P5K5|5,5|7,5|13,0|14,3|11,0|12,1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Variateur de fréquence</strong></th><th><strong>Typique [kW]</strong></th><th><strong>Typique [HP] à 460 V</strong></th><th><strong>Continu [A] (3 x 380-440 V)</strong></th><th><strong>Intermittent [A] (3 x 380-440 V)</strong></th><th><strong>Continu [A] (3 x 441-480 V)</strong></th><th><strong>Intermittent [A] (3 x 441-480 V)</strong></th></tr>
+<tr><td>P4K0</td><td>4,0</td><td>5,0</td><td>10,0</td><td>11,0</td><td>8,2</td><td>9,0</td></tr>
+<tr><td>P5K5</td><td>5,5</td><td>7,5</td><td>13,0</td><td>14,3</td><td>11,0</td><td>12,1</td></tr>
+</table>
+</div>
 
 **Tableau 2.12 Données de dimensionnement des variateurs de fréquence 4,0 et 5,5 kW**
 
 Le courant nominal du moteur PM (12,5 A) correspond au courant nominal du variateur de fréquence 5,5 kW (13 A à 400 V), et non pas au courant nominal du variateur de fréquence 4,0 kW (10 A à 400 V). Comme le courant nominal du moteur est de 5,5 kW, le variateur de fréquence 5,5 kW constitue le bon choix.
 
-||**Moteur**|**Variateur de fréquence 5,5 kW**|
-|---|---|---|
-|Puissance|5,5 kW|5,5 kW|
-|Courant|12,5 A|13 A à 400 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Moteur</strong></th><th><strong>Variateur de fréquence 5,5 kW</strong></th></tr>
+<tr><td>Puissance</td><td>5,5 kW</td><td>5,5 kW</td></tr>
+<tr><td>Courant</td><td>12,5 A</td><td>13 A à 400 V</td></tr>
+</table>
+</div>
 
 **Tableau 2.13 Variateur de fréquence correctement dimensionné**
 
@@ -142,16 +152,17 @@ Après avoir appuyé sur la touche [Auto On], le variateur de fréquence passe e
 
 **Illustration 2.25 Touches d'exploitation**
 
-|**Hand Off**|**3-13 Type référence**|**Référence active**|
-|---|---|---|
-|**Auto**|||
-|**Touches du LCP**|||
-|Hand|Mode hand/auto|Local|
-|Hand⇒Off|Mode hand/auto|Local|
-|Auto|Mode Hand/Auto|A distance|
-|Auto⇒Off|Mode hand/auto|A distance|
-|Toutes les touches|Local|Local|
-|Toutes les touches|A distance|A distance|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Hand Off</strong><br><strong>Auto</strong><br><strong>Touches du LCP</strong></th><th><strong>3-13 Type référence</strong></th><th><strong>Référence active</strong></th></tr>
+<tr><td>Hand</td><td>Mode hand/auto</td><td>Local</td></tr>
+<tr><td>Hand ⇒ Off</td><td>Mode hand/auto</td><td>Local</td></tr>
+<tr><td>Auto</td><td>Mode Hand/Auto</td><td>A distance</td></tr>
+<tr><td>Auto ⇒ Off</td><td>Mode hand/auto</td><td>A distance</td></tr>
+<tr><td>Toutes les touches</td><td>Local</td><td>Local</td></tr>
+<tr><td>Toutes les touches</td><td>A distance</td><td>A distance</td></tr>
+</table>
+</div>
 
 **Tableau 2.14 Conditions d'activation des références locales/distantes**
 
@@ -271,13 +282,17 @@ Dans un système de ventilation, la température doit pouvoir être maintenue à
 
 **Dans cet exemple, on suppose qu'un moteur à induction est utilisé, c.-à-d. que le par. 1-10 Construction moteur = [0] Asynchrone.**
 
-|**Fonction**|**Paramètre**|**Réglage**|
-|---|---|---|
-|1) Veiller à ce que le mote<br>comme suit :|ur fonctionne correctement. Procéder||
-|Régler les paramètres du<br>moteur conformément<br>aux données de la<br>plaque signalétique.|1-2*|Tel que spécifié par la<br>plaque signalétique du<br>moteur|
-|Lancer une adaptation<br>automatique au moteur.<br>2) Vérifierque le moteur t|1-29<br>ourne dans le|[1] AMA activée compl.,<br>puis lancer la fonction<br>AMA.<br>bon sens.|
-|Lancer un contrôle de la<br>rotation du moteur.|1-28|Si le moteur tourne<br>dans le mauvais sens,<br>couper l'alimentation<br>secteur temporairement<br>et inverser deux des<br>phases du moteur.|
-|3) Veiller à ce que les limit<br>valeurs sûres.|es du variateur soient réglées sur des||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fonction</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td colspan="3">1) Veiller à ce que le moteur fonctionne correctement. Procéder comme suit :</td></tr>
+<tr><td>Régler les paramètres du moteur conformément aux données de la plaque signalétique.</td><td>1-2*</td><td>Tel que spécifié par la plaque signalétique du moteur</td></tr>
+<tr><td>Lancer une adaptation automatique au moteur.</td><td>1-29</td><td>[1] AMA activée compl., puis lancer la fonction AMA.</td></tr>
+<tr><td colspan="3">2) Vérifier que le moteur tourne dans le bon sens.</td></tr>
+<tr><td>Lancer un contrôle de la rotation du moteur.</td><td>1-28</td><td>Si le moteur tourne dans le mauvais sens, couper l'alimentation secteur temporairement et inverser deux des phases du moteur.</td></tr>
+<tr><td colspan="3">3) Veiller à ce que les limites du variateur soient réglées sur des valeurs sûres.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0046-09.png){width=313px}
 

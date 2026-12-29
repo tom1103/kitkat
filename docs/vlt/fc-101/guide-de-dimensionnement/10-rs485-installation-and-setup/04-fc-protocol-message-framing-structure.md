@@ -34,10 +34,13 @@ The telegram length is the number of data bytes plus the address byte ADR and th
 
 **Table 44: Length of Telegrams**
 
-|4 data bytes|LGE=4+1+1=6 bytes|
-|---|---|
-|12 data bytes|LGE=12+1+1=14 bytes|
-|Telegrams containing texts|10<sup>(1)</sup>+n bytes|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>4 data bytes</td><td>LGE=4+1+1=6 bytes</td></tr>
+<tr><td>12 data bytes</td><td>LGE=12+1+1=14 bytes</td></tr>
+<tr><td>Telegrams containing texts</td><td>10<sup>(1)</sup>+n bytes</td></tr>
+</table>
+</div>
 
 _1) 10 represents the fixed characters, while n is variable (depending on the length of the text)._
 
@@ -108,73 +111,88 @@ Bits 12–15 transfer parameter commands from master to follower and return proc
 
 **Table 45: Parameter Commands**
 
-|**Parameter commands master⇒follower**|||||
-|---|---|---|---|---|
-|**Bit number**||||**Parameter command**|
-|15|14|13|12||
-|0|0|0|0|No command.|
-|0|0|0|1|Read parameter value.|
-|0|0|1|0|Write parameter value in RAM (word).|
-|0|0|1|1|Write parameter value in RAM (double word).|
-|1|1|0|1|Write parameter value in RAM and EEPROM (double word).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Parameter commands master</strong>⇒<strong>follower</strong></th></tr>
+<tr><td colspan="4"><strong>Bit number</strong></td><td><strong>Parameter command</strong></td></tr>
+<tr><td>15</td><td>14</td><td>13</td><td>12</td><td></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>No command.</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>Read parameter value.</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>Write parameter value in RAM (word).</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>Write parameter value in RAM (double word).</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>Write parameter value in RAM and EEPROM (double word).</td></tr>
+</table>
+</div>
 
 <span id="page-109"></span>
 
 **Table 45: Parameter Commands - (continued)**
 
-|**Parameter commands master⇒follower**||||
-|---|---|---|---|
-|**Bit number**|||**Parameter command**|
-|1|1<br>1|0|Write parameter value in RAM and EEPROM (word).|
-|1|1<br>1|1|Read text.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Parameter commands master</strong>⇒<strong>follower</strong></th></tr>
+<tr><td colspan="4"><strong>Bit number</strong></td><td><strong>Parameter command</strong></td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>Write parameter value in RAM and EEPROM (word).</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>Read text.</td></tr>
+</table>
+</div>
 
 **Table 46: Response**
 
-|**Response follower⇒master**|||||
-|---|---|---|---|---|
-|**Bit number**||||**Response**|
-|15|14|13|12||
-|0|0|0|0|No response.|
-|0|0|0|1|Parameter value transferred (word).|
-|0|0|1|0|Parameter value transferred (double word).|
-|0|1|1|1|Command cannot be performed.|
-|1|1|1|1|Text transferred.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Response follower</strong>⇒<strong>master</strong></th></tr>
+<tr><td colspan="4"><strong>Bit number</strong></td><td><strong>Response</strong></td></tr>
+<tr><td>15</td><td>14</td><td>13</td><td>12</td><td></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>No response.</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>Parameter value transferred (word).</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>Parameter value transferred (double word).</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>Command cannot be performed.</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>Text transferred.</td></tr>
+</table>
+</div>
 
 If the command cannot be performed, the follower sends _0111 Command cannot be performed_ response and issues the following fault reports in Table 47.
 
 **Table 47: Follower Report**
 
-|**Fault code**|**FC specification**|
-|---|---|
-|0|Illegal parameter number.|
-|1|Parameter cannot be changed.|
-|2|Upper or lower limit is exceeded.|
-|3|Sub-index is corrupted.|
-|4|No array.|
-|5|Wrong data type.|
-|6|Not used.|
-|7|Not used.|
-|9|Description element is not available.|
-|11|No parameter write access.|
-|15|No text available.|
-|17|Not applicable while running.|
-|18|Other errors.|
-|100|–|
-|>100|–|
-|130|No bus access for this parameter.|
-|131|Write to factory setup is not possible.|
-|132|No LCP access.|
-|252|Unknown viewer.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fault code</strong></th><th><strong>FC specification</strong></th></tr>
+<tr><td>0</td><td>Illegal parameter number.</td></tr>
+<tr><td>1</td><td>Parameter cannot be changed.</td></tr>
+<tr><td>2</td><td>Upper or lower limit is exceeded.</td></tr>
+<tr><td>3</td><td>Sub-index is corrupted.</td></tr>
+<tr><td>4</td><td>No array.</td></tr>
+<tr><td>5</td><td>Wrong data type.</td></tr>
+<tr><td>6</td><td>Not used.</td></tr>
+<tr><td>7</td><td>Not used.</td></tr>
+<tr><td>9</td><td>Description element is not available.</td></tr>
+<tr><td>11</td><td>No parameter write access.</td></tr>
+<tr><td>15</td><td>No text available.</td></tr>
+<tr><td>17</td><td>Not applicable while running.</td></tr>
+<tr><td>18</td><td>Other errors.</td></tr>
+<tr><td>100</td><td>–</td></tr>
+<tr><td>&gt;100</td><td>–</td></tr>
+<tr><td>130</td><td>No bus access for this parameter.</td></tr>
+<tr><td>131</td><td>Write to factory setup is not possible.</td></tr>
+<tr><td>132</td><td>No LCP access.</td></tr>
+<tr><td>252</td><td>Unknown viewer.</td></tr>
+</table>
+</div>
 
 <span id="page-110"></span>
 
 **Table 47: Follower Report - (continued)**
 
-|**Fault code**|**FC specification**|
-|---|---|
-|253|Request is not supported.|
-|254|Unknown attribute.|
-|255|No error.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Fault code</strong></th><th><strong>FC specification</strong></th></tr>
+<tr><td>253</td><td>Request is not supported.</td></tr>
+<tr><td>254</td><td>Unknown attribute.</td></tr>
+<tr><td>255</td><td>No error.</td></tr>
+</table>
+</div>
 
 ## 10.4.8 Parameter Number (PNU)
 
@@ -200,18 +218,21 @@ To read a text via the PWE block, set the parameter command (AK) to F hex. The i
 
 **Table 48: Data Types**
 
-|**Data types**|**Description**|
-|---|---|
-|3|Integer 16|
-|4|Integer 32|
-|5|Unsigned 8<sup>(1)</sup>|
-|6|Unsigned 16<sup>(1)</sup>|
-|7|Unsigned 32<sup>(1)</sup>|
-|9|Text string|
-|10|Byte string|
-|13|Time difference|
-|33|Reserved|
-|35|Bit sequence|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Data types</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3</td><td>Integer 16</td></tr>
+<tr><td>4</td><td>Integer 32</td></tr>
+<tr><td>5</td><td>Unsigned 8<sup>(1)</sup></td></tr>
+<tr><td>6</td><td>Unsigned 16<sup>(1)</sup></td></tr>
+<tr><td>7</td><td>Unsigned 32<sup>(1)</sup></td></tr>
+<tr><td>9</td><td>Text string</td></tr>
+<tr><td>10</td><td>Byte string</td></tr>
+<tr><td>13</td><td>Time difference</td></tr>
+<tr><td>33</td><td>Reserved</td></tr>
+<tr><td>35</td><td>Bit sequence</td></tr>
+</table>
+</div>
 
 _1) Unsigned means that there is no operational sign in the telegram._
 
@@ -225,17 +246,20 @@ Parameter 4-12 Motor Speed Low Limit [Hz] has a conversion factor of 0.1. To pre
 
 **Table 49: Conversion**
 
-|**Conversion index**|**Conversion factor**|
-|---|---|
-|74|3600|
-|2|100|
-|1|10|
-|0|1|
-|-1|0.1|
-|-2|0.01|
-|-3|0.001|
-|-4|0.0001|
-|-5|0.00001|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Conversion index</strong></th><th><strong>Conversion factor</strong></th></tr>
+<tr><td>74</td><td>3600</td></tr>
+<tr><td>2</td><td>100</td></tr>
+<tr><td>1</td><td>10</td></tr>
+<tr><td>0</td><td>1</td></tr>
+<tr><td>-1</td><td>0.1</td></tr>
+<tr><td>-2</td><td>0.01</td></tr>
+<tr><td>-3</td><td>0.001</td></tr>
+<tr><td>-4</td><td>0.0001</td></tr>
+<tr><td>-5</td><td>0.00001</td></tr>
+</table>
+</div>
 
 ## 10.4.13 Process Words (PCD)
 
@@ -243,7 +267,10 @@ The block of process words is divided into 2 blocks of 16 bits, which always occ
 
 **Table 50: Process Words (PCD)**
 
-|**PCD 1**|**PCD 2**|
-|---|---|
-|Control telegram (master to follower control word)|Reference value|
-|Control telegram (follower to master) status word|Present output frequency|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>PCD 1</strong></th><th><strong>PCD 2</strong></th></tr>
+<tr><td>Control telegram (master to follower control word)</td><td>Reference value</td></tr>
+<tr><td>Control telegram (follower to master) status word</td><td>Present output frequency</td></tr>
+</table>
+</div>

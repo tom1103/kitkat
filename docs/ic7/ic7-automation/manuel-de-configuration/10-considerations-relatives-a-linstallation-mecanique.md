@@ -223,9 +223,12 @@ Lorsque le variateur fonctionne, les condensateurs du bus CC qui n’ont pas ét
 
 **Tableau 54: Valeur d’accélération de la tension du bus CC**
 
-|**Tension d’entrée CA**|**Tension sur le bus CC**|
-|---|---|
-|380-500 V CA|680 V CC|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tension d’entrée CA</strong></th><th><strong>Tension sur le bus CC</strong></th></tr>
+<tr><td>380-500 V CA</td><td>680 V CC</td></tr>
+</table>
+</div>
 
 ### 10.4.2 Transport et stockage sécurisés
 
@@ -271,23 +274,27 @@ S’assurer que le variateur est installé dans les conditions d’installation 
 
 **Tableau 55: Spécifications relatives à l’environnement d’exploitation**
 
-|**Environnement**|**Spécifications**|
-|---|---|
-|Température|Le variateur doit être installé à un endroit où la plage de température de fonctionnement est<br>conforme aux spécifications du variateur. Tenir compte à la fois de la température de fonctionne-<br>ment et de la température de stockage (variateur non motorisé). En cas de dépassement de la tem-<br>pérature nominale, un déclassement doit être appliqué.<br>Pour plus d’informations sur le déclassement, voir 8.3.8.1<br>Vue d’ensemble<br> et10.6.2<br>Déclassement<br>pour température ambiante<br>.|
-|AltitudeS’assurer que le variateur est installé à l’altitude autorisée pour un refroidissement correct et le res-<br>pect de l’espacement d’isolation. À des altitudes supérieures à 1 000 m (3 300 pi), un déclassement<br>des performances du variateur s’applique. Le déclassement doit être appliqué au courant de sortie<br>maximal ou à la température de fonctionnement maximale. S’assurer que le variateur est adapté à<br>l’application en cours. L’altitude maximale dépend de la configuration du réseau électrique et de la<br>tension du réseau.<br>Les limites sont indiquées dans8.3.8.4<br>Conditions ambiantes pendant le fonctionnement<br>.Pour plus<br>d’informations, voir8.3.8.1<br>Vue d’ensemble<br>et10.6.3<br>Déclassement à haute altitude<br>.||
-|Vibrations et chocs|S’assurer que le variateur est installé dans un endroit où il n’est pas exposé à des niveaux de vibra-<br>tions et de chocs dépassant ses spécifications. En cas d’exposition à des niveaux plus élevés de vi-<br>brations et de chocs, il est recommandé d’utiliser des amortisseurs pour l’installation. Des exigences<br>spéciales sont remplies lorsque le variateur est commandé avec une homologation maritime.<br>Pour plus d’informations, voir 8.3.8.1<br>Vue d’ensemble<br>.|
-|Humidité|Le variateur doit être installé dans un endroit où le niveau d’humidité est conforme aux spécifica-<br>tions du variateur. Si la zone d’installation ne remplit pas les conditions requises, d’autres mesures<br>peuvent être prises en sélectionnant d’autres armoires de protection pour l’installation, des éléments<br>de chauffage intégrés ou un déshumidificateur.<br>Pour plus d’informations, voir 8.3.8.1<br>Vue d’ensemble<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Environnement</strong></th><th><strong>Spécifications</strong></th></tr>
+<tr><td>Température</td><td>Le variateur doit être installé à un endroit où la plage de température de fonctionnement est conforme aux spécifications du variateur. Tenir compte à la fois de la température de fonctionne-ment et de la température de stockage (variateur non motorisé). En cas de dépassement de la tem-pérature nominale, un déclassement doit être appliqué.<br>Pour plus d’informations sur le déclassement, voir 8.3.8.1 Vue d’ensemble et 10.6.2 Déclassement pour température ambiante.</td></tr>
+<tr><td>Altitude</td><td>S’assurer que le variateur est installé à l’altitude autorisée pour un refroidissement correct et le res-pect de l’espacement d’isolation. À des altitudes supérieures à 1 000 m (3 300 pi), un déclassement des performances du variateur s’applique. Le déclassement doit être appliqué au courant de sortie maximal ou à la température de fonctionnement maximale. S’assurer que le variateur est adapté à l’application en cours. L’altitude maximale dépend de la configuration du réseau électrique et de la tension du réseau.<br>Les limites sont indiquées dans 8.3.8.4 Conditions ambiantes pendant le fonctionnement. Pour plus d’informations, voir 8.3.8.1 Vue d’ensemble et 10.6.3 Déclassement à haute altitude.</td></tr>
+<tr><td>Vibrations et chocs</td><td>S’assurer que le variateur est installé dans un endroit où il n’est pas exposé à des niveaux de vibra-tions et de chocs dépassant ses spécifications. En cas d’exposition à des niveaux plus élevés de vi-brations et de chocs, il est recommandé d’utiliser des amortisseurs pour l’installation. Des exigences spéciales sont remplies lorsque le variateur est commandé avec une homologation maritime.<br>Pour plus d’informations, voir 8.3.8.1 Vue d’ensemble.</td></tr>
+<tr><td>Humidité</td><td>Le variateur doit être installé dans un endroit où le niveau d’humidité est conforme aux spécifica-tions du variateur. Si la zone d’installation ne remplit pas les conditions requises, d’autres mesures peuvent être prises en sélectionnant d’autres armoires de protection pour l’installation, des éléments de chauffage intégrés ou un déshumidificateur.<br>Pour plus d’informations, voir 8.3.8.1 Vue d’ensemble.</td></tr>
+</table>
+</div>
 
 <span id="page-131"></span>
 
 **Tableau 55: Spécifications relatives à l’environnement d’exploitation - (suite)**
 
-|**Environnement**|**Spécifications**|
-|---|---|
-|Poussières, fibres et particules<br>en suspension dans l’air|L’exposition autorisée à la poussière, aux fibres et à d’autres particules en suspension dans l’air peut<br>varier selon la classe de protection :<br>l<br>Les protections IP20, IP21, UL type ouvert et UL type 1 ne sont pas protégées contre la poussière,<br>les fibres et autres particules en suspension dans l’air, et doivent être installées dans des endroits<br>où ces impuretés ne sont pas présentes ou dans une protection dédiée.<br>l<br>Les protections IP54/55 et UL type 12 sont protégées contre la poussière, les fibres et autres<br>particules en suspension dans l’air.<br>S’assurer que les particules en suspension dans l’air n’obstruent pas le radiateur et le ventilateur, car<br>l’obstruction limite le refroidissement du variateur. Le variateur détecte un colmatage et réduit les<br>performances ou arrête le fonctionnement. Ne pas installer le variateur dans un endroit où il est ex-<br>posé à des particules conductrices.<br>Pour plus d’informations, voir 8.3.8.1<br>Vue d’ensemble<br>.|
-||Pour plus d’informations sur la maintenance des radiateurs et des ventilateurs, voir10.7.4<br>Mainte-<br>nance et entretien du radiateur et du ventilateur<br>.|
-|Gaz|Lors de l’installation du variateur, l’exposition aux gaz doit être respectée. Le variateur n’est pas<br>conçu pour être installé dans un endroit où il est exposé à des gaz explosifs. En cas d’exposition à des<br>gaz corrosifs, des précautions appropriées doivent être prises. Ces précautions incluent la sélection<br>d’un variateur avec une classe de protection supérieure, l’ajout d’un revêtement de protection en<br>tant que sélection optionnelle du variateur, ou l’installation du variateur dans une armoire de protec-<br>tion.|
-||Pour plus d’informations, voir 8.3.8.1<br>Vue d’ensemble<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Environnement</strong></th><th><strong>Spécifications</strong></th></tr>
+<tr><td>Poussières, fibres et particules en suspension dans l’air</td><td>L’exposition autorisée à la poussière, aux fibres et à d’autres particules en suspension dans l’air peut varier selon la classe de protection :<br>• Les protections IP20, IP21, UL type ouvert et UL type 1 ne sont pas protégées contre la poussière, les fibres et autres particules en suspension dans l’air, et doivent être installées dans des endroits où ces impuretés ne sont pas présentes ou dans une protection dédiée.<br>• Les protections IP54/55 et UL type 12 sont protégées contre la poussière, les fibres et autres particules en suspension dans l’air.<br>S’assurer que les particules en suspension dans l’air n’obstruent pas le radiateur et le ventilateur, car l’obstruction limite le refroidissement du variateur. Le variateur détecte un colmatage et réduit les performances ou arrête le fonctionnement. Ne pas installer le variateur dans un endroit où il est ex-posé à des particules conductrices.<br>Pour plus d’informations, voir 8.3.8.1 Vue d’ensemble.<br>Pour plus d’informations sur la maintenance des radiateurs et des ventilateurs, voir 10.7.4 Mainte-nance et entretien du radiateur et du ventilateur.</td></tr>
+<tr><td>Gaz</td><td>Lors de l’installation du variateur, l’exposition aux gaz doit être respectée. Le variateur n’est pas conçu pour être installé dans un endroit où il est exposé à des gaz explosifs. En cas d’exposition à des gaz corrosifs, des précautions appropriées doivent être prises. Ces précautions incluent la sélection d’un variateur avec une classe de protection supérieure, l’ajout d’un revêtement de protection en tant que sélection optionnelle du variateur, ou l’installation du variateur dans une armoire de protec-tion.<br>Pour plus d’informations, voir 8.3.8.1 Vue d’ensemble.</td></tr>
+</table>
+</div>
 
 ## 10.6 Déclassement en fonction des conditions de fonctionnement
 
@@ -431,15 +438,18 @@ Pour un fonctionnement dans des conditions stressantes, Danfoss propose le servi
 
 **Tableau 56: Programme de maintenance pour les variateurs de fréquence à refroidissement par air**
 
-|**Composant**|**Intervalle**<br>**d’inspectio**<br>**n**<sup>(1)</sup>|**Programme**<br>**d’entretien**<sup>(</sup><br>2)|**Actions de maintenance préventive**|
-|---|---|---|---|
-|**Installation**||||
-|Inspection visuelle|1 an|–|Vérifier l’absence de signes inhabituels, par exemple de surchauffe, de vieillissement,<br>de corrosion et de composants poussiéreux et endommagés.|
-|Équipement auxi-<br>liaire|1 an|Selon les re-<br>commanda-<br>tions du fa-<br>bricant|Inspecter l’équipement, l’appareillage de commutation, les relais, les sectionneurs<br>ou les fusibles/disjoncteurs. Examiner le fonctionnement et l’état pour détecter de<br>possibles causes de défauts ou de dysfonctionnements. Le contrôle de continuité<br>des fusibles doit être effectué par du personnel d’entretien formé.|
-|Considérations<br>CEM|1 an|–|Inspecter le câblage en ce qui concerne la compatibilité électromagnétique et la dis-<br>tance de séparation entre le câblage de commande et les câbles de puissance.|
-|Passage des câbles|1 an|–|Vérifier l’acheminement parallèle des câbles moteur, du câblage réseau et du câ-<br>blage des signaux. Éviter l’acheminement parallèle. Éviter d’acheminer les câbles à<br>l’air libre sans support. Vérifier le vieillissement et l’usure de l’isolation de câble.|
-|Câblage de com-<br>mande|1 an|–|Vérifier que les fils ou les câbles plats ne sont pas serrés, endommagés ou sertis. Ter-<br>miner correctement les connexions avec des extrémités serties pleines. Il est recom-<br>mandé d’utiliser des câbles blindés et une plaque CEM mise à la terre ou une paire<br>torsadée.|
-|Dégagements|1 an|–|Vérifier que les dégagements externes pour un débit d’air de refroidissement adé-<br>quat sont conformes aux exigences du châssis et du type de produit. Pour connaître<br>les dégagements, se reporter aux réglementations locales en matière de conception.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Composant</strong></th><th><strong>Intervalle d’inspectio n</strong><sup>(1)</sup></th><th><strong>Programme d’entretien</strong><sup>(</sup> 2)</th><th><strong>Actions de maintenance préventive</strong></th></tr>
+<tr><td colspan="4"><strong>Installation</strong></td></tr>
+<tr><td>Inspection visuelle</td><td>1 an</td><td>–</td><td>Vérifier l’absence de signes inhabituels, par exemple de surchauffe, de vieillissement, de corrosion et de composants poussiéreux et endommagés.</td></tr>
+<tr><td>Équipement auxi-liaire</td><td>1 an</td><td>Selon les re-commanda-tions du fa-bricant</td><td>Inspecter l’équipement, l’appareillage de commutation, les relais, les sectionneurs ou les fusibles/disjoncteurs. Examiner le fonctionnement et l’état pour détecter de possibles causes de défauts ou de dysfonctionnements. Le contrôle de continuité des fusibles doit être effectué par du personnel d’entretien formé.</td></tr>
+<tr><td>Considérations CEM</td><td>1 an</td><td>–</td><td>Inspecter le câblage en ce qui concerne la compatibilité électromagnétique et la dis-tance de séparation entre le câblage de commande et les câbles de puissance.</td></tr>
+<tr><td>Passage des câbles</td><td>1 an</td><td>–</td><td>Vérifier l’acheminement parallèle des câbles moteur, du câblage réseau et du câ-blage des signaux. Éviter l’acheminement parallèle. Éviter d’acheminer les câbles à l’air libre sans support. Vérifier le vieillissement et l’usure de l’isolation de câble.</td></tr>
+<tr><td>Câblage de com-mande</td><td>1 an</td><td>–</td><td>Vérifier que les fils ou les câbles plats ne sont pas serrés, endommagés ou sertis. Ter-miner correctement les connexions avec des extrémités serties pleines. Il est recom-mandé d’utiliser des câbles blindés et une plaque CEM mise à la terre ou une paire torsadée.</td></tr>
+<tr><td>Dégagements</td><td>1 an</td><td>–</td><td>Vérifier que les dégagements externes pour un débit d’air de refroidissement adé-quat sont conformes aux exigences du châssis et du type de produit. Pour connaître les dégagements, se reporter aux réglementations locales en matière de conception.</td></tr>
+</table>
+</div>
 
 ![](_img/p0136-14.png){width=702px}
 
@@ -447,20 +457,23 @@ Pour un fonctionnement dans des conditions stressantes, Danfoss propose le servi
 
 **Tableau 56: Programme de maintenance pour les variateurs de fréquence à refroidissement par air - (suite)**
 
-|**Composant**|**Intervalle**<br>**d’inspectio**<br>**n**<sup>(1)</sup>|**Programme**<br>**d’entretien**<sup>(</sup><br>2)|**Actions de maintenance préventive**|
-|---|---|---|---|
-|Étanchéité|1 an|–|Vérifier la bonne étanchéité de la protection, des capots et des portes d’armoire.|
-|Environnements<br>corrosifs|1 an|–|La poussière conductrice et les gaz agressifs, tels que le sulfure, le chlorure et le<br>brouillard salin, peuvent endommager les composants électriques et mécaniques.<br>Les filtres à air n’éliminent pas les produits chimiques corrosifs en suspension dans<br>l’air. Agir en fonction des résultats.|
-|**Variateur**||||
-|Programmation|1 an|–|Vérifier que les réglages des paramètres du variateur de fréquence sont corrects en<br>fonction du moteur, de l’application de variateur et de la configuration des E/S. Seul<br>le personnel d’entretien formé est autorisé à effectuer cette action.|
-|Panneau de com-<br>mande|1 an|–|Vérifier que les pixels d’affichage sont intacts. Vérifier le journal des événements<br>pour connaître les avertissements et les pannes. Les événements répétitifs sont un<br>signe de problèmes potentiels. Si nécessaire, contacter un centre de service local.|
-|Puissance de refroi-<br>dissement du varia-<br>teur|1 an|–|Vérifier l’absence d’obstructions ou de restrictions dans les passages d’air du canal<br>de refroidissement. Les radiateurs doivent être exempts de poussière et de conden-<br>sation.|
-|Condensateurs,<br>bus CC|1 an|8 à +15 ans|La durée de vie attendue des condensateurs dépend du profil de charge de<br>l’application et de la température ambiante. Pour les applications avec des charges<br>élevées dans des environnements difficiles ou des courants d’ondulation élevés, il<br>est important de sélectionner initialement le variateur de la bonne taille pour garan-<br>tir une longue durée de vie. L’ondulation du bus CC du variateur est contrôlée. Seul<br>le personnel d’entretien formé est autorisé à effectuer cette action.|
-|Nettoyage et filtres|1 an|–|Nettoyer l’intérieur de la protection une fois par an et plus fréquemment si néces-<br>saire. La quantité de poussière dans le filtre ou à l’intérieur de la protection indique<br>quand il est nécessaire de procéder au prochain nettoyage ou remplacement du<br>filtre.|
-|Ventilateurs|1 an|3-10 ans|Contrôler l’état opérationnel de tous les ventilateurs de refroidissement. Lorsque<br>l’alimentation est coupée, l’axe du ventilateur doit être tendu et, en tournant le ven-<br>tilateur avec un doigt, la rotation doit être presque silencieuse et ne pas présenter<br>de résistance de rotation anormale. En mode RUN, des vibrations du ventilateur ou<br>un bruit excessif ou étrange sont un signe d’usure des roulements, et le ventilateur<br>doit être remplacé.|
-|Mise à la terre|1 an|–|Le système de variateur nécessite un fil de terre dédié reliant le variateur, le filtre de<br>sortie et le moteur à la terre du bâtiment. Vérifier que les mises à la terre sont serrées<br>et exemptes de peinture ou d’oxydation. Les connexions en guirlande ne sont pas<br>autorisées. Le cas échéant, il est recommandé d’utiliser des sangles tressées.|
-|Câbles de puis-<br>sance et câblage|1 an|–|Vérifier l’absence de connexions desserrées, le vieillissement, l’état de l’isolation et<br>le couple correct des connexions du variateur. Vérifier que le calibre des fusibles est<br>correct et vérifier la continuité. Observer s’il y a des signes de fonctionnement dans<br>un environnement difficile. Par exemple, une décoloration du boîtier de fusible peut<br>être un signe de condensation ou de températures élevées.|
-|Vibration|1 an|–|Vérifier l’absence de vibrations ou de bruits anormaux provenant du variateur pour<br>s’assurer que l’environnement est stable pour les composants électroniques.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Composant</strong></th><th><strong>Intervalle d’inspectio n</strong><sup>(1)</sup></th><th><strong>Programme d’entretien</strong><sup>(</sup> 2)</th><th><strong>Actions de maintenance préventive</strong></th></tr>
+<tr><td>Étanchéité</td><td>1 an</td><td>–</td><td>Vérifier la bonne étanchéité de la protection, des capots et des portes d’armoire.</td></tr>
+<tr><td>Environnements corrosifs</td><td>1 an</td><td>–</td><td>La poussière conductrice et les gaz agressifs, tels que le sulfure, le chlorure et le brouillard salin, peuvent endommager les composants électriques et mécaniques. Les filtres à air n’éliminent pas les produits chimiques corrosifs en suspension dans l’air. Agir en fonction des résultats.</td></tr>
+<tr><td colspan="4"><strong>Variateur</strong></td></tr>
+<tr><td>Programmation</td><td>1 an</td><td>–</td><td>Vérifier que les réglages des paramètres du variateur de fréquence sont corrects en fonction du moteur, de l’application de variateur et de la configuration des E/S. Seul le personnel d’entretien formé est autorisé à effectuer cette action.</td></tr>
+<tr><td>Panneau de com-mande</td><td>1 an</td><td>–</td><td>Vérifier que les pixels d’affichage sont intacts. Vérifier le journal des événements pour connaître les avertissements et les pannes. Les événements répétitifs sont un signe de problèmes potentiels. Si nécessaire, contacter un centre de service local.</td></tr>
+<tr><td>Puissance de refroi-dissement du varia-teur</td><td>1 an</td><td>–</td><td>Vérifier l’absence d’obstructions ou de restrictions dans les passages d’air du canal de refroidissement. Les radiateurs doivent être exempts de poussière et de conden-sation.</td></tr>
+<tr><td>Condensateurs, bus CC</td><td>1 an</td><td>8 à +15 ans</td><td>La durée de vie attendue des condensateurs dépend du profil de charge de l’application et de la température ambiante. Pour les applications avec des charges élevées dans des environnements difficiles ou des courants d’ondulation élevés, il est important de sélectionner initialement le variateur de la bonne taille pour garan-tir une longue durée de vie. L’ondulation du bus CC du variateur est contrôlée. Seul le personnel d’entretien formé est autorisé à effectuer cette action.</td></tr>
+<tr><td>Nettoyage et filtres</td><td>1 an</td><td>–</td><td>Nettoyer l’intérieur de la protection une fois par an et plus fréquemment si néces-saire. La quantité de poussière dans le filtre ou à l’intérieur de la protection indique quand il est nécessaire de procéder au prochain nettoyage ou remplacement du filtre.</td></tr>
+<tr><td>Ventilateurs</td><td>1 an</td><td>3-10 ans</td><td>Contrôler l’état opérationnel de tous les ventilateurs de refroidissement. Lorsque l’alimentation est coupée, l’axe du ventilateur doit être tendu et, en tournant le ven-tilateur avec un doigt, la rotation doit être presque silencieuse et ne pas présenter de résistance de rotation anormale. En mode RUN, des vibrations du ventilateur ou un bruit excessif ou étrange sont un signe d’usure des roulements, et le ventilateur doit être remplacé.</td></tr>
+<tr><td>Mise à la terre</td><td>1 an</td><td>–</td><td>Le système de variateur nécessite un fil de terre dédié reliant le variateur, le filtre de sortie et le moteur à la terre du bâtiment. Vérifier que les mises à la terre sont serrées et exemptes de peinture ou d’oxydation. Les connexions en guirlande ne sont pas autorisées. Le cas échéant, il est recommandé d’utiliser des sangles tressées.</td></tr>
+<tr><td>Câbles de puis-sance et câblage</td><td>1 an</td><td>–</td><td>Vérifier l’absence de connexions desserrées, le vieillissement, l’état de l’isolation et le couple correct des connexions du variateur. Vérifier que le calibre des fusibles est correct et vérifier la continuité. Observer s’il y a des signes de fonctionnement dans un environnement difficile. Par exemple, une décoloration du boîtier de fusible peut être un signe de condensation ou de températures élevées.</td></tr>
+<tr><td>Vibration</td><td>1 an</td><td>–</td><td>Vérifier l’absence de vibrations ou de bruits anormaux provenant du variateur pour s’assurer que l’environnement est stable pour les composants électroniques.</td></tr>
+</table>
+</div>
 
 ![](_img/p0137-03.png){width=702px}
 
@@ -468,12 +481,15 @@ Pour un fonctionnement dans des conditions stressantes, Danfoss propose le servi
 
 **Tableau 56: Programme de maintenance pour les variateurs de fréquence à refroidissement par air - (suite)**
 
-|**Composant**|**Intervalle**<br>**d’inspectio**<br>**n**<sup>(1)</sup>|**Programme**<br>**d’entretien**<sup>(</sup><br>2)|**Actions de maintenance préventive**|
-|---|---|---|---|
-|Batteries|1 an|7-10 ans|Remplacer les batteries conformément aux recommandations du fabricant. Rempla-<br>cer la batterie de l’horloge temps réel de l’unité de commande tous les 7 à 10 ans.|
-|**Pièces de rechange**||||
-|Pièces de rechange|1 an|2 ans|Stocker les pièces de rechange dans leurs boîtes d’origine dans un environnement<br>sec et propre. Éviter les zones de stockage chaudes. Les condensateurs électroly-<br>tiques doivent être régénérés conformément au programme d’entretien. La régéné-<br>ration doit être effectuée par du personnel d’entretien formé. Voir 10.4.1<br>Régénéra-<br>tion des condensateurs<br>.|
-|Unités de rechange<br>et unités sto-<br>ckées pendant de<br>longues périodes<br>avant la mise en<br>service|1 an|2 ans|Inspecter visuellement le champ de vision sans démontage à la recherche de signes<br>de dommages, d’eau, d’humidité élevée, de corrosion et de poussière. Les unités de<br>rechange avec condensateurs électrolytiques montés nécessitent une régénération<br>conformément au programme d’entretien. La régénération doit être effectuée par<br>du personnel d’entretien formé. Voir10.4.1<br>Régénération des condensateurs<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Composant</strong></th><th><strong>Intervalle d’inspectio n</strong><sup>(1)</sup></th><th><strong>Programme d’entretien</strong><sup>(</sup> 2)</th><th><strong>Actions de maintenance préventive</strong></th></tr>
+<tr><td>Batteries</td><td>1 an</td><td>7-10 ans</td><td>Remplacer les batteries conformément aux recommandations du fabricant. Rempla-cer la batterie de l’horloge temps réel de l’unité de commande tous les 7 à 10 ans.</td></tr>
+<tr><td colspan="4"><strong>Pièces de rechange</strong></td></tr>
+<tr><td>Pièces de rechange</td><td>1 an</td><td>2 ans</td><td>Stocker les pièces de rechange dans leurs boîtes d’origine dans un environnement sec et propre. Éviter les zones de stockage chaudes. Les condensateurs électroly-tiques doivent être régénérés conformément au programme d’entretien. La régéné-ration doit être effectuée par du personnel d’entretien formé. Voir 10.4.1 Régénéra-tion des condensateurs.</td></tr>
+<tr><td>Unités de rechange et unités sto-ckées pendant de longues périodes avant la mise en service</td><td>1 an</td><td>2 ans</td><td>Inspecter visuellement le champ de vision sans démontage à la recherche de signes de dommages, d’eau, d’humidité élevée, de corrosion et de poussière. Les unités de rechange avec condensateurs électrolytiques montés nécessitent une régénération conformément au programme d’entretien. La régénération doit être effectuée par du personnel d’entretien formé. Voir 10.4.1 Régénération des condensateurs.</td></tr>
+</table>
+</div>
 
 _1) Défini comme le temps après la mise en service/le démarrage ou le temps écoulé depuis l’inspection précédente._
 
@@ -537,14 +553,17 @@ Si les châssis FK09-FK12 sont installés au sol, un socle dédié est nécessai
 
 **Tableau 57: Surfaces de montage des variateurs**
 
-|**Désignation du châssis**|**Armoire**|**Mur**|**Structure**|**Sol**|
-|---|---|---|---|---|
-|FA02-FA12<sup>(1)</sup>|X|–|–|–|
-|FK06-FK08|–|X|X|–|
-|FK09a, FK09c, FK10a|–|X|–|X<sup>(2)(2)</sup>|
-|FK10c, FK11, FK12|–|–|–|X|
-|FB09a, FB09c, FB10a|–|X|–|X<sup>(2)</sup>|
-|FB10c, FB11, FB12|–|–|–|X|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Désignation du châssis</strong></th><th><strong>Armoire</strong></th><th><strong>Mur</strong></th><th><strong>Structure</strong></th><th><strong>Sol</strong></th></tr>
+<tr><td>FA02-FA12<sup>(1)</sup></td><td>X</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>FK06-FK08</td><td>–</td><td>X</td><td>X</td><td>–</td></tr>
+<tr><td>FK09a, FK09c, FK10a</td><td>–</td><td>X</td><td>–</td><td>X<sup>(2)(2)</sup></td></tr>
+<tr><td>FK10c, FK11, FK12</td><td>–</td><td>–</td><td>–</td><td>X</td></tr>
+<tr><td>FB09a, FB09c, FB10a</td><td>–</td><td>X</td><td>–</td><td>X<sup>(2)</sup></td></tr>
+<tr><td>FB10c, FB11, FB12</td><td>–</td><td>–</td><td>–</td><td>X</td></tr>
+</table>
+</div>
 
 _1) Ce BDM/CDM/PDS ne fournit pas une atténuation complète des risques d’incendie. Les variateurs IP20/UL type ouvert doivent être placés à l’intérieur d’une protection supplémentaire ou dans une zone à accès restreint assurant une protection adéquate contre la propagation du feu._
 
@@ -626,22 +645,28 @@ Le variateur peut être monté dans différents sens en fonction du châssis. Le
 
 **Tableau 58: Orientations de montage et effets sur les performances des variateurs IP20/UL type ouvert (FA02-FA12)**
 
-|**Orientation**|**Autorisé pour le châssis**|**Effets sur les performances**|
-|---|---|---|
-|1 – Installation verticale|FA02-FA12|Aucun|
-|2 – Installation horizontale (tourné à 90°)|FA02-FA08|l<br>Robustesse limitée aux vibrations et<br>aux chocs<br>l<br>Montage côte à côte impossible|
-||FA09-FA12|Aucun|
-|3 – À l’envers|Non|–|
-|4 – Monté sur sa face arrière|FA02-FA08|l<br>Protection réduite à IP00<br>l<br>Robustesse limitée aux vibrations et<br>aux chocs<br>l<br>Montage côte à côte impossible|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Orientation</strong></th><th><strong>Autorisé pour le châssis</strong></th><th><strong>Effets sur les performances</strong></th></tr>
+<tr><td>1 – Installation verticale</td><td>FA02-FA12</td><td>Aucun</td></tr>
+<tr><td rowspan="2">2 – Installation horizontale (tourné à 90°)</td><td>FA02-FA08</td><td>• Robustesse limitée aux vibrations et aux chocs<br>• Montage côte à côte impossible</td></tr>
+<tr><td>FA09-FA12</td><td>Aucun</td></tr>
+<tr><td>3 – À l’envers</td><td>Non</td><td>–</td></tr>
+<tr><td>4 – Monté sur sa face arrière</td><td>FA02-FA08</td><td>• Protection réduite à IP00<br>• Robustesse limitée aux vibrations et aux chocs<br>• Montage côte à côte impossible</td></tr>
+</table>
+</div>
 
 **Tableau 59: Orientations de montage et effets sur les performances des variateurs IP21/UL type 1 et IP54/IP55/UL type 12 (FK06-FK12/FB09-FB12)**
 
-|**Orientation**|**Autorisé pour les châssis**|**Effets sur les performances**|
-|---|---|---|
-|1 – Installation verticale|FK06-FK12, FB09-FB12|Aucun|
-|2 – Installation horizontale (tourné à 90°)|Non|–|
-|3 – À l’envers|Non|–|
-|4 – Monté sur sa face arrière|FK06-FK08|l<br>Conforme uniquement à IP20/UL type<br>ouvert<br>l<br>Non protégé contre les gouttes d’eau<br>l<br>Robustesse limitée aux vibrations et<br>aux chocs<br>l<br>Montage côte à côte impossible|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Orientation</strong></th><th><strong>Autorisé pour les châssis</strong></th><th><strong>Effets sur les performances</strong></th></tr>
+<tr><td>1 – Installation verticale</td><td>FK06-FK12, FB09-FB12</td><td>Aucun</td></tr>
+<tr><td>2 – Installation horizontale (tourné à 90°)</td><td>Non</td><td>–</td></tr>
+<tr><td>3 – À l’envers</td><td>Non</td><td>–</td></tr>
+<tr><td>4 – Monté sur sa face arrière</td><td>FK06-FK08</td><td>• Conforme uniquement à IP20/UL type ouvert<br>• Non protégé contre les gouttes d’eau<br>• Robustesse limitée aux vibrations et aux chocs<br>• Montage côte à côte impossible</td></tr>
+</table>
+</div>
 
 ### 10.8.5 Fixations recommandées
 
@@ -649,53 +674,65 @@ Vérifier les tailles recommandées de vis, de boulons ou de goujons pour le mon
 
 **Tableau 60: Vis, boulons et goujons recommandés pour les châssis IP20/UL type ouvert**
 
-|**Châssis**|**Poids du variateur**<br>**[kg (lb)]**|**Taille de vis/boulon/goujon**|
-|---|---|---|
-|FA02|4,7 (10,4)|4 x M5 (3/16’’)<sup>(1)(1)</sup>|
-|FA03|5,7 (12,6)|4 x M5 (3/16’’)<sup>(1)</sup>|
-|FA04|11,6 (25,6)|4 x M6 (3/16’’)|
-|FA05|14,1 (31,1)|4 x M6 (3/16’’)|
-|FA06|26 (57)|4 x M8 (5/16’’)|
-|FA07|38 (84)|4 x M8 (5/16’’)|
-|FA08|55 (121)|4 x M8 (5/16’’)|
-|FA09|81 (179)|4 x M10 (3/8’’)|
-|FA10|127 (280)|4 x M10 (3/8’’)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Poids du variateur</strong><br><strong>[kg (lb)]</strong></th><th><strong>Taille de vis/boulon/goujon</strong></th></tr>
+<tr><td>FA02</td><td>4,7 (10,4)</td><td>4 x M5 (3/16’’)<sup>(1)(1)</sup></td></tr>
+<tr><td>FA03</td><td>5,7 (12,6)</td><td>4 x M5 (3/16’’)<sup>(1)</sup></td></tr>
+<tr><td>FA04</td><td>11,6 (25,6)</td><td>4 x M6 (3/16’’)</td></tr>
+<tr><td>FA05</td><td>14,1 (31,1)</td><td>4 x M6 (3/16’’)</td></tr>
+<tr><td>FA06</td><td>26 (57)</td><td>4 x M8 (5/16’’)</td></tr>
+<tr><td>FA07</td><td>38 (84)</td><td>4 x M8 (5/16’’)</td></tr>
+<tr><td>FA08</td><td>55 (121)</td><td>4 x M8 (5/16’’)</td></tr>
+<tr><td>FA09</td><td>81 (179)</td><td>4 x M10 (3/8’’)</td></tr>
+<tr><td>FA10</td><td>127 (280)</td><td>4 x M10 (3/8’’)</td></tr>
+</table>
+</div>
 
 <span id="page-144"></span>
 
 **Tableau 60: Vis, boulons et goujons recommandés pour les châssis IP20/UL type ouvert - (suite)**
 
-|**Châssis**|**Poids du variateur**<br>**[kg (lb)]**|**Taille de vis/boulon/goujon**|
-|---|---|---|
-|FA11|225 (496)|6 x M12 (1/2’’)|
-|FA12|298 (657)|6 x M12 (1/2’’)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Poids du variateur</strong><br><strong>[kg (lb)]</strong></th><th><strong>Taille de vis/boulon/goujon</strong></th></tr>
+<tr><td>FA11</td><td>225 (496)</td><td>6 x M12 (1/2’’)</td></tr>
+<tr><td>FA12</td><td>298 (657)</td><td>6 x M12 (1/2’’)</td></tr>
+</table>
+</div>
 
 _1) Si le site d’installation n’est pas exposé à des vibrations ou chocs, les châssis FA02-FA03 peuvent être montés avec trois vis. Pour plus d’informations, voir 10.8.6.2 Schémas de perçage_ _<u>pour châssis à montage mural (FA02-FA12).</u>_
 
 **Tableau 61: Vis, boulons et goujons recommandés pour les châssis IP21/UL type 1**
 
-|**Châssis**|**Poids du variateur**<br>**[kg (lb)]**|**Taille de vis/boulon/goujon**|
-|---|---|---|
-|FK06|28 (62)|4 x M8 (5/16’’)|
-|FK07|38 (84)|4 x M8 (5/16’’)|
-|FK08|62 (137)|4 x M8 (5/16’’)|
-|FK09a|89 (196)|4 x M10 (3/8’’)|
-|FK09c|107 (236)|4 x M10 (3/8")|
-|FK10a|139 (306)|4 x M10 (3/8’’)|
-|FK10c|178 (392)|2 x M10 (3/8") et 8 x M12 (1/2")|
-|FK11|244 (538)|9 x M12 (1/2")|
-|FK12|327 (721)|9 x M12 (1/2")|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Poids du variateur</strong><br><strong>[kg (lb)]</strong></th><th><strong>Taille de vis/boulon/goujon</strong></th></tr>
+<tr><td>FK06</td><td>28 (62)</td><td>4 x M8 (5/16’’)</td></tr>
+<tr><td>FK07</td><td>38 (84)</td><td>4 x M8 (5/16’’)</td></tr>
+<tr><td>FK08</td><td>62 (137)</td><td>4 x M8 (5/16’’)</td></tr>
+<tr><td>FK09a</td><td>89 (196)</td><td>4 x M10 (3/8’’)</td></tr>
+<tr><td>FK09c</td><td>107 (236)</td><td>4 x M10 (3/8")</td></tr>
+<tr><td>FK10a</td><td>139 (306)</td><td>4 x M10 (3/8’’)</td></tr>
+<tr><td>FK10c</td><td>178 (392)</td><td>2 x M10 (3/8") et 8 x M12 (1/2")</td></tr>
+<tr><td>FK11</td><td>244 (538)</td><td>9 x M12 (1/2")</td></tr>
+<tr><td>FK12</td><td>327 (721)</td><td>9 x M12 (1/2")</td></tr>
+</table>
+</div>
 
 **Tableau 62: Vis, boulons et goujons recommandés pour les châssis IP54/IP55/UL type 12**
 
-|**Châssis**|**Poids du variateur**<br>**[kg (lb)]**|**Taille de vis/boulon/goujon**|
-|---|---|---|
-|FB09a|89 (196)|4 x M10 (3/8’’)|
-|FB09c|107 (236)|4 x M10 (3/8")|
-|FB10a|139 (306)|4 x M10 (3/8’’)|
-|FB10c|178 (392)|2 x M10 (3/8") et 8 x M12 (1/2")|
-|FB11|244 (538)|9 x M12 (1/2")|
-|FB12|327 (721)|9 x M12 (1/2")|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Poids du variateur</strong><br><strong>[kg (lb)]</strong></th><th><strong>Taille de vis/boulon/goujon</strong></th></tr>
+<tr><td>FB09a</td><td>89 (196)</td><td>4 x M10 (3/8’’)</td></tr>
+<tr><td>FB09c</td><td>107 (236)</td><td>4 x M10 (3/8")</td></tr>
+<tr><td>FB10a</td><td>139 (306)</td><td>4 x M10 (3/8’’)</td></tr>
+<tr><td>FB10c</td><td>178 (392)</td><td>2 x M10 (3/8") et 8 x M12 (1/2")</td></tr>
+<tr><td>FB11</td><td>244 (538)</td><td>9 x M12 (1/2")</td></tr>
+<tr><td>FB12</td><td>327 (721)</td><td>9 x M12 (1/2")</td></tr>
+</table>
+</div>
 
 ### 10.8.6 Schémas de perçage
 
@@ -723,52 +760,61 @@ Pour connaître l’espace total nécessaire, se reporter aux schémas du chapit
 
 **Tableau 63: Dimensions de schémas de perçage pour châssis à montage mural (FA02-FA12)**
 
-|**Châssis**|**Schéma de**<br>**perçage**|**A [mm (po)]**|**A1 [mm**<br>**(po)]**|**A2 [mm**<br>**(po)]**|**B [mm (po)]**|**B1 [mm**<br>**(po)]**|**C [mm (po)]**|**C1 [mm**<br>**(po)]**|
-|---|---|---|---|---|---|---|---|---|
-|FA02|1|257 (10,1)|6,5 (0,26)|6,5 (0,26)|70 (2,8)|10 (0,4)|–|–|
-|FA03|1|257 (10,1)|6,5 (0,26)|6,5 (0,26)|94 (3,7)|10 (0,4)|–|–|
-|FA04|2|380 (15)|8 (0,32)|11 (0,43)|105 (4,1)|12,5 (0,5)|–|–|
-|FA05|2|380 (15)|8 (0,32)|11 (0,43)|140 (5,5)|12,5 (0,5)|–|–|
-|FA06|2|535 (21,1)|12 (0,47)|8 (0,32)|170 (6,7)|15 (0,6)|–|–|
-|FA07|2|580 (22,1)|12 (0,47)|8 (0,32)|200 (7,9)|15 (0,6)|–|–|
-|FA08|2|721 (28,4)|12 (0,47)|10 (0,39)|200 (7,9)|27,5 (1,08)|–|–|
-|FA09|3|844 (33,2)|25 (0,98)|20 (0,79)|180 (7,1)|33,1 (1,3)|200 (7,9)|25 (0,98)|
-|FA10|3|1 051 (41,4)|25 (0,98)|20 (0,79)|280 (11,0)|33 (1,3)|271 (10,7)|39,5 (1,56)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Schéma de perçage</strong></th><th><strong>A [mm (po)]</strong></th><th><strong>A1 [mm (po)]</strong></th><th><strong>A2 [mm (po)]</strong></th><th><strong>B [mm (po)]</strong></th><th><strong>B1 [mm (po)]</strong></th><th><strong>C [mm (po)]</strong></th><th><strong>C1 [mm (po)]</strong></th></tr>
+<tr><td>FA02</td><td>1</td><td>257 (10,1)</td><td>6,5 (0,26)</td><td>6,5 (0,26)</td><td>70 (2,8)</td><td>10 (0,4)</td><td>–</td><td>–</td></tr>
+<tr><td>FA03</td><td>1</td><td>257 (10,1)</td><td>6,5 (0,26)</td><td>6,5 (0,26)</td><td>94 (3,7)</td><td>10 (0,4)</td><td>–</td><td>–</td></tr>
+<tr><td>FA04</td><td>2</td><td>380 (15)</td><td>8 (0,32)</td><td>11 (0,43)</td><td>105 (4,1)</td><td>12,5 (0,5)</td><td>–</td><td>–</td></tr>
+<tr><td>FA05</td><td>2</td><td>380 (15)</td><td>8 (0,32)</td><td>11 (0,43)</td><td>140 (5,5)</td><td>12,5 (0,5)</td><td>–</td><td>–</td></tr>
+<tr><td>FA06</td><td>2</td><td>535 (21,1)</td><td>12 (0,47)</td><td>8 (0,32)</td><td>170 (6,7)</td><td>15 (0,6)</td><td>–</td><td>–</td></tr>
+<tr><td>FA07</td><td>2</td><td>580 (22,1)</td><td>12 (0,47)</td><td>8 (0,32)</td><td>200 (7,9)</td><td>15 (0,6)</td><td>–</td><td>–</td></tr>
+<tr><td>FA08</td><td>2</td><td>721 (28,4)</td><td>12 (0,47)</td><td>10 (0,39)</td><td>200 (7,9)</td><td>27,5 (1,08)</td><td>–</td><td>–</td></tr>
+<tr><td>FA09</td><td>3</td><td>844 (33,2)</td><td>25 (0,98)</td><td>20 (0,79)</td><td>180 (7,1)</td><td>33,1 (1,3)</td><td>200 (7,9)</td><td>25 (0,98)</td></tr>
+<tr><td>FA10</td><td>3</td><td>1 051 (41,4)</td><td>25 (0,98)</td><td>20 (0,79)</td><td>280 (11,0)</td><td>33 (1,3)</td><td>271 (10,7)</td><td>39,5 (1,56)</td></tr>
+</table>
+</div>
 
 <span id="page-146"></span>
 
 **Tableau 63: Dimensions de schémas de perçage pour châssis à montage mural (FA02-FA12) - (suite)**
 
-|**Châssis**|**Schéma de**|**A [mm (po)]**|**A1 [mm**|**A2 [mm**|**B [mm (po)]**|**B1 [mm**|**C [mm (po)]**|**C1 [mm**|
-|---|---|---|---|---|---|---|---|---|
-||**perçage**||**(po)]**|**(po)]**||**(po)]**||**(po)]**|
-|FA11|4|1 545 (60,8)|17,6 (0,69)|15 (0,59)|412 (16,2)|45,6 (1,8)|430 (16,9)|38,5 (1,52)|
-|FA12|4|1 545 (60,8)|17,6 (0,69)|15 (0,59)|508 (20,0)|45,6 (1,8)|526 (20,7)|38,5 (1,52)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Schéma de perçage</strong></th><th><strong>A [mm (po)]</strong></th><th><strong>A1 [mm (po)]</strong></th><th><strong>A2 [mm (po)]</strong></th><th><strong>B [mm (po)]</strong></th><th><strong>B1 [mm (po)]</strong></th><th><strong>C [mm (po)]</strong></th><th><strong>C1 [mm (po)]</strong></th></tr>
+<tr><td>FA11</td><td>4</td><td>1 545 (60,8)</td><td>17,6 (0,69)</td><td>15 (0,59)</td><td>412 (16,2)</td><td>45,6 (1,8)</td><td>430 (16,9)</td><td>38,5 (1,52)</td></tr>
+<tr><td>FA12</td><td>4</td><td>1 545 (60,8)</td><td>17,6 (0,69)</td><td>15 (0,59)</td><td>508 (20,0)</td><td>45,6 (1,8)</td><td>526 (20,7)</td><td>38,5 (1,52)</td></tr>
+</table>
+</div>
 
 #### 10.8.6.3 Schémas de perçage pour châssis à montage mural (FB09-FB10a)
 
 **Tableau 64: Dimensions de schémas de perçage pour châssis à montage mural (FB09-FB10a)**
 
-|**Châssis**|**Schéma de**|**A [mm (po)]**|**A1 [mm**|**A2 [mm**|**B [mm (po)]**|**B1 [mm**|**C [mm (po)]**|**C1 [mm**|
-|---|---|---|---|---|---|---|---|---|
-||**perçage**||**(po)]**|**(po)]**||**(po)]**||**(po)]**|
-|FB09a|3|944 (37,2)|25 (0,98)|20 (0,79)|180 (7,1)|33,1 (1,3)|200 (7,9)|63,5 (2,5)|
-|FB09c|3|1 380 (54,3)|25 (0,98)|18,7 (0,74)|180 (7,1)|33,1 (1,3)|200 (7,9)|62,5 (2,5)|
-|FB10a|3|1 176 (46,3)|25 (0,98)|24,5 (0,96)|280 (11)|33,1 (1,3)|271 (10,7)|74,5 (2,93)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Schéma de perçage</strong></th><th><strong>A [mm (po)]</strong></th><th><strong>A1 [mm (po)]</strong></th><th><strong>A2 [mm (po)]</strong></th><th><strong>B [mm (po)]</strong></th><th><strong>B1 [mm (po)]</strong></th><th><strong>C [mm (po)]</strong></th><th><strong>C1 [mm (po)]</strong></th></tr>
+<tr><td>FB09a</td><td>3</td><td>944 (37,2)</td><td>25 (0,98)</td><td>20 (0,79)</td><td>180 (7,1)</td><td>33,1 (1,3)</td><td>200 (7,9)</td><td>63,5 (2,5)</td></tr>
+<tr><td>FB09c</td><td>3</td><td>1 380 (54,3)</td><td>25 (0,98)</td><td>18,7 (0,74)</td><td>180 (7,1)</td><td>33,1 (1,3)</td><td>200 (7,9)</td><td>62,5 (2,5)</td></tr>
+<tr><td>FB10a</td><td>3</td><td>1 176 (46,3)</td><td>25 (0,98)</td><td>24,5 (0,96)</td><td>280 (11)</td><td>33,1 (1,3)</td><td>271 (10,7)</td><td>74,5 (2,93)</td></tr>
+</table>
+</div>
 
 #### 10.8.6.4 Schémas de perçage pour châssis à montage mural (FK06-FK09, FK10a)
 
 **Tableau 65: Dimensions de schémas de perçage pour châssis à montage mural (FK06-FK09, FK10a)**
 
-|**Châssis**|**Schéma de**|**A [mm (po)]**|**A1 [mm**|**A2 [mm**|**B [mm (po)]**|**B1 [mm**|**C [mm (po)]**|**C1 [mm**|
-|---|---|---|---|---|---|---|---|---|
-||**perçage**||**(po)]**|**(po)]**||**(po)]**||**(po)]**|
-|FK06|2|535 (21,1)|12 (0,47)|8 (0,32)|170 (6,69)|19,5 (0,77)|–|–|
-|FK07|2|580 (22,8)|12 (0,47)|8 (0,32)|200 (7,9)|19,5 (0,77)|–|–|
-|FK08|2|721 (28,4)|12 (0,47)|10 (0,39)|200 (7,9)|33,5 (1,3)|–|–|
-|FK09a|3|944 (37,2)|25 (0,98)|20 (0,79)|180 (7,1)|33,1 (1,3)|200 (7,9)|63,5 (2,5)|
-|FK09c|3|1 380 (54,3)|25 (0,98)|18,7 (0,74)|180 (7,1)|33,1 (1,3)|200 (7,9)|62,5 (2,5)|
-|FK10a|3|1 176 (46,3)|25 (0,98)|24,5 (0,96)|280 (11)|33,1 (1,3)|271 (10,7)|74,5 (2,93)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>Schéma de perçage</strong></th><th><strong>A [mm (po)]</strong></th><th><strong>A1 [mm (po)]</strong></th><th><strong>A2 [mm (po)]</strong></th><th><strong>B [mm (po)]</strong></th><th><strong>B1 [mm (po)]</strong></th><th><strong>C [mm (po)]</strong></th><th><strong>C1 [mm (po)]</strong></th></tr>
+<tr><td>FK06</td><td>2</td><td>535 (21,1)</td><td>12 (0,47)</td><td>8 (0,32)</td><td>170 (6,69)</td><td>19,5 (0,77)</td><td>–</td><td>–</td></tr>
+<tr><td>FK07</td><td>2</td><td>580 (22,8)</td><td>12 (0,47)</td><td>8 (0,32)</td><td>200 (7,9)</td><td>19,5 (0,77)</td><td>–</td><td>–</td></tr>
+<tr><td>FK08</td><td>2</td><td>721 (28,4)</td><td>12 (0,47)</td><td>10 (0,39)</td><td>200 (7,9)</td><td>33,5 (1,3)</td><td>–</td><td>–</td></tr>
+<tr><td>FK09a</td><td>3</td><td>944 (37,2)</td><td>25 (0,98)</td><td>20 (0,79)</td><td>180 (7,1)</td><td>33,1 (1,3)</td><td>200 (7,9)</td><td>63,5 (2,5)</td></tr>
+<tr><td>FK09c</td><td>3</td><td>1 380 (54,3)</td><td>25 (0,98)</td><td>18,7 (0,74)</td><td>180 (7,1)</td><td>33,1 (1,3)</td><td>200 (7,9)</td><td>62,5 (2,5)</td></tr>
+<tr><td>FK10a</td><td>3</td><td>1 176 (46,3)</td><td>25 (0,98)</td><td>24,5 (0,96)</td><td>280 (11)</td><td>33,1 (1,3)</td><td>271 (10,7)</td><td>74,5 (2,93)</td></tr>
+</table>
+</div>
 
 #### 10.8.6.5 Schémas de perçage pour châssis autonomes (FK10c/FB10c, FK11/FB11, FK12/FB12)
 
@@ -822,19 +868,22 @@ Tous les variateurs sont refroidis par un débit d’air pulsé. Pour assurer un
 
 **Tableau 66: Dégagements pour le refroidissement pour les châssis IP20/UL type ouvert**
 
-|**Châssis**|**A [mm (po)]**|**B [mm (po)]**<sup>(1)</sup>|**C [mm (po)]**|
-|---|---|---|---|
-|FA02|100 (3,9)|100 (3,9)|0 (0)|
-|FA03|100 (3,9)|100 (3,9)|0 (0)|
-|FA04|100 (3,9)|100 (3,9)|0 (0)|
-|FA05|100 (3,9)|100 (3,9)|0 (0)|
-|FA06|200 (7,9)|200 (7,9)|0 (0)|
-|FA07|200 (7,9)|200 (7,9)|0 (0)|
-|FA08|200 (7,9)|200 (7,9)|0 (0)|
-|FA09|225 (8,9)|225 (8,9)|0 (0)|
-|FA10|225 (8,9)|225 (8,9)|0 (0)|
-|FA11|225 (8,9)|225 (8,9)|0 (0)|
-|FA12|225 (8,9)|225 (8,9)|0 (0)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>A [mm (po)]</strong></th><th><strong>B [mm (po)]</strong><sup>(1)</sup></th><th><strong>C [mm (po)]</strong></th></tr>
+<tr><td>FA02</td><td>100 (3,9)</td><td>100 (3,9)</td><td>0 (0)</td></tr>
+<tr><td>FA03</td><td>100 (3,9)</td><td>100 (3,9)</td><td>0 (0)</td></tr>
+<tr><td>FA04</td><td>100 (3,9)</td><td>100 (3,9)</td><td>0 (0)</td></tr>
+<tr><td>FA05</td><td>100 (3,9)</td><td>100 (3,9)</td><td>0 (0)</td></tr>
+<tr><td>FA06</td><td>200 (7,9)</td><td>200 (7,9)</td><td>0 (0)</td></tr>
+<tr><td>FA07</td><td>200 (7,9)</td><td>200 (7,9)</td><td>0 (0)</td></tr>
+<tr><td>FA08</td><td>200 (7,9)</td><td>200 (7,9)</td><td>0 (0)</td></tr>
+<tr><td>FA09</td><td>225 (8,9)</td><td>225 (8,9)</td><td>0 (0)</td></tr>
+<tr><td>FA10</td><td>225 (8,9)</td><td>225 (8,9)</td><td>0 (0)</td></tr>
+<tr><td>FA11</td><td>225 (8,9)</td><td>225 (8,9)</td><td>0 (0)</td></tr>
+<tr><td>FA12</td><td>225 (8,9)</td><td>225 (8,9)</td><td>0 (0)</td></tr>
+</table>
+</div>
 
 _1) La distance n’inclut pas la plaque CEM._
 
@@ -842,28 +891,34 @@ _1) La distance n’inclut pas la plaque CEM._
 
 **Tableau 67: Dégagements pour le refroidissement pour les châssis IP21/UL type 1**
 
-|**Châssis**|**A [mm (po)]**|**B [mm (po)]**<sup>(1)</sup>|**C [mm (po)]**|
-|---|---|---|---|
-|FK06|200 (7,9)|200 (7,9)|0 (0)|
-|FK07|200 (7,9)|200 (7,9)|0 (0)|
-|FK08|200 (7,9)|200 (7,9)|0 (0)|
-|FK09|225 (8,9)|225 (8,9)|–|
-|FK10a|225 (8,9)|225 (8,9)|–|
-|FK10c|225 (8,9)|–|–|
-|FK11|225 (8,9)|–|0 (0)|
-|FK12|225 (8,9)|–|0 (0)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>A [mm (po)]</strong></th><th><strong>B [mm (po)]</strong><sup>(1)</sup></th><th><strong>C [mm (po)]</strong></th></tr>
+<tr><td>FK06</td><td>200 (7,9)</td><td>200 (7,9)</td><td>0 (0)</td></tr>
+<tr><td>FK07</td><td>200 (7,9)</td><td>200 (7,9)</td><td>0 (0)</td></tr>
+<tr><td>FK08</td><td>200 (7,9)</td><td>200 (7,9)</td><td>0 (0)</td></tr>
+<tr><td>FK09</td><td>225 (8,9)</td><td>225 (8,9)</td><td>–</td></tr>
+<tr><td>FK10a</td><td>225 (8,9)</td><td>225 (8,9)</td><td>–</td></tr>
+<tr><td>FK10c</td><td>225 (8,9)</td><td>–</td><td>–</td></tr>
+<tr><td>FK11</td><td>225 (8,9)</td><td>–</td><td>0 (0)</td></tr>
+<tr><td>FK12</td><td>225 (8,9)</td><td>–</td><td>0 (0)</td></tr>
+</table>
+</div>
 
 _1) La distance n’inclut pas la plaque CEM._
 
 **Tableau 68: Dégagements pour le refroidissement pour les châssis IP54/IP55/UL type 12**
 
-|**Châssis**|**A [mm (po)]**|**B [mm (po)]**<sup>(1)</sup>|**C [mm (po)]**|
-|---|---|---|---|
-|FB09|225 (8,9)|225 (8,9)|–|
-|FB10a|225 (8,9)|225 (8,9)|–|
-|FB10c|225 (8,9)|–|–|
-|FB11|225 (8,9)|–|0 (0)|
-|FB12|225 (8,9)|–|0 (0)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Châssis</strong></th><th><strong>A [mm (po)]</strong></th><th><strong>B [mm (po)]</strong><sup>(1)</sup></th><th><strong>C [mm (po)]</strong></th></tr>
+<tr><td>FB09</td><td>225 (8,9)</td><td>225 (8,9)</td><td>–</td></tr>
+<tr><td>FB10a</td><td>225 (8,9)</td><td>225 (8,9)</td><td>–</td></tr>
+<tr><td>FB10c</td><td>225 (8,9)</td><td>–</td><td>–</td></tr>
+<tr><td>FB11</td><td>225 (8,9)</td><td>–</td><td>0 (0)</td></tr>
+<tr><td>FB12</td><td>225 (8,9)</td><td>–</td><td>0 (0)</td></tr>
+</table>
+</div>
 
 _1) La distance n’inclut pas la plaque CEM._
 
@@ -907,20 +962,23 @@ Les recommandations générales comprennent :
 
 **Tableau 69: Dégagements pour l’accès pour entretien**
 
-|**Châssis**|**Espace recommandé pour l’a**|**ccès**||
-|---|---|---|---|
-||**Au-dessus (A) [mm (po)]**|**En dessous (B) [mm (po)]**|**Avant (C) [mm (po)]**|
-|FA02|200 (7,9)<sup>(2)(2)</sup>|200 (7,9)<sup>(2)</sup>|100 (3,9)|
-|FA03|200 (7,9)<sup>(2)</sup>|200 (7,9)<sup>(2)</sup>|100 (3,9)|
-|FA04|200 (7,9)<sup>(2)</sup>|200 (7,9)<sup>(2)</sup>|100 (3,9)|
-|FA05|200 (7,9)<sup>(2)</sup>|200 (7,9)<sup>(2)</sup>|100 (3,9)|
-|Fx06|200 (7,9)|200 (7,9)|400 (15,7)<sup>(3)(3)</sup>|
-|Fx07|200 (7,9)|200 (7,9)|400 (15,7)<sup>(3)</sup>|
-|Fx08|250 (9,8)|300 (11,8)|400 (15,7)<sup>(3)</sup>|
-|Fx09|225 (8,8)|225 (8,8)|400 (15,7)<sup>(4)(4)</sup>|
-|Fx10|225 (8,8)|225 (8,8)|600 (23,6)<sup>(4)</sup>|
-|Fx11|225 (8,8)|225 (8,8)|800 (31,5)<sup>(4)</sup>|
-|Fx12|225 (8,8)|225 (8,8)|800 (31,5)<sup>(4)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Châssis</strong></th><th colspan="3"><strong>Espace recommandé pour l’accès</strong></th></tr>
+<tr><td><strong>Au-dessus (A) [mm (po)]</strong></td><td><strong>En dessous (B) [mm (po)]</strong></td><td><strong>Avant (C) [mm (po)]</strong></td></tr>
+<tr><td>FA02</td><td>200 (7,9)<sup>(2)(2)</sup></td><td>200 (7,9)<sup>(2)</sup></td><td>100 (3,9)</td></tr>
+<tr><td>FA03</td><td>200 (7,9)<sup>(2)</sup></td><td>200 (7,9)<sup>(2)</sup></td><td>100 (3,9)</td></tr>
+<tr><td>FA04</td><td>200 (7,9)<sup>(2)</sup></td><td>200 (7,9)<sup>(2)</sup></td><td>100 (3,9)</td></tr>
+<tr><td>FA05</td><td>200 (7,9)<sup>(2)</sup></td><td>200 (7,9)<sup>(2)</sup></td><td>100 (3,9)</td></tr>
+<tr><td>Fx06</td><td>200 (7,9)</td><td>200 (7,9)</td><td>400 (15,7)<sup>(3)(3)</sup></td></tr>
+<tr><td>Fx07</td><td>200 (7,9)</td><td>200 (7,9)</td><td>400 (15,7)<sup>(3)</sup></td></tr>
+<tr><td>Fx08</td><td>250 (9,8)</td><td>300 (11,8)</td><td>400 (15,7)<sup>(3)</sup></td></tr>
+<tr><td>Fx09</td><td>225 (8,8)</td><td>225 (8,8)</td><td>400 (15,7)<sup>(4)(4)</sup></td></tr>
+<tr><td>Fx10</td><td>225 (8,8)</td><td>225 (8,8)</td><td>600 (23,6)<sup>(4)</sup></td></tr>
+<tr><td>Fx11</td><td>225 (8,8)</td><td>225 (8,8)</td><td>800 (31,5)<sup>(4)</sup></td></tr>
+<tr><td>Fx12</td><td>225 (8,8)</td><td>225 (8,8)</td><td>800 (31,5)<sup>(4)</sup></td></tr>
+</table>
+</div>
 
 _1) Lorsque l’on fait référence à toute la série au lieu d’une variante spécifique, Fx est utilisé. Par exemple, lorsque l’on décrit FA02 et FK02 comme une série, on utilise Fx02._
 

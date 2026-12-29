@@ -90,13 +90,16 @@ When using line topology, take precautions to avoid timeout in the PLC when more
 
 **Table 3: Minimum Update Time**
 
-|**Number of drives connected in series**|**Minimum update time [ms]**|
-|---|---|
-|<8|2|
-|8–16|4|
-|16–32|8|
-|33–50|16|
-|>50|Not recommended|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Number of drives connected in series</strong></th><th><strong>Minimum update time [ms]</strong></th></tr>
+<tr><td>&lt;8</td><td>2</td></tr>
+<tr><td>8–16</td><td>4</td></tr>
+<tr><td>16–32</td><td>8</td></tr>
+<tr><td>33–50</td><td>16</td></tr>
+<tr><td>&gt;50</td><td>Not recommended</td></tr>
+</table>
+</div>
 
 <span id="page-13"></span>
 
@@ -270,12 +273,15 @@ Ensure that the project is online on the controller.
 
 **Table 4: Default Value of Functions**
 
-|**Function**|**Description**|**Default value**|
-|---|---|---|
-|Supervisor precedence|It is possible to configure a supervisor precedence number for<br>each device configured as a ring supervisor. The highest possible<br>precedence value is 255. When multiple nodes are enabled as su-<br>pervisor, the node with the highest precedence value is assigned<br>as the active ring supervisor. The other nodes automatically be-<br>come backup supervisor.<br>l<br>Configure at least 1 backup supervisor.<br>l<br>Set the wanted active ring supervisor with a relatively high<br>supervisor-precedence value compared to the backup nodes.<br>l<br>Track the supervisor-precedence value of the network.<br>If multiple supervisors are configured with the same precedence<br>value, the node with the highest MAC address becomes the active<br>supervisor. The factory setting value for all supervisor-capable de-<br>vices is 0.|0|
-|Beacon interval|The frequency of the active ring supervisor sending a beacon<br>frame through both of its Ethernet ports. The parameter is user-<br>configurable for any time from 200–100000 µs.|400 µs|
-|Beacon timeout|The beacon timeout is the time that nodes wait before timing out<br>the reception of beacon frames and taking appropriate action. Su-<br>pervisors support a range of 400–500000 µs.|1960 µs|
-|Ring protocol VLAN|Reserved for future use.|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Description</strong></th><th><strong>Default value</strong></th></tr>
+<tr><td>Supervisor precedence</td><td>It is possible to configure a supervisor precedence number for each device configured as a ring supervisor. The highest possible precedence value is 255. When multiple nodes are enabled as su-pervisor, the node with the highest precedence value is assigned as the active ring supervisor. The other nodes automatically be-come backup supervisor.<br>• Configure at least 1 backup supervisor.<br>• Set the wanted active ring supervisor with a relatively high supervisor-precedence value compared to the backup nodes.<br>• Track the supervisor-precedence value of the network.<br>If multiple supervisors are configured with the same precedence value, the node with the highest MAC address becomes the active supervisor. The factory setting value for all supervisor-capable de-vices is 0.</td><td>0</td></tr>
+<tr><td>Beacon interval</td><td>The frequency of the active ring supervisor sending a beacon frame through both of its Ethernet ports. The parameter is user-configurable for any time from 200–100000 µs.</td><td>400 µs</td></tr>
+<tr><td>Beacon timeout</td><td>The beacon timeout is the time that nodes wait before timing out the reception of beacon frames and taking appropriate action. Su-pervisors support a range of 400–500000 µs.</td><td>1960 µs</td></tr>
+<tr><td>Ring protocol VLAN</td><td>Reserved for future use.</td><td>0</td></tr>
+</table>
+</div>
 
 ##### 3.5.4.6.3 Setting Up with RSLinx Classic Application
 
@@ -313,11 +319,14 @@ Verify the configuration and overall DLR network status in either Logix Designer
 
 **Table 5: Network Status**
 
-|**Network topology**|**Status**|
-|---|---|
-|Linear/star|There is 1 supervisor configured for the network,|
-|Ring|There is at least 1 node configured as supervisor.|
-|Normal|There are no faults on the network.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Network topology</strong></th><th><strong>Status</strong></th></tr>
+<tr><td>Linear/star</td><td>There is 1 supervisor configured for the network,</td></tr>
+<tr><td>Ring</td><td>There is at least 1 node configured as supervisor.</td></tr>
+<tr><td>Normal</td><td>There are no faults on the network.</td></tr>
+</table>
+</div>
 
 1. Access the properties of the supervisor node.
 
@@ -409,12 +418,15 @@ See <u>Table 6 for an explanation of the configuration and status information in
 
 **Table 6: CIP Class 0x47 DLR Object**
 
-|**Attribute**|**Name**|**Description**|
-|---|---|---|
-|1|Network topology|The network topology readout attribute is used for diagnosis of a<br>faulty or misconfigured ring.|
-|2|Network status|The network status readout attribute is used for diagnosis of a<br>faulty or misconfigured ring.|
-|10|Active supervisor address|This attribute is used for identifying the active ring supervisor. A<br>value of 0 means that no supervisor has been identified since the<br>last power-up.|
-|12|Capability flags|Capability flags are used by the ring supervisor and monitoring<br>devices to configure and use the DLR capable node correctly.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Attribute</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Network topology</td><td>The network topology readout attribute is used for diagnosis of a faulty or misconfigured ring.</td></tr>
+<tr><td>2</td><td>Network status</td><td>The network status readout attribute is used for diagnosis of a faulty or misconfigured ring.</td></tr>
+<tr><td>10</td><td>Active supervisor address</td><td>This attribute is used for identifying the active ring supervisor. A value of 0 means that no supervisor has been identified since the last power-up.</td></tr>
+<tr><td>12</td><td>Capability flags</td><td>Capability flags are used by the ring supervisor and monitoring devices to configure and use the DLR capable node correctly.</td></tr>
+</table>
+</div>
 
 ### 3.5.5 Ring/Redundant Line Topology
 
@@ -452,12 +464,15 @@ IMPORTANT: For ring/redundant topology, ensure that the redundancy manager switc
 
 **Table 7: Connector Signals**
 
-|**Signal**|**M12 PIN#**|**RJ45**|
-|---|---|---|
-|RX +|1|1|
-|TX +|2|3|
-|RX -|3|2|
-|TX -|4|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Signal</strong></th><th><strong>M12 PIN#</strong></th><th><strong>RJ45</strong></th></tr>
+<tr><td>RX +</td><td>1</td><td>1</td></tr>
+<tr><td>TX +</td><td>2</td><td>3</td></tr>
+<tr><td>RX -</td><td>3</td><td>2</td></tr>
+<tr><td>TX -</td><td>4</td><td>4</td></tr>
+</table>
+</div>
 
 1. Check whether the fieldbus option is already mounted in the drive. If the option is already mounted, go to step 6.
 

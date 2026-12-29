@@ -20,62 +20,74 @@ The packaging dimensions and weight depend on the frame. The weight given in the
 
 **Table 54: Package Dimensions for IP20/UL Open Type Frames**
 
-|**Frame**|**Height [mm (in)]**|**Width [mm (in)]**|**Depth [mm (in)]**|**Weight [kg (lb)]**|**Packaging concept**|
-|---|---|---|---|---|---|
-|FA02a|196 (7.76)|320 (12.6)|330 (13)|5.25 (11.6)|A|
-|FA02b|196 (7.76)|320 (12.6)|330 (13)|5.5 (12.1)|A|
-|FA03a|220 (8.66)|320 (12.6)|330 (13)|6.15 (13.6)|A|
-|FA03b|220 (8.66)|320 [12.6)|330 (13)|6.45 (14.2)|A|
-|FA04a|291 (11.5)|394 (15.5)|544 (21.4)|12.6 (27.8)|A|
-|FA04b|291 (11.5)|394 (15.5)|544 (21.4)|12.8 (28.2)|A|
-|FA05a|326 (12.8)|394 (15.5)|544 (21.4)|15.1 (33.2)|A|
-|FA05b|326 (12.8)|394 (15.5)|544 (21.4)|15.6 (34.3)|A|
-|FA06|271 (10.67)|434 (17.09)|731 (28.8)|26 (57)|B|
-|FA07|294 (11.6)|471 (18.53)|801 (31.5)|38 (84)|B|
-|FA08|492 (19.4)|382 (15.04)|1048 (41.3)|62 (137)|B|
-|FA09|559 (22)|991 (39)|457 (18)|94 (208)|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Height [mm (in)]</strong></th><th><strong>Width [mm (in)]</strong></th><th><strong>Depth [mm (in)]</strong></th><th><strong>Weight [kg (lb)]</strong></th><th><strong>Packaging concept</strong></th></tr>
+<tr><td>FA02a</td><td>196 (7.76)</td><td>320 (12.6)</td><td>330 (13)</td><td>5.25 (11.6)</td><td>A</td></tr>
+<tr><td>FA02b</td><td>196 (7.76)</td><td>320 (12.6)</td><td>330 (13)</td><td>5.5 (12.1)</td><td>A</td></tr>
+<tr><td>FA03a</td><td>220 (8.66)</td><td>320 (12.6)</td><td>330 (13)</td><td>6.15 (13.6)</td><td>A</td></tr>
+<tr><td>FA03b</td><td>220 (8.66)</td><td>320 [12.6)</td><td>330 (13)</td><td>6.45 (14.2)</td><td>A</td></tr>
+<tr><td>FA04a</td><td>291 (11.5)</td><td>394 (15.5)</td><td>544 (21.4)</td><td>12.6 (27.8)</td><td>A</td></tr>
+<tr><td>FA04b</td><td>291 (11.5)</td><td>394 (15.5)</td><td>544 (21.4)</td><td>12.8 (28.2)</td><td>A</td></tr>
+<tr><td>FA05a</td><td>326 (12.8)</td><td>394 (15.5)</td><td>544 (21.4)</td><td>15.1 (33.2)</td><td>A</td></tr>
+<tr><td>FA05b</td><td>326 (12.8)</td><td>394 (15.5)</td><td>544 (21.4)</td><td>15.6 (34.3)</td><td>A</td></tr>
+<tr><td>FA06</td><td>271 (10.67)</td><td>434 (17.09)</td><td>731 (28.8)</td><td>26 (57)</td><td>B</td></tr>
+<tr><td>FA07</td><td>294 (11.6)</td><td>471 (18.53)</td><td>801 (31.5)</td><td>38 (84)</td><td>B</td></tr>
+<tr><td>FA08</td><td>492 (19.4)</td><td>382 (15.04)</td><td>1048 (41.3)</td><td>62 (137)</td><td>B</td></tr>
+<tr><td>FA09</td><td>559 (22)</td><td>991 (39)</td><td>457 (18)</td><td>94 (208)</td><td>C</td></tr>
+</table>
+</div>
 
 <span id="page-78"></span>
 
 **Table 54: Package Dimensions for IP20/UL Open Type Frames -** (continued)
 
-|**Frame**|**Height [mm (in)]**|**Width [mm (in)]**|**Depth [mm (in)]**|**Weight [kg (lb)]**|**Packaging concept**|
-|---|---|---|---|---|---|
-|FA10|559 (22)|1194 (47)|546 (21.5)|143 (315)|C|
-|FA10b|559 (22)|1397 (55)|660 (26)|174 (384)|C|
-|FA11|757 (29.8)|1760 (69.3)|793 (31.2)|281 (620)|C|
-|FA12|757 (29.8)|1760 (69.3)|793 (31.2)|357 (787)|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Height [mm (in)]</strong></th><th><strong>Width [mm (in)]</strong></th><th><strong>Depth [mm (in)]</strong></th><th><strong>Weight [kg (lb)]</strong></th><th><strong>Packaging concept</strong></th></tr>
+<tr><td>FA10</td><td>559 (22)</td><td>1194 (47)</td><td>546 (21.5)</td><td>143 (315)</td><td>C</td></tr>
+<tr><td>FA10b</td><td>559 (22)</td><td>1397 (55)</td><td>660 (26)</td><td>174 (384)</td><td>C</td></tr>
+<tr><td>FA11</td><td>757 (29.8)</td><td>1760 (69.3)</td><td>793 (31.2)</td><td>281 (620)</td><td>C</td></tr>
+<tr><td>FA12</td><td>757 (29.8)</td><td>1760 (69.3)</td><td>793 (31.2)</td><td>357 (787)</td><td>C</td></tr>
+</table>
+</div>
 
 **Table 55: Package Dimensions for IP21/UL Type 1 Frames**
 
-|**Frame**|**Height [mm (in)]**|**Width [mm (in)]**|**Depth [mm (in)]**|**Weight [kg (lb)]**|**Packaging concept**|
-|---|---|---|---|---|---|
-|FK03|292 (11.5)|548 (21.6)|248 (9.8)|10.8 (23.8)|A|
-|FK05|328 (12.9)|654 (25.7)|289 (11.4)|17 (37.5)|A|
-|FK06|271 (10.67)|434 (17.09)|731 (28.8)|28 (61)|B|
-|FK07|294 (11.6)|471 (18.53)|801 (31.5)|38 (84)|B|
-|FK08|492 (19.4)|382 (15.04)|1048 (41.3)|70 (154)|B|
-|FK09a|559 (22)|1168 (46)|457 (18)|104 (229)|C|
-|FK09c|533 (21)|1829 (72)|559 (22)|128 (282)|D|
-|FK10a|559 (22)|1397 (55)|559 (22)|158 (348)|C|
-|FK10b|559 (22)|1397 (55)|661 (26)|177 (390)|C|
-|FK10c|559 (22)|2388 (94)|610 (24)|208 (458)|D|
-|FK11|767 (30.2)|2191 (86.3)|871 (34.3)|294 (648)|C|
-|FK12|767 (30.2)|2191 (86.3)|871 (34.3)|380 (838)|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Height [mm (in)]</strong></th><th><strong>Width [mm (in)]</strong></th><th><strong>Depth [mm (in)]</strong></th><th><strong>Weight [kg (lb)]</strong></th><th><strong>Packaging concept</strong></th></tr>
+<tr><td>FK03</td><td>292 (11.5)</td><td>548 (21.6)</td><td>248 (9.8)</td><td>10.8 (23.8)</td><td>A</td></tr>
+<tr><td>FK05</td><td>328 (12.9)</td><td>654 (25.7)</td><td>289 (11.4)</td><td>17 (37.5)</td><td>A</td></tr>
+<tr><td>FK06</td><td>271 (10.67)</td><td>434 (17.09)</td><td>731 (28.8)</td><td>28 (61)</td><td>B</td></tr>
+<tr><td>FK07</td><td>294 (11.6)</td><td>471 (18.53)</td><td>801 (31.5)</td><td>38 (84)</td><td>B</td></tr>
+<tr><td>FK08</td><td>492 (19.4)</td><td>382 (15.04)</td><td>1048 (41.3)</td><td>70 (154)</td><td>B</td></tr>
+<tr><td>FK09a</td><td>559 (22)</td><td>1168 (46)</td><td>457 (18)</td><td>104 (229)</td><td>C</td></tr>
+<tr><td>FK09c</td><td>533 (21)</td><td>1829 (72)</td><td>559 (22)</td><td>128 (282)</td><td>D</td></tr>
+<tr><td>FK10a</td><td>559 (22)</td><td>1397 (55)</td><td>559 (22)</td><td>158 (348)</td><td>C</td></tr>
+<tr><td>FK10b</td><td>559 (22)</td><td>1397 (55)</td><td>661 (26)</td><td>177 (390)</td><td>C</td></tr>
+<tr><td>FK10c</td><td>559 (22)</td><td>2388 (94)</td><td>610 (24)</td><td>208 (458)</td><td>D</td></tr>
+<tr><td>FK11</td><td>767 (30.2)</td><td>2191 (86.3)</td><td>871 (34.3)</td><td>294 (648)</td><td>C</td></tr>
+<tr><td>FK12</td><td>767 (30.2)</td><td>2191 (86.3)</td><td>871 (34.3)</td><td>380 (838)</td><td>C</td></tr>
+</table>
+</div>
 
 **Table 56: Package Dimensions for IP54/IP55/UL Type 12 Frames**
 
-|**Frame**|**Height [mm (in)]**|**Width [mm (in)]**|**Depth [mm (in)]**|**Weight [kg (lb)]**|**Packaging concept**|
-|---|---|---|---|---|---|
-|FB03|292 (11.5)|548 (21.6)|248 (9.8)|10.8 (23.8)|A|
-|FB05|328 (12.9)|654 (25.7)|289 (11.4)|17 (37.5)|A|
-|FB06|271 (10.67)|434 (17.09)|731 (28.8)|28 (61)|B|
-|FB07|294 (11.6)|471 (18.53)|801 (31.5)|38 (84)|B|
-|FB08|492 (19.4)|382 (15.04)|1048 (41.3)|70 (154)|B|
-|FB09a|559 (22)|1168 (46)|457 (18)|104 (229)|C|
-|FB09c|533 (21)|1829 (72)|559 (22)|128 (282)|D|
-|FB10a|559 (22)|1397 (55)|559 (22)|158 (348)|C|
-|FB10b|559 (22)|1397 (55)|660 (26)|177 (390)|C|
-|FB10c|559 (22)|2388 (94)|610 (24)|208 (458)|D|
-|FB11|767 (30.2)|2191 (86.3)|871 (34.3)|294 (648)|C|
-|FB12|767 (30.2)|2191 (86.3)|871 (34.3)|380 (838)|C|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Frame</strong></th><th><strong>Height [mm (in)]</strong></th><th><strong>Width [mm (in)]</strong></th><th><strong>Depth [mm (in)]</strong></th><th><strong>Weight [kg (lb)]</strong></th><th><strong>Packaging concept</strong></th></tr>
+<tr><td>FB03</td><td>292 (11.5)</td><td>548 (21.6)</td><td>248 (9.8)</td><td>10.8 (23.8)</td><td>A</td></tr>
+<tr><td>FB05</td><td>328 (12.9)</td><td>654 (25.7)</td><td>289 (11.4)</td><td>17 (37.5)</td><td>A</td></tr>
+<tr><td>FB06</td><td>271 (10.67)</td><td>434 (17.09)</td><td>731 (28.8)</td><td>28 (61)</td><td>B</td></tr>
+<tr><td>FB07</td><td>294 (11.6)</td><td>471 (18.53)</td><td>801 (31.5)</td><td>38 (84)</td><td>B</td></tr>
+<tr><td>FB08</td><td>492 (19.4)</td><td>382 (15.04)</td><td>1048 (41.3)</td><td>70 (154)</td><td>B</td></tr>
+<tr><td>FB09a</td><td>559 (22)</td><td>1168 (46)</td><td>457 (18)</td><td>104 (229)</td><td>C</td></tr>
+<tr><td>FB09c</td><td>533 (21)</td><td>1829 (72)</td><td>559 (22)</td><td>128 (282)</td><td>D</td></tr>
+<tr><td>FB10a</td><td>559 (22)</td><td>1397 (55)</td><td>559 (22)</td><td>158 (348)</td><td>C</td></tr>
+<tr><td>FB10b</td><td>559 (22)</td><td>1397 (55)</td><td>660 (26)</td><td>177 (390)</td><td>C</td></tr>
+<tr><td>FB10c</td><td>559 (22)</td><td>2388 (94)</td><td>610 (24)</td><td>208 (458)</td><td>D</td></tr>
+<tr><td>FB11</td><td>767 (30.2)</td><td>2191 (86.3)</td><td>871 (34.3)</td><td>294 (648)</td><td>C</td></tr>
+<tr><td>FB12</td><td>767 (30.2)</td><td>2191 (86.3)</td><td>871 (34.3)</td><td>380 (838)</td><td>C</td></tr>
+</table>
+</div>

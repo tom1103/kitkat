@@ -166,13 +166,15 @@ The _General_ tab holds 4 basic settings for the _Scope Properties_ :
 
 **Table 2: Format and Range of the Basic Scope Settings**
 
-|**Description**|**Format**|**Value range**|
-|---|---|---|
-|SEC/DIV|Time base on the X-axis|0.0001–1.000.000.000 s|
-|Time format|Year, month, date, hour, seconds, and mil-|–|
-||liseconds||
-|Buffer size|Number of data sets in the buffer|0–1.000.000|
-|Polling rate|Time in milliseconds between 2 samples|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description</strong></th><th><strong>Format</strong></th><th><strong>Value range</strong></th></tr>
+<tr><td>SEC/DIV</td><td>Time base on the X-axis</td><td>0.0001–1.000.000.000 s</td></tr>
+<tr><td>Time format</td><td>Year, month, date, hour, seconds, and mil-liseconds</td><td>–</td></tr>
+<tr><td>Buffer size</td><td>Number of data sets in the buffer</td><td>0–1.000.000</td></tr>
+<tr><td>Polling rate</td><td>Time in milliseconds between 2 samples</td><td>–</td></tr>
+</table>
+</div>
 
 NOTE: For systems with large inertia, a low sampling rate may be used since the value changes slowly. For systems with low inertia, a high sampling rate is needed.
 
@@ -190,12 +192,15 @@ The trigger function starts the sampling of values only when a certain value is 
 
 **Table 3: Descriptions of the Trigger Functions**
 
-|**Trigger functions**|**Description**|
-|---|---|
-|Source|Source channel.|
-|Level|Level where the trigger has to be activated.|
-|Mode|Auto starts the trigger automatically when_Resume All_is pressed.<br>The trigger line is set to the time when_Resume_was pressed. Nor-<br>mal (Norm) activates the trigger when level and slope settings are<br>fulfilled.|
-|Slope|Sets if the value must rise (source value goes from low values to<br>high values) or the slope must fall (source value goes from high<br>values to low values).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Trigger functions</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Source</td><td>Source channel.</td></tr>
+<tr><td>Level</td><td>Level where the trigger has to be activated.</td></tr>
+<tr><td>Mode</td><td>Auto starts the trigger automatically when Resume All is pressed. The trigger line is set to the time when Resume was pressed. Nor-mal (Norm) activates the trigger when level and slope settings are fulfilled.</td></tr>
+<tr><td>Slope</td><td>Sets if the value must rise (source value goes from low values to high values) or the slope must fall (source value goes from high values to low values).</td></tr>
+</table>
+</div>
 
 ##### Cursor
 
@@ -213,9 +218,11 @@ Style defines the functionality of the cursor. The style contains 5 different po
 
 The pointer position defines the default position when a cursor is inserted in Scope.
 
-|Cursor|.10|Inserts cursor in scope|
-|---|---|---|
-||e30bu985||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Cursor</td><td>e30bu985.10</td><td>Inserts cursor in scope</td></tr>
+</table>
+</div>
 
 ### 7.5.5 Reuse of PC Polling Channel Settings
 
@@ -349,12 +356,15 @@ The _Scope_ toolbar has 4 main buttons for communication control.
 
 **Table 4: Functions of the Control Buttons**
 
-|**Control button**||**Function**|
-|---|---|---|
-|Start Data Acquisition|e30bt560.12|MCT 10 scope starts collecting the re-<br>quested data from the drive network.|
-|Stop Data Acquisition|e30bt561.12|MCT 10 stops collecting data and there is<br>no communication to the drive network<br>while the scope part is active on the screen.|
-|Resume All (Tracking)|e30bt562.12|Activates the tracking mechanism. MCT 10<br>starts the readout of variables to the screen<br>and to the buffer. Variables are checked<br>against the trigger settings. If the buffer has<br>been partially filled (use of the Pause All<br>Tracking function), MCT 10 continues to fill<br>data into the buffer.|
-|Pause All (Tracking)|e30bu986.10|Deactivates the tracking. The buffer re-<br>mains at its current state, no new data is<br>shown. The buffer pointer keeps its current<br>position.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Control button</strong></th><th></th><th><strong>Function</strong></th></tr>
+<tr><td>Start Data Acquisition</td><td>e30bt560.12</td><td>MCT 10 scope starts collecting the re-quested data from the drive network.</td></tr>
+<tr><td>Stop Data Acquisition</td><td>e30bt561.12</td><td>MCT 10 stops collecting data and there is no communication to the drive network while the scope part is active on the screen.</td></tr>
+<tr><td>Resume All (Tracking)</td><td>e30bt562.12</td><td>Activates the tracking mechanism. MCT 10 starts the readout of variables to the screen and to the buffer. Variables are checked against the trigger settings. If the buffer has been partially filled (use of the Pause All Tracking function), MCT 10 continues to fill data into the buffer.</td></tr>
+<tr><td>Pause All (Tracking)</td><td>e30bu986.10</td><td>Deactivates the tracking. The buffer re-mains at its current state, no new data is shown. The buffer pointer keeps its current position.</td></tr>
+</table>
+</div>
 
 ### 7.5.10 Additional Functionality
 
@@ -374,12 +384,15 @@ Alternatively, the buffer can be cleared individually.
 
 **Table 5: Functions of the Main Buttons**
 
-|**Name**||**Description**|
-|---|---|---|
-|Reset Scope|e30bt567.12|Clears all buffers for the channel at once.<br>This is more convenient if many channels<br>are activated at the same time, or if a new<br>channel is added to an existing track. Be-<br>fore new values can be added to a track,<br>all channel buffers must be emptied, since<br>MCT 10 requires that all buffers have the<br>same amount of data.|
-|Export to Excel|e30bt568.12|Enables storing scope data in a file which<br>Microsoft Excel can open. A_Save file_dialog<br>appears, making it possible to store the file<br>in an appropriate location.|
-|Scope Storage|e30bt858.11|Enables storing scope data in a file on the<br>hard disk. Save to the hard disk to avoid the<br>limitation of 1 million points in the project<br>file.|
-|Open Scope History Viewer|e30bt859.11|Open scope data saved on the hard disk.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Name</strong></th><th></th><th><strong>Description</strong></th></tr>
+<tr><td>Reset Scope</td><td>e30bt567.12</td><td>Clears all buffers for the channel at once. This is more convenient if many channels are activated at the same time, or if a new channel is added to an existing track. Be-fore new values can be added to a track,<br>all channel buffers must be emptied, since MCT 10 requires that all buffers have the same amount of data.</td></tr>
+<tr><td>Export to Excel</td><td>e30bt568.12</td><td>Enables storing scope data in a file which Microsoft Excel can open. A Save file dialog appears, making it possible to store the file in an appropriate location.</td></tr>
+<tr><td>Scope Storage</td><td>e30bt858.11</td><td>Enables storing scope data in a file on the hard disk. Save to the hard disk to avoid the limitation of 1 million points in the project file.</td></tr>
+<tr><td>Open Scope History Viewer</td><td>e30bt859.11</td><td>Open scope data saved on the hard disk.</td></tr>
+</table>
+</div>
 
 ### 7.5.11 Scope Storage
 

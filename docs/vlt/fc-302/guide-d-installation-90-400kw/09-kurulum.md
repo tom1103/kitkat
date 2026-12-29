@@ -214,11 +214,14 @@ Tedark edlen öğelern ve ürün etketndek blglern s�
 
 Şekl **1: Ürün Etket Örneğ**
 
-|1|Tür kodu|2<br>Parça numarası ve ser numarası|
-|---|---|---|
-|3|Güç değer|4<br>Grş/çıkış voltajı, frekansı ve akımı|
-|5|Muhafaza koruma dereces|6<br>Muhafaza boyutu|
-|7|2D kod|8<br>Deşarj süresn gösteren ürün etket|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Tür kodu</td><td>2</td><td>Parça numarası ve ser• numarası</td></tr>
+<tr><td>3</td><td>Güç değer•</td><td>4</td><td>G•r•ş/çıkış voltajı, frekansı ve akımı</td></tr>
+<tr><td>5</td><td>Muhafaza koruma dereces•</td><td>6</td><td>Muhafaza boyutu</td></tr>
+<tr><td>7</td><td>2D kod</td><td>8</td><td>Deşarj süres•n• gösteren ürün et•ket•</td></tr>
+</table>
+</div>
 
 <span id="page-70"></span>
 

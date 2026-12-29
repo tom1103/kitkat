@@ -14,37 +14,44 @@ For operation in stressful conditions, Danfoss offers the DrivePro® Preventive 
 
 **Table 29: Maintenance Schedule for Air-cooled Drives**
 
-|**Component**|**Inspection**<br>**interval**<sup>(1)</sup>|**Service**<br>**schedule**<sup>(2)</sup>|**Preventive maintenance actions**|
-|---|---|---|---|
-|**Installation**||||
-|Visual inspection|1 year|–|Check for the unusual, for example, for signs of overheating, aging, corrosion, and<br>for dusty and damaged components.|
-|Auxiliary equip-<br>ment|1 year|According<br>to manu-<br>facturer rec-<br>ommenda-<br>tions|Inspect equipment, switchgear, relays, disconnects, or fuses/circuit breakers. Exam-<br>ine the operation and condition for possible causes of operational faults or defects.<br>The continuity check on fuses must be performed by trained service personnel.|
-|EMC consideration|1 year|–|Inspect the wiring regarding the electromagnetic capability and the separation dis-<br>tance between control wiring and power cables.|
-|Cable routing|1 year|–|Check for parallel routing of motor cables, mains wiring, and signal wiring. Avoid<br>parallel routing. Avoid routing cables through free air without support. Check for ag-<br>ing and wearing of the cable insulation.|
-|Control wiring|1 year|–|Check for tightness, damaged or crimped wires, or ribbon wires. Terminate the con-<br>nections correctly with solid crimped ends. The use of shielded cables and grounded<br>EMC plate, or a twisted pair is recommended.|
-|Clearances|1 year|–|Check that the external clearances for proper airflow for cooling follow the require-<br>ments for the frame and product type. For clearances, refer to the local design regu-<br>lations.|
-|Sealing|1 year|–|Check that the sealing of the enclosure, the covers, and the cabinet doors are in<br>good condition.|
-|Corrosive environ-<br>ments|1 year|–|Conductive dust and aggressive gases, such as sulphide, chloride, and salt mist, can<br>damage the electrical and mechanical components. Air filters do not remove air-<br>borne corrosive chemicals. Act based on the findings.|
-|**Drive**||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Component</strong></th><th><strong>Inspection interval</strong><sup>(1)</sup></th><th><strong>Service schedule</strong><sup>(2)</sup></th><th><strong>Preventive maintenance actions</strong></th></tr>
+<tr><td colspan="4"><strong>Installation</strong></td></tr>
+<tr><td>Visual inspection</td><td>1 year</td><td>–</td><td>Check for the unusual, for example, for signs of overheating, aging, corrosion, and for dusty and damaged components.</td></tr>
+<tr><td>Auxiliary equip-ment</td><td>1 year</td><td>According to manu-facturer rec-ommenda-tions</td><td>Inspect equipment, switchgear, relays, disconnects, or fuses/circuit breakers. Exam-ine the operation and condition for possible causes of operational faults or defects. The continuity check on fuses must be performed by trained service personnel.</td></tr>
+<tr><td>EMC consideration</td><td>1 year</td><td>–</td><td>Inspect the wiring regarding the electromagnetic capability and the separation dis-tance between control wiring and power cables.</td></tr>
+<tr><td>Cable routing</td><td>1 year</td><td>–</td><td>Check for parallel routing of motor cables, mains wiring, and signal wiring. Avoid parallel routing. Avoid routing cables through free air without support. Check for ag-ing and wearing of the cable insulation.</td></tr>
+<tr><td>Control wiring</td><td>1 year</td><td>–</td><td>Check for tightness, damaged or crimped wires, or ribbon wires. Terminate the con-nections correctly with solid crimped ends. The use of shielded cables and grounded EMC plate, or a twisted pair is recommended.</td></tr>
+<tr><td>Clearances</td><td>1 year</td><td>–</td><td>Check that the external clearances for proper airflow for cooling follow the require-ments for the frame and product type. For clearances, refer to the local design regu-lations.</td></tr>
+<tr><td>Sealing</td><td>1 year</td><td>–</td><td>Check that the sealing of the enclosure, the covers, and the cabinet doors are in good condition.</td></tr>
+<tr><td>Corrosive environ-ments</td><td>1 year</td><td>–</td><td>Conductive dust and aggressive gases, such as sulphide, chloride, and salt mist, can damage the electrical and mechanical components. Air filters do not remove air-borne corrosive chemicals. Act based on the findings.</td></tr>
+<tr><td colspan="4"><strong>Drive</strong></td></tr>
+</table>
+</div>
 
 <span id="page-89"></span>
 
 **Table 29: Maintenance Schedule for Air-cooled Drives -** (continued)
 
-|**Component**|**Inspection**<br>**interval**<sup>(1)</sup>|**Service**<br>**schedule**<sup>(2)</sup>|**Preventive maintenance actions**|
-|---|---|---|---|
-|Programming|1 year|–|Check that the drive parameter settings are correct according to the motor, drive ap-<br>plication, and I/O configuration. Only trained service personnel are allowed to per-<br>form this action.|
-|Control panel|1 year|–|Check that the display pixels are intact. Check the event log for warnings and faults.<br>Repetitive events are a sign of potential issues. If necessary, contact a local service<br>center.|
-|Drive cooling ca-<br>pacity|1 year|–|Check for blockages or constrictions in the air passages of the cooling channel. The<br>heat sinks must be free of dust and condensation.|
-|Capacitors, DC link|1 year|8–15+ years|The expected lifetime of the capacitors depends on the loading profile of the ap-<br>plication and the ambient temperature. For applications with heavy loads in de-<br>manding environments or high ripple currents, replace electrolytic capacitors every<br>8 years and plastic foil capacitors every 12 years. If within the specifications of the<br>drive type, replace every 10–15+ years. Only trained service personnel are allowed to<br>perform this action.|
-|Cleaning and filters|1 year|–|Clean the interior of the enclosure annually, and more frequently if necessary. The<br>amount of dust in the filter or inside the enclosure is an indicator for when the next<br>cleaning or filter replacement is required.|
-|Fans|1 year|3–10 years|Inspect the condition and operational status of all cooling fans. With the power off,<br>the fan axis should feel tight, and spinning the fan with a finger, the rotation should<br>be almost silent and not have abnormal rotation resistance. When in RUN mode, fan<br>vibration, excessive or strange noise is a sign of the bearings wearing, and the fan<br>must be replaced.|
-|Grounding|1 year|–|The drive system requires a dedicated ground wire connecting the drive, the output<br>filter, and the motor to the building ground. Check that the ground connections are<br>tight and free of paint or oxidation. Daisy-chain connections are not allowed. If ap-<br>plicable, braided straps are recommended.|
-|PCB|1 year|10–12 years|Visually inspect the printed circuit boards for signs of damage or degrading due to<br>aging, corrosive environments, dust, or environments with high temperatures. Only<br>trained service personnel are allowed to perform the inspection and service action.|
-|Power cables and<br>wiring|1 year|–|Check for loose connections, aging, insulation condition, and proper torque to the<br>drive connections. Check for proper rating of fuses and continuity check. Observe if<br>there are any signs of operation in a demanding environment. For example, discol-<br>oration of the fuse housing can be a sign of condensation or high temperatures.|
-|Vibration|1 year|–|Check for abnormal vibration or noise coming from the drive to ensure that the en-<br>vironment is stable for electronic components.|
-|Insulator gaskets|1 year|10–15 years|Inspect the insulators for signs of degradation due to high temperature and aging.<br>Replacement is based on findings or done at the same time as DC capacitor replace-<br>ment. Only trained service personnel are allowed to perform this action.|
-|Batteries<br>**Spare parts**|1 year|7–10 years|Replace the batteries according to the manufacturer recommendation. Replace the<br>real-time clock battery in the control unit every 7–10 years.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Component</strong></th><th><strong>Inspection interval</strong><sup>(1)</sup></th><th><strong>Service schedule</strong><sup>(2)</sup></th><th><strong>Preventive maintenance actions</strong></th></tr>
+<tr><td>Programming</td><td>1 year</td><td>–</td><td>Check that the drive parameter settings are correct according to the motor, drive ap-plication, and I/O configuration. Only trained service personnel are allowed to per-form this action.</td></tr>
+<tr><td>Control panel</td><td>1 year</td><td>–</td><td>Check that the display pixels are intact. Check the event log for warnings and faults. Repetitive events are a sign of potential issues. If necessary, contact a local service center.</td></tr>
+<tr><td>Drive cooling ca-pacity</td><td>1 year</td><td>–</td><td>Check for blockages or constrictions in the air passages of the cooling channel. The heat sinks must be free of dust and condensation.</td></tr>
+<tr><td>Capacitors, DC link</td><td>1 year</td><td>8–15+ years</td><td>The expected lifetime of the capacitors depends on the loading profile of the ap-plication and the ambient temperature. For applications with heavy loads in de-manding environments or high ripple currents, replace electrolytic capacitors every 8 years and plastic foil capacitors every 12 years. If within the specifications of the drive type, replace every 10–15+ years. Only trained service personnel are allowed to perform this action.</td></tr>
+<tr><td>Cleaning and filters</td><td>1 year</td><td>–</td><td>Clean the interior of the enclosure annually, and more frequently if necessary. The amount of dust in the filter or inside the enclosure is an indicator for when the next cleaning or filter replacement is required.</td></tr>
+<tr><td>Fans</td><td>1 year</td><td>3–10 years</td><td>Inspect the condition and operational status of all cooling fans. With the power off, the fan axis should feel tight, and spinning the fan with a finger, the rotation should be almost silent and not have abnormal rotation resistance. When in RUN mode, fan vibration, excessive or strange noise is a sign of the bearings wearing, and the fan must be replaced.</td></tr>
+<tr><td>Grounding</td><td>1 year</td><td>–</td><td>The drive system requires a dedicated ground wire connecting the drive, the output filter, and the motor to the building ground. Check that the ground connections are tight and free of paint or oxidation. Daisy-chain connections are not allowed. If ap-plicable, braided straps are recommended.</td></tr>
+<tr><td>PCB</td><td>1 year</td><td>10–12 years</td><td>Visually inspect the printed circuit boards for signs of damage or degrading due to aging, corrosive environments, dust, or environments with high temperatures. Only trained service personnel are allowed to perform the inspection and service action.</td></tr>
+<tr><td>Power cables and wiring</td><td>1 year</td><td>–</td><td>Check for loose connections, aging, insulation condition, and proper torque to the drive connections. Check for proper rating of fuses and continuity check. Observe if there are any signs of operation in a demanding environment. For example, discol-oration of the fuse housing can be a sign of condensation or high temperatures.</td></tr>
+<tr><td>Vibration</td><td>1 year</td><td>–</td><td>Check for abnormal vibration or noise coming from the drive to ensure that the en-vironment is stable for electronic components.</td></tr>
+<tr><td>Insulator gaskets</td><td>1 year</td><td>10–15 years</td><td>Inspect the insulators for signs of degradation due to high temperature and aging. Replacement is based on findings or done at the same time as DC capacitor replace-ment. Only trained service personnel are allowed to perform this action.</td></tr>
+<tr><td>Batteries</td><td>1 year</td><td>7–10 years</td><td>Replace the batteries according to the manufacturer recommendation. Replace the real-time clock battery in the control unit every 7–10 years.</td></tr>
+<tr><td colspan="4"><strong>Spare parts</strong></td></tr>
+</table>
+</div>
 
 <span id="page-90"></span>
 

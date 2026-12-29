@@ -10,21 +10,27 @@ To enable condition-based monitoring and have the monitoring functioning efficie
 
 **Table 3: Compatible Products and Software Versions**
 
-|**VLT® product**|**Minimum software version**|
-|---|---|
-|VLT® HVAC Drive FC 102|6.01|
-|VLT® Refrigeration Drive FC 103|2.X0|
-|VLT® AQUA Drive FC 202|3.80|
-|VLT® AutomationDrive FC 302|8.X0|
-|VLT® Motion Control Tool MCT 10|5.21|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>VLT® product</strong></th><th><strong>Minimum software version</strong></th></tr>
+<tr><td>VLT® HVAC Drive FC 102</td><td>6.01</td></tr>
+<tr><td>VLT® Refrigeration Drive FC 103</td><td>2.X0</td></tr>
+<tr><td>VLT® AQUA Drive FC 202</td><td>3.80</td></tr>
+<tr><td>VLT® AutomationDrive FC 302</td><td>8.X0</td></tr>
+<tr><td>VLT® Motion Control Tool MCT 10</td><td>5.21</td></tr>
+</table>
+</div>
 
 ##### Control card compatibility for condition-based monitoring
 
-|**Control card version**|**Compatibility**|**Identification of control**<br>**card version**|**Production Identification**|
-|---|---|---|---|
-|MKII|Yes|White USB|CW18 Y2018 or later|
-|MKI|No|Black USB|CW17 Y 2018 or earlier|
-|MI|No|Black USB|N/A|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Control card version</strong></th><th><strong>Compatibility</strong></th><th><strong>Identification of control card version</strong></th><th><strong>Production Identification</strong></th></tr>
+<tr><td>MKII</td><td>Yes</td><td>White USB</td><td>CW18 Y2018 or later</td></tr>
+<tr><td>MKI</td><td>No</td><td>Black USB</td><td>CW17 Y 2018 or earlier</td></tr>
+<tr><td>MI</td><td>No</td><td>Black USB</td><td>N/A</td></tr>
+</table>
+</div>
 
 MKII control card is required to enable the license code functions.
 
@@ -34,38 +40,50 @@ Contact a local Danfoss sales partner to determine the possibility of upgrading 
 
 **Table 4: Control Mode for Stator Winding Monitoring Function**
 
-|**Control mode**|**Compatibility**|
-|---|---|
-|VVC+|Yes|
-|U/f|No|
-|Flux|Yes|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Control mode</strong></th><th><strong>Compatibility</strong></th></tr>
+<tr><td>VVC+</td><td>Yes</td></tr>
+<tr><td>U/f</td><td>No</td></tr>
+<tr><td>Flux</td><td>Yes</td></tr>
+</table>
+</div>
 
 **Table 5: Motor Types for Stator Winding Monitoring Function**
 
-|**Motor type**|**Compatibility**|
-|---|---|
-|Induction|Yes|
-|PM, non-salient SPM|Yes|
-|PM, salient IPM|Yes|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Motor type</strong></th><th><strong>Compatibility</strong></th></tr>
+<tr><td>Induction</td><td>Yes</td></tr>
+<tr><td>PM, non-salient SPM</td><td>Yes</td></tr>
+<tr><td>PM, salient IPM</td><td>Yes</td></tr>
+</table>
+</div>
 
 <span id="page-13"></span>
 
 **Table 5: Motor Types for Stator Winding Monitoring Function - (continued)**
 
-|**Motor type**|**Compatibility**|
-|---|---|
-|SynRM|No|
-|PMaSynRM|No|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Motor type</strong></th><th><strong>Compatibility</strong></th></tr>
+<tr><td>SynRM</td><td>No</td></tr>
+<tr><td>PMaSynRM</td><td>No</td></tr>
+</table>
+</div>
 
 ##### Filters for stator winding monitoring function
 
 **Table 6: Compatible Filters for Stator Winding Function**
 
-|**Filter name**|**Compatibility**|**Description**|
-|---|---|---|
-|VLT® dU/dt Filter MCC 102|Yes|Baseline must be run with the filter.|
-|VLT® Sine-Wave Filter MCC 101|Yes|If the filter is installed later, make sure that|
-|VLT® All-Mode Filter MCC 201|Yes|anew baseline is generated.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Filter name</strong></th><th><strong>Compatibility</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>VLT® dU/dt Filter MCC 102</td><td>Yes</td><td rowspan="3">Baseline must be run with the filter.<br>If the filter is installed later, make sure that a new baseline is generated.</td></tr>
+<tr><td>VLT® Sine-Wave Filter MCC 101</td><td>Yes</td></tr>
+<tr><td>VLT® All-Mode Filter MCC 201</td><td>Yes</td></tr>
+</table>
+</div>
 
 ##### Sensor configurations and additional analog inputs
 
@@ -77,42 +95,50 @@ To facilitate the addition of more sensors, or when embedded analog inputs are u
 
 **Table 7: Options and Analog Input Configurations**
 
-|**Option type**|**Number of AI**|**Name of AI on the board**|
-|---|---|---|
-|VLT® General Purpose I/O MCB 101|2|30/11, 30/12|
-|VLT® Analog I/O MCB109|3|42/1, 42/3, 42/5|
-|VLT® Sensor Input MCB 114|1|48/2|
-|VLT® Programmable I/O MCB 115|3|X49/7+8, X49/9+10, X49/11+12|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option type</strong></th><th><strong>Number of AI</strong></th><th><strong>Name of AI on the board</strong></th></tr>
+<tr><td>VLT® General Purpose I/O MCB 101</td><td>2</td><td>30/11, 30/12</td></tr>
+<tr><td>VLT® Analog I/O MCB109</td><td>3</td><td>42/1, 42/3, 42/5</td></tr>
+<tr><td>VLT® Sensor Input MCB 114</td><td>1</td><td>48/2</td></tr>
+<tr><td>VLT® Programmable I/O MCB 115</td><td>3</td><td>X49/7+8, X49/9+10, X49/11+12</td></tr>
+</table>
+</div>
 
 ##### Fieldbus support in condition-based monitoring
 
 **Table 8: Fieldbus and Product Compatibility for Condition-based Monitoring**
 
-|**Option name**|**Status of condition-**<br>**based monitoring sup-**<br>**port**|**Slot**|**FC 102**|**FC 103**|**FC 202**|**FC 302**|**FCD 302**|
-|---|---|---|---|---|---|---|---|
-|Modbus RTU|Yes|RS-485|x|x|x|x|x|
-|BACnet MS/TP|Yes|RS-485|x|–|–|–|–|
-|Metasys N2|Yes|RS-485|x|–|–|–|–|
-|VLT® PROFIBUS<br>DP MCA 101|Yes, with basic PCD<br>value exchange.|A|x|x|x|x|x|
-|VLT® De-<br>viceNet MCA<br>104|Yes, with basic PCD<br>value exchange.|A|x|–|x|x|–|
-|VLT® CANopen|Yes, with basic PCD|A|–|–|–|x|–|
-|MCA 105|value exchange.|||||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option name</strong></th><th><strong>Status of condition-based monitoring sup-port</strong></th><th><strong>Slot</strong></th><th><strong>FC 102</strong></th><th><strong>FC 103</strong></th><th><strong>FC 202</strong></th><th><strong>FC 302</strong></th><th><strong>FCD 302</strong></th></tr>
+<tr><td>Modbus RTU</td><td>Yes</td><td>RS-485</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr>
+<tr><td>BACnet MS/TP</td><td>Yes</td><td>RS-485</td><td>x</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>Metasys N2</td><td>Yes</td><td>RS-485</td><td>x</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>VLT® PROFIBUS DP MCA 101</td><td>Yes, with basic PCD value exchange.</td><td>A</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr>
+<tr><td>VLT® De-viceNet MCA 104</td><td>Yes, with basic PCD value exchange.</td><td>A</td><td>x</td><td>–</td><td>x</td><td>x</td><td>–</td></tr>
+<tr><td>VLT® CANopen MCA 105</td><td>Yes, with basic PCD value exchange.</td><td>A</td><td>–</td><td>–</td><td>–</td><td>x</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-14"></span>
 
 **Table 8: Fieldbus and Product Compatibility for Condition-based Monitoring - (continued)**
 
-|**Option name**|**Status of condition-**<br>**based monitoring sup-**<br>**port**|**Slot**|**FC 102**|**FC 103**|**FC 202**|**FC 302**|**FCD 302**|
-|---|---|---|---|---|---|---|---|
-|AK-LonWorks<br>MCA 107 for<br>ADAP-Kool|No|A|–|x|–|–|–|
-|LonWorks<br>MCA 108|No|A|x|x|–|–|–|
-|VLT® BACnet<br>MCA 109|No|A|x|–|–|–|–|
-|VLT® PROFINET<br>MCA 120|Yes, with basic PCD<br>value exchange.|A|x|x|x|x|x|
-|VLT® EtherNet/<br>IP MCA 121|Yes|A|x|x|x|x|x|
-|VLT® Modbus<br>TCP MCA 122|Yes|A|x|–|x|x|x|
-|VLT® POWER-<br>LINK MCA 123|No|A|–|–|–|x|x|
-|VLT® EtherCAT<br>MCA 124|Yes|A|–|–|–|x|x|
-|VLT® BACnet/IP<br>MCA 125|Yes|A|x|–|–|–|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option name</strong></th><th><strong>Status of condition-based monitoring sup-port</strong></th><th><strong>Slot</strong></th><th><strong>FC 102</strong></th><th><strong>FC 103</strong></th><th><strong>FC 202</strong></th><th><strong>FC 302</strong></th><th><strong>FCD 302</strong></th></tr>
+<tr><td>AK-LonWorks MCA 107 for ADAP-Kool</td><td>No</td><td>A</td><td>–</td><td>x</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>LonWorks MCA 108</td><td>No</td><td>A</td><td>x</td><td>x</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>VLT® BACnet MCA 109</td><td>No</td><td>A</td><td>x</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><td>VLT® PROFINET MCA 120</td><td>Yes, with basic PCD value exchange.</td><td>A</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr>
+<tr><td>VLT® EtherNet/IP MCA 121</td><td>Yes</td><td>A</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr>
+<tr><td>VLT® Modbus TCP MCA 122</td><td>Yes</td><td>A</td><td>x</td><td>–</td><td>x</td><td>x</td><td>x</td></tr>
+<tr><td>VLT® POWER-LINK MCA 123</td><td>No</td><td>A</td><td>–</td><td>–</td><td>–</td><td>x</td><td>x</td></tr>
+<tr><td>VLT® EtherCAT MCA 124</td><td>Yes</td><td>A</td><td>–</td><td>–</td><td>–</td><td>x</td><td>x</td></tr>
+<tr><td>VLT® BACnet/IP MCA 125</td><td>Yes</td><td>A</td><td>x</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
+</table>
+</div>
 
 In the preceding table:
 
@@ -204,10 +230,13 @@ Make sure to configure the correct scaling by using the parameters in parameter 
 
 For example, when terminal AI53 is used, configure the following:
 
-|**Parameter ID and name**|**Example values**|
-|---|---|
-|Parameter6-12 Terminal 53 Low Current|4 mA|
-|Parameter6-13 High Current|20 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter ID and name</strong></th><th><strong>Example values</strong></th></tr>
+<tr><td>Parameter 6-12 Terminal 53 Low Current</td><td>4 mA</td></tr>
+<tr><td>Parameter 6-13 High Current</td><td>20 mA</td></tr>
+</table>
+</div>
 
 If these terminals are in use for other equipment, it is possible to extend the analog input with extension options. For information on extension options, see the selection guide.
 
@@ -269,11 +298,14 @@ When a license code is activated, it can be seen in the parameters in parameter 
 
 Use parameter group 15-** Drive Information to identify license code information.
 
-|**Parameter number and name**|**License enabled at the factory**|**License activated by customer (retrofit)**|
-|---|---|---|
-|Parameter15-44 Ordered Typecode String|LX1X|SXXX|
-|Parameter15-45 Actual Typecode String|LX1X|LX1X|
-|Parameter50-00 License Installed|CBM|CBM|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter number and name</strong></th><th><strong>License enabled at the factory</strong></th><th><strong>License activated by customer (retrofit)</strong></th></tr>
+<tr><td>Parameter 15-44 Ordered Typecode String</td><td>LX1X</td><td>SXXX</td></tr>
+<tr><td>Parameter 15-45 Actual Typecode String</td><td>LX1X</td><td>LX1X</td></tr>
+<tr><td>Parameter 50-00 License Installed</td><td>CBM</td><td>CBM</td></tr>
+</table>
+</div>
 
 ### 2.4.2 Ordering Condition-based Monitoring License from Factory
 
@@ -297,14 +329,13 @@ Provide a license to enable CBM of sine-wave filter capacitors. This license dif
 
 Enter the license code in parameter 50-01 License.
 
-|**License code**|**Code number**|**License name**|**CBM standard**|**CBM sine-wave filter**|
-|---|---|---|---|---|
-|LX2X|130S0013 (≤7.5 kW)|VLT Sinewave Filter|–|✓|
-||130S0014 (11–90 kW)|Monitoring|||
-||130S0015 (>90 kW)||||
-|LX3X|130S0017 (≤7.5 kW)|VLT Condition Based|✓|✓|
-||130S0018 (11–90 kW)|Monitoring and|||
-||130S0019 (>90 kW)|Sinewave Filter<br>Monitoring|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>License code</strong></th><th><strong>Code number</strong></th><th><strong>License name</strong></th><th><strong>CBM standard</strong></th><th><strong>CBM sine-wave filter</strong></th></tr>
+<tr><td>LX2X</td><td>130S0013 (≤7.5 kW) 130S0014 (11–90 kW) 130S0015 (&gt;90 kW)</td><td>VLT Sinewave Filter Monitoring</td><td>–</td><td>✓</td></tr>
+<tr><td>LX3X</td><td>130S0017 (≤7.5 kW) 130S0018 (11–90 kW) 130S0019 (&gt;90 kW)</td><td>VLT Condition Based Monitoring and Sinewave Filter Monitoring</td><td>✓</td><td>✓</td></tr>
+</table>
+</div>
 
 ### 2.4.4 License for Condition-based Monitoring of Cavitation
 
@@ -320,22 +351,23 @@ Both licenses LX1X and LX3X enable the cavitation function. The CBM license can 
 
 Enter the license code in parameter 50-01 License.
 
-|**License code**|**Code number**|**License name**|**CBM standard**|**CBM cavitation**|**CBM sine-wave**<br>**filter**|
-|---|---|---|---|---|---|
-|LX1X|130S0001 (≤7.5 kW)|VLT Condition Based|✓|✓|–|
-||130S0002 (11–<br>90 kW)<br>130S0003 (>90 kW)|Monitoring, stator<br>winding, vibration,<br>load envelope, and<br>cavitation||||
-|LX11|130S0005 (≤7.5 kW)|VLT Condition Based|✓|✓|–|
-||130S0007 (11–<br>90 kW)|Monitoring and<br>Cascade Control for||||
-||130R0008 (>90 kW)|FC 202||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>License code</strong></th><th><strong>Code number</strong></th><th><strong>License name</strong></th><th><strong>CBM standard</strong></th><th><strong>CBM cavitation</strong></th><th><strong>CBM sine-wave filter</strong></th></tr>
+<tr><td>LX1X</td><td>130S0001 (≤7.5 kW) 130S0002 (11–<br>90 kW)<br>130S0003 (&gt;90 kW)</td><td>VLT Condition Based Monitoring, stator winding, vibration, load envelope, and cavitation</td><td>✓</td><td>✓</td><td>–</td></tr>
+<tr><td>LX11</td><td>130S0005 (≤7.5 kW) 130S0007 (11–<br>90 kW)<br>130R0008 (&gt;90 kW)</td><td>VLT Condition Based Monitoring and Cascade Control for FC 202</td><td>✓</td><td>✓</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
-|**License code**|**Code number**|**License name**|**CBM standard**|**CBM cavitation**|**CBM sine-wave**<br>**filter**|
-|---|---|---|---|---|---|
-|LX12|130S0001 (≤7.5 kW)<br>130S0002 (11–<br>90 kW)<br>130S0003 (>90 kW)|VLT Condition Based<br>Monitoring, stator<br>winding, vibration,<br>load envelope, and<br>cavitation for VLT®<br>AutomationDrive FC<br>302 with IMC.|✓|✓|–|
-|LX3X|130S0017 (≤7.5 kW)<br>130S0018 (11–|VLT Condition Based<br>Monitoring and|✓|✓|✓|
-||90 kW)|Sine-wave Filter||||
-||130S0019 (>90 kW)|Monitoring||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>License code</strong></th><th><strong>Code number</strong></th><th><strong>License name</strong></th><th><strong>CBM standard</strong></th><th><strong>CBM cavitation</strong></th><th><strong>CBM sine-wave filter</strong></th></tr>
+<tr><td>LX12</td><td>130S0001 (≤7.5 kW) 130S0002 (11–<br>90 kW)<br>130S0003 (&gt;90 kW)</td><td>VLT Condition Based Monitoring, stator winding, vibration, load envelope, and cavitation for VLT® AutomationDrive FC 302 with IMC.</td><td>✓</td><td>✓</td><td>–</td></tr>
+<tr><td>LX3X</td><td>130S0017 (≤7.5 kW) 130S0018 (11–<br>90 kW)<br>130S0019 (&gt;90 kW)</td><td>VLT Condition Based Monitoring and Sine-wave Filter Monitoring</td><td>✓</td><td>✓</td><td>✓</td></tr>
+</table>
+</div>
 
 ### 2.4.5 Activating Condition-based Monitoring in Existing VLT® Drive Using MCT 10
 
@@ -389,14 +421,17 @@ Make sure to configure parameter 45-00 Function to generate [1] Warnings or [2] 
 
 **2.** Set the values to raise warnings for condition-based monitoring features, as described in the table.
 
-|**ID**|**Name**|**Value**|**Description**|
-|---|---|---|---|
-|45-00.0|Function|[1] Warning|Set the value for enabling<br>stator monitoring.|
-|45-00.1|Function|[1] Warning|Set the value for enabling<br>load envelope.|
-|45-00.2|Function|[1] Warning|Set the option for enabling<br>sensor 1.|
-|45-00.3|Function|[0] Off|Set the option for enabling<br>sensor 2.|
-|45-00.4|Function|[0] Off|Set the option for enabling<br>sensor 3.|
-|45-00.5|Function|[0] Off|Set the option for enabling<br>sensor 4.|
-|45-00.6|Function|[1] Warning|Set the option for enabling<br>cavitation.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Name</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>45-00.0</td><td>Function</td><td>[1] Warning</td><td>Set the value for enabling stator monitoring.</td></tr>
+<tr><td>45-00.1</td><td>Function</td><td>[1] Warning</td><td>Set the value for enabling load envelope.</td></tr>
+<tr><td>45-00.2</td><td>Function</td><td>[1] Warning</td><td>Set the option for enabling sensor 1.</td></tr>
+<tr><td>45-00.3</td><td>Function</td><td>[0] Off</td><td>Set the option for enabling sensor 2.</td></tr>
+<tr><td>45-00.4</td><td>Function</td><td>[0] Off</td><td>Set the option for enabling sensor 3.</td></tr>
+<tr><td>45-00.5</td><td>Function</td><td>[0] Off</td><td>Set the option for enabling sensor 4.</td></tr>
+<tr><td>45-00.6</td><td>Function</td><td>[1] Warning</td><td>Set the option for enabling cavitation.</td></tr>
+</table>
+</div>
 
 <span id="page-23"></span>

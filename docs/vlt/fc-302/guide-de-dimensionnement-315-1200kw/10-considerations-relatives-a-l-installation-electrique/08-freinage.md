@@ -38,12 +38,15 @@ tb est le temps de freinage en secondes (du temps de cycle)
 
 <span id="page-182"></span>
 
-|**Modèle**<br>**380-500 V**|**Temps de**<br>**cycle (s)**|**Cycle d'utilisation**<br>**du freinage au**<br>**couple de 100 %**|**Cycle d'utili-**<br>**sation du**<br>**freinage en**<br>**surcouple**<br>**(150/160 %)**|
-|---|---|---|---|
-|P315-P800|600|40%|10%|
-|**Modèle**<br>**525-690**|Temps de<br>cycle (s)|Cycle d'utilisation<br>du freinage au<br>couple de 100 %|Cycle d'utilisation<br>du freinage en<br>surcouple<br>(150/160 %)|
-|P500-P560|600|40%|10%|
-|P630-P1M2|600|40%|10%|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Modèle 380-500 V</strong></th><th><strong>Temps de cycle (s)</strong></th><th><strong>Cycle d'utilisation du freinage au couple de 100 %</strong></th><th><strong>Cycle d'utili-sation du freinage en surcouple (150/160 %)</strong></th></tr>
+<tr><td>P315-P800</td><td>600</td><td>40%</td><td>10%</td></tr>
+<tr><td><strong>Modèle 525-690</strong></td><td>Temps de cycle (s)</td><td>Cycle d'utilisation du freinage au couple de 100 %</td><td>Cycle d'utilisation du freinage en surcouple (150/160 %)</td></tr>
+<tr><td>P500-P560</td><td>600</td><td>40%</td><td>10%</td></tr>
+<tr><td>P630-P1M2</td><td>600</td><td>40%</td><td>10%</td></tr>
+</table>
+</div>
 
 **Tableau 10.36 Freinage en surcouple Niveau de couple**
 
@@ -63,11 +66,13 @@ Ppointe = Pmoteur x Mfr [%] x ηmoteur x ηVLT[W]
 
 Comme indiqué, la résistance de freinage dépend de la tension du circuit intermédiaire (Ucc).
 
-|**Taille**|**Frein**|**Avertissement avant**|**Déclen-**|
-|---|---|---|---|
-||**actif**|**coupure**|**chement**|
-|380-500 V<sup>1)</sup>|810 V|828 V|855 V|
-|525-690 V|1084 V|1109 V|1130 V|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille</strong></th><th><strong>Frein actif</strong></th><th><strong>Avertissement avant coupure</strong></th><th><strong>Déclen-chement</strong></th></tr>
+<tr><td>380-500 V<sup>1)</sup></td><td>810 V</td><td>828 V</td><td>855 V</td></tr>
+<tr><td>525-690 V</td><td>1084 V</td><td>1109 V</td><td>1130 V</td></tr>
+</table>
+</div>
 
 **Tableau 10.37 Limites de freinage FC 302**
 

@@ -60,16 +60,19 @@ d'utiliser des câbles de moteur non blindés au sein d'un conduit métallique.
 
 ![](../_img/p0193-06.png){width=484px}
 
-|1|PLC|10|Câble secteur (non blindé)|
-|---|---|---|---|
-|2|Câble d'égalisation de 16 mm² (6 AWG) minimum|11|Contacteur de sortie|
-|3|Câbles de commande|12|Isolation de câble dénudée|
-|4|Au moins 200 mm (7,9 po) entre les câbles de commande, de<br>moteur et secteur.|13|Barre omnibus de mise à la terre commune. Respecter les<br>réglementations nationales et locales relatives à la mise à la<br>terre d'armoire.|
-|5|Alimentation secteur|14|Résistance de freinage|
-|6|Surface nue (non peinte)|15|Boîtier métallique|
-|7|Rondelles éventail|16|Raccordement au moteur|
-|8|Câble de la résistance de freinage (blindé)|17|Moteur|
-|9|Câble du moteur (blindé)|18|Presse-étoupe CEM|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>PLC</td><td>10</td><td>Câble secteur (non blindé)</td></tr>
+<tr><td>2</td><td>Câble d'égalisation de 16 mm² (6 AWG) minimum</td><td>11</td><td>Contacteur de sortie</td></tr>
+<tr><td>3</td><td>Câbles de commande</td><td>12</td><td>Isolation de câble dénudée</td></tr>
+<tr><td>4</td><td>Au moins 200 mm (7,9 po) entre les câbles de commande, de moteur et secteur.</td><td>13</td><td>Barre omnibus de mise à la terre commune. Respecter les réglementations nationales et locales relatives à la mise à la terre d'armoire.</td></tr>
+<tr><td>5</td><td>Alimentation secteur</td><td>14</td><td>Résistance de freinage</td></tr>
+<tr><td>6</td><td>Surface nue (non peinte)</td><td>15</td><td>Boîtier métallique</td></tr>
+<tr><td>7</td><td>Rondelles éventail</td><td>16</td><td>Raccordement au moteur</td></tr>
+<tr><td>8</td><td>Câble de la résistance de freinage (blindé)</td><td>17</td><td>Moteur</td></tr>
+<tr><td>9</td><td>Câble du moteur (blindé)</td><td>18</td><td>Presse-étoupe CEM</td></tr>
+</table>
+</div>
 
 **Illustration 10.29 Exemple d'une installation conforme CEM**
 

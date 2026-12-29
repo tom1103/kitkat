@@ -159,12 +159,15 @@ Recommended design rules
 
 **Table 2: Connector Signals**
 
-|**Signal**|**M12 PIN#**|**RJ45**|
-|---|---|---|
-|RX +|1|1|
-|TX +|2|3|
-|RX -|3|2|
-|TX -|4|4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Signal</strong></th><th><strong>M12 PIN#</strong></th><th><strong>RJ45</strong></th></tr>
+<tr><td>RX +</td><td>1</td><td>1</td></tr>
+<tr><td>TX +</td><td>2</td><td>3</td></tr>
+<tr><td>RX -</td><td>3</td><td>2</td></tr>
+<tr><td>TX -</td><td>4</td><td>4</td></tr>
+</table>
+</div>
 
 1. Check whether the fieldbus option is already mounted in the drive. If the option is already mounted, go to step 6.
 

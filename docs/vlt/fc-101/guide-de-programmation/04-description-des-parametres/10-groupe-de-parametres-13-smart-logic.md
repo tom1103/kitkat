@@ -20,147 +20,177 @@ Pour activer, désactiver et réinitialiser la séquence du contrôleur logique 
 
 #### 13-00 SL Controller Mode
 
-|**Valeur par défaut :**|[0] Off|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Off</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Pour permettre au contrôle logique avancé de démarrer en présence d’une commande de démarrage, p. ex. via une entrée digitale, sélectionner [1] On. Pour désactiver le contrôle logique avancé, sélectionner [0] Off.
 
-|**Option**|**Nom**|**Description**||
-|---|---|---|---|
-|[0]*|Off|Désactive le contrôleur logique avancé.||
-|[1]|On|Active le contrôleur logique avancé.||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td>Désactive le contrôleur logique avancé.</td></tr>
+<tr><td>[1]</td><td>On</td><td>Active le contrôleur logique avancé.</td></tr>
+</table>
+</div>
 
 #### 13-01 Start Event
 
-|**Valeur par défaut :**|[39] Start command|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[39] Start command</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Pour activer le contrôle logique avancé, sélectionner l’entrée booléenne (Vrai ou Faux).
 
 <span id="page-127"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|False|Saisir la valeur fixe Faux dans la règle logique.|
-|[1]|Vrai|Saisir la valeur fixe de True dans la règle logique.|
-|[2]|Running|Le moteur fonctionne.|
-|[3]|In range|Le moteur fonctionne dans les plages de courant programmées<br>(paramètre 4-50 Warning Current Lowetparamètre 4-51 Warning<br>Current High).|
-|[4]|On reference|Le moteur fonctionne à la vitesse de référence.|
-|[7]|Out of current range|Le courant du moteur n’est pas dans la plage définie auparamètre<br>4-18 Current Limit.|
-|[8]|Below I low|Le courant du moteur est inférieur à celui défini auparamètre 4-50<br>Warning Current Low.|
-|[9]|Above I high|Le courant du moteur est supérieur à celui défini auparamètre<br>4-51 Warning Current High.|
-|[16]|Thermal warning|L’avertissement thermique s’active lorsque la limite de<br>température est dépassée dans le moteur, le variateur ou la<br>thermistance.|
-|[17]|Mains out of range|Avertissement ou alarme de perte de phase réseau si leparamètre<br>14-12 Function at Mains Imbalancen’est pas réglé sur[2] Disabled.|
-|[18]|Reversing|Le variateur s’inverse.|
-|[19]|Warning|Un avertissement est présent.|
-|[20]|Alarm (trip)|Une alarme est présente.|
-|[21]|Alarm (trip lock)|Une alarme verrouillée est présente.|
-|[22]|Comparator 0|Utiliser le résultat du comparateur 0 dans la règle logique.|
-|[23]|Comparator 1|Utiliser le résultat du comparateur 1 dans la règle logique.|
-|[24]|Comparator 2|Utiliser le résultat du comparateur 2 dans la règle logique.|
-|[25]|Comparator 3|Utiliser le résultat du comparateur 3 dans la règle logique.|
-|[26]|Logic rule 0|Utiliser le résultat de la règle logique 0 dans la règle logique.|
-|[27]|Logic rule 1|Utiliser le résultat de la règle logique 1 dans la règle logique.|
-|[28]|Logic rule 2|Utiliser le résultat de la règle logique 2 dans la règle logique.|
-|[29]|Logic rule 3|Utiliser le résultat de la règle logique 3 dans la règle logique.|
-|[33]|Digital input DI18|Utiliser la valeur de DI18 dans la règle logique (haut = Vrai).|
-|[34]|Digital input DI19|Utiliser la valeur de DI19 dans la règle logique (haut = Vrai).|
-|[35]|Digital input DI27|Utiliser la valeur de DI27 dans la règle logique (haut = Vrai).|
-|[36]|Digital input DI29|Utiliser la valeur de DI29 dans la règle logique (haut = Vrai).|
-|[39]*|Start command|Cet événement est Vrai si le variateur est démarré par quelque<br>moyen que ce soit (via une entrée digitale ou autre).|
-|[40]|Drive stopped|Cet événement est Vrai si le variateur est arrêté ou mis en roue<br>libre par quelque moyen que ce soit (via une entrée digitale ou<br>autre).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>False</td><td>Saisir la valeur fixe Faux dans la règle logique.</td></tr>
+<tr><td>[1]</td><td>Vrai</td><td>Saisir la valeur fixe de True dans la règle logique.</td></tr>
+<tr><td>[2]</td><td>Running</td><td>Le moteur fonctionne.</td></tr>
+<tr><td>[3]</td><td>In range</td><td>Le moteur fonctionne dans les plages de courant programmées (paramètre 4-50 Warning Current Low et paramètre 4-51 Warning Current High).</td></tr>
+<tr><td>[4]</td><td>On reference</td><td>Le moteur fonctionne à la vitesse de référence.</td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td>Le courant du moteur n’est pas dans la plage définie au paramètre 4-18 Current Limit.</td></tr>
+<tr><td>[8]</td><td>Below I low</td><td>Le courant du moteur est inférieur à celui défini au paramètre 4-50 Warning Current Low.</td></tr>
+<tr><td>[9]</td><td>Above I high</td><td>Le courant du moteur est supérieur à celui défini au paramètre 4-51 Warning Current High.</td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td>L’avertissement thermique s’active lorsque la limite de température est dépassée dans le moteur, le variateur ou la thermistance.</td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td>Avertissement ou alarme de perte de phase réseau si le paramètre 14-12 Function at Mains Imbalance n’est pas réglé sur [2] Disabled.</td></tr>
+<tr><td>[18]</td><td>Reversing</td><td>Le variateur s’inverse.</td></tr>
+<tr><td>[19]</td><td>Warning</td><td>Un avertissement est présent.</td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td>Une alarme est présente.</td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td>Une alarme verrouillée est présente.</td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td>Utiliser le résultat du comparateur 0 dans la règle logique.</td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td>Utiliser le résultat du comparateur 1 dans la règle logique.</td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td>Utiliser le résultat du comparateur 3 dans la règle logique.</td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td>Utiliser le résultat de la règle logique 0 dans la règle logique.</td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td>Utiliser le résultat de la règle logique 1 dans la règle logique.</td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td>Utiliser le résultat de la règle logique 2 dans la règle logique.</td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td>Utiliser le résultat de la règle logique 3 dans la règle logique.</td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td>Utiliser la valeur de DI18 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td>Utiliser la valeur de DI19 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td>Utiliser la valeur de DI27 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td>Utiliser la valeur de DI29 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[39]*</td><td>Start command</td><td>Cet événement est Vrai si le variateur est démarré par quelque moyen que ce soit (via une entrée digitale ou autre).</td></tr>
+<tr><td>[40]</td><td>Drive stopped</td><td>Cet événement est Vrai si le variateur est arrêté ou mis en roue libre par quelque moyen que ce soit (via une entrée digitale ou autre).</td></tr>
+</table>
+</div>
 
 <span id="page-128"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[42]|Auto Reset Trip|Cet événement est Vrai si le variateur est arrêté (mais sans alarme<br>verrouillée) et si un reset automatique est émis.|
-|[50]|Comparator 4|Utiliser le résultat du comparateur 4 dans la règle logique.|
-|[51]|Comparator 5|Utiliser le résultat du comparateur 5 dans la règle logique.|
-|[60]|Logic rule 4|Utiliser le résultat de la règle logique 4 dans la règle logique.|
-|[61]|Logic rule 5|Utiliser le résultat de la règle logique 5 dans la règle logique.|
-|[83]|Broken Belt|Une condition de courroie cassée a été détectée. Activer cette<br>fonction dans leparamètre 22-60 Broken Belt Function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[42]</td><td>Auto Reset Trip</td><td>Cet événement est Vrai si le variateur est arrêté (mais sans alarme verrouillée) et si un reset automatique est émis.</td></tr>
+<tr><td>[50]</td><td>Comparator 4</td><td>Utiliser le résultat du comparateur 4 dans la règle logique.</td></tr>
+<tr><td>[51]</td><td>Comparator 5</td><td>Utiliser le résultat du comparateur 5 dans la règle logique.</td></tr>
+<tr><td>[60]</td><td>Logic rule 4</td><td>Utiliser le résultat de la règle logique 4 dans la règle logique.</td></tr>
+<tr><td>[61]</td><td>Logic rule 5</td><td>Utiliser le résultat de la règle logique 5 dans la règle logique.</td></tr>
+<tr><td>[83]</td><td>Broken Belt</td><td>Une condition de courroie cassée a été détectée. Activer cette fonction dans le paramètre 22-60 Broken Belt Function.</td></tr>
+</table>
+</div>
 
 #### 13-02 Stop Event
 
-|**Valeur par défaut :**|[40] Drive stopped|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[40] Drive stopped</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la condition (Vrai ou Faux) qui désactive le contrôleur logique avancé.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]|False|Saisir la valeur fixe Faux dans la règle logique.|
-|[1]|Vrai|Saisir la valeur fixe de True dans la règle logique.|
-|[2]|Running|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[3]|In range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[4]|On reference|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[7]|Out of current range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[8]|Below I low|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[9]|Above I high|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[16]|Thermal warning|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[17]|Mains out of range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[18]|Reversing|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[19]|Warning|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[20]|Alarm (trip)|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>False</td><td>Saisir la valeur fixe Faux dans la règle logique.</td></tr>
+<tr><td>[1]</td><td>Vrai</td><td>Saisir la valeur fixe de True dans la règle logique.</td></tr>
+<tr><td>[2]</td><td>Running</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[3]</td><td>In range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[4]</td><td>On reference</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[8]</td><td>Below I low</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[9]</td><td>Above I high</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[18]</td><td>Reversing</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[19]</td><td>Warning</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0128-06.png){width=705px}
 
 <span id="page-129"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[21]|Alarm (trip lock)|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[22]|Comparator 0|Utiliser le résultat du comparateur 0 dans la règle logique.|
-|[23]|Comparator 1|Utiliser le résultat du comparateur 1 dans la règle logique.|
-|[24]|Comparator 2|Utiliser le résultat du comparateur 2 dans la règle logique.|
-|[25]|Comparator 3|Utiliser le résultat du comparateur 3 dans la règle logique.|
-|[26]|Logic rule 0|Utiliser le résultat de la règle logique 0 dans la règle logique.|
-|[27]|Logic rule 1|Utiliser le résultat de la règle logique 1 dans la règle logique.|
-|[28]|Logic rule 2|Utiliser le résultat de la règle logique 2 dans la règle logique.|
-|[29]|Logic rule 3|Utiliser le résultat de la règle logique 3 dans la règle logique.|
-|[30]|SL Time-out 0|Utiliser le résultat de la temporisation 0 dans la règle logique.|
-|[31]|SL Time-out 1|Utiliser le résultat de la temporisation 1 dans la règle logique.|
-|[32]|SL Time-out 2|Utiliser le résultat de la temporisation 2 dans la règle logique.|
-|[33]|Digital input DI18|Utiliser la valeur de DI18 dans la règle logique (haut = Vrai).|
-|[34]|Digital input DI19|Utiliser la valeur de DI19 dans la règle logique (haut = Vrai).|
-|[35]|Digital input DI27|Utiliser la valeur de DI27 dans la règle logique (haut = Vrai).|
-|[36]|Digital input DI29|Utiliser la valeur de DI29 dans la règle logique (haut = Vrai).|
-|[39]|Start command|Cet événement est Vrai si le variateur est démarré par quelque<br>moyen que ce soit (via une entrée digitale ou autre).|
-|[40]*|Drive stopped|Cet événement est Vrai si le variateur est arrêté ou mis en roue<br>libre par quelque moyen que ce soit (via une entrée digitale ou<br>autre).|
-|[42]|Auto Reset Trip|Cet événement est Vrai si le variateur est arrêté (mais sans alarme<br>verrouillée) et si un reset automatique est émis.|
-|[50]|Comparator 4|Utiliser le résultat du comparateur 4 dans la règle logique.|
-|[51]|Comparator 5|Utiliser le résultat du comparateur 5 dans la règle logique.|
-|[60]|Logic rule 4|Utiliser le résultat de la règle logique 4 dans la règle logique.|
-|[61]|Logic rule 5|Utiliser le résultat de la règle logique 5 dans la règle logique.|
-|[70]|SL Time-out 3|Utiliser le résultat de la temporisation 3 dans la règle logique.|
-|[71]|SL Time-out 4|Utiliser le résultat de la temporisation 4 dans la règle logique.|
-|[72]|SL Time-out 5|Utiliser le résultat de la temporisation 5 dans la règle logique.|
-|[73]|SL Time-out 6|Utiliser le résultat de la temporisation 6 dans la règle logique.|
-|[74]|SL Time-out 7|Utiliser le résultat de la temporisation 7 dans la règle logique.|
-|[81]|Dry Pump|Une condition de pompe à sec a été détectée. Activer cette<br>fonction dans leparamètre 22-26 Dry Pump Function.|
-|[82]|End of Curve|Une condition de fin de courbe a été détectée. Activer cette<br>fonction auparamètre 22-50 End of Curve Function.|
-|[83]|Broken Belt|Une condition de courroie cassée a été détectée. Activer cette<br>fonction dans leparamètre 22-60 Broken Belt Function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td>Utiliser le résultat du comparateur 0 dans la règle logique.</td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td>Utiliser le résultat du comparateur 1 dans la règle logique.</td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td>Utiliser le résultat du comparateur 3 dans la règle logique.</td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td>Utiliser le résultat de la règle logique 0 dans la règle logique.</td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td>Utiliser le résultat de la règle logique 1 dans la règle logique.</td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td>Utiliser le résultat de la règle logique 2 dans la règle logique.</td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td>Utiliser le résultat de la règle logique 3 dans la règle logique.</td></tr>
+<tr><td>[30]</td><td>SL Time-out 0</td><td>Utiliser le résultat de la temporisation 0 dans la règle logique.</td></tr>
+<tr><td>[31]</td><td>SL Time-out 1</td><td>Utiliser le résultat de la temporisation 1 dans la règle logique.</td></tr>
+<tr><td>[32]</td><td>SL Time-out 2</td><td>Utiliser le résultat de la temporisation 2 dans la règle logique.</td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td>Utiliser la valeur de DI18 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td>Utiliser la valeur de DI19 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td>Utiliser la valeur de DI27 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td>Utiliser la valeur de DI29 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[39]</td><td>Start command</td><td>Cet événement est Vrai si le variateur est démarré par quelque moyen que ce soit (via une entrée digitale ou autre).</td></tr>
+<tr><td>[40]*</td><td>Drive stopped</td><td>Cet événement est Vrai si le variateur est arrêté ou mis en roue libre par quelque moyen que ce soit (via une entrée digitale ou autre).</td></tr>
+<tr><td>[42]</td><td>Auto Reset Trip</td><td>Cet événement est Vrai si le variateur est arrêté (mais sans alarme verrouillée) et si un reset automatique est émis.</td></tr>
+<tr><td>[50]</td><td>Comparator 4</td><td>Utiliser le résultat du comparateur 4 dans la règle logique.</td></tr>
+<tr><td>[51]</td><td>Comparator 5</td><td>Utiliser le résultat du comparateur 5 dans la règle logique.</td></tr>
+<tr><td>[60]</td><td>Logic rule 4</td><td>Utiliser le résultat de la règle logique 4 dans la règle logique.</td></tr>
+<tr><td>[61]</td><td>Logic rule 5</td><td>Utiliser le résultat de la règle logique 5 dans la règle logique.</td></tr>
+<tr><td>[70]</td><td>SL Time-out 3</td><td>Utiliser le résultat de la temporisation 3 dans la règle logique.</td></tr>
+<tr><td>[71]</td><td>SL Time-out 4</td><td>Utiliser le résultat de la temporisation 4 dans la règle logique.</td></tr>
+<tr><td>[72]</td><td>SL Time-out 5</td><td>Utiliser le résultat de la temporisation 5 dans la règle logique.</td></tr>
+<tr><td>[73]</td><td>SL Time-out 6</td><td>Utiliser le résultat de la temporisation 6 dans la règle logique.</td></tr>
+<tr><td>[74]</td><td>SL Time-out 7</td><td>Utiliser le résultat de la temporisation 7 dans la règle logique.</td></tr>
+<tr><td>[81]</td><td>Dry Pump</td><td>Une condition de pompe à sec a été détectée. Activer cette fonction dans le paramètre 22-26 Dry Pump Function.</td></tr>
+<tr><td>[82]</td><td>End of Curve</td><td>Une condition de fin de courbe a été détectée. Activer cette fonction au paramètre 22-50 End of Curve Function.</td></tr>
+<tr><td>[83]</td><td>Broken Belt</td><td>Une condition de courroie cassée a été détectée. Activer cette fonction dans le paramètre 22-60 Broken Belt Function.</td></tr>
+</table>
+</div>
 
 <span id="page-130"></span>
 
 #### 13-03 Reset SLC
 
-|**Valeur par défaut :**|[0] Do not reset SLC|**Type de paramètre :**|Option|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**<br>**l’exploitation :**|Vrai|
-|**Option**|**Nom**|**Description**||
-|[0]*|Do not reset SLC|Conserver les réglages progr<br>** Smart Logic.|ammés augroupe de paramètres 13-|
-|[1]|Reset SLC|Réinitialiser tous les paramèt<br>Smart Logicaux réglages par|res dugroupe de paramètres 13-**<br>défaut.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Do not reset SLC</td><td><strong>Type de paramètre :</strong></td><td>Option</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Do not reset SLC</td><td>Conserver les réglages programmés au groupe de paramètres 13-** Smart Logic.</td></tr>
+<tr><td>[1]</td><td>Reset SLC</td><td>Réinitialiser tous les paramètres du groupe de paramètres 13-** Smart Logic aux réglages par défaut.</td></tr>
+</table>
+</div>
 
 ## 4.10.3 13-1* Comparators
 
@@ -174,57 +204,73 @@ De plus, les valeurs digitales sont comparées à des valeurs de temps fixes. Vo
 
 #### 13-10 Comparator Operand
 
-|**Valeur par défaut :**|[0] Disabled|**Type de paramètre :**|Option, tableau [6]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Disabled</td><td><strong>Type de paramètre :</strong></td><td>Option, tableau [6]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la variable qui doit être surveillée par le comparateur. Il s’agit d’un paramètre de tableau qui contient les valeurs des comparateurs 0 à 5.
 
-|**Option**|**Nom**|
-|---|---|
-|[0]*|Disabled|
-|[1]|Reference|
-|[2]|Feedback|
-|[3]|Motor speed|
-|[4]|Motor Current|
-|[6]|Motor power|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td></tr>
+<tr><td>[1]</td><td>Reference</td></tr>
+<tr><td>[2]</td><td>Feedback</td></tr>
+<tr><td>[3]</td><td>Motor speed</td></tr>
+<tr><td>[4]</td><td>Motor Current</td></tr>
+<tr><td>[6]</td><td>Motor power</td></tr>
+</table>
+</div>
 
 ![](../_img/p0130-12.png){width=703px}
 
 <span id="page-131"></span>
 
-|**Option**|**Nom**|
-|---|---|
-|[7]|Motor voltage|
-|[12]|Analog input AI53|
-|[13]|Analog input AI54|
-|[20]|Alarm number|
-|[30]|Counter A|
-|[31]|Counter B|
-|**13-11 Comparator Operator**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[7]</td><td>Motor voltage</td></tr>
+<tr><td>[12]</td><td>Analog input AI53</td></tr>
+<tr><td>[13]</td><td>Analog input AI54</td></tr>
+<tr><td>[20]</td><td>Alarm number</td></tr>
+<tr><td>[30]</td><td>Counter A</td></tr>
+<tr><td>[31]</td><td>Counter B</td></tr>
+<tr><td><strong>13-11 Comparator Operator</strong></td><td></td></tr>
+</table>
+</div>
 
-|**Valeur par défaut :**|[1] Approx. Equal (~)|**Type de paramètre :**|Option, tableau [6]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[1] Approx. Equal (~)</td><td><strong>Type de paramètre :</strong></td><td>Option, tableau [6]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’opérateur à utiliser dans la comparaison. Il s’agit d’un paramètre de tableau qui contient les opérateurs de comparateur 0– 5.
 
-|**Option**|**Nom**|**Description**||
-|---|---|---|---|
-|[0]|Less Than (<)|Sélectionner [0] Less Than (<) pour que le résultat de l’évaluation<br>soit Vrai lorsque la variable sélectionnée au paramètre 13-10<br>Comparator Operand est inférieure à la valeur fixe du paramètre<br>13-12 Comparator Value . Le résultat est Faux si la variable<br>sélectionnée au paramètre 13-10 Comparator Operand est<br>supérieure à la valeur fixe du paramètre 13-12 Comparator Value .||
-|[1]*|Approx. Equal (~)|Sélectionner [1] Approx. Equal (~) pour que le résultat de<br>l’évaluation soit Vrai lorsque la variable sélectionnée au paramètre<br>13-10 Comparator Operand est environ égale à la valeur fixe du<br>paramètre 13-12 Comparator Value .||
-|[2]|Greater Than (>)|Sélectionner [2] Greater Than (>) pour la logique inverse de<br>l’option [0] Less Than (<) .||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>Less Than (&lt;)</td><td>Sélectionner [0] Less Than (&lt;) pour que le résultat de l’évaluation soit Vrai lorsque la variable sélectionnée au paramètre 13-10 Comparator Operand est inférieure à la valeur fixe du paramètre 13-12 Comparator Value. Le résultat est Faux si la variable sélectionnée au paramètre 13-10 Comparator Operand est supérieure à la valeur fixe du paramètre 13-12 Comparator Value.</td></tr>
+<tr><td>[1]*</td><td>Approx. Equal (~)</td><td>Sélectionner [1] Approx. Equal (~) pour que le résultat de l’évaluation soit Vrai lorsque la variable sélectionnée au paramètre 13-10 Comparator Operand est environ égale à la valeur fixe du paramètre 13-12 Comparator Value.</td></tr>
+<tr><td>[2]</td><td>Greater Than (&gt;)</td><td>Sélectionner [2] Greater Than (&gt;) pour la logique inverse de l’option [0] Less Than (&lt;).</td></tr>
+</table>
+</div>
 
 #### 13-12 Comparator Value
 
-|**Valeur par défaut :**|0.000|**Type de paramètre :**|Plage (-9999.000–9999.000),<br>tableau [6]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|-3|
-|**Type de données :**|Int32|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.000</td><td><strong>Type de paramètre :</strong></td><td>Plage (-9999.000–9999.000), tableau [6]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>-3</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir le niveau de déclenchement de la variable surveillée par ce comparateur. Il s’agit d’un paramètre de tableau qui contient les valeurs des comparateurs 0 à 5.
 
@@ -238,10 +284,13 @@ Tous les paramètres de ce groupe sont des paramètres de tableau avec un indice
 
 #### 13-20 SL Controller Timer
 
-|**Valeur par défaut :**|0.00 s|**Type de paramètre :**|Plage (0.00–3600.00 s), tableau<br>[8]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|-2|
-|**Type de données :**|Uint32|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0.00 s</td><td><strong>Type de paramètre :</strong></td><td>Plage (0.00–3600.00 s), tableau [8]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>-2</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint32</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Saisir la valeur de durée de la temporisation programmée (sortie Faux). Une temporisation est Faux uniquement si elle est déclenchée par une action (voir le paramètre 13-52 SL Controller Action [29–31] et le paramètre 13-52 SL Controller Action [70–74] Start timer X) et jusqu’à l’expiration de la temporisation. Les paramètres de tableau contiennent les temporisations 0 à 7.
 
@@ -259,54 +308,61 @@ Les résultats du paramètre 13-40 Logic Rule Boolean 1, du paramètre 13-41 Op�
 
 #### 13-40 Logic Rule Boolean 1
 
-|**Valeur par défaut :**|[0] False|**Type de paramètre :**|Option, tableau [6]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] False</td><td><strong>Type de paramètre :</strong></td><td>Option, tableau [6]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la première entrée booléenne (Vrai ou Faux) pour la règle logique sélectionnée.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|False|Saisir la valeur fixe de False dans la règle logique.|
-|[1]|True|Saisir la valeur fixe de True dans la règle logique.|
-|[2]|Running|Voir leparamètre 13-01 Start Eventpour une description plus|
-|||détaillée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>False</td><td>Saisir la valeur fixe de False dans la règle logique.</td></tr>
+<tr><td>[1]</td><td>True</td><td>Saisir la valeur fixe de True dans la règle logique.</td></tr>
+<tr><td>[2]</td><td>Running</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0132-15.png){width=705px}
 
 <span id="page-133"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[3]|In range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[4]|On reference|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[7]|Out of current range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[8]|Below I low|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[9]|Above I high|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[16]|Thermal warning|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[17]|Mains out of range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[18]|Reversing|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[19]|Warning|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[20]|Alarm (trip)|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[21]|Alarm (trip lock)|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[22]|Comparator 0|Utiliser le résultat du comparateur 0 dans la règle logique.|
-|[23]|Comparator 1|Utiliser le résultat du comparateur 1 dans la règle logique.|
-|[24]|Comparator 2|Utiliser le résultat du comparateur 2 dans la règle logique.|
-|[25]|Comparator 3|Utiliser le résultat du comparateur 3 dans la règle logique.|
-|[26]|Logic rule 0|Utiliser le résultat de la règle logique 0 dans la règle logique.|
-|[27]|Logic rule 1|Utiliser le résultat de la règle logique 1 dans la règle logique.|
-|[28]|Logic rule 2|Utiliser le résultat de la règle logique 2 dans la règle logique.|
-|[29]|Logic rule 3|Utiliser le résultat de la règle logique 3 dans la règle logique.|
-|[30]|SL Time-out 0|Utiliser le résultat de la temporisation 0 dans la règle logique.|
-|[31]|SL Time-out 1|Utiliser le résultat de la temporisation 1 dans la règle logique.|
-|[32]|SL Time-out 2|Utiliser le résultat de la temporisation 2 dans la règle logique.|
-|[33]|Digital input DI18|Utiliser la valeur de DI18 dans la règle logique (haut = Vrai).|
-|[34]|Digital input DI19|Utiliser la valeur de DI19 dans la règle logique (haut = Vrai).|
-|[35]|Digital input DI27|Utiliser la valeur de DI27 dans la règle logique (haut = Vrai).|
-|[36]|Digital input DI29|Utiliser la valeur de DI29 dans la règle logique (haut = Vrai).|
-|[39]|Start command|Cette règle logique est Vrai si le variateur est démarré par quelque<br>moyen que ce soit (via une entrée digitale ou autre).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[3]</td><td>In range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[4]</td><td>On reference</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[8]</td><td>Below I low</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[9]</td><td>Above I high</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[18]</td><td>Reversing</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[19]</td><td>Warning</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td>Utiliser le résultat du comparateur 0 dans la règle logique.</td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td>Utiliser le résultat du comparateur 1 dans la règle logique.</td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td>Utiliser le résultat du comparateur 3 dans la règle logique.</td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td>Utiliser le résultat de la règle logique 0 dans la règle logique.</td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td>Utiliser le résultat de la règle logique 1 dans la règle logique.</td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td>Utiliser le résultat de la règle logique 2 dans la règle logique.</td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td>Utiliser le résultat de la règle logique 3 dans la règle logique.</td></tr>
+<tr><td>[30]</td><td>SL Time-out 0</td><td>Utiliser le résultat de la temporisation 0 dans la règle logique.</td></tr>
+<tr><td>[31]</td><td>SL Time-out 1</td><td>Utiliser le résultat de la temporisation 1 dans la règle logique.</td></tr>
+<tr><td>[32]</td><td>SL Time-out 2</td><td>Utiliser le résultat de la temporisation 2 dans la règle logique.</td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td>Utiliser la valeur de DI18 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td>Utiliser la valeur de DI19 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td>Utiliser la valeur de DI27 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td>Utiliser la valeur de DI29 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[39]</td><td>Start command</td><td>Cette règle logique est Vrai si le variateur est démarré par quelque moyen que ce soit (via une entrée digitale ou autre).</td></tr>
+</table>
+</div>
 
 <span id="page-134"></span>
 
@@ -328,25 +384,30 @@ Sélectionner la première entrée booléenne (Vrai ou Faux) pour la règle logi
 |[83]|Broken Belt|Une condition de courroie cassée a été détectée. Activer cette<br>fonction dans leparamètre 22-60 Broken Belt Function.|
 |**13-41 Logic Rule Operator 1**|||
 
-|**Valeur par défaut :**|[0] Disabled|**Type de paramètre :**|Option, tableau [6]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Disabled</td><td><strong>Type de paramètre :</strong></td><td>Option, tableau [6]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner le premier opérateur logique à utiliser sur les entrées booléennes à partir du paramètre 13-40 Logic Rule Boolean 1 et du paramètre 13-42 Logic Rule Boolean 2. C’est un paramètre sous forme de tableau contenant les opérateurs logiques 0 à 5.
 
-|**Option**<br>**Nom**|
-|---|
-|[0]*<br>Disabled|
-|[1]<br>AND|
-|[2]<br>OR|
-|[3]<br>AND NOT|
-|[4]<br>OR NOT|
-|[5]<br>NOT AND|
-|[6]<br>NOT OR|
-|[7]<br>NOT AND NOT|
-|[8]<br>NOT OR NOT|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td></tr>
+<tr><td>[1]</td><td>AND</td></tr>
+<tr><td>[2]</td><td>OR</td></tr>
+<tr><td>[3]</td><td>AND NOT</td></tr>
+<tr><td>[4]</td><td>OR NOT</td></tr>
+<tr><td>[5]</td><td>NOT AND</td></tr>
+<tr><td>[6]</td><td>NOT OR</td></tr>
+<tr><td>[7]</td><td>NOT AND NOT</td></tr>
+<tr><td>[8]</td><td>NOT OR NOT</td></tr>
+</table>
+</div>
 
 ![](../_img/p0134-05.png){width=703px}
 
@@ -354,287 +415,327 @@ Sélectionner le premier opérateur logique à utiliser sur les entrées boolée
 
 #### 13-42 Logic Rule Boolean 2
 
-|**Valeur par défaut :**|[0] False|**Type de paramètre :**|Option, tableau [6]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] False</td><td><strong>Type de paramètre :</strong></td><td>Option, tableau [6]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la deuxième entrée booléenne (Vrai ou Faux) pour la règle logique sélectionnée.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|False|Saisir la valeur fixe de False dans la règle logique.|
-|[1]|True|Saisir la valeur fixe de True dans la règle logique.|
-|[2]|Running|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[3]|In range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[4]|On reference|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[7]|Out of current range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[8]|Below I low|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[9]|Above I high|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[16]|Thermal warning|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[17]|Mains out of range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[18]|Reversing|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[19]|Warning|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[20]|Alarm (trip)|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[21]|Alarm (trip lock)|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[22]|Comparator 0|Utiliser le résultat du comparateur 0 dans la règle logique.|
-|[23]|Comparator 1|Utiliser le résultat du comparateur 1 dans la règle logique.|
-|[24]|Comparator 2|Utiliser le résultat du comparateur 2 dans la règle logique.|
-|[25]|Comparator 3|Utiliser le résultat du comparateur 3 dans la règle logique.|
-|[26]|Logic rule 0|Utiliser le résultat de la règle logique 0 dans la règle logique.|
-|[27]|Logic rule 1|Utiliser le résultat de la règle logique 1 dans la règle logique.|
-|[28]|Logic rule 2|Utiliser le résultat de la règle logique 2 dans la règle logique.|
-|[29]|Logic rule 3|Utiliser le résultat de la règle logique 3 dans la règle logique.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>False</td><td>Saisir la valeur fixe de False dans la règle logique.</td></tr>
+<tr><td>[1]</td><td>True</td><td>Saisir la valeur fixe de True dans la règle logique.</td></tr>
+<tr><td>[2]</td><td>Running</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[3]</td><td>In range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[4]</td><td>On reference</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[8]</td><td>Below I low</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[9]</td><td>Above I high</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[18]</td><td>Reversing</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[19]</td><td>Warning</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td>Utiliser le résultat du comparateur 0 dans la règle logique.</td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td>Utiliser le résultat du comparateur 1 dans la règle logique.</td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td>Utiliser le résultat du comparateur 3 dans la règle logique.</td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td>Utiliser le résultat de la règle logique 0 dans la règle logique.</td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td>Utiliser le résultat de la règle logique 1 dans la règle logique.</td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td>Utiliser le résultat de la règle logique 2 dans la règle logique.</td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td>Utiliser le résultat de la règle logique 3 dans la règle logique.</td></tr>
+</table>
+</div>
 
 <span id="page-136"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[30]|SL Time-out 0|Utiliser le résultat de la temporisation 0 dans la règle logique.|
-|[31]|SL Time-out 1|Utiliser le résultat de la temporisation 1 dans la règle logique.|
-|[32]|SL Time-out 2|Utiliser le résultat de la temporisation 2 dans la règle logique.|
-|[33]|Digital input DI18|Utiliser la valeur de DI18 dans la règle logique (haut = Vrai).|
-|[34]|Digital input DI19|Utiliser la valeur de DI19 dans la règle logique (haut = Vrai).|
-|[35]|Digital input DI27|Utiliser la valeur de DI27 dans la règle logique (haut = Vrai).|
-|[36]|Digital input DI29|Utiliser la valeur de DI29 dans la règle logique (haut = Vrai).|
-|[39]|Start command|Cette règle logique est Vrai si le variateur est démarré par quelque<br>moyen que ce soit (via une entrée digitale ou autre).|
-|[40]|Drive stopped|Cette règle logique est Vrai si le variateur est arrêté ou mis en roue<br>libre par quelque moyen que ce soit (via une entrée digitale ou<br>autre).|
-|[42]|Auto Reset Trip|Cette règle logique est Vrai si le variateur est arrêté (mais sans<br>alarme verrouillée) et si un reset automatique est émis.|
-|[50]|Comparator 4|Utiliser le résultat du comparateur 4 dans la règle logique.|
-|[51]|Comparator 5|Utiliser le résultat du comparateur 5 dans la règle logique.|
-|[60]|Logic rule 4|Utiliser le résultat de la règle logique 4 dans la règle logique.|
-|[61]|Logic rule 5|Utiliser le résultat de la règle logique 5 dans la règle logique.|
-|[70]|SL Time-out 3|Utiliser le résultat de la temporisation 3 dans la règle logique.|
-|[71]|SL Time-out 4|Utiliser le résultat de la temporisation 4 dans la règle logique.|
-|[72]|SL Time-out 5|Utiliser le résultat de la temporisation 5 dans la règle logique.|
-|[73]|SL Time-out 6|Utiliser le résultat de la temporisation 6 dans la règle logique.|
-|[74]|SL Time-out 7|Utiliser le résultat de la temporisation 7 dans la règle logique.|
-|[81]|Dry Pump|Une condition de pompe à sec a été détectée. Activer cette<br>fonction dans leparamètre 22-26 Dry Pump Function.|
-|[82]|End of Curve|Une condition de fin de courbe a été détectée. Activer cette<br>fonction auparamètre 22-50 End of Curve Function.|
-|[83]|Broken Belt|Une condition de courroie cassée a été détectée. Activer cette|
-|||fonction dans leparamètre 22-60 Broken Belt Function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[30]</td><td>SL Time-out 0</td><td>Utiliser le résultat de la temporisation 0 dans la règle logique.</td></tr>
+<tr><td>[31]</td><td>SL Time-out 1</td><td>Utiliser le résultat de la temporisation 1 dans la règle logique.</td></tr>
+<tr><td>[32]</td><td>SL Time-out 2</td><td>Utiliser le résultat de la temporisation 2 dans la règle logique.</td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td>Utiliser la valeur de DI18 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td>Utiliser la valeur de DI19 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td>Utiliser la valeur de DI27 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td>Utiliser la valeur de DI29 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[39]</td><td>Start command</td><td>Cette règle logique est Vrai si le variateur est démarré par quelque moyen que ce soit (via une entrée digitale ou autre).</td></tr>
+<tr><td>[40]</td><td>Drive stopped</td><td>Cette règle logique est Vrai si le variateur est arrêté ou mis en roue libre par quelque moyen que ce soit (via une entrée digitale ou autre).</td></tr>
+<tr><td>[42]</td><td>Auto Reset Trip</td><td>Cette règle logique est Vrai si le variateur est arrêté (mais sans alarme verrouillée) et si un reset automatique est émis.</td></tr>
+<tr><td>[50]</td><td>Comparator 4</td><td>Utiliser le résultat du comparateur 4 dans la règle logique.</td></tr>
+<tr><td>[51]</td><td>Comparator 5</td><td>Utiliser le résultat du comparateur 5 dans la règle logique.</td></tr>
+<tr><td>[60]</td><td>Logic rule 4</td><td>Utiliser le résultat de la règle logique 4 dans la règle logique.</td></tr>
+<tr><td>[61]</td><td>Logic rule 5</td><td>Utiliser le résultat de la règle logique 5 dans la règle logique.</td></tr>
+<tr><td>[70]</td><td>SL Time-out 3</td><td>Utiliser le résultat de la temporisation 3 dans la règle logique.</td></tr>
+<tr><td>[71]</td><td>SL Time-out 4</td><td>Utiliser le résultat de la temporisation 4 dans la règle logique.</td></tr>
+<tr><td>[72]</td><td>SL Time-out 5</td><td>Utiliser le résultat de la temporisation 5 dans la règle logique.</td></tr>
+<tr><td>[73]</td><td>SL Time-out 6</td><td>Utiliser le résultat de la temporisation 6 dans la règle logique.</td></tr>
+<tr><td>[74]</td><td>SL Time-out 7</td><td>Utiliser le résultat de la temporisation 7 dans la règle logique.</td></tr>
+<tr><td>[81]</td><td>Dry Pump</td><td>Une condition de pompe à sec a été détectée. Activer cette fonction dans le paramètre 22-26 Dry Pump Function.</td></tr>
+<tr><td>[82]</td><td>End of Curve</td><td>Une condition de fin de courbe a été détectée. Activer cette fonction au paramètre 22-50 End of Curve Function.</td></tr>
+<tr><td>[83]</td><td>Broken Belt</td><td>Une condition de courroie cassée a été détectée. Activer cette fonction dans le paramètre 22-60 Broken Belt Function.</td></tr>
+</table>
+</div>
 
 #### 13-43 Logic Rule Operator 2
 
-|**Valeur par défaut :**|[0] Disabled|**Type de paramètre :**|Option, tableau [6]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Disabled</td><td><strong>Type de paramètre :</strong></td><td>Option, tableau [6]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner le deuxième opérateur logique à utiliser sur les entrées booléennes à partir du paramètre 13-40 Logic Rule Boolean 1, du paramètre 13-41 Logic Rule Operator 1, et du paramètre 13-42 Logic Rule Boolean 2. C’est un paramètre sous forme de tableau contenant les opérateurs logiques 0 à 5.
 
 <span id="page-137"></span>
 
-|**Option**<br>**Nom**|
-|---|
-|[0]*<br>Disabled|
-|[1]<br>AND|
-|[2]<br>OR|
-|[3]<br>AND NOT|
-|[4]<br>OR NOT|
-|[5]<br>NOT AND|
-|[6]<br>NOT OR|
-|[7]<br>NOT AND NOT|
-|[8]<br>NOT OR NOT|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td></tr>
+<tr><td>[1]</td><td>AND</td></tr>
+<tr><td>[2]</td><td>OR</td></tr>
+<tr><td>[3]</td><td>AND NOT</td></tr>
+<tr><td>[4]</td><td>OR NOT</td></tr>
+<tr><td>[5]</td><td>NOT AND</td></tr>
+<tr><td>[6]</td><td>NOT OR</td></tr>
+<tr><td>[7]</td><td>NOT AND NOT</td></tr>
+<tr><td>[8]</td><td>NOT OR NOT</td></tr>
+</table>
+</div>
 
 #### 13-44 Logic Rule Boolean 3
 
-|**Valeur par défaut :**|[0] False|**Type de paramètre :**|Option, tableau [6]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] False</td><td><strong>Type de paramètre :</strong></td><td>Option, tableau [6]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner la troisième entrée booléenne (Vrai ou Faux) pour la règle logique sélectionnée. Il s’agit d’un paramètre de tableau contenant les règles logiques 0 à 5.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|False|Saisir la valeur fixe de False dans la règle logique.|
-|[1]|True|Saisir la valeur fixe de True dans la règle logique.|
-|[2]|Running|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[3]|In range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[4]|On reference|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[7]|Out of current range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[8]|Below I low|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[9]|Above I high|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[16]|Thermal warning|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[17]|Mains out of range|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[18]|Reversing|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[19]|Warning|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>False</td><td>Saisir la valeur fixe de False dans la règle logique.</td></tr>
+<tr><td>[1]</td><td>True</td><td>Saisir la valeur fixe de True dans la règle logique.</td></tr>
+<tr><td>[2]</td><td>Running</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[3]</td><td>In range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[4]</td><td>On reference</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[8]</td><td>Below I low</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[9]</td><td>Above I high</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[18]</td><td>Reversing</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[19]</td><td>Warning</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+</table>
+</div>
 
 ![](../_img/p0137-06.png){width=705px}
 
 <span id="page-138"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[20]|Alarm (trip)|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[21]|Alarm (trip lock)|Voir leparamètre 13-01 Start Eventpour une description plus<br>détaillée.|
-|[22]|Comparator 0|Utiliser le résultat du comparateur 0 dans la règle logique.|
-|[23]|Comparator 1|Utiliser le résultat du comparateur 1 dans la règle logique.|
-|[24]|Comparator 2|Utiliser le résultat du comparateur 2 dans la règle logique.|
-|[25]|Comparator 3|Utiliser le résultat du comparateur 3 dans la règle logique.|
-|[26]|Logic rule 0|Utiliser le résultat de la règle logique 0 dans la règle logique.|
-|[27]|Logic rule 1|Utiliser le résultat de la règle logique 1 dans la règle logique.|
-|[28]|Logic rule 2|Utiliser le résultat de la règle logique 2 dans la règle logique.|
-|[29]|Logic rule 3|Utiliser le résultat de la règle logique 3 dans la règle logique.|
-|[30]|SL Time-out 0|Utiliser le résultat de la temporisation 0 dans la règle logique.|
-|[31]|SL Time-out 1|Utiliser le résultat de la temporisation 1 dans la règle logique.|
-|[32]|SL Time-out 2|Utiliser le résultat de la temporisation 2 dans la règle logique.|
-|[33]|Digital input DI18|Utiliser la valeur de DI18 dans la règle logique (haut = Vrai).|
-|[34]|Digital input DI19|Utiliser la valeur de DI19 dans la règle logique (haut = Vrai).|
-|[35]|Digital input DI27|Utiliser la valeur de DI27 dans la règle logique (haut = Vrai).|
-|[36]|Digital input DI29|Utiliser la valeur de DI29 dans la règle logique (haut = Vrai).|
-|[39]|Start command|Cette règle logique est Vrai si le variateur est démarré par quelque<br>moyen que ce soit (via une entrée digitale ou autre).|
-|[40]|Drive stopped|Cette règle logique est Vrai si le variateur est arrêté ou mis en roue<br>libre par quelque moyen que ce soit (via une entrée digitale ou<br>autre).|
-|[42]|Auto Reset Trip|Cette règle logique est Vrai si le variateur est arrêté (mais sans<br>alarme verrouillée) et si un reset automatique est émis.|
-|[50]|Comparator 4|Utiliser le résultat du comparateur 4 dans la règle logique.|
-|[51]|Comparator 5|Utiliser le résultat du comparateur 5 dans la règle logique.|
-|[60]|Logic rule 4|Utiliser le résultat de la règle logique 4 dans la règle logique.|
-|[61]|Logic rule 5|Utiliser le résultat de la règle logique 5 dans la règle logique.|
-|[70]|SL Time-out 3|Utiliser le résultat de la temporisation 3 dans la règle logique.|
-|[71]|SL Time-out 4|Utiliser le résultat de la temporisation 4 dans la règle logique.|
-|[72]|SL Time-out 5|Utiliser le résultat de la temporisation 5 dans la règle logique.|
-|[73]|SL Time-out 6|Utiliser le résultat de la temporisation 6 dans la règle logique.|
-|[74]|SL Time-out 7|Utiliser le résultat de la temporisation 7 dans la règle logique.|
-|[81]|Dry Pump|Une condition de pompe à sec a été détectée. Activer cette|
-|||fonction dans leparamètre 22-26 Dry Pump Function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td>Voir le paramètre 13-01 Start Event pour une description plus détaillée.</td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td>Utiliser le résultat du comparateur 0 dans la règle logique.</td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td>Utiliser le résultat du comparateur 1 dans la règle logique.</td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td>Utiliser le résultat du comparateur 3 dans la règle logique.</td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td>Utiliser le résultat de la règle logique 0 dans la règle logique.</td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td>Utiliser le résultat de la règle logique 1 dans la règle logique.</td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td>Utiliser le résultat de la règle logique 2 dans la règle logique.</td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td>Utiliser le résultat de la règle logique 3 dans la règle logique.</td></tr>
+<tr><td>[30]</td><td>SL Time-out 0</td><td>Utiliser le résultat de la temporisation 0 dans la règle logique.</td></tr>
+<tr><td>[31]</td><td>SL Time-out 1</td><td>Utiliser le résultat de la temporisation 1 dans la règle logique.</td></tr>
+<tr><td>[32]</td><td>SL Time-out 2</td><td>Utiliser le résultat de la temporisation 2 dans la règle logique.</td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td>Utiliser la valeur de DI18 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td>Utiliser la valeur de DI19 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td>Utiliser la valeur de DI27 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td>Utiliser la valeur de DI29 dans la règle logique (haut = Vrai).</td></tr>
+<tr><td>[39]</td><td>Start command</td><td>Cette règle logique est Vrai si le variateur est démarré par quelque moyen que ce soit (via une entrée digitale ou autre).</td></tr>
+<tr><td>[40]</td><td>Drive stopped</td><td>Cette règle logique est Vrai si le variateur est arrêté ou mis en roue libre par quelque moyen que ce soit (via une entrée digitale ou autre).</td></tr>
+<tr><td>[42]</td><td>Auto Reset Trip</td><td>Cette règle logique est Vrai si le variateur est arrêté (mais sans alarme verrouillée) et si un reset automatique est émis.</td></tr>
+<tr><td>[50]</td><td>Comparator 4</td><td>Utiliser le résultat du comparateur 4 dans la règle logique.</td></tr>
+<tr><td>[51]</td><td>Comparator 5</td><td>Utiliser le résultat du comparateur 5 dans la règle logique.</td></tr>
+<tr><td>[60]</td><td>Logic rule 4</td><td>Utiliser le résultat de la règle logique 4 dans la règle logique.</td></tr>
+<tr><td>[61]</td><td>Logic rule 5</td><td>Utiliser le résultat de la règle logique 5 dans la règle logique.</td></tr>
+<tr><td>[70]</td><td>SL Time-out 3</td><td>Utiliser le résultat de la temporisation 3 dans la règle logique.</td></tr>
+<tr><td>[71]</td><td>SL Time-out 4</td><td>Utiliser le résultat de la temporisation 4 dans la règle logique.</td></tr>
+<tr><td>[72]</td><td>SL Time-out 5</td><td>Utiliser le résultat de la temporisation 5 dans la règle logique.</td></tr>
+<tr><td>[73]</td><td>SL Time-out 6</td><td>Utiliser le résultat de la temporisation 6 dans la règle logique.</td></tr>
+<tr><td>[74]</td><td>SL Time-out 7</td><td>Utiliser le résultat de la temporisation 7 dans la règle logique.</td></tr>
+<tr><td>[81]</td><td>Dry Pump</td><td>Une condition de pompe à sec a été détectée. Activer cette fonction dans le paramètre 22-26 Dry Pump Function.</td></tr>
+</table>
+</div>
 
 <span id="page-139"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[82]|End of Curve|Une condition de fin de courbe a été détectée. Activer cette<br>fonction auparamètre 22-50 End of Curve Function.|
-|[83]|Broken Belt|Une condition de courroie cassée a été détectée. Activer cette|
-|||fonction dans leparamètre 22-60 Broken Belt Function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[82]</td><td>End of Curve</td><td>Une condition de fin de courbe a été détectée. Activer cette fonction au paramètre 22-50 End of Curve Function.</td></tr>
+<tr><td>[83]</td><td>Broken Belt</td><td>Une condition de courroie cassée a été détectée. Activer cette fonction dans le paramètre 22-60 Broken Belt Function.</td></tr>
+</table>
+</div>
 
 ## 4.10.6 13-5* States 13-51 SL Controller Event
 
 Paramètres de programmation du contrôleur logique avancé.
 
-|**Valeur par défaut :**|[0] False|**Type de paramètre :**|Option, tableau [20]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] False</td><td><strong>Type de paramètre :</strong></td><td>Option, tableau [20]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’entrée booléenne (Vrai ou Faux) pour définir l’événement de contrôleur logique avancé. Voir le paramètre 13-02 Stop Event pour une description plus détaillée des options et de leurs fonctions. C’est un paramètre sous forme de tableau contenant les événements de SLC 0 à 19.
 
-|**Option**|**Nom**|
-|---|---|
-|[0]*|False|
-|[1]|True|
-|[2]|Running|
-|[3]|In range|
-|[4]|On reference|
-|[7]|Out of current range|
-|[8]|Below I low|
-|[9]|Above I high|
-|[16]|Thermal warning|
-|[17]|Mains out of range|
-|[18]|Reversing|
-|[19]|Warning|
-|[20]|Alarm (trip)|
-|[21]|Alarm (trip lock)|
-|[22]|Comparator 0|
-|[23]|Comparator 1|
-|[24]|Comparator 2|
-|[25]|Comparator 3|
-|[26]|Logic rule 0|
-|[27]|Logic rule 1|
-|[28]|Logic rule 2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[0]*</td><td>False</td></tr>
+<tr><td>[1]</td><td>True</td></tr>
+<tr><td>[2]</td><td>Running</td></tr>
+<tr><td>[3]</td><td>In range</td></tr>
+<tr><td>[4]</td><td>On reference</td></tr>
+<tr><td>[7]</td><td>Out of current range</td></tr>
+<tr><td>[8]</td><td>Below I low</td></tr>
+<tr><td>[9]</td><td>Above I high</td></tr>
+<tr><td>[16]</td><td>Thermal warning</td></tr>
+<tr><td>[17]</td><td>Mains out of range</td></tr>
+<tr><td>[18]</td><td>Reversing</td></tr>
+<tr><td>[19]</td><td>Warning</td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td></tr>
+<tr><td>[22]</td><td>Comparator 0</td></tr>
+<tr><td>[23]</td><td>Comparator 1</td></tr>
+<tr><td>[24]</td><td>Comparator 2</td></tr>
+<tr><td>[25]</td><td>Comparator 3</td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td></tr>
+</table>
+</div>
 
 ![](../_img/p0139-07.png){width=703px}
 
 <span id="page-140"></span>
 
-|**Option**|**Nom**|
-|---|---|
-|[29]|Logic rule 3|
-|[30]|SL time-out 0|
-|[31]|SL time-out 1|
-|[32]|SL time-out 2|
-|[33]|Digital input DI18|
-|[34]|Digital input DI19|
-|[35]|Digital input DI27|
-|[36]|Digital input DI29|
-|[39]|Start command|
-|[40]|Drive stopped|
-|[42]|Auto reset trip|
-|[50]|Comparator 4|
-|[51]|Comparator 5|
-|[60]|Logic rule 4|
-|[61]|Logic rule 5|
-|[70]|SL time-out 3|
-|[71]|SL time-out 4|
-|[72]|SL time-out 5|
-|[73]|SL time-out 6|
-|[74]|SL time-out 7|
-|[81]|Dry Pump|
-|[82]|End of curve|
-|[83]|Broken belt|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th></tr>
+<tr><td>[29]</td><td>Logic rule 3</td></tr>
+<tr><td>[30]</td><td>SL time-out 0</td></tr>
+<tr><td>[31]</td><td>SL time-out 1</td></tr>
+<tr><td>[32]</td><td>SL time-out 2</td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td></tr>
+<tr><td>[39]</td><td>Start command</td></tr>
+<tr><td>[40]</td><td>Drive stopped</td></tr>
+<tr><td>[42]</td><td>Auto reset trip</td></tr>
+<tr><td>[50]</td><td>Comparator 4</td></tr>
+<tr><td>[51]</td><td>Comparator 5</td></tr>
+<tr><td>[60]</td><td>Logic rule 4</td></tr>
+<tr><td>[61]</td><td>Logic rule 5</td></tr>
+<tr><td>[70]</td><td>SL time-out 3</td></tr>
+<tr><td>[71]</td><td>SL time-out 4</td></tr>
+<tr><td>[72]</td><td>SL time-out 5</td></tr>
+<tr><td>[73]</td><td>SL time-out 6</td></tr>
+<tr><td>[74]</td><td>SL time-out 7</td></tr>
+<tr><td>[81]</td><td>Dry Pump</td></tr>
+<tr><td>[82]</td><td>End of curve</td></tr>
+<tr><td>[83]</td><td>Broken belt</td></tr>
+</table>
+</div>
 
 #### 13-52 SL Controller Action
 
-|**Valeur par défaut :**|[0] Disabled|**Type de paramètre :**|Option, tableau [20]|
-|---|---|---|---|
-|**Process :**|1 process|**Indice de conversion :**|–|
-|**Type de données :**|Uint8|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>[0] Disabled</td><td><strong>Type de paramètre :</strong></td><td>Option, tableau [20]</td></tr>
+<tr><td><strong>Process :</strong></td><td>1 process</td><td><strong>Indice de conversion :</strong></td><td>–</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Sélectionner l’action correspondant à l’événement SLC. Les actions sont exécutées lorsque l’événement correspondant (défini dans le paramètre 13-51 SL Controller Event) est évalué comme étant Vrai. C’est un paramètre sous forme de tableau contenant les actions de SLC 0 à 19.
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[0]*|Disabled|Cette fonction n’est pas activée.|
-|[1]|No action|Aucune action.|
-|[2]|Select setup 1|Régler le process actif (paramètre 0-10 Active Set-up) sur setup 1.|
-|[3]|Select setup 2|Régler le process actif (paramètre 0-10 Active Set-up) sur setup 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Disabled</td><td>Cette fonction n’est pas activée.</td></tr>
+<tr><td>[1]</td><td>No action</td><td>Aucune action.</td></tr>
+<tr><td>[2]</td><td>Select setup 1</td><td>Régler le process actif (paramètre 0-10 Active Set-up) sur setup 1.</td></tr>
+<tr><td>[3]</td><td>Select setup 2</td><td>Régler le process actif (paramètre 0-10 Active Set-up) sur setup 2.</td></tr>
+</table>
+</div>
 
 <span id="page-141"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[10]|Select preset ref 0|Sélectionner la référence prédéfinie 0.|
-|[11]|Select preset ref 1|Sélectionner la référence prédéfinie 1.|
-|[12]|Select preset ref 2|Sélectionner la référence prédéfinie 2.|
-|[13]|Select preset ref 3|Sélectionner la référence prédéfinie 3.|
-|[14]|Select preset ref 4|Sélectionner la référence prédéfinie 4.|
-|[15]|Select preset ref 5|Sélectionner la référence prédéfinie 5.|
-|[16]|Select preset ref 6|Sélectionner la référence prédéfinie 6.|
-|[17]|Select preset ref 7|Sélectionner la référence prédéfinie 7. Si l’on modifie la référence<br>prédéfinie active, elle fusionne avec d’autres commandes de<br>référence prédéfinie provenant des entrées digitales ou via un bus<br>de terrain.|
-|[18]|Select ramp 1|Sélectionner la rampe 1.|
-|[19]|Select ramp 2|Sélectionner la rampe 2.|
-|[22]|Run|Émettre une commande de démarrage à destination du variateur.|
-|[23]|Run reverse|Émettre une commande de démarrage inversé à destination du<br>variateur.|
-|[24]|Stop|Émettre une commande d’arrêt à destination du variateur.|
-|[25]|Qstop|Émettre une commande d’arrêt rapide à destination du variateur.|
-|[26]|DC Brake|Émettre une commande d’arrêt CC à destination du variateur.|
-|[27]|Coast|Le variateur passe immédiatement en roue libre. Toutes les<br>commandes d’arrêt, y compris celui de roue libre, arrêtent le SLC.|
-|[28]|Freeze output|Gèle la fréquence de sortie du variateur.|
-|[29]|Start timer 0|Démarrer la temporisation 0, voir leparamètre 13-20 SL Controller<br>Timerpour une description plus détaillée.|
-|[30]|Start timer 1|Démarrer la temporisation 1, voir leparamètre 13-20 SL Controller<br>Timerpour une description plus détaillée.|
-|[31]|Start timer 2|Démarrer la temporisation 2, voir leparamètre 13-20 SL Controller<br>Timerpour une description plus détaillée.|
-|[32]|Set digital out A low|Toute sortie avec sortie digitale 1 sélectionnée est basse (inactive).|
-|[33]|Set digital out B low|Toute sortie avec sortie digitale 2 sélectionnée est basse (inactive).|
-|[34]|Set digital out C low|Toute sortie avec sortie digitale 3 sélectionnée est basse (inactive).|
-|[35]|Set digital out D low|Toute sortie avec sortie digitale 4 sélectionnée est basse (inactive).|
-|[38]|Set digital out A high|Toute sortie avec sortie digitale 1 sélectionnée est haute (fermée).|
-|[39]|Set digital out B high|Toute sortie avec sortie digitale 2 sélectionnée est haute (fermée).|
-|[40]|Set digital out C high|Toute sortie avec sortie digitale 3 sélectionnée est haute (fermée).|
-|[41]|Set digital out D high|Toute sortie avec sortie digitale 4 sélectionnée est haute (fermée).|
-|[60]|Reset Counter A|Réinitialise le compteur A sur 0.|
-|[61]|Reset Counter B|Réinitialise le compteur B sur 0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[10]</td><td>Select preset ref 0</td><td>Sélectionner la référence prédéfinie 0.</td></tr>
+<tr><td>[11]</td><td>Select preset ref 1</td><td>Sélectionner la référence prédéfinie 1.</td></tr>
+<tr><td>[12]</td><td>Select preset ref 2</td><td>Sélectionner la référence prédéfinie 2.</td></tr>
+<tr><td>[13]</td><td>Select preset ref 3</td><td>Sélectionner la référence prédéfinie 3.</td></tr>
+<tr><td>[14]</td><td>Select preset ref 4</td><td>Sélectionner la référence prédéfinie 4.</td></tr>
+<tr><td>[15]</td><td>Select preset ref 5</td><td>Sélectionner la référence prédéfinie 5.</td></tr>
+<tr><td>[16]</td><td>Select preset ref 6</td><td>Sélectionner la référence prédéfinie 6.</td></tr>
+<tr><td>[17]</td><td>Select preset ref 7</td><td>Sélectionner la référence prédéfinie 7. Si l’on modifie la référence prédéfinie active, elle fusionne avec d’autres commandes de référence prédéfinie provenant des entrées digitales ou via un bus de terrain.</td></tr>
+<tr><td>[18]</td><td>Select ramp 1</td><td>Sélectionner la rampe 1.</td></tr>
+<tr><td>[19]</td><td>Select ramp 2</td><td>Sélectionner la rampe 2.</td></tr>
+<tr><td>[22]</td><td>Run</td><td>Émettre une commande de démarrage à destination du variateur.</td></tr>
+<tr><td>[23]</td><td>Run reverse</td><td>Émettre une commande de démarrage inversé à destination du variateur.</td></tr>
+<tr><td>[24]</td><td>Stop</td><td>Émettre une commande d’arrêt à destination du variateur.</td></tr>
+<tr><td>[25]</td><td>Qstop</td><td>Émettre une commande d’arrêt rapide à destination du variateur.</td></tr>
+<tr><td>[26]</td><td>DC Brake</td><td>Émettre une commande d’arrêt CC à destination du variateur.</td></tr>
+<tr><td>[27]</td><td>Coast</td><td>Le variateur passe immédiatement en roue libre. Toutes les commandes d’arrêt, y compris celui de roue libre, arrêtent le SLC.</td></tr>
+<tr><td>[28]</td><td>Freeze output</td><td>Gèle la fréquence de sortie du variateur.</td></tr>
+<tr><td>[29]</td><td>Start timer 0</td><td>Démarrer la temporisation 0, voir le paramètre 13-20 SL Controller Timer pour une description plus détaillée.</td></tr>
+<tr><td>[30]</td><td>Start timer 1</td><td>Démarrer la temporisation 1, voir le paramètre 13-20 SL Controller Timer pour une description plus détaillée.</td></tr>
+<tr><td>[31]</td><td>Start timer 2</td><td>Démarrer la temporisation 2, voir le paramètre 13-20 SL Controller Timer pour une description plus détaillée.</td></tr>
+<tr><td>[32]</td><td>Set digital out A low</td><td>Toute sortie avec sortie digitale 1 sélectionnée est basse (inactive).</td></tr>
+<tr><td>[33]</td><td>Set digital out B low</td><td>Toute sortie avec sortie digitale 2 sélectionnée est basse (inactive).</td></tr>
+<tr><td>[34]</td><td>Set digital out C low</td><td>Toute sortie avec sortie digitale 3 sélectionnée est basse (inactive).</td></tr>
+<tr><td>[35]</td><td>Set digital out D low</td><td>Toute sortie avec sortie digitale 4 sélectionnée est basse (inactive).</td></tr>
+<tr><td>[38]</td><td>Set digital out A high</td><td>Toute sortie avec sortie digitale 1 sélectionnée est haute (fermée).</td></tr>
+<tr><td>[39]</td><td>Set digital out B high</td><td>Toute sortie avec sortie digitale 2 sélectionnée est haute (fermée).</td></tr>
+<tr><td>[40]</td><td>Set digital out C high</td><td>Toute sortie avec sortie digitale 3 sélectionnée est haute (fermée).</td></tr>
+<tr><td>[41]</td><td>Set digital out D high</td><td>Toute sortie avec sortie digitale 4 sélectionnée est haute (fermée).</td></tr>
+<tr><td>[60]</td><td>Reset Counter A</td><td>Réinitialise le compteur A sur 0.</td></tr>
+<tr><td>[61]</td><td>Reset Counter B</td><td>Réinitialise le compteur B sur 0.</td></tr>
+</table>
+</div>
 
 <span id="page-142"></span>
 
-|**Option**|**Nom**|**Description**|
-|---|---|---|
-|[70]|Start Timer 3|Démarrer la temporisation 3, voir leparamètre 13-20 SL Controller<br>Timerpour une description plus détaillée.|
-|[71]|Start Timer 4|Démarrer la temporisation 4, voir leparamètre 13-20 SL Controller<br>Timerpour une description plus détaillée.|
-|[72]|Start Timer 5|Démarrer la temporisation 5, voir leparamètre 13-20 SL Controller<br>Timerpour une description plus détaillée.|
-|[73]|Start Timer 6|Démarrer la temporisation 6, voir leparamètre 13-20 SL Controller<br>Timerpour une description plus détaillée.|
-|[74]|Start Timer 7|Démarrer la temporisation 7, voir leparamètre 13-20 SL Controller<br>Timerpour une description plus détaillée.|
-|[100]|Reset Alarm|Réinitialiser l’alarme.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Nom</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[70]</td><td>Start Timer 3</td><td>Démarrer la temporisation 3, voir le paramètre 13-20 SL Controller Timer pour une description plus détaillée.</td></tr>
+<tr><td>[71]</td><td>Start Timer 4</td><td>Démarrer la temporisation 4, voir le paramètre 13-20 SL Controller Timer pour une description plus détaillée.</td></tr>
+<tr><td>[72]</td><td>Start Timer 5</td><td>Démarrer la temporisation 5, voir le paramètre 13-20 SL Controller Timer pour une description plus détaillée.</td></tr>
+<tr><td>[73]</td><td>Start Timer 6</td><td>Démarrer la temporisation 6, voir le paramètre 13-20 SL Controller Timer pour une description plus détaillée.</td></tr>
+<tr><td>[74]</td><td>Start Timer 7</td><td>Démarrer la temporisation 7, voir le paramètre 13-20 SL Controller Timer pour une description plus détaillée.</td></tr>
+<tr><td>[100]</td><td>Reset Alarm</td><td>Réinitialiser l’alarme.</td></tr>
+</table>
+</div>

@@ -6,67 +6,85 @@
 
 Select a response to trigger a simulated event.
 
-|**Default Value:**|0 (No Action)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1400|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (No Action)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1400</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No Action|No event is triggered.|
-|1|Response 1|Activate event response 1.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No Action</td><td>No event is triggered.</td></tr>
+<tr><td>1</td><td>Response 1</td><td>Activate event response 1.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0349-22.png){width=720px}
 
 <span id="page-350"></span>
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|2|Response 2|Activate event response 2.|
-|3|Response 3|Activate event response 3.|
-|4|Response 4|Activate event response 4.|
-|5|Response 5|Activate event response 5.|
-|6|Response 6|Activate event response 6.|
-|7|Response 7|Activate event response 7.|
-|8|Response 8|Activate event response 8.|
-|9|Response 9|Activate event response 9.|
-|10|Response 10|Activate event response 10.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>2</td><td>Response 2</td><td>Activate event response 2.</td></tr>
+<tr><td>3</td><td>Response 3</td><td>Activate event response 3.</td></tr>
+<tr><td>4</td><td>Response 4</td><td>Activate event response 4.</td></tr>
+<tr><td>5</td><td>Response 5</td><td>Activate event response 5.</td></tr>
+<tr><td>6</td><td>Response 6</td><td>Activate event response 6.</td></tr>
+<tr><td>7</td><td>Response 7</td><td>Activate event response 7.</td></tr>
+<tr><td>8</td><td>Response 8</td><td>Activate event response 8.</td></tr>
+<tr><td>9</td><td>Response 9</td><td>Activate event response 9.</td></tr>
+<tr><td>10</td><td>Response 10</td><td>Activate event response 10.</td></tr>
+</table>
+</div>
 
 ### P 6.4.3.2 Simulate Persisting Event
 
 Select a response to trigger a persisting simulated event. Set back to 0 to allow a reset.
 
-|**Default Value:**|0 (No Action)|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1401|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>0 (No Action)</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1401</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|No Action|No event is triggered.|
-|1|Response 1|Activate event response 1.|
-|2|Response 2|Activate event response 2.|
-|3|Response 3|Activate event response 3.|
-|4|Response 4|Activate event response 4.|
-|5|Response 5|Activate event response 5.|
-|6|Response 6|Activate event response 6.|
-|7|Response 7|Activate event response 7.|
-|8|Response 8|Activate event response 8.|
-|9|Response 9|Activate event response 9.|
-|10|Response 10|Activate event response 10.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>No Action</td><td>No event is triggered.</td></tr>
+<tr><td>1</td><td>Response 1</td><td>Activate event response 1.</td></tr>
+<tr><td>2</td><td>Response 2</td><td>Activate event response 2.</td></tr>
+<tr><td>3</td><td>Response 3</td><td>Activate event response 3.</td></tr>
+<tr><td>4</td><td>Response 4</td><td>Activate event response 4.</td></tr>
+<tr><td>5</td><td>Response 5</td><td>Activate event response 5.</td></tr>
+<tr><td>6</td><td>Response 6</td><td>Activate event response 6.</td></tr>
+<tr><td>7</td><td>Response 7</td><td>Activate event response 7.</td></tr>
+<tr><td>8</td><td>Response 8</td><td>Activate event response 8.</td></tr>
+<tr><td>9</td><td>Response 9</td><td>Activate event response 9.</td></tr>
+<tr><td>10</td><td>Response 10</td><td>Activate event response 10.</td></tr>
+</table>
+</div>
 
 ### P 6.4.3.3 Simulate Event Number
 
 Set the number of the event to be simulated.
 
-|**Default Value:**|5260|**Parameter Type:**|Range (0 — 65535)|
-|---|---|---|---|
-|**Parameter Number:**|1402|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>5260</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 65535)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1402</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 <span id="page-351"></span>
 
@@ -90,35 +108,47 @@ A small set of events cannot be reset by the auto reset functionality, either be
 
 Enable the automatic resetting of faults.
 
-|**Default Value:**|False|**Parameter Type:**|Selection|
-|---|---|---|---|
-|**Parameter Number:**|1405|**Unit:**|–|
-|**Data Type:**|BOOL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>False</td><td><strong>Parameter Type:</strong></td><td>Selection</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1405</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>BOOL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 The following are the selections for the parameter.
 
-|**Selection Number**|**Selection Name**|**Selection Description**|
-|---|---|---|
-|0|Disabled|Disables the function.|
-|1|Enabled|Enables the function.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Selection Number</strong></th><th><strong>Selection Name</strong></th><th><strong>Selection Description</strong></th></tr>
+<tr><td>0</td><td>Disabled</td><td>Disables the function.</td></tr>
+<tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
+</table>
+</div>
 
 ### P 6.4.4.2 Auto Reset Max Attempts
 
 Set the maximum number of automatic resets that is allowed before a manual reset is required. 0 means the drive will auto reset infinite times. Some events can not be auto reset due to hardware protection or for safety reasons.
 
-|**Default Value:**|3|**Parameter Type:**|Range (0 — 20)|
-|---|---|---|---|
-|**Parameter Number:**|1406|**Unit:**|–|
-|**Data Type:**|UINT|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>3</td><td><strong>Parameter Type:</strong></td><td>Range (0 — 20)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1406</td><td><strong>Unit:</strong></td><td>–</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ### P 6.4.4.3 Auto Reset Time Interval
 
 Set the time interval from when an event happens to when it is automatically reset.
 
-|**Default Value:**|10|**Parameter Type:**|Range (1 — 600)|
-|---|---|---|---|
-|**Parameter Number:**|1407|**Unit:**|s|
-|**Data Type:**|REAL|**Access Type:**|Read/Write|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default Value:</strong></td><td>10</td><td><strong>Parameter Type:</strong></td><td>Range (1 — 600)</td></tr>
+<tr><td><strong>Parameter Number:</strong></td><td>1407</td><td><strong>Unit:</strong></td><td>s</td></tr>
+<tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0351-20.png){width=720px}
 

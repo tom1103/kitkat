@@ -2,280 +2,284 @@
 
 ## 13-51 SL Controller Event
 
-|**Default value:**|–|**Parameter type:**<br>Option, Array [20]|
-|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]|False|Select the boolean input (true or false) to define the smart logic<br>controller event. See parameter13-01 Start Event(options[0]<br>False–[61] Logic rule 5) and parameter13-02 Stop Event(options<br>[70] SL Time-out 3–[74] SL Time-out 7) for more information.|
-|[1]|True||
-|[2]|Running||
-|[3]|In range||
-|[4]|On reference||
-|[5]|Torque limit||
-|[6]|Current limit||
-|[7]|Out of current range||
-|[8]|Below I low||
-|[9]|Above I high||
-|[10]|Out of speed range||
-|[11]|Below speed low||
-|[12]|Above speed high||
-|[13]|Out of feedb. range||
-|[14]|Below feedb. low||
-|[15]|Above feedb. high||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>False</td><td>Select the boolean input (true or false) to define the smart logic controller event. See parameter 13-01 Start Event (options [0] False–[61] Logic rule 5) and parameter 13-02 Stop Event (options [70] SL Time-out 3–[74] SL Time-out 7) for more information.</td></tr>
+<tr><td>[1]</td><td>True</td><td></td></tr>
+<tr><td>[2]</td><td>Running</td><td></td></tr>
+<tr><td>[3]</td><td>In range</td><td></td></tr>
+<tr><td>[4]</td><td>On reference</td><td></td></tr>
+<tr><td>[5]</td><td>Torque limit</td><td></td></tr>
+<tr><td>[6]</td><td>Current limit</td><td></td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td></td></tr>
+<tr><td>[8]</td><td>Below I low</td><td></td></tr>
+<tr><td>[9]</td><td>Above I high</td><td></td></tr>
+<tr><td>[10]</td><td>Out of speed range</td><td></td></tr>
+<tr><td>[11]</td><td>Below speed low</td><td></td></tr>
+<tr><td>[12]</td><td>Above speed high</td><td></td></tr>
+<tr><td>[13]</td><td>Out of feedb. range</td><td></td></tr>
+<tr><td>[14]</td><td>Below feedb. low</td><td></td></tr>
+<tr><td>[15]</td><td>Above feedb. high</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0455-05.png){width=720px}
 
 <span id="page-456"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[16]|Thermal warning||
-|[17]|Mains out of range||
-|[18]|Reversing||
-|[19]|Warning||
-|[20]|Alarm (trip)||
-|[21]|Alarm (trip lock)||
-|[22]|Comparator 0||
-|[23]|Comparator 1||
-|[24]|Comparator 2||
-|[25]|Comparator 3||
-|[26]|Logic rule 0||
-|[27]|Logic rule 1||
-|[28]|Logic rule 2||
-|[29]|Logic rule 3||
-|[30]|SL time-out 0||
-|[31]|SL time-out 1||
-|[32]|SL time-out 2||
-|[33]|Digital input DI18||
-|[34]|Digital input DI19||
-|[35]|Digital input DI27||
-|[36]|Digital input DI29||
-|||NOTE:This option is only available in FC 302.|
-|[37]|Digital input DI32||
-|[38]|Digital input DI33||
-|[39]|Start command||
-|[40]|Drive stopped||
-|[41]|Reset trip||
-|[42]|Auto-reset trip||
-|[43]|OK key|[_OK_] is pressed. Only available on the graphical LCP.|
-|[44]|Reset key|[_Reset_] is pressed. Only available on the graphical LCP.|
-|[45]|Left key|[◄] is pressed. Only available on the graphical LCP.|
-|[46]|Right key|[►] is pressed. Only available on the graphical LCP.|
-|[47]|Up key|[▲] is pressed. Only available on the graphical LCP.|
-|[48]|Down key|[▼] is pressed. Only available on the graphical LCP.|
-|[50]|Comparator 4|Use the result of comparator 4.|
-|[51]|Comparator 5|Use the result of comparator 5.|
-|[60]|Logic rule 4|Use the result of logic rule 4.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td></td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td></td></tr>
+<tr><td>[18]</td><td>Reversing</td><td></td></tr>
+<tr><td>[19]</td><td>Warning</td><td></td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td></td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td></td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td></td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td></td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td></td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td></td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td></td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td></td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td></td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td></td></tr>
+<tr><td>[30]</td><td>SL time-out 0</td><td></td></tr>
+<tr><td>[31]</td><td>SL time-out 1</td><td></td></tr>
+<tr><td>[32]</td><td>SL time-out 2</td><td></td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td></td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td></td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td></td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td>NOTE: This option is only available in FC 302.</td></tr>
+<tr><td>[37]</td><td>Digital input DI32</td><td></td></tr>
+<tr><td>[38]</td><td>Digital input DI33</td><td></td></tr>
+<tr><td>[39]</td><td>Start command</td><td></td></tr>
+<tr><td>[40]</td><td>Drive stopped</td><td></td></tr>
+<tr><td>[41]</td><td>Reset trip</td><td></td></tr>
+<tr><td>[42]</td><td>Auto-reset trip</td><td></td></tr>
+<tr><td>[43]</td><td>OK key</td><td>[OK] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[44]</td><td>Reset key</td><td>[Reset] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[45]</td><td>Left key</td><td>[◄] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[46]</td><td>Right key</td><td>[►] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[47]</td><td>Up key</td><td>[▲] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[48]</td><td>Down key</td><td>[▼] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[50]</td><td>Comparator 4</td><td>Use the result of comparator 4.</td></tr>
+<tr><td>[51]</td><td>Comparator 5</td><td>Use the result of comparator 5.</td></tr>
+<tr><td>[60]</td><td>Logic rule 4</td><td>Use the result of logic rule 4.</td></tr>
+</table>
+</div>
 
 <span id="page-457"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[61]|Logic rule 5|Use the result of logic rule 5.|
-|[70]|SL time-out 3||
-|[71]|SL time-out 4||
-|[72]|SL time-out 5||
-|[73]|SL time-out 6||
-|[74]|SL time-out 7||
-|[75]|Start command given||
-|[76]|Digital input X30/2||
-|[77]|Digital input X30/3||
-|[78]|Digital input X30/4||
-|[79]|Digital input X46/1||
-|[80]|Digital input X46/3||
-|[81]|Digital input X46/5||
-|[82]|Digital input X46/7||
-|[83]|Digital input X46/9||
-|[84]|Digital input X46/11||
-|[85]|Digital input X46/13||
-|[90]|ATEX ETR cur. warning|Available if parameter1-90 Motor Thermal Protectionis set<br>to[20] ATEX ETRor[21] Advanced ETR. If_alarm 164, ATEX ETR_<br>_cur.lim.alarm_is active, the output is 1.|
-|[91]|ATEX ETR cur. alarm|Available if parameter1-90 Motor Thermal Protectionis set<br>to[20] ATEX ETRor[21] Advanced ETR. If_alarm 166, ATEX ETR_<br>_freq.lim.alarm_is active, the output is 1.|
-|[92]|ATEX ETR freq. warning|Available if parameter1-90 Motor Thermal Protectionis set<br>to[20] ATEX ETRor[21] Advanced ETR. If_alarm 163, ATEX ETR_<br>_cur.lim.warning_is active, the output is 1.|
-|[93]|ATEX ETR freq. alarm|Available if parameter1-90 Motor Thermal Protectionis set to<br>[20] ATEX ETRor[21] Advanced ETR. If_warning 165, ATEX ETR_<br>_freq.lim.warning_is active, the output is 1.|
-|[94]|RS Flipflop 0|See parameter group13-1* Comparators.|
-|[95]|RS Flipflop 1|See parameter group13-1* Comparators.|
-|[96]|RS Flipflop 2|See parameter group13-1* Comparators.|
-|[97]|RS Flipflop 3|See parameter group13-1* Comparators.|
-|[98]|RS Flipflop 4|See parameter group13-1* Comparators.|
-|[99]|RS Flipflop 5|See parameter group13-1* Comparators.|
-|[100]|RS Flipflop 6|See parameter group13-1* Comparators.|
-|[101]|RS Flipflop 7|See parameter group13-1* Comparators.|
-|[102]|Relay 1||
-|[103]|Relay 2||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[61]</td><td>Logic rule 5</td><td>Use the result of logic rule 5.</td></tr>
+<tr><td>[70]</td><td>SL time-out 3</td><td></td></tr>
+<tr><td>[71]</td><td>SL time-out 4</td><td></td></tr>
+<tr><td>[72]</td><td>SL time-out 5</td><td></td></tr>
+<tr><td>[73]</td><td>SL time-out 6</td><td></td></tr>
+<tr><td>[74]</td><td>SL time-out 7</td><td></td></tr>
+<tr><td>[75]</td><td>Start command given</td><td></td></tr>
+<tr><td>[76]</td><td>Digital input X30/2</td><td></td></tr>
+<tr><td>[77]</td><td>Digital input X30/3</td><td></td></tr>
+<tr><td>[78]</td><td>Digital input X30/4</td><td></td></tr>
+<tr><td>[79]</td><td>Digital input X46/1</td><td></td></tr>
+<tr><td>[80]</td><td>Digital input X46/3</td><td></td></tr>
+<tr><td>[81]</td><td>Digital input X46/5</td><td></td></tr>
+<tr><td>[82]</td><td>Digital input X46/7</td><td></td></tr>
+<tr><td>[83]</td><td>Digital input X46/9</td><td></td></tr>
+<tr><td>[84]</td><td>Digital input X46/11</td><td></td></tr>
+<tr><td>[85]</td><td>Digital input X46/13</td><td></td></tr>
+<tr><td>[90]</td><td>ATEX ETR cur. warning</td><td>Available if parameter 1-90 Motor Thermal Protection is set<br>to [20] ATEX ETR or [21] Advanced ETR. If alarm 164, ATEX ETR cur.lim.alarm is active, the output is 1.</td></tr>
+<tr><td>[91]</td><td>ATEX ETR cur. alarm</td><td>Available if parameter 1-90 Motor Thermal Protection is set<br>to [20] ATEX ETR or [21] Advanced ETR. If alarm 166, ATEX ETR freq.lim.alarm is active, the output is 1.</td></tr>
+<tr><td>[92]</td><td>ATEX ETR freq. warning</td><td>Available if parameter 1-90 Motor Thermal Protection is set<br>to [20] ATEX ETR or [21] Advanced ETR. If alarm 163, ATEX ETR cur.lim.warning is active, the output is 1.</td></tr>
+<tr><td>[93]</td><td>ATEX ETR freq. alarm</td><td>Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If warning 165, ATEX ETR freq.lim.warning is active, the output is 1.</td></tr>
+<tr><td>[94]</td><td>RS Flipflop 0</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[95]</td><td>RS Flipflop 1</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[96]</td><td>RS Flipflop 2</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[97]</td><td>RS Flipflop 3</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[98]</td><td>RS Flipflop 4</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[99]</td><td>RS Flipflop 5</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[100]</td><td>RS Flipflop 6</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[101]</td><td>RS Flipflop 7</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[102]</td><td>Relay 1</td><td></td></tr>
+<tr><td>[103]</td><td>Relay 2</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0457-02.png){width=720px}
 
 <span id="page-458"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[104]|Relay 3|X47/VLT® Extended Relay Card MCB 113.|
-|[105]|Relay 4|X47/VLT® Extended Relay Card MCB 113.|
-|[106]|Relay 5|X47/VLT® Extended Relay Card MCB 113.|
-|[107]|Relay 6|X47/VLT® Extended Relay Card MCB 113.|
-|[108]|Relay 7|X34/VLT® Relay Card MCB 105.|
-|[109]|Relay 8|X34/VLT® Relay Card MCB 105.|
-|[110]|Relay 9|X34/VLT® Relay Card MCB 105.|
-|[212]|Emergency mode||
-|[222]|Homing OK||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||Homing is completed with the selected homing function<br>(parameter17-80 Homing Function).|
-|[223]|On target||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||Positioning is completed and the on target signal is sent when the<br>actual position is within parameter3-05 On Reference Window<br>for the duration of parameter3-09 On Target Timeand the actual<br>speed does not exceed parameter3-05 On Reference Window.|
-|[224]|Position error||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||The position error exceeds the value in parameter4-71 Maximum<br>Position Errorfor the time set in parameter4-72 Position Error<br>Timeout.|
-|[225]|Position limit||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||The position is outside the limits set in parameter3-06 Minimum<br>Positionand parameter3-07 Maximum Position.|
-|[226]|Touch on target||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||Target position is reached in touch probe position mode.|
-|[227]|Touch activated|Touch probe positioning is active. The drive monitors the touch<br>probe sensor input.|
-|[228]|Comparator 6||
-|[229]|Comparator 7||
-|[230]|Comparator 8||
-|[231]|Comparator 9||
-|[232]|Logic rule 6||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[104]</td><td>Relay 3</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[105]</td><td>Relay 4</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[106]</td><td>Relay 5</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[107]</td><td>Relay 6</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[108]</td><td>Relay 7</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[109]</td><td>Relay 8</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[110]</td><td>Relay 9</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[212]</td><td>Emergency mode</td><td></td></tr>
+<tr><td>[222]</td><td>Homing OK</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>Homing is completed with the selected homing function (parameter 17-80 Homing Function).</td></tr>
+<tr><td>[223]</td><td>On target</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>Positioning is completed and the on target signal is sent when the actual position is within parameter 3-05 On Reference Window for the duration of parameter 3-09 On Target Time and the actual speed does not exceed parameter 3-05 On Reference Window.</td></tr>
+<tr><td>[224]</td><td>Position error</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>The position error exceeds the value in parameter 4-71 Maximum Position Error for the time set in parameter 4-72 Position Error Timeout.</td></tr>
+<tr><td>[225]</td><td>Position limit</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>The position is outside the limits set in parameter 3-06 Minimum Position and parameter 3-07 Maximum Position.</td></tr>
+<tr><td>[226]</td><td>Touch on target</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>Target position is reached in touch probe position mode.</td></tr>
+<tr><td>[227]</td><td>Touch activated</td><td>Touch probe positioning is active. The drive monitors the touch probe sensor input.</td></tr>
+<tr><td>[228]</td><td>Comparator 6</td><td></td></tr>
+<tr><td>[229]</td><td>Comparator 7</td><td></td></tr>
+<tr><td>[230]</td><td>Comparator 8</td><td></td></tr>
+<tr><td>[231]</td><td>Comparator 9</td><td></td></tr>
+<tr><td>[232]</td><td>Logic rule 6</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0458-02.png){width=701px}
 
 <span id="page-459"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[233]|Logic rule 7||
-|[234]|Logic rule 8||
-|[235]|Logic rule 9||
-|[236]|SL time-out 8||
-|[237]|SL time-out 9||
-|[238]|RS flipflop 8||
-|[239]|RS flipflop 9||
-|[240]|SL digital output A||
-|[241]|SL digital output B||
-|[242]|SL digital output C||
-|[243]|SL digital output D||
-|[244]|SL digital output E||
-|[245]|SL digital output F||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[233]</td><td>Logic rule 7</td><td></td></tr>
+<tr><td>[234]</td><td>Logic rule 8</td><td></td></tr>
+<tr><td>[235]</td><td>Logic rule 9</td><td></td></tr>
+<tr><td>[236]</td><td>SL time-out 8</td><td></td></tr>
+<tr><td>[237]</td><td>SL time-out 9</td><td></td></tr>
+<tr><td>[238]</td><td>RS flipflop 8</td><td></td></tr>
+<tr><td>[239]</td><td>RS flipflop 9</td><td></td></tr>
+<tr><td>[240]</td><td>SL digital output A</td><td></td></tr>
+<tr><td>[241]</td><td>SL digital output B</td><td></td></tr>
+<tr><td>[242]</td><td>SL digital output C</td><td></td></tr>
+<tr><td>[243]</td><td>SL digital output D</td><td></td></tr>
+<tr><td>[244]</td><td>SL digital output E</td><td></td></tr>
+<tr><td>[245]</td><td>SL digital output F</td><td></td></tr>
+</table>
+</div>
 
 ## 13-52 SL Controller Action
 
-|**Default value:**|–|**Parameter type:**|Option, Array [20]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the action corresponding to the SLC event. Actions are executed when the corresponding event (defined in parameter 13-51 SL Controller 1 Event) is evaluated as true.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|DISABLED||
-|[1]|No action||
-|[2]|Select set-up 1|Changes the active setup (parameter0-10 Active Set-up) to 1.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[3]|Select set-up 2|Changes the active setup (parameter0-10 Active Set-up) to 2.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[4]|Select set-up 3|Changes the active setup (parameter0-10 Active Set-up) to 3.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[5]|Select set-up 4|Changes the active setup (parameter0-10 Active Set-up) to 4.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[10]|Select preset ref 0|Selects preset reference 0. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>DISABLED</td><td></td></tr>
+<tr><td>[1]</td><td>No action</td><td></td></tr>
+<tr><td>[2]</td><td>Select set-up 1</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 1.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[3]</td><td>Select set-up 2</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 2.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[4]</td><td>Select set-up 3</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 3.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[5]</td><td>Select set-up 4</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 4.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[10]</td><td>Select preset ref 0</td><td>Selects preset reference 0. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+</table>
+</div>
 
 <span id="page-460"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[11]|Select preset ref 1|Selects preset reference 1. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[12]|Select preset ref 2|Selects preset reference 2. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[13]|Select preset ref 3|Selects preset reference 3. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[14]|Select preset ref 4|Selects preset reference 4. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[15]|Select preset ref 5|Selects preset reference 5. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[16]|Select preset ref 6|Selects preset reference 6. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[17]|Select preset ref 7|Selects preset reference 7. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[18]|Select ramp 1|Selects ramp 1.|
-|[19]|Select ramp 2|Selects ramp 2.|
-|[20]|Select ramp 3|Selects ramp 3.|
-|[21]|Select ramp 4|Selects ramp 4.|
-|[22]|Run|Issues a start command to the drive.|
-|[23]|Run reverse|Issues a start reverse command to the drive.|
-|[24]|Stop|Issues a stop command to the drive.|
-|[25]|Qstop|Issues a quick stop command to the drive.|
-|[26]|Dcstop|Issues a DC stop command to the drive.|
-|[27]|Coast|The drive coasts immediately. All stop commands including the<br>coast command stop the SLC.|
-|[28]|Freeze output|Freezes the output frequency of the drive.|
-|[29]|Start timer 0|Starts timer 0, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[30]|Start timer 1|Starts timer 1, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[31]|Start timer 2|Starts timer 2, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[32]|Set digital out A low|Any output with smart logic output A is low.|
-|[33]|Set digital out B low|Any output with smart logic output B is low.|
-|[34]|Set digital out C low|Any output with smart logic output C is low.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[11]</td><td>Select preset ref 1</td><td>Selects preset reference 1. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[12]</td><td>Select preset ref 2</td><td>Selects preset reference 2. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[13]</td><td>Select preset ref 3</td><td>Selects preset reference 3. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[14]</td><td>Select preset ref 4</td><td>Selects preset reference 4. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[15]</td><td>Select preset ref 5</td><td>Selects preset reference 5. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[16]</td><td>Select preset ref 6</td><td>Selects preset reference 6. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[17]</td><td>Select preset ref 7</td><td>Selects preset reference 7. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[18]</td><td>Select ramp 1</td><td>Selects ramp 1.</td></tr>
+<tr><td>[19]</td><td>Select ramp 2</td><td>Selects ramp 2.</td></tr>
+<tr><td>[20]</td><td>Select ramp 3</td><td>Selects ramp 3.</td></tr>
+<tr><td>[21]</td><td>Select ramp 4</td><td>Selects ramp 4.</td></tr>
+<tr><td>[22]</td><td>Run</td><td>Issues a start command to the drive.</td></tr>
+<tr><td>[23]</td><td>Run reverse</td><td>Issues a start reverse command to the drive.</td></tr>
+<tr><td>[24]</td><td>Stop</td><td>Issues a stop command to the drive.</td></tr>
+<tr><td>[25]</td><td>Qstop</td><td>Issues a quick stop command to the drive.</td></tr>
+<tr><td>[26]</td><td>Dcstop</td><td>Issues a DC stop command to the drive.</td></tr>
+<tr><td>[27]</td><td>Coast</td><td>The drive coasts immediately. All stop commands including the coast command stop the SLC.</td></tr>
+<tr><td>[28]</td><td>Freeze output</td><td>Freezes the output frequency of the drive.</td></tr>
+<tr><td>[29]</td><td>Start timer 0</td><td>Starts timer 0, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[30]</td><td>Start timer 1</td><td>Starts timer 1, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[31]</td><td>Start timer 2</td><td>Starts timer 2, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[32]</td><td>Set digital out A low</td><td>Any output with smart logic output A is low.</td></tr>
+<tr><td>[33]</td><td>Set digital out B low</td><td>Any output with smart logic output B is low.</td></tr>
+<tr><td>[34]</td><td>Set digital out C low</td><td>Any output with smart logic output C is low.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0460-02.png){width=701px}
 
 <span id="page-461"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[35]|Set digital out D low|Any output with smart logic output D is low.|
-|[36]|Set digital out E low|Any output with smart logic output E is low.|
-|[37]|Set digital out F low|Any output with smart logic output F is low.|
-|[38]|Set digital out A high|Any output with smart logic output A is high.|
-|[39]|Set digital out B high|Any output with smart logic output B is high.|
-|[40]|Set digital out C high|Any output with smart logic output C is high.|
-|[41]|Set digital out D high|Any output with smart logic output D is high.|
-|[42]|Set digital out E high|Any output with smart logic output E is high.|
-|[43]|Set digital out F high|Any output with smart logic output F is high.|
-|[60]|Reset Counter A|Resets counter A to 0.|
-|[61]|Reset Counter B|Resets counter B to 0.|
-|[62]|Counter A (up)||
-|[63]|Counter A (down)||
-|[64]|Counter B (up)||
-|[65]|Counter B (down)||
-|[70]|Start timer 3|Starts timer 3, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[71]|Start timer 4|Starts timer 4, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[72]|Start timer 5|Starts timer 5, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[73]|Start timer 6|Starts timer 6, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[74]|Start timer 7|Starts timer 7, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[75]|Start timer 8|Starts timer 8, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[76]|Start timer 9|Starts timer *, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[100]|Reset alarms||
-|[120]|Start homing||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Activates the homing mode and starts the homing function<br>selected in parameter17-80 Homing Function. Must remain active<br>until the homing is completed otherwise the homing is aborted.|
-|[121]|Stop homing||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Deactivates the homing mode, an active homing function is<br>aborted if the homing is not completed.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[35]</td><td>Set digital out D low</td><td>Any output with smart logic output D is low.</td></tr>
+<tr><td>[36]</td><td>Set digital out E low</td><td>Any output with smart logic output E is low.</td></tr>
+<tr><td>[37]</td><td>Set digital out F low</td><td>Any output with smart logic output F is low.</td></tr>
+<tr><td>[38]</td><td>Set digital out A high</td><td>Any output with smart logic output A is high.</td></tr>
+<tr><td>[39]</td><td>Set digital out B high</td><td>Any output with smart logic output B is high.</td></tr>
+<tr><td>[40]</td><td>Set digital out C high</td><td>Any output with smart logic output C is high.</td></tr>
+<tr><td>[41]</td><td>Set digital out D high</td><td>Any output with smart logic output D is high.</td></tr>
+<tr><td>[42]</td><td>Set digital out E high</td><td>Any output with smart logic output E is high.</td></tr>
+<tr><td>[43]</td><td>Set digital out F high</td><td>Any output with smart logic output F is high.</td></tr>
+<tr><td>[60]</td><td>Reset Counter A</td><td>Resets counter A to 0.</td></tr>
+<tr><td>[61]</td><td>Reset Counter B</td><td>Resets counter B to 0.</td></tr>
+<tr><td>[62]</td><td>Counter A (up)</td><td></td></tr>
+<tr><td>[63]</td><td>Counter A (down)</td><td></td></tr>
+<tr><td>[64]</td><td>Counter B (up)</td><td></td></tr>
+<tr><td>[65]</td><td>Counter B (down)</td><td></td></tr>
+<tr><td>[70]</td><td>Start timer 3</td><td>Starts timer 3, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[71]</td><td>Start timer 4</td><td>Starts timer 4, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[72]</td><td>Start timer 5</td><td>Starts timer 5, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[73]</td><td>Start timer 6</td><td>Starts timer 6, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[74]</td><td>Start timer 7</td><td>Starts timer 7, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[75]</td><td>Start timer 8</td><td>Starts timer 8, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[76]</td><td>Start timer 9</td><td>Starts timer *, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[100]</td><td>Reset alarms</td><td></td></tr>
+<tr><td>[120]</td><td>Start homing</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the homing mode and starts the homing function selected in parameter 17-80 Homing Function. Must remain active until the homing is completed otherwise the homing is aborted.</td></tr>
+<tr><td>[121]</td><td>Stop homing</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the homing mode, an active homing function is aborted if the homing is not completed.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0461-02.png){width=720px}
 
 <span id="page-462"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[122]|Enable reference||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Sets the enable reference mode.|
-|[123]|Disable reference||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Disables the enable reference mode.|
-|[124]|Relative position|NOTE:This option is available only with software version 48.20<br>and newer.<br>Selects the relative position mode instead of the absolute position<br>mode.|
-|[125]|Absolute position||
-|||NOTE:This option is available only with software version 48.20<br>and newer.<br>Selects the absolute position mode instead of the relative position<br>mode.|
-|[126]|Activate touch||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Activates the touch probe positioning mode.|
-|[127]|Deactivate touch||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Deactivates the touch probe positioning mode.|
-|[128]|Target inverse||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Changes the sign of the active target position value.|
-|[129]|Target||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||The active target position is not changed.|
-|[130]|Act speed mode||
-||.|NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Activates the speed mode when option[9] Positioningor option<br>[10] Synchronizationis selected in parameter1-00 Configuration<br>Mode.|
-|[131]|Deact. speed mode||
-|||NOTE:This option is available only with software version 48.20<br>and newer.<br>Deactivates the speed mode and activates the option selected in<br>parameter1-00 Configuration Mode.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[122]</td><td>Enable reference</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Sets the enable reference mode.</td></tr>
+<tr><td>[123]</td><td>Disable reference</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Disables the enable reference mode.</td></tr>
+<tr><td>[124]</td><td>Relative position</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Selects the relative position mode instead of the absolute position mode.</td></tr>
+<tr><td>[125]</td><td>Absolute position</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Selects the absolute position mode instead of the relative position mode.</td></tr>
+<tr><td>[126]</td><td>Activate touch</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the touch probe positioning mode.</td></tr>
+<tr><td>[127]</td><td>Deactivate touch</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the touch probe positioning mode.</td></tr>
+<tr><td>[128]</td><td>Target inverse</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Changes the sign of the active target position value.</td></tr>
+<tr><td>[129]</td><td>Target</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>The active target position is not changed.</td></tr>
+<tr><td>[130]</td><td>Act. speed mode</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the speed mode when option [9] Positioning or option [10] Synchronization is selected in parameter 1-00 Configuration Mode.</td></tr>
+<tr><td>[131]</td><td>Deact. speed mode</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the speed mode and activates the option selected in parameter 1-00 Configuration Mode.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0462-02.png){width=701px}
 
@@ -283,85 +287,95 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 
 ## 13-53 SL Controller 2 Event
 
-|**Default value:**|–|**Parameter type:**<br>Option, Array [20]|
-|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**<br>–|
-|**Data type:**|Uint8|**Change during operation:**<br>True|
-|**Option**|**Name**|**Description**|
-|[0]|False|Select the boolean input (true or false) to define the smart logic<br>controller event. See parameter13-01 Start Event(options[0]<br>False–[61] Logic rule 5) and parameter13-02 Stop Event(options<br>[70] SL Time-out 3–[74] SL Time-out 7) for more information.|
-|[1]|True||
-|[2]|Running||
-|[3]|In range||
-|[4]|On reference||
-|[5]|Torque limit||
-|[6]|Current limit||
-|[7]|Out of current range||
-|[8]|Below I low||
-|[9]|Above I high||
-|[10]|Out of speed range||
-|[11]|Below speed low||
-|[12]|Above speed high||
-|[13]|Out of feedb. range||
-|[14]|Below feedb. low||
-|[15]|Above feedb. high||
-|[16]|Thermal warning||
-|[17]|Mains out of range||
-|[18]|Reversing||
-|[19]|Warning||
-|[20]|Alarm (trip)||
-|[21]|Alarm (trip lock)||
-|[22]|Comparator 0||
-|[23]|Comparator 1||
-|[24]|Comparator 2||
-|[25]|Comparator 3||
-|[26]|Logic rule 0||
-|[27]|Logic rule 1||
-|[28]|Logic rule 2||
-|[29]|Logic rule 3||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>False</td><td>Select the boolean input (true or false) to define the smart logic controller event. See parameter 13-01 Start Event (options [0] False–[61] Logic rule 5) and parameter 13-02 Stop Event (options [70] SL Time-out 3–[74] SL Time-out 7) for more information.</td></tr>
+<tr><td>[1]</td><td>True</td><td></td></tr>
+<tr><td>[2]</td><td>Running</td><td></td></tr>
+<tr><td>[3]</td><td>In range</td><td></td></tr>
+<tr><td>[4]</td><td>On reference</td><td></td></tr>
+<tr><td>[5]</td><td>Torque limit</td><td></td></tr>
+<tr><td>[6]</td><td>Current limit</td><td></td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td></td></tr>
+<tr><td>[8]</td><td>Below I low</td><td></td></tr>
+<tr><td>[9]</td><td>Above I high</td><td></td></tr>
+<tr><td>[10]</td><td>Out of speed range</td><td></td></tr>
+<tr><td>[11]</td><td>Below speed low</td><td></td></tr>
+<tr><td>[12]</td><td>Above speed high</td><td></td></tr>
+<tr><td>[13]</td><td>Out of feedb. range</td><td></td></tr>
+<tr><td>[14]</td><td>Below feedb. low</td><td></td></tr>
+<tr><td>[15]</td><td>Above feedb. high</td><td></td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td></td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td></td></tr>
+<tr><td>[18]</td><td>Reversing</td><td></td></tr>
+<tr><td>[19]</td><td>Warning</td><td></td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td></td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td></td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td></td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td></td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td></td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td></td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td></td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td></td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td></td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0463-03.png){width=720px}
 
 <span id="page-464"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[30]|SL time-out 0||
-|[31]|SL time-out 1||
-|[32]|SL time-out 2||
-|[33]|Digital input DI18||
-|[34]|Digital input DI19||
-|[35]|Digital input DI27||
-|[36]|Digital input DI29||
-|||NOTE:This option is only available in FC 302.|
-|[37]|Digital input DI32||
-|[38]|Digital input DI33||
-|[39]|Start command||
-|[40]|Drive stopped||
-|[41]|Reset trip||
-|[42]|Auto-reset trip||
-|[43]|OK key|[_OK_] is pressed. Only available on the graphical LCP.|
-|[44]|Reset key|[_Reset_] is pressed. Only available on the graphical LCP.|
-|[45]|Left key|[◄] is pressed. Only available on the graphical LCP.|
-|[46]|Right key|[►] is pressed. Only available on the graphical LCP.|
-|[47]|Up key|[▲] is pressed. Only available on the graphical LCP.|
-|[48]|Down key|[▼] is pressed. Only available on the graphical LCP.|
-|[50]|Comparator 4|Use the result of comparator 4.|
-|[51]|Comparator 5|Use the result of comparator 5.|
-|[60]|Logic rule 4|Use the result of logic rule 4.|
-|[61]|Logic rule 5|Use the result of logic rule 5.|
-|[70]|SL time-out 3||
-|[71]|SL time-out 4||
-|[72]|SL time-out 5||
-|[73]|SL time-out 6||
-|[74]|SL time-out 7||
-|[75]|Start command given||
-|[76]|Digital input X30/2||
-|[77]|Digital input X30/3||
-|[78]|Digital input X30/4||
-|[79]|Digital input X46/1||
-|[80]|Digital input X46/3||
-|[81]|Digital input X46/5||
-|[82]|Digital input X46/7||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[30]</td><td>SL time-out 0</td><td></td></tr>
+<tr><td>[31]</td><td>SL time-out 1</td><td></td></tr>
+<tr><td>[32]</td><td>SL time-out 2</td><td></td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td></td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td></td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td></td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td>NOTE: This option is only available in FC 302.</td></tr>
+<tr><td>[37]</td><td>Digital input DI32</td><td></td></tr>
+<tr><td>[38]</td><td>Digital input DI33</td><td></td></tr>
+<tr><td>[39]</td><td>Start command</td><td></td></tr>
+<tr><td>[40]</td><td>Drive stopped</td><td></td></tr>
+<tr><td>[41]</td><td>Reset trip</td><td></td></tr>
+<tr><td>[42]</td><td>Auto-reset trip</td><td></td></tr>
+<tr><td>[43]</td><td>OK key</td><td>[OK] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[44]</td><td>Reset key</td><td>[Reset] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[45]</td><td>Left key</td><td>[◄] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[46]</td><td>Right key</td><td>[►] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[47]</td><td>Up key</td><td>[▲] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[48]</td><td>Down key</td><td>[▼] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[50]</td><td>Comparator 4</td><td>Use the result of comparator 4.</td></tr>
+<tr><td>[51]</td><td>Comparator 5</td><td>Use the result of comparator 5.</td></tr>
+<tr><td>[60]</td><td>Logic rule 4</td><td>Use the result of logic rule 4.</td></tr>
+<tr><td>[61]</td><td>Logic rule 5</td><td>Use the result of logic rule 5.</td></tr>
+<tr><td>[70]</td><td>SL time-out 3</td><td></td></tr>
+<tr><td>[71]</td><td>SL time-out 4</td><td></td></tr>
+<tr><td>[72]</td><td>SL time-out 5</td><td></td></tr>
+<tr><td>[73]</td><td>SL time-out 6</td><td></td></tr>
+<tr><td>[74]</td><td>SL time-out 7</td><td></td></tr>
+<tr><td>[75]</td><td>Start command given</td><td></td></tr>
+<tr><td>[76]</td><td>Digital input X30/2</td><td></td></tr>
+<tr><td>[77]</td><td>Digital input X30/3</td><td></td></tr>
+<tr><td>[78]</td><td>Digital input X30/4</td><td></td></tr>
+<tr><td>[79]</td><td>Digital input X46/1</td><td></td></tr>
+<tr><td>[80]</td><td>Digital input X46/3</td><td></td></tr>
+<tr><td>[81]</td><td>Digital input X46/5</td><td></td></tr>
+<tr><td>[82]</td><td>Digital input X46/7</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-465"></span>
 
@@ -402,478 +416,505 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 
 <span id="page-466"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[223]|On target||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.<br>Positioning is completed and the on target signal is sent when the<br>actual position is within parameter3-05 On Reference Window<br>for the duration of parameter3-09 On Target Timeand the actual<br>speed does not exceed parameter3-05 On Reference Window.|
-|[224]|Position error||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||The position error exceeds the value in parameter4-71 Maximum<br>Position Errorfor the time set in parameter4-72 Position Error<br>Timeout.|
-|[225]|Position limit||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||The position is outside the limits set in parameter3-06 Minimum<br>Positionand parameter3-07 Maximum Position.|
-|[226]|Touch on taret||
-||g|NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||Target position is reached in touch probe position mode.|
-|[227]|Touch activated|Touch probe positioning is active. The drive monitors the touch<br>probe sensor input.|
-|[228]|Comparator 6||
-|[229]|Comparator 7||
-|[230]|Comparator 8||
-|[231]|Comparator 9||
-|[232]|Logic rule 6||
-|[233]|Logic rule 7||
-|[234]|Logic rule 8||
-|[235]|Logic rule 9||
-|[236]|SL time-out 8||
-|[237]|SL time-out 9||
-|[238]|RS flipflop 8||
-|[239]|RS flipflop 9||
-|[240]|SL digital output A||
-|[241]|SL digital output B||
-|[242]|SL digital output C||
-|[243]|SL digital output D||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[223]</td><td>On target</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>Positioning is completed and the on target signal is sent when the actual position is within parameter 3-05 On Reference Window for the duration of parameter 3-09 On Target Time and the actual speed does not exceed parameter 3-05 On Reference Window.</td></tr>
+<tr><td>[224]</td><td>Position error</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>The position error exceeds the value in parameter 4-71 Maximum Position Error for the time set in parameter 4-72 Position Error Timeout.</td></tr>
+<tr><td>[225]</td><td>Position limit</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>The position is outside the limits set in parameter 3-06 Minimum Position and parameter 3-07 Maximum Position.</td></tr>
+<tr><td>[226]</td><td>Touch on target</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>Target position is reached in touch probe position mode.</td></tr>
+<tr><td>[227]</td><td>Touch activated</td><td>Touch probe positioning is active. The drive monitors the touch probe sensor input.</td></tr>
+<tr><td>[228]</td><td>Comparator 6</td><td></td></tr>
+<tr><td>[229]</td><td>Comparator 7</td><td></td></tr>
+<tr><td>[230]</td><td>Comparator 8</td><td></td></tr>
+<tr><td>[231]</td><td>Comparator 9</td><td></td></tr>
+<tr><td>[232]</td><td>Logic rule 6</td><td></td></tr>
+<tr><td>[233]</td><td>Logic rule 7</td><td></td></tr>
+<tr><td>[234]</td><td>Logic rule 8</td><td></td></tr>
+<tr><td>[235]</td><td>Logic rule 9</td><td></td></tr>
+<tr><td>[236]</td><td>SL time-out 8</td><td></td></tr>
+<tr><td>[237]</td><td>SL time-out 9</td><td></td></tr>
+<tr><td>[238]</td><td>RS flipflop 8</td><td></td></tr>
+<tr><td>[239]</td><td>RS flipflop 9</td><td></td></tr>
+<tr><td>[240]</td><td>SL digital output A</td><td></td></tr>
+<tr><td>[241]</td><td>SL digital output B</td><td></td></tr>
+<tr><td>[242]</td><td>SL digital output C</td><td></td></tr>
+<tr><td>[243]</td><td>SL digital output D</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-467"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[244]|SL digital output E||
-|[245]|SL digital output F||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[244]</td><td>SL digital output E</td><td></td></tr>
+<tr><td>[245]</td><td>SL digital output F</td><td></td></tr>
+</table>
+</div>
 
 13-54 SL Controller 2 Action
 
-|**Default value:**|–|**Parameter type:**|Option, Array [20]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the action corresponding to the SLC event. Actions are executed when the corresponding event (defined in parameter 13-53 SL Controller 2 Event) is evaluated as true.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|DISABLED||
-|[1]|No action||
-|[2]|Select set-up 1|Changes the active setup (parameter0-10 Active Set-up) to 1.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[3]|Select set-up 2|Changes the active setup (parameter0-10 Active Set-up) to 2.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[4]|Select set-up 3|Changes the active setup (parameter0-10 Active Set-up) to 3.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[5]|Select set-up 4|Changes the active setup (parameter0-10 Active Set-up) to 4.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[10]|Select preset ref 0|Selects preset reference 0. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[11]|Select preset ref 1|Selects preset reference 1. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[12]|Select preset ref 2|Selects preset reference 2. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[13]|Select preset ref 3|Selects preset reference 3. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[14]|Select preset ref 4|Selects preset reference 4. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[15]|Select preset ref 5|Selects preset reference 5. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>DISABLED</td><td></td></tr>
+<tr><td>[1]</td><td>No action</td><td></td></tr>
+<tr><td>[2]</td><td>Select set-up 1</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 1.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[3]</td><td>Select set-up 2</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 2.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[4]</td><td>Select set-up 3</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 3.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[5]</td><td>Select set-up 4</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 4.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[10]</td><td>Select preset ref 0</td><td>Selects preset reference 0. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[11]</td><td>Select preset ref 1</td><td>Selects preset reference 1. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[12]</td><td>Select preset ref 2</td><td>Selects preset reference 2. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[13]</td><td>Select preset ref 3</td><td>Selects preset reference 3. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[14]</td><td>Select preset ref 4</td><td>Selects preset reference 4. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[15]</td><td>Select preset ref 5</td><td>Selects preset reference 5. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0467-06.png){width=720px}
 
 <span id="page-468"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[16]|Select preset ref 6|Selects preset reference 6. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[17]|Select preset ref 7|Selects preset reference 7. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[18]|Select ramp 1|Selects ramp 1.|
-|[19]|Select ramp 2|Selects ramp 2.|
-|[20]|Select ramp 3|Selects ramp 3.|
-|[21]|Select ramp 4|Selects ramp 4.|
-|[22]|Run|Issues a start command to the drive.|
-|[23]|Run reverse|Issues a start reverse command to the drive.|
-|[24]|Stop|Issues a stop command to the drive.|
-|[25]|Qstop|Issues a quick stop command to the drive.|
-|[26]|Dcstop|Issues a DC stop command to the drive.|
-|[27]|Coast|The drive coasts immediately. All stop commands including the<br>coast command stop the SLC.|
-|[28]|Freeze output|Freezes the output frequency of the drive.|
-|[29]|Start timer 0|Starts timer 0, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[30]|Start timer 1|Starts timer 1, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[31]|Start timer 2|Starts timer 2, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[32]|Set digital out A low|Any output with smart logic output A is low.|
-|[33]|Set digital out B low|Any output with smart logic output B is low.|
-|[34]|Set digital out C low|Any output with smart logic output C is low.|
-|[35]|Set digital out D low|Any output with smart logic output D is low.|
-|[36]|Set digital out E low|Any output with smart logic output E is low.|
-|[37]|Set digital out F low|Any output with smart logic output F is low.|
-|[38]|Set digital out A high|Any output with smart logic output A is high.|
-|[39]|Set digital out B high|Any output with smart logic output B is high.|
-|[40]|Set digital out C high|Any output with smart logic output C is high.|
-|[41]|Set digital out D high|Any output with smart logic output D is high.|
-|[42]|Set digital out E high|Any output with smart logic output E is high.|
-|[43]|Set digital out F high|Any output with smart logic output F is high.|
-|[60]|Reset Counter A|Resets counter A to 0.|
-|[61]|Reset Counter B|Resets counter B to 0.|
-|[62]|Counter A (up)||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[16]</td><td>Select preset ref 6</td><td>Selects preset reference 6. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[17]</td><td>Select preset ref 7</td><td>Selects preset reference 7. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[18]</td><td>Select ramp 1</td><td>Selects ramp 1.</td></tr>
+<tr><td>[19]</td><td>Select ramp 2</td><td>Selects ramp 2.</td></tr>
+<tr><td>[20]</td><td>Select ramp 3</td><td>Selects ramp 3.</td></tr>
+<tr><td>[21]</td><td>Select ramp 4</td><td>Selects ramp 4.</td></tr>
+<tr><td>[22]</td><td>Run</td><td>Issues a start command to the drive.</td></tr>
+<tr><td>[23]</td><td>Run reverse</td><td>Issues a start reverse command to the drive.</td></tr>
+<tr><td>[24]</td><td>Stop</td><td>Issues a stop command to the drive.</td></tr>
+<tr><td>[25]</td><td>Qstop</td><td>Issues a quick stop command to the drive.</td></tr>
+<tr><td>[26]</td><td>Dcstop</td><td>Issues a DC stop command to the drive.</td></tr>
+<tr><td>[27]</td><td>Coast</td><td>The drive coasts immediately. All stop commands including the coast command stop the SLC.</td></tr>
+<tr><td>[28]</td><td>Freeze output</td><td>Freezes the output frequency of the drive.</td></tr>
+<tr><td>[29]</td><td>Start timer 0</td><td>Starts timer 0, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[30]</td><td>Start timer 1</td><td>Starts timer 1, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[31]</td><td>Start timer 2</td><td>Starts timer 2, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[32]</td><td>Set digital out A low</td><td>Any output with smart logic output A is low.</td></tr>
+<tr><td>[33]</td><td>Set digital out B low</td><td>Any output with smart logic output B is low.</td></tr>
+<tr><td>[34]</td><td>Set digital out C low</td><td>Any output with smart logic output C is low.</td></tr>
+<tr><td>[35]</td><td>Set digital out D low</td><td>Any output with smart logic output D is low.</td></tr>
+<tr><td>[36]</td><td>Set digital out E low</td><td>Any output with smart logic output E is low.</td></tr>
+<tr><td>[37]</td><td>Set digital out F low</td><td>Any output with smart logic output F is low.</td></tr>
+<tr><td>[38]</td><td>Set digital out A high</td><td>Any output with smart logic output A is high.</td></tr>
+<tr><td>[39]</td><td>Set digital out B high</td><td>Any output with smart logic output B is high.</td></tr>
+<tr><td>[40]</td><td>Set digital out C high</td><td>Any output with smart logic output C is high.</td></tr>
+<tr><td>[41]</td><td>Set digital out D high</td><td>Any output with smart logic output D is high.</td></tr>
+<tr><td>[42]</td><td>Set digital out E high</td><td>Any output with smart logic output E is high.</td></tr>
+<tr><td>[43]</td><td>Set digital out F high</td><td>Any output with smart logic output F is high.</td></tr>
+<tr><td>[60]</td><td>Reset Counter A</td><td>Resets counter A to 0.</td></tr>
+<tr><td>[61]</td><td>Reset Counter B</td><td>Resets counter B to 0.</td></tr>
+<tr><td>[62]</td><td>Counter A (up)</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0468-02.png){width=701px}
 
 <span id="page-469"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[63]|Counter A (down)||
-|[64]|Counter B (up)||
-|[65]|Counter B (down)||
-|[70]|Start timer 3|Starts timer 3, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[71]|Start timer 4|Starts timer 4, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[72]|Start timer 5|Starts timer 5, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[73]|Start timer 6|Starts timer 6, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[74]|Start timer 7|Starts timer 7, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[75]|Start timer 8|Starts timer 8, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[76]|Start timer 9|Starts timer 9, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[100]|Reset alarms||
-|[120]|Start homing||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Activates the homing mode and starts the homing function<br>selected in parameter17-80 Homing Function. Must remain active<br>until the homing is completed otherwise the homing is aborted.|
-|[121]|Stop homing||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Deactivates the homing mode, an active homing function is<br>aborted if the homing is not completed.|
-|[122]|Enable reference||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Sets the enable reference mode.|
-|[123]|Disable reference||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Disables the enable reference mode.|
-|[124]|Relative position||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Selects the relative position mode instead of the absolute position<br>mode.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[63]</td><td>Counter A (down)</td><td></td></tr>
+<tr><td>[64]</td><td>Counter B (up)</td><td></td></tr>
+<tr><td>[65]</td><td>Counter B (down)</td><td></td></tr>
+<tr><td>[70]</td><td>Start timer 3</td><td>Starts timer 3, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[71]</td><td>Start timer 4</td><td>Starts timer 4, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[72]</td><td>Start timer 5</td><td>Starts timer 5, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[73]</td><td>Start timer 6</td><td>Starts timer 6, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[74]</td><td>Start timer 7</td><td>Starts timer 7, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[75]</td><td>Start timer 8</td><td>Starts timer 8, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[76]</td><td>Start timer 9</td><td>Starts timer 9, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[100]</td><td>Reset alarms</td><td></td></tr>
+<tr><td>[120]</td><td>Start homing</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the homing mode and starts the homing function selected in parameter 17-80 Homing Function. Must remain active until the homing is completed otherwise the homing is aborted.</td></tr>
+<tr><td>[121]</td><td>Stop homing</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the homing mode, an active homing function is aborted if the homing is not completed.</td></tr>
+<tr><td>[122]</td><td>Enable reference</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Sets the enable reference mode.</td></tr>
+<tr><td>[123]</td><td>Disable reference</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Disables the enable reference mode.</td></tr>
+<tr><td>[124]</td><td>Relative position</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Selects the relative position mode instead of the absolute position mode.</td></tr>
+</table>
+</div>
 
 <span id="page-470"></span>
 
-|**Option**|**Name**|**Description**|||
-|---|---|---|---|---|
-|[125]|Absolute position|and newer.<br>Selects the absolute position mode instead of the relative position<br>mode.|NOTE: This option is available only with software version 48.20||
-|[126]|Activate touch|and newer.<br>Activates the touch probe positioning mode.|NOTE: This option is available only with software version 48.20||
-|[127]|Deactivate touch|and newer.<br>Deactivates the touch probe positioning mode.|NOTE: This option is available only with software version 48.20||
-|[128]|Target inverse|and newer.<br>Changes the sign of the active target position value.|NOTE: This option is available only with software version 48.20||
-|[129]|Target|and newer.<br>The active target position is not changed.|NOTE: This option is available only with software version 48.20||
-|[130]|Act. speed mode|and newer.<br>Activates the speed mode when option [9] Positioning or option<br>[10] Synchronization is selected in parameter 1-00 Configuration<br>Mode .|NOTE: This option is available only with software version 48.20||
-|[131]|Deact. speed mode|and newer.<br>Deactivates the speed mode and activates the option selected in<br>parameter 1-00 Configuration Mode .|NOTE: This option is available only with software version 48.20||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[125]</td><td>Absolute position</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Selects the absolute position mode instead of the relative position mode.</td></tr>
+<tr><td>[126]</td><td>Activate touch</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the touch probe positioning mode.</td></tr>
+<tr><td>[127]</td><td>Deactivate touch</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the touch probe positioning mode.</td></tr>
+<tr><td>[128]</td><td>Target inverse</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Changes the sign of the active target position value.</td></tr>
+<tr><td>[129]</td><td>Target</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>The active target position is not changed.</td></tr>
+<tr><td>[130]</td><td>Act. speed mode</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the speed mode when option [9] Positioning or option [10] Synchronization is selected in parameter 1-00 Configuration Mode.</td></tr>
+<tr><td>[131]</td><td>Deact. speed mode</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the speed mode and activates the option selected in parameter 1-00 Configuration Mode.</td></tr>
+</table>
+</div>
 
 ## 13-55 SL Controller 3 Event
 
-|**Default value:**|–|**Parameter type:**||Option, Array [20]|
-|---|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**||–|
-|**Data type:**|Uint8|**Change during operation:**||True|
-|**Option**|**Name**|**Description**|||
-|[0]|False|Select the boolean input (true or false) to define the smart logic<br>controller event. See parameter 13-01 Start Event (options [0]<br>False – [61] Logic rule 5 ) and parameter 13-02 Stop Event (options<br>[70] SL Time-out 3 – [74] SL Time-out 7 ) for more information.|||
-|[1]|True||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>False</td><td>Select the boolean input (true or false) to define the smart logic controller event. See parameter 13-01 Start Event (options [0] False–[61] Logic rule 5) and parameter 13-02 Stop Event (options [70] SL Time-out 3–[74] SL Time-out 7) for more information.</td></tr>
+<tr><td>[1]</td><td>True</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0470-03.png){width=701px}
 
 <span id="page-471"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[2]|Running||
-|[3]|In range||
-|[4]|On reference||
-|[5]|Torque limit||
-|[6]|Current limit||
-|[7]|Out of current range||
-|[8]|Below I low||
-|[9]|Above I high||
-|[10]|Out of speed range||
-|[11]|Below speed low||
-|[12]|Above speed high||
-|[13]|Out of feedb. range||
-|[14]|Below feedb. low||
-|[15]|Above feedb. high||
-|[16]|Thermal warning||
-|[17]|Mains out of range||
-|[18]|Reversing||
-|[19]|Warning||
-|[20]|Alarm (trip)||
-|[21]|Alarm (trip lock)||
-|[22]|Comparator 0||
-|[23]|Comparator 1||
-|[24]|Comparator 2||
-|[25]|Comparator 3||
-|[26]|Logic rule 0||
-|[27]|Logic rule 1||
-|[28]|Logic rule 2||
-|[29]|Logic rule 3||
-|[30]|SL time-out 0||
-|[31]|SL time-out 1||
-|[32]|SL time-out 2||
-|[33]|Digital input DI18||
-|[34]|Digital input DI19||
-|[35]|Digital input DI27||
-|[36]|Digital input DI29||
-|[37]|Digital input DI32||
-|[38]|Digital input DI33||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[2]</td><td>Running</td><td></td></tr>
+<tr><td>[3]</td><td>In range</td><td></td></tr>
+<tr><td>[4]</td><td>On reference</td><td></td></tr>
+<tr><td>[5]</td><td>Torque limit</td><td></td></tr>
+<tr><td>[6]</td><td>Current limit</td><td></td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td></td></tr>
+<tr><td>[8]</td><td>Below I low</td><td></td></tr>
+<tr><td>[9]</td><td>Above I high</td><td></td></tr>
+<tr><td>[10]</td><td>Out of speed range</td><td></td></tr>
+<tr><td>[11]</td><td>Below speed low</td><td></td></tr>
+<tr><td>[12]</td><td>Above speed high</td><td></td></tr>
+<tr><td>[13]</td><td>Out of feedb. range</td><td></td></tr>
+<tr><td>[14]</td><td>Below feedb. low</td><td></td></tr>
+<tr><td>[15]</td><td>Above feedb. high</td><td></td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td></td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td></td></tr>
+<tr><td>[18]</td><td>Reversing</td><td></td></tr>
+<tr><td>[19]</td><td>Warning</td><td></td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td></td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td></td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td></td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td></td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td></td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td></td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td></td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td></td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td></td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td></td></tr>
+<tr><td>[30]</td><td>SL time-out 0</td><td></td></tr>
+<tr><td>[31]</td><td>SL time-out 1</td><td></td></tr>
+<tr><td>[32]</td><td>SL time-out 2</td><td></td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td></td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td></td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td></td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td></td></tr>
+<tr><td>[37]</td><td>Digital input DI32</td><td></td></tr>
+<tr><td>[38]</td><td>Digital input DI33</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-472"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[39]|Start command||
-|[40]|Drive stopped||
-|[41]|Reset trip||
-|[42]|Auto-reset trip||
-|[43]|OK key|[_OK_] is pressed. Only available on the graphical LCP.|
-|[44]|Reset key|[_Reset_] is pressed. Only available on the graphical LCP.|
-|[45]|Left key|[◄] is pressed. Only available on the graphical LCP.|
-|[46]|Right key|[►] is pressed. Only available on the graphical LCP.|
-|[47]|Up key|[▲] is pressed. Only available on the graphical LCP.|
-|[48]|Down key|[▼] is pressed. Only available on the graphical LCP.|
-|[50]|Comparator 4|Use the result of comparator 4.|
-|[51]|Comparator 5|Use the result of comparator 5.|
-|[60]|Logic rule 4|Use the result of logic rule 4.|
-|[61]|Logic rule 5|Use the result of logic rule 5.|
-|[70]|SL time-out 3||
-|[71]|SL time-out 4||
-|[72]|SL time-out 5||
-|[73]|SL time-out 6||
-|[74]|SL time-out 7||
-|[75]|Start command given||
-|[76]|Digital input X30/2||
-|[77]|Digital input X30/3||
-|[78]|Digital input X30/4||
-|[79]|Digital input X46/1||
-|[80]|Digital input X46/3||
-|[81]|Digital input X46/5||
-|[82]|Digital input X46/7||
-|[83]|Digital input X46/9||
-|[84]|Digital input X46/11||
-|[85]|Digital input X46/13||
-|[90]|ATEX ETR cur. warning|Available if parameter1-90 Motor Thermal Protectionis set<br>to[20] ATEX ETRor[21] Advanced ETR. If_alarm 164, ATEX ETR_<br>_cur.lim.alarm_is active, the output is 1.|
-|[91]|ATEX ETR cur. alarm|Available if parameter1-90 Motor Thermal Protectionis set<br>to[20] ATEX ETRor[21] Advanced ETR. If_alarm 166, ATEX ETR_<br>_freq.lim.alarm_is active, the output is 1.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[39]</td><td>Start command</td><td></td></tr>
+<tr><td>[40]</td><td>Drive stopped</td><td></td></tr>
+<tr><td>[41]</td><td>Reset trip</td><td></td></tr>
+<tr><td>[42]</td><td>Auto-reset trip</td><td></td></tr>
+<tr><td>[43]</td><td>OK key</td><td>[OK] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[44]</td><td>Reset key</td><td>[Reset] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[45]</td><td>Left key</td><td>[◄] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[46]</td><td>Right key</td><td>[►] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[47]</td><td>Up key</td><td>[▲] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[48]</td><td>Down key</td><td>[▼] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[50]</td><td>Comparator 4</td><td>Use the result of comparator 4.</td></tr>
+<tr><td>[51]</td><td>Comparator 5</td><td>Use the result of comparator 5.</td></tr>
+<tr><td>[60]</td><td>Logic rule 4</td><td>Use the result of logic rule 4.</td></tr>
+<tr><td>[61]</td><td>Logic rule 5</td><td>Use the result of logic rule 5.</td></tr>
+<tr><td>[70]</td><td>SL time-out 3</td><td></td></tr>
+<tr><td>[71]</td><td>SL time-out 4</td><td></td></tr>
+<tr><td>[72]</td><td>SL time-out 5</td><td></td></tr>
+<tr><td>[73]</td><td>SL time-out 6</td><td></td></tr>
+<tr><td>[74]</td><td>SL time-out 7</td><td></td></tr>
+<tr><td>[75]</td><td>Start command given</td><td></td></tr>
+<tr><td>[76]</td><td>Digital input X30/2</td><td></td></tr>
+<tr><td>[77]</td><td>Digital input X30/3</td><td></td></tr>
+<tr><td>[78]</td><td>Digital input X30/4</td><td></td></tr>
+<tr><td>[79]</td><td>Digital input X46/1</td><td></td></tr>
+<tr><td>[80]</td><td>Digital input X46/3</td><td></td></tr>
+<tr><td>[81]</td><td>Digital input X46/5</td><td></td></tr>
+<tr><td>[82]</td><td>Digital input X46/7</td><td></td></tr>
+<tr><td>[83]</td><td>Digital input X46/9</td><td></td></tr>
+<tr><td>[84]</td><td>Digital input X46/11</td><td></td></tr>
+<tr><td>[85]</td><td>Digital input X46/13</td><td></td></tr>
+<tr><td>[90]</td><td>ATEX ETR cur. warning</td><td>Available if parameter 1-90 Motor Thermal Protection is set<br>to [20] ATEX ETR or [21] Advanced ETR. If alarm 164, ATEX ETR cur.lim.alarm is active, the output is 1.</td></tr>
+<tr><td>[91]</td><td>ATEX ETR cur. alarm</td><td>Available if parameter 1-90 Motor Thermal Protection is set<br>to [20] ATEX ETR or [21] Advanced ETR. If alarm 166, ATEX ETR freq.lim.alarm is active, the output is 1.</td></tr>
+</table>
+</div>
 
 <span id="page-473"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[92]|ATEX ETR freq. warning|Available if parameter1-90 Motor Thermal Protectionis set<br>to[20] ATEX ETRor[21] Advanced ETR. If_alarm 163, ATEX ETR_<br>_cur.lim.warning_is active, the output is 1.|
-|[93]|ATEX ETR freq. alarm|Available if parameter1-90 Motor Thermal Protectionis set to<br>[20] ATEX ETRor[21] Advanced ETR. If_warning 165, ATEX ETR_<br>_freq.lim.warning_is active, the output is 1.|
-|[94]|RS Flipflop 0|See parameter group13-1* Comparators.|
-|[95]|RS Flipflop 1|See parameter group13-1* Comparators.|
-|[96]|RS Flipflop 2|See parameter group13-1* Comparators.|
-|[97]|RS Flipflop 3|See parameter group13-1* Comparators.|
-|[98]|RS Flipflop 4|See parameter group13-1* Comparators.|
-|[99]|RS Flipflop 5|See parameter group13-1* Comparators.|
-|[100]|RS Flipflop 6|See parameter group13-1* Comparators.|
-|[101]|RS Flipflop 7|See parameter group13-1* Comparators.|
-|[102]|Relay 1||
-|[103]|Relay 2||
-|[104]|Relay 3|X47/VLT® Extended Relay Card MCB 113.|
-|[105]|Relay 4|X47/VLT® Extended Relay Card MCB 113.|
-|[106]|Relay 5|X47/VLT® Extended Relay Card MCB 113.|
-|[107]|Relay 6|X47/VLT® Extended Relay Card MCB 113.|
-|[108]|Relay 7|X34/VLT® Relay Card MCB 105.|
-|[109]|Relay 8|X34/VLT® Relay Card MCB 105.|
-|[110]|Relay 9|X34/VLT® Relay Card MCB 105.|
-|[212]|Emergency mode||
-|[222]|Homing OK||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||Homing is completed with the selected homing function<br>(parameter17-80 Homing Function).|
-|[223]|On target||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.<br>Positioning is completed and the on target signal is sent when the<br>actual position is within parameter3-05 On Reference Window<br>for the duration of parameter3-09 On Target Timeand the actual<br>speed does not exceed parameter3-05 On Reference Window.|
-|[224]|Position error|NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||The position error exceeds the value in parameter4-71 Maximum<br>Position Errorfor the time set in parameter4-72 Position Error<br>Timeout.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[92]</td><td>ATEX ETR freq. warning</td><td>Available if parameter 1-90 Motor Thermal Protection is set<br>to [20] ATEX ETR or [21] Advanced ETR. If alarm 163, ATEX ETR cur.lim.warning is active, the output is 1.</td></tr>
+<tr><td>[93]</td><td>ATEX ETR freq. alarm</td><td>Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or [21] Advanced ETR. If warning 165, ATEX ETR freq.lim.warning is active, the output is 1.</td></tr>
+<tr><td>[94]</td><td>RS Flipflop 0</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[95]</td><td>RS Flipflop 1</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[96]</td><td>RS Flipflop 2</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[97]</td><td>RS Flipflop 3</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[98]</td><td>RS Flipflop 4</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[99]</td><td>RS Flipflop 5</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[100]</td><td>RS Flipflop 6</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[101]</td><td>RS Flipflop 7</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[102]</td><td>Relay 1</td><td></td></tr>
+<tr><td>[103]</td><td>Relay 2</td><td></td></tr>
+<tr><td>[104]</td><td>Relay 3</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[105]</td><td>Relay 4</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[106]</td><td>Relay 5</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[107]</td><td>Relay 6</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[108]</td><td>Relay 7</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[109]</td><td>Relay 8</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[110]</td><td>Relay 9</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[212]</td><td>Emergency mode</td><td></td></tr>
+<tr><td>[222]</td><td>Homing OK</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>Homing is completed with the selected homing function (parameter 17-80 Homing Function).</td></tr>
+<tr><td>[223]</td><td>On target</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>Positioning is completed and the on target signal is sent when the actual position is within parameter 3-05 On Reference Window for the duration of parameter 3-09 On Target Time and the actual speed does not exceed parameter 3-05 On Reference Window.</td></tr>
+<tr><td>[224]</td><td>Position error</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>The position error exceeds the value in parameter 4-71 Maximum Position Error for the time set in parameter 4-72 Position Error Timeout.</td></tr>
+</table>
+</div>
 
 <span id="page-474"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[225]|Position limit||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.<br>The position is outside the limits set in parameter3-06 Minimum<br>Positionand parameter3-07 Maximum Position.|
-|[226]|Touch on target||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||Target position is reached in touch probe position mode.|
-|[227]|Touch activated|Touch probe positioning is active. The drive monitors the touch<br>probe sensor input.|
-|[228]|Comparator 6||
-|[229]|Comparator 7||
-|[230]|Comparator 8||
-|[231]|Comparator 9||
-|[232]|Logic rule 6||
-|[233]|Logic rule 7||
-|[234]|Logic rule 8||
-|[235]|Logic rule 9||
-|[236]|SL time-out 8||
-|[237]|SL time-out 9||
-|[238]|RS flipflop 8||
-|[239]|RS flipflop 9||
-|[240]|SL digital output A||
-|[241]|SL digital output B||
-|[242]|SL digital output C||
-|[243]|SL digital output D||
-|[244]|SL digital output E||
-|[245]|SL digital output F||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[225]</td><td>Position limit</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>The position is outside the limits set in parameter 3-06 Minimum Position and parameter 3-07 Maximum Position.</td></tr>
+<tr><td>[226]</td><td>Touch on target</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>Target position is reached in touch probe position mode.</td></tr>
+<tr><td>[227]</td><td>Touch activated</td><td>Touch probe positioning is active. The drive monitors the touch probe sensor input.</td></tr>
+<tr><td>[228]</td><td>Comparator 6</td><td></td></tr>
+<tr><td>[229]</td><td>Comparator 7</td><td></td></tr>
+<tr><td>[230]</td><td>Comparator 8</td><td></td></tr>
+<tr><td>[231]</td><td>Comparator 9</td><td></td></tr>
+<tr><td>[232]</td><td>Logic rule 6</td><td></td></tr>
+<tr><td>[233]</td><td>Logic rule 7</td><td></td></tr>
+<tr><td>[234]</td><td>Logic rule 8</td><td></td></tr>
+<tr><td>[235]</td><td>Logic rule 9</td><td></td></tr>
+<tr><td>[236]</td><td>SL time-out 8</td><td></td></tr>
+<tr><td>[237]</td><td>SL time-out 9</td><td></td></tr>
+<tr><td>[238]</td><td>RS flipflop 8</td><td></td></tr>
+<tr><td>[239]</td><td>RS flipflop 9</td><td></td></tr>
+<tr><td>[240]</td><td>SL digital output A</td><td></td></tr>
+<tr><td>[241]</td><td>SL digital output B</td><td></td></tr>
+<tr><td>[242]</td><td>SL digital output C</td><td></td></tr>
+<tr><td>[243]</td><td>SL digital output D</td><td></td></tr>
+<tr><td>[244]</td><td>SL digital output E</td><td></td></tr>
+<tr><td>[245]</td><td>SL digital output F</td><td></td></tr>
+</table>
+</div>
 
 ## 13-56 SL Controller 3 Action
 
-|**Default value:**|–|**Parameter type:**|Option, Array [20]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the action corresponding to the SLC event. Actions are executed when the corresponding event (defined in parameter 13-55 SL Controller 3 Event) is evaluated as true.
 
 <span id="page-475"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|DISABLED||
-|[1]|No action||
-|[2]|Select set-up 1|Changes the active setup (parameter0-10 Active Set-up) to 1.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[3]|Select set-up 2|Changes the active setup (parameter0-10 Active Set-up) to 2.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[4]|Select set-up 3|Changes the active setup (parameter0-10 Active Set-up) to 3.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[5]|Select set-up 4|Changes the active setup (parameter0-10 Active Set-up) to 4.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[10]|Select preset ref 0|Selects preset reference 0. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[11]|Select preset ref 1|Selects preset reference 1. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[12]|Select preset ref 2|Selects preset reference 2. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[13]|Select preset ref 3|Selects preset reference 3. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[14]|Select preset ref 4|Selects preset reference 4. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[15]|Select preset ref 5|Selects preset reference 5. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[16]|Select preset ref 6|Selects preset reference 6. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[17]|Select preset ref 7|Selects preset reference 7. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[18]|Select ramp 1|Selects ramp 1.|
-|[19]|Select ramp 2|Selects ramp 2.|
-|[20]|Select ramp 3|Selects ramp 3.|
-|[21]|Select ramp 4|Selects ramp 4.|
-|[22]|Run|Issues a start command to the drive.|
-|[23]|Run reverse|Issues a start reverse command to the drive.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>DISABLED</td><td></td></tr>
+<tr><td>[1]</td><td>No action</td><td></td></tr>
+<tr><td>[2]</td><td>Select set-up 1</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 1.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[3]</td><td>Select set-up 2</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 2.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[4]</td><td>Select set-up 3</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 3.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[5]</td><td>Select set-up 4</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 4.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[10]</td><td>Select preset ref 0</td><td>Selects preset reference 0. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[11]</td><td>Select preset ref 1</td><td>Selects preset reference 1. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[12]</td><td>Select preset ref 2</td><td>Selects preset reference 2. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[13]</td><td>Select preset ref 3</td><td>Selects preset reference 3. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[14]</td><td>Select preset ref 4</td><td>Selects preset reference 4. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[15]</td><td>Select preset ref 5</td><td>Selects preset reference 5. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[16]</td><td>Select preset ref 6</td><td>Selects preset reference 6. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[17]</td><td>Select preset ref 7</td><td>Selects preset reference 7. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[18]</td><td>Select ramp 1</td><td>Selects ramp 1.</td></tr>
+<tr><td>[19]</td><td>Select ramp 2</td><td>Selects ramp 2.</td></tr>
+<tr><td>[20]</td><td>Select ramp 3</td><td>Selects ramp 3.</td></tr>
+<tr><td>[21]</td><td>Select ramp 4</td><td>Selects ramp 4.</td></tr>
+<tr><td>[22]</td><td>Run</td><td>Issues a start command to the drive.</td></tr>
+<tr><td>[23]</td><td>Run reverse</td><td>Issues a start reverse command to the drive.</td></tr>
+</table>
+</div>
 
 <span id="page-476"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[24]|Stop|Issues a stop command to the drive.|
-|[25]|Qstop|Issues a quick stop command to the drive.|
-|[26]|Dcstop|Issues a DC stop command to the drive.|
-|[27]|Coast|The drive coasts immediately. All stop commands including the<br>coast command stop the SLC.|
-|[28]|Freeze output|Freezes the output frequency of the drive.|
-|[29]|Start timer 0|Starts timer 0, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[30]|Start timer 1|Starts timer 1, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[31]|Start timer 2|Starts timer 2, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[32]|Set digital out A low|Any output with smart logic output A is low.|
-|[33]|Set digital out B low|Any output with smart logic output B is low.|
-|[34]|Set digital out C low|Any output with smart logic output C is low.|
-|[35]|Set digital out D low|Any output with smart logic output D is low.|
-|[36]|Set digital out E low|Any output with smart logic output E is low.|
-|[37]|Set digital out F low|Any output with smart logic output F is low.|
-|[38]|Set digital out A high|Any output with smart logic output A is high.|
-|[39]|Set digital out B high|Any output with smart logic output B is high.|
-|[40]|Set digital out C high|Any output with smart logic output C is high.|
-|[41]|Set digital out D high|Any output with smart logic output D is high.|
-|[42]|Set digital out E high|Any output with smart logic output E is high.|
-|[43]|Set digital out F high|Any output with smart logic output F is high.|
-|[60]|Reset Counter A|Resets counter A to 0.|
-|[61]|Reset Counter B|Resets counter B to 0.|
-|[62]|Counter A (up)||
-|[63]|Counter A (down)||
-|[64]|Counter B (up)||
-|[65]|Counter B (down)||
-|[70]|Start timer 3|Starts timer 3, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[71]|Start timer 4|Starts timer 4, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[72]|Start timer 5|Starts timer 5, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[73]|Start timer 6|Starts timer 6, see parameter13-20 SL Controller Timerfor further<br>description.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[24]</td><td>Stop</td><td>Issues a stop command to the drive.</td></tr>
+<tr><td>[25]</td><td>Qstop</td><td>Issues a quick stop command to the drive.</td></tr>
+<tr><td>[26]</td><td>Dcstop</td><td>Issues a DC stop command to the drive.</td></tr>
+<tr><td>[27]</td><td>Coast</td><td>The drive coasts immediately. All stop commands including the coast command stop the SLC.</td></tr>
+<tr><td>[28]</td><td>Freeze output</td><td>Freezes the output frequency of the drive.</td></tr>
+<tr><td>[29]</td><td>Start timer 0</td><td>Starts timer 0, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[30]</td><td>Start timer 1</td><td>Starts timer 1, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[31]</td><td>Start timer 2</td><td>Starts timer 2, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[32]</td><td>Set digital out A low</td><td>Any output with smart logic output A is low.</td></tr>
+<tr><td>[33]</td><td>Set digital out B low</td><td>Any output with smart logic output B is low.</td></tr>
+<tr><td>[34]</td><td>Set digital out C low</td><td>Any output with smart logic output C is low.</td></tr>
+<tr><td>[35]</td><td>Set digital out D low</td><td>Any output with smart logic output D is low.</td></tr>
+<tr><td>[36]</td><td>Set digital out E low</td><td>Any output with smart logic output E is low.</td></tr>
+<tr><td>[37]</td><td>Set digital out F low</td><td>Any output with smart logic output F is low.</td></tr>
+<tr><td>[38]</td><td>Set digital out A high</td><td>Any output with smart logic output A is high.</td></tr>
+<tr><td>[39]</td><td>Set digital out B high</td><td>Any output with smart logic output B is high.</td></tr>
+<tr><td>[40]</td><td>Set digital out C high</td><td>Any output with smart logic output C is high.</td></tr>
+<tr><td>[41]</td><td>Set digital out D high</td><td>Any output with smart logic output D is high.</td></tr>
+<tr><td>[42]</td><td>Set digital out E high</td><td>Any output with smart logic output E is high.</td></tr>
+<tr><td>[43]</td><td>Set digital out F high</td><td>Any output with smart logic output F is high.</td></tr>
+<tr><td>[60]</td><td>Reset Counter A</td><td>Resets counter A to 0.</td></tr>
+<tr><td>[61]</td><td>Reset Counter B</td><td>Resets counter B to 0.</td></tr>
+<tr><td>[62]</td><td>Counter A (up)</td><td></td></tr>
+<tr><td>[63]</td><td>Counter A (down)</td><td></td></tr>
+<tr><td>[64]</td><td>Counter B (up)</td><td></td></tr>
+<tr><td>[65]</td><td>Counter B (down)</td><td></td></tr>
+<tr><td>[70]</td><td>Start timer 3</td><td>Starts timer 3, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[71]</td><td>Start timer 4</td><td>Starts timer 4, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[72]</td><td>Start timer 5</td><td>Starts timer 5, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[73]</td><td>Start timer 6</td><td>Starts timer 6, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+</table>
+</div>
 
 <span id="page-477"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[74]|Start timer 7|Starts timer 7, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[75]|Start timer 8|Starts timer 8, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[76]|Start timer 9|Starts timer 9, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[100]|Reset alarms||
-|[120]|Start homing||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Activates the homing mode and starts the homing function<br>selected in parameter17-80 Homing Function. Must remain active<br>until the homing is completed otherwise the homing is aborted.|
-|[121]|Stop homing||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Deactivates the homing mode, an active homing function is<br>aborted if the homing is not completed.|
-|[122]|Enable reference||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Sets the enable reference mode.|
-|[123]|Disable reference||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Disables the enable reference mode.|
-|[124]|Relative position||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Selects the relative position mode instead of the absolute position<br>mode.|
-|[125]|Absolute position||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Selects the absolute position mode instead of the relative position<br>mode.|
-|[126]|Activate touch||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Activates the touch probe positioning mode.|
-|[127]|Deactivate touch||
-|||NOTE:This option is available only with software version 48.20<br>and newer.<br>Deactivates the touch probe positioning mode.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[74]</td><td>Start timer 7</td><td>Starts timer 7, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[75]</td><td>Start timer 8</td><td>Starts timer 8, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[76]</td><td>Start timer 9</td><td>Starts timer 9, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[100]</td><td>Reset alarms</td><td></td></tr>
+<tr><td>[120]</td><td>Start homing</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the homing mode and starts the homing function selected in parameter 17-80 Homing Function. Must remain active until the homing is completed otherwise the homing is aborted.</td></tr>
+<tr><td>[121]</td><td>Stop homing</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the homing mode, an active homing function is aborted if the homing is not completed.</td></tr>
+<tr><td>[122]</td><td>Enable reference</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Sets the enable reference mode.</td></tr>
+<tr><td>[123]</td><td>Disable reference</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Disables the enable reference mode.</td></tr>
+<tr><td>[124]</td><td>Relative position</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Selects the relative position mode instead of the absolute position mode.</td></tr>
+<tr><td>[125]</td><td>Absolute position</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Selects the absolute position mode instead of the relative position mode.</td></tr>
+<tr><td>[126]</td><td>Activate touch</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the touch probe positioning mode.</td></tr>
+<tr><td>[127]</td><td>Deactivate touch</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the touch probe positioning mode.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0477-02.png){width=720px}
 
 <span id="page-478"></span>
 
-|**Option**|**Name**|**Description**|||
-|---|---|---|---|---|
-|[128]|Target inverse|and newer.<br>Changes the sign of the active target position value.|NOTE: This option is available only with software version 48.20||
-|[129]|Target|and newer.<br>The active target position is not changed.|NOTE: This option is available only with software version 48.20||
-|[130]|Act. speed mode|and newer.<br>Activates the speed mode when option [9] Positioning or option<br>[10] Synchronization is selected in parameter 1-00 Configuration<br>Mode .|NOTE: This option is available only with software version 48.20||
-|[131]|Deact. speed mode|and newer.<br>Deactivates the speed mode and activates the option selected in<br>parameter 1-00 Configuration Mode .|NOTE: This option is available only with software version 48.20||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[128]</td><td>Target inverse</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Changes the sign of the active target position value.</td></tr>
+<tr><td>[129]</td><td>Target</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>The active target position is not changed.</td></tr>
+<tr><td>[130]</td><td>Act. speed mode</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the speed mode when option [9] Positioning or option [10] Synchronization is selected in parameter 1-00 Configuration Mode.</td></tr>
+<tr><td>[131]</td><td>Deact. speed mode</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the speed mode and activates the option selected in parameter 1-00 Configuration Mode.</td></tr>
+</table>
+</div>
 
 #### 13-57 SL Controller 4 Event
 
-|**Default value:**|–|**Parameter type:**||Option, Array [20]|
-|---|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**||–|
-|**Data type:**|Uint8|**Change during operation:**||True|
-|**Option**|**Name**|**Description**|||
-|[0]|False|Select the boolean input (true or false) to define the smart logic<br>controller event. See parameter 13-01 Start Event (options [0]<br>False – [61] Logic rule 5 ) and parameter 13-02 Stop Event (options<br>[70] SL Time-out 3 – [74] SL Time-out 7 ) for more information.|||
-|[1]|True||||
-|[2]|Running||||
-|[3]|In range||||
-|[4]|On reference||||
-|[5]|Torque limit||||
-|[6]|Current limit||||
-|[7]|Out of current range||||
-|[8]|Below I low||||
-|[9]|Above I high||||
-|[10]|Out of speed range||||
-|[11]|Below speed low||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>False</td><td>Select the boolean input (true or false) to define the smart logic controller event. See parameter 13-01 Start Event (options [0] False–[61] Logic rule 5) and parameter 13-02 Stop Event (options [70] SL Time-out 3–[74] SL Time-out 7) for more information.</td></tr>
+<tr><td>[1]</td><td>True</td><td></td></tr>
+<tr><td>[2]</td><td>Running</td><td></td></tr>
+<tr><td>[3]</td><td>In range</td><td></td></tr>
+<tr><td>[4]</td><td>On reference</td><td></td></tr>
+<tr><td>[5]</td><td>Torque limit</td><td></td></tr>
+<tr><td>[6]</td><td>Current limit</td><td></td></tr>
+<tr><td>[7]</td><td>Out of current range</td><td></td></tr>
+<tr><td>[8]</td><td>Below I low</td><td></td></tr>
+<tr><td>[9]</td><td>Above I high</td><td></td></tr>
+<tr><td>[10]</td><td>Out of speed range</td><td></td></tr>
+<tr><td>[11]</td><td>Below speed low</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0478-03.png){width=701px}
 
 <span id="page-479"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[12]|Above speed high||
-|[13]|Out of feedb. range||
-|[14]|Below feedb. low||
-|[15]|Above feedb. high||
-|[16]|Thermal warning||
-|[17]|Mains out of range||
-|[18]|Reversing||
-|[19]|Warning||
-|[20]|Alarm (trip)||
-|[21]|Alarm (trip lock)||
-|[22]|Comparator 0||
-|[23]|Comparator 1||
-|[24]|Comparator 2||
-|[25]|Comparator 3||
-|[26]|Logic rule 0||
-|[27]|Logic rule 1||
-|[28]|Logic rule 2||
-|[29]|Logic rule 3||
-|[30]|SL time-out 0||
-|[31]|SL time-out 1||
-|[32]|SL time-out 2||
-|[33]|Digital input DI18||
-|[34]|Digital input DI19||
-|[35]|Digital input DI27||
-|[36]|Digital input DI29||
-|||NOTE:This option is only available in FC 302.|
-|[37]|Digital input DI32||
-|[38]|Digital input DI33||
-|[39]|Start command||
-|[40]|Drive stopped||
-|[41]|Reset trip||
-|[42]|Auto-reset trip||
-|[43]|OK key|[_OK_] is pressed. Only available on the graphical LCP.|
-|[44]|Reset key|[_Reset_] is pressed. Only available on the graphical LCP.|
-|[45]|Left key|[◄] is pressed. Only available on the graphical LCP.|
-|[46]|Right key|[►] is pressed. Only available on the graphical LCP.|
-|[47]|Up key|[▲] is pressed. Only available on the graphical LCP.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[12]</td><td>Above speed high</td><td></td></tr>
+<tr><td>[13]</td><td>Out of feedb. range</td><td></td></tr>
+<tr><td>[14]</td><td>Below feedb. low</td><td></td></tr>
+<tr><td>[15]</td><td>Above feedb. high</td><td></td></tr>
+<tr><td>[16]</td><td>Thermal warning</td><td></td></tr>
+<tr><td>[17]</td><td>Mains out of range</td><td></td></tr>
+<tr><td>[18]</td><td>Reversing</td><td></td></tr>
+<tr><td>[19]</td><td>Warning</td><td></td></tr>
+<tr><td>[20]</td><td>Alarm (trip)</td><td></td></tr>
+<tr><td>[21]</td><td>Alarm (trip lock)</td><td></td></tr>
+<tr><td>[22]</td><td>Comparator 0</td><td></td></tr>
+<tr><td>[23]</td><td>Comparator 1</td><td></td></tr>
+<tr><td>[24]</td><td>Comparator 2</td><td></td></tr>
+<tr><td>[25]</td><td>Comparator 3</td><td></td></tr>
+<tr><td>[26]</td><td>Logic rule 0</td><td></td></tr>
+<tr><td>[27]</td><td>Logic rule 1</td><td></td></tr>
+<tr><td>[28]</td><td>Logic rule 2</td><td></td></tr>
+<tr><td>[29]</td><td>Logic rule 3</td><td></td></tr>
+<tr><td>[30]</td><td>SL time-out 0</td><td></td></tr>
+<tr><td>[31]</td><td>SL time-out 1</td><td></td></tr>
+<tr><td>[32]</td><td>SL time-out 2</td><td></td></tr>
+<tr><td>[33]</td><td>Digital input DI18</td><td></td></tr>
+<tr><td>[34]</td><td>Digital input DI19</td><td></td></tr>
+<tr><td>[35]</td><td>Digital input DI27</td><td></td></tr>
+<tr><td>[36]</td><td>Digital input DI29</td><td>NOTE: This option is only available in FC 302.</td></tr>
+<tr><td>[37]</td><td>Digital input DI32</td><td></td></tr>
+<tr><td>[38]</td><td>Digital input DI33</td><td></td></tr>
+<tr><td>[39]</td><td>Start command</td><td></td></tr>
+<tr><td>[40]</td><td>Drive stopped</td><td></td></tr>
+<tr><td>[41]</td><td>Reset trip</td><td></td></tr>
+<tr><td>[42]</td><td>Auto-reset trip</td><td></td></tr>
+<tr><td>[43]</td><td>OK key</td><td>[OK] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[44]</td><td>Reset key</td><td>[Reset] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[45]</td><td>Left key</td><td>[◄] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[46]</td><td>Right key</td><td>[►] is pressed. Only available on the graphical LCP.</td></tr>
+<tr><td>[47]</td><td>Up key</td><td>[▲] is pressed. Only available on the graphical LCP.</td></tr>
+</table>
+</div>
 
 <span id="page-480"></span>
 
@@ -914,179 +955,172 @@ Available if parameter 1-90 Motor Thermal Protection is set to [20] ATEX ETR or 
 
 <span id="page-481"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[100]|RS Flipflop 6|See parameter group13-1* Comparators.|
-|[101]|RS Flipflop 7|See parameter group13-1* Comparators.|
-|[102]|Relay 1||
-|[103]|Relay 2||
-|[104]|Relay 3|X47/VLT® Extended Relay Card MCB 113.|
-|[105]|Relay 4|X47/VLT® Extended Relay Card MCB 113.|
-|[106]|Relay 5|X47/VLT® Extended Relay Card MCB 113.|
-|[107]|Relay 6|X47/VLT® Extended Relay Card MCB 113.|
-|[108]|Relay 7|X34/VLT® Relay Card MCB 105.|
-|[109]|Relay 8|X34/VLT® Relay Card MCB 105.|
-|[110]|Relay 9|X34/VLT® Relay Card MCB 105.|
-|[212]|Emergency mode||
-|[222]|Homing OK||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||Homing is completed with the selected homing function<br>(parameter17-80 Homing Function).|
-|[223]|On target||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.<br>Positioning is completed and the on target signal is sent when the<br>actual position is within parameter3-05 On Reference Window<br>for the duration of parameter3-09 On Target Timeand the actual<br>speed does not exceed parameter3-05 On Reference Window.|
-|[224]|Position error||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||The position error exceeds the value in parameter4-71 Maximum<br>Position Errorfor the time set in parameter4-72 Position Error<br>Timeout.|
-|[225]|Position limit||
-|||NOTE:This option is only available with software version 48.2X or<br>newer.|
-|||The position is outside the limits set in parameter3-06 Minimum<br>Positionand parameter3-07 Maximum Position.|
-|[226]|Touch on target||
-|||NOTE:This option is only available with software version 48.2X or<br>newer|
-|||.<br>Target position is reached in touch probe position mode.|
-|[227]|Touch activated|Touch probe positioning is active. The drive monitors the touch<br>probe sensor input.|
-|[228]|Comparator 6||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[100]</td><td>RS Flipflop 6</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[101]</td><td>RS Flipflop 7</td><td>See parameter group 13-1* Comparators.</td></tr>
+<tr><td>[102]</td><td>Relay 1</td><td></td></tr>
+<tr><td>[103]</td><td>Relay 2</td><td></td></tr>
+<tr><td>[104]</td><td>Relay 3</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[105]</td><td>Relay 4</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[106]</td><td>Relay 5</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[107]</td><td>Relay 6</td><td>X47/VLT® Extended Relay Card MCB 113.</td></tr>
+<tr><td>[108]</td><td>Relay 7</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[109]</td><td>Relay 8</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[110]</td><td>Relay 9</td><td>X34/VLT® Relay Card MCB 105.</td></tr>
+<tr><td>[212]</td><td>Emergency mode</td><td></td></tr>
+<tr><td>[222]</td><td>Homing OK</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>Homing is completed with the selected homing function (parameter 17-80 Homing Function).</td></tr>
+<tr><td>[223]</td><td>On target</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>Positioning is completed and the on target signal is sent when the actual position is within parameter 3-05 On Reference Window for the duration of parameter 3-09 On Target Time and the actual speed does not exceed parameter 3-05 On Reference Window.</td></tr>
+<tr><td>[224]</td><td>Position error</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>The position error exceeds the value in parameter 4-71 Maximum Position Error for the time set in parameter 4-72 Position Error Timeout.</td></tr>
+<tr><td>[225]</td><td>Position limit</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>The position is outside the limits set in parameter 3-06 Minimum Position and parameter 3-07 Maximum Position.</td></tr>
+<tr><td>[226]</td><td>Touch on target</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>Target position is reached in touch probe position mode.</td></tr>
+<tr><td>[227]</td><td>Touch activated</td><td>Touch probe positioning is active. The drive monitors the touch probe sensor input.</td></tr>
+<tr><td>[228]</td><td>Comparator 6</td><td></td></tr>
+</table>
+</div>
 
 ![](../../_img/p0481-02.png){width=720px}
 
 <span id="page-482"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[229]|Comparator 7||
-|[230]|Comparator 8||
-|[231]|Comparator 9||
-|[232]|Logic rule 6||
-|[233]|Logic rule 7||
-|[234]|Logic rule 8||
-|[235]|Logic rule 9||
-|[236]|SL time-out 8||
-|[237]|SL time-out 9||
-|[238]|RS flipflop 8||
-|[239]|RS flipflop 9||
-|[240]|SL digital output A||
-|[241]|SL digital output B||
-|[242]|SL digital output C||
-|[243]|SL digital output D||
-|[244]|SL digital output E||
-|[245]|SL digital output F||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[229]</td><td>Comparator 7</td><td></td></tr>
+<tr><td>[230]</td><td>Comparator 8</td><td></td></tr>
+<tr><td>[231]</td><td>Comparator 9</td><td></td></tr>
+<tr><td>[232]</td><td>Logic rule 6</td><td></td></tr>
+<tr><td>[233]</td><td>Logic rule 7</td><td></td></tr>
+<tr><td>[234]</td><td>Logic rule 8</td><td></td></tr>
+<tr><td>[235]</td><td>Logic rule 9</td><td></td></tr>
+<tr><td>[236]</td><td>SL time-out 8</td><td></td></tr>
+<tr><td>[237]</td><td>SL time-out 9</td><td></td></tr>
+<tr><td>[238]</td><td>RS flipflop 8</td><td></td></tr>
+<tr><td>[239]</td><td>RS flipflop 9</td><td></td></tr>
+<tr><td>[240]</td><td>SL digital output A</td><td></td></tr>
+<tr><td>[241]</td><td>SL digital output B</td><td></td></tr>
+<tr><td>[242]</td><td>SL digital output C</td><td></td></tr>
+<tr><td>[243]</td><td>SL digital output D</td><td></td></tr>
+<tr><td>[244]</td><td>SL digital output E</td><td></td></tr>
+<tr><td>[245]</td><td>SL digital output F</td><td></td></tr>
+</table>
+</div>
 
 #### 13-58 SL Controller 4 Action
 
-|**Default value:**|–|**Parameter type:**|Option, Array [20]|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>–</td><td><strong>Parameter type:</strong></td><td>Option, Array [20]</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 Select the action corresponding to the SLC event. Actions are executed when the corresponding event (defined in parameter 13-57 SL Controller 4 Event) is evaluated as true.
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]|DISABLED||
-|[1]|No action||
-|[2]|Select set-up 1|Changes the active setup (parameter0-10 Active Set-up) to 1.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[3]|Select set-up 2|Changes the active setup (parameter0-10 Active Set-up) to 2.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[4]|Select set-up 3|Changes the active setup (parameter0-10 Active Set-up) to 3.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
-|[5]|Select set-up 4|Changes the active setup (parameter0-10 Active Set-up) to 4.<br>If the setup is changed, it merges with other setup commands<br>coming from either the digital inputs or via a fieldbus.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]</td><td>DISABLED</td><td></td></tr>
+<tr><td>[1]</td><td>No action</td><td></td></tr>
+<tr><td>[2]</td><td>Select set-up 1</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 1.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[3]</td><td>Select set-up 2</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 2.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[4]</td><td>Select set-up 3</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 3.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[5]</td><td>Select set-up 4</td><td>Changes the active setup (parameter 0-10 Active Set-up) to 4.<br>If the setup is changed, it merges with other setup commands coming from either the digital inputs or via a fieldbus.</td></tr>
+</table>
+</div>
 
 <span id="page-483"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[10]|Select preset ref 0|Selects preset reference 0. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[11]|Select preset ref 1|Selects preset reference 1. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[12]|Select preset ref 2|Selects preset reference 2. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[13]|Select preset ref 3|Selects preset reference 3. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[14]|Select preset ref 4|Selects preset reference 4. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[15]|Select preset ref 5|Selects preset reference 5. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[16]|Select preset ref 6|Selects preset reference 6. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[17]|Select preset ref 7|Selects preset reference 7. If the active preset reference is<br>changed, it merges with other preset reference commands<br>coming from either the digital inputs or via a fieldbus.|
-|[18]|Select ramp 1|Selects ramp 1.|
-|[19]|Select ramp 2|Selects ramp 2.|
-|[20]|Select ramp 3|Selects ramp 3.|
-|[21]|Select ramp 4|Selects ramp 4.|
-|[22]|Run|Issues a start command to the drive.|
-|[23]|Run reverse|Issues a start reverse command to the drive.|
-|[24]|Stop|Issues a stop command to the drive.|
-|[25]|Qstop|Issues a quick stop command to the drive.|
-|[26]|Dcstop|Issues a DC stop command to the drive.|
-|[27]|Coast|The drive coasts immediately. All stop commands including the<br>coast command stop the SLC.|
-|[28]|Freeze output|Freezes the output frequency of the drive.|
-|[29]|Start timer 0|Starts timer 0, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[30]|Start timer 1|Starts timer 1, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[31]|Start timer 2|Starts timer 2, see parameter13-20 SL Controller Timerfor further<br>description.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[10]</td><td>Select preset ref 0</td><td>Selects preset reference 0. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[11]</td><td>Select preset ref 1</td><td>Selects preset reference 1. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[12]</td><td>Select preset ref 2</td><td>Selects preset reference 2. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[13]</td><td>Select preset ref 3</td><td>Selects preset reference 3. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[14]</td><td>Select preset ref 4</td><td>Selects preset reference 4. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[15]</td><td>Select preset ref 5</td><td>Selects preset reference 5. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[16]</td><td>Select preset ref 6</td><td>Selects preset reference 6. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[17]</td><td>Select preset ref 7</td><td>Selects preset reference 7. If the active preset reference is changed, it merges with other preset reference commands coming from either the digital inputs or via a fieldbus.</td></tr>
+<tr><td>[18]</td><td>Select ramp 1</td><td>Selects ramp 1.</td></tr>
+<tr><td>[19]</td><td>Select ramp 2</td><td>Selects ramp 2.</td></tr>
+<tr><td>[20]</td><td>Select ramp 3</td><td>Selects ramp 3.</td></tr>
+<tr><td>[21]</td><td>Select ramp 4</td><td>Selects ramp 4.</td></tr>
+<tr><td>[22]</td><td>Run</td><td>Issues a start command to the drive.</td></tr>
+<tr><td>[23]</td><td>Run reverse</td><td>Issues a start reverse command to the drive.</td></tr>
+<tr><td>[24]</td><td>Stop</td><td>Issues a stop command to the drive.</td></tr>
+<tr><td>[25]</td><td>Qstop</td><td>Issues a quick stop command to the drive.</td></tr>
+<tr><td>[26]</td><td>Dcstop</td><td>Issues a DC stop command to the drive.</td></tr>
+<tr><td>[27]</td><td>Coast</td><td>The drive coasts immediately. All stop commands including the coast command stop the SLC.</td></tr>
+<tr><td>[28]</td><td>Freeze output</td><td>Freezes the output frequency of the drive.</td></tr>
+<tr><td>[29]</td><td>Start timer 0</td><td>Starts timer 0, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[30]</td><td>Start timer 1</td><td>Starts timer 1, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[31]</td><td>Start timer 2</td><td>Starts timer 2, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0483-02.png){width=720px}
 
 <span id="page-484"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[32]|Set digital out A low|Any output with smart logic output A is low.|
-|[33]|Set digital out B low|Any output with smart logic output B is low.|
-|[34]|Set digital out C low|Any output with smart logic output C is low.|
-|[35]|Set digital out D low|Any output with smart logic output D is low.|
-|[36]|Set digital out E low|Any output with smart logic output E is low.|
-|[37]|Set digital out F low|Any output with smart logic output F is low.|
-|[38]|Set digital out A high|Any output with smart logic output A is high.|
-|[39]|Set digital out B high|Any output with smart logic output B is high.|
-|[40]|Set digital out C high|Any output with smart logic output C is high.|
-|[41]|Set digital out D high|Any output with smart logic output D is high.|
-|[42]|Set digital out E high|Any output with smart logic output E is high.|
-|[43]|Set digital out F high|Any output with smart logic output F is high.|
-|[60]|Reset Counter A|Resets counter A to 0.|
-|[61]|Reset Counter B|Resets counter B to 0.|
-|[62]|Counter A (up)||
-|[63]|Counter A (down)||
-|[64]|Counter B (up)||
-|[65]|Counter B (down)||
-|[70]|Start timer 3|Starts timer 3, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[71]|Start timer 4|Starts timer 4, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[72]|Start timer 5|Starts timer 5, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[73]|Start timer 6|Starts timer 6, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[74]|Start timer 7|Starts timer 7, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[75]|Start timer 8|Starts timer 8, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[76]|Start timer 9|Starts timer 9, see parameter13-20 SL Controller Timerfor further<br>description.|
-|[100]|Reset alarms||
-|[120]|Start homing||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Activates the homing mode and starts the homing function<br>selected in parameter17-80 Homing Function. Must remain active<br>until the homing is completed otherwise the homing is aborted.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[32]</td><td>Set digital out A low</td><td>Any output with smart logic output A is low.</td></tr>
+<tr><td>[33]</td><td>Set digital out B low</td><td>Any output with smart logic output B is low.</td></tr>
+<tr><td>[34]</td><td>Set digital out C low</td><td>Any output with smart logic output C is low.</td></tr>
+<tr><td>[35]</td><td>Set digital out D low</td><td>Any output with smart logic output D is low.</td></tr>
+<tr><td>[36]</td><td>Set digital out E low</td><td>Any output with smart logic output E is low.</td></tr>
+<tr><td>[37]</td><td>Set digital out F low</td><td>Any output with smart logic output F is low.</td></tr>
+<tr><td>[38]</td><td>Set digital out A high</td><td>Any output with smart logic output A is high.</td></tr>
+<tr><td>[39]</td><td>Set digital out B high</td><td>Any output with smart logic output B is high.</td></tr>
+<tr><td>[40]</td><td>Set digital out C high</td><td>Any output with smart logic output C is high.</td></tr>
+<tr><td>[41]</td><td>Set digital out D high</td><td>Any output with smart logic output D is high.</td></tr>
+<tr><td>[42]</td><td>Set digital out E high</td><td>Any output with smart logic output E is high.</td></tr>
+<tr><td>[43]</td><td>Set digital out F high</td><td>Any output with smart logic output F is high.</td></tr>
+<tr><td>[60]</td><td>Reset Counter A</td><td>Resets counter A to 0.</td></tr>
+<tr><td>[61]</td><td>Reset Counter B</td><td>Resets counter B to 0.</td></tr>
+<tr><td>[62]</td><td>Counter A (up)</td><td></td></tr>
+<tr><td>[63]</td><td>Counter A (down)</td><td></td></tr>
+<tr><td>[64]</td><td>Counter B (up)</td><td></td></tr>
+<tr><td>[65]</td><td>Counter B (down)</td><td></td></tr>
+<tr><td>[70]</td><td>Start timer 3</td><td>Starts timer 3, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[71]</td><td>Start timer 4</td><td>Starts timer 4, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[72]</td><td>Start timer 5</td><td>Starts timer 5, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[73]</td><td>Start timer 6</td><td>Starts timer 6, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[74]</td><td>Start timer 7</td><td>Starts timer 7, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[75]</td><td>Start timer 8</td><td>Starts timer 8, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[76]</td><td>Start timer 9</td><td>Starts timer 9, see parameter 13-20 SL Controller Timer for further description.</td></tr>
+<tr><td>[100]</td><td>Reset alarms</td><td></td></tr>
+<tr><td>[120]</td><td>Start homing</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the homing mode and starts the homing function selected in parameter 17-80 Homing Function. Must remain active until the homing is completed otherwise the homing is aborted.</td></tr>
+</table>
+</div>
 
 <span id="page-485"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[121]|Stop homing||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Deactivates the homing mode, an active homing function is<br>aborted if the homing is not completed.|
-|[122]|Enable reference||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Sets the enable reference mode.|
-|[123]|Disable reference||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Disables the enable reference mode.|
-|[124]|Relative position||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Selects the relative position mode instead of the absolute position<br>mode.|
-|[125]|Absolute position||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Selects the absolute position mode instead of the relative position<br>mode.|
-|[126]|Activate touch||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Activates the touch probe positioning mode.|
-|[127]|Deactivate touch||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Deactivates the touch probe positioning mode.|
-|[128]|Target inverse||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Changes the sign of the active target position value.|
-|[129]|Target||
-|||NOTE:This option is available only with software version 48.20<br>and newer.|
-|||The active target position is not changed.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[121]</td><td>Stop homing</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the homing mode, an active homing function is aborted if the homing is not completed.</td></tr>
+<tr><td>[122]</td><td>Enable reference</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Sets the enable reference mode.</td></tr>
+<tr><td>[123]</td><td>Disable reference</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Disables the enable reference mode.</td></tr>
+<tr><td>[124]</td><td>Relative position</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Selects the relative position mode instead of the absolute position mode.</td></tr>
+<tr><td>[125]</td><td>Absolute position</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Selects the absolute position mode instead of the relative position mode.</td></tr>
+<tr><td>[126]</td><td>Activate touch</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the touch probe positioning mode.</td></tr>
+<tr><td>[127]</td><td>Deactivate touch</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the touch probe positioning mode.</td></tr>
+<tr><td>[128]</td><td>Target inverse</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Changes the sign of the active target position value.</td></tr>
+<tr><td>[129]</td><td>Target</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>The active target position is not changed.</td></tr>
+</table>
+</div>
 
 <span id="page-486"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[130]|Act. speed mode|NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Activates the speed mode when option[9] Positioningor option<br>[10] Synchronizationis selected in parameter1-00 Configuration<br>Mode.|
-|[131]|Deact. speed mode|NOTE:This option is available only with software version 48.20<br>and newer.|
-|||Deactivates the speed mode and activates the option selected in<br>parameter1-00 Configuration Mode.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[130]</td><td>Act. speed mode</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Activates the speed mode when option [9] Positioning or option [10] Synchronization is selected in parameter 1-00 Configuration Mode.</td></tr>
+<tr><td>[131]</td><td>Deact. speed mode</td><td>NOTE: This option is available only with software version 48.20<br>and newer.<br>Deactivates the speed mode and activates the option selected in parameter 1-00 Configuration Mode.</td></tr>
+</table>
+</div>

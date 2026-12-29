@@ -22,13 +22,16 @@ L’écran graphique LCD est éclairé par un rétroéclairage blanc lumineux et
 
 **Tableau 3: Légende de la section A**
 
-|**N°**|**Description**|
-|---|---|
-|1|Numéro et nom du paramètre.|
-|2|Valeur de paramètre.|
-|3|Le numéro de process montre le process actif et le process modifié (uniquement dans le menu Status). Le chiffre hors des pa-<br>renthèses correspond au process actif et le chiffre entre parenthèses correspond au process modifié. Par exemple, 1(2) signifie<br>1 pour le process actif et 2 pour le process modifié.|
-|4|Le sens du moteur est indiqué en bas à gauche de l’écran par une petite flèche désignant le sens horaire ou le sens antihoraire.|
-|5|Le triangle indique si le LCP est dans Status, Quick Menu ou Main Menu.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N°</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>1</td><td>Numéro et nom du paramètre.</td></tr>
+<tr><td>2</td><td>Valeur de paramètre.</td></tr>
+<tr><td>3</td><td>Le numéro de process montre le process actif et le process modifié (uniquement dans le menu Status). Le chiffre hors des pa-renthèses correspond au process actif et le chiffre entre parenthèses correspond au process modifié. Par exemple, 1(2) signifie 1 pour le process actif et 2 pour le process modifié.</td></tr>
+<tr><td>4</td><td>Le sens du moteur est indiqué en bas à gauche de l’écran par une petite flèche désignant le sens horaire ou le sens antihoraire.</td></tr>
+<tr><td>5</td><td>Le triangle indique si le LCP est dans Status, Quick Menu ou Main Menu.</td></tr>
+</table>
+</div>
 
 ##### B. Touche Menu
 
@@ -40,28 +43,31 @@ Appuyer sur [ _Menu_ ] pour alterner entre Status, Quick Menu ou Main Menu.
 
 **Tableau 4: Légende de la section C**
 
-|**N°**|**Description**|
-|---|---|
-|6|Com. (voyant jaune) : clignote pendant la communication du bus.|
-|7|Allumé (voyant vert) : affiche l’état de la mise sous tension.|
-|8|Avert. (voyant jaune) : indique un avertissement.|
-|9|Alarme (voyant rouge) : indique une alarme.|
-|10|[_Back_] : Renvoie à l’étape ou au niveau précédent de la structure de navigation.|
-|11|Touche fléchée vers le haut, touche fléchée vers le bas et touche fléchée droite : pour se déplacer entre les groupes de para-<br>mètres ou paramètres et au sein des paramètres. Elles peuvent aussi être utilisées pour régler la référence locale.|
-|12|[_OK_] : pour sélectionner un paramètre et pour accepter les changements des réglages des paramètres.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N°</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>6</td><td>Com. (voyant jaune) : clignote pendant la communication du bus.</td></tr>
+<tr><td>7</td><td>Allumé (voyant vert) : affiche l’état de la mise sous tension.</td></tr>
+<tr><td>8</td><td>Avert. (voyant jaune) : indique un avertissement.</td></tr>
+<tr><td>9</td><td>Alarme (voyant rouge) : indique une alarme.</td></tr>
+<tr><td>10</td><td>[Back] : Renvoie à l’étape ou au niveau précédent de la structure de navigation.</td></tr>
+<tr><td>11</td><td>Touche fléchée vers le haut, touche fléchée vers le bas et touche fléchée droite : pour se déplacer entre les groupes de para-mètres ou paramètres et au sein des paramètres. Elles peuvent aussi être utilisées pour régler la référence locale.</td></tr>
+<tr><td>12</td><td>[OK] : pour sélectionner un paramètre et pour accepter les changements des réglages des paramètres.</td></tr>
+</table>
+</div>
 
 ##### D. Touches d’exploitation et voyants
 
 **Tableau 5: Légende de la section D**
 
-|**N°**|**Description**|
-|---|---|
-|13|[_Hand On_] : démarre le moteur et permet de commander le variateur via le LCP.|
-||**REMARQUE**|
-||[2] Coast inverseconstitue l’option par défaut pour leparamètre 5-12 Terminal 27 Digital Input. S’il n’y a pas une tension|
-||de 24 V sur la borne 27, [_Hand On_] ne fait pas démarrer le moteur. Connecter la borne 12 à la borne 27.|
-|14|[_Off/Reset_] : arrête le compresseur. En mode alarme, l’alarme est réinitialisée.|
-|15|[_Auto On_] : Le variateur peut être commandé via les bornes de commande ou via la communication série.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>N°</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>13</td><td>[Hand On] : démarre le moteur et permet de commander le variateur via le LCP.<br><strong>REMARQUE</strong><br>[2] Coast inverse constitue l’option par défaut pour le paramètre 5-12 Terminal 27 Digital Input. S’il n’y a pas une tension<br>de 24 V sur la borne 27, [Hand On] ne fait pas démarrer le moteur. Connecter la borne 12 à la borne 27.</td></tr>
+<tr><td>14</td><td>[Off/Reset] : arrête le compresseur. En mode alarme, l’alarme est réinitialisée.</td></tr>
+<tr><td>15</td><td>[Auto On] : Le variateur peut être commandé via les bornes de commande ou via la communication série.</td></tr>
+</table>
+</div>
 
 ## 3.2 Menus
 
@@ -121,13 +127,13 @@ L’assistant est toujours accessible via le menu rapide. Appuyer sur [ _OK_ ] p
 
 **Tableau 6: Assistant de configuration pour applications en boucle ouverte**
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 0-03<br>Regional Settings|[0] International<br>[1] North America|[0] International|–|
-|Paramètre 0-06<br>GridType|[0] 200–240 V/50 Hz/IT-grid<br>[1] 200–240 V/50 Hz/Delta<br>[2] 200–240 V/50 Hz|Dépend de la<br>taille|Sélectionner le mode d’exploitation pour le redémarrage<br>après la reconnexion du variateur à la tension réseau après<br>une mise hors tension.|
-||[10] 380–440 V/50 Hz/IT-grid<br>[11] 380–440 V/50 Hz/Delta||**REMARQUE**|
-||[12] 380–440 V/50 Hz<br>[20] 440–480 V/50 Hz/IT-grid<br>[21] 440–480 V/50 Hz/Delta||Les options avec_réseau IT_et_Delta_ne sont pas<br>disponibles pour les variantes du variateur en<br>conformité avec CEI/UL61800-5-1.|
-||[22] 440–480 V/50 Hz<br>[30] 525–600 V/50 Hz/IT-grid<br>[31] 525–600 V/50 Hz/Delta<br>[32] 525–600 V/50 Hz<br>[100] 200–240 V/60 Hz/IT-grid<br>[101] 200–240 V/60 Hz/Delta<br>[102] 200–240 V/60 Hz<br>[110] 380–440 V/60 Hz/IT-grid<br>[111] 380–440 V/60 Hz/Delta<br>[112] 380–440 V/60 Hz<br>[120] 440–480 V/60 Hz/IT-grid<br>[121] 440–480 V/60 Hz/Delta<br>[122] 440–480 V/60 Hz<br>[130] 525–600 V/60 Hz/IT-grid<br>[131] 525–600 V/60 Hz/Delta<br>[132] 525–600 V/60 Hz|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 0-03 Regional Settings</td><td>[0] International<br>[1] North America</td><td>[0] International</td><td>–</td></tr>
+<tr><td>Paramètre 0-06 GridType</td><td>[0] 200–240 V/50 Hz/IT-grid<br>[1] 200–240 V/50 Hz/Delta<br>[2] 200–240 V/50 Hz<br>[10] 380–440 V/50 Hz/IT-grid [11] 380–440 V/50 Hz/Delta<br>[12] 380–440 V/50 Hz<br>[20] 440–480 V/50 Hz/IT-grid [21] 440–480 V/50 Hz/Delta<br>[22] 440–480 V/50 Hz<br>[30] 525–600 V/50 Hz/IT-grid [31] 525–600 V/50 Hz/Delta<br>[32] 525–600 V/50 Hz<br>[100] 200–240 V/60 Hz/IT-grid [101] 200–240 V/60 Hz/Delta [102] 200–240 V/60 Hz<br>[110] 380–440 V/60 Hz/IT-grid [111] 380–440 V/60 Hz/Delta [112] 380–440 V/60 Hz<br>[120] 440–480 V/60 Hz/IT-grid [121] 440–480 V/60 Hz/Delta [122] 440–480 V/60 Hz<br>[130] 525–600 V/60 Hz/IT-grid [131] 525–600 V/60 Hz/Delta [132] 525–600 V/60 Hz</td><td>Dépend de la taille</td><td>Sélectionner le mode d’exploitation pour le redémarrage après la reconnexion du variateur à la tension réseau après une mise hors tension.<br><strong>REMARQUE</strong><br>Les options avec réseau IT et Delta ne sont pas disponibles pour les variantes du variateur en conformité avec CEI/UL61800-5-1.</td></tr>
+</table>
+</div>
 
 <span id="page-19"></span>
 
@@ -137,60 +143,67 @@ L’assistant est toujours accessible via le menu rapide. Appuyer sur [ _OK_ ] p
 
 <span id="page-20"></span>
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 1-20<br>Motor Power|0.12–110 kW/0.16–150 hp|Dépend de la<br>taille|Saisir la puissance du moteur à partir des données de la<br>plaque signalétique.|
-|Paramètre 1-22<br>Motor Voltage|50–1000 V|Dépend de la<br>taille|Saisir la tension du moteur à partir des données de la<br>plaque signalétique.|
-|Paramètre 1-23<br>Motor Frequency|20–400 Hz|Dépend de la<br>taille|Saisir la fréquence du moteur à partir des données de la<br>plaque signalétique.|
-|Paramètre 1-24<br>Motor Current|0.01–1000.00 A|Dépend de la<br>taille|Saisir le courant du moteur à partir des données de la<br>plaque signalétique.|
-|Paramètre1-25<br>Motor Nominal<br>Speed|50–60000 RPM|Dépend de la<br>taille|Saisir la vitesse nominale du moteur à partir des données<br>de la plaque signalétique.|
-|Paramètre 1-26<br>Motor Cont. Rated<br>Torque|0.1–10000.0 Nm|Dépend de la<br>taille|Ce paramètre est disponible lorsque leparamètre 1-10<br>Motor Constructionest réglé sur les options activant le<br>mode de moteur permanent.|
-||||**REMARQUE**|
-||||La modification de ce paramètre affecte les réglages<br>des autres paramètres.|
-|Paramètre 1-29<br>Automatic Motor<br>Adaption (AMA)|Voir leparamètre 1-29<br>Automatic Motor Adaption<br>(AMA).|[0] Off|L’exécution d’une AMA optimise les performances du mo-<br>teur.|
-|Paramètre 1-30<br>Stator Resistance<br>(Rs)|0.000–9999.000 Ω|Dépend de la<br>taille|Définir la valeur de la résistance stator.|
-|Paramètre 1-37 d-<br>axis Inductance<br>(Ld)|0.001–65535.000 mH|Dépend de la<br>taille|Saisir la valeur d’inductance de l’axe d. Celle-ci se trouve<br>sur la fiche technique des moteurs à magnétisation perma-<br>nente.|
-|Paramètre 1-38 q-<br>axis Inductance<br>(Lq)|0.001–65535.000 mH|Dépend de la<br>taille|Saisir la valeur d’inductance de l’axe q.|
-|Paramètre 1-39<br>Motor Poles|2–100|4|Saisir le nombre de pôles du moteur.|
-|Paramètre 1-40<br>Back EMF at 1000<br>RPM|1–9000 V|Dépend de la<br>taille|Tension FCEM efficace phase à phase à 1 000 tr/min.|
-|Paramètre 1-42<br>Motor Cable<br>Length|0–100 m|50 m|Saisir la longueur du câble moteur.|
-|Paramètre 1-44 d-<br>axis Inductance<br>Sat. (LdSat)|0.001–65535.000 mH|Dépend de la<br>taille|Ce paramètre correspond à la saturation de l’inductance<br>de Ld. Idéalement, ce paramètre a la même valeur que<br>leparamètre 1-37 d-axis Inductance (Ld). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction,<br>saisir la valeur d’induction, c’est-à-dire 200 % du courant<br>nominal.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 1-20 Motor Power</td><td>0.12–110 kW/0.16–150 hp</td><td>Dépend de la taille</td><td>Saisir la puissance du moteur à partir des données de la plaque signalétique.</td></tr>
+<tr><td>Paramètre 1-22 Motor Voltage</td><td>50–1000 V</td><td>Dépend de la taille</td><td>Saisir la tension du moteur à partir des données de la plaque signalétique.</td></tr>
+<tr><td>Paramètre 1-23 Motor Frequency</td><td>20–400 Hz</td><td>Dépend de la taille</td><td>Saisir la fréquence du moteur à partir des données de la plaque signalétique.</td></tr>
+<tr><td>Paramètre 1-24 Motor Current</td><td>0.01–1000.00 A</td><td>Dépend de la taille</td><td>Saisir le courant du moteur à partir des données de la plaque signalétique.</td></tr>
+<tr><td>Paramètre1-25 Motor Nominal Speed</td><td>50–60000 RPM</td><td>Dépend de la taille</td><td>Saisir la vitesse nominale du moteur à partir des données de la plaque signalétique.</td></tr>
+<tr><td>Paramètre 1-26 Motor Cont. Rated Torque</td><td>0.1–10000.0 Nm</td><td>Dépend de la taille</td><td>Ce paramètre est disponible lorsque le paramètre 1-10 Motor Construction est réglé sur les options activant le mode de moteur permanent.<br><strong>REMARQUE</strong><br>La modification de ce paramètre affecte les réglages des autres paramètres.</td></tr>
+<tr><td>Paramètre 1-29 Automatic Motor Adaption (AMA)</td><td>Voir le paramètre 1-29 Automatic Motor Adaption (AMA).</td><td>[0] Off</td><td>L’exécution d’une AMA optimise les performances du mo-teur.</td></tr>
+<tr><td>Paramètre 1-30 Stator Resistance (Rs)</td><td>0.000–9999.000 Ω</td><td>Dépend de la taille</td><td>Définir la valeur de la résistance stator.</td></tr>
+<tr><td>Paramètre 1-37 d-axis Inductance (Ld)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Saisir la valeur d’inductance de l’axe d. Celle-ci se trouve sur la fiche technique des moteurs à magnétisation perma-nente.</td></tr>
+<tr><td>Paramètre 1-38 q-axis Inductance (Lq)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Saisir la valeur d’inductance de l’axe q.</td></tr>
+<tr><td>Paramètre 1-39 Motor Poles</td><td>2–100</td><td>4</td><td>Saisir le nombre de pôles du moteur.</td></tr>
+<tr><td>Paramètre 1-40 Back EMF at 1000 RPM</td><td>1–9000 V</td><td>Dépend de la taille</td><td>Tension FCEM efficace phase à phase à 1 000 tr/min.</td></tr>
+<tr><td>Paramètre 1-42 Motor Cable Length</td><td>0–100 m</td><td>50 m</td><td>Saisir la longueur du câble moteur.</td></tr>
+<tr><td>Paramètre 1-44 d-axis Inductance Sat. (LdSat)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Ce paramètre correspond à la saturation de l’inductance de Ld. Idéalement, ce paramètre a la même valeur que<br>le paramètre 1-37 d-axis Inductance (Ld). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction, saisir la valeur d’induction, c’est-à-dire 200 % du courant nominal.</td></tr>
+</table>
+</div>
 
 ![](_img/p0020-03.png){width=706px}
 
 <span id="page-21"></span>
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 1-45 q-<br>axis Inductance<br>Sat. (LqSat)|0.001–65535.000 mH|Dépend de la<br>taille|Ce paramètre correspond à la saturation de l’inductance<br>de Lq. Idéalement, ce paramètre a la même valeur que<br>leparamètre 1-38 q-axis Inductance (Lq). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction,<br>saisir la valeur d’induction, c’est-à-dire 200 % du courant<br>nominal.|
-|Paramètre 1-46<br>Position Detection<br>Gain|20–200%|100%|Règle l’amplitude de l’impulsion d’essai pendant la détec-<br>tion de position au début.|
-|Paramètre 1-48<br>Current at Min<br>Inductance for d-<br>axis|20–200%|100%|Saisir le point de saturation de l’inductance.|
-|Paramètre 1-49<br>Current at Min<br>Inductance for q-<br>axis|20–200%|100%|Ce paramètre spécifie la courbe de saturation des valeurs<br>d’inductance des axes d et q. De 20 à 100 % de ce para-<br>mètre, les inductances sont assimilées linéairement à des<br>valeurs approximatives à cause duparamètre 1-37 d-axis<br>Inductance (Ld), duparamètre 1-38 q-axis Inductance (Lq),<br>duparamètre 1-44 d-axis Inductance Sat. (LdSat), et du<br>paramètre 1-45 q-axis Inductance Sat. (LqSat).|
-|Paramètre 1-70<br>PM Start Mode|[0] Rotor Detection<br>[1] Parking<br>[3] Rotor Last Position|[1] Parking|Sélectionner le mode de démarrage du moteur PM.|
-|Paramètre 1-73<br>Flying Start|[0] Disabled<br>[1] Enabled|[0] Disabled|Sélectionner[1] Enabledpour permettre au variateur de<br>rattraper un moteur qui tourne à vide, en cas de chute de<br>la tension réseau. Sélectionner[0] Disabledsi la fonction<br>n’est pas requise. Lorsque ce paramètre est réglé sur[1] En-<br>abled, leparamètre 1-71 Start Delayet leparamètre 1-72<br>Start Functionn’ont aucune fonction. Leparamètre 1-73<br>Flying Startest actif en mode VVC+ uniquement.|
-|Paramètre<br>3-02 Minimum<br>Reference|-4999.000–4999.000|0|La référence minimale est la valeur minimum pouvant être<br>obtenue en additionnant toutes les références.|
-|Paramètre<br>3-03 Maximum<br>Reference|-4999.000–4999.000|50|La référence maximale est la valeur maximum pouvant être<br>obtenue en additionnant toutes les références.|
-|Paramètre 3-41<br>Ramp 1 Ramp Up<br>Time|0.01–3600.00 s|Dépend de la<br>taille|Si un moteur asynchrone est sélectionné, la rampe<br>d’accélération va de 0 à la valeur nominale duparamètre<br>1-23 Motor Frequency. Si un moteur PM est sélectionné, la<br>rampe d’accélération va de 0 à la valeur duparamètre 1-25<br>Motor Nominal Speed.|
-|Paramètre 3-42<br>Ramp 1 Ramp<br>Down Time|0.01–3600.00 s|Dépend de la<br>taille|Pour les moteurs asynchrones, la rampe de décélération va<br>de la valeur nominale duparamètre 1-23 Motor Frequency<br>à 0. Pour les moteurs PM, la rampe de décélération va de la<br>valeur duparamètre 1-25 Motor Nominal Speedà 0.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 1-45 q-axis Inductance Sat. (LqSat)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Ce paramètre correspond à la saturation de l’inductance de Lq. Idéalement, ce paramètre a la même valeur que<br>le paramètre 1-38 q-axis Inductance (Lq). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction, saisir la valeur d’induction, c’est-à-dire 200 % du courant nominal.</td></tr>
+<tr><td>Paramètre 1-46 Position Detection Gain</td><td>20–200%</td><td>100%</td><td>Règle l’amplitude de l’impulsion d’essai pendant la détec-tion de position au début.</td></tr>
+<tr><td>Paramètre 1-48 Current at Min Inductance for d-axis</td><td>20–200%</td><td>100%</td><td>Saisir le point de saturation de l’inductance.</td></tr>
+<tr><td>Paramètre 1-49 Current at Min Inductance for q-axis</td><td>20–200%</td><td>100%</td><td>Ce paramètre spécifie la courbe de saturation des valeurs d’inductance des axes d et q. De 20 à 100 % de ce para-mètre, les inductances sont assimilées linéairement à des valeurs approximatives à cause du paramètre 1-37 d-axis Inductance (Ld), du paramètre 1-38 q-axis Inductance (Lq), du paramètre 1-44 d-axis Inductance Sat. (LdSat), et du paramètre 1-45 q-axis Inductance Sat. (LqSat).</td></tr>
+<tr><td>Paramètre 1-70 PM Start Mode</td><td>[0] Rotor Detection<br>[1] Parking<br>[3] Rotor Last Position</td><td>[1] Parking</td><td>Sélectionner le mode de démarrage du moteur PM.</td></tr>
+<tr><td>Paramètre 1-73 Flying Start</td><td>[0] Disabled<br>[1] Enabled</td><td>[0] Disabled</td><td>Sélectionner [1] Enabled pour permettre au variateur de rattraper un moteur qui tourne à vide, en cas de chute de la tension réseau. Sélectionner [0] Disabled si la fonction n’est pas requise. Lorsque ce paramètre est réglé sur [1] En-abled, le paramètre 1-71 Start Delay et le paramètre 1-72 Start Function n’ont aucune fonction. Le paramètre 1-73 Flying Start est actif en mode VVC+ uniquement.</td></tr>
+<tr><td>Paramètre<br>3-02 Minimum Reference</td><td>-4999.000–4999.000</td><td>0</td><td>La référence minimale est la valeur minimum pouvant être obtenue en additionnant toutes les références.</td></tr>
+<tr><td>Paramètre<br>3-03 Maximum Reference</td><td>-4999.000–4999.000</td><td>50</td><td>La référence maximale est la valeur maximum pouvant être obtenue en additionnant toutes les références.</td></tr>
+<tr><td>Paramètre 3-41 Ramp 1 Ramp Up Time</td><td>0.01–3600.00 s</td><td>Dépend de la taille</td><td>Si un moteur asynchrone est sélectionné, la rampe d’accélération va de 0 à la valeur nominale du paramètre 1-23 Motor Frequency. Si un moteur PM est sélectionné, la rampe d’accélération va de 0 à la valeur du paramètre 1-25 Motor Nominal Speed.</td></tr>
+<tr><td>Paramètre 3-42 Ramp 1 Ramp Down Time</td><td>0.01–3600.00 s</td><td>Dépend de la taille</td><td>Pour les moteurs asynchrones, la rampe de décélération va de la valeur nominale du paramètre 1-23 Motor Frequency à 0. Pour les moteurs PM, la rampe de décélération va de la valeur du paramètre 1-25 Motor Nominal Speed à 0.</td></tr>
+</table>
+</div>
 
 ![](_img/p0021-03.png){width=705px}
 
 <span id="page-22"></span>
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 4-12<br>Motor Speed Low<br>Limit [Hz]|0.0–500.0 Hz|0.0 Hz|Saisir la limite minimale pour la vitesse basse.|
-|Paramètre 4-14<br>Motor Speed High<br>Limit [Hz]|0.1–500.0 Hz|100.0 Hz|Saisir la limite maximale pour la vitesse haute.|
-|Paramètre 4-19<br>Max Output<br>Frequency|0.0–500.0 Hz|100.0 Hz|Saisir la valeur de fréquence de sortie max. Si leparamètre<br>4-19 Max Output Frequencyest inférieur auparamètre<br>4-14 Motor Speed High Limit [Hz], leparamètre 4-14<br>Motor Speed High Limit [Hz]est réglé automatiquement<br>à la même valeur que leparamètre 4-19 Max Output<br>Frequency.|
-|Paramètre 5-40<br>Function Relay|Voir leparamètre 5-40 Function<br>Relay.|[9] Alarm|Sélectionner la fonction pour contrôler le relais de sortie 1.|
-|Paramètre 5-40<br>Function Relay|Voir leparamètre 5-40 Function<br>Relay.|[5] Drive running|Sélectionner la fonction pour contrôler le relais de sortie 2.|
-|Paramètre 6-10<br>Terminal 53 Low<br>Voltage|0.00–10.00 V|0.07 V|Saisir la tension correspondant à la valeur de référence<br>basse.|
-|Paramètre 6-11<br>Terminal 53 High<br>Voltage|0.00–10.00 V|10.00 V|Saisir la tension correspondant à la valeur de référence<br>haute.|
-|Paramètre 6-12<br>Terminal 53 Low<br>Current|0.00–20.00 mA|4.00 mA|Saisir le courant correspondant à la valeur de référence<br>basse.|
-|Paramètre 6-13<br>Terminal 53 High<br>Current|0.00–20.00 mA|20.00 mA|Saisir le courant correspondant à la valeur de référence<br>haute.|
-|Paramètre 6-19<br>Terminal 53 mode|[0] Current mode<br>[1] Voltage mode|[1] Voltage mode|Sélectionner si la borne 53 est utilisée pour l’entrée de cou-<br>rant ou de tension.|
-|Paramètre 30-22<br>Locked Rotor<br>Detection|[0] Off<br>[1] On|[0] Off|–|
-|Paramètre 30-23<br>Locked Rotor<br>Detection Time [s]|0.05–1.00 s|0.10 s|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 4-12 Motor Speed Low Limit [Hz]</td><td>0.0–500.0 Hz</td><td>0.0 Hz</td><td>Saisir la limite minimale pour la vitesse basse.</td></tr>
+<tr><td>Paramètre 4-14 Motor Speed High Limit [Hz]</td><td>0.1–500.0 Hz</td><td>100.0 Hz</td><td>Saisir la limite maximale pour la vitesse haute.</td></tr>
+<tr><td>Paramètre 4-19 Max Output Frequency</td><td>0.0–500.0 Hz</td><td>100.0 Hz</td><td>Saisir la valeur de fréquence de sortie max. Si le paramètre 4-19 Max Output Frequency est inférieur au paramètre 4-14 Motor Speed High Limit [Hz], le paramètre 4-14<br>Motor Speed High Limit [Hz] est réglé automatiquement<br>à la même valeur que le paramètre 4-19 Max Output Frequency.</td></tr>
+<tr><td>Paramètre 5-40 Function Relay</td><td>Voir le paramètre 5-40 Function Relay.</td><td>[9] Alarm</td><td>Sélectionner la fonction pour contrôler le relais de sortie 1.</td></tr>
+<tr><td>Paramètre 5-40 Function Relay</td><td>Voir le paramètre 5-40 Function Relay.</td><td>[5] Drive running</td><td>Sélectionner la fonction pour contrôler le relais de sortie 2.</td></tr>
+<tr><td>Paramètre 6-10 Terminal 53 Low Voltage</td><td>0.00–10.00 V</td><td>0.07 V</td><td>Saisir la tension correspondant à la valeur de référence basse.</td></tr>
+<tr><td>Paramètre 6-11 Terminal 53 High Voltage</td><td>0.00–10.00 V</td><td>10.00 V</td><td>Saisir la tension correspondant à la valeur de référence haute.</td></tr>
+<tr><td>Paramètre 6-12 Terminal 53 Low Current</td><td>0.00–20.00 mA</td><td>4.00 mA</td><td>Saisir le courant correspondant à la valeur de référence basse.</td></tr>
+<tr><td>Paramètre 6-13 Terminal 53 High Current</td><td>0.00–20.00 mA</td><td>20.00 mA</td><td>Saisir le courant correspondant à la valeur de référence haute.</td></tr>
+<tr><td>Paramètre 6-19 Terminal 53 mode</td><td>[0] Current mode<br>[1] Voltage mode</td><td>[1] Voltage mode</td><td>Sélectionner si la borne 53 est utilisée pour l’entrée de cou-rant ou de tension.</td></tr>
+<tr><td>Paramètre 30-22 Locked Rotor Detection</td><td>[0] Off<br>[1] On</td><td>[0] Off</td><td>–</td></tr>
+<tr><td>Paramètre 30-23 Locked Rotor Detection Time [s]</td><td>0.05–1.00 s</td><td>0.10 s</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-23"></span>
 
@@ -206,14 +219,14 @@ L’assistant est toujours accessible via le menu rapide. Appuyer sur [ _OK_ ] p
 
 **Tableau 7: Assistant de configuration pour applications en boucle fermée**
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 0-03<br>Regional Settings|[0] International<br>[1] North America|[0] International|–|
-|Paramètre 0-06<br>GridType|[0] 200–240 V/50 Hz/IT-grid<br>[1] 200–240 V/50 Hz/Delta<br>[2] 200–240 V/50 Hz|En fonction de la<br>taille|Sélectionner le mode d’exploitation pour le redémarrage<br>après la reconnexion du variateur à la tension réseau après<br>une mise hors tension.|
-||[10] 380–440 V/50 Hz/IT-grid<br>[11] 380–440 V/50 Hz/Delta||**REMARQUE**|
-||[12] 380–440 V/50 Hz<br>[20] 440–480 V/50 Hz/IT-grid<br>[21] 440–480 V/50 Hz/Delta||Les options avec_réseau IT_et_Delta_ne sont pas<br>disponibles pour les variantes du variateur en<br>conformité avec CEI/UL61800-5-1.|
-||[22] 440–480 V/50 Hz<br>[30] 525–600 V/50 Hz/IT-grid<br>[31] 525–600 V/50 Hz/Delta<br>[32] 525–600 V/50 Hz<br>[100] 200–240 V/60 Hz/IT-grid<br>[101] 200–240 V/60 Hz/Delta<br>[102] 200–240 V/60 Hz<br>[110] 380–440 V/60 Hz/IT-grid<br>[111] 380–440 V/60 Hz/Delta<br>[112] 380–440 V/60 Hz<br>[120] 440–480 V/60 Hz/IT-grid<br>[121] 440–480 V/60 Hz/Delta<br>[122] 440–480 V/60 Hz<br>[130] 525–600 V/60 Hz/IT-grid<br>[131] 525–600 V/60 Hz/Delta<br>[132] 525–600 V/60 Hz|||
-|Paramètre 1-00<br>Configuration<br>Mode|[0] Open Loop<br>[3] Process Closed Loop|[0] Open Loop|Sélectionner[3] Process Closed Loop.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 0-03 Regional Settings</td><td>[0] International<br>[1] North America</td><td>[0] International</td><td>–</td></tr>
+<tr><td>Paramètre 0-06 GridType</td><td>[0] 200–240 V/50 Hz/IT-grid<br>[1] 200–240 V/50 Hz/Delta<br>[2] 200–240 V/50 Hz<br>[10] 380–440 V/50 Hz/IT-grid [11] 380–440 V/50 Hz/Delta<br>[12] 380–440 V/50 Hz<br>[20] 440–480 V/50 Hz/IT-grid [21] 440–480 V/50 Hz/Delta<br>[22] 440–480 V/50 Hz<br>[30] 525–600 V/50 Hz/IT-grid [31] 525–600 V/50 Hz/Delta<br>[32] 525–600 V/50 Hz<br>[100] 200–240 V/60 Hz/IT-grid [101] 200–240 V/60 Hz/Delta [102] 200–240 V/60 Hz<br>[110] 380–440 V/60 Hz/IT-grid [111] 380–440 V/60 Hz/Delta [112] 380–440 V/60 Hz<br>[120] 440–480 V/60 Hz/IT-grid [121] 440–480 V/60 Hz/Delta [122] 440–480 V/60 Hz<br>[130] 525–600 V/60 Hz/IT-grid [131] 525–600 V/60 Hz/Delta [132] 525–600 V/60 Hz</td><td>En fonction de la taille</td><td>Sélectionner le mode d’exploitation pour le redémarrage après la reconnexion du variateur à la tension réseau après une mise hors tension.<br><strong>REMARQUE</strong><br>Les options avec réseau IT et Delta ne sont pas disponibles pour les variantes du variateur en conformité avec CEI/UL61800-5-1.</td></tr>
+<tr><td>Paramètre 1-00 Configuration Mode</td><td>[0] Open Loop<br>[3] Process Closed Loop</td><td>[0] Open Loop</td><td>Sélectionner [3] Process Closed Loop.</td></tr>
+</table>
+</div>
 
 <span id="page-25"></span>
 
@@ -223,73 +236,79 @@ L’assistant est toujours accessible via le menu rapide. Appuyer sur [ _OK_ ] p
 
 <span id="page-26"></span>
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 1-20<br>Motor Power|0.12–110 kW/0.16–150 hp|Dépend de la<br>taille|Saisir la puissance du moteur à partir des données de<br>l’étiquette du produit.|
-|Paramètre 1-22<br>Motor Voltage|50–1000 V|Dépend de la<br>taille|Saisir la tension du moteur à partir des données de<br>l’étiquette du produit.|
-|Paramètre 1-23<br>Motor Frequency|20–400 Hz|Dépend de la<br>taille|Saisir la fréquence du moteur à partir des données de<br>l’étiquette du produit.|
-|Paramètre 1-24<br>Motor Current|0.01–1000.00 A|Dépend de la<br>taille|Saisir le courant du moteur à partir des données de<br>l’étiquette du produit.|
-|Paramètre1-25<br>Motor Nominal<br>Speed|50–60000 RPM|Dépend de la<br>taille|Saisir la vitesse nominale du moteur à partir des données<br>de l’étiquette du produit.|
-|Paramètre 1-26<br>Motor Cont. Rated<br>Torque|0.1–10000.0 Nm|Dépend de la<br>taille|Ce paramètre est disponible lorsque leparamètre 1-10<br>Motor Constructionest réglé sur les options activant le<br>mode de moteur permanent.|
-||||**REMARQUE**|
-||||La modification de ce paramètre affecte les réglages<br>des autres paramètres.|
-|Paramètre 1-29<br>Automatic Motor<br>Adaption (AMA)|Voir leparamètre 1-29<br>Automatic Motor Adaption<br>(AMA).|[0] Off|L’exécution d’une AMA optimise les performances du mo-<br>teur.|
-|Paramètre 1-30<br>Stator Resistance<br>(Rs)|0.000–9999.000 Ω|Dépend de la<br>taille|Définir la valeur de la résistance stator.|
-|Paramètre 1-37 d-<br>axis Inductance<br>(Ld)|0.001–65535.000 mH|Dépend de la<br>taille|Saisir la valeur d’inductance de l’axe d. Celle-ci se trouve<br>sur la fiche technique des moteurs à magnétisation perma-<br>nente.|
-|Paramètre 1-38 q-<br>axis Inductance<br>(Lq)|0.001–65535.000 mH|Dépend de la<br>taille|Saisir la valeur d’inductance de l’axe q.|
-|Paramètre 1-39<br>Motor Poles|2–100|4|Saisir le nombre de pôles du moteur.|
-|Paramètre 1-40<br>Back EMF at 1000<br>RPM|1–9000 V|Dépend de la<br>taille|Tension FCEM efficace phase à phase à 1 000 tr/min.|
-|Paramètre 1-42<br>Motor Cable<br>Length|0–100 m|50 m|Saisir la longueur du câble moteur.|
-|Paramètre 1-44 d-<br>axis Inductance<br>Sat. (LdSat)|0.001–65535.000 mH|Dépend de la<br>taille|Ce paramètre correspond à la saturation de l’inductance<br>de Ld. Idéalement, ce paramètre a la même valeur que<br>leparamètre 1-37 d-axis Inductance (Ld). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction,<br>saisir la valeur d’induction, c’est-à-dire 200 % du courant<br>nominal.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 1-20 Motor Power</td><td>0.12–110 kW/0.16–150 hp</td><td>Dépend de la taille</td><td>Saisir la puissance du moteur à partir des données de l’étiquette du produit.</td></tr>
+<tr><td>Paramètre 1-22 Motor Voltage</td><td>50–1000 V</td><td>Dépend de la taille</td><td>Saisir la tension du moteur à partir des données de l’étiquette du produit.</td></tr>
+<tr><td>Paramètre 1-23 Motor Frequency</td><td>20–400 Hz</td><td>Dépend de la taille</td><td>Saisir la fréquence du moteur à partir des données de l’étiquette du produit.</td></tr>
+<tr><td>Paramètre 1-24 Motor Current</td><td>0.01–1000.00 A</td><td>Dépend de la taille</td><td>Saisir le courant du moteur à partir des données de l’étiquette du produit.</td></tr>
+<tr><td>Paramètre1-25 Motor Nominal Speed</td><td>50–60000 RPM</td><td>Dépend de la taille</td><td>Saisir la vitesse nominale du moteur à partir des données de l’étiquette du produit.</td></tr>
+<tr><td>Paramètre 1-26 Motor Cont. Rated Torque</td><td>0.1–10000.0 Nm</td><td>Dépend de la taille</td><td>Ce paramètre est disponible lorsque le paramètre 1-10 Motor Construction est réglé sur les options activant le mode de moteur permanent.<br><strong>REMARQUE</strong><br>La modification de ce paramètre affecte les réglages des autres paramètres.</td></tr>
+<tr><td>Paramètre 1-29 Automatic Motor Adaption (AMA)</td><td>Voir le paramètre 1-29 Automatic Motor Adaption (AMA).</td><td>[0] Off</td><td>L’exécution d’une AMA optimise les performances du mo-teur.</td></tr>
+<tr><td>Paramètre 1-30 Stator Resistance (Rs)</td><td>0.000–9999.000 Ω</td><td>Dépend de la taille</td><td>Définir la valeur de la résistance stator.</td></tr>
+<tr><td>Paramètre 1-37 d-axis Inductance (Ld)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Saisir la valeur d’inductance de l’axe d. Celle-ci se trouve sur la fiche technique des moteurs à magnétisation perma-nente.</td></tr>
+<tr><td>Paramètre 1-38 q-axis Inductance (Lq)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Saisir la valeur d’inductance de l’axe q.</td></tr>
+<tr><td>Paramètre 1-39 Motor Poles</td><td>2–100</td><td>4</td><td>Saisir le nombre de pôles du moteur.</td></tr>
+<tr><td>Paramètre 1-40 Back EMF at 1000 RPM</td><td>1–9000 V</td><td>Dépend de la taille</td><td>Tension FCEM efficace phase à phase à 1 000 tr/min.</td></tr>
+<tr><td>Paramètre 1-42 Motor Cable Length</td><td>0–100 m</td><td>50 m</td><td>Saisir la longueur du câble moteur.</td></tr>
+<tr><td>Paramètre 1-44 d-axis Inductance Sat. (LdSat)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Ce paramètre correspond à la saturation de l’inductance de Ld. Idéalement, ce paramètre a la même valeur que<br>le paramètre 1-37 d-axis Inductance (Ld). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction, saisir la valeur d’induction, c’est-à-dire 200 % du courant nominal.</td></tr>
+</table>
+</div>
 
 ![](_img/p0026-03.png){width=706px}
 
 <span id="page-27"></span>
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 1-45 q-<br>axis Inductance<br>Sat. (LqSat)|0.001–65535.000 mH|Dépend de la<br>taille|Ce paramètre correspond à la saturation de l’inductance<br>de Lq. Idéalement, ce paramètre a la même valeur que<br>leparamètre 1-38 q-axis Inductance (Lq). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction,<br>saisir la valeur d’induction, c’est-à-dire 200 % du courant<br>nominal.|
-|Paramètre 1-46<br>Position Detection<br>Gain|20–200%|100%|Règle l’amplitude de l’impulsion d’essai pendant la détec-<br>tion de position au début.|
-|Paramètre 1-48<br>Current at Min<br>Inductance for d-<br>axis|20–200%|100%|Saisir le point de saturation de l’inductance.|
-|Paramètre 1-49<br>Current at Min<br>Inductance for q-<br>axis|20–200%|100%|Ce paramètre spécifie la courbe de saturation des valeurs<br>d’inductance des axes d et q. De 20 à 100 % de ce para-<br>mètre, les inductances sont assimilées linéairement à des<br>valeurs approximatives à cause duparamètre 1-37 d-axis<br>Inductance (Ld), duparamètre 1-38 q-axis Inductance (Lq),<br>duparamètre 1-44 d-axis Inductance Sat. (LdSat), et du<br>paramètre 1-45 q-axis Inductance Sat. (LqSat).|
-|Paramètre 1-70<br>PM Start Mode|[0] Rotor Detection<br>[1] Parking<br>[3] Rotor Last Position|[1] Parking|Sélectionner le mode de démarrage du moteur PM.|
-|Paramètre 1-73<br>Flying Start|[0] Disabled<br>[1] Enabled|[0] Disabled|Sélectionner[1] Enabledpour permettre au variateur de<br>rattraper un moteur qui tourne à vide (p. ex. applications<br>de ventilateur). Lorsque PM est sélectionné, ce paramètre<br>est activé.|
-|Paramètre<br>3-02 Minimum<br>Reference|-4999.000–4999.000|0|La référence minimale est la valeur minimum pouvant être<br>obtenue en additionnant toutes les références.|
-|Paramètre<br>3-03 Maximum<br>Reference|-4999.000–4999.000|50|La référence maximale est la valeur maximum pouvant être<br>obtenue en additionnant toutes les références.|
-|Paramètre 3-10<br>Preset Reference|-100.00–100.00%|0.00|Saisir la consigne.|
-|Paramètre 3-41<br>Ramp 1 Ramp Up<br>Time|0.01–3600.0 s|Dépend de la<br>taille|Rampe d’accélération de 0 à la valeur nominale du<br>paramètre 1-23 Motor Frequencypour les moteurs à induc-<br>tion. Rampe d’accélération de 0 à la valeur duparamètre<br>1-25 Motor Nominal Speedpour les moteurs PM.|
-|Paramètre 3-42<br>Ramp 1 Ramp<br>Down Time|0.01–3600.0 s|Dépend de la<br>taille|Rampe de décélération de la valeur nominale du<br>paramètre 1-23 Motor Frequencyà 0 pour les moteurs à in-<br>duction. Rampe de décélération de la valeur duparamètre<br>1-25 Motor Nominal Speedà 0 pour les moteurs PM.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 1-45 q-axis Inductance Sat. (LqSat)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Ce paramètre correspond à la saturation de l’inductance de Lq. Idéalement, ce paramètre a la même valeur que<br>le paramètre 1-38 q-axis Inductance (Lq). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction, saisir la valeur d’induction, c’est-à-dire 200 % du courant nominal.</td></tr>
+<tr><td>Paramètre 1-46 Position Detection Gain</td><td>20–200%</td><td>100%</td><td>Règle l’amplitude de l’impulsion d’essai pendant la détec-tion de position au début.</td></tr>
+<tr><td>Paramètre 1-48 Current at Min Inductance for d-axis</td><td>20–200%</td><td>100%</td><td>Saisir le point de saturation de l’inductance.</td></tr>
+<tr><td>Paramètre 1-49 Current at Min Inductance for q-axis</td><td>20–200%</td><td>100%</td><td>Ce paramètre spécifie la courbe de saturation des valeurs d’inductance des axes d et q. De 20 à 100 % de ce para-mètre, les inductances sont assimilées linéairement à des valeurs approximatives à cause du paramètre 1-37 d-axis Inductance (Ld), du paramètre 1-38 q-axis Inductance (Lq), du paramètre 1-44 d-axis Inductance Sat. (LdSat), et du paramètre 1-45 q-axis Inductance Sat. (LqSat).</td></tr>
+<tr><td>Paramètre 1-70 PM Start Mode</td><td>[0] Rotor Detection<br>[1] Parking<br>[3] Rotor Last Position</td><td>[1] Parking</td><td>Sélectionner le mode de démarrage du moteur PM.</td></tr>
+<tr><td>Paramètre 1-73 Flying Start</td><td>[0] Disabled<br>[1] Enabled</td><td>[0] Disabled</td><td>Sélectionner [1] Enabled pour permettre au variateur de rattraper un moteur qui tourne à vide (p. ex. applications de ventilateur). Lorsque PM est sélectionné, ce paramètre est activé.</td></tr>
+<tr><td>Paramètre<br>3-02 Minimum Reference</td><td>-4999.000–4999.000</td><td>0</td><td>La référence minimale est la valeur minimum pouvant être obtenue en additionnant toutes les références.</td></tr>
+<tr><td>Paramètre<br>3-03 Maximum Reference</td><td>-4999.000–4999.000</td><td>50</td><td>La référence maximale est la valeur maximum pouvant être obtenue en additionnant toutes les références.</td></tr>
+<tr><td>Paramètre 3-10 Preset Reference</td><td>-100.00–100.00%</td><td>0.00</td><td>Saisir la consigne.</td></tr>
+<tr><td>Paramètre 3-41 Ramp 1 Ramp Up Time</td><td>0.01–3600.0 s</td><td>Dépend de la taille</td><td>Rampe d’accélération de 0 à la valeur nominale du paramètre 1-23 Motor Frequency pour les moteurs à induc-tion. Rampe d’accélération de 0 à la valeur du paramètre 1-25 Motor Nominal Speed pour les moteurs PM.</td></tr>
+<tr><td>Paramètre 3-42 Ramp 1 Ramp Down Time</td><td>0.01–3600.0 s</td><td>Dépend de la taille</td><td>Rampe de décélération de la valeur nominale du paramètre 1-23 Motor Frequency à 0 pour les moteurs à in-duction. Rampe de décélération de la valeur du paramètre 1-25 Motor Nominal Speed à 0 pour les moteurs PM.</td></tr>
+</table>
+</div>
 
 <span id="page-28"></span>
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 4-12<br>Motor Speed Low<br>Limit [Hz]|0.0–500.0 Hz|0.0 Hz|Saisir la limite minimale pour la vitesse basse.|
-|Paramètre 4-14<br>Motor Speed High<br>Limit [Hz]|0.1–500.0 Hz|100.0 Hz|Saisir la limite minimale pour la vitesse haute.|
-|Paramètre 4-19<br>Max Output<br>Frequency|0.0–500.0 Hz|100.0 Hz|Saisir la valeur de fréquence de sortie max. Si leparamètre<br>4-19 Max Output Frequencyest inférieur auparamètre<br>4-14 Motor Speed High Limit [Hz], leparamètre 4-14<br>Motor Speed High Limit [Hz]est réglé automatiquement<br>à la même valeur que leparamètre 4-19 Max Output<br>Frequency.|
-|Paramètre 6-20<br>Terminal 54 Low<br>Voltage|0.00–10.00 V|0.07 V|Saisir la tension correspondant à la valeur de référence<br>basse.|
-|Paramètre 6-21<br>Terminal 54 High<br>Voltage|0.00–10.00 V|10.00 V|Saisir la tension correspondant à la valeur de référence<br>haute.|
-|Paramètre 6-22<br>Terminal 54 Low<br>Current|0.00–20.00 mA|4.00 mA|Saisir le courant correspondant à la valeur de référence<br>basse.|
-|Paramètre 6-23<br>Terminal 54 High<br>Current|0.00–20.00 mA|20.00 mA|Saisir le courant correspondant à la valeur de référence<br>haute.|
-|Paramètre 6-24<br>Terminal 54 Low<br>Ref./Feedb. Value|-4999.000–4999.000|0.000|Saisir la valeur de signal de retour correspondant à la ten-<br>sion ou au courant défini auparamètre 6-20 Terminal 54<br>Low Voltage/paramètre 6-22 Terminal 54 Low Current.|
-|Paramètre 6-25<br>Terminal 54 High<br>Ref./Feedb. Value|-4999.000–4999.000|50.000|Saisir la valeur du signal de retour correspondant à la ten-<br>sion ou au courant défini auparamètre 6-21 Terminal 54<br>High Voltage/paramètre 6-23 Terminal 54 High Current.|
-|Paramètre 6-26<br>Terminal 54 Filter<br>Time Constant|0.00–10.00 s|0.01 s|Saisir la constante de temps de filtrage.|
-|Paramètre 6-29<br>Terminal 54 mode|[0] Current mode<br>[1] Voltage mode|[1] Voltage mode|Sélectionner si la borne 54 est utilisée pour l’entrée de cou-<br>rant ou de tension.|
-|Paramètre 20-81<br>PI Normal/Inverse<br>Control|[0] Normal<br>[1] Inverse|[0] Normal|Sélectionner[0] Normalpour que le contrôle de process<br>augmente la fréquence de sortie lorsque l’erreur de pro-<br>cess est positive. Sélectionner[1] Inversepour réduire la<br>fréquence de sortie.|
-|Paramètre 20-83<br>PI Start Speed [Hz]|0.0–200.0 Hz|0.0 Hz|Saisir la vitesse du moteur à atteindre comme signal de dé-<br>marrage du régulateur PI.|
-|Paramètre 20-93<br>PI Proportional<br>Gain|0.00–10.00|0.50|Saisir le gain proportionnel du régulateur de process. Une<br>régulation rapide est obtenue à une amplification élevée.<br>Cependant un gain trop important peut affecter la régula-<br>rité du process.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 4-12 Motor Speed Low Limit [Hz]</td><td>0.0–500.0 Hz</td><td>0.0 Hz</td><td>Saisir la limite minimale pour la vitesse basse.</td></tr>
+<tr><td>Paramètre 4-14 Motor Speed High Limit [Hz]</td><td>0.1–500.0 Hz</td><td>100.0 Hz</td><td>Saisir la limite minimale pour la vitesse haute.</td></tr>
+<tr><td>Paramètre 4-19 Max Output Frequency</td><td>0.0–500.0 Hz</td><td>100.0 Hz</td><td>Saisir la valeur de fréquence de sortie max. Si le paramètre 4-19 Max Output Frequency est inférieur au paramètre 4-14 Motor Speed High Limit [Hz], le paramètre 4-14<br>Motor Speed High Limit [Hz] est réglé automatiquement<br>à la même valeur que le paramètre 4-19 Max Output Frequency.</td></tr>
+<tr><td>Paramètre 6-20 Terminal 54 Low Voltage</td><td>0.00–10.00 V</td><td>0.07 V</td><td>Saisir la tension correspondant à la valeur de référence basse.</td></tr>
+<tr><td>Paramètre 6-21 Terminal 54 High Voltage</td><td>0.00–10.00 V</td><td>10.00 V</td><td>Saisir la tension correspondant à la valeur de référence haute.</td></tr>
+<tr><td>Paramètre 6-22 Terminal 54 Low Current</td><td>0.00–20.00 mA</td><td>4.00 mA</td><td>Saisir le courant correspondant à la valeur de référence basse.</td></tr>
+<tr><td>Paramètre 6-23 Terminal 54 High Current</td><td>0.00–20.00 mA</td><td>20.00 mA</td><td>Saisir le courant correspondant à la valeur de référence haute.</td></tr>
+<tr><td>Paramètre 6-24 Terminal 54 Low Ref./Feedb. Value</td><td>-4999.000–4999.000</td><td>0.000</td><td>Saisir la valeur de signal de retour correspondant à la ten-sion ou au courant défini au paramètre 6-20 Terminal 54 Low Voltage/paramètre 6-22 Terminal 54 Low Current.</td></tr>
+<tr><td>Paramètre 6-25 Terminal 54 High Ref./Feedb. Value</td><td>-4999.000–4999.000</td><td>50.000</td><td>Saisir la valeur du signal de retour correspondant à la ten-sion ou au courant défini au paramètre 6-21 Terminal 54 High Voltage/paramètre 6-23 Terminal 54 High Current.</td></tr>
+<tr><td>Paramètre 6-26 Terminal 54 Filter Time Constant</td><td>0.00–10.00 s</td><td>0.01 s</td><td>Saisir la constante de temps de filtrage.</td></tr>
+<tr><td>Paramètre 6-29 Terminal 54 mode</td><td>[0] Current mode<br>[1] Voltage mode</td><td>[1] Voltage mode</td><td>Sélectionner si la borne 54 est utilisée pour l’entrée de cou-rant ou de tension.</td></tr>
+<tr><td>Paramètre 20-81 PI Normal/Inverse Control</td><td>[0] Normal<br>[1] Inverse</td><td>[0] Normal</td><td>Sélectionner [0] Normal pour que le contrôle de process augmente la fréquence de sortie lorsque l’erreur de pro-cess est positive. Sélectionner [1] Inverse pour réduire la fréquence de sortie.</td></tr>
+<tr><td>Paramètre 20-83 PI Start Speed [Hz]</td><td>0.0–200.0 Hz</td><td>0.0 Hz</td><td>Saisir la vitesse du moteur à atteindre comme signal de dé-marrage du régulateur PI.</td></tr>
+<tr><td>Paramètre 20-93 PI Proportional Gain</td><td>0.00–10.00</td><td>0.50</td><td>Saisir le gain proportionnel du régulateur de process. Une régulation rapide est obtenue à une amplification élevée. Cependant un gain trop important peut affecter la régula-rité du process.</td></tr>
+</table>
+</div>
 
 <span id="page-29"></span>
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 20-94|0.10–9999.00 s|20.00 s|Saisir le temps d’intégration du régulateur de process. Un|
-|PI Integral Time|||temps d’intégration de courte durée se traduit par une ré-<br>gulation rapide, mais si cette durée est trop courte, le pro-<br>cess devient instable. Un temps d’intégration trop long<br>désactive l’action intégrale.|
-|Paramètre 30-22|[0] Off|[0] Off|–|
-|Locked Rotor<br>Detection|[1] On|||
-|Paramètre 30-23|0.05–1.00 s|0.10 s|–|
-|Locked Rotor||||
-|Detection Time [s]||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 20-94 PI Integral Time</td><td>0.10–9999.00 s</td><td>20.00 s</td><td>Saisir le temps d’intégration du régulateur de process. Un temps d’intégration de courte durée se traduit par une ré-gulation rapide, mais si cette durée est trop courte, le pro-cess devient instable. Un temps d’intégration trop long désactive l’action intégrale.</td></tr>
+<tr><td>Paramètre 30-22 Locked Rotor Detection</td><td>[0] Off<br>[1] On</td><td>[0] Off</td><td>–</td></tr>
+<tr><td>Paramètre 30-23 Locked Rotor Detection Time [s]</td><td>0.05–1.00 s</td><td>0.10 s</td><td>–</td></tr>
+</table>
+</div>
 
 #### 3.2.2.5 Motor Setup
 
@@ -297,13 +316,13 @@ L’assistant de configuration du moteur guide l’utilisateur pour le réglage 
 
 **Tableau 8: Réglages de l’assistant de configuration du moteur**
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 0-03<br>Regional Settings|[0] International<br>[1] North America|[0] International|–|
-|Paramètre 0-06<br>GridType|[0] 200–240 V/50 Hz/IT-grid<br>[1] 200–240 V/50 Hz/Delta<br>[2] 200–240 V/50 Hz|En fonction de la<br>taille|Sélectionner le mode d’exploitation pour le redémarrage<br>après la reconnexion du variateur à la tension réseau après<br>une mise hors tension.|
-||[10] 380–440 V/50 Hz/IT-grid<br>[11] 380–440 V/50 Hz/Delta||**REMARQUE**|
-||[12] 380–440 V/50 Hz<br>[20] 440–480 V/50 Hz/IT-grid<br>[21] 440–480 V/50 Hz/Delta||Les options avec_réseau IT_et_Delta_ne sont pas<br>disponibles pour les variantes du variateur en<br>conformité avec CEI/UL61800-5-1.|
-||[22] 440–480 V/50 Hz<br>[30] 525–600 V/50 Hz/IT-grid<br>[31] 525–600 V/50 Hz/Delta<br>[32] 525–600 V/50 Hz<br>[100] 200–240 V/60 Hz/IT-grid<br>[101] 200–240 V/60 Hz/Delta<br>[102] 200–240 V/60 Hz<br>[110] 380–440 V/60 Hz/IT-grid<br>[111] 380–440 V/60 Hz/Delta<br>[112] 380–440 V/60 Hz<br>[120] 440–480 V/60 Hz/IT-grid<br>[121] 440–480 V/60 Hz/Delta<br>[122] 440–480 V/60 Hz<br>[130] 525–600 V/60 Hz/IT-grid<br>[131] 525–600 V/60 Hz/Delta<br>[132] 525–600 V/60 Hz|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 0-03 Regional Settings</td><td>[0] International<br>[1] North America</td><td>[0] International</td><td>–</td></tr>
+<tr><td>Paramètre 0-06 GridType</td><td>[0] 200–240 V/50 Hz/IT-grid<br>[1] 200–240 V/50 Hz/Delta<br>[2] 200–240 V/50 Hz<br>[10] 380–440 V/50 Hz/IT-grid [11] 380–440 V/50 Hz/Delta<br>[12] 380–440 V/50 Hz<br>[20] 440–480 V/50 Hz/IT-grid [21] 440–480 V/50 Hz/Delta<br>[22] 440–480 V/50 Hz<br>[30] 525–600 V/50 Hz/IT-grid [31] 525–600 V/50 Hz/Delta<br>[32] 525–600 V/50 Hz<br>[100] 200–240 V/60 Hz/IT-grid [101] 200–240 V/60 Hz/Delta [102] 200–240 V/60 Hz<br>[110] 380–440 V/60 Hz/IT-grid [111] 380–440 V/60 Hz/Delta [112] 380–440 V/60 Hz<br>[120] 440–480 V/60 Hz/IT-grid [121] 440–480 V/60 Hz/Delta [122] 440–480 V/60 Hz<br>[130] 525–600 V/60 Hz/IT-grid [131] 525–600 V/60 Hz/Delta [132] 525–600 V/60 Hz</td><td>En fonction de la taille</td><td>Sélectionner le mode d’exploitation pour le redémarrage après la reconnexion du variateur à la tension réseau après une mise hors tension.<br><strong>REMARQUE</strong><br>Les options avec réseau IT et Delta ne sont pas disponibles pour les variantes du variateur en conformité avec CEI/UL61800-5-1.</td></tr>
+</table>
+</div>
 
 ![](_img/p0029-07.png){width=705px}
 
@@ -315,39 +334,43 @@ L’assistant de configuration du moteur guide l’utilisateur pour le réglage 
 
 <span id="page-31"></span>
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 1-20<br>Motor Power|0.12–110 kW/0.16–150 hp|Dépend de la<br>taille|Saisir la puissance du moteur à partir des données de la<br>plaque signalétique.|
-|Paramètre 1-22<br>Motor Voltage|50–1000 V|Dépend de la<br>taille|Saisir la tension du moteur à partir des données de la<br>plaque signalétique.|
-|Paramètre 1-23<br>Motor Frequency|20–400 Hz|Dépend de la<br>taille|Saisir la fréquence du moteur à partir des données de la<br>plaque signalétique.|
-|Paramètre 1-24<br>Motor Current|0.01–10000.00 A|Dépend de la<br>taille|Saisir le courant du moteur à partir des données de la<br>plaque signalétique.|
-|Paramètre1-25<br>Motor Nominal<br>Speed|50–60000 RPM|Dépend de la<br>taille|Saisir la vitesse nominale du moteur à partir des données<br>de la plaque signalétique.|
-|Paramètre 1-26<br>Motor Cont. Rated<br>Torque|0.1–10000.0 Nm|Dépend de la<br>taille|Ce paramètre est disponible lorsque leparamètre 1-10<br>Motor Constructionest réglé sur les options activant le<br>mode de moteur permanent.|
-||||**REMARQUE**|
-||||La modification de ce paramètre affecte les réglages<br>des autres paramètres.|
-|Paramètre 1-30<br>Stator Resistance<br>(Rs)|0.000–9999.000 Ω|Dépend de la<br>taille|Définir la valeur de la résistance stator.|
-|Paramètre 1-37 d-<br>axis Inductance<br>(Ld)|0.001–65535.000 mH|Dépend de la<br>taille|Saisir la valeur d’inductance de l’axe d. Celle-ci se trouve<br>sur la fiche technique des moteurs à magnétisation perma-<br>nente.|
-|Paramètre 1-38 q-<br>axis Inductance<br>(Lq)|0.001–65535.000 mH|Dépend de la<br>taille|Saisir la valeur d’inductance de l’axe q.|
-|Paramètre 1-39<br>Motor Poles|2–100|4|Saisir le nombre de pôles du moteur.|
-|Paramètre 1-40<br>Back EMF at 1000<br>RPM|1–9000 V|Dépend de la<br>taille|Tension FCEM efficace phase à phase à 1 000 tr/min.|
-|Paramètre 1-42<br>Motor Cable<br>Length|0–100 m|50 m|Saisir la longueur du câble moteur.|
-|Paramètre 1-44 d-<br>axis Inductance<br>Sat. (LdSat)|0.001–65535.000 mH|Dépend de la<br>taille|Ce paramètre correspond à la saturation de l’inductance<br>de Ld. Idéalement, ce paramètre a la même valeur que<br>leparamètre 1-37 d-axis Inductance (Ld). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction,<br>saisir la valeur d’induction, c’est-à-dire 200 % du courant<br>nominal.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 1-20 Motor Power</td><td>0.12–110 kW/0.16–150 hp</td><td>Dépend de la taille</td><td>Saisir la puissance du moteur à partir des données de la plaque signalétique.</td></tr>
+<tr><td>Paramètre 1-22 Motor Voltage</td><td>50–1000 V</td><td>Dépend de la taille</td><td>Saisir la tension du moteur à partir des données de la plaque signalétique.</td></tr>
+<tr><td>Paramètre 1-23 Motor Frequency</td><td>20–400 Hz</td><td>Dépend de la taille</td><td>Saisir la fréquence du moteur à partir des données de la plaque signalétique.</td></tr>
+<tr><td>Paramètre 1-24 Motor Current</td><td>0.01–10000.00 A</td><td>Dépend de la taille</td><td>Saisir le courant du moteur à partir des données de la plaque signalétique.</td></tr>
+<tr><td>Paramètre1-25 Motor Nominal Speed</td><td>50–60000 RPM</td><td>Dépend de la taille</td><td>Saisir la vitesse nominale du moteur à partir des données de la plaque signalétique.</td></tr>
+<tr><td>Paramètre 1-26 Motor Cont. Rated Torque</td><td>0.1–10000.0 Nm</td><td>Dépend de la taille</td><td>Ce paramètre est disponible lorsque le paramètre 1-10 Motor Construction est réglé sur les options activant le mode de moteur permanent.<br><strong>REMARQUE</strong><br>La modification de ce paramètre affecte les réglages des autres paramètres.</td></tr>
+<tr><td>Paramètre 1-30 Stator Resistance (Rs)</td><td>0.000–9999.000 Ω</td><td>Dépend de la taille</td><td>Définir la valeur de la résistance stator.</td></tr>
+<tr><td>Paramètre 1-37 d-axis Inductance (Ld)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Saisir la valeur d’inductance de l’axe d. Celle-ci se trouve sur la fiche technique des moteurs à magnétisation perma-nente.</td></tr>
+<tr><td>Paramètre 1-38 q-axis Inductance (Lq)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Saisir la valeur d’inductance de l’axe q.</td></tr>
+<tr><td>Paramètre 1-39 Motor Poles</td><td>2–100</td><td>4</td><td>Saisir le nombre de pôles du moteur.</td></tr>
+<tr><td>Paramètre 1-40 Back EMF at 1000 RPM</td><td>1–9000 V</td><td>Dépend de la taille</td><td>Tension FCEM efficace phase à phase à 1 000 tr/min.</td></tr>
+<tr><td>Paramètre 1-42 Motor Cable Length</td><td>0–100 m</td><td>50 m</td><td>Saisir la longueur du câble moteur.</td></tr>
+<tr><td>Paramètre 1-44 d-axis Inductance Sat. (LdSat)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Ce paramètre correspond à la saturation de l’inductance de Ld. Idéalement, ce paramètre a la même valeur que<br>le paramètre 1-37 d-axis Inductance (Ld). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction, saisir la valeur d’induction, c’est-à-dire 200 % du courant nominal.</td></tr>
+</table>
+</div>
 
 <span id="page-32"></span>
 
-|**Paramètre**|**Option/plage**|**Par défaut**|**Utilisation**|
-|---|---|---|---|
-|Paramètre 1-45 q-<br>axis Inductance<br>Sat. (LqSat)|0.001–65535.000 mH|Dépend de la<br>taille|Ce paramètre correspond à la saturation de l’inductance<br>de Lq. Idéalement, ce paramètre a la même valeur que<br>leparamètre 1-38 q-axis Inductance (Lq). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction,<br>saisir la valeur d’induction, c’est-à-dire 200 % du courant<br>nominal.|
-|Paramètre 1-46<br>Position Detection<br>Gain|20–200%|100%|Règle l’amplitude de l’impulsion d’essai pendant la détec-<br>tion de position au début.|
-|Paramètre 1-48<br>Current at Min<br>Inductance for d-<br>axis|20–200%|100%|Saisir le point de saturation de l’inductance.|
-|Paramètre 1-49<br>Current at Min<br>Inductance for q-<br>axis|20–200%|100%|Ce paramètre spécifie la courbe de saturation des valeurs<br>d’inductance des axes d et q. De 20 à 100 % de ce para-<br>mètre, les inductances sont assimilées linéairement à des<br>valeurs approximatives à cause duparamètre 1-37 d-axis<br>Inductance (Ld), duparamètre 1-38 q-axis Inductance (Lq),<br>duparamètre 1-44 d-axis Inductance Sat. (LdSat), et du<br>paramètre 1-45 q-axis Inductance Sat. (LqSat).|
-|Paramètre 1-70<br>PM Start Mode|[0] Rotor Detection<br>[1] Parking<br>[3] Rotor Last Position|[1] Parking|Sélectionner le mode de démarrage du moteur PM.|
-|Paramètre 1-73<br>Flying Start|[0] Disabled<br>[1] Enabled|[0] Disabled|Sélectionner[1] Enabledpour permettre au variateur de<br>rattraper un moteur qui tourne à vide.|
-|Paramètre 3-41<br>Ramp 1 Ramp Up<br>Time|0.01–3600.0 s|Dépend de la<br>taille|Rampe d’accélération de 0 à la valeur nominale du<br>paramètre 1-23 Motor Frequency.|
-|Paramètre 3-42<br>Ramp 1 Ramp<br>Down Time|0.01–3600.0 s|Dépend de la<br>taille|Rampe de décélération de la valeur nominale du<br>paramètre 1-23 Motor Frequencyà 0.|
-|Paramètre 4-12<br>Motor Speed Low<br>Limit [Hz]|0.0–500.0 Hz|0.0 Hz|Saisir la limite minimale pour la vitesse basse.|
-|Paramètre 4-14<br>Motor Speed High<br>Limit [Hz]|0.1–500.0 Hz|100.0 Hz|Saisir la limite maximale pour la vitesse haute.|
-|Paramètre 4-19<br>Max Output<br>Frequency|0.0–500.0 Hz|100.0 Hz|Saisir la valeur de fréquence de sortie max. Si leparamètre<br>4-19 Max Output Frequencyest inférieur auparamètre<br>4-14 Motor Speed High Limit [Hz], leparamètre 4-14<br>Motor Speed High Limit [Hz]est réglé automatiquement<br>à la même valeur que leparamètre 4-19 Max Output<br>Frequency.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Option/plage</strong></th><th><strong>Par défaut</strong></th><th><strong>Utilisation</strong></th></tr>
+<tr><td>Paramètre 1-45 q-axis Inductance Sat. (LqSat)</td><td>0.001–65535.000 mH</td><td>Dépend de la taille</td><td>Ce paramètre correspond à la saturation de l’inductance de Lq. Idéalement, ce paramètre a la même valeur que<br>le paramètre 1-38 q-axis Inductance (Lq). Cependant, si<br>le fabricant du moteur fournit une courbe d’induction, saisir la valeur d’induction, c’est-à-dire 200 % du courant nominal.</td></tr>
+<tr><td>Paramètre 1-46 Position Detection Gain</td><td>20–200%</td><td>100%</td><td>Règle l’amplitude de l’impulsion d’essai pendant la détec-tion de position au début.</td></tr>
+<tr><td>Paramètre 1-48 Current at Min Inductance for d-axis</td><td>20–200%</td><td>100%</td><td>Saisir le point de saturation de l’inductance.</td></tr>
+<tr><td>Paramètre 1-49 Current at Min Inductance for q-axis</td><td>20–200%</td><td>100%</td><td>Ce paramètre spécifie la courbe de saturation des valeurs d’inductance des axes d et q. De 20 à 100 % de ce para-mètre, les inductances sont assimilées linéairement à des valeurs approximatives à cause du paramètre 1-37 d-axis Inductance (Ld), du paramètre 1-38 q-axis Inductance (Lq), du paramètre 1-44 d-axis Inductance Sat. (LdSat), et du paramètre 1-45 q-axis Inductance Sat. (LqSat).</td></tr>
+<tr><td>Paramètre 1-70 PM Start Mode</td><td>[0] Rotor Detection<br>[1] Parking<br>[3] Rotor Last Position</td><td>[1] Parking</td><td>Sélectionner le mode de démarrage du moteur PM.</td></tr>
+<tr><td>Paramètre 1-73 Flying Start</td><td>[0] Disabled<br>[1] Enabled</td><td>[0] Disabled</td><td>Sélectionner [1] Enabled pour permettre au variateur de rattraper un moteur qui tourne à vide.</td></tr>
+<tr><td>Paramètre 3-41 Ramp 1 Ramp Up Time</td><td>0.01–3600.0 s</td><td>Dépend de la taille</td><td>Rampe d’accélération de 0 à la valeur nominale du paramètre 1-23 Motor Frequency.</td></tr>
+<tr><td>Paramètre 3-42 Ramp 1 Ramp Down Time</td><td>0.01–3600.0 s</td><td>Dépend de la taille</td><td>Rampe de décélération de la valeur nominale du paramètre 1-23 Motor Frequency à 0.</td></tr>
+<tr><td>Paramètre 4-12 Motor Speed Low Limit [Hz]</td><td>0.0–500.0 Hz</td><td>0.0 Hz</td><td>Saisir la limite minimale pour la vitesse basse.</td></tr>
+<tr><td>Paramètre 4-14 Motor Speed High Limit [Hz]</td><td>0.1–500.0 Hz</td><td>100.0 Hz</td><td>Saisir la limite maximale pour la vitesse haute.</td></tr>
+<tr><td>Paramètre 4-19 Max Output Frequency</td><td>0.0–500.0 Hz</td><td>100.0 Hz</td><td>Saisir la valeur de fréquence de sortie max. Si le paramètre 4-19 Max Output Frequency est inférieur au paramètre 4-14 Motor Speed High Limit [Hz], le paramètre 4-14<br>Motor Speed High Limit [Hz] est réglé automatiquement<br>à la même valeur que le paramètre 4-19 Max Output Frequency.</td></tr>
+</table>
+</div>
 
 <span id="page-33"></span>
 

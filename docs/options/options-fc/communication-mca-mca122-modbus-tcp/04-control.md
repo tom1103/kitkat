@@ -6,28 +6,32 @@ Modbus TCP supports the use of the following function codes in the function fiel
 
 **Table 6: Function Codes**
 
-|**Function**|**Function code**|
-|---|---|
-|Read holding registers|3 hex|
-|Write single register|6 hex|
-|Write multiple registers|10 hex|
-|Get comm. event counter|B hex|
-|Report follower ID|11 hex|
-|Read/write multiple registers|17 hex|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Function code</strong></th></tr>
+<tr><td>Read holding registers</td><td>3 hex</td></tr>
+<tr><td>Write single register</td><td>6 hex</td></tr>
+<tr><td>Write multiple registers</td><td>10 hex</td></tr>
+<tr><td>Get comm. event counter</td><td>B hex</td></tr>
+<tr><td>Report follower ID</td><td>11 hex</td></tr>
+<tr><td>Read/write multiple registers</td><td>17 hex</td></tr>
+</table>
+</div>
 
 **Table 7: Sub-function Codes**
 
-|**Function**|**Function code**|**Sub-function code**|**Sub-function**|
-|---|---|---|---|
-|Diagnostics|8|1|Restart communication.|
-|||2|Return diagnostic register.|
-|||10|Clear counters and diagnostic<br>register.|
-|||11|Return bus message count.|
-|||12|Return bus communication er-|
-||||ror count.|
-|||13|Return bus exception error|
-||||count.|
-|||14|Return slave message count.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Function code</strong></th><th><strong>Sub-function code</strong></th><th><strong>Sub-function</strong></th></tr>
+<tr><td rowspan="7">Diagnostics</td><td rowspan="7">8</td><td>1</td><td>Restart communication.</td></tr>
+<tr><td>2</td><td>Return diagnostic register.</td></tr>
+<tr><td>10</td><td>Clear counters and diagnostic register.</td></tr>
+<tr><td>11</td><td>Return bus message count.</td></tr>
+<tr><td>12</td><td>Return bus communication er-ror count.</td></tr>
+<tr><td>13</td><td>Return bus exception error count.</td></tr>
+<tr><td>14</td><td>Return slave message count.</td></tr>
+</table>
+</div>
 
 ## 4.2 Modbus TCP Message Framing Structure
 
@@ -37,24 +41,27 @@ Messaging is supported in both peer-to-peer and client/server configured network
 
 **Table 8: MBAP Header**
 
-|**Field**|**Size (bytes)**|**Description**|
-|---|---|---|
-|Transaction identifier|2|Used to match the response with the re-|
-|||quest.|
-|Protocol identifier|2|Always 0x0000 for Modbus TCP.|
-|Length|2|Number of remaining bytes in the message<br>(unit identifier + PDU).|
-|Unit identifier|1|Used for bridging to serial devices (like<br>Modbus RTU). Usually, set to 0xFF or 0x01.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Size (bytes)</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Transaction identifier</td><td>2</td><td>Used to match the response with the re-quest.</td></tr>
+<tr><td>Protocol identifier</td><td>2</td><td>Always 0x0000 for Modbus TCP.</td></tr>
+<tr><td>Length</td><td>2</td><td>Number of remaining bytes in the message (unit identifier + PDU).</td></tr>
+<tr><td>Unit identifier</td><td>1</td><td>Used for bridging to serial devices (like Modbus RTU). Usually, set to 0xFF or 0x01.</td></tr>
+</table>
+</div>
 
 <span id="page-20"></span>
 
 **Table 9: PDU (Protocol Data Unit)**
 
-|**Field**|**Size (bytes)**|**Description**|
-|---|---|---|
-|Function code|1|Defines the Modbus operation, for exam-|
-|||ple, 0x03 for Read Holding Registers.|
-|Data|Variable|Depends on the function, for example, reg-|
-|||ister address, quantity, and values.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Size (bytes)</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Function code</td><td>1</td><td>Defines the Modbus operation, for exam-ple, 0x03 for Read Holding Registers.</td></tr>
+<tr><td>Data</td><td>Variable</td><td>Depends on the function, for example, reg-ister address, quantity, and values.</td></tr>
+</table>
+</div>
 
 Example: Modbus TCP request frame
 
@@ -62,15 +69,18 @@ Reading Holding Registers (function code 0x03) request:
 
 **Table 10: Example, Modbus TCP Frame**
 
-|**Field**|**Value**|**Description**|
-|---|---|---|
-|Transaction ID|0x0001|–|
-|Protocol ID|0x0000|Always 0|
-|Length|0x0006|6 bytes to follow (1 byte unit + 5 bytes<br>PDU)|
-|Unit ID|0x01|Follower address|
-|Function code|0x03|Read holding registers|
-|Starting address|0x000A|Start at register 10|
-|Quantity|0x0002|Read 2 registers|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Value</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Transaction ID</td><td>0x0001</td><td>–</td></tr>
+<tr><td>Protocol ID</td><td>0x0000</td><td>Always 0</td></tr>
+<tr><td>Length</td><td>0x0006</td><td>6 bytes to follow (1 byte unit + 5 bytes PDU)</td></tr>
+<tr><td>Unit ID</td><td>0x01</td><td>Follower address</td></tr>
+<tr><td>Function code</td><td>0x03</td><td>Read holding registers</td></tr>
+<tr><td>Starting address</td><td>0x000A</td><td>Start at register 10</td></tr>
+<tr><td>Quantity</td><td>0x0002</td><td>Read 2 registers</td></tr>
+</table>
+</div>
 
 The frame will be 00 01 00 00 00 06 01 03 00 0A 00 02.
 
@@ -132,47 +142,56 @@ For a full explanation of the structure of an exception code response, refer to 
 
 **Table 11: Modbus Exception Codes**
 
-|**Code**|**Name**|**Meaning**|
-|---|---|---|
-|1|Illegal function|The function code received in the query is not an allowable action for the server (or follower). This<br>may be because the function code is only applicable to newer devices and was not implemented in<br>the unit selected. It could also indicate that the server (or follower) is in the wrong state to process<br>a request of this type, for example, because it is not configured and is being asked to return register<br>values.|
-|2|Illegal data ad-<br>dress|The data address received in the query is not an allowable address for the server (or follower). More<br>specifically, the combination of reference number and transfer length is invalid. For a controller with<br>100 registers, a request with offset 96 and length 4 succeeds, while a request with offset 96 and<br>length 5 generates exception 02.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Name</strong></th><th><strong>Meaning</strong></th></tr>
+<tr><td>1</td><td>Illegal function</td><td>The function code received in the query is not an allowable action for the server (or follower). This may be because the function code is only applicable to newer devices and was not implemented in the unit selected. It could also indicate that the server (or follower) is in the wrong state to process<br>a request of this type, for example, because it is not configured and is being asked to return register values.</td></tr>
+<tr><td>2</td><td>Illegal data ad-dress</td><td>The data address received in the query is not an allowable address for the server (or follower). More specifically, the combination of reference number and transfer length is invalid. For a controller with 100 registers, a request with offset 96 and length 4 succeeds, while a request with offset 96 and length 5 generates exception 02.</td></tr>
+</table>
+</div>
 
 <span id="page-22"></span>
 
 **Table 11: Modbus Exception Codes -** (continued)
 
-|**Code**|**Name**|**Meaning**|
-|---|---|---|
-|3|Illegal data<br>value|A value contained in the query data field is not an allowable value for server (or follower). This indi-<br>cates a fault in the structure of the remainder of a complex request, such as that the implied length<br>is incorrect. It does NOT mean that a data item submitted for storage in a register has a value out-<br>side the expectation of the application program, since the Modbus protocol is unaware of the signifi-<br>cance of any value of any register.|
-|4|Follower de-<br>vice failure|An unrecoverable error occurred while the server (or follower) was attempting to perform the re-<br>quested action.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code</strong></th><th><strong>Name</strong></th><th><strong>Meaning</strong></th></tr>
+<tr><td>3</td><td>Illegal data value</td><td>A value contained in the query data field is not an allowable value for server (or follower). This indi-cates a fault in the structure of the remainder of a complex request, such as that the implied length is incorrect. It does NOT mean that a data item submitted for storage in a register has a value out-side the expectation of the application program, since the Modbus protocol is unaware of the signifi-cance of any value of any register.</td></tr>
+<tr><td>4</td><td>Follower de-vice failure</td><td>An unrecoverable error occurred while the server (or follower) was attempting to perform the re-quested action.</td></tr>
+</table>
+</div>
 
 ### 4.2.10 Register Addresses
 
 **Table 12: Register Addresses**
 
-|**Holding registers**||
-|---|---|
-|**Modbus register number**|**Description**|
-|00001–00006|Reserved|
-|00007|Last error code from an FC data object interface|
-|00008|Reserved|
-|00009|Parameter index|
-|00010–00099|000 parameter group (parameters 001 through 099)|
-|00100–00199|100 parameter group (parameters 100 through 199)|
-|00200–00299|200 parameter group (parameters 200 through 299)|
-|...|...|
-|02810–02873|Write data block (PCD write via parameter8-42 PCD Write<br>Configuration)|
-|02910–02973|Read data block (PCD read via parameter8-43 PCD Read<br>Configuration)|
-|...|...|
-|00300–00399|300 parameter group (parameters 300 through 399)|
-|00400–00499|400 parameter group (parameters 400 through 499)|
-|...|...|
-|28000–28999|2800 parameter group (parameters 2800 through 2899)|
-|...|...|
-|50000|Control word (CTW)|
-|50010|Bus reference (ref)|
-|50200|Status word (STW)|
-|50210|Main actual value (MAV)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Holding registers</strong></th></tr>
+<tr><td><strong>Modbus register number</strong></td><td><strong>Description</strong></td></tr>
+<tr><td>00001–00006</td><td>Reserved</td></tr>
+<tr><td>00007</td><td>Last error code from an FC data object interface</td></tr>
+<tr><td>00008</td><td>Reserved</td></tr>
+<tr><td>00009</td><td>Parameter index</td></tr>
+<tr><td>00010–00099</td><td>000 parameter group (parameters 001 through 099)</td></tr>
+<tr><td>00100–00199</td><td>100 parameter group (parameters 100 through 199)</td></tr>
+<tr><td>00200–00299</td><td>200 parameter group (parameters 200 through 299)</td></tr>
+<tr><td>...</td><td>...</td></tr>
+<tr><td>02810–02873</td><td>Write data block (PCD write via parameter 8-42 PCD Write Configuration)</td></tr>
+<tr><td>02910–02973</td><td>Read data block (PCD read via parameter 8-43 PCD Read Configuration)</td></tr>
+<tr><td>...</td><td>...</td></tr>
+<tr><td>00300–00399</td><td>300 parameter group (parameters 300 through 399)</td></tr>
+<tr><td>00400–00499</td><td>400 parameter group (parameters 400 through 499)</td></tr>
+<tr><td>...</td><td>...</td></tr>
+<tr><td>28000–28999</td><td>2800 parameter group (parameters 2800 through 2899)</td></tr>
+<tr><td>...</td><td>...</td></tr>
+<tr><td>50000</td><td>Control word (CTW)</td></tr>
+<tr><td>50010</td><td>Bus reference (ref)</td></tr>
+<tr><td>50200</td><td>Status word (STW)</td></tr>
+<tr><td>50210</td><td>Main actual value (MAV)</td></tr>
+</table>
+</div>
 
 <span id="page-23"></span>
 
@@ -188,24 +207,27 @@ The control word is used to send commands from a master, for example, a PC, to a
 
 **Table 13: Control Word Bits**
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|00|OFF 1|ON 1|
-|01|OFF 2|ON 2|
-|02|OFF 3|ON 3|
-|03|Coasting|No coasting|
-|04|Quick stop|Ramp|
-|05|Hold frequency output|Use ramp|
-|06|Ramp stop|Start|
-|07|No function|Reset|
-|08|Jog 1 OFF|Jog 1 ON|
-|09|Jog 2 OFF|Jog 2 ON|
-|10|Data invalid|Data valid|
-|11|No function|Slow down|
-|12|No function|Catch up|
-|13|Parameter setup|Selection lsb|
-|14|Parameter setup|Selection msb|
-|15|No function|Reverse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>00</td><td>OFF 1</td><td>ON 1</td></tr>
+<tr><td>01</td><td>OFF 2</td><td>ON 2</td></tr>
+<tr><td>02</td><td>OFF 3</td><td>ON 3</td></tr>
+<tr><td>03</td><td>Coasting</td><td>No coasting</td></tr>
+<tr><td>04</td><td>Quick stop</td><td>Ramp</td></tr>
+<tr><td>05</td><td>Hold frequency output</td><td>Use ramp</td></tr>
+<tr><td>06</td><td>Ramp stop</td><td>Start</td></tr>
+<tr><td>07</td><td>No function</td><td>Reset</td></tr>
+<tr><td>08</td><td>Jog 1 OFF</td><td>Jog 1 ON</td></tr>
+<tr><td>09</td><td>Jog 2 OFF</td><td>Jog 2 ON</td></tr>
+<tr><td>10</td><td>Data invalid</td><td>Data valid</td></tr>
+<tr><td>11</td><td>No function</td><td>Slow down</td></tr>
+<tr><td>12</td><td>No function</td><td>Catch up</td></tr>
+<tr><td>13</td><td>Parameter setup</td><td>Selection lsb</td></tr>
+<tr><td>14</td><td>Parameter setup</td><td>Selection msb</td></tr>
+<tr><td>15</td><td>No function</td><td>Reverse</td></tr>
+</table>
+</div>
 
 ### 4.3.3 Explanation of the Control Word Bits
 
@@ -319,12 +341,15 @@ Bits 13 and 14 are used for selecting between the 4 parameter setups according t
 
 **Table 14: Parameter Setups**
 
-|**Setup**|**Bit 13**|**Bit 13**|
-|---|---|---|
-|1|0|0|
-|2|1|0|
-|3|0|1|
-|4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Setup</strong></th><th><strong>Bit 13</strong></th><th><strong>Bit 13</strong></th></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>1</td><td>0</td></tr>
+<tr><td>3</td><td>0</td><td>1</td></tr>
+<tr><td>4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 ##### Bit 15, No Function/Reverse
 
@@ -344,24 +369,27 @@ The status word is used to notify a master, for example, a PC, about the status 
 
 **Table 15: Status Word Bits**
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|00|Control not ready|Control ready|
-|01|Drive not ready|Drive ready|
-|02|Coasting|Enable|
-|03|No error|Trip|
-|04|OFF 2|ON 2|
-|05|OFF 3|ON 3|
-|06|Start possible|Start not possible|
-|07|No warning|Warning|
-|08|Speed ≠ reference|Speed = reference|
-|09|Local operation|Bus control|
-|10|Out of frequency limit|Frequency limit OK|
-|11|No operation|In operation|
-|12|Drive OK|Stopped, autostart|
-|13|Voltage OK|Voltage exceeded|
-|14|Torque OK|Torque exceeded|
-|15|Timer OK|Timer exceeded|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>00</td><td>Control not ready</td><td>Control ready</td></tr>
+<tr><td>01</td><td>Drive not ready</td><td>Drive ready</td></tr>
+<tr><td>02</td><td>Coasting</td><td>Enable</td></tr>
+<tr><td>03</td><td>No error</td><td>Trip</td></tr>
+<tr><td>04</td><td>OFF 2</td><td>ON 2</td></tr>
+<tr><td>05</td><td>OFF 3</td><td>ON 3</td></tr>
+<tr><td>06</td><td>Start possible</td><td>Start not possible</td></tr>
+<tr><td>07</td><td>No warning</td><td>Warning</td></tr>
+<tr><td>08</td><td>Speed ≠ reference</td><td>Speed = reference</td></tr>
+<tr><td>09</td><td>Local operation</td><td>Bus control</td></tr>
+<tr><td>10</td><td>Out of frequency limit</td><td>Frequency limit OK</td></tr>
+<tr><td>11</td><td>No operation</td><td>In operation</td></tr>
+<tr><td>12</td><td>Drive OK</td><td>Stopped, autostart</td></tr>
+<tr><td>13</td><td>Voltage OK</td><td>Voltage exceeded</td></tr>
+<tr><td>14</td><td>Torque OK</td><td>Torque exceeded</td></tr>
+<tr><td>15</td><td>Timer OK</td><td>Timer exceeded</td></tr>
+</table>
+</div>
 
 ### 4.3.5 Explanation of the Status Word Bits
 
@@ -483,24 +511,27 @@ Refer to Figure 7 to see the basic state/transition diagram where control bits 0
 
 **Table 16: Control Word Bits**
 
-|**Bit**|**Bit value=0**|**Bit value=1**|
-|---|---|---|
-|00|Reference value|External selection lsb|
-|01|Reference value|External selection msb|
-|02|DC brake|Ramp|
-|03|Coasting|No coasting|
-|04|Quick stop|Ramp|
-|05|Hold output frequency|Use ramp|
-|06|Ramp stop|Start|
-|07|No function|Reset|
-|08|No function|Jog|
-|09|Ramp 1|Ramp 2|
-|10|Data invalid|Data valid|
-|11|No function|Relay 01 active|
-|12|No function|Relay 04 active|
-|13|Parameter setup|Selection lsb|
-|14|Parameter setup|Selection msb|
-|15|No function|Reverse|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit value=0</strong></th><th><strong>Bit value=1</strong></th></tr>
+<tr><td>00</td><td>Reference value</td><td>External selection lsb</td></tr>
+<tr><td>01</td><td>Reference value</td><td>External selection msb</td></tr>
+<tr><td>02</td><td>DC brake</td><td>Ramp</td></tr>
+<tr><td>03</td><td>Coasting</td><td>No coasting</td></tr>
+<tr><td>04</td><td>Quick stop</td><td>Ramp</td></tr>
+<tr><td>05</td><td>Hold output frequency</td><td>Use ramp</td></tr>
+<tr><td>06</td><td>Ramp stop</td><td>Start</td></tr>
+<tr><td>07</td><td>No function</td><td>Reset</td></tr>
+<tr><td>08</td><td>No function</td><td>Jog</td></tr>
+<tr><td>09</td><td>Ramp 1</td><td>Ramp 2</td></tr>
+<tr><td>10</td><td>Data invalid</td><td>Data valid</td></tr>
+<tr><td>11</td><td>No function</td><td>Relay 01 active</td></tr>
+<tr><td>12</td><td>No function</td><td>Relay 04 active</td></tr>
+<tr><td>13</td><td>Parameter setup</td><td>Selection lsb</td></tr>
+<tr><td>14</td><td>Parameter setup</td><td>Selection msb</td></tr>
+<tr><td>15</td><td>No function</td><td>Reverse</td></tr>
+</table>
+</div>
 
 ### 4.4.2 Explanation of the Control Word Bits
 
@@ -510,12 +541,15 @@ Bits 00 and 01 are used for selecting between the 4 reference values, which are 
 
 **Table 17: Reference Values**
 
-|**Programmed reference value**|**Parameter number**|**Bit 01**|**Bit 02**|
-|---|---|---|---|
-|1|3-10 [0]|0|0|
-|2|3-10 [1]|0|1|
-|3|3-10 [2]|1|0|
-|4|3-10 [3]|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Programmed reference value</strong></th><th><strong>Parameter number</strong></th><th><strong>Bit 01</strong></th><th><strong>Bit 02</strong></th></tr>
+<tr><td>1</td><td>3-10 [0]</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>3-10 [1]</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>3-10 [2]</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>3-10 [3]</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 NOTE: In parameter 8-56 Preset Reference Select, select to define how bits 00/01 are linked with the corresponding function on the digital inputs.
 
@@ -611,12 +645,15 @@ Bits 13 and 14 are used for selecting between the 4 parameter setups according t
 
 **Table 18: Parameter Setups**
 
-|**Setup**|**Bit 13**|**Bit 13**|
-|---|---|---|
-|1|0|0|
-|2|1|0|
-|3|0|1|
-|4|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Setup</strong></th><th><strong>Bit 13</strong></th><th><strong>Bit 13</strong></th></tr>
+<tr><td>1</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>1</td><td>0</td></tr>
+<tr><td>3</td><td>0</td><td>1</td></tr>
+<tr><td>4</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 ### Bit 15, No Function/Reverse
 
@@ -636,24 +673,27 @@ The status word is used to notify a master, for example, a PC, about the status 
 
 **Table 19: Status Word Bits**
 
-|**Bit**|**Bit=0**|**Bit=1**|
-|---|---|---|
-|00|Control not ready|Control ready|
-|01|Drive not ready|Drive ready|
-|02|Coasting|Enable|
-|03|No error|Trip|
-|04|No error|Error (no trip)|
-|05|Reserved|–|
-|06|No error|Trip lock|
-|07|No warning|Warning|
-|08|Speed ≠ reference|Speed = reference|
-|09|Local operation|Bus control|
-|10|Out of frequency limit|Frequency limit OK|
-|11|No operation|In operation|
-|12|Drive OK|Stopped, autostart|
-|13|Voltage OK|Voltage exceeded|
-|14|Torque OK|Torque exceeded|
-|15|Thermal OK|Timer exceeded|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit=0</strong></th><th><strong>Bit=1</strong></th></tr>
+<tr><td>00</td><td>Control not ready</td><td>Control ready</td></tr>
+<tr><td>01</td><td>Drive not ready</td><td>Drive ready</td></tr>
+<tr><td>02</td><td>Coasting</td><td>Enable</td></tr>
+<tr><td>03</td><td>No error</td><td>Trip</td></tr>
+<tr><td>04</td><td>No error</td><td>Error (no trip)</td></tr>
+<tr><td>05</td><td>Reserved</td><td>–</td></tr>
+<tr><td>06</td><td>No error</td><td>Trip lock</td></tr>
+<tr><td>07</td><td>No warning</td><td>Warning</td></tr>
+<tr><td>08</td><td>Speed ≠ reference</td><td>Speed = reference</td></tr>
+<tr><td>09</td><td>Local operation</td><td>Bus control</td></tr>
+<tr><td>10</td><td>Out of frequency limit</td><td>Frequency limit OK</td></tr>
+<tr><td>11</td><td>No operation</td><td>In operation</td></tr>
+<tr><td>12</td><td>Drive OK</td><td>Stopped, autostart</td></tr>
+<tr><td>13</td><td>Voltage OK</td><td>Voltage exceeded</td></tr>
+<tr><td>14</td><td>Torque OK</td><td>Torque exceeded</td></tr>
+<tr><td>15</td><td>Thermal OK</td><td>Timer exceeded</td></tr>
+</table>
+</div>
 
 ### 4.4.4 Explanation of the Status Word Bits
 

@@ -148,19 +148,22 @@ Wiederanlauf (A) konfiguriert ist. Weitere Informationen zu den STO-Parametern f
 
 **Tabelle 1: Inbetriebnahmeprüfung für STO-Funktion**
 
-|**Art der Prüfung**|**Inbetriebnahmeschritte**<br>**X**|
-|---|---|
-|M/A|Den Frequenzumrichter einschalten.|
-|M/A|Stellen Sie sicher, dass keine Sicherheitsfehler vorliegen.|
-|M/A|Starten Sie den Motor.|
-|M/A|Trennen Sie über die Sicherungseinrichtung die 24 V DC-Spannungsversorgung von beiden<br>STO-Eingangsklemmen, ohne die Netzversorgung zu unterbrechen.|
-|M/A|Stellen Sie sicher, dass der Motor in den Freilauf geht. Dieser Vorgang kann einige Zeit in An-<br>spruch nehmen.|
-|M/A|Überprüfen Sie, ob an der Bedieneinheit oder im Ereignisprotokoll „STO aktiviert“ angezeigt<br>wird.|
-|M/A|Überprüfen Sie bei Verwendung des STO-Istwertes, ob STO aktiviert ist, indem Sie den Status des<br>STO-Istwerts überprüfen.|
-|M/A|Legen Sie die 24 V DC-Versorgungsspannung wieder an beide STO-Eingangsklemmen an.|
-|M/–|Stellen Sie sicher, dass der Motor im Freilauf und angeschlossene Relais aktiviert bleiben.|
-|M/–|Senden Sie ein Reset-Signal über Feldbus, Digital-E/A oder die Bedieneinheit.|
-|M/A|Stellen Sie sicher, dass der Motor anläuft und innerhalb des ursprünglichen Drehzahlbereichs<br>läuft.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Art der Prüfung</strong></th><th><strong>Inbetriebnahmeschritte</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Den Frequenzumrichter einschalten.</td><td></td></tr>
+<tr><td>M/A</td><td>Stellen Sie sicher, dass keine Sicherheitsfehler vorliegen.</td><td></td></tr>
+<tr><td>M/A</td><td>Starten Sie den Motor.</td><td></td></tr>
+<tr><td>M/A</td><td>Trennen Sie über die Sicherungseinrichtung die 24 V DC-Spannungsversorgung von beiden STO-Eingangsklemmen, ohne die Netzversorgung zu unterbrechen.</td><td></td></tr>
+<tr><td>M/A</td><td>Stellen Sie sicher, dass der Motor in den Freilauf geht. Dieser Vorgang kann einige Zeit in An-spruch nehmen.</td><td></td></tr>
+<tr><td>M/A</td><td>Überprüfen Sie, ob an der Bedieneinheit oder im Ereignisprotokoll „STO aktiviert“ angezeigt wird.</td><td></td></tr>
+<tr><td>M/A</td><td>Überprüfen Sie bei Verwendung des STO-Istwertes, ob STO aktiviert ist, indem Sie den Status des STO-Istwerts überprüfen.</td><td></td></tr>
+<tr><td>M/A</td><td>Legen Sie die 24 V DC-Versorgungsspannung wieder an beide STO-Eingangsklemmen an.</td><td></td></tr>
+<tr><td>M/–</td><td>Stellen Sie sicher, dass der Motor im Freilauf und angeschlossene Relais aktiviert bleiben.</td><td></td></tr>
+<tr><td>M/–</td><td>Senden Sie ein Reset-Signal über Feldbus, Digital-E/A oder die Bedieneinheit.</td><td></td></tr>
+<tr><td>M/A</td><td>Stellen Sie sicher, dass der Motor anläuft und innerhalb des ursprünglichen Drehzahlbereichs läuft.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Verlustleistungen und Wirkungsgrad
 

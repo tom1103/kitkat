@@ -28,13 +28,16 @@
 
 Voir le chapitre 6.2 Spécifications générales pour obtenir le dimensionnement correct des sections et longueurs des câbles du moteur.
 
-|**Borne**<br>**n°**|**96**|**97**|**98**|**99**||
-|---|---|---|---|---|---|
-||U|V|W|PE<sup>1)</sup>|Tension moteur 0 à 100 % de la|
-||||||tension secteur.<br>3 fils hors du moteur|
-||U1|V1|W1|PE<sup>1)</sup>|Raccordement en triangle|
-||W2|U2|V2||6 fils hors du moteur|
-||U1|V1|W1|PE<sup>1)</sup>|Raccordement en étoile U2, V2, W2<br>U2, V2 et W2 à interconnecter<br>séparément.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Borne n°</strong></th><th><strong>96</strong></th><th><strong>97</strong></th><th><strong>98</strong></th><th><strong>99</strong></th><th></th></tr>
+<tr><td></td><td>U</td><td>V</td><td>W</td><td>PE<sup>1)</sup></td><td rowspan="2">Tension moteur 0 à 100 % de la tension secteur.<br>3 fils hors du moteur</td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td rowspan="2"></td><td>U1</td><td>V1</td><td>W1</td><td rowspan="2">PE<sup>1)</sup></td><td>Raccordement en triangle</td></tr>
+<tr><td>W2</td><td>U2</td><td>V2</td><td>6 fils hors du moteur</td></tr>
+<tr><td></td><td>U1</td><td>V1</td><td>W1</td><td>PE<sup>1)</sup></td><td>Raccordement en étoile U2, V2, W2 U2, V2 et W2 à interconnecter séparément.</td></tr>
+</table>
+</div>
 
 **Tableau 9.17 Descriptions des bornes**
 

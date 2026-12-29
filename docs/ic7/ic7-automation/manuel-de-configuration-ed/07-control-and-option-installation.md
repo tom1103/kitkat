@@ -156,33 +156,39 @@ The 2 first I/O option boards are wired into the terminal blocks on the control 
 
 **Table 12: Control Compartment Connections**
 
-|**Terminal**|**Function**|**Connector type**|
-|---|---|---|
-|X1|Ethernet port|RJ45|
-|X2|Ethernet port|RJ45|
-|X0|Ethernet port (used for the PC tool)|RJ45 (Cabled to the door -XD3.1 Ethernet terminal)|
-|Micro SD|MicroSD card|Micro SD|
-|X62|24 V DC supply|2 x 3 spring force connector 0.2–1.5 mm<sup>2</sup>|
-|X33|STO terminal|1 x 10 spring force connector 0.2–1.5 mm<sup>2</sup>|
-|OptionBus|OptionBus (internal connection)|Custom|
-|X80|Fiber optic link to power unit or star coupler board|LC-duplex|
-|X9|Control panel terminal|iX Industrial|
-|RTC battery|RTC battery|BR1632 (battery type)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Connector type</strong></th></tr>
+<tr><td>X1</td><td>Ethernet port</td><td>RJ45</td></tr>
+<tr><td>X2</td><td>Ethernet port</td><td>RJ45</td></tr>
+<tr><td>X0</td><td>Ethernet port (used for the PC tool)</td><td>RJ45 (Cabled to the door -XD3.1 Ethernet terminal)</td></tr>
+<tr><td>Micro SD</td><td>MicroSD card</td><td>Micro SD</td></tr>
+<tr><td>X62</td><td>24 V DC supply</td><td>2 x 3 spring force connector 0.2–1.5 mm<sup>2</sup></td></tr>
+<tr><td>X33</td><td>STO terminal</td><td>1 x 10 spring force connector 0.2–1.5 mm<sup>2</sup></td></tr>
+<tr><td>OptionBus</td><td>OptionBus (internal connection)</td><td>Custom</td></tr>
+<tr><td>X80</td><td>Fiber optic link to power unit or star coupler board</td><td>LC-duplex</td></tr>
+<tr><td>X9</td><td>Control panel terminal</td><td>iX Industrial</td></tr>
+<tr><td>RTC battery</td><td>RTC battery</td><td>BR1632 (battery type)</td></tr>
+</table>
+</div>
 
 **Table 13: STO Terminal Signals (X33, XD2.2)**
 
-|**Terminal on the**<br>**control board**|**Function**|**Terminal block**|**Description**|
-|---|---|---|---|
-|41A<sup>(1)(1)</sup>|24 V|-XD2.2:41|+ 24 V DC Output|
-|41B<sup>(1)</sup>|24 V|-XD2.2:41|+ 24 V DC Output|
-|42|S.INA+|-XD2.2:42|+ Safe Input Channel A|
-|43|S.INB+|-XD2.2:43|+ Safe Input Channel B|
-|44|S.FB+|-XD2.2:44|+ STO Feedback|
-|45A<sup>(1)</sup>|GND|-XD2.2:45|0 V/GND|
-|45B<sup>(1)</sup>|GND|-XD2.2:45|0 V/GND|
-|46|S.INA-|-XD2.2:46|- Safe Input Channel A|
-|47|S.INB-|-XD2.2:47|- Safe Input Channel B|
-|48|S.FB-|-XD2.2:48|- STO Feedback|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal on the control board</strong></th><th><strong>Function</strong></th><th><strong>Terminal block</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>41A<sup>(1)(1)</sup></td><td>24 V</td><td>-XD2.2:41</td><td>+ 24 V DC Output</td></tr>
+<tr><td>41B<sup>(1)</sup></td><td>24 V</td><td>-XD2.2:41</td><td>+ 24 V DC Output</td></tr>
+<tr><td>42</td><td>S.INA+</td><td>-XD2.2:42</td><td>+ Safe Input Channel A</td></tr>
+<tr><td>43</td><td>S.INB+</td><td>-XD2.2:43</td><td>+ Safe Input Channel B</td></tr>
+<tr><td>44</td><td>S.FB+</td><td>-XD2.2:44</td><td>+ STO Feedback</td></tr>
+<tr><td>45A<sup>(1)</sup></td><td>GND</td><td>-XD2.2:45</td><td>0 V/GND</td></tr>
+<tr><td>45B<sup>(1)</sup></td><td>GND</td><td>-XD2.2:45</td><td>0 V/GND</td></tr>
+<tr><td>46</td><td>S.INA-</td><td>-XD2.2:46</td><td>- Safe Input Channel A</td></tr>
+<tr><td>47</td><td>S.INB-</td><td>-XD2.2:47</td><td>- Safe Input Channel B</td></tr>
+<tr><td>48</td><td>S.FB-</td><td>-XD2.2:48</td><td>- STO Feedback</td></tr>
+</table>
+</div>
 
 _1) Terminals 41A, 41B, 45A, and 45B have double pins to make connections easier._
 
@@ -192,14 +198,17 @@ For more information on the STO safety function, see _the iC7 Series Functional 
 
 **Table 14: 24 V DC Supply Signals (X62, XD2.3)**
 
-|**Terminal on the**<br>**control board**|**Function**|**Terminal block**|**Description**|
-|---|---|---|---|
-|101|+24 V input|-XD2.3:101|Internal +24 V DC, 60 W control sup-<br>ply|
-|102|GND|-XD2.3:102|Power supply ground|
-|61|+24 V external input|-XD2.3:61|External +24 V DC control supply,<br>maximum 10 A.<br>Must be fuse-protected.<br>Possible to daisy chain for multiple<br>controllers.|
-|62|GND|-XD2.3:62|Power supply ground|
-|63|+24 V output|-XD2.3:63|+24 V DC output for daisy chain, only<br>available when the +24 V DC exter-<br>nal input control supply is used.|
-|64|GND|-XD2.3:64|Power supply ground|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal on the control board</strong></th><th><strong>Function</strong></th><th><strong>Terminal block</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>101</td><td>+24 V input</td><td>-XD2.3:101</td><td>Internal +24 V DC, 60 W control sup-ply</td></tr>
+<tr><td>102</td><td>GND</td><td>-XD2.3:102</td><td>Power supply ground</td></tr>
+<tr><td>61</td><td>+24 V external input</td><td>-XD2.3:61</td><td>External +24 V DC control supply, maximum 10 A.<br>Must be fuse-protected.<br>Possible to daisy chain for multiple controllers.</td></tr>
+<tr><td>62</td><td>GND</td><td>-XD2.3:62</td><td>Power supply ground</td></tr>
+<tr><td>63</td><td>+24 V output</td><td>-XD2.3:63</td><td>+24 V DC output for daisy chain, only available when the +24 V DC exter-nal input control supply is used.</td></tr>
+<tr><td>64</td><td>GND</td><td>-XD2.3:64</td><td>Power supply ground</td></tr>
+</table>
+</div>
 
 ## 7.5 Star Coupler Board
 
@@ -227,26 +236,32 @@ Enclosed drives consist of multiple power units that are connected via a star co
 
 **Table 15: I/O and Relay Option Signals**
 
-|**Terminal**|**Function**|**Connector type**|
-|---|---|---|
-|X13|I/O terminal|2 x 11 spring force connector 0.2–1.5 mm<sup>2</sup>|
-|X51|Thermistor input|1 x 2 spring force connector 0.25–2.5 mm<sup>2</sup>|
-|X101|Relay 1|1 x 3 spring force connector 0.25–2.5 mm<sup>2</sup>|
-|X102|Relay 2|1 x 3 spring force connector 0.25–2.5 mm<sup>2</sup>|
-|X103|Relay 3|1 x 2 spring force connector 0.25–2.5 mm<sup>2</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Connector type</strong></th></tr>
+<tr><td>X13</td><td>I/O terminal</td><td>2 x 11 spring force connector 0.2–1.5 mm<sup>2</sup></td></tr>
+<tr><td>X51</td><td>Thermistor input</td><td>1 x 2 spring force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+<tr><td>X101</td><td>Relay 1</td><td>1 x 3 spring force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+<tr><td>X102</td><td>Relay 2</td><td>1 x 3 spring force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+<tr><td>X103</td><td>Relay 3</td><td>1 x 2 spring force connector 0.25–2.5 mm<sup>2</sup></td></tr>
+</table>
+</div>
 
 **Table 16: I/O Terminal Signals (X13)**
 
-|**Terminal**|**Function**|**Terminal block**|**Description**|
-|---|---|---|---|
-|11|+24 Vout|XD2.1:11|Control voltage output.|
-|12|+24 Vout|XD2.1:12|24 V DC (-15...+20%)<br>Maximum current 200 mA|
-||||Short-circuit protected|
-|13|DI 1|XD2.1:13|Configurable digital input, galvanically isolated.|
-|14<br>15|DI 2<br>DI 3|XD2.1:14<br>XD2.1:15|24 V DC, 0 < 5 V, 1 > 15 V.<br>Input load 7.5 mA constant current + 10 kΩresistive load, maximum pulse fre-<br>quency 100 kHz.|
-|16|DI 4|XD2.1:16||
-|17|DI 5|XD2.1:17||
-|18|DI 6|XD2.1:18||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Terminal block</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>11</td><td>+24 Vout</td><td>XD2.1:11</td><td rowspan="2">Control voltage output.<br>24 V DC (-15...+20%)<br>Maximum current 200 mA<br>Short-circuit protected</td></tr>
+<tr><td>12</td><td>+24 Vout</td><td>XD2.1:12</td></tr>
+<tr><td>13</td><td>DI 1</td><td>XD2.1:13</td><td rowspan="6">Configurable digital input, galvanically isolated.<br>24 V DC, 0 &lt; 5 V, 1 &gt; 15 V.<br>Input load 7.5 mA constant current + 10 kΩ resistive load, maximum pulse fre-quency 100 kHz.</td></tr>
+<tr><td>14</td><td>DI 2</td><td>XD2.1:14</td></tr>
+<tr><td>15</td><td>DI 3</td><td>XD2.1:15</td></tr>
+<tr><td>16</td><td>DI 4</td><td>XD2.1:16</td></tr>
+<tr><td>17</td><td>DI 5</td><td>XD2.1:17</td></tr>
+<tr><td>18</td><td>DI 6</td><td>XD2.1:18</td></tr>
+</table>
+</div>
 
 <span id="page-75"></span>
 
@@ -275,10 +290,13 @@ _1) Digital outputs are not recommended for main circuit breaker control, use re
 
 **Table 17: Thermistor Input Signals (X51)**
 
-|**Terminal**|**Function**|**Terminal block**|**Description**|
-|---|---|---|---|
-|71|TI+|XD2.1:71|Thermistor input, galvanically isolated. Rtrip= 4 kΩ|
-|72|TI-|XD2.1:72||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Terminal</strong></th><th><strong>Function</strong></th><th><strong>Terminal block</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>71</td><td>TI+</td><td>XD2.1:71</td><td rowspan="2">Thermistor input, galvanically isolated. Rtrip = 4 kΩ</td></tr>
+<tr><td>72</td><td>TI-</td><td>XD2.1:72</td></tr>
+</table>
+</div>
 
 **Table 18: Relay 1 Signals (X101)**
 
@@ -320,10 +338,13 @@ The analog inputs are protected in overvoltage conditions.
 
 **Table 21: Analog Input Types, Values, and Tolerances**
 
-|**Parameter**|**Value**|
-|---|---|
-|Measuring range: voltage mode|-10...+10 V|
-|Measuring range: current mode|-20...+20 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Measuring range: voltage mode</td><td>-10...+10 V</td></tr>
+<tr><td>Measuring range: current mode</td><td>-20...+20 mA</td></tr>
+</table>
+</div>
 
 <span id="page-77"></span>
 
@@ -331,16 +352,19 @@ iC7-Automation Air-cooled Enclosed Drives > Design Guide > Control and Option In
 
 **Table 21: Analog Input Types, Values, and Tolerances -** (continued)
 
-|**Parameter**|**Value**|
-|---|---|
-|Input impedance|Voltage mode ≈ 10 kΩ|
-||Current mode ≈ 200Ω|
-|Accuracy|0.5% of full scale|
-|Reaction time|0...90% step: < 1 ms|
-|Number of inputs|2|
-|Overvoltage limit|+15/-15 V|
-|Overcurrent limit|+32/-32 mA|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td rowspan="2">Input impedance</td><td>Voltage mode ≈ 10 kΩ</td></tr>
+<tr><td>Current mode ≈ 200 Ω</td></tr>
+<tr><td>Accuracy</td><td>0.5% of full scale</td></tr>
+<tr><td>Reaction time</td><td>0...90% step: &lt; 1 ms</td></tr>
+<tr><td>Number of inputs</td><td>2</td></tr>
+<tr><td>Overvoltage limit</td><td>+15/-15 V</td></tr>
+<tr><td>Overcurrent limit</td><td>+32/-32 mA</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 ### 7.7.2 Analog Outputs
 
@@ -350,13 +374,16 @@ The analog output is protected in overvoltage conditions.
 
 **Table 22: Analog Output Types and Values**
 
-|**Parameter**|**Value**|
-|---|---|
-|Output voltage range|0...10 V|
-|Output current range|0...20 mA|
-|Accuracy|0.5% of full scale|
-|Reaction time|0...90% step: <1 ms|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Output voltage range</td><td>0...10 V</td></tr>
+<tr><td>Output current range</td><td>0...20 mA</td></tr>
+<tr><td>Accuracy</td><td>0.5% of full scale</td></tr>
+<tr><td>Reaction time</td><td>0...90% step: &lt;1 ms</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 ![](_img/p0077-08.png){width=682px}
 
@@ -376,16 +403,18 @@ Digital inputs are overvoltage protected.
 
 **Table 23: Digital Inputs Logic Levels and Other Requirements**
 
-|**Parameter**|**Value**|
-|---|---|
-|Recommended operation voltage|0...24 V +20%/-10%|
-|Overvoltage limit|33 V|
-|Logic level|0 = VTL≤ 5 V|
-||1 = VTH≥ 15 V|
-|Input load|7.5 mA constant current and 10 kΩresistive load|
-|Reaction time|< 5 µs|
-|Maximum frequency|100 kHz|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Recommended operation voltage</td><td>0...24 V +20%/-10%</td></tr>
+<tr><td>Overvoltage limit</td><td>33 V</td></tr>
+<tr><td>Logic level</td><td>0 = VTL ≤ 5 V<br>1 = VTH ≥ 15 V</td></tr>
+<tr><td>Input load</td><td>7.5 mA constant current and 10 kΩ resistive load</td></tr>
+<tr><td>Reaction time</td><td>&lt; 5 µs</td></tr>
+<tr><td>Maximum frequency</td><td>100 kHz</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 ### 7.7.4 Digital Outputs
 
@@ -395,15 +424,17 @@ The digital outputs are short-circuit protected.
 
 **Table 24: Digital Output Voltage and Current**
 
-|**Parameter**|**Value**|
-|---|---|
-|Output voltage|0 = max 2 V|
-||1 = min 20 V|
-|Rated current|±50 mA|
-|Overcurrent limit|±80 mA|
-|Maximum voltage when used as open collector output|48 V|
-|Maximum frequency|100 kHz|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Output voltage</td><td>0 = max 2 V<br>1 = min 20 V</td></tr>
+<tr><td>Rated current</td><td>±50 mA</td></tr>
+<tr><td>Overcurrent limit</td><td>±80 mA</td></tr>
+<tr><td>Maximum voltage when used as open collector output</td><td>48 V</td></tr>
+<tr><td>Maximum frequency</td><td>100 kHz</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 _1) Control unit power supply 24 V +20%/-10% and I_ load _max 50 mA_
 
@@ -413,22 +444,28 @@ The I/O and Relay Option has 3 relay outputs. Relay 1 and Relay 2 have NO and NC
 
 **Table 25: Relay Output Values**
 
-|**Parameter**|**Value**|
-|---|---|
-|Rated voltage|250 V AC|
-|Maximum switching voltage|400 V AC|
-|Rated current|8 A|
-|Breaking capacity maximum|2000 VA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Rated voltage</td><td>250 V AC</td></tr>
+<tr><td>Maximum switching voltage</td><td>400 V AC</td></tr>
+<tr><td>Rated current</td><td>8 A</td></tr>
+<tr><td>Breaking capacity maximum</td><td>2000 VA</td></tr>
+</table>
+</div>
 
 <span id="page-79"></span>
 
 **Table 25: Relay Output Values -** (continued)
 
-|**Parameter**|**Value**|
-|---|---|
-|Operate time maximum|9 ms|
-|Release time maximum|5 ms|
-|DC breaking capacity|SeeFigure<br>70<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Operate time maximum</td><td>9 ms</td></tr>
+<tr><td>Release time maximum</td><td>5 ms</td></tr>
+<tr><td>DC breaking capacity</td><td>See Figure 70.</td></tr>
+</table>
+</div>
 
 ![](_img/p0079-03.png){width=682px}
 
@@ -442,13 +479,16 @@ The I/O and Relay Option contains 1 analog reference voltage output.
 
 **Table 26: Analog Reference Voltage Output Values**
 
-|**Parameter**|**Value**|
-|---|---|
-|Nominal voltage|10 V|
-|Accuracy|-3...+3% of nominal voltage|
-|Maximum output current|10 mA|
-|Short-circuit current|13 mA|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Nominal voltage</td><td>10 V</td></tr>
+<tr><td>Accuracy</td><td>-3...+3% of nominal voltage</td></tr>
+<tr><td>Maximum output current</td><td>10 mA</td></tr>
+<tr><td>Short-circuit current</td><td>13 mA</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 ### 7.7.7 24 V DC Voltage Output
 
@@ -456,13 +496,16 @@ The I/O and Relay Option contains 1 voltage output of 24 V DC.
 
 **Table 27: 24 V DC Voltage Output**
 
-|**Parameter**|**Value**|
-|---|---|
-|Nominal voltage|24 V|
-|Accuracy|-15...+20%|
-|Maximum output current|200 mA|
-|Short-circuit current|250 mA|
-|Electrical fast transient (EFT)|2 kV|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Nominal voltage</td><td>24 V</td></tr>
+<tr><td>Accuracy</td><td>-15...+20%</td></tr>
+<tr><td>Maximum output current</td><td>200 mA</td></tr>
+<tr><td>Short-circuit current</td><td>250 mA</td></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+</table>
+</div>
 
 <span id="page-80"></span>
 
@@ -472,10 +515,13 @@ The I/O and Relay Option contains 1 thermistor input. Thermistor input has basic
 
 **Table 28: Thermistor Input**
 
-|**Parameter**|**Value**|
-|---|---|
-|Electrical fast transient (EFT)|2 kV|
-|Sensor|Rtrip4.0 kΩ (PTC)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th></tr>
+<tr><td>Electrical fast transient (EFT)</td><td>2 kV</td></tr>
+<tr><td>Sensor</td><td>Rtrip 4.0 kΩ (PTC)</td></tr>
+</table>
+</div>
 
 ## 7.8 Control Cable Routing
 
@@ -485,8 +531,11 @@ Use the control cable grommets and tubes to route the control cables into the co
 
 **Figure 71: Routing of Control Cables from the Top, FE9, FE10**
 
-|1<br>Control cable grommets|2<br>Tubes|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Control cable grommets</td><td>2</td><td>Tubes</td></tr>
+</table>
+</div>
 
 <span id="page-81"></span>
 
@@ -534,10 +583,13 @@ l Switch off the drive before installing, removing, or replacing option boards o
 
 **Figure 75: Installing a Board to the Modular Control Unit Mounting Plate**
 
-|1<br>Option connector|2<br>Option terminal cover|
-|---|---|
-|3<br>Option board|4<br>Fixing point at the top|
-|5<br>Fixing point at the middle|6<br>Fixing point at the bottom|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Option connector</td><td>2</td><td>Option terminal cover</td></tr>
+<tr><td>3</td><td>Option board</td><td>4</td><td>Fixing point at the top</td></tr>
+<tr><td>5</td><td>Fixing point at the middle</td><td>6</td><td>Fixing point at the bottom</td></tr>
+</table>
+</div>
 
 3. Use the screw to attach the board to the fixing point at the top.
 
@@ -591,7 +643,11 @@ The lower part of the cable clamp fixes the cable to the plate and provides stra
 
 <span id="page-87"></span>
 
-|1<br>Stripping length, 10 mm (0.4 in)<br>3<br>Grounding|2<br>Strain relief|
-|---|---|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Stripping length, 10 mm (0.4 in)</td><td>2</td><td>Strain relief</td></tr>
+<tr><td>3</td><td>Grounding</td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-88"></span>

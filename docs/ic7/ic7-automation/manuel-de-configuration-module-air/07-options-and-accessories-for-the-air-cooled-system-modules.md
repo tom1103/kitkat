@@ -78,56 +78,62 @@ Use aR-type AC fuses with the LCL Filter. Select the fuses according to the fram
 
 **Table 16: Selection of the LCL Filter, Voltage Class 05**
 
-|**AFE model code**<sup>(1)</sup>|**Power unit frame**|**LCL filter**|**LCL frame**|
-|---|---|---|---|
-|iC7-60SA3x05-317A|AM10/AR10|OF7Z3-M-AF-05-514A|LCL10|
-|iC7-60SA3x05-400A||OF7Z3-M-AF-05-514A||
-|iC7-60SA3x05-514A||OF7Z3-M-AF-05-514A||
-|iC7-60SA3x05-580A|AM11/AR11|OF7Z3-M-AF-05-816A|LCL11|
-|||OF7Z3-M-AF-05-820A|LCL11W|
-|||OF7Z1-M-AF-05-820A|LC11W|
-|iC7-60SA3x05-650A|AM11/AR11|OF7Z3-M-AF-05-816A|LCL11|
-|||OF7Z3-M-AF-05-820A|LCL11W|
-|||OF7Z1-M-AF-05-820A|LC11W|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>AFE model code</strong><sup>(1)</sup></th><th><strong>Power unit frame</strong></th><th><strong>LCL filter</strong></th><th><strong>LCL frame</strong></th></tr>
+<tr><td>iC7-60SA3x05-317A</td><td rowspan="3">AM10/AR10</td><td>OF7Z3-M-AF-05-514A</td><td rowspan="3">LCL10</td></tr>
+<tr><td>iC7-60SA3x05-400A</td><td>OF7Z3-M-AF-05-514A</td></tr>
+<tr><td>iC7-60SA3x05-514A</td><td>OF7Z3-M-AF-05-514A</td></tr>
+<tr><td rowspan="3">iC7-60SA3x05-580A</td><td rowspan="3">AM11/AR11</td><td>OF7Z3-M-AF-05-816A</td><td>LCL11</td></tr>
+<tr><td>OF7Z3-M-AF-05-820A</td><td>LCL11W</td></tr>
+<tr><td>OF7Z1-M-AF-05-820A</td><td>LC11W</td></tr>
+<tr><td rowspan="3">iC7-60SA3x05-650A</td><td rowspan="3">AM11/AR11</td><td>OF7Z3-M-AF-05-816A</td><td>LCL11</td></tr>
+<tr><td>OF7Z3-M-AF-05-820A</td><td>LCL11W</td></tr>
+<tr><td>OF7Z1-M-AF-05-820A</td><td>LC11W</td></tr>
+</table>
+</div>
 
 <span id="page-70"></span>
 
 **Table 16: Selection of the LCL Filter, Voltage Class 05 -** (continued)
 
-|**AFE model code**<sup>(1)</sup>|**Power unit frame**|**LCL filter**|**LCL frame**|
-|---|---|---|---|
-|iC7-60SA3x05-730A|AM11/AR11|OF7Z3-M-AF-05-816A|LCL11|
-|||OF7Z3-M-AF-05-820A|LCL11W|
-|||OF7Z1-M-AF-05-820A|LC11W|
-|iC7-60SA3x05-816A|AM11/AR11|OF7Z3-M-AF-05-816A|LCL11|
-|||OF7Z3-M-AF-05-820A|LCL11W|
-|||OF7Z1-M-AF-05-820A|LC11W|
-|iC7-60SA3x05-920A|2 x AM10/2 x AR10|2 x OF7Z3-M-AF-05-514A|2 x LCL10|
-|iC7-60SA3x05-1030||2 x OF7Z3-M-AF-05-514A||
-|iC7-60SA3x05-1210|2 x AM11/2 x AR11|2 x OF7Z3-M-AF-05-816A|2 x LCL11|
-|||2 x OF7Z3-M-AF-05-820A|2 x LCL11W|
-|iC7-60SA3x05-1410|2 x AM11/2 x AR11|2 x OF7Z3-M-AF-05-816A|2 x LCL11|
-|||2 x OF7Z3-M-AF-05-820A|2 x LCL11W|
-|iC7-60SA3x05-1630|2 x AM11/2 x AR11|2 x OF7Z3-M-AF-05-816A|2 x LCL11|
-|||2 x OF7Z3-M-AF-05-820A|2 x LCL11W|
-|iC7-60SA3x05-1860|3 x AM11/3 x AR11|3 x OF7Z3-M-AF-05-816A|3 x LCL11|
-|||3 x OF7Z3-M-AF-05-820A|3 x LCL11W|
-|iC7-60SA3x05-2120|3 x AM11/3 x AR11|3 x OF7Z3-M-AF-05-816A|3 x LCL11|
-|||3 x OF7Z3-M-AF-05-820A|3 x LCL11W|
-|iC7-60SA3x05-2450|3 x AM11/3 x AR11|3 x OF7Z3-M-AF-05-816A|3 x LCL11|
-|||3 x OF7Z3-M-AF-05-820A|3 x LCL11W|
-|iC7-60SA3x05-2800|4 x AM11/4 x AR11|4 x OF7Z3-M-AF-05-816A|4 x LCL11|
-|||4 x OF7Z3-M-AF-05-820A|4 x LCL11W|
-|iC7-60SA3x05-3270|4 x AM11/4 x AR11|4 x OF7Z3-M-AF-05-816A|4 x LCL11|
-|||4 x OF7Z3-M-AF-05-820A|4 x LCL11W|
-|iC7-60SA3x05-3650|5 x AM11/5 x AR11|5 x OF7Z3-M-AF-05-816A|5 x LCL11|
-|||5 x OF7Z3-M-AF-05-820A|5 x LCL11W|
-|iC7-60SA3x05-4080|5 x AM11/5 x AR11|5 x OF7Z3-M-AF-05-816A|5 x LCL11|
-|||5 x OF7Z3-M-AF-05-820A|5 x LCL11W|
-|iC7-60SA3x05-4500|6 x AM11/6 x AR11|6 x OF7Z3-M-AF-05-816A|6 x LCL11|
-|||6 x OF7Z3-M-AF-05-820A|6 x LCL11W|
-|iC7-60SA3x05-4900|6 x AM11/6 x AR11|6 x OF7Z3-M-AF-05-816A|6 x LCL11|
-|||6 x OF7Z3-M-AF-05-820A|6 x LCL11W|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>AFE model code</strong><sup>(1)</sup></th><th><strong>Power unit frame</strong></th><th><strong>LCL filter</strong></th><th><strong>LCL frame</strong></th></tr>
+<tr><td rowspan="3">iC7-60SA3x05-730A</td><td rowspan="3">AM11/AR11</td><td>OF7Z3-M-AF-05-816A</td><td>LCL11</td></tr>
+<tr><td>OF7Z3-M-AF-05-820A</td><td>LCL11W</td></tr>
+<tr><td>OF7Z1-M-AF-05-820A</td><td>LC11W</td></tr>
+<tr><td rowspan="3">iC7-60SA3x05-816A</td><td rowspan="3">AM11/AR11</td><td>OF7Z3-M-AF-05-816A</td><td>LCL11</td></tr>
+<tr><td>OF7Z3-M-AF-05-820A</td><td>LCL11W</td></tr>
+<tr><td>OF7Z1-M-AF-05-820A</td><td>LC11W</td></tr>
+<tr><td>iC7-60SA3x05-920A</td><td rowspan="2">2 x AM10/2 x AR10</td><td>2 x OF7Z3-M-AF-05-514A</td><td rowspan="2">2 x LCL10</td></tr>
+<tr><td>iC7-60SA3x05-1030</td><td>2 x OF7Z3-M-AF-05-514A</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-1210</td><td rowspan="2">2 x AM11/2 x AR11</td><td>2 x OF7Z3-M-AF-05-816A</td><td>2 x LCL11</td></tr>
+<tr><td>2 x OF7Z3-M-AF-05-820A</td><td>2 x LCL11W</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-1410</td><td rowspan="2">2 x AM11/2 x AR11</td><td>2 x OF7Z3-M-AF-05-816A</td><td>2 x LCL11</td></tr>
+<tr><td>2 x OF7Z3-M-AF-05-820A</td><td>2 x LCL11W</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-1630</td><td rowspan="2">2 x AM11/2 x AR11</td><td>2 x OF7Z3-M-AF-05-816A</td><td>2 x LCL11</td></tr>
+<tr><td>2 x OF7Z3-M-AF-05-820A</td><td>2 x LCL11W</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-1860</td><td rowspan="2">3 x AM11/3 x AR11</td><td>3 x OF7Z3-M-AF-05-816A</td><td>3 x LCL11</td></tr>
+<tr><td>3 x OF7Z3-M-AF-05-820A</td><td>3 x LCL11W</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-2120</td><td rowspan="2">3 x AM11/3 x AR11</td><td>3 x OF7Z3-M-AF-05-816A</td><td>3 x LCL11</td></tr>
+<tr><td>3 x OF7Z3-M-AF-05-820A</td><td>3 x LCL11W</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-2450</td><td rowspan="2">3 x AM11/3 x AR11</td><td>3 x OF7Z3-M-AF-05-816A</td><td>3 x LCL11</td></tr>
+<tr><td>3 x OF7Z3-M-AF-05-820A</td><td>3 x LCL11W</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-2800</td><td rowspan="2">4 x AM11/4 x AR11</td><td>4 x OF7Z3-M-AF-05-816A</td><td>4 x LCL11</td></tr>
+<tr><td>4 x OF7Z3-M-AF-05-820A</td><td>4 x LCL11W</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-3270</td><td rowspan="2">4 x AM11/4 x AR11</td><td>4 x OF7Z3-M-AF-05-816A</td><td>4 x LCL11</td></tr>
+<tr><td>4 x OF7Z3-M-AF-05-820A</td><td>4 x LCL11W</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-3650</td><td rowspan="2">5 x AM11/5 x AR11</td><td>5 x OF7Z3-M-AF-05-816A</td><td>5 x LCL11</td></tr>
+<tr><td>5 x OF7Z3-M-AF-05-820A</td><td>5 x LCL11W</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-4080</td><td rowspan="2">5 x AM11/5 x AR11</td><td>5 x OF7Z3-M-AF-05-816A</td><td>5 x LCL11</td></tr>
+<tr><td>5 x OF7Z3-M-AF-05-820A</td><td>5 x LCL11W</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-4500</td><td rowspan="2">6 x AM11/6 x AR11</td><td>6 x OF7Z3-M-AF-05-816A</td><td>6 x LCL11</td></tr>
+<tr><td>6 x OF7Z3-M-AF-05-820A</td><td>6 x LCL11W</td></tr>
+<tr><td rowspan="2">iC7-60SA3x05-4900</td><td rowspan="2">6 x AM11/6 x AR11</td><td>6 x OF7Z3-M-AF-05-816A</td><td>6 x LCL11</td></tr>
+<tr><td>6 x OF7Z3-M-AF-05-820A</td><td>6 x LCL11W</td></tr>
+</table>
+</div>
 
 _1) 3x = 3A or 3H_
 
@@ -135,34 +141,37 @@ _1) 3x = 3A or 3H_
 
 **Table 17: Selection of the LCL Filter, Voltage Class 07**
 
-|**AFE model code**<sup>(1)</sup>|**Power unit frame**|**LCL filter**|**LCL frame**|
-|---|---|---|---|
-|iC7-60SA3x07-236A|AM10/AR10|OF7Z3-M-AF-07-380A|LCL10|
-|iC7-60SA3x07-300A||OF7Z3-M-AF-07-380A||
-|iC7-60SA3x07-334A||OF7Z3-M-AF-07-380A||
-|iC7-60SA3x07-380A||OF7Z3-M-AF-07-380A||
-|iC7-60SA3x07-425A|AM11/AR11|OF7Z3-M-AF-07-530A|LCL11|
-|iC7-60SA3x07-475A||OF7Z3-M-AF-07-530A||
-|iC7-60SA3x07-530A||OF7Z3-M-AF-07-530A||
-|iC7-60SA3x07-595A|2 x AM10/2 x AR10|2xOF7Z3-M-AF-07-380A|2 x LCL10|
-|iC7-60SA3x07-670A||2xOF7Z3-M-AF-07-380A||
-|iC7-60SA3x07-760A||2xOF7Z3-M-AF-07-380A||
-|iC7-60SA3x07-850A|2 x AM11/2 x AR11|2xOF7Z3-M-AF-07-530A|2 x LCL11|
-|iC7-60SA3x07-945A||2xOF7Z3-M-AF-07-530A||
-|iC7-60SA3x07-1060||2xOF7Z3-M-AF-07-530A||
-|iC7-60SA3x07-1190|3 x AM11/3 x AR11|3xOF7Z3-M-AF-07-530A|3 x LCL11|
-|iC7-60SA3x07-1325||3xOF7Z3-M-AF-07-530A||
-|iC7-60SA3x07-1590||3xOF7Z3-M-AF-07-530A||
-|iC7-60SA3x07-1780|4 x AM11/4 x AR11|4xOF7Z3-M-AF-07-530A|4 x LCL11|
-|iC7-60SA3x07-2120||4xOF7Z3-M-AF-07-530A||
-|iC7-60SA3x07-2380|5 x AM11/5 x AR11|5xOF7Z3-M-AF-07-530A|5 x LCL11|
-|iC7-60SA3x07-2650||5xOF7Z3-M-AF-07-530A||
-|iC7-60SA3x07-2970|6 x AM11/6 x AR11|6xOF7Z3-M-AF-07-530A|6 x LCL11|
-|iC7-60SA3x07-3180||6xOF7Z3-M-AF-07-530A||
-|iC7-60SA3x07-3350|7 x AM11/7 x AR11|7xOF7Z3-M-AF-07-530A|7 x LCL11|
-|iC7-60SA3x07-3710||7xOF7Z3-M-AF-07-530A||
-|iC7-60SA3x07-4000|8 x AM11/8 x AR11|8xOF7Z3-M-AF-07-530A|8 x LCL11|
-|iC7-60SA3x07-4240||8xOF7Z3-M-AF-07-530A||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>AFE model code</strong><sup>(1)</sup></th><th><strong>Power unit frame</strong></th><th><strong>LCL filter</strong></th><th><strong>LCL frame</strong></th></tr>
+<tr><td>iC7-60SA3x07-236A</td><td rowspan="4">AM10/AR10</td><td>OF7Z3-M-AF-07-380A</td><td rowspan="4">LCL10</td></tr>
+<tr><td>iC7-60SA3x07-300A</td><td>OF7Z3-M-AF-07-380A</td></tr>
+<tr><td>iC7-60SA3x07-334A</td><td>OF7Z3-M-AF-07-380A</td></tr>
+<tr><td>iC7-60SA3x07-380A</td><td>OF7Z3-M-AF-07-380A</td></tr>
+<tr><td>iC7-60SA3x07-425A</td><td rowspan="3">AM11/AR11</td><td>OF7Z3-M-AF-07-530A</td><td rowspan="3">LCL11</td></tr>
+<tr><td>iC7-60SA3x07-475A</td><td>OF7Z3-M-AF-07-530A</td></tr>
+<tr><td>iC7-60SA3x07-530A</td><td>OF7Z3-M-AF-07-530A</td></tr>
+<tr><td>iC7-60SA3x07-595A</td><td rowspan="3">2 x AM10/2 x AR10</td><td>2xOF7Z3-M-AF-07-380A</td><td rowspan="3">2 x LCL10</td></tr>
+<tr><td>iC7-60SA3x07-670A</td><td>2xOF7Z3-M-AF-07-380A</td></tr>
+<tr><td>iC7-60SA3x07-760A</td><td>2xOF7Z3-M-AF-07-380A</td></tr>
+<tr><td>iC7-60SA3x07-850A</td><td rowspan="3">2 x AM11/2 x AR11</td><td>2xOF7Z3-M-AF-07-530A</td><td rowspan="3">2 x LCL11</td></tr>
+<tr><td>iC7-60SA3x07-945A</td><td>2xOF7Z3-M-AF-07-530A</td></tr>
+<tr><td>iC7-60SA3x07-1060</td><td>2xOF7Z3-M-AF-07-530A</td></tr>
+<tr><td>iC7-60SA3x07-1190</td><td rowspan="3">3 x AM11/3 x AR11</td><td>3xOF7Z3-M-AF-07-530A</td><td rowspan="3">3 x LCL11</td></tr>
+<tr><td>iC7-60SA3x07-1325</td><td>3xOF7Z3-M-AF-07-530A</td></tr>
+<tr><td>iC7-60SA3x07-1590</td><td>3xOF7Z3-M-AF-07-530A</td></tr>
+<tr><td>iC7-60SA3x07-1780</td><td rowspan="2">4 x AM11/4 x AR11</td><td>4xOF7Z3-M-AF-07-530A</td><td rowspan="2">4 x LCL11</td></tr>
+<tr><td>iC7-60SA3x07-2120</td><td>4xOF7Z3-M-AF-07-530A</td></tr>
+<tr><td>iC7-60SA3x07-2380</td><td rowspan="2">5 x AM11/5 x AR11</td><td>5xOF7Z3-M-AF-07-530A</td><td rowspan="2">5 x LCL11</td></tr>
+<tr><td>iC7-60SA3x07-2650</td><td>5xOF7Z3-M-AF-07-530A</td></tr>
+<tr><td>iC7-60SA3x07-2970</td><td rowspan="2">6 x AM11/6 x AR11</td><td>6xOF7Z3-M-AF-07-530A</td><td rowspan="2">6 x LCL11</td></tr>
+<tr><td>iC7-60SA3x07-3180</td><td>6xOF7Z3-M-AF-07-530A</td></tr>
+<tr><td>iC7-60SA3x07-3350</td><td rowspan="2">7 x AM11/7 x AR11</td><td>7xOF7Z3-M-AF-07-530A</td><td rowspan="2">7 x LCL11</td></tr>
+<tr><td>iC7-60SA3x07-3710</td><td>7xOF7Z3-M-AF-07-530A</td></tr>
+<tr><td>iC7-60SA3x07-4000</td><td rowspan="2">8 x AM11/8 x AR11</td><td>8xOF7Z3-M-AF-07-530A</td><td rowspan="2">8 x LCL11</td></tr>
+<tr><td>iC7-60SA3x07-4240</td><td>8xOF7Z3-M-AF-07-530A</td></tr>
+</table>
+</div>
 
 _1) 3x = 3A or 3H_
 
@@ -180,31 +189,37 @@ The pre-charging unit is used for the pre-charging of the system modules that ar
 
 **Table 18: Selection of the Correct Pre-charging Unit, Voltage Class 05**
 
-|**System modules**|**Pre-charging unit**|
-|---|---|
-|AM10 + IM10/AR10 + IR10|Pre-charging unit 10 (IEC or UL)|
-|AM11 + IM11/AR11 + IR11||
-|2 x AM10 + 2 x IM10/2 x AR10 + 2 x IR10||
-|2 x AM11 + 2 x IM11/2 x AR11 + 2 x IR11|Pre-charging unit 20 (IEC or UL)|
-|3 x AM11 + 3 x IM11/3 x AR11 + 3 x IR11||
-|4 x AM11 + 4 x IM11/4 x AR11 + 4 x IR11||
-|5 x AM11 + 5 x IM11/5 x AR11 + 5 x IR11|Pre-charging unit 30 (IEC or UL)|
-|6 x AM11 + 6 x IM11/6 x AR11 + 6 x IR11||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>System modules</strong></th><th><strong>Pre-charging unit</strong></th></tr>
+<tr><td>AM10 + IM10/AR10 + IR10</td><td rowspan="3">Pre-charging unit 10 (IEC or UL)</td></tr>
+<tr><td>AM11 + IM11/AR11 + IR11</td></tr>
+<tr><td>2 x AM10 + 2 x IM10/2 x AR10 + 2 x IR10</td></tr>
+<tr><td>2 x AM11 + 2 x IM11/2 x AR11 + 2 x IR11</td><td rowspan="3">Pre-charging unit 20 (IEC or UL)</td></tr>
+<tr><td>3 x AM11 + 3 x IM11/3 x AR11 + 3 x IR11</td></tr>
+<tr><td>4 x AM11 + 4 x IM11/4 x AR11 + 4 x IR11</td></tr>
+<tr><td>5 x AM11 + 5 x IM11/5 x AR11 + 5 x IR11</td><td rowspan="2">Pre-charging unit 30 (IEC or UL)</td></tr>
+<tr><td>6 x AM11 + 6 x IM11/6 x AR11 + 6 x IR11</td></tr>
+</table>
+</div>
 
 **Table 19: Selection of the Correct Pre-charging Unit, Voltage Class 07**
 
-|**System modules**|**Pre-charging unit**|
-|---|---|
-|AM10 + IM10/AR10 + IR10|Pre-charging unit 10 (IEC or UL)|
-|AM11 + IM11/AR11 + IR11||
-|2 x AM10 + 2 x IM10/2 x AR10 + 2 x IR10||
-|2 x AM11 + 2 x IM11/2 x AR11 + 2 x IR11|Pre-charging unit 20 (IEC or UL)|
-|3 x AM11 + 3 x IM11/3 x AR11 + 3 x IR11||
-|4 x AM11 + 4 x IM11/4 x AR11 + 4 x IR11||
-|5 x AM11 + 5 x IM11/5 x AR11 + 5 x IR11|Pre-charging unit 30 (IEC or UL)|
-|6 x AM11 + 6 x IM11/6 x AR11 + 6 x IR11||
-|7 x AM11 + 7 x IM11/7 x AR11 + 7 x IR11|2x pre-charging unit 20 (IEC or UL)|
-|8 x AM11 + 8 x IM11/8 x AR11 + 8 x IR11||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>System modules</strong></th><th><strong>Pre-charging unit</strong></th></tr>
+<tr><td>AM10 + IM10/AR10 + IR10</td><td rowspan="3">Pre-charging unit 10 (IEC or UL)</td></tr>
+<tr><td>AM11 + IM11/AR11 + IR11</td></tr>
+<tr><td>2 x AM10 + 2 x IM10/2 x AR10 + 2 x IR10</td></tr>
+<tr><td>2 x AM11 + 2 x IM11/2 x AR11 + 2 x IR11</td><td rowspan="3">Pre-charging unit 20 (IEC or UL)</td></tr>
+<tr><td>3 x AM11 + 3 x IM11/3 x AR11 + 3 x IR11</td></tr>
+<tr><td>4 x AM11 + 4 x IM11/4 x AR11 + 4 x IR11</td></tr>
+<tr><td>5 x AM11 + 5 x IM11/5 x AR11 + 5 x IR11</td><td rowspan="2">Pre-charging unit 30 (IEC or UL)</td></tr>
+<tr><td>6 x AM11 + 6 x IM11/6 x AR11 + 6 x IR11</td></tr>
+<tr><td>7 x AM11 + 7 x IM11/7 x AR11 + 7 x IR11</td><td rowspan="2">2x pre-charging unit 20 (IEC or UL)</td></tr>
+<tr><td>8 x AM11 + 8 x IM11/8 x AR11 + 8 x IR11</td></tr>
+</table>
+</div>
 
 <span id="page-73"></span>
 
@@ -212,28 +227,34 @@ NOTE: Select the suitable pre-charging unit according to <u>Table 20 and the tot
 
 **Table 20: Maximum Capacitance of the Pre-charging Unit**
 
-|**Pre-charging unit**|**Network [V AC]**|**Capacitance [μF]**|
-|---|---|---|
-|Pre-charging unit 10 (IEC or UL)|400/500|66500|
-||690|29500|
-|Pre-charging unit 20 (IEC or UL)|400/500|184000|
-||690|76500|
-|Pre-charging unit 30 (IEC or UL)|400/500|275000|
-||690|114500|
-|2 x pre-charging unit 20 (IEC or UL)|400/500|368000|
-||690|153000|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Pre-charging unit</strong></th><th><strong>Network [V AC]</strong></th><th><strong>Capacitance [μF]</strong></th></tr>
+<tr><td rowspan="2">Pre-charging unit 10 (IEC or UL)</td><td>400/500</td><td>66500</td></tr>
+<tr><td>690</td><td>29500</td></tr>
+<tr><td rowspan="2">Pre-charging unit 20 (IEC or UL)</td><td>400/500</td><td>184000</td></tr>
+<tr><td>690</td><td>76500</td></tr>
+<tr><td rowspan="2">Pre-charging unit 30 (IEC or UL)</td><td>400/500</td><td>275000</td></tr>
+<tr><td>690</td><td>114500</td></tr>
+<tr><td rowspan="2">2 x pre-charging unit 20 (IEC or UL)</td><td>400/500</td><td>368000</td></tr>
+<tr><td>690</td><td>153000</td></tr>
+</table>
+</div>
 
 There are thermal restrictions in a repeated use of the pre-charging unit. See the allowed pre-charging cycle in a 60 °C (140 °F) ambient temperature in <u>Table 21.</u>
 
 **Table 21: The Thermally Allowed Pre-charging Cycle**
 
-|**Step**|**Task**|**Duration**|
-|---|---|---|
-|1.|Charging|10 s|
-|2.|Discharging|50 s|
-|3.|Charging|10 s|
-|4.|Discharging|50 s|
-|5.|Wait for the pre-charging unit to cool<br>down.|10 minutes|
-|6.|Repeat|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Step</strong></th><th><strong>Task</strong></th><th><strong>Duration</strong></th></tr>
+<tr><td>1.</td><td>Charging</td><td>10 s</td></tr>
+<tr><td>2.</td><td>Discharging</td><td>50 s</td></tr>
+<tr><td>3.</td><td>Charging</td><td>10 s</td></tr>
+<tr><td>4.</td><td>Discharging</td><td>50 s</td></tr>
+<tr><td>5.</td><td>Wait for the pre-charging unit to cool down.</td><td>10 minutes</td></tr>
+<tr><td>6.</td><td>Repeat</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-74"></span>

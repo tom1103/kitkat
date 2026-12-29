@@ -28,24 +28,27 @@ All control inputs and outputs are galvanically isolated from supply voltage (PE
 
 **Table 3: Functional Safety I/O Terminals in Frequency Converters**
 
-|**Terminal X31**|||**Terminal X32**|||
-|---|---|---|---|---|---|
-|**Numbering**|**Terminal name**|**Functions**|**Numbering**|**Terminal name**|**Functions**|
-|41|24 V|+ 24 V DC Output|45|GND|0 V/GND|
-|42|S.INA+|+ STO Input Channel|46|S.INA–|- STO Input Channel|
-|||A|||A|
-|43|S.INB+|+ STO Input Channel|47|S.INB–|- STO Input Channel|
-|||B|||B|
-|44|S.FB+|+ STO Feedback|48|S.FB–|- STO Feedback|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>Terminal X31</strong></th><th colspan="3"><strong>Terminal X32</strong></th></tr>
+<tr><td><strong>Numbering</strong></td><td><strong>Terminal name</strong></td><td><strong>Functions</strong></td><td><strong>Numbering</strong></td><td><strong>Terminal name</strong></td><td><strong>Functions</strong></td></tr>
+<tr><td>41</td><td>24 V</td><td>+ 24 V DC Output</td><td>45</td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>42</td><td>S.INA+</td><td>+ STO Input Channel A</td><td>46</td><td>S.INA–</td><td>- STO Input Channel A</td></tr>
+<tr><td>43</td><td>S.INB+</td><td>+ STO Input Channel B</td><td>47</td><td>S.INB–</td><td>- STO Input Channel B</td></tr>
+<tr><td>44</td><td>S.FB+</td><td>+ STO Feedback</td><td>48</td><td>S.FB–</td><td>- STO Feedback</td></tr>
+</table>
+</div>
 
 **Table 4: Instances of the STO Function and STO Feedback Output**
 
-|**STO inputs**|**Operating conditions**|**STO function**|**STO feedback signal**|**Fault or warning text**|
-|---|---|---|---|---|
-|Both inputs energized<br>with 24 V DC|Normal operation|Deactivated|Deactivated|No faults or warnings|
-|Power removed from|STO demand|Activated|Activated|"STO activated"<sup>(1)</sup>|
-|both inputs|||||
-|Only 1 input energized|Failure in demand or due<br>to internal fault|Activated|Activated|"I/O failure detected"<sup>(2)</sup>|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>STO inputs</strong></th><th><strong>Operating conditions</strong></th><th><strong>STO function</strong></th><th><strong>STO feedback signal</strong></th><th><strong>Fault or warning text</strong></th></tr>
+<tr><td>Both inputs energized with 24 V DC</td><td>Normal operation</td><td>Deactivated</td><td>Deactivated</td><td>No faults or warnings</td></tr>
+<tr><td>Power removed from both inputs</td><td>STO demand</td><td>Activated</td><td>Activated</td><td>"STO activated"<sup>(1)</sup></td></tr>
+<tr><td>Only 1 input energized</td><td>Failure in demand or due to internal fault</td><td>Activated</td><td>Activated</td><td>"I/O failure detected"<sup>(2)</sup></td></tr>
+</table>
+</div>
 
 _1) Regular STO demand: Can be either fault or warning depending on restart settings._
 
@@ -171,15 +174,16 @@ If multi-stranded wires are used in the installation, ferrules or other suitable
 
 **Table 5: Functional Safety I/O Terminals in Frequency Converters**
 
-|**Terminal X31**|||**Terminal X32**|||
-|---|---|---|---|---|---|
-|**Numbering**|**Terminal name**|**Functions**|**Numbering**|**Terminal name**|**Functions**|
-|41|24 V|+ 24 V DC Output|45|GND|0 V/GND|
-|42|S.INA+|+ STO Input Channel|46|S.INA–|- STO Input Channel|
-|||A|||A|
-|43|S.INB+|+ STO Input Channel|47|S.INB–|- STO Input Channel|
-|||B|||B|
-|44|S.FB+|+ STO Feedback|48|S.FB–|- STO Feedback|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="3"><strong>Terminal X31</strong></th><th colspan="3"><strong>Terminal X32</strong></th></tr>
+<tr><td><strong>Numbering</strong></td><td><strong>Terminal name</strong></td><td><strong>Functions</strong></td><td><strong>Numbering</strong></td><td><strong>Terminal name</strong></td><td><strong>Functions</strong></td></tr>
+<tr><td>41</td><td>24 V</td><td>+ 24 V DC Output</td><td>45</td><td>GND</td><td>0 V/GND</td></tr>
+<tr><td>42</td><td>S.INA+</td><td>+ STO Input Channel A</td><td>46</td><td>S.INA–</td><td>- STO Input Channel A</td></tr>
+<tr><td>43</td><td>S.INB+</td><td>+ STO Input Channel B</td><td>47</td><td>S.INB–</td><td>- STO Input Channel B</td></tr>
+<tr><td>44</td><td>S.FB+</td><td>+ STO Feedback</td><td>48</td><td>S.FB–</td><td>- STO Feedback</td></tr>
+</table>
+</div>
 
 The frequency converter is shipped without any wiring to the functional safety I/O terminals. As a result, all safe inputs are de-energized and STO is active.
 
@@ -247,20 +251,23 @@ To perform a commissioning test:
 
 **Table 6: Commissioning Test in Manual Restart Mode**
 
-|**Test procedure**||**Approved**|
-|---|---|---|
-|1|Power on the frequency converter.|☐|
-|2|Check that no safety faults are present.|☐|
-|3|Start the motor.|☐|
-|4|Remove the 24 V DC voltage supply to both STO input terminals using the safety device while the<br>frequency converter drives the motor (that is, the mains supply is not interrupted).|☐|
-|5|Verify that the motor coasts.<br>It may take a long time for the motor to stop.|☐|
-|6|If a control panel is mounted, check if**STO activated**is shown on the control panel.|☐|
-||If the control panel is not mounted, check if**STO activated**is listed in the event log.||
-|7|If the STO feedback is used, verify that STO is activated by checking the state of the STO Feedback.|☐|
-|8|Reapply 24 V DC to STO inputs.|☐|
-|9|Ensure that the motor remains in the coasted state, and any connected relays remain activated.|☐|
-|10|Send a reset signal via fieldbus, digital I/O, or the control panel.|☐|
-|11|Ensure that the motor becomes operational and runs within the original speed range.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Test procedure</strong></th><th><strong>Approved</strong></th></tr>
+<tr><td>1</td><td>Power on the frequency converter.</td><td>☐</td></tr>
+<tr><td>2</td><td>Check that no safety faults are present.</td><td>☐</td></tr>
+<tr><td>3</td><td>Start the motor.</td><td>☐</td></tr>
+<tr><td>4</td><td>Remove the 24 V DC voltage supply to both STO input terminals using the safety device while the frequency converter drives the motor (that is, the mains supply is not interrupted).</td><td>☐</td></tr>
+<tr><td>5</td><td>Verify that the motor coasts.<br>It may take a long time for the motor to stop.</td><td>☐</td></tr>
+<tr><td rowspan="2">6</td><td>If a control panel is mounted, check if <strong>STO activated</strong> is shown on the control panel.</td><td rowspan="2">☐</td></tr>
+<tr><td>If the control panel is not mounted, check if <strong>STO activated</strong> is listed in the event log.</td></tr>
+<tr><td>7</td><td>If the STO feedback is used, verify that STO is activated by checking the state of the STO Feedback.</td><td>☐</td></tr>
+<tr><td>8</td><td>Reapply 24 V DC to STO inputs.</td><td>☐</td></tr>
+<tr><td>9</td><td>Ensure that the motor remains in the coasted state, and any connected relays remain activated.</td><td>☐</td></tr>
+<tr><td>10</td><td>Send a reset signal via fieldbus, digital I/O, or the control panel.</td><td>☐</td></tr>
+<tr><td>11</td><td>Ensure that the motor becomes operational and runs within the original speed range.</td><td>☐</td></tr>
+</table>
+</div>
 
 <span id="page-15"></span>
 
@@ -268,18 +275,21 @@ To perform a commissioning test:
 
 **Table 7: Commissioning Test in Automatic Restart Mode**
 
-|**Test procedure**||**Approved**|
-|---|---|---|
-|1|Power on the frequency converter.|☐|
-|2|Check that no safety faults are present.|☐|
-|3|Start the motor.|☐|
-|4|Remove the 24 V DC voltage supply to both STO input terminals using the safety device while the<br>frequency converter drives the motor (that is, the mains supply is not interrupted).|☐|
-|5|Verify that the motor coasts.<br>It may take a long time for the motor to stop.|☐|
-|6|If a control panel is mounted, check if**STO activated**is shown on the control panel.|☐|
-||If the control panel is not mounted, check if**STO activated**is listed in the event log.||
-|7|If the STO feedback is used, verify that STO is activated by checking the state of the STO Feedback.|☐|
-|8|Reapply 24 V DC to STO inputs.|☐|
-|9|Ensure that the motor becomes operational and runs within the original speed range.|☐|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Test procedure</strong></th><th><strong>Approved</strong></th></tr>
+<tr><td>1</td><td>Power on the frequency converter.</td><td>☐</td></tr>
+<tr><td>2</td><td>Check that no safety faults are present.</td><td>☐</td></tr>
+<tr><td>3</td><td>Start the motor.</td><td>☐</td></tr>
+<tr><td>4</td><td>Remove the 24 V DC voltage supply to both STO input terminals using the safety device while the frequency converter drives the motor (that is, the mains supply is not interrupted).</td><td>☐</td></tr>
+<tr><td>5</td><td>Verify that the motor coasts.<br>It may take a long time for the motor to stop.</td><td>☐</td></tr>
+<tr><td rowspan="2">6</td><td>If a control panel is mounted, check if <strong>STO activated</strong> is shown on the control panel.</td><td rowspan="2">☐</td></tr>
+<tr><td>If the control panel is not mounted, check if <strong>STO activated</strong> is listed in the event log.</td></tr>
+<tr><td>7</td><td>If the STO feedback is used, verify that STO is activated by checking the state of the STO Feedback.</td><td>☐</td></tr>
+<tr><td>8</td><td>Reapply 24 V DC to STO inputs.</td><td>☐</td></tr>
+<tr><td>9</td><td>Ensure that the motor becomes operational and runs within the original speed range.</td><td>☐</td></tr>
+</table>
+</div>
 
 ## 3.4 Operation and Maintenance
 
@@ -321,33 +331,36 @@ For STO cables (X31 and X32) with lengths above 30 m (98.4 ft) or cables which a
 
 **Table 8: Functional Safety Standards and Performance**
 
-|**Directive or Standard**||**Version**|
-|---|---|---|
-|**European Union directives**|Machinery Directive (2006/42/EC)|EN ISO 13849-1:2015, EN ISO 13849-2:2012|
-|||EN IEC 61800-5-2:2007|
-||EMC Directive (2014/30/EU)|EN IEC 61800-3:2018 – second environment|
-|||EN IEC 61326-3-1:2017|
-||Low Voltage Directive (2014/35/EU)|EN IEC 61800-5-1:2017|
-|**Safety standards**|Safety of Machinery|EN ISO 13849-1:2023, IEC 60204-1:2018|
-||Functional Safety|IEC 61508-1:2010, IEC 61508-2:2010,<br>EN IEC 61800-5-2:2017|
-|**Safety function**||EN IEC 61800-5-2:2017 Safe Torque<br>Off (STO)|
-|||IEC 60204-1:2018 Stop Category 0|
-|**Safety performance**|**EN ISO 13849-1:2023**||
-||Category|Cat 3|
-||Coverage of diagnostic (functional) test|>90% (Medium)|
-||Performance Level|Up to PL e|
-||Mean Time to Dangerous Failure|High (100 years per channel)|
-||**IEC 61508:2010**||
-||Safety Integrity Level|Up to SIL 3|
-||Probability of Dangerous Failure per Hour|PFH: < 8 FIT|
-||Probability of Dangerous Failure on De-<br>mand|PFD: < 5·10<sup>-4</sup>|
-||HFT|Hardware Fault Tolerance = 1|
-||Subsystem Classification|Type A|
-||Proof Test Interval T1|20 years|
-||Mission time TM|20 years|
-|Reaction time|Input to output response time|< 30 ms|
-||Internal fault reaction time of the drive|< 1 s|
-|Mode of operation|High demand, Low demand, and Continuous||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Directive or Standard</strong></th><th><strong>Version</strong></th></tr>
+<tr><td rowspan="5"><strong>European Union directives</strong></td><td rowspan="2">Machinery Directive (2006/42/EC)</td><td>EN ISO 13849-1:2015, EN ISO 13849-2:2012</td></tr>
+<tr><td>EN IEC 61800-5-2:2007</td></tr>
+<tr><td rowspan="2">EMC Directive (2014/30/EU)</td><td>EN IEC 61800-3:2018 – second environment</td></tr>
+<tr><td>EN IEC 61326-3-1:2017</td></tr>
+<tr><td>Low Voltage Directive (2014/35/EU)</td><td>EN IEC 61800-5-1:2017</td></tr>
+<tr><td rowspan="2"><strong>Safety standards</strong></td><td>Safety of Machinery</td><td>EN ISO 13849-1:2023, IEC 60204-1:2018</td></tr>
+<tr><td>Functional Safety</td><td>IEC 61508-1:2010, IEC 61508-2:2010,<br>EN IEC 61800-5-2:2017</td></tr>
+<tr><td rowspan="2" colspan="2"><strong>Safety function</strong></td><td>EN IEC 61800-5-2:2017 Safe Torque<br>Off (STO)</td></tr>
+<tr><td>IEC 60204-1:2018 Stop Category 0</td></tr>
+<tr><td rowspan="13"><strong>Safety performance</strong></td><td colspan="2"><strong>EN ISO 13849-1:2023</strong></td></tr>
+<tr><td>Category</td><td>Cat 3</td></tr>
+<tr><td>Coverage of diagnostic (functional) test</td><td>&gt;90% (Medium)</td></tr>
+<tr><td>Performance Level</td><td>Up to PL e</td></tr>
+<tr><td>Mean Time to Dangerous Failure</td><td>High (100 years per channel)</td></tr>
+<tr><td colspan="2"><strong>IEC 61508:2010</strong></td></tr>
+<tr><td>Safety Integrity Level</td><td>Up to SIL 3</td></tr>
+<tr><td>Probability of Dangerous Failure per Hour</td><td>PFH: &lt; 8 FIT</td></tr>
+<tr><td>Probability of Dangerous Failure on De-mand</td><td>PFD: &lt; 5·10<sup>-4</sup></td></tr>
+<tr><td>HFT</td><td>Hardware Fault Tolerance = 1</td></tr>
+<tr><td>Subsystem Classification</td><td>Type A</td></tr>
+<tr><td>Proof Test Interval T1</td><td>20 years</td></tr>
+<tr><td>Mission time TM</td><td>20 years</td></tr>
+<tr><td rowspan="2">Reaction time</td><td>Input to output response time</td><td>&lt; 30 ms</td></tr>
+<tr><td>Internal fault reaction time of the drive</td><td>&lt; 1 s</td></tr>
+<tr><td>Mode of operation</td><td colspan="2">High demand, Low demand, and Continuous</td></tr>
+</table>
+</div>
 
 ### 3.5.2 Technical Data
 
@@ -355,10 +368,13 @@ Control input and outputs are galvanically isolated from supply voltage (PELV) a
 
 **Table 9: 24 V Digital Input for STO Input**
 
-|**Function**|**Data**|
-|---|---|
-|Input type|Single-ended/floating|
-|Logic|PNP|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Input type</td><td>Single-ended/floating</td></tr>
+<tr><td>Logic</td><td>PNP</td></tr>
+</table>
+</div>
 
 <span id="page-17"></span>
 
@@ -366,51 +382,62 @@ iC7-Aqua and iC7-HVACR Functional Safety > Operating Guide > Functional Safety w
 
 **Table 9: 24 V Digital Input for STO Input -** (continued)
 
-|**Function**|**Data**|
-|---|---|
-|Voltage level|0–24 V DC|
-|Voltage level, logic 0 PNP|<5 V|
-|Voltage level, logic 1 PNP|>11 V|
-|Maximum voltage on input @ functional|30 V|
-|Maximum voltage on input @ safe state|60 V|
-|Input current|8 mA > Ic> 5 mA @ 24 V|
-|Equivalent input resistance|3 kΩ< Ri < 4.7 kΩ@ 24 V|
-|Isolation|Functional|
-|Reverse polarity protection|Yes|
-|Maximum input current off-state|0.1 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Voltage level</td><td>0–24 V DC</td></tr>
+<tr><td>Voltage level, logic 0 PNP</td><td>&lt;5 V</td></tr>
+<tr><td>Voltage level, logic 1 PNP</td><td>&gt;11 V</td></tr>
+<tr><td>Maximum voltage on input @ functional</td><td>30 V</td></tr>
+<tr><td>Maximum voltage on input @ safe state</td><td>60 V</td></tr>
+<tr><td>Input current</td><td>8 mA &gt; Ic &gt; 5 mA @ 24 V</td></tr>
+<tr><td>Equivalent input resistance</td><td>3 kΩ &lt; Ri &lt; 4.7 kΩ @ 24 V</td></tr>
+<tr><td>Isolation</td><td>Functional</td></tr>
+<tr><td>Reverse polarity protection</td><td>Yes</td></tr>
+<tr><td>Maximum input current off-state</td><td>0.1 mA</td></tr>
+</table>
+</div>
 
 **Table 10: 24 V Digital Outputs for STO Feedback**
 
-|**Function**|**Data**|
-|---|---|
-|Output type|Sink/source|
-|Voltage rating|24 V DC open collector/60 V maximum|
-|Current rating|50 mA|
-|Isolation|Functional|
-|Overload protection|Yes|
-|Reverse polarity protection|Yes|
-|ON state voltage|>17.4 V|
-|Off state leakage current|0.1 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Output type</td><td>Sink/source</td></tr>
+<tr><td>Voltage rating</td><td>24 V DC open collector/60 V maximum</td></tr>
+<tr><td>Current rating</td><td>50 mA</td></tr>
+<tr><td>Isolation</td><td>Functional</td></tr>
+<tr><td>Overload protection</td><td>Yes</td></tr>
+<tr><td>Reverse polarity protection</td><td>Yes</td></tr>
+<tr><td>ON state voltage</td><td>&gt;17.4 V</td></tr>
+<tr><td>Off state leakage current</td><td>0.1 mA</td></tr>
+</table>
+</div>
 
 **Table 11: Auxiliary Voltages**
 
-|**Function**||**Data**|
-|---|---|---|
-|24 V output, functional safety (X31, X32)|Output voltage|24 V ±15%|
-||Maximum load|100 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td rowspan="2">24 V output, functional safety (X31, X32)</td><td>Output voltage</td><td>24 V ±15%</td></tr>
+<tr><td>Maximum load</td><td>100 mA</td></tr>
+</table>
+</div>
 
 ### 3.5.3 Operating Conditions
 
 **Table 12: Operating Conditions for Functional Safety**
 
-|**Function**|**Data**|
-|---|---|
-|Operating temperature|According to the drive specifications.|
-|Storage temperature|-40 °C...+70 °C (-40 °F...+158 °F)|
-|Air humidity|According to the drive specifications (non-condensing).|
-|Operating altitude|According to the drive specifications.|
-|Environmental conditions|The product must be installed in an environment corresponding to<br>EN IEC 61800-5-1:2017 PD2 – non-condensing.|
-||For PD2 condensing environments, the product must be installed in IP54/NEMA 12 cabi-<br>net as per EN IEC 60529 AMD 2:2013, or equivalent.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Function</strong></th><th><strong>Data</strong></th></tr>
+<tr><td>Operating temperature</td><td>According to the drive specifications.</td></tr>
+<tr><td>Storage temperature</td><td>-40 °C...+70 °C (-40 °F...+158 °F)</td></tr>
+<tr><td>Air humidity</td><td>According to the drive specifications (non-condensing).</td></tr>
+<tr><td>Operating altitude</td><td>According to the drive specifications.</td></tr>
+<tr><td>Environmental conditions</td><td>The product must be installed in an environment corresponding to<br>EN IEC 61800-5-1:2017 PD2 – non-condensing.<br>For PD2 condensing environments, the product must be installed in IP54/NEMA 12 cabi-net as per EN IEC 60529 AMD 2:2013, or equivalent.</td></tr>
+</table>
+</div>
 
 <span id="page-18"></span>
 
@@ -420,12 +447,15 @@ Check the operating conditions for each drive from the product-specific design g
 
 **Table 13: Cable Sizing for Connectors X31, X32**
 
-|**Wire type**|**Cross-section [mm**<sup>**2**</sup>**(AWG)]**|**Stripping length [mm (in)]**|
-|---|---|---|
-|Solid|0.5–1.5 (24–16)|10 (0.4)|
-|Flexible|0.5–1.5 (24–16)|10 (0.4)|
-|Flexible with ferrule w/o plastic sleeve|0.5–1.5 (24–16)|10 (0.4)|
-|Flexible with ferrule w plastic sleeve|0.5 (24)|10 (0.4)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Wire type</strong></th><th><strong>Cross-section [mm<sup>2</sup> (AWG)]</strong></th><th><strong>Stripping length [mm (in)]</strong></th></tr>
+<tr><td>Solid</td><td>0.5–1.5 (24–16)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible</td><td>0.5–1.5 (24–16)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible with ferrule w/o plastic sleeve</td><td>0.5–1.5 (24–16)</td><td>10 (0.4)</td></tr>
+<tr><td>Flexible with ferrule w plastic sleeve</td><td>0.5 (24)</td><td>10 (0.4)</td></tr>
+</table>
+</div>
 
 <span id="page-19"></span>
 

@@ -86,17 +86,20 @@ The main window has 4 functional areas that are all visible at the same time:
 
 **Table 27: Keyboard Shortcuts**
 
-|**Button**|**Shortcut**|**Action**|
-|---|---|---|
-|New|[Ctrl]+[N]|Start a new, empty document.|
-|Open...|[Ctrl]+[O]|Open an existing YAML file.|
-|Save|[Ctrl]+[S]|Save the current file.|
-|Save as...|[Ctrl]+[Shift]+[S]|Save under a different name/location.|
-|Examples|[Ctrl]+[E]|Open the_Examples_browser dialog.|
-|Export to binary...|[Ctrl]+[B]|Validate the YAML and write the binary .bsf file.|
-|Copy output|[Ctrl]+[Shift]+[C]|Copy the output panel contents to the clipboard.|
-|Clear output|[Ctrl]+[X]|Clear the output panel.|
-|About|[F1]|Open the_About_dialog.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Button</strong></th><th><strong>Shortcut</strong></th><th><strong>Action</strong></th></tr>
+<tr><td>New</td><td>[Ctrl]+[N]</td><td>Start a new, empty document.</td></tr>
+<tr><td>Open...</td><td>[Ctrl]+[O]</td><td>Open an existing YAML file.</td></tr>
+<tr><td>Save</td><td>[Ctrl]+[S]</td><td>Save the current file.</td></tr>
+<tr><td>Save as...</td><td>[Ctrl]+[Shift]+[S]</td><td>Save under a different name/location.</td></tr>
+<tr><td>Examples</td><td>[Ctrl]+[E]</td><td>Open the Examples browser dialog.</td></tr>
+<tr><td>Export to binary...</td><td>[Ctrl]+[B]</td><td>Validate the YAML and write the binary .bsf file.</td></tr>
+<tr><td>Copy output</td><td>[Ctrl]+[Shift]+[C]</td><td>Copy the output panel contents to the clipboard.</td></tr>
+<tr><td>Clear output</td><td>[Ctrl]+[X]</td><td>Clear the output panel.</td></tr>
+<tr><td>About</td><td>[F1]</td><td>Open the About dialog.</td></tr>
+</table>
+</div>
 
 ### 12.2.3 YAML Editor
 
@@ -120,12 +123,15 @@ The colors used by the editor are the same in all YAML examples throughout the m
 
 **Table 28: Explanation of Syntax Colors**
 
-|**Token**|**Appearance**|
-|---|---|
-|Keys (field names)|_paramDefaultAccess:_(dark blue color)|
-|String/identifier values|_Operator_(purple color)|
-|Numbers|_12_(light blue color)|
-|Comments|_# a comment_(green color)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Token</strong></th><th><strong>Appearance</strong></th></tr>
+<tr><td>Keys (field names)</td><td>paramDefaultAccess: (dark blue color)</td></tr>
+<tr><td>String/identifier values</td><td>Operator (purple color)</td></tr>
+<tr><td>Numbers</td><td>12 (light blue color)</td></tr>
+<tr><td>Comments</td><td># a comment (green color)</td></tr>
+</table>
+</div>
 
 #### Editor features
 
@@ -209,10 +215,12 @@ A security configuration is a single YAML document. It has 1 top-level key:
 
 **Table 29: Security Configuration**
 
-|**Field**|**Type**|**Cardinality**|**Description**|
-|---|---|---|---|
-|_accounts_|list of Account|mandatory, 1|Add accounts defined in this configuration. The list must start with the|
-||||_Anonymous_account.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Type</strong></th><th><strong>Cardinality</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>accounts</td><td>list of Account</td><td>mandatory, 1</td><td>Add accounts defined in this configuration. The list must start with the Anonymous account.</td></tr>
+</table>
+</div>
 
 <span id="page-221"></span>
 
@@ -222,13 +230,16 @@ A security configuration is a single YAML document. It has 1 top-level key:
 
 **Table 30: Account, Top-level Fields**
 
-|**Field**|**Type**|**Cardinality**|**Description**|
-|---|---|---|---|
-|_name_|string|mandatory, 1|Account name. Maximum 16 ASCII characters; no whitespace or control<br>characters. Must be unique.|
-|_id_|integer 1–15|mandatory, 1|Account ID. Must be unique. Id 1 is reserved for_Anonymous_.|
-|_password_|Password block|conditional, 0–1|Required for authenticated accounts. Do not define any password for<br>_Anonymous_accounts.|
-|_permissions_|Permissions block|conditional, 0–1|Defines parameter access. Required unless the account uses<br>_VLT.USER.COPY_ACCESSRIGHT_FROM.<other>_.|
-|_credentialNames_|list of string|optional, 0–1|Capabilities granted to the account. See12.3.4<br>Credentials<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Type</strong></th><th><strong>Cardinality</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>name</td><td>string</td><td>mandatory, 1</td><td>Account name. Maximum 16 ASCII characters; no whitespace or control characters. Must be unique.</td></tr>
+<tr><td>id</td><td>integer 1–15</td><td>mandatory, 1</td><td>Account ID. Must be unique. Id 1 is reserved for Anonymous.</td></tr>
+<tr><td>password</td><td>Password block</td><td>conditional, 0–1</td><td>Required for authenticated accounts. Do not define any password for Anonymous accounts.</td></tr>
+<tr><td>permissions</td><td>Permissions block</td><td>conditional, 0–1</td><td>Defines parameter access. Required unless the account uses VLT.USER.COPY_ACCESSRIGHT_FROM.&lt;other&gt;.</td></tr>
+<tr><td>credentialNames</td><td>list of string</td><td>optional, 0–1</td><td>Capabilities granted to the account. See 12.3.4 Credentials.</td></tr>
+</table>
+</div>
 
 NOTE: Comments start with # and may appear on their own line or at the end of a line. The tool ignores comments.
 
@@ -244,14 +255,16 @@ The tool recognizes 5 _Anonymous_ account names. The name selects the channel th
 
 **Table 31: Overview of the Reserved Anonymous Accounts**
 
-|**Field**|**Type**|**Cardinality**|**Description**|
-|---|---|---|---|
-|_Anonymous_|Account|mandatory, 1|Default rules when no channel-specific anonymous account applies.<br>Must use_id:1_.|
-|_Anonymous_RS48_|Account|optional, 0–1|Applies to the FC (RS-485) port.|
-|_5_||||
-|_Anonymous_USB_|Account|optional, 0–1|Applies to the USB port.|
-|_Anonymous_LCP_|Account|optional, 0–1|Applies to the LCP port.|
-|_Anonymous_Eth_|Account|optional, 0–1|Applies to the Transparent Socket Channel (Ethernet).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Type</strong></th><th><strong>Cardinality</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Anonymous</td><td>Account</td><td>mandatory, 1</td><td>Default rules when no channel-specific anonymous account applies. Must use id:1.</td></tr>
+<tr><td>Anonymous_RS48 5</td><td>Account</td><td>optional, 0–1</td><td>Applies to the FC (RS-485) port.</td></tr>
+<tr><td>Anonymous_USB</td><td>Account</td><td>optional, 0–1</td><td>Applies to the USB port.</td></tr>
+<tr><td>Anonymous_LCP</td><td>Account</td><td>optional, 0–1</td><td>Applies to the LCP port.</td></tr>
+<tr><td>Anonymous_Eth</td><td>Account</td><td>optional, 0–1</td><td>Applies to the Transparent Socket Channel (Ethernet).</td></tr>
+</table>
+</div>
 
 ##### Rules:
 
@@ -273,14 +286,16 @@ Any account not being 1 of the 5 anonymous accounts is an authenticated account.
 
 **Table 32: Overview of Authenticated Accounts**
 
-|**Field**|**Type**|**Cardinality**|**Description**|
-|---|---|---|---|
-|_name_|string|mandatory, 1|Maximum 16 ASCII characters; no whitespace.|
-|_id_|integer 2–15|mandatory, 1|Unique within the file.|
-|_password_|Password block|mandatory, 1|See12.3.3<br>Passwords<br>.|
-|_permissions_|Permissions block|conditional, 0–1|Required unless_credentialNames_contains a|
-||||_VLT.USER.COPY_ACCESSRIGHTS_FROM.*_entry.|
-|_credentialNames_|list of string|optional, 0–1|See12.3.4<br>Credentials<br>.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Type</strong></th><th><strong>Cardinality</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>name</td><td>string</td><td>mandatory, 1</td><td>Maximum 16 ASCII characters; no whitespace.</td></tr>
+<tr><td>id</td><td>integer 2–15</td><td>mandatory, 1</td><td>Unique within the file.</td></tr>
+<tr><td>password</td><td>Password block</td><td>mandatory, 1</td><td>See 12.3.3 Passwords.</td></tr>
+<tr><td>permissions</td><td>Permissions block</td><td>conditional, 0–1</td><td>Required unless credentialNames contains a VLT.USER.COPY_ACCESSRIGHTS_FROM.*entry.</td></tr>
+<tr><td>credentialNames</td><td>list of string</td><td>optional, 0–1</td><td>See 12.3.4 Credentials.</td></tr>
+</table>
+</div>
 
 <span id="page-223"></span>
 
@@ -294,21 +309,25 @@ The permission blocks define which drive parameters the account may read or writ
 
 **Table 33: Types of Access Levels**
 
-|**Field**|**Type**|**Cardinality**|**Description**|
-|---|---|---|---|
-|_NA_|access level|–|No access.|
-|_R_|access level|–|Read only.|
-|_RW_|access level|–|Read/Write.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Type</strong></th><th><strong>Cardinality</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>NA</td><td>access level</td><td>–</td><td>No access.</td></tr>
+<tr><td>R</td><td>access level</td><td>–</td><td>Read only.</td></tr>
+<tr><td>RW</td><td>access level</td><td>–</td><td>Read/Write.</td></tr>
+</table>
+</div>
 
 **Table 34: Content of Permission Blocks**
 
-|**Field**|**Type**|**Cardinality**|**Description**|
-|---|---|---|---|
-|_paramDefaultAc-_|NA | R | RW|mandatory, 1|Fallback access level for every parameter that is not overridden. There is|
-|_cess_|||no implicit default. This field must be stated.|
-|_paramRanges_|list of range→ac-<br>cess|optional, 0–1|Overrides for a range of parameter numbers. Entries use the form<br>_<from>...<to>: <access>_.|
-|_singleParams_|list of parmID→|optional, 0–1|Overrides for individual parameter numbers. Entries use the form|
-||access||_<paramId>: <aacess>_.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Type</strong></th><th><strong>Cardinality</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>paramDefaultAc-cess</td><td>NA | R | RW</td><td>mandatory, 1</td><td>Fallback access level for every parameter that is not overridden. There is no implicit default. This field must be stated.</td></tr>
+<tr><td>paramRanges</td><td>list of range → ac-cess</td><td>optional, 0–1</td><td>Overrides for a range of parameter numbers. Entries use the form &lt;from&gt;...&lt;to&gt;: &lt;access&gt;.</td></tr>
+<tr><td>singleParams</td><td>list of parmID → access</td><td>optional, 0–1</td><td>Overrides for individual parameter numbers. Entries use the form &lt;paramId&gt;: &lt;aacess&gt;.</td></tr>
+</table>
+</div>
 
 Each _paramRanges_ entry and each _singleParams_ entry is a 1-line mapping. Any number of them may appear inside their list.
 
@@ -350,10 +369,13 @@ Rules for the copy directive:
 
 **Table 35: Password Block for Authenticated Accounts**
 
-|**Field**|**Type**|**Cardinality**|**Description**|
-|---|---|---|---|
-|_value_|string|mandatory, 1|The password has 6–16 characters. Allowed characters are:<br>l<br>ASCII letters<br>l<br>capital letters (note that the tool is case-sensitive)<br>l<br>digits<br>l<br>!#%&=￿<>@$+-<br>Stored plain text in YAML, hashed in the BSF.|
-|_isChangeable_|boolean|mandatory, 1|_true:_the end user is allowed to change the password on the drive via the<br>LCP.<br>_false:_the password is fixed until a new configuration is deployed.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Type</strong></th><th><strong>Cardinality</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>value</td><td>string</td><td>mandatory, 1</td><td>The password has 6–16 characters. Allowed characters are:<br>• ASCII letters<br>• capital letters (note that the tool is case-sensitive)<br>• digits<br>• !#%&amp;=￿&lt;&gt;@$+-<br>Stored plain text in YAML, hashed in the BSF.</td></tr>
+<tr><td>isChangeable</td><td>boolean</td><td>mandatory, 1</td><td>true: the end user is allowed to change the password on the drive via the LCP.<br>false: the password is fixed until a new configuration is deployed.</td></tr>
+</table>
+</div>
 
 ![](_img/p0225-04.png){width=364px}
 
@@ -377,10 +399,12 @@ A credential is a named capability granted to an account via the _credentialName
 
 **Table 36: Overview of credentialNames**
 
-|**Field**|**Type**|**Cardinality**|**Description**|
-|---|---|---|---|
-|_credentialNames_|list of string|optional, 0–1|Each entry is either 1 of the supported credentials (seeTable<br>37<br>) or a sin-|
-||||gle_VLT.USER.COPY_ACCESSRIGHT_FROM.<Accountname>_directive.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Type</strong></th><th><strong>Cardinality</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>credentialNames</td><td>list of string</td><td>optional, 0–1</td><td>Each entry is either 1 of the supported credentials (see Table 37) or a sin-gle VLT.USER.COPY_ACCESSRIGHT_FROM.&lt;Accountname&gt;directive.</td></tr>
+</table>
+</div>
 
 ![](_img/p0225-17.png){width=356px}
 
@@ -390,15 +414,18 @@ A credential is a named capability granted to an account via the _credentialName
 
 **Table 37: Supported Credentials**
 
-|**Field**|**Type**|**Cardinality**|**Description**|
-|---|---|---|---|
-|_VLT.ALLOW.UPDAT_<br>_E_FIRMWARE_|capability|0–1 per account|The account can put the drive into boot mode to update the firmware.|
-|_VLT.ALLOW.UPDAT_<br>_E_SECURITY_CONF_<br>_IGURATION_|capability|0–1 per account|The account can upload a new security configuration when 1 is already<br>present.|
-|_VLT.ALLOW.CLEAR_<br>__LICENSE_|capability|0–1 per account|The account can clear licensed software features.|
-|_VLT.ALLOW.START_<br>_UP_WIZARD_|capability|0–1 per account|The account can rerun the Smart Setup Wizard.|
-|_VLT.SERVICE_COD_<br>_ES.TESTING_|capability|0–1 per account|Testing the service codes in parameter14-29 Service Code.|
-|_VLT.SERVICE_COD_<br>_ES.USER_|capability|0–1 per account|Customer/user service codes in parameter14-29 Service Code.|
-|_VLT.SERVICE_COD_<br>_ES.DANFOSS_SERV_<br>_ICE_|capability|0–1 per account|Both customer and Danfoss service codes in parameter14-29 Service<br>Code.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Field</strong></th><th><strong>Type</strong></th><th><strong>Cardinality</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>VLT.ALLOW.UPDAT E_FIRMWARE</td><td>capability</td><td>0–1 per account</td><td>The account can put the drive into boot mode to update the firmware.</td></tr>
+<tr><td>VLT.ALLOW.UPDAT E_SECURITY_CONF IGURATION</td><td>capability</td><td>0–1 per account</td><td>The account can upload a new security configuration when 1 is already present.</td></tr>
+<tr><td>VLT.ALLOW.CLEAR _LICENSE</td><td>capability</td><td>0–1 per account</td><td>The account can clear licensed software features.</td></tr>
+<tr><td>VLT.ALLOW.START UP_WIZARD</td><td>capability</td><td>0–1 per account</td><td>The account can rerun the Smart Setup Wizard.</td></tr>
+<tr><td>VLT.SERVICE_COD ES.TESTING</td><td>capability</td><td>0–1 per account</td><td>Testing the service codes in parameter 14-29 Service Code.</td></tr>
+<tr><td>VLT.SERVICE_COD ES.USER</td><td>capability</td><td>0–1 per account</td><td>Customer/user service codes in parameter 14-29 Service Code.</td></tr>
+<tr><td>VLT.SERVICE_COD ES.DANFOSS_SERV ICE</td><td>capability</td><td>0–1 per account</td><td>Both customer and Danfoss service codes in parameter 14-29 Service Code.</td></tr>
+</table>
+</div>
 
 ##### Copy-access-rights directive
 
@@ -535,23 +562,26 @@ NOTE: It is possible to do a bulk update.
 
 **Table 39: Shortcuts**
 
-|**Shortcut**|**Action**|
-|---|---|
-|[Ctrl]+[N]|New file.|
-|[Ctrl]+[O]|Open file.|
-|[Ctrl]+[S]|Save|
-|[Ctrl]+[Shift]+[S]|Save as...|
-|[Ctrl]+[E]|Open Examples browser.|
-|[Ctrl]+[B]|Export to binary (BSF).|
-|[Ctrl]+[F]|Find in editor.|
-|[Ctrl]+[Z]|Undo|
-|[Ctrl]+[Y]|Redo|
-|[Ctrl]+[Shift]+[C]|Copy output panel contents.|
-|[Ctrl]+[X]|Clear output panel.|
-|[Ctrl]+[+]/[Ctrl]+[-]|Zoom editor in/out.|
-|[Ctrl]+mouse wheel|Zoom editor in/out.|
-|[Ctrl]+[0]|Reset editor zoom.|
-|[F1]|About dialog.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Shortcut</strong></th><th><strong>Action</strong></th></tr>
+<tr><td>[Ctrl]+[N]</td><td>New file.</td></tr>
+<tr><td>[Ctrl]+[O]</td><td>Open file.</td></tr>
+<tr><td>[Ctrl]+[S]</td><td>Save</td></tr>
+<tr><td>[Ctrl]+[Shift]+[S]</td><td>Save as...</td></tr>
+<tr><td>[Ctrl]+[E]</td><td>Open Examples browser.</td></tr>
+<tr><td>[Ctrl]+[B]</td><td>Export to binary (BSF).</td></tr>
+<tr><td>[Ctrl]+[F]</td><td>Find in editor.</td></tr>
+<tr><td>[Ctrl]+[Z]</td><td>Undo</td></tr>
+<tr><td>[Ctrl]+[Y]</td><td>Redo</td></tr>
+<tr><td>[Ctrl]+[Shift]+[C]</td><td>Copy output panel contents.</td></tr>
+<tr><td>[Ctrl]+[X]</td><td>Clear output panel.</td></tr>
+<tr><td>[Ctrl]+[+]/[Ctrl]+[-]</td><td>Zoom editor in/out.</td></tr>
+<tr><td>[Ctrl]+mouse wheel</td><td>Zoom editor in/out.</td></tr>
+<tr><td>[Ctrl]+[0]</td><td>Reset editor zoom.</td></tr>
+<tr><td>[F1]</td><td>About dialog.</td></tr>
+</table>
+</div>
 
 ### 12.5.2 Troubleshooting of Security Administration Tool
 

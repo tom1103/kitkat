@@ -26,10 +26,13 @@ Enter the nominal motor power in kW according to the motor nameplate data. The d
 
 ### 1-21 Motor Power [HP]
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.09 - 500.00 hp|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.09 - 500.00 hp</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter cannot be adjusted while the motor is running.
 
@@ -41,10 +44,13 @@ Enter the nominal motor power in hp according to the motor nameplate data. The d
 
 ### 1-22 Motor Voltage
 
-|**Default value:**|Size related|**Parameter type:**|Range, 10 - 1000 V|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 10 - 1000 V</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 |**NOTE:Setting this parameter sets the following parameters to their default settings:**||
 |---|---|
@@ -70,10 +76,13 @@ Enter the nominal motor voltage according to the motor nameplate data. The defau
 
 ### 1-23 Motor Frequency
 
-|**Default value:**|Size related|**Parameter type:**|Range, 5 - 1000 Hz|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|0|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 5 - 1000 Hz</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter cannot be adjusted while the motor is running.
 
@@ -81,10 +90,13 @@ Select the motor frequency value from the motor nameplate data. For 87 Hz operat
 
 ### 1-24 Motor Current
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.10 - 10000.00 A|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-2|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.10 - 10000.00 A</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 <span id="page-86"></span>
 
@@ -122,10 +134,13 @@ Enter the nominal motor current value from the motor nameplate data. The data is
 
 ### 1-25 Motor Nominal Speed
 
-|**Default value:**|Size related|**Parameter type:**|Range, 100 - 60000 RPM|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|67|
-|**Data type:**|Uint16|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 100 - 60000 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter cannot be adjusted while the motor is running.
 
@@ -135,10 +150,13 @@ Enter the nominal motor speed value from the motor nameplate data. The data is u
 
 ### 1-26 Motor Cont. Rated Torque
 
-|**Default value:**|Size related|**Parameter type:**|Range, 0.1 - 10000.0 Nm|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|-1|
-|**Data type:**|Uint32|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>Size related</td><td><strong>Parameter type:</strong></td><td>Range, 0.1 - 10000.0 Nm</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **NOTE:** Changing this parameter sets certain other parameters to their default settings.
 
@@ -148,10 +166,13 @@ Enter the value from the motor nameplate data. The default value corresponds to 
 
 ### 1-28 Motor Rotation Check
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index.**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index.</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **WARNING**
 
@@ -165,19 +186,25 @@ l Remove mains power before disconnecting motor phase cables.
 
 Following installation and connection of the motor, this function allows the correct motor rotation direction to be verified. Enabling this function overrides any bus commands or digital inputs, except external interlock and STO (if Included).
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off|Motor rotation check is not active.|
-|[1]|Enabled|Motor rotation check is enabled.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td>Motor rotation check is not active.</td></tr>
+<tr><td>[1]</td><td>Enabled</td><td>Motor rotation check is enabled.</td></tr>
+</table>
+</div>
 
 ![](../../_img/p0087-11.png){width=362px}
 
 ### 1-29 Automatic Motor Adaptation (AMA)
 
-|**Default value:**|[0] Off|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|All setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|False|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Off</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index.</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
+</table>
+</div>
 
 **NOTE:** This parameter cannot be adjusted while the motor is running.
 
@@ -187,16 +214,16 @@ The AMA function optimizes dynamic motor performance by automatically optimizing
 
 <span id="page-88"></span>
 
-|**Option**|**Name**|**Description**|
-|---|---|---|
-|[0]*|Off||
-|[1]|Enable complete AMA|Performs<br>l<br>AMA of the stator resistance Rs<br>l<br>The rotor resistance Rr|
-|||l<br>The stator leakage reactance X1|
-|||l<br>The rotor leakage reactance X2, and<br>l<br>The main reactance Xh<br>Do**not**select this option if an LC filter is used between the drive<br>and the motor. For best performance, it is recommended to obtain<br>the advanced motor data from the motor manufacturer to enter<br>into parameter1-31 Rotor Resistance (Rr)through parameter1-36<br>Iron Loss Resistance (Rfe). Complete AMA cannot be performed on<br>permanent magnet motors.|
-|[2]|Enable Reduced AMA|Performs a reduced AMA of the stator resistance Rsin the system<br>only. This option is available for standard asynchronous motors<br>and non-salient PM motors. Select this option if an LC filter is<br>installed between the drive and the motor.|
-|[3]|Enable reduced AMA II|Performs AMA of the stator resistance Rs, the rotor resistance Rr,<br>the stator leakage reactance X1, the rotor leakage reactance X21,<br>and the main reactance Xh.|
-|[4]|Enable reduced AMA II|Performs a reduced AMA of the stator resistance Rsin the system<br>only. Select this option if an LC filter is used between the drive and<br>the motor. The AMA II is a variant of AMA, based on the principles<br>of the torque calibration. It is recommended for special motors<br>(for example S3) and high-power motors.|
-|**NOTE:**|||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Off</td><td></td></tr>
+<tr><td>[1]</td><td>Enable complete AMA</td><td>Performs<br>• AMA of the stator resistance Rs<br>• The rotor resistance Rr<br>• The stator leakage reactance X1<br>• The rotor leakage reactance X2 , and<br>• The main reactance Xh<br>Do <strong>not</strong> select this option if an LC filter is used between the drive and the motor. For best performance, it is recommended to obtain the advanced motor data from the motor manufacturer to enter into parameter 1-31 Rotor Resistance (Rr) through parameter 1-36 Iron Loss Resistance (Rfe). Complete AMA cannot be performed on permanent magnet motors.</td></tr>
+<tr><td>[2]</td><td>Enable Reduced AMA</td><td>Performs a reduced AMA of the stator resistance Rs in the system only. This option is available for standard asynchronous motors and non-salient PM motors. Select this option if an LC filter is installed between the drive and the motor.</td></tr>
+<tr><td>[3]</td><td>Enable reduced AMA II</td><td>Performs AMA of the stator resistance Rs, the rotor resistance Rr, the stator leakage reactance X1, the rotor leakage reactance X21, and the main reactance X h.</td></tr>
+<tr><td>[4]</td><td>Enable reduced AMA II</td><td>Performs a reduced AMA of the stator resistance Rs in the system only. Select this option if an LC filter is used between the drive and the motor. The AMA II is a variant of AMA, based on the principles of the torque calibration. It is recommended for special motors (for example S3) and high-power motors.</td></tr>
+</table>
+</div>
 
 - For the best adaptation of the drive, run AMA on a cold motor. l AMA cannot be performed while the motor is running.
 

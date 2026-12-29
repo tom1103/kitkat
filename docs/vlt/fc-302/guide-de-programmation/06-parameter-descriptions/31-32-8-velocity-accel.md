@@ -2,33 +2,47 @@
 
 ### 32-80 Maximum Velocity (Encoder)
 
-|**Default value:**|1500 RPM|**Parameter type:**|Range, 1 - 100000 RPM|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|67|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1500 RPM</td><td><strong>Parameter type:</strong></td><td>Range, 1 - 100000 RPM</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>67</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter defines the maximum velocity in RPM during motion control.
 
 ### 32-81 Shortest Ramp
 
-|**Default value:**|1 s|**Parameter type:**|Range, 0.001 - 3600 s|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|0|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>1 s</td><td><strong>Parameter type:</strong></td><td>Range, 0.001 - 3600 s</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
 
 This parameter defines the quick-stop ramp time from the maximum allowed velocity to 0 for motion control.
 
 ### 32-82 Ramp Type
 
-|**Default value:**|[0] Linear|**Parameter type:**|Option|
-|---|---|---|---|
-|**Setup:**|2 setups|**Conversion index:**|–|
-|**Data type:**|Uint8|**Change during operation:**|True|
-|**Option**|**Name**|**Description**||
-|[0]*|Linear|||
-|[1]|S-ramp const jerk|||
-|[2]|S-ramp const time|||
-|[4]|Linear anti-sway|NOTE:This option is only av<br>version 48.96 and newer.|ailable in FC 302 with IMC software|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Default value:</strong></td><td>[0] Linear</td><td><strong>Parameter type:</strong></td><td>Option</td></tr>
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>
+
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>[0]*</td><td>Linear</td><td></td></tr>
+<tr><td>[1]</td><td>S-ramp const jerk</td><td></td></tr>
+<tr><td>[2]</td><td>S-ramp const time</td><td></td></tr>
+<tr><td>[4]</td><td>Linear anti-sway</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.96 and newer.</td></tr>
+</table>
+</div>
 
 <span id="page-649"></span>
 
@@ -61,6 +75,9 @@ This parameter defines the quick-stop ramp time from the maximum allowed velocit
 
 <span id="page-650"></span>
 
-|**Setup:**|2 setups|**Conversion index:**|-3|
-|---|---|---|---|
-|**Data type:**|Uint32|**Change during operation:**|True|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
+<tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
+</table>
+</div>

@@ -6,68 +6,74 @@ The following table shows the capabilities of the iC7-Automation, using the term
 
 **Table 12: Component Security Level Capability**
 
-|**ID**|**Component requirement**|**Capability**|**Comment**|
-|---|---|---|---|
-|CR 1.1|Human user identification and authentication|SL-C 2||
-|CR 1.2|Software process and device identification and au-<br>thentication|SL-C 4||
-|CR 1.3|Account management|SL-C 4||
-|CR 1.4|Identifier management|SL-C 4||
-|CR 1.5|Authenticator management|SL-C 2||
-|CR 1.6|Wireless access management|N/A|The product supports no wireless com-<br>munication.|
-|CR 1.7|Strength of the password-based authentication|SL-C 2||
-|CR 1.8|Public key infrastructure certificates|SL-C 4||
-|CR 1.9|Strength of public key authentication|SL-C 4||
-|CR 1.10|Authenticator feedback|SL-C 4||
-|CR 1.11|Unsuccessful login attempts|SL-C 4||
-|CR 1.12|System use notification|SL-C 4||
-|CR 1.13|Access via untrusted networks|N/A|The product should not be connected<br>to untrusted networks.|
-|CR 1.14|Strength of symmetric key-based authentication|N/A|The product does not support symmet-<br>ric key-based authentication.|
-|CR 2.1|Authorization enforcement|SL-C 3||
-|CR 2.2|Wireless use control|N/A|The product supports no wireless com-<br>munication.|
-|CR/EDR 2.4|Mobile Code|N/A|The product only supports loading soft-<br>ware that is signed by Danfoss.|
-|CR 2.5|Session lock|N/A|Sessions can only be terminated (see CR<br>2.6), or users can log out.|
-|CR 2.6|Remote session termination|SL-C 4||
-|CR 2.7|Concurrent session control|SL-C 4||
-|CR 2.8|Auditable events|SL-C 4|Audit logging is supported with an ex-<br>ternal Syslog server, see section 4.6 Au-<br>dit Logging Using Syslog<br>.|
-|CR 2.9|Audit storage capacity|SL-C 4|Audit logging is supported with an ex-<br>ternal Syslog server, see section 4.6 Au-<br>dit Logging Using Syslog<br>.|
-|CR 2.10|Response to audit processing failures|SL-C 4||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Component requirement</strong></th><th><strong>Capability</strong></th><th><strong>Comment</strong></th></tr>
+<tr><td>CR 1.1</td><td>Human user identification and authentication</td><td>SL-C 2</td><td></td></tr>
+<tr><td>CR 1.2</td><td>Software process and device identification and au-thentication</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 1.3</td><td>Account management</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 1.4</td><td>Identifier management</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 1.5</td><td>Authenticator management</td><td>SL-C 2</td><td></td></tr>
+<tr><td>CR 1.6</td><td>Wireless access management</td><td>N/A</td><td>The product supports no wireless com-munication.</td></tr>
+<tr><td>CR 1.7</td><td>Strength of the password-based authentication</td><td>SL-C 2</td><td></td></tr>
+<tr><td>CR 1.8</td><td>Public key infrastructure certificates</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 1.9</td><td>Strength of public key authentication</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 1.10</td><td>Authenticator feedback</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 1.11</td><td>Unsuccessful login attempts</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 1.12</td><td>System use notification</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 1.13</td><td>Access via untrusted networks</td><td>N/A</td><td>The product should not be connected to untrusted networks.</td></tr>
+<tr><td>CR 1.14</td><td>Strength of symmetric key-based authentication</td><td>N/A</td><td>The product does not support symmet-ric key-based authentication.</td></tr>
+<tr><td>CR 2.1</td><td>Authorization enforcement</td><td>SL-C 3</td><td></td></tr>
+<tr><td>CR 2.2</td><td>Wireless use control</td><td>N/A</td><td>The product supports no wireless com-munication.</td></tr>
+<tr><td>CR/EDR 2.4</td><td>Mobile Code</td><td>N/A</td><td>The product only supports loading soft-ware that is signed by Danfoss.</td></tr>
+<tr><td>CR 2.5</td><td>Session lock</td><td>N/A</td><td>Sessions can only be terminated (see CR 2.6), or users can log out.</td></tr>
+<tr><td>CR 2.6</td><td>Remote session termination</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 2.7</td><td>Concurrent session control</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 2.8</td><td>Auditable events</td><td>SL-C 4</td><td>Audit logging is supported with an ex-ternal Syslog server, see section 4.6 Au-dit Logging Using Syslog.</td></tr>
+<tr><td>CR 2.9</td><td>Audit storage capacity</td><td>SL-C 4</td><td>Audit logging is supported with an ex-ternal Syslog server, see section 4.6 Au-dit Logging Using Syslog.</td></tr>
+<tr><td>CR 2.10</td><td>Response to audit processing failures</td><td>SL-C 4</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-76"></span>
 
 **Table 12: Component Security Level Capability -** (continued)
 
-|**ID**|**Component requirement**|**Capability**|**Comment**|
-|---|---|---|---|
-|CR 2.11|Timestamps|SL-C 3||
-|CR 2.12|Non-repudiation|SL-C 4||
-|CR/EDR 2.13|Use of physical diagnostics and test interfaces|SL-C 4||
-|CR 3.1|Communication integrity|SL-C 4||
-|CR/EDR 3.2|Protection from malicious code|SL-C 4||
-|CR 3.3|Security functionality verification|SL-C 4||
-|CR 3.4|Software information integrity|SL-C 2||
-|CR 3.5|Input validation|SL-C 4||
-|CR 3.6|Deterministic output|SL-C 4||
-|CR 3.7|Error handling|SL-C 4||
-|CR 3.8|Session integrity|SL-C 4||
-|CR 3.9|Protection of audit information|SL-C 4|Audit logging is supported with an ex-<br>ternal Syslog server, see section 4.6 Au-<br>dit Logging Using Syslog<br>.|
-|CR/EDR 3.10|Support for updates|SL-C 4||
-|CR/EDR 3.11|Physical tamper resistance and detection|SL-C 2||
-|CR/EDR 3.12|Provisioning product supplier roots of trust|SL-C 4||
-|CR/EDR 3.13|Provisioning asset owner root of trust|SL-C 4||
-|CR/EDR 3.14|Integrity of the boot process|SL-C 4||
-|CR 4.1|Information confidentiality|SL-C 4||
-|CR 4.2|Information persistence|SL-C 4||
-|CR 4.3|Use of cryptography|SL-C 4||
-|CR 5.1|Network segmentation|SL-C 4||
-|CR 6.1|Audit log accessibility|SL-C 4||
-|CR 6.2|Continuous monitoring|SL-C 4||
-|CR 7.1|Denial of service protection|SL-C 4||
-|CR 7.2|Resource management|SL-C 4||
-|CR 7.3|Control system backup|SL-C 4||
-|CR 7.4|Control system recovery and reconstitution|SL-C 4||
-|CR 7.6|Network and security configuration settings|SL-C 4||
-|CR 7.7|Least Functionality|SL-C 4||
-|CR 7.8|Control system component inventory|SL-C 4||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>ID</strong></th><th><strong>Component requirement</strong></th><th><strong>Capability</strong></th><th><strong>Comment</strong></th></tr>
+<tr><td>CR 2.11</td><td>Timestamps</td><td>SL-C 3</td><td></td></tr>
+<tr><td>CR 2.12</td><td>Non-repudiation</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR/EDR 2.13</td><td>Use of physical diagnostics and test interfaces</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 3.1</td><td>Communication integrity</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR/EDR 3.2</td><td>Protection from malicious code</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 3.3</td><td>Security functionality verification</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 3.4</td><td>Software information integrity</td><td>SL-C 2</td><td></td></tr>
+<tr><td>CR 3.5</td><td>Input validation</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 3.6</td><td>Deterministic output</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 3.7</td><td>Error handling</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 3.8</td><td>Session integrity</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 3.9</td><td>Protection of audit information</td><td>SL-C 4</td><td>Audit logging is supported with an ex-ternal Syslog server, see section 4.6 Au-dit Logging Using Syslog.</td></tr>
+<tr><td>CR/EDR 3.10</td><td>Support for updates</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR/EDR 3.11</td><td>Physical tamper resistance and detection</td><td>SL-C 2</td><td></td></tr>
+<tr><td>CR/EDR 3.12</td><td>Provisioning product supplier roots of trust</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR/EDR 3.13</td><td>Provisioning asset owner root of trust</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR/EDR 3.14</td><td>Integrity of the boot process</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 4.1</td><td>Information confidentiality</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 4.2</td><td>Information persistence</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 4.3</td><td>Use of cryptography</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 5.1</td><td>Network segmentation</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 6.1</td><td>Audit log accessibility</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 6.2</td><td>Continuous monitoring</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 7.1</td><td>Denial of service protection</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 7.2</td><td>Resource management</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 7.3</td><td>Control system backup</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 7.4</td><td>Control system recovery and reconstitution</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 7.6</td><td>Network and security configuration settings</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 7.7</td><td>Least Functionality</td><td>SL-C 4</td><td></td></tr>
+<tr><td>CR 7.8</td><td>Control system component inventory</td><td>SL-C 4</td><td></td></tr>
+</table>
+</div>
 
 <span id="page-77"></span>
 
@@ -87,23 +93,29 @@ Audit logs provide a record of events which can be used for security, compliance
 
 **Table 13: Steps to Set Up an NXLog Server**
 
-|**Step**|**Description**|**Action**|
-|---|---|---|
-|1. Server Installation|Install the central log management software that<br>acts as the syslog server.|l<br>Download NXLog Community Edition.|
-|2. Secure Communica-<br>tion (TLS)|Generate and configure TLS certificates to ensure<br>that log data is encrypted during transit.|l<br>Create or generate dummycert.pem (certificate)<br>and dummykey.pem (private key). Place them in<br>the NXLog configuration folder (C:\Program Files<br>\nxlog\conf\).|
-|3. Server Configuration|Configure the log server to listen for incoming log<br>messages, understand their format, and know where<br>to store them. Edit the server's configuration file to<br>define how it listens, processes, and stores logs.|l<br>Edit nxlog.conf stored in C:\Program Files\nxlog<br>\conf\. Configure the**Input**(<Input syslog_tls>)<br>to use SSL on port 6514.<br>a.<br>Configure the**Output**(<Output<br>file_output>) to save logs to a file.<br>b.<br>Define a**Route**(<Route main_route>) to<br>connect the input to the output.|
-|4. Network & Firewall|Create a firewall rule to allow incoming network traf-<br>fic on the port the server is listening on.|l<br>Run PowerShell as administrator.<br>l<br>Execute: New-NetFirewallRule -DisplayName<br>"NXLog Syslog TLS Server" -Direction Inbound -<br>Protocol TCP -LocalPort 6514 -Action Allow.|
-|5. Service Activation|Start the log server service and verify that it is run-<br>ning and listening on the correct port.|l<br>Start the service: Start-Service nxlog.<br>l<br>Verify it is running: Get-Service nxlog.<br>l<br>Check if it is listening: netstat -an.|
-|6. Client Configuration|Configure the source device (the "client") to send its<br>audit logs to the newly configured server.|l<br>Connect to the device over MyDrive® Insight and<br>in the_Parameters_menu setSecurity Event Log IP:<br>IP address of the NXLog server, and in_Security_<br>_Event Log Port_: 6514.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Step</strong></th><th><strong>Description</strong></th><th><strong>Action</strong></th></tr>
+<tr><td>1. Server Installation</td><td>Install the central log management software that acts as the syslog server.</td><td>• Download NXLog Community Edition.</td></tr>
+<tr><td>2. Secure Communica-tion (TLS)</td><td>Generate and configure TLS certificates to ensure that log data is encrypted during transit.</td><td>• Create or generate dummycert.pem (certificate) and dummykey.pem (private key). Place them in the NXLog configuration folder (C:\Program Files \nxlog\conf\).</td></tr>
+<tr><td>3. Server Configuration</td><td>Configure the log server to listen for incoming log messages, understand their format, and know where to store them. Edit the server's configuration file to define how it listens, processes, and stores logs.</td><td>• Edit nxlog.conf stored in C:\Program Files\nxlog \conf\. Configure the <strong>Input</strong> (&lt;Input syslog_tls&gt;) to use SSL on port 6514.<br>a. Configure the <strong>Output</strong> (&lt;Output file_output&gt;) to save logs to a file.<br>b. Define a <strong>Route</strong> (&lt;Route main_route&gt;) to connect the input to the output.</td></tr>
+<tr><td>4. Network &amp; Firewall</td><td>Create a firewall rule to allow incoming network traf-fic on the port the server is listening on.</td><td>• Run PowerShell as administrator.<br>• Execute: New-NetFirewallRule -DisplayName "NXLog Syslog TLS Server" -Direction Inbound -Protocol TCP -LocalPort 6514 -Action Allow.</td></tr>
+<tr><td>5. Service Activation</td><td>Start the log server service and verify that it is run-ning and listening on the correct port.</td><td>• Start the service: Start-Service nxlog.<br>• Verify it is running: Get-Service nxlog.<br>• Check if it is listening: netstat -an.</td></tr>
+<tr><td>6. Client Configuration</td><td>Configure the source device (the "client") to send its audit logs to the newly configured server.</td><td>• Connect to the device over MyDrive® Insight and in the Parameters menu set Security Event Log IP: IP address of the NXLog server, and in Security Event Log Port: 6514.</td></tr>
+</table>
+</div>
 
 <span id="page-78"></span>
 
 **Table 13: Steps to Set Up an NXLog Server -** (continued)
 
-|**Step**|**Description**|**Action**|
-|---|---|---|
-|7. Testing & Validation|Monitor the output log file or use a dedicated tool to<br>confirm that logs are being received and stored cor-<br>rectly.|l<br>Tail the log file to see live messages (for<br>example, in PowerShell: Get-Content "C:\temp<br>\security_events.log" -Wait)<br>Optionally, use a GUI tool like Syslog Watcher for<br>real-time visualization.<sup>(1)</sup>|
-|8. Troubleshooting|Diagnose and resolve common issues like service<br>failures or connection problems.|l<br>Check NXLogs error log: C:\Program Files\nxlog<br>\data\nxlog.log.<br>l<br>Verify firewall configuration in PowerShell: Get-<br>NetFirewallRule -DisplayName "NXLog Syslog<br>TLS Server".<br>l<br>Test network connectivity in PowerShell: Test-<br>NetConnection -ComputerName <SERVER_IP> -<br>Port 6514.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Step</strong></th><th><strong>Description</strong></th><th><strong>Action</strong></th></tr>
+<tr><td>7. Testing &amp; Validation</td><td>Monitor the output log file or use a dedicated tool to confirm that logs are being received and stored cor-rectly.</td><td>• Tail the log file to see live messages (for example, in PowerShell: Get-Content "C:\temp \security_events.log" -Wait)<br>Optionally, use a GUI tool like Syslog Watcher for real-time visualization.<sup>(1)</sup></td></tr>
+<tr><td>8. Troubleshooting</td><td>Diagnose and resolve common issues like service failures or connection problems.</td><td>• Check NXLogs error log: C:\Program Files\nxlog \data\nxlog.log.<br>• Verify firewall configuration in PowerShell: Get-NetFirewallRule -DisplayName "NXLog Syslog TLS Server".<br>• Test network connectivity in PowerShell: Test-NetConnection -ComputerName &lt;SERVER_IP&gt; -Port 6514.</td></tr>
+</table>
+</div>
 
 _1) See chapter Syslog Watcher._
 
@@ -176,11 +188,14 @@ define ROOT C:\Program Files\nxlog
 
 **Table 14: Explanation of Values in the Configuration Script**
 
-|**Parameter**|**Value**|**Explanation**|
-|---|---|---|
-|Host|0.0.0.0|Listen on all interfaces|
-|Port|6514|Standard syslog-TLS port (RFC 5425)|
-|AllowUntrusted|TRUE|Allow self-signed certificates (testing only)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter</strong></th><th><strong>Value</strong></th><th><strong>Explanation</strong></th></tr>
+<tr><td>Host</td><td>0.0.0.0</td><td>Listen on all interfaces</td></tr>
+<tr><td>Port</td><td>6514</td><td>Standard syslog-TLS port (RFC 5425)</td></tr>
+<tr><td>AllowUntrusted</td><td>TRUE</td><td>Allow self-signed certificates (testing only)</td></tr>
+</table>
+</div>
 
 ### Create log directory
 

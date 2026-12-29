@@ -155,10 +155,11 @@ The drivers will configure the USB port that the module is connected to.  You mu
 
 ## 6. Troubleshooting
 
-|**Symptom**|**Cause  and solution**|
-|---|---|
-|“Unknown Device has been|The USB cable may be too long.|
-|detected” message when interface<br>is firstplugged in|Use a standard USB cable less than 3 metres long.|
-|WinMaster goes offline and soft<br>starter trips on Starter Comms|The USB cable has been unplugged.<br>Ensure the cable is plugged in at both ends, then bring<br>WinMaster back on-line.|
-|WinMaster locks up when on-line.<br>Log view indicates comms failure|Severe external electrical disturbance or equipment<br>failure.|
-|and a change to offline mode|Reconnect the USB cable, the close and restart<br>WinMaster.  Bring WinMaster on-line.<br>If theproblempersists,contactyour local supplier.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Symptom</strong></th><th><strong>Cause and solution</strong></th></tr>
+<tr><td>“Unknown Device has been detected” message when interface is first plugged in</td><td>The USB cable may be too long.<br>Use a standard USB cable less than 3 metres long.</td></tr>
+<tr><td>WinMaster goes offline and soft starter trips on Starter Comms</td><td>The USB cable has been unplugged.<br>Ensure the cable is plugged in at both ends, then bring WinMaster back on-line.</td></tr>
+<tr><td>WinMaster locks up when on-line. Log view indicates comms failure and a change to offline mode</td><td>Severe external electrical disturbance or equipment failure.<br>Reconnect the USB cable, the close and restart WinMaster. Bring WinMaster on-line.<br>If the problem persists, contact your local supplier.</td></tr>
+</table>
+</div>

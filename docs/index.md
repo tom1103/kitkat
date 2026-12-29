@@ -10,6 +10,8 @@ d'options et de bus de terrain.
   illustrations et légendes.
 - **Rechercher** : la barre de recherche interroge en une fois *toutes* les
   documentations de toutes les gammes (paramètre, alarme, borne, référence...).
+- **Hors ligne** : la page [Consultation hors ligne](hors-ligne.md) enregistre les gammes
+  choisies sur l'appareil, pour les lire et y faire des recherches sans réseau.
 - **Revenir au PDF** : chaque document indique le lien du PDF officiel Danfoss, qui reste
   la référence.
 
@@ -28,5 +30,12 @@ vlt/index
 demarreurs/index
 options/index
 outils/index
+```
+
+```{toctree}
+:maxdepth: 1
+:caption: Consulter sans réseau
+
+hors-ligne
 ```
 

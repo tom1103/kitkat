@@ -65,47 +65,56 @@ This programming guide includes parameter and options tables. These descriptions
 
 **Table 1: Conversion Table**
 
-|**Conversion index**|**Conversion factor**|
-|---|---|
-|100|1|
-|75|3600000|
-|74|3600|
-|70|60|
-|67|1/60|
-|6|1000000|
-|5|100000|
-|4|10000|
-|3|1000|
-|2|100|
-|1|10|
-|0|1|
-|-1|0.1|
-|-2|0.01|
-|-3|0.001|
-|-4|0.0001|
-|-5|0.00001|
-|-6|0.000001|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Conversion index</strong></th><th><strong>Conversion factor</strong></th></tr>
+<tr><td>100</td><td>1</td></tr>
+<tr><td>75</td><td>3600000</td></tr>
+<tr><td>74</td><td>3600</td></tr>
+<tr><td>70</td><td>60</td></tr>
+<tr><td>67</td><td>1/60</td></tr>
+<tr><td>6</td><td>1000000</td></tr>
+<tr><td>5</td><td>100000</td></tr>
+<tr><td>4</td><td>10000</td></tr>
+<tr><td>3</td><td>1000</td></tr>
+<tr><td>2</td><td>100</td></tr>
+<tr><td>1</td><td>10</td></tr>
+<tr><td>0</td><td>1</td></tr>
+<tr><td>-1</td><td>0.1</td></tr>
+<tr><td>-2</td><td>0.01</td></tr>
+<tr><td>-3</td><td>0.001</td></tr>
+<tr><td>-4</td><td>0.0001</td></tr>
+<tr><td>-5</td><td>0.00001</td></tr>
+<tr><td>-6</td><td>0.000001</td></tr>
+</table>
+</div>
 
 **Table 2: Data type**
 
-|**Data type**|**Description**|**Type**|
-|---|---|---|
-|2|Integer 8|Int8|
-|3|Integer 16|Int16|
-|4|Integer 32|Int32|
-|5|Unsigned 8|Uint8|
-|6|Unsigned 16|Uint16|
-|7|Unsigned 32|Uint32|
-|9|Visible string|VisStr|
-|33|Normalized value 2 bytes|N2|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Data type</strong></th><th><strong>Description</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>2</td><td>Integer 8</td><td>Int8</td></tr>
+<tr><td>3</td><td>Integer 16</td><td>Int16</td></tr>
+<tr><td>4</td><td>Integer 32</td><td>Int32</td></tr>
+<tr><td>5</td><td>Unsigned 8</td><td>Uint8</td></tr>
+<tr><td>6</td><td>Unsigned 16</td><td>Uint16</td></tr>
+<tr><td>7</td><td>Unsigned 32</td><td>Uint32</td></tr>
+<tr><td>9</td><td>Visible string</td><td>VisStr</td></tr>
+<tr><td>33</td><td>Normalized value 2 bytes</td><td>N2</td></tr>
+</table>
+</div>
 
 <span id="page-11"></span>
 
 **Table 2: Data type - (continued)**
 
-|**Data type**|**Description**|**Type**|
-|---|---|---|
-|35|Bit sequence of 16 boolean variables|V2|
-|54|Time difference w/o date|TimD|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Data type</strong></th><th><strong>Description</strong></th><th><strong>Type</strong></th></tr>
+<tr><td>35</td><td>Bit sequence of 16 boolean variables</td><td>V2</td></tr>
+<tr><td>54</td><td>Time difference w/o date</td><td>TimD</td></tr>
+</table>
+</div>
 
 <span id="page-12"></span>

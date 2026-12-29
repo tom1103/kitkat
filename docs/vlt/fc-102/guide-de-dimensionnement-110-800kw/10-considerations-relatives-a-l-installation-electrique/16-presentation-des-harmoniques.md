@@ -8,14 +8,17 @@ Les charges non linéaires comme celles présentes avec les variateurs ne peuven
 
 Un courant non sinusoïdal peut être transformé par la méthode de Fourier en courants sinusoïdaux de fréquences différentes, c'est-à-dire en harmoniques de courant IN différentes dont la fréquence fondamentale est égale à 50 ou 60 Hz.
 
-|**Abréviation**|**Description**|
-|---|---|
-|f1|Fréquence fondamentale (50 ou 60 Hz)|
-|I1|Courant à la fréquence fondamentale|
-|U1|Tension à la fréquence fondamentale|
-|In|Courant à la n<sup>e</sup>fréquence harmonique|
-|Un|Tension à la n<sup>e</sup>fréquence harmonique|
-|n|Ordre des harmoniques|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Abréviation</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>f1</td><td>Fréquence fondamentale (50 ou 60 Hz)</td></tr>
+<tr><td>I1</td><td>Courant à la fréquence fondamentale</td></tr>
+<tr><td>U1</td><td>Tension à la fréquence fondamentale</td></tr>
+<tr><td>In</td><td>Courant à la n<sup>e</sup> fréquence harmonique</td></tr>
+<tr><td>Un</td><td>Tension à la n<sup>e</sup> fréquence harmonique</td></tr>
+<tr><td>n</td><td>Ordre des harmoniques</td></tr>
+</table>
+</div>
 
 La distorsion de la tension d'alimentation secteur dépend de la taille des harmoniques de courant multipliée par l'impédance secteur à la fréquence concernée. La distorsion de tension totale (THDi) est calculée à partir de chacun des harmoniques de courant selon la formule :
 
@@ -29,26 +32,35 @@ Sur l'Illustration 10.28, un transformateur est connecté côté primaire à un 
 
 **Tableau 10.41 Abréviations associées aux harmoniques**
 
-||**Courant**<br>**fondamental**<br>**(I1)**|**Harmoniques de courant (In)**|||
-|---|---|---|---|---|
-|Courant|I1|I5|I7|I11|
-|Fréquence|50 Hz|250 Hz|350 Hz|550 Hz|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Courant fondamental (I1)</strong></th><th colspan="3"><strong>Harmoniques de courant (In)</strong></th></tr>
+<tr><td>Courant</td><td>I1</td><td>I5</td><td>I7</td><td>I11</td></tr>
+<tr><td>Fréquence</td><td>50 Hz</td><td>250 Hz</td><td>350 Hz</td><td>550 Hz</td></tr>
+</table>
+</div>
 
 **Tableau 10.42 Courants fondamentaux et harmoniques de courant**
 
-|PCC|Point de couplage commun|
-|---|---|
-|MT|Moyenne tension|
-|BT|Basse tension|
-|Zxfr|Impédance du transformateur|
-|Z#|Résistance et inductance de modélisation dans le<br>câblage|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>PCC</td><td>Point de couplage commun</td></tr>
+<tr><td>MT</td><td>Moyenne tension</td></tr>
+<tr><td>BT</td><td>Basse tension</td></tr>
+<tr><td>Zxfr</td><td>Impédance du transformateur</td></tr>
+<tr><td>Z#</td><td>Résistance et inductance de modélisation dans le câblage</td></tr>
+</table>
+</div>
 
 **Illustration 10.28 Petit réseau de distribution**
 
-|**Courant**|**Harmoniques**||**de courant**|||
-|---|---|---|---|---|---|
-||IRMS|I1|I5|I7|I11-49|
-|Courant d'entrée|1,0|0,9|0,5|0,2|<0,1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Courant</strong></th><th colspan="5"><strong>Harmoniques de courant</strong></th></tr>
+<tr><td></td><td>IRMS</td><td>I1</td><td>I5</td><td>I7</td><td>I11-49</td></tr>
+<tr><td>Courant d'entrée</td><td>1,0</td><td>0,9</td><td>0,5</td><td>0,2</td><td>&lt;0,1</td></tr>
+</table>
+</div>
 
 **Tableau 10.43 Comparaison entre les harmoniques de courant et le courant d'entrée RMS**
 
@@ -72,12 +84,14 @@ _U_<sup>2</sup> où _Ssc_ = et _Séqu_ = _U_ × _Iéqu Zalimentation_
 
 Dans la plupart des pays européens, la base de l'estimation objective de la qualité du secteur est la loi sur la compatibilité électromagnétique des dispositifs (EMVG). La conformité à ces réglementations garantit que tous les dispositifs et réseaux connectés aux systèmes de distribution électrique répondent à l'usage prévu sans générer de problèmes.
 
-|**Standard**|**Définition**|
-|---|---|
-|EN 61000-2-2, EN 61000-2-4, EN|Définissent les limites de tension secteur requises par les réseaux d'alimentation industriels et publics.|
-|50160||
-|EN 61000-3-2, 61000-3-12|Régulent la perturbation secteur générée par les dispositifs connectés dans des produits à courant<br>plus faible.|
-|EN 50178|Surveille les équipements électroniques utilisés sur les installations électriques.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Standard</strong></th><th><strong>Déﬁnition</strong></th></tr>
+<tr><td>EN 61000-2-2, EN 61000-2-4, EN 50160</td><td>Déﬁnissent les limites de tension secteur requises par les réseaux d'alimentation industriels et publics.</td></tr>
+<tr><td>EN 61000-3-2, 61000-3-12</td><td>Régulent la perturbation secteur générée par les dispositifs connectés dans des produits à courant plus faible.</td></tr>
+<tr><td>EN 50178</td><td>Surveille les équipements électroniques utilisés sur les installations électriques.</td></tr>
+</table>
+</div>
 
 **Tableau 10.44 Normes de conception EN pour la qualité de la puissance du secteur**
 
@@ -109,20 +123,26 @@ La norme EN 61000-2-4 définit les exigences des niveaux de compatibilité sur l
 
 Généralement, une classe ne peut pas être définie au préalable sans tenir compte de l'équipement prévu et des procédés destinés à être utilisés dans l'environnement. Les variateurs VLT<sup>®</sup> High-Power Drives respectent les limites de la classe 3 dans des conditions de système d'alimentation typique (RSC > 10 ou Vk Line < 10 %).
 
-|**Ordre des harmoniques (h)**|**Classe 1 (Vh%)**|**Classe 2 (Vh%)**|**Classe 3 (Vh%)**|
-|---|---|---|---|
-|5|3|6|8|
-|7|3|5|7|
-|11|3|3,5|5|
-|13|3|3|4,5|
-|17|2|2|4|
-|17˂h ≤ 49|2,27 x (17/h) - 0,27|2,27 x (17/h) - 0,27|4,5 x (17/h) - 0,5|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Ordre des harmoniques (h)</strong></th><th><strong>Classe 1 (Vh%)</strong></th><th><strong>Classe 2 (Vh%)</strong></th><th><strong>Classe 3 (Vh%)</strong></th></tr>
+<tr><td>5</td><td>3</td><td>6</td><td>8</td></tr>
+<tr><td>7</td><td>3</td><td>5</td><td>7</td></tr>
+<tr><td>11</td><td>3</td><td>3,5</td><td>5</td></tr>
+<tr><td>13</td><td>3</td><td>3</td><td>4,5</td></tr>
+<tr><td>17</td><td>2</td><td>2</td><td>4</td></tr>
+<tr><td>17˂h ≤ 49</td><td>2,27 x (17/h) - 0,27</td><td>2,27 x (17/h) - 0,27</td><td>4,5 x (17/h) - 0,5</td></tr>
+</table>
+</div>
 
 **Tableau 10.45 Niveaux de compatibilité des harmoniques**
 
-|**Classe 1**|**Classe 2**|**Classe 3**|
-|---|---|---|
-|THDv<br>5%|8%|10%|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Classe 1</strong></th><th><strong>Classe 2</strong></th><th><strong>Classe 3</strong></th></tr>
+<tr><td>THDv</td><td>5%</td><td>8%</td><td>10%</td></tr>
+</table>
+</div>
 
 **Tableau 10.46 Niveaux de compatibilité pour la distorsion harmonique totale THDv**
 

@@ -42,12 +42,15 @@ All DeviceNet stations connected to the same bus network must have the same baud
 
 Set the address switches to give the option a unique ID. Select an address range from 0–63 (factory setting 63) according to Table 3.1.
 
-|**Switch**|**8**|**7**|**6**|**5**|**4**|**3**|**2**|**1**|
-|---|---|---|---|---|---|---|---|---|
-|Address value|–|–|+32|+16|+8|+4|+2|+1|
-|5|–|–|OFF|OFF|OFF|ON|OFF|ON|
-|20|–|–|OFF|ON|OFF|ON|OFF|OFF|
-|35|–|–|ON|OFF|OFF|OFF|ON|ON|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Switch</strong></th><th><strong>8</strong></th><th><strong>7</strong></th><th><strong>6</strong></th><th><strong>5</strong></th><th><strong>4</strong></th><th><strong>3</strong></th><th><strong>2</strong></th><th><strong>1</strong></th></tr>
+<tr><td>Address value</td><td>–</td><td>–</td><td>+32</td><td>+16</td><td>+8</td><td>+4</td><td>+2</td><td>+1</td></tr>
+<tr><td>5</td><td>–</td><td>–</td><td>OFF</td><td>OFF</td><td>OFF</td><td>ON</td><td>OFF</td><td>ON</td></tr>
+<tr><td>20</td><td>–</td><td>–</td><td>OFF</td><td>ON</td><td>OFF</td><td>ON</td><td>OFF</td><td>OFF</td></tr>
+<tr><td>35</td><td>–</td><td>–</td><td>ON</td><td>OFF</td><td>OFF</td><td>OFF</td><td>ON</td><td>ON</td></tr>
+</table>
+</div>
 
 **NOTICE**
 
@@ -55,12 +58,15 @@ Set the address switches to give the option a unique ID. Select an address range
 
 Use the address switches to select a baud rate of 125 k baud (factory setting), 250 k baud, or 500 k baud, see Table 3.2:
 
-|Baud rate switch|8|7|
-|---|---|---|
-|Parameter 10-01 Baud Rate Select|1|1|
-|125 kBd|0|0|
-|250 kBd|0|1|
-|500 kBd|1|0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Baud rate switch</td><td>8</td><td>7</td></tr>
+<tr><td>Parameter 10-01 Baud Rate Select</td><td>1</td><td>1</td></tr>
+<tr><td>125 kBd</td><td>0</td><td>0</td></tr>
+<tr><td>250 kBd</td><td>0</td><td>1</td></tr>
+<tr><td>500 kBd</td><td>1</td><td>0</td></tr>
+</table>
+</div>
 
 **Table 3.2 Address Switches**
 

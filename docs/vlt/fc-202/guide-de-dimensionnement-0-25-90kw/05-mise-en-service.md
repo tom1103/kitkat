@@ -86,13 +86,16 @@ Le panneau de commande local graphique (GLCP) est divisé en quatre groupes fonc
 
 **Illustration 5.1 GLCP**
 
-|**Affichage**|**Paramètre**|**Réglage par défaut**|
-|---|---|---|
-|1|Paramétre 0-20 Display<br>Line 1.1 Small|[1617] Vitesse moteur<br>[tr/min]|
-|2|Paramétre 0-21 Display<br>Line 1.2 Small|[1614] Courant moteur|
-|3|Paramétre 0-22 Display<br>Line 1.3 Small|[1610] Puissance moteur<br>[kW]|
-|4|Paramétre 0-23 Display<br>Line 2 Large|[1613] Fréquence moteur|
-|5|Paramétre 0-24 Display<br>Line 3 Large|[1602] Réf. %|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Aﬃchage</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage par défaut</strong></th></tr>
+<tr><td>1</td><td>Paramétre 0-20 Display Line 1.1 Small</td><td>[1617] Vitesse moteur [tr/min]</td></tr>
+<tr><td>2</td><td>Paramétre 0-21 Display Line 1.2 Small</td><td>[1614] Courant moteur</td></tr>
+<tr><td>3</td><td>Paramétre 0-22 Display Line 1.3 Small</td><td>[1610] Puissance moteur [kW]</td></tr>
+<tr><td>4</td><td>Paramétre 0-23 Display Line 2 Large</td><td>[1613] Fréquence moteur</td></tr>
+<tr><td>5</td><td>Paramétre 0-24 Display Line 3 Large</td><td>[1602] Réf. %</td></tr>
+</table>
+</div>
 
 **Tableau 5.1 Légende de l'Illustration 5.1, Zone d'affichage**
 
@@ -100,12 +103,15 @@ Le panneau de commande local graphique (GLCP) est divisé en quatre groupes fonc
 
 Les touches de menu permettent d'accéder aux menus, de configurer des paramètres, de naviguer parmi les modes d'affichage d'état en fonctionnement normal et de visualiser des données de la mémoire des défauts.
 
-||**Touche**|**Fonction**|
-|---|---|---|
-|6|Status|Indique les informations d'exploitation.|
-|7|Quick Menu|Permet d'accéder aux paramètres de<br>programmation pour des instructions de<br>configuration initiale et de nombreuses<br>instructions détaillées pour l'application.|
-|8|Main Menu|Permet d'accéder à tous les paramètres de<br>programmation.|
-|9|Alarm Log|Affiche une liste des avertissements<br>actuels, les 10 dernières alarmes et le<br>journal de maintenance.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Touche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>6</td><td>Status</td><td>Indique les informations d'exploitation.</td></tr>
+<tr><td>7</td><td>Quick Menu</td><td>Permet d'accéder aux paramètres de programmation pour des instructions de conﬁguration initiale et de nombreuses instructions détaillées pour l'application.</td></tr>
+<tr><td>8</td><td>Main Menu</td><td>Permet d'accéder à tous les paramètres de programmation.</td></tr>
+<tr><td>9</td><td>Alarm Log</td><td>Aﬃche une liste des avertissements actuels, les 10 dernières alarmes et le journal de maintenance.</td></tr>
+</table>
+</div>
 
 **Tableau 5.2 Légende de l'Illustration 5.1, Touches de menu de l'affichage**
 
@@ -141,12 +147,15 @@ L'information affichée sur le LCP peut être personnalisée pour les applicatio
 
 Les touches d'exploitation se trouvent en bas du LCP.
 
-||**Touche**|**Fonction**|
-|---|---|---|
-|18|Hand On|Démarre le variateur de fréquence en<br>commande locale.<br>**•** <sup>Un signal d'arrêt externe via une entrée</sup><br>de commande ou la communication série<br>annule la commande locale (Hand on).|
-|19|Off|Arrête le moteur mais ne coupe pas la<br>tension appliquée au variateur de fréquence.|
-|20|Auto On|Met le système en mode d'exploitation à<br>distance.<br>**•** <sup>Répond à un ordre de démarrage externe</sup><br>via des bornes de commande ou la<br>communication série.|
-|21|Reset|Réinitialise le variateur de fréquence manuel-<br>lement après qu'une panne a été corrigée.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Touche</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>18</td><td>Hand On</td><td>Démarre le variateur de fréquence en commande locale.<br><strong>•</strong> <sup>Un signal d'arrêt externe via une entrée</sup> de commande ou la communication série annule la commande locale (Hand on).</td></tr>
+<tr><td>19</td><td>Oﬀ</td><td>Arrête le moteur mais ne coupe pas la tension appliquée au variateur de fréquence.</td></tr>
+<tr><td>20</td><td>Auto On</td><td>Met le système en mode d'exploitation à distance.<br><strong>•</strong> <sup>Répond à un ordre de démarrage externe</sup> via des bornes de commande ou la communication série.</td></tr>
+<tr><td>21</td><td>Reset</td><td>Réinitialise le variateur de fréquence manuel-lement après qu'une panne a été corrigée.</td></tr>
+</table>
+</div>
 
 **Tableau 5.5 Légende de l'Illustration 5.1, Touches d'exploitation et reset**
 
@@ -424,14 +433,15 @@ Démarrer le moteur à vitesse nominale. Si l'application ne fonctionne pas bien
 
 réglages recommandés en fonction des applications sont indiqués dans le Tableau 5.7.
 
-|**Application**|**Réglages**|
-|---|---|
-|Applications à faible<br>inertie|LeParamétre 1-17 Voltage filter time<br>const.doit être multiplié par un|
-|Icharge/Imoteur< 5|facteur de 5 à 10.<br>LeParamétre 1-14 Damping Gaindoit<br>être diminué.<br>LeParamétre 1-66 Min. Current at<br>Low Speeddoit être diminué (<<br>100 %).|
-|Applications à faible<br>inertie|Conserver les valeurs calculées.|
-|50 > Icharge/Imoteur> 5||
-|Applications à forte inertie<br>Icharge/Imoteur> 50|LeParamétre 1-14 Damping Gain, le<br>paramétre 1-15 Low Speed Filter Time<br>Const.et leparamétre 1-16 High<br>Speed Filter Time Const.doivent être<br>augmentés.|
-|Charge élevée à basse<br>vitesse<br>< 30 % (vitesse nominale)|LeParamétre 1-17 Voltage filter time<br>const.doit être augmenté.<br>LeParamétre 1-66 Min. Current at<br>Low Speeddoit être augmenté (s'il<br>est > 100 % trop longtemps, cela<br>peut provoquer une surchauffe du<br>moteur).|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Application</strong></th><th><strong>Réglages</strong></th></tr>
+<tr><td>Applications à faible inertie<br>Icharge/Imoteur &lt; 5</td><td>Le Paramétre 1-17 Voltage ﬁlter time const. doit être multiplié par un facteur de 5 à 10.<br>Le Paramétre 1-14 Damping Gain doit être diminué.<br>Le Paramétre 1-66 Min. Current at Low Speed doit être diminué (&lt;<br>100 %).</td></tr>
+<tr><td>Applications à faible inertie<br>50 &gt; Icharge/Imoteur &gt; 5</td><td>Conserver les valeurs calculées.</td></tr>
+<tr><td>Applications à forte inertie Icharge/Imoteur &gt; 50</td><td>Le Paramétre 1-14 Damping Gain, le paramétre 1-15 Low Speed Filter Time Const. et le paramétre 1-16 High Speed Filter Time Const. doivent être augmentés.</td></tr>
+<tr><td>Charge élevée à basse vitesse<br>&lt; 30 % (vitesse nominale)</td><td>Le Paramétre 1-17 Voltage ﬁlter time const. doit être augmenté.<br>Le Paramétre 1-66 Min. Current at Low Speed doit être augmenté (s'il est &gt; 100 % trop longtemps, cela peut provoquer une surchauﬀe du moteur).</td></tr>
+</table>
+</div>
 
 **Tableau 5.7 Réglages recommandés en fonction des applications**
 
@@ -475,13 +485,14 @@ paramétre 1-29 Automatic Motor Adaptation (AMA) [1] AMA activée compl. ou sais
 
 Démarrer le moteur à vitesse nominale. Si l'application ne fonctionne pas bien, vérifier les réglages SynRM VVC<sup>+</sup> . Le Tableau 5.8 fournit des recommandations en fonction des applications :
 
-|**Application**|**Réglages**|
-|---|---|
-|Applications à faible<br>inertie|Multiplier leparamétre 1-17 Voltage<br>filter time const.par un facteur|
-|Icharge/Imoteur< 5|compris entre 5 et 10.<br>Réduire leparamétre 1-14 Damping<br>Gain.<br>Réduire leparamétre 1-66 Min.<br>Current at Low Speed(< 100 %).|
-|Applications à faible<br>inertie|Garder les valeurs par défaut.|
-|50 > Icharge/Imoteur> 5||
-|Applications à forte inertie<br>Icharge/Imoteur> 50|Augmenter le<br>paramétre 1-14 Damping Gain, le<br>paramétre 1-15 Low Speed Filter Time<br>Const.et leparamétre 1-16 High<br>Speed Filter Time Const..|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Application</strong></th><th><strong>Réglages</strong></th></tr>
+<tr><td>Applications à faible inertie<br>Icharge/Imoteur &lt; 5</td><td>Multiplier le paramétre 1-17 Voltage ﬁlter time const. par un facteur compris entre 5 et 10.<br>Réduire le paramétre 1-14 Damping Gain.<br>Réduire le paramétre 1-66 Min. Current at Low Speed (&lt; 100 %).</td></tr>
+<tr><td>Applications à faible inertie<br>50 &gt; Icharge/Imoteur &gt; 5</td><td>Garder les valeurs par défaut.</td></tr>
+<tr><td>Applications à forte inertie Icharge/Imoteur &gt; 50</td><td>Augmenter le<br>paramétre 1-14 Damping Gain, le paramétre 1-15 Low Speed Filter Time Const. et le paramétre 1-16 High Speed Filter Time Const..</td></tr>
+</table>
+</div>
 
 **AVIS!**
 
@@ -493,11 +504,14 @@ Pour activer l'exploitation de moteur SynRM, sélectionner [5] Sync. Reluctance 
 
 <span id="page-37"></span>
 
-|**Application**|**Réglages**|
-|---|---|
-|Charge élevée à basse<br>vitesse<br>< 30 % (vitesse nominale)|Augmenter leparamétre 1-17 Voltage<br>filter time const..<br>Ajuster le couple de démarrage en<br>augmentant leparamétre 1-66 Min.<br>Current at Low Speed. Un courant de<br>100 % fournit un couple de<br>démarrage égal au couple nominal.<br>Un fonctionnement à un niveau de<br>courant supérieur à 100 % pendant<br>trop longtemps peut provoquer une<br>surchauffe du moteur.|
-|Applications dynamiques|Augmenter leparamétre 14-41 AEO<br>Minimum Magnetisationdans le cas<br>d'applications ultra-dynamiques.<br>L'ajustement duparamétre 14-41 AEO<br>Minimum Magnetisationgarantit un<br>bon équilibre entre le rendement<br>énergétique et la dynamique.<br>Ajuster leparamétre 14-42 Minimum<br>AEO Frequencyafin de spécifier la<br>fréquence minimale à laquelle le<br>variateur de fréquence doit utiliser<br>une magnétisation minimale.|
-|Puissances de moteur<br>inférieures à 18 kW (24<br>HP)|Éviter les rampes de décélération<br>courtes.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Application</strong></th><th><strong>Réglages</strong></th></tr>
+<tr><td>Charge élevée à basse vitesse<br>&lt; 30 % (vitesse nominale)</td><td>Augmenter le paramétre 1-17 Voltage ﬁlter time const..<br>Ajuster le couple de démarrage en augmentant le paramétre 1-66 Min. Current at Low Speed. Un courant de 100 % fournit un couple de démarrage égal au couple nominal. Un fonctionnement à un niveau de courant supérieur à 100 % pendant trop longtemps peut provoquer une surchauﬀe du moteur.</td></tr>
+<tr><td>Applications dynamiques</td><td>Augmenter le paramétre 14-41 AEO Minimum Magnetisation dans le cas d'applications ultra-dynamiques. L'ajustement du paramétre 14-41 AEO Minimum Magnetisation garantit un bon équilibre entre le rendement énergétique et la dynamique. Ajuster le paramétre 14-42 Minimum AEO Frequency aﬁn de spéciﬁer la fréquence minimale à laquelle le variateur de fréquence doit utiliser une magnétisation minimale.</td></tr>
+<tr><td>Puissances de moteur inférieures à 18 kW (24 HP)</td><td>Éviter les rampes de décélération courtes.</td></tr>
+</table>
+</div>
 
 **Tableau 5.8 Recommandations pour diverses applications**
 

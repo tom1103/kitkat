@@ -16,61 +16,73 @@ The following procedure describes the additional steps to control the speed acco
 
 3. Configure the operation mode for speed control.
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|5.4.2.16|Operation Mode|Speed control|2500|
-|4.3.1.5|Motor Feedback Mode|Open loop|2502|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>5.4.2.16</td><td>Operation Mode</td><td>Speed control</td><td>2500</td></tr>
+<tr><td>4.3.1.5</td><td>Motor Feedback Mode</td><td>Open loop</td><td>2502</td></tr>
+</table>
+</div>
 
 4. Configure the type of speed reference used for the Advanced Control Place.
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|5.5.6.2.1|Adv. Speed Reference|Fieldbus reference, Reference 1 input|1915|
-|5.5.6.2.2|Adv. Speed Reference Logic|Sum|1916|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>5.5.6.2.1</td><td>Adv. Speed Reference</td><td>Fieldbus reference, Reference 1 input</td><td>1915</td></tr>
+<tr><td>5.5.6.2.2</td><td>Adv. Speed Reference Logic</td><td>Sum</td><td>1916</td></tr>
+</table>
+</div>
 
 5. Configure speed limit settings.
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|5.8.3.1|Positive Speed Limit|1500 RPM|1729|
-|5.8.3.2|Negative Speed Limit|-1500 RPM|1728|
-|5.8.3.3|Minimum Speed Limit|0 RPM|1722|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>5.8.3.1</td><td>Positive Speed Limit</td><td>1500 RPM</td><td>1729</td></tr>
+<tr><td>5.8.3.2</td><td>Negative Speed Limit</td><td>-1500 RPM</td><td>1728</td></tr>
+<tr><td>5.8.3.3</td><td>Minimum Speed Limit</td><td>0 RPM</td><td>1722</td></tr>
+</table>
+</div>
 
 <span id="page-89"></span>
 
 6. Configure the ramp.
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|5.8.6.1.1|Ramp Selector|Ramp 1|1100|
-|5.8.6.2.1|Ramp 1 Type|Linear ramp|1125|
-|5.8.6.2.2|Ramp 1 Accel. Time|5 s.|1101|
-|5.8.6.2.3|Ramp 1 Decel. Time|5 s.|1105|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>5.8.6.1.1</td><td>Ramp Selector</td><td>Ramp 1</td><td>1100</td></tr>
+<tr><td>5.8.6.2.1</td><td>Ramp 1 Type</td><td>Linear ramp</td><td>1125</td></tr>
+<tr><td>5.8.6.2.2</td><td>Ramp 1 Accel. Time</td><td>5 s.</td><td>1101</td></tr>
+<tr><td>5.8.6.2.3</td><td>Ramp 1 Decel. Time</td><td>5 s.</td><td>1105</td></tr>
+</table>
+</div>
 
 7. Configure the reference and input settings according to the selected reference type.
 
 **Table 21: Reference Settings**
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|5.8.4.1|Speed Reference 1 Input|Basic I/O T33|501|
-|5.8.4.3|Speed Reference 1 Maximum|1500 RPM|1724|
-|5.8.4.4|Speed Reference 1 Minimum|0 RPM|1725|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>5.8.4.1</td><td>Speed Reference 1 Input</td><td>Basic I/O T33</td><td>501</td></tr>
+<tr><td>5.8.4.3</td><td>Speed Reference 1 Maximum</td><td>1500 RPM</td><td>1724</td></tr>
+<tr><td>5.8.4.4</td><td>Speed Reference 1 Minimum</td><td>0 RPM</td><td>1725</td></tr>
+</table>
+</div>
 
 **Table 22: Basic I/O Settings**
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|9.5.2.1|T33 Terminal Mode|Analog input|2020|
-|9.5.2.2|T33 Terminal Type|Voltage|2273|
-|9.5.2.3|T33 Minimum Value|0 V|2272|
-|9.5.2.4|T33 Maximum Value|10 V|2271|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>9.5.2.1</td><td>T33 Terminal Mode</td><td>Analog input</td><td>2020</td></tr>
+<tr><td>9.5.2.2</td><td>T33 Terminal Type</td><td>Voltage</td><td>2273</td></tr>
+<tr><td>9.5.2.3</td><td>T33 Minimum Value</td><td>0 V</td><td>2272</td></tr>
+<tr><td>9.5.2.4</td><td>T33 Maximum Value</td><td>10 V</td><td>2271</td></tr>
+</table>
+</div>
 
 8. Optional: Configure the settings for the Auto Tuning of the speed controller.
 
@@ -78,11 +90,13 @@ For achieving optimal motor control performance, perform an Inertia Estimation o
 
 Also perform an Auto Tuning of the speed controller settings. Auto tuning requires an inertia estimation value. Besides the settings already described, adjust the following:
 
-|**Index**|**Parameter name**|**Example setting**|**Parameter num-**|
-|---|---|---|---|
-||||**ber**|
-|5.8.11.1|Speed Controller Auto Tuning|Enabled|4546|
-|5.3.2.1|Inertia Estimation Mode|Without load profile|668|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>
+<tr><td>5.8.11.1</td><td>Speed Controller Auto Tuning</td><td>Enabled</td><td>4546</td></tr>
+<tr><td>5.3.2.1</td><td>Inertia Estimation Mode</td><td>Without load profile</td><td>668</td></tr>
+</table>
+</div>
 
 NOTE: The recommended setting for parameter 5.3.2.1 Inertia Estimation Mode depends on the torque characteristic configured with parameter 5.3.3.1 Torque Characteristic. Select Without load profile if there is a constant torque load, and With profile for a variable torque load.
 

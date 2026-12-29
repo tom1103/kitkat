@@ -4,54 +4,60 @@
 
 **Table 31: Options for the Enclosed Drives**
 
-|**Option group**|**Plus code**|**Description**|
-|---|---|---|
-|Input options|+GACO|Mains contactor|
-||+GAMS|Main switch|
-||+GACB|Air circuit breaker fixed|
-|Grounding device|+GCEP|Provision for grounding device|
-||+GCES|Grounding switch|
-|Motor heater control|+IAMH|Motor heater control|
-|Cabinet heater|+IBCH|Cabinet heater|
-|Motor fan control|+ICFC|Motor fan control|
-||+ICF1|Motor fan ctrl/supply 2.5–4 A|
-||+ICF2|Motor fan ctrl/supply 4–6.3 A|
-||+ICF3|Motor fan ctrl/supply 6.3–10 A|
-||+ICF4|Motor fan ctrl/supply 10–16 A|
-|Motor brake control|+IDBC|Motor brake control|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option group</strong></th><th><strong>Plus code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td rowspan="3">Input options</td><td>+GACO</td><td>Mains contactor</td></tr>
+<tr><td>+GAMS</td><td>Main switch</td></tr>
+<tr><td>+GACB</td><td>Air circuit breaker fixed</td></tr>
+<tr><td rowspan="2">Grounding device</td><td>+GCEP</td><td>Provision for grounding device</td></tr>
+<tr><td>+GCES</td><td>Grounding switch</td></tr>
+<tr><td>Motor heater control</td><td>+IAMH</td><td>Motor heater control</td></tr>
+<tr><td>Cabinet heater</td><td>+IBCH</td><td>Cabinet heater</td></tr>
+<tr><td rowspan="5">Motor fan control</td><td>+ICFC</td><td>Motor fan control</td></tr>
+<tr><td>+ICF1</td><td>Motor fan ctrl/supply 2.5–4 A</td></tr>
+<tr><td>+ICF2</td><td>Motor fan ctrl/supply 4–6.3 A</td></tr>
+<tr><td>+ICF3</td><td>Motor fan ctrl/supply 6.3–10 A</td></tr>
+<tr><td>+ICF4</td><td>Motor fan ctrl/supply 10–16 A</td></tr>
+<tr><td>Motor brake control</td><td>+IDBC</td><td>Motor brake control</td></tr>
+</table>
+</div>
 
 <span id="page-149"></span>
 
 **Table 31: Options for the Enclosed Drives -** (continued)
 
-|**Option group**|**Plus code**|**Description**|
-|---|---|---|
-|24 V DC power supply|+IFCS|24 V DC power supply|
-|Service socket|+IGS0|230 V AC socket CEE 7/3|
-|Cabinet options power supply|+IHAT|Auxiliary AC voltage transformer|
-||+IHAS|Auxiliary AC supply terminals|
-|Door signal lights|+IICD|Run, ready, fault|
-|Emergency stop|+ILSS|STO/SS1 push button on door|
-|Mains cabling direction|+KCIB|Bottom-entry|
-||+KCIT|Top-entry|
-|Motor cabling direction|+KDOB|Bottom-entry|
-||+KDOT|Top-entry|
-|Cable entry plate|+KFCP|Plate with no holes|
-|Output filter|+MAC2|Common-mode Filter|
-||+MAU1|dU/dt Filter|
-||+MAU2|dU/dt Filter w/ CM filter|
-|Additional cabinets|+NAR4|Empty 400 mm cabinet, right side of the drive|
-||+NAR6|Empty 600 mm cabinet, right side of the drive|
-||+NAR8|Empty 800 mm cabinet, right side of the drive|
-||+NAL4|Empty 400 mm cabinet, left side of the drive|
-||+NAL6|Empty 600 mm cabinet, left side of the drive|
-||+NAL8|Empty 800 mm cabinet, left side of the drive|
-|Cooling options|+OABC|Back-channel cooling|
-||+OAOF|Cooling air output flange|
-|Power unit lifting|+QALS|Lifting support for power unit|
-|Marine Construction|+AFMC|Marine Construction|
-|Shipping package|+TAWP|Wooden package|
-||+TASE|Sea container package|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option group</strong></th><th><strong>Plus code</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>24 V DC power supply</td><td>+IFCS</td><td>24 V DC power supply</td></tr>
+<tr><td>Service socket</td><td>+IGS0</td><td>230 V AC socket CEE 7/3</td></tr>
+<tr><td rowspan="2">Cabinet options power supply</td><td>+IHAT</td><td>Auxiliary AC voltage transformer</td></tr>
+<tr><td>+IHAS</td><td>Auxiliary AC supply terminals</td></tr>
+<tr><td>Door signal lights</td><td>+IICD</td><td>Run, ready, fault</td></tr>
+<tr><td>Emergency stop</td><td>+ILSS</td><td>STO/SS1 push button on door</td></tr>
+<tr><td rowspan="2">Mains cabling direction</td><td>+KCIB</td><td>Bottom-entry</td></tr>
+<tr><td>+KCIT</td><td>Top-entry</td></tr>
+<tr><td rowspan="2">Motor cabling direction</td><td>+KDOB</td><td>Bottom-entry</td></tr>
+<tr><td>+KDOT</td><td>Top-entry</td></tr>
+<tr><td>Cable entry plate</td><td>+KFCP</td><td>Plate with no holes</td></tr>
+<tr><td rowspan="3">Output filter</td><td>+MAC2</td><td>Common-mode Filter</td></tr>
+<tr><td>+MAU1</td><td>dU/dt Filter</td></tr>
+<tr><td>+MAU2</td><td>dU/dt Filter w/ CM filter</td></tr>
+<tr><td rowspan="6">Additional cabinets</td><td>+NAR4</td><td>Empty 400 mm cabinet, right side of the drive</td></tr>
+<tr><td>+NAR6</td><td>Empty 600 mm cabinet, right side of the drive</td></tr>
+<tr><td>+NAR8</td><td>Empty 800 mm cabinet, right side of the drive</td></tr>
+<tr><td>+NAL4</td><td>Empty 400 mm cabinet, left side of the drive</td></tr>
+<tr><td>+NAL6</td><td>Empty 600 mm cabinet, left side of the drive</td></tr>
+<tr><td>+NAL8</td><td>Empty 800 mm cabinet, left side of the drive</td></tr>
+<tr><td rowspan="2">Cooling options</td><td>+OABC</td><td>Back-channel cooling</td></tr>
+<tr><td>+OAOF</td><td>Cooling air output flange</td></tr>
+<tr><td>Power unit lifting</td><td>+QALS</td><td>Lifting support for power unit</td></tr>
+<tr><td>Marine Construction</td><td>+AFMC</td><td>Marine Construction</td></tr>
+<tr><td rowspan="2">Shipping package</td><td>+TAWP</td><td>Wooden package</td></tr>
+<tr><td>+TASE</td><td>Sea container package</td></tr>
+</table>
+</div>
 
 ## 9.4.2 Air Circuit Breaker (+GACB)
 
@@ -141,14 +147,20 @@ Protect the supply with an aM/gG fuse if the short circuit current is above thes
 
 **Table 32: Selecting the Fuse, IEC**
 
-|**Option**|**Fuse type**|**Maximum fuse rating**|
-|---|---|---|
-|+ICF1, +ICF2, +ICF3|gG/aM|16 A|
-|+ICF4|gG/aM|25 A|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Fuse type</strong></th><th><strong>Maximum fuse rating</strong></th></tr>
+<tr><td>+ICF1, +ICF2, +ICF3</td><td>gG/aM</td><td>16 A</td></tr>
+<tr><td>+ICF4</td><td>gG/aM</td><td>25 A</td></tr>
+</table>
+</div>
 
 **Table 33: Selecting the Fuse, UL**
 
-|**Option**|**Fuse type**|**Maximum fuse rating**|
-|---|---|---|
-|+ICF1|Class J|15 A|
-|+ICF2, +ICF3, +ICF4|Class J or R|25 A|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Option</strong></th><th><strong>Fuse type</strong></th><th><strong>Maximum fuse rating</strong></th></tr>
+<tr><td>+ICF1</td><td>Class J</td><td>15 A</td></tr>
+<tr><td>+ICF2, +ICF3, +ICF4</td><td>Class J or R</td><td>25 A</td></tr>
+</table>
+</div>

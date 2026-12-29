@@ -6,29 +6,36 @@ Réglages permettant de faire fonctionner le moteur pendant une durée spécifiq
 
 #### 23-05 Interval Between Operation
 
-|**Valeur par défaut :**|0 min|**Type de paramètre :**|Plage (0–65535 min)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|0|
-|**Type de données :**|Uint16|**Changement pendant**<br>**l’exploitation :**|Vrai|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>0 min</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–65535 min)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Intervalle entre les démarrages du moteur en minutes. Lorsque ce paramètre est réglé sur 0. la fonction de temporisation est désactivée.
 
 #### 23-06 Running Time
 
-|**Valeur par défaut :**|60 s|**Type de paramètre :**|Plage (0–65535 s)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|0|
-|**Type de données :**|Uint16|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>60 s</td><td><strong>Type de paramètre :</strong></td><td>Plage (0–65535 s)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>0</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Uint16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Durée de fonctionnement du moteur après le démarrage en secondes.
 
 #### 23-07 Running Speed and Direction
 
-|**Valeur par défaut :**|50.0 Hz|**Type de paramètre :**|Plage (-400.0–400.0 Hz)|
-|---|---|---|---|
-|**Process :**|Tous les process|**Indice de conversion :**|-1|
-|**Type de données :**|Int16|**Changement pendant**|Vrai|
-|||**l’exploitation :**||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td><strong>Valeur par défaut :</strong></td><td>50.0 Hz</td><td><strong>Type de paramètre :</strong></td><td>Plage (-400.0–400.0 Hz)</td></tr>
+<tr><td><strong>Process :</strong></td><td>Tous les process</td><td><strong>Indice de conversion :</strong></td><td>-1</td></tr>
+<tr><td><strong>Type de données :</strong></td><td>Int16</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
+</table>
+</div>
 
 Vitesse de fonctionnement et sens en Hz. Une valeur positive signifie _Forward_ et une valeur négative signifie _Reverse_ .

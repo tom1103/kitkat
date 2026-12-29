@@ -68,14 +68,17 @@ Il n’est pas possible d’ajuster les paramètres spécifiés dans la configur
 
 <span id="page-72"></span>
 
-|**Indice**|**Nom du paramètre**|**Réglage des paramètres**|**Numéro de para-**<br>**mètre**|
-|---|---|---|---|
-|4.2.1.1|Motor Type|Induction motor or Permanent magnet<br>motor|407|
-|4.2.2.1|Nominal Power|Comme sur l’étiquette du moteur.|405|
-|4.2.2.2|Nominal Current|Comme sur l’étiquette du moteur.|400|
-|4.2.2.3|Nominal Speed|Comme sur l’étiquette du moteur.|402|
-|4.2.2.4|Nominal Frequency|Comme sur l’étiquette du moteur.|403|
-|4.2.2.5|Nominal Voltage|Comme sur l’étiquette du moteur.|401|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage des paramètres</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>4.2.1.1</td><td>Motor Type</td><td>Induction motor or Permanent magnet motor</td><td>407</td></tr>
+<tr><td>4.2.2.1</td><td>Nominal Power</td><td>Comme sur l’étiquette du moteur.</td><td>405</td></tr>
+<tr><td>4.2.2.2</td><td>Nominal Current</td><td>Comme sur l’étiquette du moteur.</td><td>400</td></tr>
+<tr><td>4.2.2.3</td><td>Nominal Speed</td><td>Comme sur l’étiquette du moteur.</td><td>402</td></tr>
+<tr><td>4.2.2.4</td><td>Nominal Frequency</td><td>Comme sur l’étiquette du moteur.</td><td>403</td></tr>
+<tr><td>4.2.2.5</td><td>Nominal Voltage</td><td>Comme sur l’étiquette du moteur.</td><td>401</td></tr>
+</table>
+</div>
 
 **REMARQUE :** La modification des données de l’étiquette produit entraîne la réinitialisation des données avancées du moteur avec les valeurs par défaut et la perte des résultats de l’AMA.
 
@@ -83,10 +86,12 @@ Il n’est pas possible d’ajuster les paramètres spécifiés dans la configur
 
 Les données avancées du moteur, nécessaires pour des performances de contrôle moteur optimales (décrites à l’étape 3), peuvent être saisies manuellement ou mesurées et calculées d’après l’AMA. La mesure des données doit être effectuée à l’arrêt avec le paramètre suivant :
 
-|**Indice**|**Nom du paramètre**|**Réglage des paramètres**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|4.2.1.3|AMA Mode|Motor data|420|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage des paramètres</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>4.2.1.3</td><td>AMA Mode</td><td>Motor data</td><td>420</td></tr>
+</table>
+</div>
 
    - **REMARQUE :** L’AMA nécessite un signal de démarrage actif pour être exécutée. Après l’exécution de l’AMA, le réglage du mode AMA passe automatiquement sur Off et une notification doit être confirmée. Un nouveau signal de démarrage est nécessaire pour démarrer le moteur. Cela permet d’éviter un démarrage imprévu causé par le signal de démarrage actif. Consulter le Guide de sécurité pour l’installation des variateurs de fréquence de la série iC7 pour obtenir des informations de sécurité en cas de démarrage imprévu.
 
@@ -94,42 +99,53 @@ Les données avancées du moteur, nécessaires pour des performances de contrôl
 
 **Tableau 15: Moteurs à induction asynchrones**
 
-|**Indice**|**Nom du paramètre**|**Réglage des paramètres**|**Numéro de para-**<br>**mètre**|
-|---|---|---|---|
-|4.2.3.1|Stator Resistance Rs|Résultat de l’AMA ou comme indiqué sur<br>la fiche technique du moteur.|408|
-|4.2.3.2|Rotor Resistance Rr|Résultat de l’AMA ou comme indiqué sur<br>la fiche technique du moteur.|409|
-|4.2.3.3|Iron Loss Resistance Rfe|Résultat de l’AMA ou comme indiqué sur<br>la fiche technique du moteur.|413|
-|4.2.3.4|Stator Leakage Reactance Xls|Résultat de l’AMA ou comme indiqué sur<br>la fiche technique du moteur.|440|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage des paramètres</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>4.2.3.1</td><td>Stator Resistance Rs</td><td>Résultat de l’AMA ou comme indiqué sur la fiche technique du moteur.</td><td>408</td></tr>
+<tr><td>4.2.3.2</td><td>Rotor Resistance Rr</td><td>Résultat de l’AMA ou comme indiqué sur la fiche technique du moteur.</td><td>409</td></tr>
+<tr><td>4.2.3.3</td><td>Iron Loss Resistance Rfe</td><td>Résultat de l’AMA ou comme indiqué sur la fiche technique du moteur.</td><td>413</td></tr>
+<tr><td>4.2.3.4</td><td>Stator Leakage Reactance Xls</td><td>Résultat de l’AMA ou comme indiqué sur la fiche technique du moteur.</td><td>440</td></tr>
+</table>
+</div>
 
 <span id="page-73"></span>
 
 **Tableau 15: Moteurs à induction asynchrones - (suite)**
 
-|**Indice**|**Nom du paramètre**|**Réglage des paramètres**|**Numéro de para-**<br>**mètre**|
-|---|---|---|---|
-|4.2.3.5|Rotor Leakage Resistance Xlr|Résultat de l’AMA ou comme indiqué sur<br>la fiche technique du moteur.|441|
-|4.2.3.6|Magnetizing Reactance Xm|Résultat de l’AMA ou comme indiqué sur<br>la fiche technique du moteur.|442|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage des paramètres</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>4.2.3.5</td><td>Rotor Leakage Resistance Xlr</td><td>Résultat de l’AMA ou comme indiqué sur la fiche technique du moteur.</td><td>441</td></tr>
+<tr><td>4.2.3.6</td><td>Magnetizing Reactance Xm</td><td>Résultat de l’AMA ou comme indiqué sur la fiche technique du moteur.</td><td>442</td></tr>
+</table>
+</div>
 
 **Tableau 16: Moteurs à magnétisation permanente**
 
-|**Indice**|**Nom du paramètre**|**Réglage des paramètres**|**Numéro de para-**<br>**mètre**|
-|---|---|---|---|
-|4.2.4.2|Stator Resistance Rs|Résultat de l’AMA ou comme sur<br>l’étiquette produit du moteur.|408|
-|4.2.4.3|d-axis Inductance Ld|Résultat de l’AMA ou comme sur<br>l’étiquette produit du moteur.|417|
-|4.2.4.4|d-axis Inductance LdSat|Résultat de l’AMA ou comme sur<br>l’étiquette produit du moteur.|418|
-|4.2.4.5|Ld Saturation Point|Résultat de l’AMA ou comme sur<br>l’étiquette produit du moteur.|426|
-|4.2.4.6|q-axis Inductance Lq|Résultat de l’AMA ou comme sur<br>l’étiquette produit du moteur.|427|
-|4.2.4.7|q-axis Inductance LqSat|Résultat de l’AMA ou comme sur<br>l’étiquette produit du moteur.|422|
-|4.2.4.8|Lq Saturation Point|Résultat de l’AMA ou comme sur<br>l’étiquette produit du moteur.|424|
-|4.2.4.1|Back EMF|Uniquement pour les moteurs à magné-<br>tisation permanente, comme indiqué<br>sur la fiche technique du moteur, à 1 000<br>tr/min.|415|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage des paramètres</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>4.2.4.2</td><td>Stator Resistance Rs</td><td>Résultat de l’AMA ou comme sur l’étiquette produit du moteur.</td><td>408</td></tr>
+<tr><td>4.2.4.3</td><td>d-axis Inductance Ld</td><td>Résultat de l’AMA ou comme sur l’étiquette produit du moteur.</td><td>417</td></tr>
+<tr><td>4.2.4.4</td><td>d-axis Inductance LdSat</td><td>Résultat de l’AMA ou comme sur l’étiquette produit du moteur.</td><td>418</td></tr>
+<tr><td>4.2.4.5</td><td>Ld Saturation Point</td><td>Résultat de l’AMA ou comme sur l’étiquette produit du moteur.</td><td>426</td></tr>
+<tr><td>4.2.4.6</td><td>q-axis Inductance Lq</td><td>Résultat de l’AMA ou comme sur l’étiquette produit du moteur.</td><td>427</td></tr>
+<tr><td>4.2.4.7</td><td>q-axis Inductance LqSat</td><td>Résultat de l’AMA ou comme sur l’étiquette produit du moteur.</td><td>422</td></tr>
+<tr><td>4.2.4.8</td><td>Lq Saturation Point</td><td>Résultat de l’AMA ou comme sur l’étiquette produit du moteur.</td><td>424</td></tr>
+<tr><td>4.2.4.1</td><td>Back EMF</td><td>Uniquement pour les moteurs à magné-tisation permanente, comme indiqué sur la fiche technique du moteur, à 1 000 tr/min.</td><td>415</td></tr>
+</table>
+</div>
 
 **4.** Configurer le contrôle moteur.
 
-|**Indice**|**Nom du paramètre**|**Réglage des paramètres**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|4.3.1.1|Motor Control Principle|Contrôle FVC+|2503|
-|4.3.3.1|Continuous Rs Estimation|Enabled|428|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage des paramètres</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>4.3.1.1</td><td>Motor Control Principle</td><td>Contrôle FVC+</td><td>2503</td></tr>
+<tr><td>4.3.3.1</td><td>Continuous Rs Estimation</td><td>Enabled</td><td>428</td></tr>
+</table>
+</div>
 
 **Remarque :** Pour les principes de contrôle du moteur VVC+ et U/f, ce qui suit s’applique :
 
@@ -147,11 +163,13 @@ La fonction de relais thermique électronique (ETR) protège le moteur contre la
 
 exigences pertinentes de la norme UL 61800-5-1, y compris l’exigence de conservation de la mémoire thermique, et garantit un niveau de protection de classe 20. L’ETR peut être configuré et la charge thermique du moteur peut être visualisée à l’aide des paramètres suivants :
 
-|**Indice**|**Nom du paramètre**|**Réglage des paramètres**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|4.5.4|ETR Overtemperature Response|Fault, ramp to coast|2825|
-|4.1.16|Motor Thermal Load (ETR)|Varies (Readout)|2951|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglage des paramètres</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>4.5.4</td><td>ETR Overtemperature Response</td><td>Fault, ramp to coast</td><td>2825</td></tr>
+<tr><td>4.1.16</td><td>Motor Thermal Load (ETR)</td><td>Varies (Readout)</td><td>2951</td></tr>
+</table>
+</div>
 
 Le défaut 0x7120-4177 Motor Thermal Overload est émis lorsque la charge thermique du moteur a atteint 100 %.
 
@@ -171,60 +189,73 @@ La procédure suivante décrit les étapes supplémentaires pour contrôler la v
 
 **3.** Configurer le mode de fonctionnement pour la commande de vitesse.
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.4.2.16|Operation Mode|Speed control|2500|
-|5.4.2.19|Motor Feedback Mode|Boucle ouverte|2502|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.4.2.16</td><td>Operation Mode</td><td>Speed control</td><td>2500</td></tr>
+<tr><td>5.4.2.19</td><td>Motor Feedback Mode</td><td>Boucle ouverte</td><td>2502</td></tr>
+</table>
+</div>
 
 **4.** Configurer le type de référence de vitesse utilisé pour la source de commande avancée.
 
 <span id="page-75"></span>
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.5.6.2.1|Adv. Speed Reference|Fieldbus reference, Reference 1 input|1915|
-|5.5.6.2.2|Adv. Speed Reference Logic|Sum|1916|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.5.6.2.1</td><td>Adv. Speed Reference</td><td>Fieldbus reference, Reference 1 input</td><td>1915</td></tr>
+<tr><td>5.5.6.2.2</td><td>Adv. Speed Reference Logic</td><td>Sum</td><td>1916</td></tr>
+</table>
+</div>
 
 **5.** Configurer les réglages de vitesse limite.
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.8.3.1|Positive Speed Limit|1500 RPM|1729|
-|5.8.3.2|Negative Speed Limit|-1500 RPM|1728|
-|5.8.3.3|Minimum Speed Limit|0 tr/min|1722|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.8.3.1</td><td>Positive Speed Limit</td><td>1500 RPM</td><td>1729</td></tr>
+<tr><td>5.8.3.2</td><td>Negative Speed Limit</td><td>-1500 RPM</td><td>1728</td></tr>
+<tr><td>5.8.3.3</td><td>Minimum Speed Limit</td><td>0 tr/min</td><td>1722</td></tr>
+</table>
+</div>
 
 **6.** Configurer la rampe.
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**<br>**mètre**|
-|---|---|---|---|
-|5.8.6.1.1|Ramp Selector|Ramp 1|1100|
-|5.8.6.2.1|Ramp 1 Type|Linear ramp|1125|
-|5.8.6.2.2|Ramp 1 Accel. Time|5 s.|1101|
-|5.8.6.2.3|Ramp 1 Decel. Time|5 s.|1105|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.8.6.1.1</td><td>Ramp Selector</td><td>Ramp 1</td><td>1100</td></tr>
+<tr><td>5.8.6.2.1</td><td>Ramp 1 Type</td><td>Linear ramp</td><td>1125</td></tr>
+<tr><td>5.8.6.2.2</td><td>Ramp 1 Accel. Time</td><td>5 s.</td><td>1101</td></tr>
+<tr><td>5.8.6.2.3</td><td>Ramp 1 Decel. Time</td><td>5 s.</td><td>1105</td></tr>
+</table>
+</div>
 
 **7.** Configurer les réglages de référence et d’entrée en fonction du type de référence sélectionné.
 
 **Tableau 17: Réglages de référence**
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.8.4.1|Speed Reference 1 Input|Basic I/O T33|501|
-|5.8.4.3|Speed Reference 1 Maximum|1500 RPM|1724|
-|5.8.4.4|Speed Reference 1 Minimum|0 tr/min|1725|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.8.4.1</td><td>Speed Reference 1 Input</td><td>Basic I/O T33</td><td>501</td></tr>
+<tr><td>5.8.4.3</td><td>Speed Reference 1 Maximum</td><td>1500 RPM</td><td>1724</td></tr>
+<tr><td>5.8.4.4</td><td>Speed Reference 1 Minimum</td><td>0 tr/min</td><td>1725</td></tr>
+</table>
+</div>
 
 **Tableau 18: Basic I/O Settings**
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|9.5.2.1|T33 Terminal Mode|Analog input|2020|
-|9.5.2.2|T33 Terminal Type|Voltage|2273|
-|9.5.2.3|T33 Minimum Value|0 V|2272|
-|9.5.2.4|T33 Maximum Value|10 V|2271|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>9.5.2.1</td><td>T33 Terminal Mode</td><td>Analog input</td><td>2020</td></tr>
+<tr><td>9.5.2.2</td><td>T33 Terminal Type</td><td>Voltage</td><td>2273</td></tr>
+<tr><td>9.5.2.3</td><td>T33 Minimum Value</td><td>0 V</td><td>2272</td></tr>
+<tr><td>9.5.2.4</td><td>T33 Maximum Value</td><td>10 V</td><td>2271</td></tr>
+</table>
+</div>
 
 **8.** En option : Configurer les réglages pour le réglage automatique du contrôleur de vitesse.
 
@@ -234,11 +265,13 @@ Effectuer également un réglage automatique des réglages du contrôleur de vit
 
 <span id="page-76"></span>
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.8.11.1|Speed Controller Auto Tuning|Enabled|4546|
-|5.3.2.1|Inertia Estimation Mode|Without load profile|668|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.8.11.1</td><td>Speed Controller Auto Tuning</td><td>Enabled</td><td>4546</td></tr>
+<tr><td>5.3.2.1</td><td>Inertia Estimation Mode</td><td>Without load profile</td><td>668</td></tr>
+</table>
+</div>
 
 **REMARQUE :** Le réglage recommandé pour le paramètre 5.3.2.1 Inertia Estimation Mode dépend de la caractéristique de couple configurée avec le paramètre 5.3.3.1 Torque Characteristic. Sélectionner Without load profile pour une charge à couple constant et With profile pour une charge à couple variable.
 
@@ -272,14 +305,16 @@ La procédure est décrite à l’aide du schéma de câblage suivant.
 
 **5.** Configurer les réglages de limite de couple.
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.9.2.1|Positive Torque Limit|150 %|1810|
-|5.9.2.2|Negative Torque Limit|-150 %|1811|
-|5.9.2.3|Motoring Torque Limit|100%|1321|
-|5.9.2.4|Regenerative Torque Limit|100%|1323|
-|5.9.2.5|Speed Limit Mode Torque Ctrl.|Pos./Neg. speed limit|2332|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.9.2.1</td><td>Positive Torque Limit</td><td>150 %</td><td>1810</td></tr>
+<tr><td>5.9.2.2</td><td>Negative Torque Limit</td><td>-150 %</td><td>1811</td></tr>
+<tr><td>5.9.2.3</td><td>Motoring Torque Limit</td><td>100%</td><td>1321</td></tr>
+<tr><td>5.9.2.4</td><td>Regenerative Torque Limit</td><td>100%</td><td>1323</td></tr>
+<tr><td>5.9.2.5</td><td>Speed Limit Mode Torque Ctrl.</td><td>Pos./Neg. speed limit</td><td>2332</td></tr>
+</table>
+</div>
 
 Pour plus d’informations sur les modes de limites flexibles, voir 6.6.9.3 Limites (indice de menu 5.9.2).
 
@@ -293,25 +328,29 @@ Pour plus d’informations sur les modes de limites flexibles, voir 6.6.9.3 Limi
 
 **Tableau 19: Réglages de référence**
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.9.3.1|Torque Reference 1 Input|Basic I/O T33|4534|
-|5.9.3.3|Torque Reference 1 Maximum|100%|4530|
-|5.9.3.4|Torque Reference 1 Minimum|0%|4531|
-|5.9.3.14|Torque Reference Ramp Time|10 s|2330|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.9.3.1</td><td>Torque Reference 1 Input</td><td>Basic I/O T33</td><td>4534</td></tr>
+<tr><td>5.9.3.3</td><td>Torque Reference 1 Maximum</td><td>100%</td><td>4530</td></tr>
+<tr><td>5.9.3.4</td><td>Torque Reference 1 Minimum</td><td>0%</td><td>4531</td></tr>
+<tr><td>5.9.3.14</td><td>Torque Reference Ramp Time</td><td>10 s</td><td>2330</td></tr>
+</table>
+</div>
 
 <span id="page-78"></span>
 
 **Tableau 20: Basic I/O Settings**
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|9.5.2.1|T33 Terminal Mode|Analog input|2020|
-|9.5.2.2|T33 Terminal Type|Voltage|2273|
-|9.5.2.3|T33 Minimum Value|0 V|2272|
-|9.5.2.4|T33 Maximum Value|10 V|2271|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>9.5.2.1</td><td>T33 Terminal Mode</td><td>Analog input</td><td>2020</td></tr>
+<tr><td>9.5.2.2</td><td>T33 Terminal Type</td><td>Voltage</td><td>2273</td></tr>
+<tr><td>9.5.2.3</td><td>T33 Minimum Value</td><td>0 V</td><td>2272</td></tr>
+<tr><td>9.5.2.4</td><td>T33 Maximum Value</td><td>10 V</td><td>2271</td></tr>
+</table>
+</div>
 
 ## 5.6 Configuration du contrôle de process
 
@@ -345,58 +384,71 @@ Ce process de configuration contient les caractéristiques suivantes :
 
 **4.** Sélectionner le contrôleur de process comme référence dans les réglages de la source de commande.
 
-|**Indice**|**Nom du paramètre**|**Réglages recommandés**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.5.6.2.6|Adv. Process Reference|Fieldbus reference/Reference 1 input|6054|
-|5.5.6.2.7|Adv. Process Reference Logic|Source 1|6045|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Réglages recommandés</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.5.6.2.6</td><td>Adv. Process Reference</td><td>Fieldbus reference/Reference 1 input</td><td>6054</td></tr>
+<tr><td>5.5.6.2.7</td><td>Adv. Process Reference Logic</td><td>Source 1</td><td>6045</td></tr>
+</table>
+</div>
 
 **5.** Ajuster les réglages de la référence de process et du signal de retour en fonction de l’application. Dans cet exemple, la plage de fonctionnement est comprise entre 0 et 4 bar.
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**<br>**mètre**|
-|---|---|---|---|
-|5.10.3.1|Process Reference Max.|4 bar|6013|
-|5.10.3.2|Process Reference Min.|0 bar|6014|
-|5.10.3.3|Process Reference 1 Input|Basic I/O T33|6025|
-|5.10.4.1|Feedback Mode|Feedback 1|6008|
-|5.10.4.2|Feedback 1 Type|Analog feedback terminal|6021|
-|5.10.4.3|Feedback 1 Maximum Scaling|4 bar|6015|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.10.3.1</td><td>Process Reference Max.</td><td>4 bar</td><td>6013</td></tr>
+<tr><td>5.10.3.2</td><td>Process Reference Min.</td><td>0 bar</td><td>6014</td></tr>
+<tr><td>5.10.3.3</td><td>Process Reference 1 Input</td><td>Basic I/O T33</td><td>6025</td></tr>
+<tr><td>5.10.4.1</td><td>Feedback Mode</td><td>Feedback 1</td><td>6008</td></tr>
+<tr><td>5.10.4.2</td><td>Feedback 1 Type</td><td>Analog feedback terminal</td><td>6021</td></tr>
+<tr><td>5.10.4.3</td><td>Feedback 1 Maximum Scaling</td><td>4 bar</td><td>6015</td></tr>
+</table>
+</div>
 
 <span id="page-80"></span>
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.10.4.4|Feedback 1 Minimum Scaling|0 bar|6016|
-|5.10.4.5|Analog Input Feedback 1|Basic I/O T34|6027|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.10.4.4</td><td>Feedback 1 Minimum Scaling</td><td>0 bar</td><td>6016</td></tr>
+<tr><td>5.10.4.5</td><td>Analog Input Feedback 1</td><td>Basic I/O T34</td><td>6027</td></tr>
+</table>
+</div>
 
 **6.** Configurer les caractéristiques électriques des bornes d’entrée analogique 33 et 34 pour la référence et le retour.
 
 **Tableau 21: Réglages de la borne 33**
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|9.5.2.2|T33 Terminal Type|Voltage|2273|
-|9.5.2.3|T33 Minimum Value|0 V|2272|
-|9.5.2.4|T33 Maximum Value|10 V|2271|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>9.5.2.2</td><td>T33 Terminal Type</td><td>Voltage</td><td>2273</td></tr>
+<tr><td>9.5.2.3</td><td>T33 Minimum Value</td><td>0 V</td><td>2272</td></tr>
+<tr><td>9.5.2.4</td><td>T33 Maximum Value</td><td>10 V</td><td>2271</td></tr>
+</table>
+</div>
 
 **Tableau 22: Réglages de la borne 34**
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|9.5.3.2|T34 Terminal Type|Current|2279|
-|9.5.3.3|T34 Minimum Value|4 mA|2278|
-|9.5.3.4|T34 Maximum Value|20 mA|2277|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>9.5.3.2</td><td>T34 Terminal Type</td><td>Current</td><td>2279</td></tr>
+<tr><td>9.5.3.3</td><td>T34 Minimum Value</td><td>4 mA</td><td>2278</td></tr>
+<tr><td>9.5.3.4</td><td>T34 Maximum Value</td><td>20 mA</td><td>2277</td></tr>
+</table>
+</div>
 
 **7.** Afin de garantir des performances de contrôle optimales pour le système, effectuer un réglage automatique du contrôleur de process. L’optimisation des réglages concerne la référence ou une référence type du système.
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.10.7.1|Process Controller Auto Tuning|Enabled|6901|
-|5.10.7.2|Auto Tuning Reference|2,3 bar|6902|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.10.7.1</td><td>Process Controller Auto Tuning</td><td>Enabled</td><td>6901</td></tr>
+<tr><td>5.10.7.2</td><td>Auto Tuning Reference</td><td>2,3 bar</td><td>6902</td></tr>
+</table>
+</div>
 
 **REMARQUE :** Les réglages par défaut ne nécessitent aucune modification avant un réglage automatique.
 
@@ -406,21 +458,25 @@ Ce process de configuration contient les caractéristiques suivantes :
 
 **9.** Activer le contrôleur de process.
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.10.1.10|Process Controller Enabled|Enabled|6053|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.10.1.10</td><td>Process Controller Enabled</td><td>Enabled</td><td>6053</td></tr>
+</table>
+</div>
 
 **10.** Dans des applications comme le contrôle de la pression avec des pompes centrifuges, des économies d’énergie supplémentaires peuvent être réalisées en utilisant la fonction d’optimisation automatique de l’énergie (AEO). Pour utiliser cette fonction, configurer les paramètres suivants :
 
 <span id="page-81"></span>
 
-|**Indice**|**Nom du paramètre**|**Exemple de réglage**|**Numéro de para-**|
-|---|---|---|---|
-||||**mètre**|
-|5.3.3.1|Torque Characteristic|Automatic Energy Optimization (AEO)|2809|
-|5.3.3.2|AEO Minimum Speed|10 Hz|2810|
-|5.3.3.3|AEO Minimum Magnetization|40%|2811|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Exemple de réglage</strong></th><th><strong>Numéro de para-mètre</strong></th></tr>
+<tr><td>5.3.3.1</td><td>Torque Characteristic</td><td>Automatic Energy Optimization (AEO)</td><td>2809</td></tr>
+<tr><td>5.3.3.2</td><td>AEO Minimum Speed</td><td>10 Hz</td><td>2810</td></tr>
+<tr><td>5.3.3.3</td><td>AEO Minimum Magnetization</td><td>40%</td><td>2811</td></tr>
+</table>
+</div>
 
 **REMARQUE :** Pour lancer l’application, un signal de démarrage est nécessaire si celui-ci a été supprimé après le réglage automatique.
 
@@ -442,26 +498,33 @@ Dans cet exemple, la fonctionnalité est configurée avec une référence de vit
 
 **1.** Sélectionner I/O comme source de commande active. Cette sélection affecte le groupe de paramètres utilisé pour configurer les signaux de démarrage et d’arrêt.
 
-|**Indice**|**Paramètre**|**Réglage des paramètres**|**Numéro de**<br>**paramètre**|
-|---|---|---|---|
-|5.5.2.1|Control Place Selection|3 (I/O Control)|114|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage des paramètres</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>5.5.2.1</td><td>Control Place Selection</td><td>3 (I/O Control)</td><td>114</td></tr>
+</table>
+</div>
 
 **2.** Régler le signal de démarrage sur un démarrage par impulsions en sélectionnant High Pulse Start et activer l’entrée T15 comme entrée d’arrêt.
 
-|**Indice**|**Paramètre**|**Réglage des paramètres**|**Numéro de**|
-|---|---|---|---|
-||||**paramètre**|
-|5.5.5.1.1|Start Input|Basic I/O T13 Digital Input|200|
-|5.5.5.1.8|Start Signal Mode|2 (High Pulse Start)|211|
-|5.5.5.1.3|Stop Inverse Input|Basic I/O T15 Digital Input|201|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage des paramètres</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>5.5.5.1.1</td><td>Start Input</td><td>Basic I/O T13 Digital Input</td><td>200</td></tr>
+<tr><td>5.5.5.1.8</td><td>Start Signal Mode</td><td>2 (High Pulse Start)</td><td>211</td></tr>
+<tr><td>5.5.5.1.3</td><td>Stop Inverse Input</td><td>Basic I/O T15 Digital Input</td><td>201</td></tr>
+</table>
+</div>
 
 **3.** Régler la borne T33 comme entrée de référence avec un signal compris entre 0 et 10 V.
 
-|**Indice**|**Paramètre**|**Réglage des paramètres**|**Numéro de**|
-|---|---|---|---|
-||||**paramètre**|
-|9.5.2.2|T33 Terminal Type|1 (Voltage)|2273|
-|9.5.2.3|T33 Minimum Value|0|2272|
-|9.5.2.4|T33 Maximum Value|10|2271|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice</strong></th><th><strong>Paramètre</strong></th><th><strong>Réglage des paramètres</strong></th><th><strong>Numéro de paramètre</strong></th></tr>
+<tr><td>9.5.2.2</td><td>T33 Terminal Type</td><td>1 (Voltage)</td><td>2273</td></tr>
+<tr><td>9.5.2.3</td><td>T33 Minimum Value</td><td>0</td><td>2272</td></tr>
+<tr><td>9.5.2.4</td><td>T33 Maximum Value</td><td>10</td><td>2271</td></tr>
+</table>
+</div>
 
 <span id="page-83"></span>

@@ -216,11 +216,14 @@ Compruebe que los elementos suministrados y la información de la etiqueta del p
 
 Figura **1: Ejemplo de una etiqueta de producto**
 
-|1|Código tipo|2<br>Código numérico (P/N) y número de serie (S/N)|
-|---|---|---|
-|3|Potencia nominal|4<br>Intensidad, frecuencia y tensión de entrada/salida|
-|5|Grado de protección de las protecciones|6<br>Tamaño del alojamiento|
-|7|Código 2D|8<br>Etiqueta de producto con el tiempo de descarga|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>1</td><td>Código tipo</td><td>2</td><td>Código numérico (P/N) y número de serie (S/N)</td></tr>
+<tr><td>3</td><td>Potencia nominal</td><td>4</td><td>Intensidad, frecuencia y tensión de entrada/salida</td></tr>
+<tr><td>5</td><td>Grado de protección de las protecciones</td><td>6</td><td>Tamaño del alojamiento</td></tr>
+<tr><td>7</td><td>Código 2D</td><td>8</td><td>Etiqueta de producto con el tiempo de descarga</td></tr>
+</table>
+</div>
 
 ## 1.8 Instalación conforme a EMC
 

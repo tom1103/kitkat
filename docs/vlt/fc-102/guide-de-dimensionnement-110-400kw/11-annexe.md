@@ -2,52 +2,55 @@
 
 ## 11.1 Abréviations et conventions
 
-|°C|Degrés Celsius|
-|---|---|
-|°F|Degrés Fahrenheit|
-|Ω|Ohm|
-|CA|Courant alternatif|
-|AEO|Optimisation automatique de l’énergie|
-|ACP|Processeur de contrôle de l’application|
-|AMA|Adaptation automatique au moteur|
-|AWG|American Wire Gauge (calibre américain des fils)|
-|CPU|Unité centrale|
-|CSIV|Valeurs d’initialisation spécifiques au client|
-|Couple<br>constant|Transformateur de courant|
-|CC|Courant continu|
-|DVM|Voltmètre numérique|
-|EEPROM|Mémoire morte programmable effaçable électri-<br>quement|
-|CEM|Compatibilité électromagnétique|
-|EMI|Interférence électromagnétique|
-|ESD|Décharge électrostatique|
-|ETR|Relais thermique électronique|
-|fM,N|Fréquence nominale du moteur|
-|HF|Fréquence haute|
-|HVAC|Chauffage, ventilation et air conditionné|
-|Hz|Hertz|
-|ILIM|Limite de courant|
-|IINV|Courant de sortie nominal onduleur|
-|IM,N|Courant nominal du moteur|
-|IVLT,MAX|Courant de sortie maximal|
-|IVLT,N|Courant nominal de sortie fourni par le variateur|
-|CEI|Commission électrotechnique internationale|
-|IGBT|Transistor bipolaire à grille isolée|
-|E/S|Entrées/sorties|
-|IP|Protection contre les infiltrations|
-|kHz|Kilohertz|
-|kW|Kilowatt|
-|Ld|Inductance moteur axe d|
-|Lq|Inductance moteur axe q|
-|LC|Bobine d’induction-condensateur|
-|LCP|Panneau de commande local|
-|LED|Diode électroluminescente|
-|LOP|Panneau de commande local|
-|mA|Milliampère|
-|MCB|Disjoncteurs miniatures|
-|MCO|Option de contrôle de mouvement|
-|MCP|Processeur de contrôle du moteur|
-|MCT|Outil de contrôle du mouvement|
-|MDCIC|Carte d’interface de commande multi-variateurs|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>°C</td><td>Degrés Celsius</td></tr>
+<tr><td>°F</td><td>Degrés Fahrenheit</td></tr>
+<tr><td>Ω</td><td>Ohm</td></tr>
+<tr><td>CA</td><td>Courant alternatif</td></tr>
+<tr><td>AEO</td><td>Optimisation automatique de l’énergie</td></tr>
+<tr><td>ACP</td><td>Processeur de contrôle de l’application</td></tr>
+<tr><td>AMA</td><td>Adaptation automatique au moteur</td></tr>
+<tr><td>AWG</td><td>American Wire Gauge (calibre américain des ﬁls)</td></tr>
+<tr><td>CPU</td><td>Unité centrale</td></tr>
+<tr><td>CSIV</td><td>Valeurs d’initialisation spéciﬁques au client</td></tr>
+<tr><td>Couple constant</td><td>Transformateur de courant</td></tr>
+<tr><td>CC</td><td>Courant continu</td></tr>
+<tr><td>DVM</td><td>Voltmètre numérique</td></tr>
+<tr><td>EEPROM</td><td>Mémoire morte programmable eﬀaçable électri-quement</td></tr>
+<tr><td>CEM</td><td>Compatibilité électromagnétique</td></tr>
+<tr><td>EMI</td><td>Interférence électromagnétique</td></tr>
+<tr><td>ESD</td><td>Décharge électrostatique</td></tr>
+<tr><td>ETR</td><td>Relais thermique électronique</td></tr>
+<tr><td>fM,N</td><td>Fréquence nominale du moteur</td></tr>
+<tr><td>HF</td><td>Fréquence haute</td></tr>
+<tr><td>HVAC</td><td>Chauﬀage, ventilation et air conditionné</td></tr>
+<tr><td>Hz</td><td>Hertz</td></tr>
+<tr><td>ILIM</td><td>Limite de courant</td></tr>
+<tr><td>IINV</td><td>Courant de sortie nominal onduleur</td></tr>
+<tr><td>IM,N</td><td>Courant nominal du moteur</td></tr>
+<tr><td>IVLT,MAX</td><td>Courant de sortie maximal</td></tr>
+<tr><td>IVLT,N</td><td>Courant nominal de sortie fourni par le variateur</td></tr>
+<tr><td>CEI</td><td>Commission électrotechnique internationale</td></tr>
+<tr><td>IGBT</td><td>Transistor bipolaire à grille isolée</td></tr>
+<tr><td>E/S</td><td>Entrées/sorties</td></tr>
+<tr><td>IP</td><td>Protection contre les inﬁltrations</td></tr>
+<tr><td>kHz</td><td>Kilohertz</td></tr>
+<tr><td>kW</td><td>Kilowatt</td></tr>
+<tr><td>Ld</td><td>Inductance moteur axe d</td></tr>
+<tr><td>Lq</td><td>Inductance moteur axe q</td></tr>
+<tr><td>LC</td><td>Bobine d’induction-condensateur</td></tr>
+<tr><td>LCP</td><td>Panneau de commande local</td></tr>
+<tr><td>LED</td><td>Diode électroluminescente</td></tr>
+<tr><td>LOP</td><td>Panneau de commande local</td></tr>
+<tr><td>mA</td><td>Milliampère</td></tr>
+<tr><td>MCB</td><td>Disjoncteurs miniatures</td></tr>
+<tr><td>MCO</td><td>Option de contrôle de mouvement</td></tr>
+<tr><td>MCP</td><td>Processeur de contrôle du moteur</td></tr>
+<tr><td>MCT</td><td>Outil de contrôle du mouvement</td></tr>
+<tr><td>MDCIC</td><td>Carte d’interface de commande multi-variateurs</td></tr>
+</table>
+</div>
 
 |mV|Millivolts|
 |---|---|
@@ -103,29 +106,32 @@
 
 Le réglage du paramétre 0-03 Réglages régionaux sur [0] International ou [1] Amérique Nord change les réglages par défaut de certains paramètres. Le Tableau 11.2 répertorie les paramètres qui sont affectés par ce réglage.
 
-|**Paramètre**|**Valeur du paramètre par défaut : Interna-**<br>**tional**|**Valeur du paramètre par défaut : Amérique**<br>**Nord**|
-|---|---|---|
-|Paramétre 0-03 Réglages régionaux|International|Amérique Nord|
-|Paramétre 0-71 Format date|JJ-MM-AAAA|MM/JJ/AAAA|
-|Paramétre 0-72 Format heure|24 h|12 h|
-|Paramétre 1-20 Puissance moteur [kW]|1)|1)|
-|Paramétre 1-21 Puissance moteur [CV]|2)|2)|
-|Paramétre 1-22 Tension moteur|230 V/400 V/575 V|208 V/460 V/575 V|
-|Paramétre 1-23 Fréq. moteur|50 Hz|60 Hz|
-|Paramétre 3-03 Réf. max.|50 Hz|60 Hz|
-|Paramétre 3-04 Fonction référence|Somme|Externe/prédéfinie|
-|Paramétre 4-13 Vit.mot., limite supér. [tr/<br>min]<sup>3)</sup>|1 500 tr/min|1 800 tr/min|
-|Paramétre 4-14 Vitesse moteur limite haute<br>[Hz]<sup>4)</sup>|50 Hz|60 Hz|
-|Paramétre 4-19 Frq.sort.lim.hte|100 Hz|120 Hz|
-|Paramétre 4-53 Avertis. vitesse haute|1 500 tr/min|1 800 tr/min|
-|Paramétre 5-12 E.digit.born.27|Lâchage|Verrouillage ext.|
-|Paramétre 5-40 Fonction relais|Alarme|Pas d’alarme|
-|Paramétre 6-15 Val.ret./Réf.haut.born.53|50|60|
-|Paramétre 6-50 S.born.42|Vitesse|Vit. 4-20 mA|
-|Paramétre 14-20 Mode reset|Reset manuel|Reset auto. infini|
-|Paramétre 22-85 Vit pt de fonctionnement [tr/<br>min]<sup>3)</sup>|1 500 tr/min|1 800 tr/min|
-|Paramétre 22-86 Vit. à pt de fonctionnement<br>[Hz]|50 Hz|60 Hz|
-|Paramétre 24-04 Réf. max. mode incendie|50 Hz|60 Hz|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Valeur du paramètre par défaut : Interna-tional</strong></th><th><strong>Valeur du paramètre par défaut : Amérique Nord</strong></th></tr>
+<tr><td>Paramétre 0-03 Réglages régionaux</td><td>International</td><td>Amérique Nord</td></tr>
+<tr><td>Paramétre 0-71 Format date</td><td>JJ-MM-AAAA</td><td>MM/JJ/AAAA</td></tr>
+<tr><td>Paramétre 0-72 Format heure</td><td>24 h</td><td>12 h</td></tr>
+<tr><td>Paramétre 1-20 Puissance moteur [kW]</td><td>1)</td><td>1)</td></tr>
+<tr><td>Paramétre 1-21 Puissance moteur [CV]</td><td>2)</td><td>2)</td></tr>
+<tr><td>Paramétre 1-22 Tension moteur</td><td>230 V/400 V/575 V</td><td>208 V/460 V/575 V</td></tr>
+<tr><td>Paramétre 1-23 Fréq. moteur</td><td>50 Hz</td><td>60 Hz</td></tr>
+<tr><td>Paramétre 3-03 Réf. max.</td><td>50 Hz</td><td>60 Hz</td></tr>
+<tr><td>Paramétre 3-04 Fonction référence</td><td>Somme</td><td>Externe/prédéﬁnie</td></tr>
+<tr><td>Paramétre 4-13 Vit.mot., limite supér. [tr/min]<sup>3)</sup></td><td>1 500 tr/min</td><td>1 800 tr/min</td></tr>
+<tr><td>Paramétre 4-14 Vitesse moteur limite haute [Hz]<sup>4)</sup></td><td>50 Hz</td><td>60 Hz</td></tr>
+<tr><td>Paramétre 4-19 Frq.sort.lim.hte</td><td>100 Hz</td><td>120 Hz</td></tr>
+<tr><td>Paramétre 4-53 Avertis. vitesse haute</td><td>1 500 tr/min</td><td>1 800 tr/min</td></tr>
+<tr><td>Paramétre 5-12 E.digit.born.27</td><td>Lâchage</td><td>Verrouillage ext.</td></tr>
+<tr><td>Paramétre 5-40 Fonction relais</td><td>Alarme</td><td>Pas d’alarme</td></tr>
+<tr><td>Paramétre 6-15 Val.ret./Réf.haut.born.53</td><td>50</td><td>60</td></tr>
+<tr><td>Paramétre 6-50 S.born.42</td><td>Vitesse</td><td>Vit. 4-20 mA</td></tr>
+<tr><td>Paramétre 14-20 Mode reset</td><td>Reset manuel</td><td>Reset auto. inﬁni</td></tr>
+<tr><td>Paramétre 22-85 Vit pt de fonctionnement [tr/min]<sup>3)</sup></td><td>1 500 tr/min</td><td>1 800 tr/min</td></tr>
+<tr><td>Paramétre 22-86 Vit. à pt de fonctionnement [Hz]</td><td>50 Hz</td><td>60 Hz</td></tr>
+<tr><td>Paramétre 24-04 Réf. max. mode incendie</td><td>50 Hz</td><td>60 Hz</td></tr>
+</table>
+</div>
 
 **Tableau 11.2 Réglages de paramètres par défaut selon International/Amérique Nord**
 

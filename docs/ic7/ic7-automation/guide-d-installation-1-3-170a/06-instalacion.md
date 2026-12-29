@@ -146,19 +146,22 @@ Existen dos tipos de pruebas de puesta en servicio basadas en si el parámetro d
 
 **Tabla 1: Prueba de puesta en servicio para la función STO**
 
-|**Tipo de prueba**|**Pasos de la puesta en servicio**<br>**X**|
-|---|---|
-|M/A|Conecte la alimentación del convertidor de frecuencia.|
-|M/A|Compruebe que no haya ningún fallo de seguridad.|
-|M/A|Ponga en marcha el motor.|
-|M/A|Sin interrumpir la alimentación de red, retire el suministro de tensión de 24 V CC que llega a los<br>terminales de entrada STO mediante el uso del dispositivo de seguridad.|
-|M/A|Compruebe que el motor funcione por inercia. Este proceso puede tardar algo de tiempo.|
-|M/A|Asegúrese de que la función STO activada se muestre en el panel de control o en el registro de<br>eventos.|
-|M/A|Si se utiliza el feedback de STO, verifique que la función STO está activada comprobando el es-<br>tado del feedback de STO.|
-|M/A|Vuelva a aplicar un suministro externo de 24 V CC a los dos terminales de entrada de STO.|
-|M/–|Compruebe que el motor permanezca en estado de inercia y que todos los relés conectados<br>permanezcan activos.|
-|M/–|Envíe una señal de reset a través de fieldbus, I/O digitales o el panel de control.|
-|M/A|Verifique que el motor arranque y funcione dentro del rango de velocidad original.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Tipo de prueba</strong></th><th><strong>Pasos de la puesta en servicio</strong></th><th><strong>X</strong></th></tr>
+<tr><td>M/A</td><td>Conecte la alimentación del convertidor de frecuencia.</td><td></td></tr>
+<tr><td>M/A</td><td>Compruebe que no haya ningún fallo de seguridad.</td><td></td></tr>
+<tr><td>M/A</td><td>Ponga en marcha el motor.</td><td></td></tr>
+<tr><td>M/A</td><td>Sin interrumpir la alimentación de red, retire el suministro de tensión de 24 V CC que llega a los terminales de entrada STO mediante el uso del dispositivo de seguridad.</td><td></td></tr>
+<tr><td>M/A</td><td>Compruebe que el motor funcione por inercia. Este proceso puede tardar algo de tiempo.</td><td></td></tr>
+<tr><td>M/A</td><td>Asegúrese de que la función STO activada se muestre en el panel de control o en el registro de eventos.</td><td></td></tr>
+<tr><td>M/A</td><td>Si se utiliza el feedback de STO, verifique que la función STO está activada comprobando el es-tado del feedback de STO.</td><td></td></tr>
+<tr><td>M/A</td><td>Vuelva a aplicar un suministro externo de 24 V CC a los dos terminales de entrada de STO.</td><td></td></tr>
+<tr><td>M/–</td><td>Compruebe que el motor permanezca en estado de inercia y que todos los relés conectados permanezcan activos.</td><td></td></tr>
+<tr><td>M/–</td><td>Envíe una señal de reset a través de fieldbus, I/O digitales o el panel de control.</td><td></td></tr>
+<tr><td>M/A</td><td>Verifique que el motor arranque y funcione dentro del rango de velocidad original.</td><td></td></tr>
+</table>
+</div>
 
 ## 1.7 Pérdidas de potencia y eficiencia
 

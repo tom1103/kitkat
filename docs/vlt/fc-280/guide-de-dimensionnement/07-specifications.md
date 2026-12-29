@@ -2,27 +2,29 @@
 
 ## 7.1 Données électriques
 
-|**Variateur de fréquence**<br>**Sortie d'arbre typique [kW (HP)]**|**PK37**<br>**0,37**<br>**(0,5)**|**PK55**<br>**0,55**<br>**(0,75)**|**PK75**<br>**0,75**<br>**(1,0)**|**P1K1**<br>**1,1**<br>**(1,5)**|**P1K5**<br>**1,5**<br>**(2,0)**|**P2K2**<br>**2,2**<br>**(3,0)**|**P3K0**<br>**3,0**<br>**(4,0)**|
-|---|---|---|---|---|---|---|---|
-|Protection nominale IP20 (IP21/Type 1 en<br>|K1|K1|K1|K1|K1|K1|K2|
-|option)||||||||
-|**Courant de sortie**||||||||
-|Sortie d'arbre [kW]|0,37|0,55|0,75|1,1|1,5|2,2|3|
-|Continu (3 x 380-440 V) [A]|1,2|1,7|2,2|3|3,7|5,3|7,2|
-|Continu (3 x 441-480 V) [A]|1,1|1,6|2,1|2,8|3,4|4,8|6,3|
-|Intermittent (surcharge 60 s) [A]|1,9|2,7|3,5|4,8|5,9|8,5|11,5|
-|kVA continu (400 V CA) [kVA]|0,9|1,2|1,5|2,1|2,6|3,7|5,0|
-|kVA continu (480 V CA) [kVA]|0,9|1,3|1,7|2,5|2,8|4,0|5,2|
-|**Courant d'entrée maximal**||||||||
-|Continu (3 x 380-440 V) [A]|1,2|1,6|2,1|2,6|3,5|4,7|6,3|
-|Continu (3 x 441-480 V) [A]|1,0|1,2|1,8|2,0|2,9|3,9|4,3|
-|Intermittent (surcharge 60 s) [A]|1,9|2,6|3,4|4,2|5,6|7,5|10,1|
-|**Autres spécifications**||||||||
-|Section max. de câble (secteur, moteur, frein et<br>répartition de la charge) [mm<sup>2</sup>(AWG)]||||4 (12)||||
-|Perte de puissance estimée à charge nominale<br>max. [W]<sup>1)</sup>|20,9|25,2|30|40|52,9|74|94,8|
-|Poids, protection nominale IP20 [kg (lb)]|2,3 (5,1)|2,3 (5,1)|2,3 (5,1)|2,3 (5,1)|2,3 (5,1)|2,5 (5,5)|3,6 (7,9)|
-|Poids, protection nominale IP21 [kg (lb)]|4,0 (8,8)|4,0 (8,8)|4,0 (8,8)|4,0 (8,8)|4,0 (8,8)|4,0 (8,8)|5,5 (12,1)|
-|Rendement [%]<sup>2)</sup>|96,0|96,6|96,8|97,2|97,0|97,5|98,0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Variateur de fréquence</strong><br><strong>Sortie d'arbre typique [kW (HP)]</strong></th><th><strong>PK37 0,37 (0,5)</strong></th><th><strong>PK55 0,55 (0,75)</strong></th><th><strong>PK75 0,75 (1,0)</strong></th><th><strong>P1K1 1,1 (1,5)</strong></th><th><strong>P1K5 1,5 (2,0)</strong></th><th><strong>P2K2 2,2 (3,0)</strong></th><th><strong>P3K0</strong><br><strong>3,0 (4,0)</strong></th></tr>
+<tr><td>Protection nominale IP20 (IP21/Type 1 en option)</td><td>K1</td><td>K1</td><td>K1</td><td>K1</td><td>K1</td><td>K1</td><td>K2</td></tr>
+<tr><td colspan="8"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Sortie d'arbre [kW]</td><td>0,37</td><td>0,55</td><td>0,75</td><td>1,1</td><td>1,5</td><td>2,2</td><td>3</td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td>1,2</td><td>1,7</td><td>2,2</td><td>3</td><td>3,7</td><td>5,3</td><td>7,2</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td>1,1</td><td>1,6</td><td>2,1</td><td>2,8</td><td>3,4</td><td>4,8</td><td>6,3</td></tr>
+<tr><td>Intermittent (surcharge 60 s) [A]</td><td>1,9</td><td>2,7</td><td>3,5</td><td>4,8</td><td>5,9</td><td>8,5</td><td>11,5</td></tr>
+<tr><td>kVA continu (400 V CA) [kVA]</td><td>0,9</td><td>1,2</td><td>1,5</td><td>2,1</td><td>2,6</td><td>3,7</td><td>5,0</td></tr>
+<tr><td>kVA continu (480 V CA) [kVA]</td><td>0,9</td><td>1,3</td><td>1,7</td><td>2,5</td><td>2,8</td><td>4,0</td><td>5,2</td></tr>
+<tr><td colspan="8"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td>1,2</td><td>1,6</td><td>2,1</td><td>2,6</td><td>3,5</td><td>4,7</td><td>6,3</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td>1,0</td><td>1,2</td><td>1,8</td><td>2,0</td><td>2,9</td><td>3,9</td><td>4,3</td></tr>
+<tr><td>Intermittent (surcharge 60 s) [A]</td><td>1,9</td><td>2,6</td><td>3,4</td><td>4,2</td><td>5,6</td><td>7,5</td><td>10,1</td></tr>
+<tr><td colspan="8"><strong>Autres spéciﬁcations</strong></td></tr>
+<tr><td>Section max. de câble (secteur, moteur, frein et répartition de la charge) [mm<sup>2</sup> (AWG)]</td><td colspan="7">4 (12)</td></tr>
+<tr><td>Perte de puissance estimée à charge nominale max. [W]<sup>1)</sup></td><td>20,9</td><td>25,2</td><td>30</td><td>40</td><td>52,9</td><td>74</td><td>94,8</td></tr>
+<tr><td>Poids, protection nominale IP20 [kg (lb)]</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,5 (5,5)</td><td>3,6 (7,9)</td></tr>
+<tr><td>Poids, protection nominale IP21 [kg (lb)]</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>5,5 (12,1)</td></tr>
+<tr><td>Rendement [%]<sup>2)</sup></td><td>96,0</td><td>96,6</td><td>96,8</td><td>97,2</td><td>97,0</td><td>97,5</td><td>98,0</td></tr>
+</table>
+</div>
 
 **Tableau 7.1 Alimentation secteur 3 x 380-480 V CA**
 
@@ -30,67 +32,75 @@
 
 ##### Spécifications
 
-|**Variateur de fréquence**<br>**Sortie d'arbre typique [kW (HP)]**|**P4K0**<br>**4**<br>**(5,4)**|**P5K5**<br>**5,5**<br>**(7,5)**|**P7K5**<br>**7,5**<br>**(10)**|**P11K**<br>**11**<br>**(15)**|**P15K**<br>**15**<br>**(20)**|**P18K**<br>**18,5**<br>**(25)**|**P22K**<br>**22**<br>**(30)**|
-|---|---|---|---|---|---|---|---|
-|Protection nominale IP20 (IP21/Type 1 en<br>|K2|K2|K3|K4|K4|K5|K5|
-|option)||||||||
-|**Courant de sortie**||||||||
-|Sortie d'arbre|4|5,5|7,5|11|15|18,5|22|
-|Continu (3 x 380-440 V) [A]|9|12|15,5|23|31|37|42,5|
-|Continu (3 x 441-480 V) [A]|8,2|11|14|21|27|34|40|
-|Intermittent (surcharge 60 s) [A]|14,4|19,2|24,8|34,5|46,5|55,5|63,8|
-|kVA continu (400 V CA) [kVA]|6,2|8,3|10,7|15,9|21,5|25,6|29,5|
-|kVA continu (480 V CA) [kVA]|6,8|9,1|11,6|17,5|22,4|28,3|33,3|
-|**Courant d'entrée maximal**||||||||
-|Continu (3 x 380-440 V) [A]|8,3|11,2|15,1|22,1|29,9|35,2|41,5|
-|Continu (3 x 441-480 V) [A]|6,8|9,4|12,6|18,4|24,7|29,3|34,6|
-|Intermittent (surcharge 60 s) [A]|13,3|17,9|24,2|33,2|44,9|52,8|62,3|
-|<br>**Autres spécifications**||||||||
-|Section max. de câble (secteur, moteur, frein et<br>répartition de la charge) [mm<sup>2</sup>(AWG)]||4 (12)|||16|(6)||
-|Perte de puissance estimée à charge nominale<br>max. [W]<sup>1)</sup>|115,5|157,5|192,8|289,5|393,4|402,8|467,5|
-|Poids, protection nominale IP20 [kg] (lb)|3,6 (7,9)|3,6 (7,9)|4,1 (9,0)|9,4 (20,7)|9,5 (20,9)|12,3 (27,1)|12,5 (27,6)|
-|Poids, protection nominale IP21 [kg (lb)]|5,5 (12,1)|5,5 (12,1)|6,5 (14,3)|10,5 (23,1)|10,5 (23,1)|14,0 (30,9)|14,0 (30,9)|
-|Rendement [%]<sup>2)</sup>|98,0|97,8|97,7|98,0|98,1|98,0|98,0|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Variateur de fréquence</strong><br><strong>Sortie d'arbre typique [kW (HP)]</strong></th><th><strong>P4K0</strong><br><strong>4 (5,4)</strong></th><th><strong>P5K5 5,5 (7,5)</strong></th><th><strong>P7K5 7,5 (10)</strong></th><th><strong>P11K 11 (15)</strong></th><th><strong>P15K 15 (20)</strong></th><th><strong>P18K 18,5 (25)</strong></th><th><strong>P22K 22 (30)</strong></th></tr>
+<tr><td>Protection nominale IP20 (IP21/Type 1 en option)</td><td>K2</td><td>K2</td><td>K3</td><td>K4</td><td>K4</td><td>K5</td><td>K5</td></tr>
+<tr><td colspan="8"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Sortie d'arbre</td><td>4</td><td>5,5</td><td>7,5</td><td>11</td><td>15</td><td>18,5</td><td>22</td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td>9</td><td>12</td><td>15,5</td><td>23</td><td>31</td><td>37</td><td>42,5</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td>8,2</td><td>11</td><td>14</td><td>21</td><td>27</td><td>34</td><td>40</td></tr>
+<tr><td>Intermittent (surcharge 60 s) [A]</td><td>14,4</td><td>19,2</td><td>24,8</td><td>34,5</td><td>46,5</td><td>55,5</td><td>63,8</td></tr>
+<tr><td>kVA continu (400 V CA) [kVA]</td><td>6,2</td><td>8,3</td><td>10,7</td><td>15,9</td><td>21,5</td><td>25,6</td><td>29,5</td></tr>
+<tr><td>kVA continu (480 V CA) [kVA]</td><td>6,8</td><td>9,1</td><td>11,6</td><td>17,5</td><td>22,4</td><td>28,3</td><td>33,3</td></tr>
+<tr><td colspan="8"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 380-440 V) [A]</td><td>8,3</td><td>11,2</td><td>15,1</td><td>22,1</td><td>29,9</td><td>35,2</td><td>41,5</td></tr>
+<tr><td>Continu (3 x 441-480 V) [A]</td><td>6,8</td><td>9,4</td><td>12,6</td><td>18,4</td><td>24,7</td><td>29,3</td><td>34,6</td></tr>
+<tr><td>Intermittent (surcharge 60 s) [A]</td><td>13,3</td><td>17,9</td><td>24,2</td><td>33,2</td><td>44,9</td><td>52,8</td><td>62,3</td></tr>
+<tr><td colspan="8"><strong>Autres spéciﬁcations</strong></td></tr>
+<tr><td>Section max. de câble (secteur, moteur, frein et répartition de la charge) [mm<sup>2</sup> (AWG)]</td><td colspan="3">4 (12)</td><td colspan="4">16 (6)</td></tr>
+<tr><td>Perte de puissance estimée à charge nominale max. [W]<sup>1)</sup></td><td>115,5</td><td>157,5</td><td>192,8</td><td>289,5</td><td>393,4</td><td>402,8</td><td>467,5</td></tr>
+<tr><td>Poids, protection nominale IP20 [kg] (lb)</td><td>3,6 (7,9)</td><td>3,6 (7,9)</td><td>4,1 (9,0)</td><td>9,4 (20,7)</td><td>9,5 (20,9)</td><td>12,3 (27,1)</td><td>12,5 (27,6)</td></tr>
+<tr><td>Poids, protection nominale IP21 [kg (lb)]</td><td>5,5 (12,1)</td><td>5,5 (12,1)</td><td>6,5 (14,3)</td><td>10,5 (23,1)</td><td>10,5 (23,1)</td><td>14,0 (30,9)</td><td>14,0 (30,9)</td></tr>
+<tr><td>Rendement [%]<sup>2)</sup></td><td>98,0</td><td>97,8</td><td>97,7</td><td>98,0</td><td>98,1</td><td>98,0</td><td>98,0</td></tr>
+</table>
+</div>
 
 **Tableau 7.2 Alimentation secteur 3 x 380-480 V CA**
 
-|**Variateur de fréquence**<br>**Sortie d'arbre typique [kW (HP)]**|**PK37**<br>**0,37**<br>**(0,5)**|**PK55**<br>**0,55**<br>**(0,75)**|**PK75**<br>**0,75**<br>**(1,0)**|**P1K1**<br>**1,1**<br>**(1,5)**|**P1K5**<br>**1,5**<br>**(2,0)**|**P2K2**<br>**2,2**<br>**(3,0)**|**P3K7**<br>**3,7**<br>**(5,0)**|
-|---|---|---|---|---|---|---|---|
-|Protection nominale IP20 (IP21/Type 1 en<br>tin)|K1|K1|K1|K1|K1|K2|K3|
-|opo<br>**Courant de sortie**||||||||
-|Continu (3 x 200-240 V) [A]|2,2|3,2|4,2|6|6,8|9,6|15,2|
-|Intermittent (surcharge 60 s) [A]|3,5|5,1|6,7|9,6|10,9|15,4|24,3|
-|kVA continu (230 V CA) [kVA]|0,9|1,3|1,7|2,4|2,7|3,8|6,1|
-|**Courant d'entrée maximal**||||||||
-|Continu (3 x 200-240 V) [A]|1,8|2,7|3,4|4,7|6,3|8,8|14,3|
-|Intermittent (surcharge 60 s) [A]|2,9|4,3|5,4|7,5|10,1|14,1|22,9|
-|<br>**Autres spécifications**||||||||
-|Section max. de câble (secteur, moteur, frein et<br>répartition de la charge) [mm<sup>2</sup>(AWG)]||||4 (12)||||
-|Perte de puissance estimée à charge nominale<br>max. [W]<sup>1)</sup>|29,4|38,5|51,1|60,7|76,1|96,1|147,5|
-|Poids, protection nominale IP20 [kg] (lb)|2,3 (5,1)|2,3 (5,1)|2,3 (5,1)|2,3 (5,1)|2,3 (5,1)|2,5 (5,5)|3,6 (7,9)|
-|Poids, protection nominale IP21 [kg (lb)]|4,0 (8,8)|4,0 (8,8)|4,0 (8,8)|4,0 (8,8)|4,0 (8,8)|5,5 (12,1)|6,5 (14,3)|
-|Rendement [%]<sup>2)</sup>|96,4|96,6|96,3|96,6|96,5|96,7|96,7|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Variateur de fréquence</strong><br><strong>Sortie d'arbre typique [kW (HP)]</strong></th><th><strong>PK37 0,37 (0,5)</strong></th><th><strong>PK55 0,55 (0,75)</strong></th><th><strong>PK75 0,75 (1,0)</strong></th><th><strong>P1K1 1,1 (1,5)</strong></th><th><strong>P1K5 1,5 (2,0)</strong></th><th><strong>P2K2 2,2 (3,0)</strong></th><th><strong>P3K7 3,7 (5,0)</strong></th></tr>
+<tr><td>Protection nominale IP20 (IP21/Type 1 en option)</td><td>K1</td><td>K1</td><td>K1</td><td>K1</td><td>K1</td><td>K2</td><td>K3</td></tr>
+<tr><td colspan="8"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td>2,2</td><td>3,2</td><td>4,2</td><td>6</td><td>6,8</td><td>9,6</td><td>15,2</td></tr>
+<tr><td>Intermittent (surcharge 60 s) [A]</td><td>3,5</td><td>5,1</td><td>6,7</td><td>9,6</td><td>10,9</td><td>15,4</td><td>24,3</td></tr>
+<tr><td>kVA continu (230 V CA) [kVA]</td><td>0,9</td><td>1,3</td><td>1,7</td><td>2,4</td><td>2,7</td><td>3,8</td><td>6,1</td></tr>
+<tr><td colspan="8"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td>1,8</td><td>2,7</td><td>3,4</td><td>4,7</td><td>6,3</td><td>8,8</td><td>14,3</td></tr>
+<tr><td>Intermittent (surcharge 60 s) [A]</td><td>2,9</td><td>4,3</td><td>5,4</td><td>7,5</td><td>10,1</td><td>14,1</td><td>22,9</td></tr>
+<tr><td colspan="8"><strong>Autres spéciﬁcations</strong></td></tr>
+<tr><td>Section max. de câble (secteur, moteur, frein et répartition de la charge) [mm<sup>2</sup> (AWG)]</td><td colspan="7">4 (12)</td></tr>
+<tr><td>Perte de puissance estimée à charge nominale max. [W]<sup>1)</sup></td><td>29,4</td><td>38,5</td><td>51,1</td><td>60,7</td><td>76,1</td><td>96,1</td><td>147,5</td></tr>
+<tr><td>Poids, protection nominale IP20 [kg] (lb)</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,5 (5,5)</td><td>3,6 (7,9)</td></tr>
+<tr><td>Poids, protection nominale IP21 [kg (lb)]</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>5,5 (12,1)</td><td>6,5 (14,3)</td></tr>
+<tr><td>Rendement [%]<sup>2)</sup></td><td>96,4</td><td>96,6</td><td>96,3</td><td>96,6</td><td>96,5</td><td>96,7</td><td>96,7</td></tr>
+</table>
+</div>
 
 **Tableau 7.3 Alimentation secteur 3 x 200-240 V CA**
 
 <span id="page-87"></span>
 
-|**Variateur de fréquence**<br>**Sortie d'arbre typique [kW (HP)]**|**PK37**<br>**0,37**<br>**(0,5)**|**PK55**<br>**0,55**<br>**(0,74)**|**PK75**<br>**0,75**<br>**(1,0)**|**P1K1**<br>**1,1**<br>**(1,5)**|**P1K5**<br>**1,5**<br>**(2,0)**|**P2K2**<br>**2,2**<br>**(3,0)**|
-|---|---|---|---|---|---|---|
-|Protection nominale IP20 (IP21/Type 1 en option)|K1|K1|K1|K1|K1|K2|
-|<br>**Courant de sortie**|||||||
-|Continu (3 x 200-240 V) [A]|2,2|3,2|4,2|6|6,8|9,6|
-|Intermittent (surcharge 60 s) [A]|3,5|5,1|6,7|9,6|10,9|15,4|
-|kVA continu (230 V CA) [kVA]|0,9|1,3|1,7|2,4|2,7|3,8|
-|**Courant d'entrée maximal**<br>|||||||
-|Continu (1 x 200-240 V) [A]|2,9|4,4|5,5|7,7|10,4|14,4|
-|Intermittent (surcharge 60 s) [A]|4,6|7,0|8,8|12,3|16,6|23,0|
-|<br>**Autres spécifications**|||||||
-|Section max. du câble (secteur et moteur) [mm<sup>2</sup><br>(AWG)]|||4|(12)|||
-|Perte de puissance estimée à charge nominale max.<br>[W]<sup>1)</sup>|37,7|46,2|56,2|76,8|97,5|121,6|
-|Poids, protection nominale IP20 [kg] (lb)|2,3 (5,1)|2,3 (5,1)|2,3 (5,1)|2,3 (5,1)|2,3 (5,1)|2,5 (5,5)|
-|Poids, protection nominale IP21 [kg (lb)]|4,0 (8,8)|4,0 (8,8)|4,0 (8,8)|4,0 (8,8)|4,0 (8,8)|5,5 (12,1)|
-|Rendement [%]<sup>2)</sup>|94,4|95,1|95,1|95,3|95,0|95,4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Variateur de fréquence</strong><br><strong>Sortie d'arbre typique [kW (HP)]</strong></th><th><strong>PK37 0,37 (0,5)</strong></th><th><strong>PK55 0,55 (0,74)</strong></th><th><strong>PK75 0,75 (1,0)</strong></th><th><strong>P1K1 1,1 (1,5)</strong></th><th><strong>P1K5 1,5 (2,0)</strong></th><th><strong>P2K2 2,2 (3,0)</strong></th></tr>
+<tr><td>Protection nominale IP20 (IP21/Type 1 en option)</td><td>K1</td><td>K1</td><td>K1</td><td>K1</td><td>K1</td><td>K2</td></tr>
+<tr><td colspan="7"><strong>Courant de sortie</strong></td></tr>
+<tr><td>Continu (3 x 200-240 V) [A]</td><td>2,2</td><td>3,2</td><td>4,2</td><td>6</td><td>6,8</td><td>9,6</td></tr>
+<tr><td>Intermittent (surcharge 60 s) [A]</td><td>3,5</td><td>5,1</td><td>6,7</td><td>9,6</td><td>10,9</td><td>15,4</td></tr>
+<tr><td>kVA continu (230 V CA) [kVA]</td><td>0,9</td><td>1,3</td><td>1,7</td><td>2,4</td><td>2,7</td><td>3,8</td></tr>
+<tr><td colspan="7"><strong>Courant d'entrée maximal</strong></td></tr>
+<tr><td>Continu (1 x 200-240 V) [A]</td><td>2,9</td><td>4,4</td><td>5,5</td><td>7,7</td><td>10,4</td><td>14,4</td></tr>
+<tr><td>Intermittent (surcharge 60 s) [A]</td><td>4,6</td><td>7,0</td><td>8,8</td><td>12,3</td><td>16,6</td><td>23,0</td></tr>
+<tr><td colspan="7"><strong>Autres spéciﬁcations</strong></td></tr>
+<tr><td>Section max. du câble (secteur et moteur) [mm<sup>2</sup> (AWG)]</td><td colspan="6">4 (12)</td></tr>
+<tr><td>Perte de puissance estimée à charge nominale max. [W]<sup>1)</sup></td><td>37,7</td><td>46,2</td><td>56,2</td><td>76,8</td><td>97,5</td><td>121,6</td></tr>
+<tr><td>Poids, protection nominale IP20 [kg] (lb)</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,3 (5,1)</td><td>2,5 (5,5)</td></tr>
+<tr><td>Poids, protection nominale IP21 [kg (lb)]</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>4,0 (8,8)</td><td>5,5 (12,1)</td></tr>
+<tr><td>Rendement [%]<sup>2)</sup></td><td>94,4</td><td>95,1</td><td>95,1</td><td>95,3</td><td>95,0</td><td>95,4</td></tr>
+</table>
+</div>
 
 **Tableau 7.4 Alimentation secteur 1 x 200-240 V CA**
 
@@ -264,11 +274,14 @@ La sortie digitale est isolée galvaniquement de la tension d'alimentation (PELV
 
 <span id="page-91"></span>
 
-|Carte de commande, sortie +10 V CC||
-|---|---|
-|N° de borne|50|
-|Tension de sortie|10,5 V±0,5 V|
-|Charge maximale|15 mA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Carte de commande, sortie +10 V CC</td><td></td></tr>
+<tr><td>N° de borne</td><td>50</td></tr>
+<tr><td>Tension de sortie</td><td>10,5 V ±0,5 V</td></tr>
+<tr><td>Charge maximale</td><td>15 mA</td></tr>
+</table>
+</div>
 
 L'alimentation 10 V CC est isolée galvaniquement de la tension d'alimentation (PELV) et d'autres bornes haute tension.
 
@@ -301,14 +314,17 @@ Les contacts de relais sont isolés galvaniquement du reste du circuit par une i
 
 ##### Performance de la carte de commande
 
-|Intervalle de balayage|1 ms|
-|---|---|
-|Caractéristiques de contrôle||
-|Résolution de fréquence de sortie à 0-500 Hz|±0,003 Hz|
-|Temps de réponse système (bornes 18, 19, 27, 29, 32 et 33)|≤2 ms|
-|Plage de commande de vitesse (boucle ouverte)|1:100 de la vitesse synchrone|
-|Précision de vitesse (boucle ouverte)|±0,5 % de la vitesse nominale|
-|Vitesse, précision (boucle fermée)|±0,1 % de la vitesse nominale|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Intervalle de balayage</td><td>1 ms</td></tr>
+<tr><td>Caractéristiques de contrôle</td><td></td></tr>
+<tr><td>Résolution de fréquence de sortie à 0-500 Hz</td><td>±0,003 Hz</td></tr>
+<tr><td>Temps de réponse système (bornes 18, 19, 27, 29, 32 et 33)</td><td>≤ 2 ms</td></tr>
+<tr><td>Plage de commande de vitesse (boucle ouverte)</td><td>1:100 de la vitesse synchrone</td></tr>
+<tr><td>Précision de vitesse (boucle ouverte)</td><td>±0,5 % de la vitesse nominale</td></tr>
+<tr><td>Vitesse, précision (boucle fermée)</td><td>±0,1 % de la vitesse nominale</td></tr>
+</table>
+</div>
 
 Toutes les caractéristiques de contrôle sont basées sur un moteur asynchrone 4 pôles.
 
@@ -318,15 +334,17 @@ Toutes les caractéristiques de contrôle sont basées sur un moteur asynchrone 
 
 Lors du serrage de tous les raccordements électriques, il est important de serrer avec le bon couple. Des couples trop faibles ou trop élevés peuvent provoquer des problèmes de raccordement électrique. Utiliser une clé dynamométrique pour garantir un couple correct. Il est recommandé d'utiliser un tournevis plat de type SZS 0,6 x 3,5 mm.
 
-|||||**Couple [Nm (po-lb**||**)]**|||
-|---|---|---|---|---|---|---|---|---|
-|**Type de**|**Puissance**|||**Raccor-**|||||
-|<br>**boîtier**|**[kW (HP)]**|**Secteur**|**Moteur**|**dement CC**|**Frein**|**Terre**|**Commande**|**Relais**|
-|K1|0,37-2,2<br>(0,5-3,0)|0,8 (7,1)|0,8 (7,1)|0,8 (7,1)|0,8 (7,1)|1,6 (14,2)|0,4 (3,5)|0,5 (4,4)|
-|K2|3,0-5,5<br>(4,0-7,5)|0,8 (7,1)|0,8 (7,1)|0,8 (7,1)|0,8 (7,1)|1,6 (14,2)|0,4 (3,5)|0,5 (4,4)|
-|K3|7,5 (10)|0,8 (7,1)|0,8 (7,1)|0,8 (7,1)|0,8 (7,1)|1,6 (14,2)|0,4 (3,5)|0,5 (4,4)|
-|K4|11–15<br>(15–20)|1,2 (10,6)|1,2 (10,6)|1,2 (10,6)|1,2 (10,6)|1,6 (14,2)|0,4 (3,5)|0,5 (4,4)|
-|K5|18,5-22<br>(25-30)|1,2 (10,6)|1,2 (10,6)|1,2 (10,6)|1,2 (10,6)|1,6 (14,2)|0,4 (3,5)|0,5 (4,4)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Type de boîtier</strong></th><th rowspan="2"><strong>Puissance [kW (HP)]</strong></th><th colspan="7"><strong>Couple [Nm (po-lb)]</strong></th></tr>
+<tr><td><strong>Secteur</strong></td><td><strong>Moteur</strong></td><td><strong>Raccor-dement CC</strong></td><td><strong>Frein</strong></td><td><strong>Terre</strong></td><td><strong>Commande</strong></td><td><strong>Relais</strong></td></tr>
+<tr><td>K1</td><td>0,37-2,2 (0,5-3,0)</td><td>0,8 (7,1)</td><td>0,8 (7,1)</td><td>0,8 (7,1)</td><td>0,8 (7,1)</td><td>1,6 (14,2)</td><td>0,4 (3,5)</td><td>0,5 (4,4)</td></tr>
+<tr><td>K2</td><td>3,0-5,5 (4,0-7,5)</td><td>0,8 (7,1)</td><td>0,8 (7,1)</td><td>0,8 (7,1)</td><td>0,8 (7,1)</td><td>1,6 (14,2)</td><td>0,4 (3,5)</td><td>0,5 (4,4)</td></tr>
+<tr><td>K3</td><td>7,5 (10)</td><td>0,8 (7,1)</td><td>0,8 (7,1)</td><td>0,8 (7,1)</td><td>0,8 (7,1)</td><td>1,6 (14,2)</td><td>0,4 (3,5)</td><td>0,5 (4,4)</td></tr>
+<tr><td>K4</td><td>11–15 (15–20)</td><td>1,2 (10,6)</td><td>1,2 (10,6)</td><td>1,2 (10,6)</td><td>1,2 (10,6)</td><td>1,6 (14,2)</td><td>0,4 (3,5)</td><td>0,5 (4,4)</td></tr>
+<tr><td>K5</td><td>18,5-22 (25-30)</td><td>1,2 (10,6)</td><td>1,2 (10,6)</td><td>1,2 (10,6)</td><td>1,2 (10,6)</td><td>1,6 (14,2)</td><td>0,4 (3,5)</td><td>0,5 (4,4)</td></tr>
+</table>
+</div>
 
 **Tableau 7.5 Couples de serrage**
 
@@ -362,29 +380,32 @@ Danfoss recommande d'utiliser les fusibles et les disjoncteurs mentionnés dans 
 
 <span id="page-93"></span>
 
-|**Taille de boîtier**||**Puissance [kW (HP)]**|**Fusible non**<br>**conforme à UL**|**Disjoncteur non**<br>**conforme à UL**<br>**(Eaton)**|**Fusible UL**<br>**(Bussmann, classe T)**|
-|---|---|---|---|---|---|
-|||0,37 (0,5)||||
-||K1|0,55-0,75<br>(0,74-1,0)|gG-10|PKZM0-16|JJS-6|
-|||1,1-1,5<br>(1,48-2,0)|gG-20||JJS-10|
-|||2,2 (3,0)|||JJS-15|
-|Triphasé 380-480 V|K2|3,0-5,5<br>(4,0-7,5)|gG-25|PKZM0-20|JJS-25|
-||K3|7,5 (10)||PKZM0-25||
-||K4|11–15<br>(15–20)|gG-50|–|JJS-50|
-||K5|18,5-22<br>(25-30)|gG-80|–|JJS-80|
-|||0,37 (0,5)|gG-10||JJN-6|
-|||0,55 (0,74)|||JJN-10|
-||K1|0,75 (1,0)|G20|PKZM0-16|JJN-15|
-|Triphasé 200-240 V||1,1 (1,48)|g-||JJN20|
-|||1,5 (2,0)|||-|
-||K2|2,2 (3,0)||PKZM0-20||
-||K3|3,7 (5,0)|gG-25|PKZM0-25|JJN-25|
-|||0,37 (0,5)|gG-10||JJN-6|
-|||0,55 (0,74)|||JJN-10|
-|Mhé 200240 V|K1|0,75 (1,0)|G20|PKZM0-16|JJN-15|
-|onopas -||1,1 (1,48)|g-||JJN-20|
-|||1,5 (2,0)||||
-||K2|2,2 (3,0)|gG-25|PKZM0-20|JJN-25|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="2"><strong>Taille de boîtier</strong></th><th><strong>Puissance [kW (HP)]</strong></th><th><strong>Fusible non conforme à UL</strong></th><th><strong>Disjoncteur non conforme à UL (Eaton)</strong></th><th><strong>Fusible UL (Bussmann, classe T)</strong></th></tr>
+<tr><td rowspan="8">Triphasé 380-480 V</td><td rowspan="4">K1</td><td>0,37 (0,5)</td><td rowspan="2">gG-10</td><td rowspan="4">PKZM0-16</td><td rowspan="2">JJS-6</td></tr>
+<tr><td>0,55-0,75<br>(0,74-1,0)</td></tr>
+<tr><td>1,1-1,5<br>(1,48-2,0)</td><td rowspan="2">gG-20</td><td>JJS-10</td></tr>
+<tr><td>2,2 (3,0)</td><td>JJS-15</td></tr>
+<tr><td>K2</td><td>3,0-5,5<br>(4,0-7,5)</td><td rowspan="2">gG-25</td><td>PKZM0-20</td><td rowspan="2">JJS-25</td></tr>
+<tr><td>K3</td><td>7,5 (10)</td><td>PKZM0-25</td></tr>
+<tr><td>K4</td><td>11–15<br>(15–20)</td><td>gG-50</td><td>–</td><td>JJS-50</td></tr>
+<tr><td>K5</td><td>18,5-22<br>(25-30)</td><td>gG-80</td><td>–</td><td>JJS-80</td></tr>
+<tr><td rowspan="7">Triphasé 200-240 V</td><td rowspan="5">K1</td><td>0,37 (0,5)</td><td>gG-10</td><td rowspan="5">PKZM0-16</td><td>JJN-6</td></tr>
+<tr><td>0,55 (0,74)</td><td rowspan="4">gG-20</td><td>JJN-10</td></tr>
+<tr><td>0,75 (1,0)</td><td>JJN-15</td></tr>
+<tr><td>1,1 (1,48)</td><td rowspan="2">JJN-20</td></tr>
+<tr><td>1,5 (2,0)</td></tr>
+<tr><td>K2</td><td>2,2 (3,0)</td><td rowspan="2">gG-25</td><td>PKZM0-20</td><td rowspan="2">JJN-25</td></tr>
+<tr><td>K3</td><td>3,7 (5,0)</td><td>PKZM0-25</td></tr>
+<tr><td rowspan="6">Monophasé 200-240 V</td><td rowspan="5">K1</td><td>0,37 (0,5)</td><td>gG-10</td><td rowspan="5">PKZM0-16</td><td>JJN-6</td></tr>
+<tr><td>0,55 (0,74)</td><td rowspan="4">gG-20</td><td>JJN-10</td></tr>
+<tr><td>0,75 (1,0)</td><td>JJN-15</td></tr>
+<tr><td>1,1 (1,48)</td><td rowspan="2">JJN-20</td></tr>
+<tr><td>1,5 (2,0)</td></tr>
+<tr><td>K2</td><td>2,2 (3,0)</td><td>gG-25</td><td>PKZM0-20</td><td>JJN-25</td></tr>
+</table>
+</div>
 
 **Tableau 7.6 Fusible et disjoncteur**
 
@@ -448,14 +469,16 @@ Les données dU/dt suivantes sont mesurées du côté de la borne du moteur :
 
 Valeurs de base mesurées à 1 m (3,3 pi) de l'unité :
 
-|**Taille de**<br>**boîtier [kW**<br>**(HP)]**|**Vitesse du**<br>**ventilateur à**<br>**80 % [dBA]**|**Vitesse**<br>**maximale du**<br>**ventilateur**<br>**[dBA]**|**Bruit de fond**|
-|---|---|---|---|
-|K1||||
-|0,37–2,2<br>(0,5–3,0)|41,4|42,7|33|
-|K2<br>3,0–5,5 (4,0–7,5)|50,3|54,3|32,9|
-|K3<br>7,5 (10)|51|54,2|33|
-|K4<br>11–15 (15–20)|59|61,1|32,9|
-|K5<br>18,5–22 (25–30)|64,6|65,6|32,9|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Taille de boîtier [kW (HP)]</strong></th><th><strong>Vitesse du ventilateur à 80 % [dBA]</strong></th><th><strong>Vitesse maximale du ventilateur [dBA]</strong></th><th><strong>Bruit de fond</strong></th></tr>
+<tr><td>K1<br>0,37–2,2 (0,5–3,0)</td><td>41,4</td><td>42,7</td><td>33</td></tr>
+<tr><td>K2<br>3,0–5,5 (4,0–7,5)</td><td>50,3</td><td>54,3</td><td>32,9</td></tr>
+<tr><td>K3<br>7,5 (10)</td><td>51</td><td>54,2</td><td>33</td></tr>
+<tr><td>K4<br>11–15 (15–20)</td><td>59</td><td>61,1</td><td>32,9</td></tr>
+<tr><td>K5<br>18,5–22 (25–30)</td><td>64,6</td><td>65,6</td><td>32,9</td></tr>
+</table>
+</div>
 
 **Tableau 7.7 Valeurs de base mesurées**
 
@@ -463,35 +486,39 @@ Valeurs de base mesurées à 1 m (3,3 pi) de l'unité :
 
 Quand un transistor est activé dans le pont du variateur de fréquence, la tension appliquée au moteur augmente selon un rapport dU/dt dépendant des facteurs suivants :
 
-|**Longueur de**<br>**câble**|**Tension**<br>**secteur**|**Temps de**<br>**montée**|**UPIC**|**dU/dt**|
-|---|---|---|---|---|
-|**[m (pi)]**|**[V]**|**[**μ**s]**|**[kV]**|**[kV/**μ**s]**|
-|5 (16,4)|400|0,0904|0,718|6,41|
-|50 (164)|400|0,292|1,05|2,84|
-|5 (16,4)|480|0,108|0,835|6,20|
-|50 (164)|480|0,32|1,25|3,09|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Longueur de câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>μ<strong>s]</strong></th><th><strong>UPIC</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
+<tr><td>5 (16,4)</td><td>400</td><td>0,0904</td><td>0,718</td><td>6,41</td></tr>
+<tr><td>50 (164)</td><td>400</td><td>0,292</td><td>1,05</td><td>2,84</td></tr>
+<tr><td>5 (16,4)</td><td>480</td><td>0,108</td><td>0,835</td><td>6,20</td></tr>
+<tr><td>50 (164)</td><td>480</td><td>0,32</td><td>1,25</td><td>3,09</td></tr>
+</table>
+</div>
 
 **Tableau 7.8 Données dU/dt du FC 280, 2,2 kW (3,0 HP), 3 x 380-480 V**
 
-|**Longueur de**|**Tension**|**Temps de**|||
-|---|---|---|---|---|
-|**câble**|**secteur**|**montée**|**UPIC**|**dU/dt**|
-|**[m (pi)]**|**[V]**|**[**μ**s]**|**[kV]**|**[kV/**μ**s]**|
-|5 (16,4)|400|0,096|0,632|5,31|
-|50 (164)|400|0,306|0,99|2,58|
-|5 (16,4)|480|0,118|0,694|4,67|
-|50 (164)|480|0,308|1,18|3,05|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Longueur de câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>μ<strong>s]</strong></th><th><strong>UPIC</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
+<tr><td>5 (16,4)</td><td>400</td><td>0,096</td><td>0,632</td><td>5,31</td></tr>
+<tr><td>50 (164)</td><td>400</td><td>0,306</td><td>0,99</td><td>2,58</td></tr>
+<tr><td>5 (16,4)</td><td>480</td><td>0,118</td><td>0,694</td><td>4,67</td></tr>
+<tr><td>50 (164)</td><td>480</td><td>0,308</td><td>1,18</td><td>3,05</td></tr>
+</table>
+</div>
 
 **Tableau 7.9 Données dU/dt du FC 280, 5,5 kW (7,5 HP), 3 x 380-480 V**
 
-|**Longueur**|**Tension**|**Temps de**|||
-|---|---|---|---|---|
-|**de câble**|**secteur**|**montée**|**UPIC**|**dU/dt**|
-|**[m (pi)]**|**[V]**|**[**μ**s]**|**[kV]**|**[kV/**μ**s]**|
-|5 (16,4)|400|0,128|0,732|4,54|
-|50 (164)|400|0,354|1,01|2,27|
-|5 (16,4)|480|0,134|0,835|5,03|
-|50 (164)|480|0,36|1,21|2,69|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Longueur de câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>μ<strong>s]</strong></th><th><strong>UPIC</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
+<tr><td>5 (16,4)</td><td>400</td><td>0,128</td><td>0,732</td><td>4,54</td></tr>
+<tr><td>50 (164)</td><td>400</td><td>0,354</td><td>1,01</td><td>2,27</td></tr>
+<tr><td>5 (16,4)</td><td>480</td><td>0,134</td><td>0,835</td><td>5,03</td></tr>
+<tr><td>50 (164)</td><td>480</td><td>0,36</td><td>1,21</td><td>2,69</td></tr>
+</table>
+</div>
 
 **Tableau 7.10 Données dU/dt du FC 280, 7,5 kW (10 HP), 3 x 380-480 V**
 
@@ -505,68 +532,75 @@ Quand un transistor est activé dans le pont du variateur de fréquence, la tens
 
 <span id="page-95"></span>
 
-|**Longueur de**|**Tension**|**Temps de**|||
-|---|---|---|---|---|
-|**câble**|**secteur**|**montée**|**UPIC**|**dU/dt**|
-|**[m (pi)]**|**[V]**|**[**μ**s]**|**[kV]**|**[kV/**μ**s]**|
-|5 (16,4)|400|0,26|0,84|2,57|
-|50 (164)|400|0,738|1,07|1,15|
-|5 (16,4)|480|0,334|0,99|2,36|
-|50 (164)|480|0,692|1,25|1,44|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Longueur de câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>μ<strong>s]</strong></th><th><strong>UPIC</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
+<tr><td>5 (16,4)</td><td>400</td><td>0,26</td><td>0,84</td><td>2,57</td></tr>
+<tr><td>50 (164)</td><td>400</td><td>0,738</td><td>1,07</td><td>1,15</td></tr>
+<tr><td>5 (16,4)</td><td>480</td><td>0,334</td><td>0,99</td><td>2,36</td></tr>
+<tr><td>50 (164)</td><td>480</td><td>0,692</td><td>1,25</td><td>1,44</td></tr>
+</table>
+</div>
 
 **Tableau 7.11 Données dU/dt du FC 280, 15 kW (20 HP), 3 x 380-480 V**
 
-|**Longueur de**|**Tension**|**Temps de**|||
-|---|---|---|---|---|
-|**câble**|**secteur**|**montée**|**UPIC**|**dU/dt**|
-|**[m (pi)]**|**[V]**|**[**μ**s]**|**[kV]**|**[kV/**μ**s]**|
-|5 (16,4)|400|0,258|0,652|2,01|
-|50 (164)|400|0,38|1,03|2,15|
-|5 (16,4)|480|0,258|0,752|2,34|
-|50 (164)|480|0,4|1,23|2,42|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Longueur de câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>μ<strong>s]</strong></th><th><strong>UPIC</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
+<tr><td>5 (16,4)</td><td>400</td><td>0,258</td><td>0,652</td><td>2,01</td></tr>
+<tr><td>50 (164)</td><td>400</td><td>0,38</td><td>1,03</td><td>2,15</td></tr>
+<tr><td>5 (16,4)</td><td>480</td><td>0,258</td><td>0,752</td><td>2,34</td></tr>
+<tr><td>50 (164)</td><td>480</td><td>0,4</td><td>1,23</td><td>2,42</td></tr>
+</table>
+</div>
 
 **Tableau 7.12 Données dU/dt du FC 280, 22 kW (30 HP), 3 x 380-480 V**
 
-|**Longueur de**|**Tension**|**Temps de**|||
-|---|---|---|---|---|
-|**câble**|**secteur**|**montée**|**UPIC**|**dU/dt**|
-|**[m (pi)]**|**[V]**|**[**μ**s]**|**[kV]**|**[kV/**μ**s]**|
-|5 (16,4)|240|0,0712|0,484|5,44|
-|50 (164)|240|0,224|0,594|2,11|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Longueur de câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>μ<strong>s]</strong></th><th><strong>UPIC</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
+<tr><td>5 (16,4)</td><td>240</td><td>0,0712</td><td>0,484</td><td>5,44</td></tr>
+<tr><td>50 (164)</td><td>240</td><td>0,224</td><td>0,594</td><td>2,11</td></tr>
+</table>
+</div>
 
 **Tableau 7.13 Données dU/dt du FC 280, 1,5 kW (2,0 HP), 3 x 200-240 V**
 
-|**Longueur de**|**Tension**|**Temps de**|||
-|---|---|---|---|---|
-|**câble**|**secteur**|**montée**|**UPIC**|**dU/dt**|
-|**[m (pi)]**|**[V]**|**[**μ**s]**|**[kV]**|**[kV/**μ**s]**|
-|5 (16,4)|240|0,072|0,468|5,25|
-|50 (164)|240|0,208|0,592|2,28|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Longueur de câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>μ<strong>s]</strong></th><th><strong>UPIC</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
+<tr><td>5 (16,4)</td><td>240</td><td>0,072</td><td>0,468</td><td>5,25</td></tr>
+<tr><td>50 (164)</td><td>240</td><td>0,208</td><td>0,592</td><td>2,28</td></tr>
+</table>
+</div>
 
 **Tableau 7.14 Données dU/dt du FC 280, 2,2 kW (3,0 HP), 3 x 200-240 V**
 
-|**Longueur de**|**Tension**|**Temps de**|||
-|---|---|---|---|---|
-|**câble**|**secteur**|**montée**|**UPIC**|**dU/dt**|
-|**[m (pi)]**|**[V]**|**[**μ**s]**|**[kV]**|**[kV/**μ**s]**|
-|5 (16,4)|240|0,092|0,526|4,56|
-|50 (164)|240|0,28|0,6|1,72|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Longueur de câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>μ<strong>s]</strong></th><th><strong>UPIC</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
+<tr><td>5 (16,4)</td><td>240</td><td>0,092</td><td>0,526</td><td>4,56</td></tr>
+<tr><td>50 (164)</td><td>240</td><td>0,28</td><td>0,6</td><td>1,72</td></tr>
+</table>
+</div>
 
 **Tableau 7.15 Données dU/dt du FC 280, 3,7 kW (5,0 HP), 3 x 200-240 V**
 
-|**Longueur de**|**Tension**|**Temps de**|||
-|---|---|---|---|---|
-|**câble**|**secteur**|**montée**|**UPIC**|**dU/dt**|
-|**[m (pi)]**|**[V]**|**[**μ**s]**|**[kV]**|**[kV/**μ**s]**|
-|5 (16,4)|240|0,088|0,414|3,79|
-|50 (164)|240|0,196|0,593|2,41|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Longueur de câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>μ<strong>s]</strong></th><th><strong>UPIC</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
+<tr><td>5 (16,4)</td><td>240</td><td>0,088</td><td>0,414</td><td>3,79</td></tr>
+<tr><td>50 (164)</td><td>240</td><td>0,196</td><td>0,593</td><td>2,41</td></tr>
+</table>
+</div>
 
-|**Longueur de**|**Tension**|**Temps de**|||
-|---|---|---|---|---|
-|**câble**|**secteur**|**montée**|**UPIC**|**dU/dt**|
-|**[m (pi)]**|**[V]**|**[**μ**s]**|**[kV]**|**[kV/**μ**s]**|
-|5 (16,4)|240|0,112|0,368|2,64|
-|50 (164)|240|0,116|0,362|2,51|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Longueur de câble</strong><br><strong>[m (pi)]</strong></th><th><strong>Tension secteur [V]</strong></th><th><strong>Temps de montée [</strong>μ<strong>s]</strong></th><th><strong>UPIC</strong><br><strong>[kV]</strong></th><th><strong>dU/dt</strong><br><strong>[kV/</strong>μ<strong>s]</strong></th></tr>
+<tr><td>5 (16,4)</td><td>240</td><td>0,112</td><td>0,368</td><td>2,64</td></tr>
+<tr><td>50 (164)</td><td>240</td><td>0,116</td><td>0,362</td><td>2,51</td></tr>
+</table>
+</div>
 
 **Tableau 7.17 Données dU/dt du FC 280, 2,2 kW (3,0 HP), 1 x 200-240 V**
 
@@ -652,32 +686,35 @@ En réponse à un niveau critique, le variateur de fréquence ajuste la fréquen
 
 ## 7.13 Tailles de boîtier, puissances nominales et dimensions
 
-||**Taille de**<br>**boîtier**|||**K1**|||**K2**|**K3**|**K4**|**K5**|
-|---|---|---|---|---|---|---|---|---|---|---|
-||**Monophasé**<br>**200-240 V**|**0,37**<br>**(0,5)**|**0,55**<br>**(0,75)**|**0,75**<br>**(1,0)**|**1,1**<br>**(1,5)**|**1,5**<br>**(2,0)**|**2,2**<br>**(3,0)**|**–**|**–**|**–**|
-|**Puissance [kW**<br>**(HP)]**|**Triphasé**<br>**200-240 V**|**0,37**<br>**(0,5)**|**0,55**<br>**(0,75)**|**0,75**<br>**(1,0)**|**1,1**<br>**(1,5)**|**1,5**<br>**(2,0)**|**2,2**<br>**(3,0)**|**3,7**<br>**(5,0)**|**–**|**–**|
-||**Triphasé**<br>**380-480 V**|**0,37**<br>**(0,5)**|**0,55**<br>**(0,75)**|**0,75**<br>**(1,0)**|**1,1**<br>**(1,5)**|**1,5**<br>**(2,0)**<br>**2,2**<br>**(3,0)**|**3**<br>**(4,0**<br><br>**4**<br>**(5,5)**<br>**5,5**<br>**(7,5)**|**7,5**<br>**(10)**|**11**<br>**(15)**<br>**15**<br>**(20)**|**18,5**<br>**(25)**<br>**22**<br>**(30)**|
-|||||||**FC 280 IP**|**)**<br>**20**|2725|3175||
-||Hauteur A1|||210 (8|,3)||272,5 (10,7)|,<br>(10,7)|,<br>(12,5)|410 (16,1)|
-||Hauteur A2|||278 (1|0,9)||340 (13,4)|341,5<br>(13,4)|379,5<br>(14,9)|474 (18,7)|
-||Largeur B|||75 (3,|0)||90 (3,5)|115 (4,5)|133 (5,2)|150 (5,9)|
-||Profondeur C|||168 (6|,6)||168 (6,6)|168 (6,6)|245 (9,6)|245 (9,6)|
-|**Dimensions**|||||**FC 2**|**80 avec kit IP2**|**1/UL/Type 1**|395|||
-|**[mm (po)]**|Hauteur A|||338,5 (1|3,3)||395 (15,6)|(15,6)|425 (16,7)|520 (20,5)|
-||Largeur B|||100 (3|,9)||115 (4,5)|130 (5,1)|153 (6,0)|170 (6,7)|
-||Profondeur C|||183 (7|,2)||183 (7,2)|183 (7,2)|260 (10,2)|260 (10,2)|
-|||**FC**|**280 avec**|**couvercle d'en**||**trée de câble inférieur (sans couvercle supér<br>357**|||**ieur)**||
-||Hauteur A|||294 (1|1,6)||356 (14)|(14,1)|391 (15,4)|486 (19,1)|
-||Largeur B|||75 (3,|0)||90 (3,5)|115 (4,5)|133 (5,2)|150 (5,9)|
-||Profondeur C|||168 (6|,6)||168 (6,6)|168 (6,6)|245 (9,6)|245 (9,6)|
-|**Poids**|IP20|||2,5 (5|,5)||3,6 (7,9)|4,6<br>(10,1)|8,2 (18,1)|11,5 (25,4)|
-|**[kg (lb)]**|IP21|||4,0 (8|,8)||5,5 (12,1)|6,5<br>(14,3)|10,5 (23,1)|14,0 (30,9)|
-||a|||198 (7|,8)||260 (10,2)|260<br>(10,2)|297,5<br>(11,7)|390 (15,4)|
-||f|||60 (2,|4)||70 (2,8)|90 (3,5)|105 (4,1)|120 (4,7)|
-|**Trous de**<br>**i**|c|||5 (0,|2)||6,4 (0,25)|6,5<br>(0,26)|8 (0,32)|7,8 (0,31)|
-|**fixation [mm**<br>**(po)]**|d|||9 (0,3|5)||11 (0,43)|11 (0,43)|12,4 (0,49)|12,6 (0,5)|
-||e|||4,5 (0,|18)||5,5 (0,22)|5,5<br>(0,22)|6,8 (0,27)|7 (0,28)|
-||f|||7,3 (0,|29)||8,1 (0,32)|9,2<br>(0,36)|11 (0,43)|11,2 (0,44)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th></th><th><strong>Taille de boîtier</strong></th><th colspan="6"><strong>K1</strong></th><th colspan="3"><strong>K2</strong></th><th><strong>K3</strong></th><th colspan="2"><strong>K4</strong></th><th colspan="2"><strong>K5</strong></th></tr>
+<tr><td rowspan="3"><strong>Puissance [kW (HP)]</strong></td><td><strong>Monophasé 200-240 V</strong></td><td><strong>0,37 (0,5)</strong></td><td><strong>0,55 (0,75)</strong></td><td><strong>0,75 (1,0)</strong></td><td><strong>1,1 (1,5)</strong></td><td colspan="2"><strong>1,5 (2,0)</strong></td><td colspan="3"><strong>2,2</strong><br><strong>(3,0)</strong></td><td><strong>–</strong></td><td colspan="2"><strong>–</strong></td><td colspan="2"><strong>–</strong></td></tr>
+<tr><td><strong>Triphasé 200-240 V</strong></td><td><strong>0,37 (0,5)</strong></td><td><strong>0,55 (0,75)</strong></td><td><strong>0,75 (1,0)</strong></td><td><strong>1,1 (1,5)</strong></td><td colspan="2"><strong>1,5 (2,0)</strong></td><td colspan="3"><strong>2,2</strong><br><strong>(3,0)</strong></td><td><strong>3,7 (5,0)</strong></td><td colspan="2"><strong>–</strong></td><td colspan="2"><strong>–</strong></td></tr>
+<tr><td><strong>Triphasé 380-480 V</strong></td><td><strong>0,37 (0,5)</strong></td><td><strong>0,55 (0,75)</strong></td><td><strong>0,75 (1,0)</strong></td><td><strong>1,1 (1,5)</strong></td><td><strong>1,5 (2,0)</strong></td><td><strong>2,2 (3,0)</strong></td><td><strong>3 (4,0 )</strong></td><td><strong>4 (5,5)</strong></td><td><strong>5,5 (7,5)</strong></td><td><strong>7,5 (10)</strong></td><td><strong>11 (15)</strong></td><td><strong>15 (20)</strong></td><td><strong>18,5 (25)</strong></td><td><strong>22 (30)</strong></td></tr>
+<tr><td rowspan="13"><strong>Dimensions [mm (po)]</strong></td><td colspan="15"><strong>FC 280 IP20</strong></td></tr>
+<tr><td>Hauteur A1</td><td colspan="6">210 (8,3)</td><td colspan="3">272,5 (10,7)</td><td>272,5 (10,7)</td><td colspan="2">317,5 (12,5)</td><td colspan="2">410 (16,1)</td></tr>
+<tr><td>Hauteur A2</td><td colspan="6">278 (10,9)</td><td colspan="3">340 (13,4)</td><td>341,5 (13,4)</td><td colspan="2">379,5 (14,9)</td><td colspan="2">474 (18,7)</td></tr>
+<tr><td>Largeur B</td><td colspan="6">75 (3,0)</td><td colspan="3">90 (3,5)</td><td>115 (4,5)</td><td colspan="2">133 (5,2)</td><td colspan="2">150 (5,9)</td></tr>
+<tr><td>Profondeur C</td><td colspan="6">168 (6,6)</td><td colspan="3">168 (6,6)</td><td>168 (6,6)</td><td colspan="2">245 (9,6)</td><td colspan="2">245 (9,6)</td></tr>
+<tr><td colspan="15"><strong>FC 280 avec kit IP21/UL/Type 1</strong></td></tr>
+<tr><td>Hauteur A</td><td colspan="6">338,5 (13,3)</td><td colspan="3">395 (15,6)</td><td>395 (15,6)</td><td colspan="2">425 (16,7)</td><td colspan="2">520 (20,5)</td></tr>
+<tr><td>Largeur B</td><td colspan="6">100 (3,9)</td><td colspan="3">115 (4,5)</td><td>130 (5,1)</td><td colspan="2">153 (6,0)</td><td colspan="2">170 (6,7)</td></tr>
+<tr><td>Profondeur C</td><td colspan="6">183 (7,2)</td><td colspan="3">183 (7,2)</td><td>183 (7,2)</td><td colspan="2">260 (10,2)</td><td colspan="2">260 (10,2)</td></tr>
+<tr><td colspan="15"><strong>FC 280 avec couvercle d'entrée de câble inférieur (sans couvercle supérieur)</strong></td></tr>
+<tr><td>Hauteur A</td><td colspan="6">294 (11,6)</td><td colspan="3">356 (14)</td><td>357 (14,1)</td><td colspan="2">391 (15,4)</td><td colspan="2">486 (19,1)</td></tr>
+<tr><td>Largeur B</td><td colspan="6">75 (3,0)</td><td colspan="3">90 (3,5)</td><td>115 (4,5)</td><td colspan="2">133 (5,2)</td><td colspan="2">150 (5,9)</td></tr>
+<tr><td>Profondeur C</td><td colspan="6">168 (6,6)</td><td colspan="3">168 (6,6)</td><td>168 (6,6)</td><td colspan="2">245 (9,6)</td><td colspan="2">245 (9,6)</td></tr>
+<tr><td rowspan="2"><strong>Poids [kg (lb)]</strong></td><td>IP20</td><td colspan="6">2,5 (5,5)</td><td colspan="3">3,6 (7,9)</td><td>4,6 (10,1)</td><td colspan="2">8,2 (18,1)</td><td colspan="2">11,5 (25,4)</td></tr>
+<tr><td>IP21</td><td colspan="6">4,0 (8,8)</td><td colspan="3">5,5 (12,1)</td><td>6,5 (14,3)</td><td colspan="2">10,5 (23,1)</td><td colspan="2">14,0 (30,9)</td></tr>
+<tr><td rowspan="6"><strong>Trous de ﬁxation [mm (po)]</strong></td><td>a</td><td colspan="6">198 (7,8)</td><td colspan="3">260 (10,2)</td><td>260 (10,2)</td><td colspan="2">297,5 (11,7)</td><td colspan="2">390 (15,4)</td></tr>
+<tr><td>f</td><td colspan="6">60 (2,4)</td><td colspan="3">70 (2,8)</td><td>90 (3,5)</td><td colspan="2">105 (4,1)</td><td colspan="2">120 (4,7)</td></tr>
+<tr><td>c</td><td colspan="6">5 (0,2)</td><td colspan="3">6,4 (0,25)</td><td>6,5 (0,26)</td><td colspan="2">8 (0,32)</td><td colspan="2">7,8 (0,31)</td></tr>
+<tr><td>d</td><td colspan="6">9 (0,35)</td><td colspan="3">11 (0,43)</td><td>11 (0,43)</td><td colspan="2">12,4 (0,49)</td><td colspan="2">12,6 (0,5)</td></tr>
+<tr><td>e</td><td colspan="6">4,5 (0,18)</td><td colspan="3">5,5 (0,22)</td><td>5,5 (0,22)</td><td colspan="2">6,8 (0,27)</td><td colspan="2">7 (0,28)</td></tr>
+<tr><td>f</td><td colspan="6">7,3 (0,29)</td><td colspan="3">8,1 (0,32)</td><td>9,2 (0,36)</td><td colspan="2">11 (0,43)</td><td colspan="2">11,2 (0,44)</td></tr>
+</table>
+</div>
 
 **Tableau 7.18 Tailles de boîtier, puissances nominales et dimensions**
 

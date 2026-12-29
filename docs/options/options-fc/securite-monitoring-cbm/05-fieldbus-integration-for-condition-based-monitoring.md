@@ -12,55 +12,64 @@ For alarm and warning numbers for cavitation and sine-wave filters, refer to 6.5
 
 **Table 11: Bits for Configuring Alarm and Warning Number**
 
-|**Alarm or warning**<br>**overview**|**Alarm number**<br>**(Parameter 18-55)**|**Warning number**<br>**(Parameter 18-56)**|**Alarm word 3**<br>**(Parameter 16-97)**|**Warning word 3**<br>**(Parameter 16-98)**|**Description**|
-|---|---|---|---|---|---|
-|**Stator**||||||
-|Alarm|510|–|31|–||
-|Warning S2|–|500|–|30||
-|Warning S1|–|510|–|31||
-|Max/min thresholds<br>exceed|520|–|–|19|Configure the bit<br>to show the alarm<br>when the maxi-<br>mum or minimum<br>threshold value is<br>exceeded during au-<br>tomatic generation<br>or manual change.|
-|**Load envelope**||||||
-|Alarm high|511|–|30|–|Configure the bit to<br>show load envelope<br>high alarm.|
-|Warning S2 high|–|501|–|28|Configure the bit to<br>show load envelope<br>high stage 2 warn-<br>ing.|
-|Warning S1 high|–|511|–|29|Configure the bit to<br>show load envelope<br>high stage 1 warn-<br>ing.|
-|Warning S1 low|–|516|–|19|Configure the bit to<br>show load envelope<br>low stage 1 warning.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Alarm or warning overview</strong></th><th><strong>Alarm number (Parameter 18-55)</strong></th><th><strong>Warning number (Parameter 18-56)</strong></th><th><strong>Alarm word 3 (Parameter 16-97)</strong></th><th><strong>Warning word 3 (Parameter 16-98)</strong></th><th><strong>Description</strong></th></tr>
+<tr><td colspan="6"><strong>Stator</strong></td></tr>
+<tr><td>Alarm</td><td>510</td><td>–</td><td>31</td><td>–</td><td></td></tr>
+<tr><td>Warning S2</td><td>–</td><td>500</td><td>–</td><td>30</td><td></td></tr>
+<tr><td>Warning S1</td><td>–</td><td>510</td><td>–</td><td>31</td><td></td></tr>
+<tr><td>Max/min thresholds exceed</td><td>520</td><td>–</td><td>–</td><td>19</td><td>Configure the bit<br>to show the alarm when the maxi-mum or minimum threshold value is exceeded during au-tomatic generation or manual change.</td></tr>
+<tr><td colspan="6"><strong>Load envelope</strong></td></tr>
+<tr><td>Alarm high</td><td>511</td><td>–</td><td>30</td><td>–</td><td>Configure the bit to show load envelope high alarm.</td></tr>
+<tr><td>Warning S2 high</td><td>–</td><td>501</td><td>–</td><td>28</td><td>Configure the bit to show load envelope high stage 2 warn-ing.</td></tr>
+<tr><td>Warning S1 high</td><td>–</td><td>511</td><td>–</td><td>29</td><td>Configure the bit to show load envelope high stage 1 warn-ing.</td></tr>
+<tr><td>Warning S1 low</td><td>–</td><td>516</td><td>–</td><td>19</td><td>Configure the bit to show load envelope low stage 1 warning.</td></tr>
+</table>
+</div>
 
 <span id="page-38"></span>
 
 **Table 11: Bits for Configuring Alarm and Warning Number - (continued)**
 
-|**Alarm or warning**<br>**overview**|**Alarm number**<br>**(Parameter 18-55)**|**Warning number**<br>**(Parameter 18-56)**|**Alarm word 3**<br>**(Parameter 16-97)**|**Warning word 3**<br>**(Parameter 16-98)**|**Description**|
-|---|---|---|---|---|---|
-|Warning S2 low|–|506|–|18|Configure the bit to<br>show load envelope<br>low stage 2 warning.|
-|Alarm Low|511|–|30|–|Configure the bit to<br>show low alarm.|
-|Max/min thresholds<br>exceed|521|–|–|17|Configure the bit to<br>show an alarm when<br>the minimum or<br>maximum threshold<br>value is exceeded<br>during automatic<br>generation or man-<br>ual change.|
-|**Sensor 1**||||||
-|Alarm|512|–|29|–|Configure the bit to<br>show an alarm for<br>sensor 1.|
-|Warning S2|–|502|–|26|Configure the bit<br>to show a warning<br>stage 2 for sensor 1.|
-|Warning S1|–|512|–|27|Configure the bit<br>to show a warning<br>stage 1 for sensor 1.|
-|Max/min thresholds<br>exceed|522|–|–|17|Configure the bit to<br>show an alarm when<br>the maximum or<br>minimum threshold<br>value is exceeded<br>during automatic<br>generation or man-<br>ual change.|
-|**Sensor 2**||||||
-|Alarm|513|–|28|–|Configure the bit to<br>show an alarm for<br>sensor 2.|
-|Warning S2|–|503|–|24|Configure the bit<br>to show a warning<br>stage 2 for sensor 2.|
-|Warning S1|–|513|–|25|Configure the bit<br>to show a warning<br>stage 1 for sensor 2.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Alarm or warning overview</strong></th><th><strong>Alarm number (Parameter 18-55)</strong></th><th><strong>Warning number (Parameter 18-56)</strong></th><th><strong>Alarm word 3 (Parameter 16-97)</strong></th><th><strong>Warning word 3 (Parameter 16-98)</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Warning S2 low</td><td>–</td><td>506</td><td>–</td><td>18</td><td>Configure the bit to show load envelope low stage 2 warning.</td></tr>
+<tr><td>Alarm Low</td><td>511</td><td>–</td><td>30</td><td>–</td><td>Configure the bit to show low alarm.</td></tr>
+<tr><td>Max/min thresholds exceed</td><td>521</td><td>–</td><td>–</td><td>17</td><td>Configure the bit to show an alarm when the minimum or maximum threshold value is exceeded during automatic generation or man-ual change.</td></tr>
+<tr><td colspan="6"><strong>Sensor 1</strong></td></tr>
+<tr><td>Alarm</td><td>512</td><td>–</td><td>29</td><td>–</td><td>Configure the bit to show an alarm for sensor 1.</td></tr>
+<tr><td>Warning S2</td><td>–</td><td>502</td><td>–</td><td>26</td><td>Configure the bit<br>to show a warning stage 2 for sensor 1.</td></tr>
+<tr><td>Warning S1</td><td>–</td><td>512</td><td>–</td><td>27</td><td>Configure the bit<br>to show a warning stage 1 for sensor 1.</td></tr>
+<tr><td>Max/min thresholds exceed</td><td>522</td><td>–</td><td>–</td><td>17</td><td>Configure the bit to show an alarm when the maximum or minimum threshold value is exceeded during automatic generation or man-ual change.</td></tr>
+<tr><td colspan="6"><strong>Sensor 2</strong></td></tr>
+<tr><td>Alarm</td><td>513</td><td>–</td><td>28</td><td>–</td><td>Configure the bit to show an alarm for sensor 2.</td></tr>
+<tr><td>Warning S2</td><td>–</td><td>503</td><td>–</td><td>24</td><td>Configure the bit<br>to show a warning stage 2 for sensor 2.</td></tr>
+<tr><td>Warning S1</td><td>–</td><td>513</td><td>–</td><td>25</td><td>Configure the bit<br>to show a warning stage 1 for sensor 2.</td></tr>
+</table>
+</div>
 
 <span id="page-39"></span>
 
 **Table 11: Bits for Configuring Alarm and Warning Number - (continued)**
 
-|**Alarm or warning**<br>**overview**|**Alarm number**<br>**(Parameter 18-55)**|**Warning number**<br>**(Parameter 18-56)**|**Alarm word 3**<br>**(Parameter 16-97)**|**Warning word 3**<br>**(Parameter 16-98)**|**Description**|
-|---|---|---|---|---|---|
-|Max/min thresholds<br>exceed|–|523|–|17|Configure the bit<br>to show a warn-<br>ing when the max-<br>imum or minimum<br>threshold value is<br>exceeded during au-<br>tomatic generation<br>or manual change.|
-|**Sensor 3**||||||
-|Alarm|514|–|27|–|Configure the bit to<br>show an alarm for<br>sensor 3.|
-|Warning S2|–|504|–|22|Configure the bit<br>to show a warning<br>stage 2 for sensor 3.|
-|Warning S1|–|514|–|23|Configure the bit<br>to show a warning<br>stage 1 for sensor 3.|
-|Max/min thresholds<br>exceed|524|–|–|17|Configure the bit to<br>show an alarm when<br>the maximum or<br>minimum threshold<br>value is exceeded<br>during automatic<br>generation or man-<br>ual change.|
-|**Sensor 4**||||||
-|Alarm|515|–|26|–|Configure the bit to<br>show an alarm for<br>sensor 4.|
-|Warning S2|–|505|–|20|Configure the bit<br>to show a warning<br>stage 2 for sensor 4.|
-|Warning S1|–|515|–|21|Configure the bit<br>to show a warning<br>stage 1 for sensor 4.|
-|Max/min thresholds<br>exceed|–|525|–|17|Configure the bit to<br>show an alarm when<br>the maximum or<br>minimum threshold<br>value is exceeded<br>during automatic<br>generation or man-<br>ual change.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Alarm or warning overview</strong></th><th><strong>Alarm number (Parameter 18-55)</strong></th><th><strong>Warning number (Parameter 18-56)</strong></th><th><strong>Alarm word 3 (Parameter 16-97)</strong></th><th><strong>Warning word 3 (Parameter 16-98)</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>Max/min thresholds exceed</td><td>–</td><td>523</td><td>–</td><td>17</td><td>Configure the bit<br>to show a warn-<br>ing when the max-imum or minimum threshold value is exceeded during au-tomatic generation or manual change.</td></tr>
+<tr><td colspan="6"><strong>Sensor 3</strong></td></tr>
+<tr><td>Alarm</td><td>514</td><td>–</td><td>27</td><td>–</td><td>Configure the bit to show an alarm for sensor 3.</td></tr>
+<tr><td>Warning S2</td><td>–</td><td>504</td><td>–</td><td>22</td><td>Configure the bit<br>to show a warning stage 2 for sensor 3.</td></tr>
+<tr><td>Warning S1</td><td>–</td><td>514</td><td>–</td><td>23</td><td>Configure the bit<br>to show a warning stage 1 for sensor 3.</td></tr>
+<tr><td>Max/min thresholds exceed</td><td>524</td><td>–</td><td>–</td><td>17</td><td>Configure the bit to show an alarm when the maximum or minimum threshold value is exceeded during automatic generation or man-ual change.</td></tr>
+<tr><td colspan="6"><strong>Sensor 4</strong></td></tr>
+<tr><td>Alarm</td><td>515</td><td>–</td><td>26</td><td>–</td><td>Configure the bit to show an alarm for sensor 4.</td></tr>
+<tr><td>Warning S2</td><td>–</td><td>505</td><td>–</td><td>20</td><td>Configure the bit<br>to show a warning stage 2 for sensor 4.</td></tr>
+<tr><td>Warning S1</td><td>–</td><td>515</td><td>–</td><td>21</td><td>Configure the bit<br>to show a warning stage 1 for sensor 4.</td></tr>
+<tr><td>Max/min thresholds exceed</td><td>–</td><td>525</td><td>–</td><td>17</td><td>Configure the bit to show an alarm when the maximum or minimum threshold value is exceeded during automatic generation or man-ual change.</td></tr>
+</table>
+</div>
 
 ![](_img/p0039-03.png){width=702px}
 
@@ -74,48 +83,53 @@ For alarm and warning conversion for cavitation and sine-wave filter, refer to 6
 
 **Table 12: Alarm and Warning Conversion Table**
 
-|**Bit**|**Hex**|**Dec**|**Alarm Word 3 in para-**|**Warning Word 3 in para-**|
-|---|---|---|---|---|
-||||**meter 16-97 Alarm**<br>**Word 3**|**meter 16-98 Warning**<br>**Word 3**|
-|0|1|1|Temperature input error|Temperature input error|
-|1|2|2|Memory module fault|–|
-|2|4|4|Internal fan error|Internal fan warning|
-|3|8|8|Sync. fault|–|
-|4|10|16|ORM fault|–|
-|5|20|32|–|Test MOC function|
-|6|40|64|PROFIBUS Converter In-<br>valid|PROFIBUS Converter<br>time warning|
-|7|80|128|–|–|
-|8|100|256|–|–|
-|9|200|512|–|–|
-|10|400|1024|–|–|
-|11|800|2048|–|–|
-|12|1000|4096|–|–|
-|13|2000|8192|–|–|
-|14|4000|16384|–|–|
-|15|8000|32768|–|–|
-|16|10000|65536|–|–|
-|17|20000|131072|–|–|
-|18|40000|262144|–|CBM Load Envelope Low<br>S2|
-|19|80000|524288|–|CBM Load Envelope Low<br>S1|
-|20|100000|1048576|–|Sensor 4 S2|
-|21|200000|2097152|–|Sensor 4 S1|
-|22|400000|4194304|–|Sensor 3 S2|
-|23|800000|8388608|–|Sensor 3 S1|
-|24|1000000|16777216|–|Sensor 2 S2|
-|25|2000000|33554432|CBM Load Low Alarm|Sensor 2 S1|
-|26|4000000|67108864|CBM Sensor 4 Alarm|Sensor 1 S2|
-|27|8000000|134217728|CBM Sensor 3 Alarm|Sensor 1 S1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Hex</strong></th><th><strong>Dec</strong></th><th><strong>Alarm Word 3 in para-meter 16-97 Alarm Word 3</strong></th><th><strong>Warning Word 3 in para-meter 16-98 Warning Word 3</strong></th></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>Temperature input error</td><td>Temperature input error</td></tr>
+<tr><td>1</td><td>2</td><td>2</td><td>Memory module fault</td><td>–</td></tr>
+<tr><td>2</td><td>4</td><td>4</td><td>Internal fan error</td><td>Internal fan warning</td></tr>
+<tr><td>3</td><td>8</td><td>8</td><td>Sync. fault</td><td>–</td></tr>
+<tr><td>4</td><td>10</td><td>16</td><td>ORM fault</td><td>–</td></tr>
+<tr><td>5</td><td>20</td><td>32</td><td>–</td><td>Test MOC function</td></tr>
+<tr><td>6</td><td>40</td><td>64</td><td>PROFIBUS Converter In-valid</td><td>PROFIBUS Converter time warning</td></tr>
+<tr><td>7</td><td>80</td><td>128</td><td>–</td><td>–</td></tr>
+<tr><td>8</td><td>100</td><td>256</td><td>–</td><td>–</td></tr>
+<tr><td>9</td><td>200</td><td>512</td><td>–</td><td>–</td></tr>
+<tr><td>10</td><td>400</td><td>1024</td><td>–</td><td>–</td></tr>
+<tr><td>11</td><td>800</td><td>2048</td><td>–</td><td>–</td></tr>
+<tr><td>12</td><td>1000</td><td>4096</td><td>–</td><td>–</td></tr>
+<tr><td>13</td><td>2000</td><td>8192</td><td>–</td><td>–</td></tr>
+<tr><td>14</td><td>4000</td><td>16384</td><td>–</td><td>–</td></tr>
+<tr><td>15</td><td>8000</td><td>32768</td><td>–</td><td>–</td></tr>
+<tr><td>16</td><td>10000</td><td>65536</td><td>–</td><td>–</td></tr>
+<tr><td>17</td><td>20000</td><td>131072</td><td>–</td><td>–</td></tr>
+<tr><td>18</td><td>40000</td><td>262144</td><td>–</td><td>CBM Load Envelope Low S2</td></tr>
+<tr><td>19</td><td>80000</td><td>524288</td><td>–</td><td>CBM Load Envelope Low S1</td></tr>
+<tr><td>20</td><td>100000</td><td>1048576</td><td>–</td><td>Sensor 4 S2</td></tr>
+<tr><td>21</td><td>200000</td><td>2097152</td><td>–</td><td>Sensor 4 S1</td></tr>
+<tr><td>22</td><td>400000</td><td>4194304</td><td>–</td><td>Sensor 3 S2</td></tr>
+<tr><td>23</td><td>800000</td><td>8388608</td><td>–</td><td>Sensor 3 S1</td></tr>
+<tr><td>24</td><td>1000000</td><td>16777216</td><td>–</td><td>Sensor 2 S2</td></tr>
+<tr><td>25</td><td>2000000</td><td>33554432</td><td>CBM Load Low Alarm</td><td>Sensor 2 S1</td></tr>
+<tr><td>26</td><td>4000000</td><td>67108864</td><td>CBM Sensor 4 Alarm</td><td>Sensor 1 S2</td></tr>
+<tr><td>27</td><td>8000000</td><td>134217728</td><td>CBM Sensor 3 Alarm</td><td>Sensor 1 S1</td></tr>
+</table>
+</div>
 
 <span id="page-41"></span>
 
 **Table 12: Alarm and Warning Conversion Table - (continued)**
 
-|**Bit**|**Hex**|**Dec**|**Alarm Word 3 in para-**<br>**meter 16-97 Alarm**<br>**Word 3**|**Warning Word 3 in para-**<br>**meter 16-98 Warning**<br>**Word 3**|
-|---|---|---|---|---|
-|28|10000000|268435456|CBM Sensor 2 Alarm|CBM Load Envelope High<br>S2|
-|29|20000000|536870912|CBM Sensor 1 Alarm|CBM Load Envelope High<br>S1|
-|30|40000000|1073741824|CBM Load High Alarm|CBM Motor Stator Wind-<br>ing S2|
-|31|80000000|2147483648|CBM Motor Stator Wind-<br>ing Alarm|CBM Motor Stator Wind-<br>ing S1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Hex</strong></th><th><strong>Dec</strong></th><th><strong>Alarm Word 3 in para-meter 16-97 Alarm Word 3</strong></th><th><strong>Warning Word 3 in para-meter 16-98 Warning Word 3</strong></th></tr>
+<tr><td>28</td><td>10000000</td><td>268435456</td><td>CBM Sensor 2 Alarm</td><td>CBM Load Envelope High S2</td></tr>
+<tr><td>29</td><td>20000000</td><td>536870912</td><td>CBM Sensor 1 Alarm</td><td>CBM Load Envelope High S1</td></tr>
+<tr><td>30</td><td>40000000</td><td>1073741824</td><td>CBM Load High Alarm</td><td>CBM Motor Stator Wind-ing S2</td></tr>
+<tr><td>31</td><td>80000000</td><td>2147483648</td><td>CBM Motor Stator Wind-ing Alarm</td><td>CBM Motor Stator Wind-ing S1</td></tr>
+</table>
+</div>
 
 ## 5.4 PCD Parameters
 
@@ -123,44 +137,54 @@ This section describes the parameters relevant for configuring the different fie
 
 **Table 13: Fieldbus Option using Parameter** 8-43 PCD Read Configuration
 
-|**Parameter 8-43 PCD Read Con-**|**Parameter 8-43.0 PCD Read**|**Parameter 8-43.2 PCD Read**|**Parameter 8-43.3 PCD Read**|
-|---|---|---|---|
-|**figuration**|**Configuration**|**Configuration**|**Configuration**|
-|FC|[1603] Status word|[1697] Alarm Word 3|[1698] Warning Word 3|
-|Modbus RTU||||
-|Metasys N2||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter 8-43 PCD Read Con-figuration</strong></th><th><strong>Parameter 8-43.0 PCD Read Configuration</strong></th><th><strong>Parameter 8-43.2 PCD Read Configuration</strong></th><th><strong>Parameter 8-43.3 PCD Read Configuration</strong></th></tr>
+<tr><td>FC</td><td rowspan="3">[1603] Status word</td><td rowspan="3">[1697] Alarm Word 3</td><td rowspan="3">[1698] Warning Word 3</td></tr>
+<tr><td>Modbus RTU</td></tr>
+<tr><td>Metasys N2</td></tr>
+</table>
+</div>
 
 **Table 14: Fieldbus Option using Parameter** 9-16 PCD Read Configuration
 
-|**Parameter 9-16 PCD Read Con-**|**Parameter 9-16.0 PCD Read**|**Parameter 9-16.2 PCD Read**|**Parameter 9-16.3 PCD Read**|
-|---|---|---|---|
-|**figuration**|**Configuration**|**Configuration**|**Configuration**|
-|VLT PROFIBUS DP MCA 101|[1603] Status word|[1697] Alarm Word 3|[1698] Warning Word 3|
-|VLT PROFINET MCA 120||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter 9-16 PCD Read Con-figuration</strong></th><th><strong>Parameter 9-16.0 PCD Read Configuration</strong></th><th><strong>Parameter 9-16.2 PCD Read Configuration</strong></th><th><strong>Parameter 9-16.3 PCD Read Configuration</strong></th></tr>
+<tr><td>VLT PROFIBUS DP MCA 101</td><td rowspan="2">[1603] Status word</td><td rowspan="2">[1697] Alarm Word 3</td><td rowspan="2">[1698] Warning Word 3</td></tr>
+<tr><td>VLT PROFINET MCA 120</td></tr>
+</table>
+</div>
 
 **Table 15: Fieldbus Option using Parameter** 10-12 Process Data Config Read
 
-|**Parameter 10-12 Process Data**|**Parameter 10-12.0 Process**|**Parameter 10-12.2 Process**|**Parameter 10-12.3 Process**|
-|---|---|---|---|
-|**Config Read**|**Data Config Read**|**Data Config Read**|**Data Config Read**|
-|VLT DeviceNet MCA 104|[1603] Status word|[1697] Alarm Word 3|[1698] Warning Word 3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter 10-12 Process Data Config Read</strong></th><th><strong>Parameter 10-12.0 Process Data Config Read</strong></th><th><strong>Parameter 10-12.2 Process Data Config Read</strong></th><th><strong>Parameter 10-12.3 Process Data Config Read</strong></th></tr>
+<tr><td>VLT DeviceNet MCA 104</td><td>[1603] Status word</td><td>[1697] Alarm Word 3</td><td>[1698] Warning Word 3</td></tr>
+</table>
+</div>
 
 **Table 16: Fieldbus Option using Parameter** 10-51 Process Data Config Read
 
-|**Parameter 10-51 Process Data**|**Parameter 10-51.0 Process**|**Parameter 10-51.2 Process**|**Parameter 10-51.3 Process**|
-|---|---|---|---|
-|**Config Read**|**Data Config Read**|**Data Config Read**|**Data Config Read**|
-|VLT CANopen MCA 105|[1603] Status word|[1697] Alarm Word 3|[1698] Warning Word 3|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter 10-51 Process Data Config Read</strong></th><th><strong>Parameter 10-51.0 Process Data Config Read</strong></th><th><strong>Parameter 10-51.2 Process Data Config Read</strong></th><th><strong>Parameter 10-51.3 Process Data Config Read</strong></th></tr>
+<tr><td>VLT CANopen MCA 105</td><td>[1603] Status word</td><td>[1697] Alarm Word 3</td><td>[1698] Warning Word 3</td></tr>
+</table>
+</div>
 
 <span id="page-42"></span>
 
 **Table 17: Fieldbus Option using Parameter** 12-22 Process Data Config Read
 
-|**Parameter 12-22 Process Data**|**Parameter 12-22.0 Process**|**Parameter 12-22.2 Process**|**Parameter 12-22.3 Process**|
-|---|---|---|---|
-|**Config Read**|**Data Config Read**|**Data Config Read**|**Data Config Read**|
-|VLT EtherNet/IP MCA 121|[1603] Status word|[1697] Alarm Word 3|[1698] Warning Word 3|
-|VLT Modbus TCP MCA 122||||
-|VLT POWERLINK MCA 123||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Parameter 12-22 Process Data Config Read</strong></th><th><strong>Parameter 12-22.0 Process Data Config Read</strong></th><th><strong>Parameter 12-22.2 Process Data Config Read</strong></th><th><strong>Parameter 12-22.3 Process Data Config Read</strong></th></tr>
+<tr><td>VLT EtherNet/IP MCA 121</td><td rowspan="3">[1603] Status word</td><td rowspan="3">[1697] Alarm Word 3</td><td rowspan="3">[1698] Warning Word 3</td></tr>
+<tr><td>VLT Modbus TCP MCA 122</td></tr>
+<tr><td>VLT POWERLINK MCA 123</td></tr>
+</table>
+</div>
 
 <span id="page-43"></span>

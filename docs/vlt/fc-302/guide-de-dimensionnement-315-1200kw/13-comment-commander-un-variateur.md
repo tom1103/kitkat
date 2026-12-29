@@ -50,21 +50,24 @@ Pour commander des variateurs avec un autre ensemble de langues, contacter le bu
 
 ### 13.1.1 Code de type de commande pour les boîtiers E1-E2
 
-|**Description**|**Pos.**|**Option possible**|
-|---|---|---|
-|Groupe de produits|1–6|FC-302|
-|Modèle|7–10|P315-P560|
-|Tension secteur|11–12|T5 : 380-500 V CA<br>T7 : 525-690 V CA|
-|Boîtier|13–15|E00 : IP20 (châssis – pour une installation dans une protection extérieure)<br>C00 : IP00/Châssis avec canal de ventilation arrière en acier inoxydable<br>E21 : IP21 (NEMA 1)<br>E54 : IP54 (NEMA 12)<br>E2M : IP21 (NEMA 1) avec blindage secteur<br>E5M : IP54 (NEMA 12) avec blindage secteur|
-|Filtre RFI|16–17|H2 : filtre RFI classe A2 (standard)<br>H4 : Filtre RFI classe A1<sup>1)</sup><br>B2 : variateur à 12 impulsions avec filtre RFI, classe A2<br>B4 : variateur à 12 impulsions avec filtre RFI, classe A1<br>N2 : LHD avec filtre RFI, classe A2<br>N4 : LHD avec filtre RFI, classe A1|
-|Frein|18|B : IGBT frein monté<br>X : Aucun IGBT frein<br>R : Bornes régénératrices<br>S : Frein + régén.|
-|Affichage|19|G : Panneau de commande local graphique LCP<br>N : Panneau de commande local numérique (LCP)<br>X : aucun panneau de commande local|
-|Tropicalisation PCB|20|C : PCB tropicalisé|
-|Option secteur|21|X : Pas d'option secteur<br>3 : sectionneur secteur et fusible<br>5 : sectionneur secteur, fusible et répartition de la charge<br>7 : Fusible<br>A : fusible et répartition de la charge<br>D : Répartition de la charge|
-|Adaptation|22|X : Entrées de câble standard|
-|Adaptation|23|X : Pas d'adaptation|
-|Version du logiciel|24–27|Logiciel réel|
-|Langue du logiciel|28|X : ensemble de langues standard|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description</strong></th><th><strong>Pos.</strong></th><th><strong>Option possible</strong></th></tr>
+<tr><td>Groupe de produits</td><td>1–6</td><td>FC-302</td></tr>
+<tr><td>Modèle</td><td>7–10</td><td>P315-P560</td></tr>
+<tr><td>Tension secteur</td><td>11–12</td><td>T5 : 380-500 V CA<br>T7 : 525-690 V CA</td></tr>
+<tr><td>Boîtier</td><td>13–15</td><td>E00 : IP20 (châssis – pour une installation dans une protection extérieure)<br>C00 : IP00/Châssis avec canal de ventilation arrière en acier inoxydable<br>E21 : IP21 (NEMA 1)<br>E54 : IP54 (NEMA 12)<br>E2M : IP21 (NEMA 1) avec blindage secteur<br>E5M : IP54 (NEMA 12) avec blindage secteur</td></tr>
+<tr><td>Filtre RFI</td><td>16–17</td><td>H2 : ﬁltre RFI classe A2 (standard)<br>H4 : Filtre RFI classe A1<sup>1)</sup><br>B2 : variateur à 12 impulsions avec ﬁltre RFI, classe A2<br>B4 : variateur à 12 impulsions avec ﬁltre RFI, classe A1<br>N2 : LHD avec ﬁltre RFI, classe A2<br>N4 : LHD avec ﬁltre RFI, classe A1</td></tr>
+<tr><td>Frein</td><td>18</td><td>B : IGBT frein monté<br>X : Aucun IGBT frein<br>R : Bornes régénératrices<br>S : Frein + régén.</td></tr>
+<tr><td>Aﬃchage</td><td>19</td><td>G : Panneau de commande local graphique LCP<br>N : Panneau de commande local numérique (LCP)<br>X : aucun panneau de commande local</td></tr>
+<tr><td>Tropicalisation PCB</td><td>20</td><td>C : PCB tropicalisé</td></tr>
+<tr><td>Option secteur</td><td>21</td><td>X : Pas d'option secteur<br>3 : sectionneur secteur et fusible<br>5 : sectionneur secteur, fusible et répartition de la charge<br>7 : Fusible<br>A : fusible et répartition de la charge<br>D : Répartition de la charge</td></tr>
+<tr><td>Adaptation</td><td>22</td><td>X : Entrées de câble standard</td></tr>
+<tr><td>Adaptation</td><td>23</td><td>X : Pas d'adaptation</td></tr>
+<tr><td>Version du logiciel</td><td>24–27</td><td>Logiciel réel</td></tr>
+<tr><td>Langue du logiciel</td><td>28</td><td>X : ensemble de langues standard</td></tr>
+</table>
+</div>
 
 **Tableau 13.3 Code de type de commande pour les boîtiers E1-E2**<sup>**2)**</sup>
 
@@ -74,15 +77,14 @@ Pour commander des variateurs avec un autre ensemble de langues, contacter le bu
 
 ### 13.1.2 Code de type de commande pour les boîtiers F1-F4 et F8-F13
 
-|**Description**|**Pos.**|**Option possible**|
-|---|---|---|
-|Groupe de|1–6|FC-302|
-|produits|||
-|Dimension-|7–10|P250-P1 200 kW|
-|nement|||
-|puissance|||
-|Tension|11–12|T5 : 380-500 V CA|
-|secteur||T7 : 525-690 V CA|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description</strong></th><th><strong>Pos.</strong></th><th><strong>Option possible</strong></th></tr>
+<tr><td>Groupe de produits</td><td>1–6</td><td>FC-302</td></tr>
+<tr><td>Dimension-nement puissance</td><td>7–10</td><td>P250-P1 200 kW</td></tr>
+<tr><td>Tension secteur</td><td>11–12</td><td>T5 : 380-500 V CA<br>T7 : 525-690 V CA</td></tr>
+</table>
+</div>
 
 <span id="page-217"></span>
 
@@ -96,15 +98,16 @@ Pour commander des variateurs avec un autre ensemble de langues, contacter le bu
 
 <span id="page-218"></span>
 
-|**Description**|**Pos.**|**Option possible**|
-|---|---|---|
-|Option secteur|21|X : Pas d'option secteur<br>3 : sectionneur secteur et fusible<br>5 : sectionneur secteur, fusible et répartition de la charge<br>7 : Fusible<br>A : fusible et répartition de la charge<br>D : Répartition de la charge<br>E : sectionneur secteur, contacteur et fusibles<br>F : disjoncteur secteur, contacteur et fusibles<br>G : sectionneur secteur, contacteur, bornes de répartition de la charge et fusibles<br>H : disjoncteur secteur, contacteur, bornes de répartition de la charge et fusibles<br>J : disjoncteur secteur et fusibles<br>K : disjoncteur secteur, bornes de répartition de la charge et fusibles|
-|Bornes de|22|X : Pas d'option|
-|puissance et<br>démarreurs de||E : bornes de puissance protégées par fusible 30 A<br>F : bornes de puissance protégées par fusible 30 A et démarreur manuel 2,5-4 A|
-|moteur||G : bornes de puissance protégées par fusible 30 A et démarreur manuel 4-6,3 A<br>H : bornes de puissance protégées par fusible 30 A et démarreur manuel 6,3-10 A<br>J : bornes de puissance protégées par fusible 30 A et démarreur manuel 10-16 A<br>K : Deux démarreurs manuels 2,5-4 A<br>L : Deux démarreurs manuels 4-6,3 A<br>M : Deux démarreurs manuels 6,3-10 A<br>N : Deux démarreurs manuels 10-16 A|
-|Alimentation<br>auxiliaire 24 V<br>et surveillance<br>de la<br>température<br>extérieure|23|X : Pas d'option<br>H : Alimentation de 24 V, 5 A (utilisation client)<br>J : Surveillance de la température extérieure<br>G : Alimentation 24 V, 5 A (utilisation client) et surveillance de la température extérieure|
-|Version du<br>logiciel|24–27|Logiciel réel|
-|Langue du<br>logiciel|28|X : ensemble de langues standard|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description</strong></th><th><strong>Pos.</strong></th><th><strong>Option possible</strong></th></tr>
+<tr><td>Option secteur</td><td>21</td><td>X : Pas d'option secteur<br>3 : sectionneur secteur et fusible<br>5 : sectionneur secteur, fusible et répartition de la charge<br>7 : Fusible<br>A : fusible et répartition de la charge<br>D : Répartition de la charge<br>E : sectionneur secteur, contacteur et fusibles<br>F : disjoncteur secteur, contacteur et fusibles<br>G : sectionneur secteur, contacteur, bornes de répartition de la charge et fusibles<br>H : disjoncteur secteur, contacteur, bornes de répartition de la charge et fusibles<br>J : disjoncteur secteur et fusibles<br>K : disjoncteur secteur, bornes de répartition de la charge et fusibles</td></tr>
+<tr><td>Bornes de puissance et démarreurs de moteur</td><td>22</td><td>X : Pas d'option<br>E : bornes de puissance protégées par fusible 30 A<br>F : bornes de puissance protégées par fusible 30 A et démarreur manuel 2,5-4 A<br>G : bornes de puissance protégées par fusible 30 A et démarreur manuel 4-6,3 A<br>H : bornes de puissance protégées par fusible 30 A et démarreur manuel 6,3-10 A<br>J : bornes de puissance protégées par fusible 30 A et démarreur manuel 10-16 A<br>K : Deux démarreurs manuels 2,5-4 A<br>L : Deux démarreurs manuels 4-6,3 A<br>M : Deux démarreurs manuels 6,3-10 A<br>N : Deux démarreurs manuels 10-16 A</td></tr>
+<tr><td>Alimentation auxiliaire 24 V et surveillance de la température extérieure</td><td>23</td><td>X : Pas d'option<br>H : Alimentation de 24 V, 5 A (utilisation client)<br>J : Surveillance de la température extérieure<br>G : Alimentation 24 V, 5 A (utilisation client) et surveillance de la température extérieure</td></tr>
+<tr><td>Version du logiciel</td><td>24–27</td><td>Logiciel réel</td></tr>
+<tr><td>Langue du logiciel</td><td>28</td><td>X : ensemble de langues standard</td></tr>
+</table>
+</div>
 
 **Tableau 13.4 Code de type de commande pour les boîtiers F1-F4 et F8-F13**<sup>**2)**</sup>
 
@@ -112,27 +115,25 @@ Pour commander des variateurs avec un autre ensemble de langues, contacter le bu
 
 ### 13.1.3 Options de commande pour tous les boîtiers VLT<sup>®</sup> AutomationDrive FC 302
 
-|**Description**|**Pos.**|**Option possible**|
-|---|---|---|
-|Options A|29–|AX : Pas d'option A|
-||30|A0 : VLT<sup>®</sup>Profibus DP MCA 101 (standard)|
-|||A4 : VLT<sup>®</sup>DeviceNet MCA 104 (standard)|
-|||A6 : VLT<sup>®</sup>CANopen MCA 105 (standard)|
-|||A8 : VLT<sup>®</sup>EtherCAT MCA 124<br>AT : VLT<sup>®</sup>PROFIBUS Converter MCA 113|
-|||AU : VLT<sup>®</sup>PROFIBUS Converter MCA 114<br>AL : VLT<sup>®</sup>PROFINET MCA 120|
-|||AN : VLT<sup>®</sup>EtherNet/IP MCA 121|
-|||AQ : VLT<sup>®</sup>Modbus TCP MCA 122|
-|||AY : VLT<sup>®</sup>Powerlink MCA 123|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description</strong></th><th><strong>Pos.</strong></th><th><strong>Option possible</strong></th></tr>
+<tr><td>Options A</td><td>29– 30</td><td>AX : Pas d'option A<br>A0 : VLT<sup>®</sup> Proﬁbus DP MCA 101 (standard)<br>A4 : VLT<sup>®</sup> DeviceNet MCA 104 (standard)<br>A6 : VLT<sup>®</sup> CANopen MCA 105 (standard)<br>A8 : VLT<sup>®</sup> EtherCAT MCA 124<br>AT : VLT<sup>®</sup> PROFIBUS Converter MCA 113<br>AU : VLT<sup>®</sup> PROFIBUS Converter MCA 114<br>AL : VLT<sup>®</sup> PROFINET MCA 120<br>AN : VLT<sup>®</sup> EtherNet/IP MCA 121<br>AQ : VLT<sup>®</sup> Modbus TCP MCA 122<br>AY : VLT<sup>®</sup> Powerlink MCA 123</td></tr>
+</table>
+</div>
 
 <span id="page-219"></span>
 
-|**Description**|**Pos.**|**Option possible**|
-|---|---|---|
-|Options B|31–<br>32|BX : Pas d'option<br>B2 : VLT<sup>®</sup>PTC Thermistor Card MCB 112<br>B4 : VLT<sup>®</sup>Sensor Input MCB 114<br>B6 : VLT<sup>®</sup>Safety Option MCB 150<br>B7 : VLT<sup>®</sup>Safety Option MCB 151<br>B8 : VLT<sup>®</sup>Safety Option MCB 152<br>BK : VLT<sup>®</sup>General Purpose I/O MCB 101<br>BP : VLT<sup>®</sup>Relay Card MCB 105<br>BR : VLT<sup>®</sup>Encoder Input MCB 102 MCB 102<br>BU : VLT<sup>®</sup>Resolver Input MCB 103<br>BZ : VLT<sup>®</sup>Safe PLC I/O MCB 108|
-|Options C|33–<br>34|CX : Pas d'option<br>C4 : VLT<sup>®</sup>Motion Control Option MCO 305|
-|Options C1|35|X : Pas d'option<br>R : VLT<sup>®</sup>Extended Relay Card MCB 113|
-|Logiciel option<br>C|36–<br>37|XX : Contrôleur standard<br>10 : VLT<sup>®</sup>Synchronizing Controller MCO 350 (nécessite l'option C4)<br>11 : VLT<sup>®</sup>Position Controller MCO 351 (nécessite l'option C4)|
-|Options D|38–<br>39|DX : Pas d'option<br>D0 : VLT<sup>®</sup>24 V DC Supply MCB 107|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description</strong></th><th><strong>Pos.</strong></th><th><strong>Option possible</strong></th></tr>
+<tr><td>Options B</td><td>31– 32</td><td>BX : Pas d'option<br>B2 : VLT<sup>®</sup> PTC Thermistor Card MCB 112<br>B4 : VLT<sup>®</sup> Sensor Input MCB 114<br>B6 : VLT<sup>®</sup> Safety Option MCB 150<br>B7 : VLT<sup>®</sup> Safety Option MCB 151<br>B8 : VLT<sup>®</sup> Safety Option MCB 152<br>BK : VLT<sup>®</sup> General Purpose I/O MCB 101<br>BP : VLT<sup>®</sup> Relay Card MCB 105<br>BR : VLT<sup>®</sup> Encoder Input MCB 102 MCB 102<br>BU : VLT<sup>®</sup> Resolver Input MCB 103<br>BZ : VLT<sup>®</sup> Safe PLC I/O MCB 108</td></tr>
+<tr><td>Options C</td><td>33– 34</td><td>CX : Pas d'option<br>C4 : VLT<sup>®</sup> Motion Control Option MCO 305</td></tr>
+<tr><td>Options C1</td><td>35</td><td>X : Pas d'option<br>R : VLT<sup>®</sup> Extended Relay Card MCB 113</td></tr>
+<tr><td>Logiciel option C</td><td>36– 37</td><td>XX : Contrôleur standard<br>10 : VLT<sup>®</sup> Synchronizing Controller MCO 350 (nécessite l'option C4)<br>11 : VLT<sup>®</sup> Position Controller MCO 351 (nécessite l'option C4)</td></tr>
+<tr><td>Options D</td><td>38– 39</td><td>DX : Pas d'option<br>D0 : VLT<sup>®</sup> 24 V DC Supply MCB 107</td></tr>
+</table>
+</div>
 
 **Tableau 13.5 Options de codes de type de commande pour FC 302**
 
@@ -140,19 +141,22 @@ Pour commander des variateurs avec un autre ensemble de langues, contacter le bu
 
 ### 13.2.1 Numéros de commande pour les options A : Bus de terrain
 
-|**Description**|**Référence**||
-|---|---|---|
-||**Non tropicalisé**|**Tropicalisé**|
-|VLT<sup>®</sup>Profibus DP MCA 101|130B1100|130B1200|
-|VLT<sup>®</sup>DeviceNet MCA 104|130B1102|130B1202|
-|VLT<sup>®</sup>CANopen MCA 105|130B1103|130B1205|
-|VLT<sup>®</sup>PROFIBUS Converter MCA 113|–|130B1245|
-|VLT<sup>®</sup>PROFIBUS Converter MCA 114|–|130B1246|
-|VLT<sup>®</sup>PROFINET MCA 120|130B1135|130B1235|
-|VLT<sup>®</sup>EtherNet/IP MCA 121|130B1119|130B1219|
-|VLT<sup>®</sup>Modbus TCP MCA 122|130B1196|130B1296|
-|VLT<sup>®</sup>Powerlink MCA 123|130B1489|130B1490|
-|VLT<sup>®</sup>EtherCAT MCA 124|130B5546|130B5646|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Description</strong></th><th colspan="2"><strong>Référence</strong></th></tr>
+<tr><td><strong>Non tropicalisé</strong></td><td><strong>Tropicalisé</strong></td></tr>
+<tr><td>VLT<sup>®</sup> Proﬁbus DP MCA 101</td><td>130B1100</td><td>130B1200</td></tr>
+<tr><td>VLT<sup>®</sup> DeviceNet MCA 104</td><td>130B1102</td><td>130B1202</td></tr>
+<tr><td>VLT<sup>®</sup> CANopen MCA 105</td><td>130B1103</td><td>130B1205</td></tr>
+<tr><td>VLT<sup>®</sup> PROFIBUS Converter MCA 113</td><td>–</td><td>130B1245</td></tr>
+<tr><td>VLT<sup>®</sup> PROFIBUS Converter MCA 114</td><td>–</td><td>130B1246</td></tr>
+<tr><td>VLT<sup>®</sup> PROFINET MCA 120</td><td>130B1135</td><td>130B1235</td></tr>
+<tr><td>VLT<sup>®</sup> EtherNet/IP MCA 121</td><td>130B1119</td><td>130B1219</td></tr>
+<tr><td>VLT<sup>®</sup> Modbus TCP MCA 122</td><td>130B1196</td><td>130B1296</td></tr>
+<tr><td>VLT<sup>®</sup> Powerlink MCA 123</td><td>130B1489</td><td>130B1490</td></tr>
+<tr><td>VLT<sup>®</sup> EtherCAT MCA 124</td><td>130B5546</td><td>130B5646</td></tr>
+</table>
+</div>
 
 **Tableau 13.6 Numéros de commande pour les options A**
 
@@ -162,55 +166,67 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 
 ### 13.2.2 Numéros de commande pour les options B : Extensions fonctionnelles
 
-|**Description**|**Référence**||
-|---|---|---|
-||**Non tropicalisé**|**Tropicalisé**|
-|VLT<sup>®</sup>General Purpose I/O MCB 101|130B1125|130B1212|
-|VLT<sup>®</sup>Encoder Input MCB 102|130B1115|130B1203|
-|VLT<sup>®</sup>Resolver Input MCB 103|130B1127|130B1227|
-|VLT<sup>®</sup>Relay Card MCB 105|130B1110|130B1210|
-|VLT<sup>®</sup>Safe PLC I/O MCB 108|130B1120|130B1220|
-|VLT<sup>®</sup>PTC Thermistor Card MCB 112|–|130B1137|
-|VLT<sup>®</sup>Sensor Input MCB 114|130B1172|130B1272|
-|VLT<sup>®</sup>Safety Option MCB 150|–|130B3280|
-|VLT<sup>®</sup>Safety Option MCB 151|–|130B3290|
-|VLT<sup>®</sup>Safety Option MCB 152|–|130B9860|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Description</strong></th><th colspan="2"><strong>Référence</strong></th></tr>
+<tr><td><strong>Non tropicalisé</strong></td><td><strong>Tropicalisé</strong></td></tr>
+<tr><td>VLT<sup>®</sup> General Purpose I/O MCB 101</td><td>130B1125</td><td>130B1212</td></tr>
+<tr><td>VLT<sup>®</sup> Encoder Input MCB 102</td><td>130B1115</td><td>130B1203</td></tr>
+<tr><td>VLT<sup>®</sup> Resolver Input MCB 103</td><td>130B1127</td><td>130B1227</td></tr>
+<tr><td>VLT<sup>®</sup> Relay Card MCB 105</td><td>130B1110</td><td>130B1210</td></tr>
+<tr><td>VLT<sup>®</sup> Safe PLC I/O MCB 108</td><td>130B1120</td><td>130B1220</td></tr>
+<tr><td>VLT<sup>®</sup> PTC Thermistor Card MCB 112</td><td>–</td><td>130B1137</td></tr>
+<tr><td>VLT<sup>®</sup> Sensor Input MCB 114</td><td>130B1172</td><td>130B1272</td></tr>
+<tr><td>VLT<sup>®</sup> Safety Option MCB 150</td><td>–</td><td>130B3280</td></tr>
+<tr><td>VLT<sup>®</sup> Safety Option MCB 151</td><td>–</td><td>130B3290</td></tr>
+<tr><td>VLT<sup>®</sup> Safety Option MCB 152</td><td>–</td><td>130B9860</td></tr>
+</table>
+</div>
 
 **Tableau 13.7 Numéros de commande pour les options B**
 
 13.2.3 Numéros de commande pour les options C : contrôle de mouvement et carte relais
 
-|**Description**|**Référence**||
-|---|---|---|
-||**Non tropicalisé**|**Tropicalisé**|
-|VLT<sup>®</sup>Motion Control Option MCO 305|130B1134|130B1234|
-|VLT<sup>®</sup>Synchronizing Controller MCO 350|130B1152|130B1252|
-|VLT<sup>®</sup>Position Controller MCO 351|130B1153|120B1253|
-|VLT<sup>®</sup>Center Winder MCO 352|130B1165|130B1166|
-|VLT<sup>®</sup>Extended Relay Card MCB 113|130B1164|130B1264|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Description</strong></th><th colspan="2"><strong>Référence</strong></th></tr>
+<tr><td><strong>Non tropicalisé</strong></td><td><strong>Tropicalisé</strong></td></tr>
+<tr><td>VLT<sup>®</sup> Motion Control Option MCO 305</td><td>130B1134</td><td>130B1234</td></tr>
+<tr><td>VLT<sup>®</sup> Synchronizing Controller MCO 350</td><td>130B1152</td><td>130B1252</td></tr>
+<tr><td>VLT<sup>®</sup> Position Controller MCO 351</td><td>130B1153</td><td>120B1253</td></tr>
+<tr><td>VLT<sup>®</sup> Center Winder MCO 352</td><td>130B1165</td><td>130B1166</td></tr>
+<tr><td>VLT<sup>®</sup> Extended Relay Card MCB 113</td><td>130B1164</td><td>130B1264</td></tr>
+</table>
+</div>
 
 **Tableau 13.8 Numéros de commande pour les options C**
 
 ### 13.2.4 Numéros de commande des options D : alimentation de secours 24 V
 
-|**Description**|**Référence**||
-|---|---|---|
-||**Non tropicalisé**|**Tropicalisé**|
-|VLT<sup>®</sup>24 V DC Supply MCB 107|130B1108|130B1208|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th rowspan="2"><strong>Description</strong></th><th colspan="2"><strong>Référence</strong></th></tr>
+<tr><td><strong>Non tropicalisé</strong></td><td><strong>Tropicalisé</strong></td></tr>
+<tr><td>VLT<sup>®</sup> 24 V DC Supply MCB 107</td><td>130B1108</td><td>130B1208</td></tr>
+</table>
+</div>
 
 **Tableau 13.9 Numéros de commande des options D**
 
 ### 13.2.5 Références des options logicielles
 
-|**Description**|**Référence**|
-|---|---|
-|VLT<sup>®</sup>Logiciel de programmation MCT 10 – 1 utilisateur.|130B1000|
-|VLT<sup>®</sup>Logiciel de programmation MCT 10 – 5 utilisateurs.|130B1001|
-|VLT<sup>®</sup>Logiciel de programmation MCT 10 – 10 utilisateurs.|130B1002|
-|VLT<sup>®</sup>Logiciel de programmation MCT 10 – 25 utilisateurs.|130B1003|
-|VLT<sup>®</sup>Logiciel de programmation MCT 10 – 50 utilisateurs.|130B1004|
-|VLT<sup>®</sup>Logiciel de programmation MCT 10 – 100 utilisateurs.|130B1005|
-|VLT<sup>®</sup>Logiciel de programmation MCT 10 – Nombre illimité d'utilisateurs.|130B1006|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Description</strong></th><th><strong>Référence</strong></th></tr>
+<tr><td>VLT<sup>®</sup> Logiciel de programmation MCT 10 – 1 utilisateur.</td><td>130B1000</td></tr>
+<tr><td>VLT<sup>®</sup> Logiciel de programmation MCT 10 – 5 utilisateurs.</td><td>130B1001</td></tr>
+<tr><td>VLT<sup>®</sup> Logiciel de programmation MCT 10 – 10 utilisateurs.</td><td>130B1002</td></tr>
+<tr><td>VLT<sup>®</sup> Logiciel de programmation MCT 10 – 25 utilisateurs.</td><td>130B1003</td></tr>
+<tr><td>VLT<sup>®</sup> Logiciel de programmation MCT 10 – 50 utilisateurs.</td><td>130B1004</td></tr>
+<tr><td>VLT<sup>®</sup> Logiciel de programmation MCT 10 – 100 utilisateurs.</td><td>130B1005</td></tr>
+<tr><td>VLT<sup>®</sup> Logiciel de programmation MCT 10 – Nombre illimité d'utilisateurs.</td><td>130B1006</td></tr>
+</table>
+</div>
 
 **Tableau 13.10 Références des options logicielles**
 
@@ -218,42 +234,49 @@ Pour des informations concernant la compatibilité des options de bus de terrain
 
 ### 13.2.6 Références des kits
 
-|**Type**<br>Matériel divers|**Description**|**Référence**|
-|---|---|---|
-|<br>USB dans la porte, E1 et F1-F13|Kit de rallonge USB permettant d'accéder aux contrôles d'entraî-<br>nement via un ordinateur portable sans ouvrir le variateur.|E1-E2 – 130B1156<br>F1-F13 – 176F1784|
-|Entrée supérieure – Câbles du<br>moteur, F1/F3|Permet l'installation de câbles moteur par le haut de l'armoire latérale<br>du moteur. Doit être utilisé avec le kit des bornes communes du<br>moteur. Uniquement pour les boîtiers F1/F3.|Armoire 400 mm (15,7 po) –<br>176F1838<br>Armoire 600 mm (23,6 po) –<br>176F1839|
-|Entrée supérieure – Câbles du<br>moteur, F2/F4|Permet l'installation de câbles moteur par le haut de l'armoire latérale<br>du moteur. Doit être utilisé avec le kit des bornes communes du<br>moteur. Uniquement pour les boîtiers F2/F4.|Armoire 400 mm (15,7 po) –<br>176F1840<br>Armoire 600 mm (23,6 po) –<br>176F1841|
-|Entrée supérieure – Câbles du<br>moteur,<br>F8-F13|Permet l'installation de câbles moteur par le haut de l'armoire latérale<br>du moteur. Doit être utilisé avec le kit des bornes communes du<br>moteur. Uniquement pour les boîtiers F8-F13.|Contacter l'usine|
-|Entrée supérieure – Câbles<br>secteur, F1-F2|Permet l'installation de câbles secteur par le haut de l'armoire secteur<br>latérale. Le kit doit être commandé avec le kit des bornes communes<br>du moteur. Uniquement pour les boîtiers F1-F2|Armoire 400 mm (15,7 po) –<br>176F1832<br>Armoire 600 mm (23,6 po) –<br>176F1833|
-|Entrée supérieure – Câbles<br>secteur, F3-F4 avec sectionneur|Permet l'installation de câbles secteur par le haut de l'armoire secteur<br>latérale. Le kit doit être commandé avec le kit des bornes communes<br>du moteur. Uniquement pour les boîtiers F3-F4 avec sectionneur.|Armoire 400 mm (15,7 po) –<br>176F1834<br>Armoire 600 mm (23,6 po) –<br>176F1835|
-|Entrée supérieure – Câbles<br>secteur, F3-F4|Permet l'installation de câbles secteur par le haut de l'armoire secteur<br>latérale. Le kit doit être commandé avec le kit des bornes communes<br>du moteur. Uniquement pour les boîtiers F3-F4.|Armoire 400 mm (15,7 po) –<br>176F1836<br>Armoire 600 mm (23,6 po) –<br>176F1837|
-|Entrée supérieure – Câbles<br>secteur,<br>F8-F13|Permet l'installation de câbles secteur par le haut de l'armoire secteur<br>latérale. Le kit doit être commandé avec le kit des bornes communes<br>du moteur. Uniquement pour les boîtiers F8-F13.|Contacter l'usine|
-|Entrée supérieure – Câbles de<br>bus de terrain, E2|Permet l'installation de câbles de bus de terrain par le haut du<br>variateur. Le kit est IP20/Châssis lorsqu'il est installé, mais un autre<br>presse-étoupe homologue peut être utilisé pour augmenter la<br>protection nominale. Uniquement pour les boîtiers E2.|176F1742|
-|Bornes communes du moteur,<br>F1-F4|Fournit les barres omnibus et le matériel nécessaires pour relier les<br>bornes du moteur entre les onduleurs en parallèle et la borne seule<br>(par phase) pour adapter l'installation du kit d'entrée supérieure côté<br>moteur. Ce kit équivaut à l'option de bornes communes du moteur<br>d'un variateur. Ce kit n'est pas nécessaire pour installer le kit d'entrée<br>supérieure côté moteur si l'option de bornes communes du moteur a<br>été spécifiée lors de la commande du variateur.<br>Également recommandé pour relier la sortie d'un variateur à un filtre<br>de sortie ou un contacteur de sortie. Les bornes communes du<br>moteur éliminent le besoin de câbles de longueurs égales entre<br>chaque onduleur et le point commun du filtre de sortie (ou du<br>moteur).|Armoire 400 mm (15,7 po) –<br>176F1845<br>Armoire 600 mm (23,6 po) –<br>176F1846|
-|Boîtier NEMA 3R, E2|Conçu pour être utilisé avec les variateurs IP00/IP20/Châssis afin<br>d'atteindre une protection nominale contre les infiltrations NEMA-3R<br>ou NEMA-4. Ces protections ont été conçues pour un usage extérieur<br>afin d'offrir une protection en cas de mauvais temps. Uniquement<br>pour les boîtiers E2.|Boîtier soudé – 176F0298<br>Boîtier Rittal – 176F1852|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type</strong></th><th><strong>Description</strong></th><th><strong>Référence</strong></th></tr>
+<tr><td colspan="3">Matériel divers</td></tr>
+<tr><td>USB dans la porte, E1 et F1-F13</td><td>Kit de rallonge USB permettant d'accéder aux contrôles d'entraî-nement via un ordinateur portable sans ouvrir le variateur.</td><td>E1-E2 – 130B1156 F1-F13 – 176F1784</td></tr>
+<tr><td>Entrée supérieure – Câbles du moteur, F1/F3</td><td>Permet l'installation de câbles moteur par le haut de l'armoire latérale du moteur. Doit être utilisé avec le kit des bornes communes du moteur. Uniquement pour les boîtiers F1/F3.</td><td>Armoire 400 mm (15,7 po) – 176F1838<br>Armoire 600 mm (23,6 po) – 176F1839</td></tr>
+<tr><td>Entrée supérieure – Câbles du moteur, F2/F4</td><td>Permet l'installation de câbles moteur par le haut de l'armoire latérale du moteur. Doit être utilisé avec le kit des bornes communes du moteur. Uniquement pour les boîtiers F2/F4.</td><td>Armoire 400 mm (15,7 po) – 176F1840<br>Armoire 600 mm (23,6 po) – 176F1841</td></tr>
+<tr><td>Entrée supérieure – Câbles du moteur,<br>F8-F13</td><td>Permet l'installation de câbles moteur par le haut de l'armoire latérale du moteur. Doit être utilisé avec le kit des bornes communes du moteur. Uniquement pour les boîtiers F8-F13.</td><td>Contacter l'usine</td></tr>
+<tr><td>Entrée supérieure – Câbles secteur, F1-F2</td><td>Permet l'installation de câbles secteur par le haut de l'armoire secteur latérale. Le kit doit être commandé avec le kit des bornes communes du moteur. Uniquement pour les boîtiers F1-F2</td><td>Armoire 400 mm (15,7 po) – 176F1832<br>Armoire 600 mm (23,6 po) – 176F1833</td></tr>
+<tr><td>Entrée supérieure – Câbles secteur, F3-F4 avec sectionneur</td><td>Permet l'installation de câbles secteur par le haut de l'armoire secteur latérale. Le kit doit être commandé avec le kit des bornes communes du moteur. Uniquement pour les boîtiers F3-F4 avec sectionneur.</td><td>Armoire 400 mm (15,7 po) – 176F1834<br>Armoire 600 mm (23,6 po) – 176F1835</td></tr>
+<tr><td>Entrée supérieure – Câbles secteur, F3-F4</td><td>Permet l'installation de câbles secteur par le haut de l'armoire secteur latérale. Le kit doit être commandé avec le kit des bornes communes du moteur. Uniquement pour les boîtiers F3-F4.</td><td>Armoire 400 mm (15,7 po) – 176F1836<br>Armoire 600 mm (23,6 po) – 176F1837</td></tr>
+<tr><td>Entrée supérieure – Câbles secteur,<br>F8-F13</td><td>Permet l'installation de câbles secteur par le haut de l'armoire secteur latérale. Le kit doit être commandé avec le kit des bornes communes du moteur. Uniquement pour les boîtiers F8-F13.</td><td>Contacter l'usine</td></tr>
+<tr><td>Entrée supérieure – Câbles de bus de terrain, E2</td><td>Permet l'installation de câbles de bus de terrain par le haut du variateur. Le kit est IP20/Châssis lorsqu'il est installé, mais un autre presse-étoupe homologue peut être utilisé pour augmenter la protection nominale. Uniquement pour les boîtiers E2.</td><td>176F1742</td></tr>
+<tr><td>Bornes communes du moteur, F1-F4</td><td>Fournit les barres omnibus et le matériel nécessaires pour relier les bornes du moteur entre les onduleurs en parallèle et la borne seule (par phase) pour adapter l'installation du kit d'entrée supérieure côté moteur. Ce kit équivaut à l'option de bornes communes du moteur d'un variateur. Ce kit n'est pas nécessaire pour installer le kit d'entrée supérieure côté moteur si l'option de bornes communes du moteur a été spéciﬁée lors de la commande du variateur.<br>Également recommandé pour relier la sortie d'un variateur à un ﬁltre de sortie ou un contacteur de sortie. Les bornes communes du moteur éliminent le besoin de câbles de longueurs égales entre chaque onduleur et le point commun du ﬁltre de sortie (ou du moteur).</td><td>Armoire 400 mm (15,7 po) – 176F1845<br>Armoire 600 mm (23,6 po) – 176F1846</td></tr>
+<tr><td>Boîtier NEMA 3R, E2</td><td>Conçu pour être utilisé avec les variateurs IP00/IP20/Châssis aﬁn d'atteindre une protection nominale contre les inﬁltrations NEMA-3R ou NEMA-4. Ces protections ont été conçues pour un usage extérieur aﬁn d'oﬀrir une protection en cas de mauvais temps. Uniquement pour les boîtiers E2.</td><td>Boîtier soudé – 176F0298 Boîtier Rittal – 176F1852</td></tr>
+</table>
+</div>
 
 <span id="page-222"></span>
 
 **Comment commander un variat...**
 
-|**Type**|**Description**|**Référence**|
-|---|---|---|
-|Socle, E1-E2|Le kit de socle est un socle haut de 400 mm (15,8 po) qui permet au<br>variateur d'être monté au sol. La façade du socle a des ouvertures<br>pour faciliter l'entrée d'air pour refroidir les composants de puissance.<br>Uniquement pour les boîtiers E1-E2.|176F6739|
-|Plaque d'options d'entrée, E1-E2|Permet d'ajouter des fusibles, un sectionneur et des fusibles, un RFI,<br>un RFI et des fusibles, ou encore un RFI, un sectionneur et des<br>fusibles. Uniquement pour les boîtiers E1-E2.|Contacter l'usine|
-|Conversion IP20, E2|Fournit au variateur une protection nominale contre les infiltrations<br>IP20/Châssis protégé. Uniquement pour les boîtiers E2.|176F1884|
-|**Kits de refroidissement par le canal de ventilation arrière**|||
-|Entrée arrière/sortie arrière, E1|Permet de faire entrer et sortir l'air de refroidissement depuis l'arrière<br>du variateur. Le kit inclut un couvercle supérieur et un couvercle<br>inférieur pour boîtier E1 avec une protection nominale IP21/54 (Type<br>1/12).|176F1946|
-|Entrée arrière/sortie arrière, E2|Permet de faire entrer et sortir l'air de refroidissement depuis l'arrière<br>du variateur. Le kit inclut un couvercle supérieur et un couvercle<br>inférieur pour boîtier E2 avec une protection nominale IP00 (Châssis).|Boîtier soudé – 176F1861<br>Boîtier Rittal – 176F1783|
-|Entrée arrière/sortie arrière, F1-<br>F13|Permet de faire entrer et sortir l'air de refroidissement depuis l'arrière<br>du variateur. Les plaques sont déjà incluses sur le variateur. Contacter<br>l'usine pour obtenir des instructions concernant l'installation.|Contacter l'usine|
-|Entrée basse/sortie haute, E2|Permet de faire entrer l'air de refroidissement dans la position basse<br>et de le faire sortir par la position haute du variateur. Ce kit est conçu<br>pour les boîtiers E2 uniquement.|Armoire 2 000 mm (78,7 po) –<br>176F1850<br>Armoire 2 200 mm (86,6 po) –<br>176F0299|
-|Sortie haute, E2|Permet de faire sortir l'air de refroidissement par la position haute du<br>variateur. Ce kit est conçu pour les boîtiers E2 uniquement.|176F1776|
-|**LCP**|||
-|LCP 101|Panneau de commande local numérique (NLCP)|130B1124|
-|LCP 102|Panneau de commande local graphique (GLCP)|130B1107|
-|Câble LCP|Câble LCP distinct, 3 m (9 pi).|175Z0929|
-|Kit LCP, IP21|Kit de montage sur porte comprenant LCP graphique, fixations, câble<br>de 3 m (9 pi) et joint|130B1113|
-|Kit LCP, IP21|Kit de montage sur porte comprenant LCP numérique, fixations et<br>joint|130B1114|
-|Kit LCP, IP21|Kit de montage sur porte pour tous les LCP, comprenant fixations,<br>câble de 3 m (9 pi) et joint|130B1117|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Type</strong></th><th><strong>Description</strong></th><th><strong>Référence</strong></th></tr>
+<tr><td>Socle, E1-E2</td><td>Le kit de socle est un socle haut de 400 mm (15,8 po) qui permet au variateur d'être monté au sol. La façade du socle a des ouvertures pour faciliter l'entrée d'air pour refroidir les composants de puissance. Uniquement pour les boîtiers E1-E2.</td><td>176F6739</td></tr>
+<tr><td>Plaque d'options d'entrée, E1-E2</td><td>Permet d'ajouter des fusibles, un sectionneur et des fusibles, un RFI, un RFI et des fusibles, ou encore un RFI, un sectionneur et des fusibles. Uniquement pour les boîtiers E1-E2.</td><td>Contacter l'usine</td></tr>
+<tr><td>Conversion IP20, E2</td><td>Fournit au variateur une protection nominale contre les inﬁltrations IP20/Châssis protégé. Uniquement pour les boîtiers E2.</td><td>176F1884</td></tr>
+<tr><td colspan="3"><strong>Kits de refroidissement par le canal de ventilation arrière</strong></td></tr>
+<tr><td>Entrée arrière/sortie arrière, E1</td><td>Permet de faire entrer et sortir l'air de refroidissement depuis l'arrière du variateur. Le kit inclut un couvercle supérieur et un couvercle inférieur pour boîtier E1 avec une protection nominale IP21/54 (Type 1/12).</td><td>176F1946</td></tr>
+<tr><td>Entrée arrière/sortie arrière, E2</td><td>Permet de faire entrer et sortir l'air de refroidissement depuis l'arrière du variateur. Le kit inclut un couvercle supérieur et un couvercle inférieur pour boîtier E2 avec une protection nominale IP00 (Châssis).</td><td>Boîtier soudé – 176F1861 Boîtier Rittal – 176F1783</td></tr>
+<tr><td>Entrée arrière/sortie arrière, F1-F13</td><td>Permet de faire entrer et sortir l'air de refroidissement depuis l'arrière du variateur. Les plaques sont déjà incluses sur le variateur. Contacter l'usine pour obtenir des instructions concernant l'installation.</td><td>Contacter l'usine</td></tr>
+<tr><td>Entrée basse/sortie haute, E2</td><td>Permet de faire entrer l'air de refroidissement dans la position basse et de le faire sortir par la position haute du variateur. Ce kit est conçu pour les boîtiers E2 uniquement.</td><td>Armoire 2 000 mm (78,7 po) – 176F1850<br>Armoire 2 200 mm (86,6 po) – 176F0299</td></tr>
+<tr><td>Sortie haute, E2</td><td>Permet de faire sortir l'air de refroidissement par la position haute du variateur. Ce kit est conçu pour les boîtiers E2 uniquement.</td><td>176F1776</td></tr>
+<tr><td colspan="3"><strong>LCP</strong></td></tr>
+<tr><td>LCP 101</td><td>Panneau de commande local numérique (NLCP)</td><td>130B1124</td></tr>
+<tr><td>LCP 102</td><td>Panneau de commande local graphique (GLCP)</td><td>130B1107</td></tr>
+<tr><td>Câble LCP</td><td>Câble LCP distinct, 3 m (9 pi).</td><td>175Z0929</td></tr>
+<tr><td>Kit LCP, IP21</td><td>Kit de montage sur porte comprenant LCP graphique, ﬁxations, câble de 3 m (9 pi) et joint</td><td>130B1113</td></tr>
+<tr><td>Kit LCP, IP21</td><td>Kit de montage sur porte comprenant LCP numérique, ﬁxations et joint</td><td>130B1114</td></tr>
+<tr><td>Kit LCP, IP21</td><td>Kit de montage sur porte pour tous les LCP, comprenant ﬁxations, câble de 3 m (9 pi) et joint</td><td>130B1117</td></tr>
+</table>
+</div>
 
 **Tableau 13.11 Kits disponibles pour les boîtiers E1-E2 et F1-F13**
 

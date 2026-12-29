@@ -22,11 +22,13 @@ Pour éviter toute disparité d’impédance, utiliser le même type de câble d
 
 **Tableau 21: Spécifications des câbles**
 
-|**Câble**|**Paire torsadée blindée (STP)**|
-|---|---|
-|Impédance [Ω]|120|
-|Longueur de câble [m (pi)]|1 200 (3 937) max. (y compris les câbles de dérivation).|
-||500 (1 640) max. de poste à poste.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Câble</strong></th><th><strong>Paire torsadée blindée (STP)</strong></th></tr>
+<tr><td>Impédance [Ω]</td><td>120</td></tr>
+<tr><td>Longueur de câble [m (pi)]</td><td>1 200 (3 937) max. (y compris les câbles de dérivation).<br>500 (1 640) max. de poste à poste.</td></tr>
+</table>
+</div>
 
 ## 6.1.2 Raccordement du variateur au réseau RS-485
 
@@ -66,20 +68,17 @@ Les fonctions peuvent être programmées à distance à l’aide du logiciel de 
 
 **Tableau 22: Réglages des paramètres de communication RS-485**
 
-|**Paramètre**|**Fonction**|
-|---|---|
-|P 10.1.1 Protocole|Sélectionner le protocole d’application fonctionnant sur l’interface RS-485.|
-|P 10.1.2 Adresse|Définir l’adresse de nœud.|
-||**REMARQUE**|
-||La plage d’adresse dépend du protocole sélectionné auP 10.1.1 Protocole.|
-|P 10.1.3 Vitesse de transmission|Définir la vitesse de transmission.|
-||**REMARQUE**|
-||La vitesse de transmission par défaut dépend du protocole sélectionné auP 10.1.1<br>Protocole.|
-|P 10.1.4 Parité/bits d’arrêt|Définir la parité et le nombre de bits d’arrêt.|
-||**REMARQUE**|
-||La sélection par défaut dépend du protocole sélectionné auP 10.1.1 Protocole.|
-|P 10.1.6 Retard réponse min.|Spécifier une temporisation minimum entre la réception d’une demande et l’envoi d’une<br>réponse. Cette fonction permet de surmonter les délais d’exécution du modem.|
-|P 10.1.5 Retard réponse max.|Spécifier une temporisation maximum entre l’envoi d’une demande et la réception d’une<br>réponse.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Fonction</strong></th></tr>
+<tr><td>P 10.1.1 Protocole</td><td>Sélectionner le protocole d’application fonctionnant sur l’interface RS-485.</td></tr>
+<tr><td>P 10.1.2 Adresse</td><td>Définir l’adresse de nœud.<br><strong>REMARQUE</strong><br>La plage d’adresse dépend du protocole sélectionné au P 10.1.1 Protocole.</td></tr>
+<tr><td>P 10.1.3 Vitesse de transmission</td><td>Définir la vitesse de transmission.<br><strong>REMARQUE</strong><br>La vitesse de transmission par défaut dépend du protocole sélectionné au P 10.1.1 Protocole.</td></tr>
+<tr><td>P 10.1.4 Parité/bits d’arrêt</td><td>Définir la parité et le nombre de bits d’arrêt.<br><strong>REMARQUE</strong><br>La sélection par défaut dépend du protocole sélectionné au P 10.1.1 Protocole.</td></tr>
+<tr><td>P 10.1.6 Retard réponse min.</td><td>Spécifier une temporisation minimum entre la réception d’une demande et l’envoi d’une réponse. Cette fonction permet de surmonter les délais d’exécution du modem.</td></tr>
+<tr><td>P 10.1.5 Retard réponse max.</td><td>Spécifier une temporisation maximum entre l’envoi d’une demande et la réception d’une réponse.</td></tr>
+</table>
+</div>
 
 ## 6.1.5 Précautions CEM
 
@@ -179,10 +178,13 @@ La longueur du télégramme comprend le nombre d’octets de données auquel s�
 
 **Tableau 23: Longueur des télégrammes**
 
-|4 octets de données|LGE = 4 + 1 + 1 = 6 octets|
-|---|---|
-|12 octets de données|LGE = 12 + 1 + 1 = 14 octets|
-|Télégrammes contenant des textes|10<sup>(1)</sup>+n octets|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>4 octets de données</td><td>LGE = 4 + 1 + 1 = 6 octets</td></tr>
+<tr><td>12 octets de données</td><td>LGE = 12 + 1 + 1 = 14 octets</td></tr>
+<tr><td>Télégrammes contenant des textes</td><td>10<sup>(1)</sup>+n octets</td></tr>
+</table>
+</div>
 
 _1) 10 correspond aux caractères fixes tandis que n est variable (dépend de la longueur du texte)._
 
@@ -233,8 +235,8 @@ Un PCD est composé d’un bloc de données de 4 octets (2 mots) et comprend :
 
 Un bloc de paramètres est utilisé pour le transfert de paramètres entre le maître et le suiveur. Le bloc de données est composé de 12 octets (6 mots) et contient également le bloc de process.
 
-||STX||LGE||ADR||PKE||IND||PWEhaut||PWE|bas||PCD1||PCD2||BCC||e30ba271.10||
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|STX|LGE|ADR|PKE|IND|PWEhaut|PWE|bas|PCD1|PCD2|BCC|e30ba271.10|
+|---|---|---|---|---|---|---|---|---|---|---|---|
 
 **Illustration 58: Bloc de paramètres**
 
@@ -242,8 +244,8 @@ Un bloc de paramètres est utilisé pour le transfert de paramètres entre le ma
 
 Un bloc de texte est utilisé pour lire ou écrire des textes via le bloc de données.
 
-|STX||LGE||ADR||PKE||IND||Ch1||Ch2|||Chn||PCD1||PCD2||BCC||e30ba270.10|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|STX|LGE|ADR|PKE|IND|Ch1|Ch2|Chn|PCD1|PCD2|BCC|e30ba270.10|
+|---|---|---|---|---|---|---|---|---|---|---|---|
 
 **Illustration 59: Bloc de texte**
 
@@ -265,29 +267,35 @@ Les bits 12 à 15 sont utilisés pour le transfert d’ordres de paramètres du 
 
 **Tableau 24: Ordres de paramètres**
 
-|**Ordres**|**de paramètres maître->suiveur**||||
-|---|---|---|---|---|
-|**Numéro de bit**||||**Ordre de paramètre**|
-|15|14|13|12||
-|0|0|0|0|Pas d’ordre.|
-|0|0|0|1|Lire la valeur du paramètre.|
-|0|0|1|0|Écrire la valeur du paramètre en RAM (mot).|
-|0|0|1|1|Écrire la valeur du paramètre en RAM (mot double).|
-|1|1|0|1|Écrire la valeur du paramètre en RAM et EEPROM (mot double).|
-|1|1|1|0|Écrire la valeur du paramètre en RAM et EEPROM (mot).|
-|1|1|1|1|Lire texte.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Ordres de paramètres maître-&gt;suiveur</strong></th></tr>
+<tr><td colspan="4"><strong>Numéro de bit</strong></td><td><strong>Ordre de paramètre</strong></td></tr>
+<tr><td>15</td><td>14</td><td>13</td><td>12</td><td></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>Pas d’ordre.</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>Lire la valeur du paramètre.</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>Écrire la valeur du paramètre en RAM (mot).</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>1</td><td>Écrire la valeur du paramètre en RAM (mot double).</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>1</td><td>Écrire la valeur du paramètre en RAM et EEPROM (mot double).</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>0</td><td>Écrire la valeur du paramètre en RAM et EEPROM (mot).</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>Lire texte.</td></tr>
+</table>
+</div>
 
 **Tableau 25: Réponse**
 
-|**Réponse suiveur-**||**>maître**|||
-|---|---|---|---|---|
-|**Numéro de bit**||||**Réponse**|
-|15|14|13|12||
-|0|0|0|0|Pas de réponse.|
-|0|0|0|1|Valeur du paramètre transmise (mot).|
-|0|0|1|0|Valeur du paramètre transmise (mot double).|
-|0|1|1|1|Ordre impossible à exécuter.|
-|1|1|1|1|Texte transmis.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th colspan="5"><strong>Réponse suiveur-&gt;maître</strong></th></tr>
+<tr><td colspan="4"><strong>Numéro de bit</strong></td><td><strong>Réponse</strong></td></tr>
+<tr><td>15</td><td>14</td><td>13</td><td>12</td><td></td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>Pas de réponse.</td></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>1</td><td>Valeur du paramètre transmise (mot).</td></tr>
+<tr><td>0</td><td>0</td><td>1</td><td>0</td><td>Valeur du paramètre transmise (mot double).</td></tr>
+<tr><td>0</td><td>1</td><td>1</td><td>1</td><td>Ordre impossible à exécuter.</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>Texte transmis.</td></tr>
+</table>
+</div>
 
 <span id="page-80"></span>
 
@@ -295,30 +303,33 @@ S’il est impossible d’exécuter l’ordre, le suiveur envoie la réponse _01
 
 **Tableau 26: Rapport suiveur**
 
-|**Code de défaut**|**Spécification FC**|
-|---|---|
-|0|Numéro de paramètre illégal.|
-|1|Impossible de modifier le paramètre.|
-|2|Limite supérieure ou inférieure dépassée.|
-|3|Sous-indice corrompu.|
-|4|Pas de zone.|
-|5|Type de données erroné.|
-|6|Inutilisé.|
-|7|Inutilisé.|
-|9|Élément de description non disponible.|
-|11|Aucun accès en écriture au paramètre.|
-|15|Aucun texte disponible.|
-|17|Non applicable en fonction.|
-|18|Autres erreurs.|
-|100|–|
-|>100|–|
-|130|Pas d’accès du bus pour ce paramètre.|
-|131|Écriture du process usine impossible.|
-|132|Pas d’accès au panneau de commande.|
-|252|Visionneuse inconnue.|
-|253|Requête non prise en charge.|
-|254|Attribut inconnu.|
-|255|Pas d’erreur.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Code de défaut</strong></th><th><strong>Spécification FC</strong></th></tr>
+<tr><td>0</td><td>Numéro de paramètre illégal.</td></tr>
+<tr><td>1</td><td>Impossible de modifier le paramètre.</td></tr>
+<tr><td>2</td><td>Limite supérieure ou inférieure dépassée.</td></tr>
+<tr><td>3</td><td>Sous-indice corrompu.</td></tr>
+<tr><td>4</td><td>Pas de zone.</td></tr>
+<tr><td>5</td><td>Type de données erroné.</td></tr>
+<tr><td>6</td><td>Inutilisé.</td></tr>
+<tr><td>7</td><td>Inutilisé.</td></tr>
+<tr><td>9</td><td>Élément de description non disponible.</td></tr>
+<tr><td>11</td><td>Aucun accès en écriture au paramètre.</td></tr>
+<tr><td>15</td><td>Aucun texte disponible.</td></tr>
+<tr><td>17</td><td>Non applicable en fonction.</td></tr>
+<tr><td>18</td><td>Autres erreurs.</td></tr>
+<tr><td>100</td><td>–</td></tr>
+<tr><td>&gt;100</td><td>–</td></tr>
+<tr><td>130</td><td>Pas d’accès du bus pour ce paramètre.</td></tr>
+<tr><td>131</td><td>Écriture du process usine impossible.</td></tr>
+<tr><td>132</td><td>Pas d’accès au panneau de commande.</td></tr>
+<tr><td>252</td><td>Visionneuse inconnue.</td></tr>
+<tr><td>253</td><td>Requête non prise en charge.</td></tr>
+<tr><td>254</td><td>Attribut inconnu.</td></tr>
+<tr><td>255</td><td>Pas d’erreur.</td></tr>
+</table>
+</div>
 
 #### 6.1.6.2.8 Numéro de paramètre (PNU)
 
@@ -344,18 +355,21 @@ Afin de pouvoir lire un texte via le bloc PWE, régler l’ordre de paramètre (
 
 **Tableau 27: Types de données**
 
-|**Types de données**|**Description**|
-|---|---|
-|3|Nombre entier 16|
-|4|Nombre entier 32|
-|5|Non signé 8<sup>(1)(1)</sup>|
-|6|Non signé 16<sup>(1)</sup>|
-|7|Non signé 32<sup>(1)</sup>|
-|9|Séquence de texte|
-|10|Chaîne d’octets|
-|13|Différence de temps|
-|33|Réservé|
-|35|Séquence de bits|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Types de données</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>3</td><td>Nombre entier 16</td></tr>
+<tr><td>4</td><td>Nombre entier 32</td></tr>
+<tr><td>5</td><td>Non signé 8<sup>(1)(1)</sup></td></tr>
+<tr><td>6</td><td>Non signé 16<sup>(1)</sup></td></tr>
+<tr><td>7</td><td>Non signé 32<sup>(1)</sup></td></tr>
+<tr><td>9</td><td>Séquence de texte</td></tr>
+<tr><td>10</td><td>Chaîne d’octets</td></tr>
+<tr><td>13</td><td>Différence de temps</td></tr>
+<tr><td>33</td><td>Réservé</td></tr>
+<tr><td>35</td><td>Séquence de bits</td></tr>
+</table>
+</div>
 
 _1) Non signé signifie que le télégramme ne comporte pas de signe._
 
@@ -367,17 +381,20 @@ P 5.8.3 Vitesse moteur limite basse [Hz] a un facteur de conversion de 0,1. Pour
 
 **Tableau 28: Conversion**
 
-|**Indice de conversion**|**Facteur de conversion**|
-|---|---|
-|74|3600|
-|2|100|
-|1|10|
-|0|1|
-|-1|0,1|
-|-2|0,01|
-|-3|0,001|
-|-4|0,0001|
-|-5|0,00001|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Indice de conversion</strong></th><th><strong>Facteur de conversion</strong></th></tr>
+<tr><td>74</td><td>3600</td></tr>
+<tr><td>2</td><td>100</td></tr>
+<tr><td>1</td><td>10</td></tr>
+<tr><td>0</td><td>1</td></tr>
+<tr><td>-1</td><td>0,1</td></tr>
+<tr><td>-2</td><td>0,01</td></tr>
+<tr><td>-3</td><td>0,001</td></tr>
+<tr><td>-4</td><td>0,0001</td></tr>
+<tr><td>-5</td><td>0,00001</td></tr>
+</table>
+</div>
 
 <span id="page-82"></span>
 
@@ -387,10 +404,13 @@ Le bloc de mots de process est divisé en deux blocs, chacun de 16 bits, qui app
 
 **Tableau 29: Mots de process (PCD)**
 
-|**PCD 1**|**PCD 2**|
-|---|---|
-|Télégramme de contrôle (mot de contrôle maître->suiveur)|Valeur de référence|
-|Mot d’état de télégramme de contrôle (suiveur->maître)|Fréquence de sortie actuelle|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>PCD 1</strong></th><th><strong>PCD 2</strong></th></tr>
+<tr><td>Télégramme de contrôle (mot de contrôle maître-&gt;suiveur)</td><td>Valeur de référence</td></tr>
+<tr><td>Mot d’état de télégramme de contrôle (suiveur-&gt;maître)</td><td>Fréquence de sortie actuelle</td></tr>
+</table>
+</div>
 
 ### 6.1.6.3 Exemples
 
@@ -534,12 +554,15 @@ Définir les paramètres suivants pour activer le protocole FC du variateur.
 
 **Tableau 30: Paramètres d’activation du protocole**
 
-|**Paramètre**|**Réglage**|
-|---|---|
-|P 10.1.1 Protocole|Modbus|
-|P 10.1.2 Adresse|1-247|
-|P 10.1.3 Vitesse de transmission|2400-115200|
-|P 10.1.4 Parité/bits d’arrêt|Parité paire, 1 bit d’arrêt (défaut)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Paramètre</strong></th><th><strong>Réglage</strong></th></tr>
+<tr><td>P 10.1.1 Protocole</td><td>Modbus</td></tr>
+<tr><td>P 10.1.2 Adresse</td><td>1-247</td></tr>
+<tr><td>P 10.1.3 Vitesse de transmission</td><td>2400-115200</td></tr>
+<tr><td>P 10.1.4 Parité/bits d’arrêt</td><td>Parité paire, 1 bit d’arrêt (défaut)</td></tr>
+</table>
+</div>
 
 ### 6.1.7.4 Structure des messages du Modbus RTU
 
@@ -549,24 +572,24 @@ Les contrôleurs sont configurés pour communiquer sur le réseau Modbus à l’
 
 **Tableau 31: Format de chaque octet**
 
-|**Bit de**|**Octet de données**|**Arrêt/**|**Arrêt**|
-|---|---|---|---|
-|**démar-**||**parité**||
-|**rage**||||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit de démar-rage</strong></th><th colspan="8"><strong>Octet de données</strong></th><th><strong>Arrêt/parité</strong></th><th><strong>Arrêt</strong></th></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+</div>
 
 <span id="page-85"></span>
 
 **Tableau 32: Détails des octets**
 
-|Système de codage|Binaire 8 bits, hexadécimal 0-9, A-F.|
-|---|---|
-||2 caractères hexadécimaux contenus dans chaque champ à 8 bits du télégramme.|
-|Bits par octet|l<br>1 bit de démarrage.|
-||l<br>8 bits de données, bit de plus faible poids envoyé en premier.|
-||l<br>1 bit pour parité paire/impaire ; pas de bit en l’absence de parité.|
-||l<br>1 bit d’arrêt si la parité est utilisée ; 2 bits en l’absence de parité.|
-|Champ de contrôle|Contrôle de redondance cyclique (CRC).|
-|d’erreur||
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>Système de codage</td><td>Binaire 8 bits, hexadécimal 0-9, A-F.<br>2 caractères hexadécimaux contenus dans chaque champ à 8 bits du télégramme.</td></tr>
+<tr><td>Bits par octet</td><td>• 1 bit de démarrage.<br>• 8 bits de données, bit de plus faible poids envoyé en premier.<br>• 1 bit pour parité paire/impaire ; pas de bit en l’absence de parité.<br>• 1 bit d’arrêt si la parité est utilisée ; 2 bits en l’absence de parité.</td></tr>
+<tr><td>Champ de contrôle d’erreur</td><td>Contrôle de redondance cyclique (CRC).</td></tr>
+</table>
+</div>
 
 #### 6.1.7.4.2 Structure du télégramme Modbus RTU
 
@@ -574,9 +597,12 @@ Le dispositif de transmission place un télégramme Modbus RTU dans un cadre ave
 
 **Tableau 33: Structure des télégrammes Modbus RTU**
 
-|**Start (Démarrage)**|**Adresse**|**Fonction**|**Données**|**Contrôle CRC**|**Fin**|
-|---|---|---|---|---|---|
-|T1-T2-T3- T4|8 bits|8 bits|N x 8 bits|16 bits|T1-T2-T3- T4|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Start (Démarrage)</strong></th><th><strong>Adresse</strong></th><th><strong>Fonction</strong></th><th><strong>Données</strong></th><th><strong>Contrôle CRC</strong></th><th><strong>Fin</strong></th></tr>
+<tr><td>T1-T2-T3- T4</td><td>8 bits</td><td>8 bits</td><td>N x 8 bits</td><td>16 bits</td><td>T1-T2-T3- T4</td></tr>
+</table>
+</div>
 
 #### 6.1.7.4.3 Champ démarrage/arrêt
 
@@ -626,95 +652,112 @@ Le registre de maintien 40001 est adressé comme registre 0000 dans le champ d�
 
 **Tableau 34: Registre des Coils**
 
-|**Numéro de Coil**|**Description**|**Sens du signal**|
-|---|---|---|
-|1 à 16|Mot de contrôle du variateur.|Maître au suiveur|
-|17 à 32|Plage de référence de vitesse ou de consigne du variateur 0x0-0xFFFF (-200 % ... ~200 %).|Maître au suiveur|
-|33 à 48|Mot d’état du variateur.|Suiveur au maître|
-|49 à 64|Mode boucle ouverte : fréquence de sortie du variateur.|Suiveur au maître|
-||Mode boucle fermée : signal de retour du variateur.||
-|65|Contrôle d’écriture du paramètre (maître au suiveur).|Maître au suiveur|
-||0 = Les modifications de paramètres sont écrites dans la RAM du variateur.||
-||1 = Les modifications de paramètres sont écrites dans la RAM et l’EEPROM du variateur.||
-|66 à 65536|Réservées.|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Numéro de Coil</strong></th><th><strong>Description</strong></th><th><strong>Sens du signal</strong></th></tr>
+<tr><td>1 à 16</td><td>Mot de contrôle du variateur.</td><td>Maître au suiveur</td></tr>
+<tr><td>17 à 32</td><td>Plage de référence de vitesse ou de consigne du variateur 0x0-0xFFFF (-200 % ... ~200 %).</td><td>Maître au suiveur</td></tr>
+<tr><td>33 à 48</td><td>Mot d’état du variateur.</td><td>Suiveur au maître</td></tr>
+<tr><td>49 à 64</td><td>Mode boucle ouverte : fréquence de sortie du variateur.<br>Mode boucle fermée : signal de retour du variateur.</td><td>Suiveur au maître</td></tr>
+<tr><td rowspan="3">65</td><td>Contrôle d’écriture du paramètre (maître au suiveur).</td><td rowspan="3">Maître au suiveur</td></tr>
+<tr><td>0 = Les modifications de paramètres sont écrites dans la RAM du variateur.</td></tr>
+<tr><td>1 = Les modifications de paramètres sont écrites dans la RAM et l’EEPROM du variateur.</td></tr>
+<tr><td>66 à 65536</td><td>Réservées.</td><td>–</td></tr>
+</table>
+</div>
 
 Mot de contrôle du variateur (profil FC)
 
 **Tableau 35: Mot de contrôle du variateur (profil FC)**
 
-|**Coil**|**0**|**1**|
-|---|---|---|
-|01|Référence prédéfinie lsb||
-|02|Référence prédéfinie msb||
-|03|Freinage CC|Pas de freinage CC|
-|04|Arrêt en roue libre|Pas d’arrêt en roue libre|
-|05|Arrêt rapide|Pas d’arrêt rapide|
-|06|Gel fréquence|Pas de gel fréquence|
-|07|Arrêt rampe|Démarrage|
-|08|Pas de reset|Reset|
-|09|Pas de jogging|Jogging|
-|10|Rampe 1|Rampe 2|
-|11|Données non valides|Données valides|
-|12|Relais 1 inactif|Relais 1 actif|
-|13|Réservé||
-|14|Process LSB||
-|15|Réservé||
-|16|Pas d’inversion|Inversion|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Coil</strong></th><th><strong>0</strong></th><th><strong>1</strong></th></tr>
+<tr><td>01</td><td colspan="2">Référence prédéfinie lsb</td></tr>
+<tr><td>02</td><td colspan="2">Référence prédéfinie msb</td></tr>
+<tr><td>03</td><td>Freinage CC</td><td>Pas de freinage CC</td></tr>
+<tr><td>04</td><td>Arrêt en roue libre</td><td>Pas d’arrêt en roue libre</td></tr>
+<tr><td>05</td><td>Arrêt rapide</td><td>Pas d’arrêt rapide</td></tr>
+<tr><td>06</td><td>Gel fréquence</td><td>Pas de gel fréquence</td></tr>
+<tr><td>07</td><td>Arrêt rampe</td><td>Démarrage</td></tr>
+<tr><td>08</td><td>Pas de reset</td><td>Reset</td></tr>
+<tr><td>09</td><td>Pas de jogging</td><td>Jogging</td></tr>
+<tr><td>10</td><td>Rampe 1</td><td>Rampe 2</td></tr>
+<tr><td>11</td><td>Données non valides</td><td>Données valides</td></tr>
+<tr><td>12</td><td>Relais 1 inactif</td><td>Relais 1 actif</td></tr>
+<tr><td>13</td><td colspan="2">Réservé</td></tr>
+<tr><td>14</td><td colspan="2">Process LSB</td></tr>
+<tr><td>15</td><td colspan="2">Réservé</td></tr>
+<tr><td>16</td><td>Pas d’inversion</td><td>Inversion</td></tr>
+</table>
+</div>
 
 Mot d’état du variateur (profil FC)
 
 **Tableau 36: Mot d’état du variateur (profil FC)**
 
-|**Coil**|**0**|**1**|
-|---|---|---|
-|33|Commande non prête|Comm.prete|
-|34|Variateur pas prêt|Variateur prêt|
-|35|Arrêt en roue libre|Arrêt de sécurité|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Coil</strong></th><th><strong>0</strong></th><th><strong>1</strong></th></tr>
+<tr><td>33</td><td>Commande non prête</td><td>Comm.prete</td></tr>
+<tr><td>34</td><td>Variateur pas prêt</td><td>Variateur prêt</td></tr>
+<tr><td>35</td><td>Arrêt en roue libre</td><td>Arrêt de sécurité</td></tr>
+</table>
+</div>
 
 <span id="page-88"></span>
 
 **Tableau 36: Mot d’état du variateur (profil FC) -** (suite)
 
-|**Coil**|**0**|**1**|
-|---|---|---|
-|36|Pas de panne|Défaut|
-|37|Inutilisé|Inutilisé|
-|38|Inutilisé|Inutilisé|
-|39|Inutilisé|Inutilisée|
-|40|Absence d’avertissement|Avertissement|
-|41|Pas à référence|À référence|
-|42|Mode local|Mode distant|
-|43|Hors plage de fréquences|Dans plage de fréq.|
-|44|Arrêté|Fonctionnement|
-|45|Inutilisée|Inutilisée|
-|46|Pas d’avertissement de tension|Avertissement de tension|
-|47|Pas dans limite de courant|Limite de courant|
-|48|Sans avertissement thermique|Avertis.thermiq.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Coil</strong></th><th><strong>0</strong></th><th><strong>1</strong></th></tr>
+<tr><td>36</td><td>Pas de panne</td><td>Défaut</td></tr>
+<tr><td>37</td><td>Inutilisé</td><td>Inutilisé</td></tr>
+<tr><td>38</td><td>Inutilisé</td><td>Inutilisé</td></tr>
+<tr><td>39</td><td>Inutilisé</td><td>Inutilisée</td></tr>
+<tr><td>40</td><td>Absence d’avertissement</td><td>Avertissement</td></tr>
+<tr><td>41</td><td>Pas à référence</td><td>À référence</td></tr>
+<tr><td>42</td><td>Mode local</td><td>Mode distant</td></tr>
+<tr><td>43</td><td>Hors plage de fréquences</td><td>Dans plage de fréq.</td></tr>
+<tr><td>44</td><td>Arrêté</td><td>Fonctionnement</td></tr>
+<tr><td>45</td><td>Inutilisée</td><td>Inutilisée</td></tr>
+<tr><td>46</td><td>Pas d’avertissement de tension</td><td>Avertissement de tension</td></tr>
+<tr><td>47</td><td>Pas dans limite de courant</td><td>Limite de courant</td></tr>
+<tr><td>48</td><td>Sans avertissement thermique</td><td>Avertis.thermiq.</td></tr>
+</table>
+</div>
 
 ## Adresse/registres
 
 **Tableau 37: Adresse/registres**
 
-|**Adresse du bus**|**Registre du bus**|**Registre PLC**|**Contenu**|**Access**|**Description**|
-|---|---|---|---|---|---|
-|0|1|40001|Réservé|–|Réservé aux varia-<br>teurs existants|
-|1|2|40002|Réservé|–|Réservé aux varia-<br>teurs existants|
-|2|3|40003|Réservé|–|Réservé aux varia-<br>teurs existants|
-|3|4|40004|Libre|–|–|
-|4|5|40005|Libre|–|–|
-|5|6|40006|Configuration Mod-<br>bus|Lecture/écriture|TCP uniquement.<br>Réservé pour Mod-<br>bus TCP|
-|6|7|40007|Dernier code de dé-<br>faut|Lecture seule|Code de défaut pro-<br>venant de la base<br>de données de para-<br>mètres|
-|7|8|40008|Dernier registre<br>d’erreur|Lecture seule|Adresse du registre<br>avec lequel la der-<br>nière erreur est sur-<br>venue.|
-|8|9|40009|Pointeur d’indice|Lecture/écriture|Sous-indice de para-<br>mètre disponible.|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Adresse du bus</strong></th><th><strong>Registre du bus</strong></th><th><strong>Registre PLC</strong></th><th><strong>Contenu</strong></th><th><strong>Access</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>0</td><td>1</td><td>40001</td><td>Réservé</td><td>–</td><td>Réservé aux varia-teurs existants</td></tr>
+<tr><td>1</td><td>2</td><td>40002</td><td>Réservé</td><td>–</td><td>Réservé aux varia-teurs existants</td></tr>
+<tr><td>2</td><td>3</td><td>40003</td><td>Réservé</td><td>–</td><td>Réservé aux varia-teurs existants</td></tr>
+<tr><td>3</td><td>4</td><td>40004</td><td>Libre</td><td>–</td><td>–</td></tr>
+<tr><td>4</td><td>5</td><td>40005</td><td>Libre</td><td>–</td><td>–</td></tr>
+<tr><td>5</td><td>6</td><td>40006</td><td>Configuration Mod-bus</td><td>Lecture/écriture</td><td>TCP uniquement. Réservé pour Mod-bus TCP</td></tr>
+<tr><td>6</td><td>7</td><td>40007</td><td>Dernier code de dé-faut</td><td>Lecture seule</td><td>Code de défaut pro-venant de la base de données de para-mètres</td></tr>
+<tr><td>7</td><td>8</td><td>40008</td><td>Dernier registre d’erreur</td><td>Lecture seule</td><td>Adresse du registre avec lequel la der-nière erreur est sur-venue.</td></tr>
+<tr><td>8</td><td>9</td><td>40009</td><td>Pointeur d’indice</td><td>Lecture/écriture</td><td>Sous-indice de para-mètre disponible.</td></tr>
+</table>
+</div>
 
 <span id="page-89"></span>
 
 **Tableau 37: Adresse/registres -** (suite)
 
-|**Adresse du bus**|**Registre du bus**|**Registre PLC**|**Contenu**|**Access**|**Description**|
-|---|---|---|---|---|---|
-|9|10|40010||Accès dépendant du<br>paramètre|Espace de 20 oc-<br>tets réservé par pa-<br>ramètre dans Map<br>Modbus|
-|29|30|40030||Accès dépendant du<br>paramètre|Espace de 20 oc-<br>tets réservé par pa-<br>ramètre dans Map<br>Modbus|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Adresse du bus</strong></th><th><strong>Registre du bus</strong></th><th><strong>Registre PLC</strong></th><th><strong>Contenu</strong></th><th><strong>Access</strong></th><th><strong>Description</strong></th></tr>
+<tr><td>9</td><td>10</td><td>40010</td><td></td><td>Accès dépendant du paramètre</td><td>Espace de 20 oc-tets réservé par pa-ramètre dans Map Modbus</td></tr>
+<tr><td>29</td><td>30</td><td>40030</td><td></td><td>Accès dépendant du paramètre</td><td>Espace de 20 oc-tets réservé par pa-ramètre dans Map Modbus</td></tr>
+</table>
+</div>
 
 _1) La valeur écrite dans le télégramme Modbus RTU doit être égale à 1 ou inférieure au numéro du registre. Exemple : lire le registre du Modbus 1 en écrivant la valeur 0 dans le télégramme._
 
@@ -772,15 +815,18 @@ Le télégramme de requête spécifie le Coil de démarrage et la quantité de C
 
 **Tableau 38: Requête**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01 (adresse du variateur)|
-|Fonction|01 (lecture Coils)|
-|Adresse démarrage niveau haut|00|
-|Adresse démarrage niveau bas|20 (32 décimaux) Coil 33|
-|Nb de points niveau haut|00|
-|Nb de points niveau bas|10 (16 décimaux)|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01 (adresse du variateur)</td></tr>
+<tr><td>Fonction</td><td>01 (lecture Coils)</td></tr>
+<tr><td>Adresse démarrage niveau haut</td><td>00</td></tr>
+<tr><td>Adresse démarrage niveau bas</td><td>20 (32 décimaux) Coil 33</td></tr>
+<tr><td>Nb de points niveau haut</td><td>00</td></tr>
+<tr><td>Nb de points niveau bas</td><td>10 (16 décimaux)</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ### Réponse
 
@@ -790,14 +836,17 @@ Si la quantité de Coil renvoyée n’est pas un multiple de 8, les bits restant
 
 **Tableau 39: Réponse**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01 (adresse du variateur)|
-|Fonction|01 (lecture Coils)|
-|Comptage d’octets|02 (2 octets de données)|
-|Données (Coils 40-33)|07|
-|Données (Coils 48-41)|06 (STW = 0607hex)|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01 (adresse du variateur)</td></tr>
+<tr><td>Fonction</td><td>01 (lecture Coils)</td></tr>
+<tr><td>Comptage d’octets</td><td>02 (2 octets de données)</td></tr>
+<tr><td>Données (Coils 40-33)</td><td>07</td></tr>
+<tr><td>Données (Coils 48-41)</td><td>06 (STW = 0607hex)</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 <span id="page-91"></span>
 
@@ -819,15 +868,18 @@ exemple : Lire P 5.5.3.3 Référence maximale, registre 3029. Le numéro de para
 
 **Tableau 40: Requête**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01|
-|Fonction|03 (Lecture registres de maintien)|
-|Adresse démarrage niveau haut|0B (adresse du registre 3029)|
-|Adresse démarrage niveau bas|D5 (adresse du registre 3029)|
-|Nb de points niveau haut|00|
-|Nb de points niveau bas|02 – (_P 5.5.3.3 Référence maximale_fait 32 bits de long, soit 2 re-<br>gistres)|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01</td></tr>
+<tr><td>Fonction</td><td>03 (Lecture registres de maintien)</td></tr>
+<tr><td>Adresse démarrage niveau haut</td><td>0B (adresse du registre 3029)</td></tr>
+<tr><td>Adresse démarrage niveau bas</td><td>D5 (adresse du registre 3029)</td></tr>
+<tr><td>Nb de points niveau haut</td><td>00</td></tr>
+<tr><td>Nb de points niveau bas</td><td>02 – (P 5.5.3.3 Référence maximale fait 32 bits de long, soit 2 re-gistres)</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ### Réponse
 
@@ -837,16 +889,19 @@ Exemple : Hex 000088B8 = 35,000 = 35 Hz.
 
 **Tableau 41: Réponse**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01|
-|Fonction|03|
-|Comptage d’octets|04|
-|Données niveau haut (registre 3030)|00|
-|Données niveau bas (registre 3030)|00|
-|Données niveau haut (registre 3031)|88|
-|Données niveau bas (registre 3031)|B8|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01</td></tr>
+<tr><td>Fonction</td><td>03</td></tr>
+<tr><td>Comptage d’octets</td><td>04</td></tr>
+<tr><td>Données niveau haut (registre 3030)</td><td>00</td></tr>
+<tr><td>Données niveau bas (registre 3030)</td><td>00</td></tr>
+<tr><td>Données niveau haut (registre 3031)</td><td>88</td></tr>
+<tr><td>Données niveau bas (registre 3031)</td><td>B8</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### 6.1.7.6.3 Forcer/écrire Coil unique (05 Hex)
 
@@ -862,15 +917,18 @@ Le télégramme de requête spécifie de forcer le Coil 65 (contrôle d’écrit
 
 **Tableau 42: Requête**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01 (adresse du variateur)|
-|Fonction|05 (écriture Coil unique)|
-|Adresse Coil niveau haut|00|
-|Adresse Coil niveau bas|40 (64 au format décimal) Coil 65|
-|Forcer données niveau haut|FF|
-|Forcer données niveau bas|00 (FF 00 = ON)|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01 (adresse du variateur)</td></tr>
+<tr><td>Fonction</td><td>05 (écriture Coil unique)</td></tr>
+<tr><td>Adresse Coil niveau haut</td><td>00</td></tr>
+<tr><td>Adresse Coil niveau bas</td><td>40 (64 au format décimal) Coil 65</td></tr>
+<tr><td>Forcer données niveau haut</td><td>FF</td></tr>
+<tr><td>Forcer données niveau bas</td><td>00 (FF 00 = ON)</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ### Réponse
 
@@ -878,15 +936,18 @@ La réponse normale est un écho de la requête envoyé après que l’état du 
 
 **Tableau 43: Réponse**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01|
-|Fonction|05|
-|Forcer données niveau haut|FF|
-|Forcer données niveau bas|00|
-|Quantité Coils niveau haut|00|
-|Quantité Coils niveau bas|01|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01</td></tr>
+<tr><td>Fonction</td><td>05</td></tr>
+<tr><td>Forcer données niveau haut</td><td>FF</td></tr>
+<tr><td>Forcer données niveau bas</td><td>00</td></tr>
+<tr><td>Quantité Coils niveau haut</td><td>00</td></tr>
+<tr><td>Quantité Coils niveau bas</td><td>01</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### 6.1.7.6.4 Prédéfinir registre unique (06 Hex)
 
@@ -902,22 +963,28 @@ Par exemple, écrire dans P 5.4.2 Mod. exploitation, registre 999. Le registre 9
 
 **Tableau 44: Requête**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01|
-|Fonction|06|
-|Adresse démarrage niveau haut|03 (adresse du registre 999)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01</td></tr>
+<tr><td>Fonction</td><td>06</td></tr>
+<tr><td>Adresse démarrage niveau haut</td><td>03 (adresse du registre 999)</td></tr>
+</table>
+</div>
 
 <span id="page-93"></span>
 
 **Tableau 44: Requête -** (suite)
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse démarrage niveau bas|E7 (adresse du registre 999)|
-|Prédéfinir données niveau haut|00|
-|Prédéfinir données niveau bas|01|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse démarrage niveau bas</td><td>E7 (adresse du registre 999)</td></tr>
+<tr><td>Prédéfinir données niveau haut</td><td>00</td></tr>
+<tr><td>Prédéfinir données niveau bas</td><td>01</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ### Réponse
 
@@ -925,15 +992,18 @@ La réponse normale est un écho de la requête, renvoyé après que le contenu 
 
 **Tableau 45: Réponse**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01|
-|Fonction|06|
-|Adresse registres niveau haut|03|
-|Adresse registres niveau bas|E7|
-|Prédéfinir données niveau haut|00|
-|Prédéfinir données niveau bas|01|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01</td></tr>
+<tr><td>Fonction</td><td>06</td></tr>
+<tr><td>Adresse registres niveau haut</td><td>03</td></tr>
+<tr><td>Adresse registres niveau bas</td><td>E7</td></tr>
+<tr><td>Prédéfinir données niveau haut</td><td>00</td></tr>
+<tr><td>Prédéfinir données niveau bas</td><td>01</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### 6.1.7.6.5 Prédéfinir registres multiples (10 Hex)
 
@@ -947,27 +1017,33 @@ Le télégramme de requête spécifie les références du registre à prédéfin
 
 **Tableau 46: Requête**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01|
-|Fonction|10|
-|Adresse démarrage niveau haut|04|
-|Adresse démarrage niveau bas|D7|
-|Nb de registres niveau haut|00|
-|Nb de registres niveau bas|02|
-|Comptage d’octets|04|
-|Écriture données niveau haut (registre 4 : 1049)|00|
-|Écriture données niveau bas (registre 4 : 1049)|00|
-|Écriture données niveau haut (registre 4 : 1050)|02|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01</td></tr>
+<tr><td>Fonction</td><td>10</td></tr>
+<tr><td>Adresse démarrage niveau haut</td><td>04</td></tr>
+<tr><td>Adresse démarrage niveau bas</td><td>D7</td></tr>
+<tr><td>Nb de registres niveau haut</td><td>00</td></tr>
+<tr><td>Nb de registres niveau bas</td><td>02</td></tr>
+<tr><td>Comptage d’octets</td><td>04</td></tr>
+<tr><td>Écriture données niveau haut (registre 4 : 1049)</td><td>00</td></tr>
+<tr><td>Écriture données niveau bas (registre 4 : 1049)</td><td>00</td></tr>
+<tr><td>Écriture données niveau haut (registre 4 : 1050)</td><td>02</td></tr>
+</table>
+</div>
 
 <span id="page-94"></span>
 
 **Tableau 46: Requête -** (suite)
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Écriture données niveau bas (registre 4 : 1050)|E2|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Écriture données niveau bas (registre 4 : 1050)</td><td>E2</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ### Réponse
 
@@ -975,15 +1051,18 @@ La réponse normale renvoie l’adresse du suiveur, le code de fonction, l’adr
 
 **Tableau 47: Réponse**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01|
-|Fonction|10|
-|Adresse démarrage niveau haut|04|
-|Adresse démarrage niveau bas|19|
-|Nb de registres niveau haut|00|
-|Nb de registres niveau bas|02|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01</td></tr>
+<tr><td>Fonction</td><td>10</td></tr>
+<tr><td>Adresse démarrage niveau haut</td><td>04</td></tr>
+<tr><td>Adresse démarrage niveau bas</td><td>19</td></tr>
+<tr><td>Nb de registres niveau haut</td><td>00</td></tr>
+<tr><td>Nb de registres niveau bas</td><td>02</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 #### 6.1.7.6.6 Forcer/écrire Coils multiples (0F Hex)
 
@@ -1001,18 +1080,21 @@ Les adresses des Coils partent de 0, c.-à-d. que le Coil 17 est adressé comme 
 
 **Tableau 48: Requête**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01 (adresse du variateur)|
-|Fonction|0F (écriture Coils multiples)|
-|Adresse Coil niveau haut|00|
-|Adresse Coil niveau bas|10 (adresse Coil 17)|
-|Quantité Coils niveau haut|00|
-|Quantité Coils niveau bas|10 (16 Coils)|
-|Comptage d’octets|02|
-|Forcer données niveau haut (Coils 8-1)|20|
-|Forcer données niveau bas (Coils 16-9)|00 (référence = 2000 Hex)|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01 (adresse du variateur)</td></tr>
+<tr><td>Fonction</td><td>0F (écriture Coils multiples)</td></tr>
+<tr><td>Adresse Coil niveau haut</td><td>00</td></tr>
+<tr><td>Adresse Coil niveau bas</td><td>10 (adresse Coil 17)</td></tr>
+<tr><td>Quantité Coils niveau haut</td><td>00</td></tr>
+<tr><td>Quantité Coils niveau bas</td><td>10 (16 Coils)</td></tr>
+<tr><td>Comptage d’octets</td><td>02</td></tr>
+<tr><td>Forcer données niveau haut (Coils 8-1)</td><td>20</td></tr>
+<tr><td>Forcer données niveau bas (Coils 16-9)</td><td>00 (référence = 2000 Hex)</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 Réponse
 
@@ -1022,15 +1104,18 @@ La réponse normale renvoie l’adresse du suiveur, le code de fonction, l’adr
 
 **Tableau 49: Réponse**
 
-|**Nom du champ**|**Exemple (Hex)**|
-|---|---|
-|Adresse suiveur|01 (adresse du variateur)|
-|Fonction|0F (écriture Coils multiples)|
-|Adresse Coil niveau haut|00|
-|Adresse Coil niveau bas|10 (adresse Coil 17)|
-|Quantité Coils niveau haut|00|
-|Quantité Coils niveau bas|10 (16 Coils)|
-|Contrôle d’erreur (CRC)|–|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Nom du champ</strong></th><th><strong>Exemple (Hex)</strong></th></tr>
+<tr><td>Adresse suiveur</td><td>01 (adresse du variateur)</td></tr>
+<tr><td>Fonction</td><td>0F (écriture Coils multiples)</td></tr>
+<tr><td>Adresse Coil niveau haut</td><td>00</td></tr>
+<tr><td>Adresse Coil niveau bas</td><td>10 (adresse Coil 17)</td></tr>
+<tr><td>Quantité Coils niveau haut</td><td>00</td></tr>
+<tr><td>Quantité Coils niveau bas</td><td>10 (16 Coils)</td></tr>
+<tr><td>Contrôle d’erreur (CRC)</td><td>–</td></tr>
+</table>
+</div>
 
 ## 6.1.8 Profil de contrôle FC Danfoss
 
@@ -1040,21 +1125,27 @@ Les numéros de registre de maintien Modbus pour les données d’entrée – CT
 
 **Tableau 50: Numéros de registre de maintien Modbus pour les données d’entrée et de sortie**
 
-|50000 données d’entrée|Registre du mot de contrôle du variateur de fréquence (CTW)|
-|---|---|
-|50010 données d’entrée|Registre de référence du bus (REF)|
-|50200 données de sortie|Registre du mot d’état du variateur de fréquence (STW)|
-|50210 données de sortie|Registre de la valeur principale du variateur de fréquence (MAV)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>50000 données d’entrée</td><td>Registre du mot de contrôle du variateur de fréquence (CTW)</td></tr>
+<tr><td>50010 données d’entrée</td><td>Registre de référence du bus (REF)</td></tr>
+<tr><td>50200 données de sortie</td><td>Registre du mot d’état du variateur de fréquence (STW)</td></tr>
+<tr><td>50210 données de sortie</td><td>Registre de la valeur principale du variateur de fréquence (MAV)</td></tr>
+</table>
+</div>
 
 Les données d’entrée/de sortie sont également disponibles dans une zone de registre de maintien inférieure :
 
 **Tableau 51: Numéros de registres inférieurs pour les données d’entrée et de sortie**
 
-|02810 données d’entrée|Registre du mot de contrôle du variateur de fréquence (CTW)|
-|---|---|
-|02811 données d’entrée|Registre de référence du bus (REF)|
-|02910 données de sortie|Registre du mot d’état du variateur de fréquence (STW)|
-|02911 données de sortie|Registre de la valeur principale du variateur de fréquence (MAV)|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><td>02810 données d’entrée</td><td>Registre du mot de contrôle du variateur de fréquence (CTW)</td></tr>
+<tr><td>02811 données d’entrée</td><td>Registre de référence du bus (REF)</td></tr>
+<tr><td>02910 données de sortie</td><td>Registre du mot d’état du variateur de fréquence (STW)</td></tr>
+<tr><td>02911 données de sortie</td><td>Registre de la valeur principale du variateur de fréquence (MAV)</td></tr>
+</table>
+</div>
 
 ![](../_img/p0095-12.png){width=682px}
 
@@ -1062,31 +1153,37 @@ Les données d’entrée/de sortie sont également disponibles dans une zone de 
 
 **Tableau 52: Mot de contrôle selon le profil FC**
 
-|**Bit**|**Valeur de bit = 0**|**Valeur de bit = 1**|
-|---|---|---|
-|00|Valeur de référence|Sélection externe lsb|
-|01|Valeur de référence|Sélection externe msb|
-|02|Freinage CC|Rampe|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Valeur de bit = 0</strong></th><th><strong>Valeur de bit = 1</strong></th></tr>
+<tr><td>00</td><td>Valeur de référence</td><td>Sélection externe lsb</td></tr>
+<tr><td>01</td><td>Valeur de référence</td><td>Sélection externe msb</td></tr>
+<tr><td>02</td><td>Freinage CC</td><td>Rampe</td></tr>
+</table>
+</div>
 
 <span id="page-96"></span>
 
 **Tableau 52: Mot de contrôle selon le profil FC -** (suite)
 
-|**Bit**|**Valeur de bit = 0**|**Valeur de bit = 1**|
-|---|---|---|
-|03|Roue libre|Pas de roue libre|
-|04|Arrêt rapide|Rampe|
-|05|Maintien fréquence de sortie|Utiliser rampe|
-|06|Arrêt rampe|Démarrage|
-|07|Pas de fonction|Reset|
-|08|Pas de fonction|Jogging|
-|09|Rampe 1|Rampe 2|
-|10|Données non valides|Données valides|
-|11|Relais 01 ouvert|Relais 01 actif|
-|12|Réservé|Réservé|
-|13|Configuration des paramètres|Sélection lsb|
-|14|Réservé|Réservé|
-|15|Pas de fonction|Sens arrière|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Valeur de bit = 0</strong></th><th><strong>Valeur de bit = 1</strong></th></tr>
+<tr><td>03</td><td>Roue libre</td><td>Pas de roue libre</td></tr>
+<tr><td>04</td><td>Arrêt rapide</td><td>Rampe</td></tr>
+<tr><td>05</td><td>Maintien fréquence de sortie</td><td>Utiliser rampe</td></tr>
+<tr><td>06</td><td>Arrêt rampe</td><td>Démarrage</td></tr>
+<tr><td>07</td><td>Pas de fonction</td><td>Reset</td></tr>
+<tr><td>08</td><td>Pas de fonction</td><td>Jogging</td></tr>
+<tr><td>09</td><td>Rampe 1</td><td>Rampe 2</td></tr>
+<tr><td>10</td><td>Données non valides</td><td>Données valides</td></tr>
+<tr><td>11</td><td>Relais 01 ouvert</td><td>Relais 01 actif</td></tr>
+<tr><td>12</td><td>Réservé</td><td>Réservé</td></tr>
+<tr><td>13</td><td>Configuration des paramètres</td><td>Sélection lsb</td></tr>
+<tr><td>14</td><td>Réservé</td><td>Réservé</td></tr>
+<tr><td>15</td><td>Pas de fonction</td><td>Sens arrière</td></tr>
+</table>
+</div>
 
 ### 6.1.8.2 Explication du bit de mot de contrôle
 
@@ -1096,13 +1193,15 @@ Les bits 00 et 01 sont utilisés pour choisir entre les quatre valeurs de réfé
 
 **Tableau 53: Bits de contrôle**
 
-|**Valeur de référence program-**|**Paramètre**|**Bit 01**|**Bit 00**|
-|---|---|---|---|
-|**mée**||||
-|1|P 5.5.3.10 Référence prédéfinie<br>[0]|0|0|
-|2|P 5.5.3.10 Référence prédéfinie<br>[1]|0|1|
-|3|P 5.5.3.10 Référence prédéfinie<br>[2]|1|0|
-|4|P 5.5.3.10 Référence prédéfinie<br>[3]|1|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Valeur de référence program-mée</strong></th><th><strong>Paramètre</strong></th><th><strong>Bit 01</strong></th><th><strong>Bit 00</strong></th></tr>
+<tr><td>1</td><td>P 5.5.3.10 Référence prédéfinie [0]</td><td>0</td><td>0</td></tr>
+<tr><td>2</td><td>P 5.5.3.10 Référence prédéfinie [1]</td><td>0</td><td>1</td></tr>
+<tr><td>3</td><td>P 5.5.3.10 Référence prédéfinie [2]</td><td>1</td><td>0</td></tr>
+<tr><td>4</td><td>P 5.5.3.10 Référence prédéfinie [3]</td><td>1</td><td>1</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -1190,9 +1289,13 @@ Cette fonction n’est possible que lorsque [[9] Multi process est sélectionné
 
 **Tableau 54: Sélection du process**
 
-|**Configuration**<br>1|**Bit 13**<br>0|
-|---|---|
-|2|1|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Configuration</strong></th><th><strong>Bit 13</strong></th></tr>
+<tr><td>1</td><td>0</td></tr>
+<tr><td>2</td><td>1</td></tr>
+</table>
+</div>
 
 **REMARQUE**
 
@@ -1220,31 +1323,37 @@ Régler P 10.1.1 Protocole sur [0] FC.
 
 **Tableau 55: Mot d’état conformément au profil FC**
 
-|**Bit**|**Bit = 0**|**Bit = 1**|
-|---|---|---|
-|00|Commande non prête|Comm.prête|
-|01|Variateur pas prêt|Variateur prêt|
-|02|Roue libre|Activer|
-|03|Pas d’erreur|Alarme|
-|04|Pas d’erreur|Erreur (pas de déclenchement)|
-|05|Réservé|–|
-|06|Pas d’erreur|Alarme verrouillée|
-|07|Absence d’avertissement|Avertissement|
-|08|Vitesse ≠ référence|Vitesse = référence|
-|09|Commande locale|Ctrl par bus|
-|10|Hors limite fréquence|Limite de fréquence OK|
-|11|Inactif|En fonctionnement|
-|12|Variateur OK|Arrêté, démarrage automatique|
-|13|Tension OK|Tension dépassée|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit = 0</strong></th><th><strong>Bit = 1</strong></th></tr>
+<tr><td>00</td><td>Commande non prête</td><td>Comm.prête</td></tr>
+<tr><td>01</td><td>Variateur pas prêt</td><td>Variateur prêt</td></tr>
+<tr><td>02</td><td>Roue libre</td><td>Activer</td></tr>
+<tr><td>03</td><td>Pas d’erreur</td><td>Alarme</td></tr>
+<tr><td>04</td><td>Pas d’erreur</td><td>Erreur (pas de déclenchement)</td></tr>
+<tr><td>05</td><td>Réservé</td><td>–</td></tr>
+<tr><td>06</td><td>Pas d’erreur</td><td>Alarme verrouillée</td></tr>
+<tr><td>07</td><td>Absence d’avertissement</td><td>Avertissement</td></tr>
+<tr><td>08</td><td>Vitesse ≠ référence</td><td>Vitesse = référence</td></tr>
+<tr><td>09</td><td>Commande locale</td><td>Ctrl par bus</td></tr>
+<tr><td>10</td><td>Hors limite fréquence</td><td>Limite de fréquence OK</td></tr>
+<tr><td>11</td><td>Inactif</td><td>En fonctionnement</td></tr>
+<tr><td>12</td><td>Variateur OK</td><td>Arrêté, démarrage automatique</td></tr>
+<tr><td>13</td><td>Tension OK</td><td>Tension dépassée</td></tr>
+</table>
+</div>
 
 <span id="page-99"></span>
 
 **Tableau 55: Mot d’état conformément au profil FC -** (suite)
 
-|**Bit**|**Bit = 0**|**Bit = 1**|
-|---|---|---|
-|14|Couple OK|Couple dépassé|
-|15|Temporisation OK|Temporisation dépassée|
+<div class="pdf-table">
+<table class="docutils pdf-grid">
+<tr><th><strong>Bit</strong></th><th><strong>Bit = 0</strong></th><th><strong>Bit = 1</strong></th></tr>
+<tr><td>14</td><td>Couple OK</td><td>Couple dépassé</td></tr>
+<tr><td>15</td><td>Temporisation OK</td><td>Temporisation dépassée</td></tr>
+</table>
+</div>
 
 ### 6.1.8.4 Explication du bit de mot d’état
 
