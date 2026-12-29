@@ -84,8 +84,6 @@ Sélectionner une variable à afficher sur la ligne 1, à gauche.
 </table>
 </div>
 
-![](../../_img/p0058-02.png){width=701px}
-
 <span id="page-59"></span>
 
 <div class="pdf-table">
@@ -193,8 +191,6 @@ Sélectionner une variable à afficher sur la ligne 1, à gauche.
 </table>
 </div>
 
-![](../../_img/p0061-02.png){width=720px}
-
 <span id="page-62"></span>
 
 <div class="pdf-table">
@@ -229,8 +225,6 @@ Sélectionner une variable à afficher sur la ligne 1, à gauche.
 <tr><td>[3402]</td><td>Ecriture PCD 2 sur MCO</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0062-02.png){width=701px}
 
 <span id="page-63"></span>
 

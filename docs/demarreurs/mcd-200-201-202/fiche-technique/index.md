@@ -18,7 +18,7 @@ Fact Sheet
 
 ## VLT® Compact Starter MCD 200
 
-![](_img/p0001-02.png){width=212px}
+![](_img/p0001-02.png){width=267px}
 
 Heavy starting ratings at 4x Ie for 20 seconds.
 
@@ -47,7 +47,7 @@ The series offers easy DIN rail mounting for sizes up to 30 kW, 2-wire or 3-wire
 
 **start performance, compared to TVR controllers**
 
-![](_img/p0001-11.png){width=575px}
+![](_img/p0001-11.png){width=723px}
 
 <span id="page-2"></span>
 
@@ -81,7 +81,7 @@ The series offers easy DIN rail mounting for sizes up to 30 kW, 2-wire or 3-wire
 
 -  Pump application module
 
-![](_img/p0002-16.png){width=159px}
+![](_img/p0002-16.png){width=171px}
 
 ### Remote operator kit
 

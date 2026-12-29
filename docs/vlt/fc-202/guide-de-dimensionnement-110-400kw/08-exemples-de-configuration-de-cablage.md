@@ -258,11 +258,7 @@ Le mode de remplissage des tuyaux peut être activé pour éviter les coups de b
 
 L’Illustration 8.6 montre un exemple avec le contrôleur de cascade de base intégré, une pompe à vitesse variable (principale) et deux pompes à vitesse fixe, un transmetteur 4-20 mA et un verrouillage de sécurité du système.
 
-![](_img/p0085-05.png){width=643px}
-
-![](_img/p0085-06.png){width=55px}
-
-![](_img/p0085-07.png){width=55px}
+![](_img/p0085-05.png){width=649px}
 
 **Illustration 8.6 Schéma de câblage du contrôleur de cascade**
 
@@ -270,11 +266,7 @@ L’Illustration 8.6 montre un exemple avec le contrôleur de cascade de base in
 
 ## 8.12 Configuration de câblage pour une pompe à vitesse fixe/variable
 
-![](_img/p0086-04.png){width=122px}
-
-![](_img/p0086-05.png){width=54px}
-
-![](_img/p0086-06.png){width=54px}
+![](_img/p0086-04.png){width=300px}
 
 **Illustration 8.7 Schéma de câblage de la pompe à vitesse variable/fixe**
 
@@ -294,7 +286,7 @@ Pour obtenir une description détaillée de la mise en service d'une pompe mixte
 
 - 8.13 Configuration de câblage pour une alternance de pompe principale
 
-![](_img/p0086-16.png){width=307px}
+![](_img/p0086-16.png){width=313px}
 
 **Illustration 8.8 Schéma de câblage d'alternance de la pompe principale.**
 

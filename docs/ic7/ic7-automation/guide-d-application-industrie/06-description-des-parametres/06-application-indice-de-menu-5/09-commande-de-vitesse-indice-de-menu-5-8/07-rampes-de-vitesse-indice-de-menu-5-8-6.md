@@ -170,8 +170,6 @@ Configurer le temps de réduction de l’accélération pour la rampe S.
 
 <span id="page-202"></span>
 
-### Description des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><td><strong>Valeur par défaut :</strong></td><td>1</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 10000)</td></tr>
@@ -462,8 +460,6 @@ Configurer le temps de réduction de l’accélération pour la rampe S.
 
 <span id="page-206"></span>
 
-### Description des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><td><strong>Valeur par défaut :</strong></td><td>1</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 10000)</td></tr>
@@ -607,8 +603,6 @@ Limite de changement de référence de vitesse pour l’utilisation des rampes c
 <tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../../_img/p0207-20.png){width=701px}
 
 <span id="page-208"></span>
 

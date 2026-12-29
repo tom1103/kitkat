@@ -80,5 +80,3 @@ Select the output terminal or status bit indicating that jogging is active.
 <tr><td><strong>Parameter Number:</strong></td><td>1087</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0207-22.png){width=720px}

@@ -21,7 +21,7 @@ Tableau 2.1 Versions minimales du micrologiciel
 
 Éléments nécessaires pour installer l'option bus dans le variateur de fréquence
 
-![](_img/p0009-10.png){width=278px}
+![](_img/p0009-10.png){width=284px}
 
 Illustration 2.1 Châssis adaptateur de l'option bus
 
@@ -31,7 +31,7 @@ Illustration 2.1 Châssis adaptateur de l'option bus
 
 - Serre-câble (uniquement pour les protections A1 et A2)
 
-![](_img/p0009-15.png){width=276px}
+![](_img/p0009-15.png){width=305px}
 
 Illustration 2.2 Serre-câble pour protections A1 et A2
 
@@ -221,7 +221,7 @@ Les précautions CEM suivantes sont recommandées pour assurer un fonctionnement
 
 Il est essentiel de manipuler correctement le blindage du câble du moteur pour garantir la performance globale du système. En cas de non-respect de ces règles,cela pourrait entraîner la perte du contrôle et le dysfonctionnement du système.
 
-![](_img/p0014-08.png){width=283px}
+![](_img/p0014-08.png){width=296px}
 
 Illustration 2.20 Croisement correct du câble Ethernet
 

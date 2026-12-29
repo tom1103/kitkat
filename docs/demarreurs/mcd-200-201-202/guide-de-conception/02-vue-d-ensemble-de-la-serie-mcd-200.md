@@ -22,8 +22,6 @@ Les démarreurs progressifs MCD 200 incluent une fonction de bipasse intégrale 
 
 <span id="page-5"></span>
 
-## Manuel de configuration MCD 200
-
 ## Caractéristiques
 
 <div class="pdf-table">
@@ -69,8 +67,6 @@ Contacter Danfoss pour obtenir d’autres caractéristiques.
 Pour le modèle 22 48 A : AC53b 4-6:354 kW : 48 A : Courant du démarreur. AC53b : Catégorie de charge des démarreurs progressifs avec bipasse des SCR durant le fonctionnement. 4-6 : Courant de démarrage de 400 % pendant 6 secondes. 354 : 354 secondes entre la fin d’un démarrage et le début du démarrage suivant (c.-à-d. 10 démarrages par heure).
 
 <span id="page-6"></span>
-
-## Manuel de configuration MCD 200
 
 ## Données techniques générales
 
@@ -135,8 +131,6 @@ Courant de court-circuit nominal MCD 200-007 à MCD 200-037 ....................
 
 <span id="page-7"></span>
 
-## Manuel de configuration MCD 200
-
 Courant de court-circuit nominal MCD 200-045 à MCD 200-110 ................................................................. 10 kA
 
 ## Dissipation de la chaleur
@@ -151,8 +145,6 @@ Courant de court-circuit nominal MCD 200-045 à MCD 200-110 ....................
 |CCC ................................................................................................................................................... GB 14048.6|
 
 <span id="page-8"></span>
-
-## Manuel de configuration MCD 200
 
 ## Installation mécanique
 
@@ -177,8 +169,6 @@ MCD 202-007 ~ MCD 202-030 (2,4 kg/5,3 lbs)
 
 <span id="page-9"></span>
 
-## Manuel de configuration MCD 200
-
 MCD 201-037 ~ MCD 201-055 (4,0 kg/8,8 lbs)
 
 ![](_img/p0009-02.png){width=260px}
@@ -193,11 +183,9 @@ MCD 201-075 ~ MCD 201-110 (6,1 kg/13,5 lbs)
 
 <span id="page-10"></span>
 
-## Manuel de configuration MCD 200
-
 ## Taille des câbles
 
-![](_img/p0010-03.png){width=597px}
+![](_img/p0010-03.png){width=616px}
 
 Fil 75 ºC. N’utiliser que des conducteurs en cuivre.
 
@@ -231,8 +219,6 @@ xxx = Type de lame. Pour les options,
 s’adresser à Ferraz.
 
 <span id="page-11"></span>
-
-## Manuel de configuration MCD 200
 
 ## Questions fréquemment posées
 
@@ -282,8 +268,6 @@ La consommation permanente de l’alimentation de commande est de 100 mA maximum
 
 <span id="page-12"></span>
 
-## Manuel de configuration MCD 200
-
 Le relais de sortie programmable prévoit des contacts N/O qui peuvent être utilisés pour une sortie "Arrêt" ou "Fonctionnement". Sortie arrêt :
 
 Le relais fonctionne lorsque le MCD 202 s’arrête en cas de panne. Il peut être utilisé pour faire fonctionner un mécanisme de déclenchement par bobine en dérivation d’un disjoncteur en amont pour isoler le circuit de dérivation du moteur. Il pourrait aussi être utilisé pour signaler l’état d’"arrêt" du MCD 202 à un système d’automatisation. Sortie de fonctionnement :
@@ -311,5 +295,3 @@ L’impédance d’entrée N1/N2 est d’environ 400 k @ 300 VCA et 5,6 k @ 24 V
 - **_Pourquoi est -il nécessaire d’appliquer une tension de contrôle avant (ou pendant) la tension secteur ?_**
 
 <span id="page-13"></span>
-
-## Manuel de configuration MCD 200

@@ -18,8 +18,6 @@ Avant d'intégrer et d'utiliser l'absence sûre du couple sur une installation, 
 
 <span id="page-17"></span>
 
-## Manuel de configuration
-
 **AVERTISSEMENT**
 
 **Après installation de l'absence sûre du couple (STO), un essai de mise en service, tel que spécifié dans la section Essai de mise en service de l'absence sûre du couple, doit être réalisé. Un essai de mise en service réussi est obligatoire après la première installation et après chaque remplacement au niveau de l'installation de sécurité.**
@@ -579,7 +577,7 @@ En ajoutant des variateurs de fréquence aux pompes de retour d'eau du condenseu
 
 L'utilisation d'un variateur de fréquence au lieu d'une soupape d'étranglement économise l'énergie qui aurait été absorbée par la soupape. Cela peut entraîner des économies de 15-20 % ou plus. Le rognage de la roue de la pompe est irréversible, donc si les conditions changent et si un débit supérieur est nécessaire, la roue doit être remplacée.
 
-![](../_img/p0034-08.png){width=642px}
+![](../_img/p0034-08.png){width=648px}
 
 ![](../_img/p0034-09.png){width=228px}
 

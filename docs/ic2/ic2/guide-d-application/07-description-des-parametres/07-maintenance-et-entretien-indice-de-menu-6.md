@@ -75,8 +75,6 @@ Utiliser ce paramètre pour afficher le nombre de défauts de température du va
 </table>
 </div>
 
-![](../_img/p0189-17.png){width=720px}
-
 <span id="page-190"></span>
 
 <div class="pdf-table">
@@ -292,8 +290,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../_img/p0192-15.png){width=701px}
-
 <span id="page-193"></span>
 
 #### P 6.6.3 Liens Process
@@ -477,8 +473,6 @@ Utiliser ce paramètre pour définir le mot de passe d’accès au _Menu princip
 <tr><td><strong>Type de données :</strong></td><td>uint16</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0195-14.png){width=720px}
 
 <span id="page-196"></span>
 

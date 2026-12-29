@@ -219,7 +219,7 @@ Select numbers by using [▲ _/_ ▼] buttons. The previous digit is obscured.
 
 <span id="page-34"></span>
 
-![](../_img/p0034-01.png){width=701px}
+![](../_img/p0034-01.png){width=707px}
 
 **Figure 34: Enter PIN**
 

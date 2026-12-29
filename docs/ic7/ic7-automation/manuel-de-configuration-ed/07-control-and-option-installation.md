@@ -142,8 +142,6 @@ The 2 first I/O option boards are wired into the terminal blocks on the control 
 
 - 11 Option slots for the inverter module: AA5, AA6, AA7 = 12 Options slots for the AFE module: AB2 =control board, AB3 option boards. Option slot for the AFE module: AB1 = I/O = option board and Relay Option OC7C1.
 
-![](_img/p0070-04.png){width=701px}
-
 <span id="page-71"></span>
 
 - 13 Options slot AB4 = star coupler board for AFE, AA8 = star 14 24 V DC terminals, -XD3 coupler board for inverter
@@ -348,8 +346,6 @@ The analog inputs are protected in overvoltage conditions.
 
 <span id="page-77"></span>
 
-iC7-Automation Air-cooled Enclosed Drives > Design Guide > Control and Option Installation
-
 **Table 21: Analog Input Types, Values, and Tolerances -** (continued)
 
 <div class="pdf-table">
@@ -390,8 +386,6 @@ The analog output is protected in overvoltage conditions.
 **Figure 69: Allowed Load Resistance of Analog Output in Current Mode**
 
 A Load resistance B Allowed load resistance C Output current
-
-![](_img/p0077-11.png){width=720px}
 
 <span id="page-78"></span>
 

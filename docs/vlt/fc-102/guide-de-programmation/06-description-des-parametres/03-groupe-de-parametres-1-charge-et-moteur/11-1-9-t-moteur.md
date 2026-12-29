@@ -186,8 +186,6 @@ Sélectionner le type de capteur de thermistance utilisé.
 </table>
 </div>
 
-![](../../_img/p0116-19.png){width=701px}
-
 <span id="page-117"></span>
 
 <div class="pdf-table">

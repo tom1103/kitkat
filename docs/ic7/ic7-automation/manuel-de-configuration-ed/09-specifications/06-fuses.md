@@ -199,8 +199,6 @@ _1) Model codes starting with iC7-60EA3x can be iC7-60EA3A or iC7-60EA3H._
 </table>
 </div>
 
-![](../_img/p0164-10.png){width=701px}
-
 <span id="page-165"></span>
 
 **Table 46: DC Fuses, 640–1100 V DC, Eaton -** (continued)
@@ -316,8 +314,6 @@ At higher supply voltages, the short-circuit energy increases and the allowable 
 </div>
 
 <span id="page-167"></span>
-
-iC7-Automation Air-cooled Enclosed Drives > Design Guide > Specifications
 
 **Table 49: External MCCBs of the Enclosed Drives, 380–500 V AC -** (continued)
 

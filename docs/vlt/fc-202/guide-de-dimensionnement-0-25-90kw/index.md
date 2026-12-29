@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=159px}
-
 ### Manuel d'utilisation VLT<sup>®</sup> AQUA Drive FC 202 0,25-90 kW
 
 ![](_img/p0001-03.png){width=794px}

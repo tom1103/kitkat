@@ -4,8 +4,6 @@ This group houses most of the converter settings.
 
 <span id="page-95"></span>
 
-![](../../_img/p0095-02.png){width=92px}
-
 ```{toctree}
 :maxdepth: 1
 

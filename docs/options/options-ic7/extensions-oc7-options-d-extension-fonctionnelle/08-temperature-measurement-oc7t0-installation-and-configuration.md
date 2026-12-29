@@ -209,8 +209,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](_img/p0092-22.png){width=701px}
-
 <span id="page-93"></span>
 
 <div class="pdf-table">
@@ -553,8 +551,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](_img/p0098-12.png){width=701px}
-
 <span id="page-99"></span>
 
 <div class="pdf-table">
@@ -665,11 +661,7 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](_img/p0100-07.png){width=701px}
-
 <span id="page-101"></span>
-
-Functional Extension Options > Operating Guide > Temperature Measurement OC7T0 Installation and Configuration
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

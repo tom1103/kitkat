@@ -99,8 +99,6 @@ Select an input for external event 2.
 </table>
 </div>
 
-![](../../_img/p0145-17.png){width=720px}
-
 <span id="page-146"></span>
 
 <div class="pdf-table">
@@ -323,8 +321,6 @@ The following are the selections for the parameter.
 <tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0148-18.png){width=701px}
 
 <span id="page-149"></span>
 

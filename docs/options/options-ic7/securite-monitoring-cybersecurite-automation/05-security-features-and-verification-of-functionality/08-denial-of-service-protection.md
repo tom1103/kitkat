@@ -38,7 +38,7 @@ Set failsafe action: Select _Parameters_ > _Connectivity_ > _Protocols_ > _Gener
 
 The setting of the parameter Process Data Timeout Response can be selected from the drop-down menu _Process Data Timeout Response_ .
 
-![](../_img/p0044-12.png){width=216px}
+![](../_img/p0044-12.png){width=231px}
 
 **Figure 52: Process Data Timeout Response**
 

@@ -514,7 +514,7 @@ Ce paramètre permet de sélectionner le mode d’exploitation de la commande du
 
 Sélectionner comment le variateur doit réagir en cas de défaut du ventilateur. Ce paramètre est uniquement valide pour les coffrets de taille H6–H10 et I6–I8 du variateur.
 
-![](../_img/p0151-04.png){width=366px}
+![](../_img/p0151-04.png){width=701px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -524,8 +524,6 @@ Sélectionner comment le variateur doit réagir en cas de défaut du ventilateur
 <tr><td>[2]</td><td>Trip</td></tr>
 </table>
 </div>
-
-![](../_img/p0151-06.png){width=364px}
 
 #### 14-55 Output Filter
 
@@ -585,7 +583,7 @@ Si le variateur émet un avertissement de surcharge d’onduleur, choisir entre 
 </table>
 </div>
 
-![](../_img/p0152-07.png){width=366px}
+![](../_img/p0152-07.png){width=701px}
 
 Régler la fréq. de commutat° min. permise par l’applicat°.
 
@@ -603,8 +601,6 @@ Régler la fréq. de commutat° min. permise par l’applicat°.
 <tr><td>[10]</td><td>16.0 kHz</td></tr>
 </table>
 </div>
-
-![](../_img/p0152-10.png){width=364px}
 
 #### 14-64 Dead Time Compensation Zero Current Level
 

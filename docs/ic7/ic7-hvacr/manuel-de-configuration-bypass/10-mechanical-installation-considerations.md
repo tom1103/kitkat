@@ -198,8 +198,6 @@ To secure the best conditions and operation of the bypass in its application, it
 
 <span id="page-47"></span>
 
-iC7-HVACR Bypass > Design Guide > Mechanical Installation Considerations
-
 - Consider the needs for access to the bypass during operation. See 10.6.1 <u>Mounting Considerations.</u>
 
 - Consider the needs for maintenance access. See 10.6.6 <u>Recommended Space for Service Access.</u>

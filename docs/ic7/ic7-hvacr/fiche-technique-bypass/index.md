@@ -140,15 +140,11 @@ C2: For commercial installations, only when installed by professionals C3: For i
 
 4] Pending
 
-![](_img/p0003-11.png){width=133px}
-
-![](_img/p0003-12.png){width=133px}
+![](_img/p0003-12.png){width=163px}
 
 **Halo indicator** Normal operation = white Bypass operation = blue Warning = orange Fault = red
 
 <span id="page-4"></span>
-
-![](_img/p0004-00.png){width=131px}
 
 ## Key specifications (continued)
 

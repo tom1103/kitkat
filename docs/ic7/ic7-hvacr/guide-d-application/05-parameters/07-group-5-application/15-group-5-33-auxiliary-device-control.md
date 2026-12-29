@@ -36,6 +36,4 @@ Select an output to control the cabinet cooling fan.
 </table>
 </div>
 
-![](../../_img/p0230-21.png){width=701px}
-
 <span id="page-231"></span>

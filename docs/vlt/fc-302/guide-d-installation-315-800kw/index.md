@@ -16,8 +16,6 @@
 
 Installation Guide /  Installationshandbuch  /  Guide d’installation  /  Guida di installazione  /  Installatiehandleiding  /  安装指南  /  Guía de instalación  / Руководство по установке  /  Kurulum Kılavuzu  /  Guia de Instalação  /  설치 지침서 /  Інструкція з монтажу
 
-![](_img/p0001-01.png){width=137px}
-
 VLT® Frequency Converters, 315–800 kW E1h–E4h (FC 102/FC 103/FC 202/FC 302)
 
 ![](_img/p0001-03.png){width=99px}

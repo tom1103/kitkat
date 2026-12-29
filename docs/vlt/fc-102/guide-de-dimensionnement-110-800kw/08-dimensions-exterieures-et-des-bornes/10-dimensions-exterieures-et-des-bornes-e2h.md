@@ -16,7 +16,7 @@
 
 <span id="page-134"></span>
 
-![](../_img/p0134-03.png){width=703px}
+![](../_img/p0134-03.png){width=724px}
 
 <span id="page-135"></span>
 

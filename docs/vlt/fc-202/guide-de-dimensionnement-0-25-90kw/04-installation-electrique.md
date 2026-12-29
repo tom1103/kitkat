@@ -106,7 +106,7 @@ A = analogique, D = digitale
 
 <span id="page-22"></span>
 
-![](_img/p0022-03.png){width=39px}
+![](_img/p0022-03.png){width=60px}
 
 ![](_img/p0022-04.png){width=546px}
 
@@ -184,9 +184,7 @@ Serrer les vis du couvercle avec les couples de serrage spécifiés dans le Tabl
 
 <span id="page-24"></span>
 
-![](_img/p0024-03.png){width=305px}
-
-![](_img/p0024-04.png){width=141px}
+![](_img/p0024-03.png){width=310px}
 
 **Illustration 4.6 Raccordement du moteur**
 
@@ -224,8 +222,6 @@ L'Illustration 4.8 et l'Illustration 4.9 montrent les connecteurs amovibles du v
 
 <span id="page-25"></span>
 
-### Manuel d'utilisation
-
 ![](_img/p0025-03.png){width=305px}
 
 *Illustration 4.8 Emplacement des bornes de commande*
@@ -262,7 +258,7 @@ L'Illustration 4.8 et l'Illustration 4.9 montrent les connecteurs amovibles du v
 
 <span id="page-26"></span>
 
-![](_img/p0026-03.png){width=570px}
+![](_img/p0026-03.png){width=648px}
 
 Les connecteurs des bornes de commande peuvent être débranchés du variateur de fréquence pour faciliter l'installation, comme indiqué sur l'Illustration 4.10.Illustration 4.10..
 

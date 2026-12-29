@@ -192,11 +192,7 @@ _2) Allowed characters: printable and English upper and lowercase letters, punct
 </table>
 </div>
 
-![](_img/p0040-09.png){width=701px}
-
 <span id="page-41"></span>
-
-iC7 Series BACnet/IP > Operating Guide > BACnet Objects
 
 **Table 30: Analog Input Object Instances -** (continued)
 
@@ -403,8 +399,6 @@ All Binary Value objects are available from the integrated control board of the 
 <tr><td>BV:5</td><td>Drive Ready Status</td><td>R</td><td>1307</td><td>5.27.1.50</td></tr>
 </table>
 </div>
-
-![](_img/p0044-13.png){width=701px}
 
 <span id="page-45"></span>
 

@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=114px}
-
 ## VLT® 24 V DC Supply Option MCB 107 VLT® Series FC 102, FC 103, FC 202, and FC 301/FC 302
 
 ## 1 Description

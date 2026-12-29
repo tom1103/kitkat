@@ -38,9 +38,7 @@ The setting in parameter 9-15 PCD Write Configuration determines the signals for
 
 **4 4**
 
-![](_img/p0016-03.png){width=7px}
-
-![](_img/p0016-04.png){width=625px}
+![](_img/p0016-03.png){width=637px}
 
 **Illustration 4.1 Available PPO Types**
 

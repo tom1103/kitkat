@@ -433,8 +433,6 @@ If CiA 402 mode is enabled, the state machine will always follow the state of th
 </table>
 </div>
 
-![](_img/p0021-08.png){width=720px}
-
 <span id="page-22"></span>
 
 **Table 17: State Transition Events and Actions -** (continued)

@@ -40,8 +40,6 @@ Fully Qualified Domain Name. Consists of a host name label and at least 1 higher
 </table>
 </div>
 
-![](../_img/p0342-26.png){width=701px}
-
 <span id="page-343"></span>
 
 ### Group 10.2.2 Ethernet Interface X0
@@ -262,8 +260,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0345-18.png){width=720px}
-
 <span id="page-346"></span>
 
 ### Group 10.2.6 Ethernet port X2
@@ -380,8 +376,6 @@ The following are the selections for the parameter.
 <tr><td>3</td><td>Warning</td><td>The drive issues a warning.</td></tr>
 </table>
 </div>
-
-![](../_img/p0347-18.png){width=720px}
 
 <span id="page-348"></span>
 

@@ -62,8 +62,6 @@ Indique la tension réseau L3-L1 (RMS).
 </table>
 </div>
 
-![](../../_img/p0252-22.png){width=701px}
-
 <span id="page-253"></span>
 
 ### P 1.1.6 Déséquilibre de la tension réseau
@@ -136,8 +134,6 @@ Indique le courant réactif en % du courant nominal du réseau.
 <tr><td><strong>Numéro de paramètre :</strong></td><td>9063</td><td><strong>Unité :</strong></td><td>%</td></tr>
 </table>
 </div>
-
-![](../../_img/p0253-19.png){width=701px}
 
 <span id="page-254"></span>
 
@@ -217,8 +213,6 @@ Indique le courant réseau (RMS) de la phase 1.
 <tr><td><strong>Numéro de paramètre :</strong></td><td>9066</td><td><strong>Unité :</strong></td><td>A</td></tr>
 </table>
 </div>
-
-![](../../_img/p0254-21.png){width=701px}
 
 <span id="page-255"></span>
 
@@ -300,8 +294,6 @@ Affiche la tension réelle du bus CC.
 </table>
 </div>
 
-![](../../_img/p0255-19.png){width=701px}
-
 <span id="page-256"></span>
 
 <div class="pdf-table">
@@ -380,8 +372,6 @@ Indique la température du radiateur du module de puissance.
 <tr><td><strong>Valeur par défaut :</strong></td><td>NA</td><td><strong>Type de paramètre :</strong></td><td>Plage (-50 à 200)</td></tr>
 </table>
 </div>
-
-![](../../_img/p0256-19.png){width=701px}
 
 <span id="page-257"></span>
 
@@ -491,8 +481,6 @@ Indique si le condensateur du filtre harmonique avancé (AHF) est connecté.
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
 </table>
 </div>
-
-![](../../_img/p0258-10.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -745,8 +733,6 @@ Sélectionner une sortie pour le signal de puissance du moteur. L’échelle du 
 </table>
 </div>
 
-![](../../_img/p0261-19.png){width=701px}
-
 <span id="page-262"></span>
 
 ### P 4.1.24 AMA en cours
@@ -892,8 +878,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0263-15.png){width=702px}
-
 <span id="page-264"></span>
 
 ### P 5.1.33 Durée dans l’état actuel
@@ -969,8 +953,6 @@ Indique la température mesurée pour la protection thermique.
 </table>
 </div>
 
-![](../../_img/p0264-18.png){width=701px}
-
 <span id="page-265"></span>
 
 <div class="pdf-table">
@@ -1004,8 +986,6 @@ Indique l’état de la procédure d’estimation de l’inertie. 0 = Inactif, 1
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
 </table>
 </div>
-
-![](../../_img/p0265-10.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -1116,8 +1096,6 @@ Indique la vitesse du moteur réelle.
 </table>
 </div>
 
-![](../../_img/p0266-19.png){width=701px}
-
 <span id="page-267"></span>
 
 ### P 5.8.1.3 Fréquence de sortie
@@ -1190,8 +1168,6 @@ Affiche la valeur de la référence de vitesse avant le générateur de rampe.
 <tr><td><strong>Numéro de paramètre :</strong></td><td>6049</td><td><strong>Unité :</strong></td><td>Hz</td></tr>
 </table>
 </div>
-
-![](../../_img/p0267-20.png){width=701px}
 
 <span id="page-268"></span>
 
@@ -1431,8 +1407,6 @@ Indique si le process contrôlé fonctionne sur la référence actuelle.
 </table>
 </div>
 
-![](../../_img/p0271-07.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -1540,8 +1514,6 @@ Indique si le contrôleur de process est actif ou non.
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
 </table>
 </div>
-
-![](../../_img/p0272-13.png){width=362px}
 
 Voici les sélections pour le paramètre.
 

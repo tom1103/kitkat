@@ -173,8 +173,6 @@ _3) Filters are used as paralleling for 355 kW drive._
 </table>
 </div>
 
-![](_img/p0038-08.png){width=701px}
-
 <span id="page-39"></span>
 
 <div class="pdf-table">
@@ -358,8 +356,6 @@ NOTE: In 690 V applications, only filters of identical size shall be configured 
 </table>
 </div>
 
-![](_img/p0043-08.png){width=720px}
-
 <span id="page-44"></span>
 
 <div class="pdf-table">
@@ -519,8 +515,6 @@ For more details on wiring of capacitor disconnect, refer to 4.2.1.2 <u>Terminal
 </div>
 
 <span id="page-49"></span>
-
-VLT® Advanced Harmonic Filter AHF 005/AHF 010 > Design Guide > Selection of Advanced Harmonic Filter
 
 **Table 15: Control Voltage Setting, IP21/NEMA1 Kit with Contactor -** (continued)
 

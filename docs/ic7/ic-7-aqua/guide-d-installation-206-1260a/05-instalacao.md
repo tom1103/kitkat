@@ -28,8 +28,6 @@ Certifique-se de que os itens fornecidos e as informações contidas na etiqueta
 
 <span id="page-23"></span>
 
-iC7-Aqua and HVACR Frequency Converters > **Guia de Instalação**
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><td>1</td><td>Código do modelo (o código 2D mostra o código completo do modelo)</td><td>2</td><td>Código, número de série, data de fabricação (AASS)</td></tr>

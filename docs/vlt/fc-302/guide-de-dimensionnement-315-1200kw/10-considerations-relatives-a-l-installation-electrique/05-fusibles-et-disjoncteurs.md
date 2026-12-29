@@ -170,8 +170,6 @@ Les fusibles 170M de Bussmann présentés utilisent l'indicateur visuel -/80. Le
 
 <span id="page-176"></span>
 
-### Considérations relatives à ...
-
 ![](../_img/p0176-03.png){width=649px}
 
 *Tableau 10.23 Fusible du transformateur de contrôle*

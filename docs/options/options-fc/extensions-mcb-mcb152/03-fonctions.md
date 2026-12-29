@@ -50,8 +50,6 @@ Lorsque les pré-requis d’un fonctionnement normal sont respectés, la sortie 
 
 <span id="page-18"></span>
 
-![](_img/p0018-03.png){width=68px}
-
 - changements de configuration via le module Safe du MCT 10 si le variateur actuel est en marche ;
 
 - transition 1/0 sur une entrée digitale ou le signal STO par le bus de terrain de sécurité ;
@@ -91,8 +89,6 @@ Les normes nécessitent une spécification des exigences fonctionnelles. La spé
 Si plusieurs sources activent la fonction STO (via les entrées digitales et le bus de terrain de sécurité), toutes les sources doivent désactiver la fonction STO de l’option de sécurité pour revenir à un fonctionnement normal. Lorsque toutes les sources désactivent la fonction STO, un reset de l’option de sécurité peut s’avérer nécessaire sur les réglages des entrées digitales.
 
 <span id="page-19"></span>
-
-![](_img/p0019-03.png){width=68px}
 
 ## 3.6 Essais de validité fonctionnelle
 
@@ -156,10 +152,6 @@ Le PLC peut utiliser les entrées digitales de l’option de sécurité comme en
 
 <span id="page-20"></span>
 
-![](_img/p0020-02.png){width=68px}
-
-### Guide d'installation
-
 ### 3.9.4 Sortie
 
 S37 est la sortie de sécurité à une voie connectée à l’entrée STO du variateur. Pour plus d’informations sur les événements déclencheurs de la fonction STO, voir 3.2 Safe Torque Off-STO.
@@ -194,10 +186,6 @@ Pendant un temps de signal stable, de courtes impulsions susceptibles de mener �
 
 <span id="page-21"></span>
 
-![](_img/p0021-02.png){width=68px}
-
-### Guide d'installation
-
 ## R E M A R Q U E
 
 Le temps de signal stable rallonge le temps de réponse de l’option de sécurité. L’option de sécurité active la fonction de sécurité uniquement après l’expiration du temps de réponse.
@@ -213,5 +201,3 @@ Après un changement des signaux d’entrée digitale, l’option déclenche un 
 **Illustration 6: Filtre permettant de supprimer les changements de signal temporaires**
 
 <span id="page-22"></span>
-
-![](_img/p0022-03.png){width=68px}

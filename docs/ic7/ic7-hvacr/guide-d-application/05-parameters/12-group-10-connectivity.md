@@ -172,8 +172,6 @@ Select the configuration of the Ethernet link parameters.
 </table>
 </div>
 
-![](../_img/p0348-34.png){width=701px}
-
 <span id="page-349"></span>
 
 <div class="pdf-table">
@@ -546,8 +544,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0354-14.png){width=701px}
-
 <span id="page-355"></span>
 
 ##### P 10.3.2.3.2 Diagnostic Warning
@@ -731,8 +727,6 @@ For every received valid message this counter increments by 1.
 </table>
 </div>
 
-![](../_img/p0357-23.png){width=720px}
-
 <span id="page-358"></span>
 
 <div class="pdf-table">
@@ -896,8 +890,6 @@ The following are the selections for the parameter.
 <tr><td>5</td><td>ISO8859</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0359-20.png){width=720px}
 
 <span id="page-360"></span>
 

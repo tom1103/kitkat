@@ -10,7 +10,7 @@
 
 ![](../../_img/p0127-02.png){width=639px}
 
-![](../../_img/p0127-03.png){width=58px}
+![](../../_img/p0127-03.png){width=61px}
 
 ## Illustration 10.9 Vue arrière du boîtier D2h
 

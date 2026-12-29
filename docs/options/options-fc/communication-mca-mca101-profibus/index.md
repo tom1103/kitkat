@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=159px}
-
 ### Programming Guide VLT<sup>®</sup> PROFIBUS DP MCA 101
 
 **VLT**<sup>®</sup> **Frequency Converter Series FC 102 •  FC 103 • FC 202 FC 301/302 • FCD 302 • FCP 106 • FCM 106**

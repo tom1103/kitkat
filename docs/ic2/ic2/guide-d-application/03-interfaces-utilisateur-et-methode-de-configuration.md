@@ -201,17 +201,11 @@ Le menu se compose des éléments suivants :
 
 Appuyer sur les flèches _Haut/Bas_ du panneau de commande pour sélectionner les fonctions du menu, comme illustré à la Illustration 4.
 
-![](_img/p0026-21.png){width=11px}
+![](_img/p0026-21.png){width=97px}
 
-![](_img/p0026-22.png){width=11px}
+![](_img/p0026-23.png){width=97px}
 
-![](_img/p0026-23.png){width=11px}
-
-![](_img/p0026-24.png){width=11px}
-
-![](_img/p0026-25.png){width=11px}
-
-![](_img/p0026-26.png){width=11px}
+![](_img/p0026-25.png){width=97px}
 
 Accès rapide Tous les paramètres Informations sur les événements
 
@@ -273,23 +267,7 @@ Utiliser les boutons de navigation du panneau de commande pour naviguer entre le
 
 La <u>Illustration 6</u> montre comment accéder à un paramètre. L’exemple considéré est le P 2.3.1 Activation du contrôleur de surtension.
 
-![](_img/p0028-08.png){width=8px}
-
-![](_img/p0028-09.png){width=9px}
-
-![](_img/p0028-10.png){width=8px}
-
-![](_img/p0028-11.png){width=9px}
-
-![](_img/p0028-12.png){width=322px}
-
-![](_img/p0028-13.png){width=8px}
-
-![](_img/p0028-14.png){width=8px}
-
-![](_img/p0028-15.png){width=9px}
-
-![](_img/p0028-16.png){width=9px}
+![](_img/p0028-08.png){width=436px}
 
 ![](_img/p0028-17.png){width=70px}
 
@@ -747,7 +725,7 @@ Contrôle moteur est illustré dans cet exemple. Il est possible d’accéder au
 
 <span id="page-40"></span>
 
-![](_img/p0040-01.png){width=701px}
+![](_img/p0040-01.png){width=707px}
 
 **Illustration 24: Bouton Rechercher**
 

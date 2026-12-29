@@ -29,6 +29,15 @@ Corrections automatiques des tableaux :
 - **Tableaux fusionnés** (`tablefix.py`) : quand le modèle de mise en page prend deux tableaux
   et le texte qui les sépare pour un seul tableau, la zone est redécoupée.
 
+Nettoyage des pages (`pagefix.py`), d'après la position des éléments dans le PDF :
+
+- **En-têtes et pieds de page** : textes répétés dans les marges, et logos Danfoss isolés
+  (modèles dans `logos/`). Un titre de chapitre identique à l'en-tête est gardé.
+- **Figures coupées** : la zone d'une image est élargie tant qu'elle coupe un tracé, une photo
+  ou une légende, les morceaux d'une même figure sont réunis et le rendu est refait. Si
+  l'élargissement mord sur du texte courant ou un tableau, l'image d'origine est gardée.
+- **Fausses images** : les zones vides extraites comme images sont retirées.
+
 Sont aussi écartés les signets « Blank Page » et les sommaires en double. Quand les signets
 d'un PDF sont inutilisables, le sommaire est reconstitué depuis les titres numérotés.
 
@@ -47,7 +56,7 @@ La page `hors-ligne.md` enregistre les gammes choisies dans le navigateur
 écrites à chaque construction par l'extension Sphinx `offline_index.py`.
 
 Sont retirés car remplacés par le site : les en-têtes et pieds de page répétés, le
-sommaire imprimé (remplacé par le menu) et l'index alphabétique final (remplacé par la
+sommaire imprimé, avec ou sans signet (remplacé par le menu) et l'index alphabétique final (remplacé par la
 recherche).
 
 ## Régénérer le site
@@ -58,8 +67,9 @@ Prérequis : Python 3.10+ et `pip install -r tools/pdf2docs/requirements.txt`.
 python tools/pdf2docs/fetch.py        # 1. télécharge les PDF du catalogue (~600 Mo) dans .pdfcache/pdf
 python tools/pdf2docs/convert.py      # 2. conversion page par page (≈ 45 min la 1re fois, puis seulement les PDF modifiés)
 python tools/pdf2docs/tablegrid.py    # 3. relit la grille des tableaux (≈ 5 min)
-python tools/pdf2docs/build_docs.py   # 4. assemble docs/ : gammes, rubriques, documents, chapitres, images
-python -m sphinx -b html -j auto docs docs/_build/html   # 5. (optionnel) aperçu local
+python tools/pdf2docs/pagefix.py      # 4. marges, logos et figures coupées (≈ 3 min, 10 min la 1re fois)
+python tools/pdf2docs/build_docs.py   # 5. assemble docs/ : gammes, rubriques, documents, chapitres, images
+python -m sphinx -b html -j auto docs docs/_build/html   # 6. (optionnel) aperçu local
 ```
 
 Puis commiter `docs/` : Read the Docs reconstruit le site à chaque push

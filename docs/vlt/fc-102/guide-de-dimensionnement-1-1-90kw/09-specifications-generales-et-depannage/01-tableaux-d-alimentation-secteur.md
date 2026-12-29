@@ -240,8 +240,6 @@
 
 <span id="page-176"></span>
 
-## Spécifications générales et... Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th colspan="3"><strong>Surcharge normale de 110 % pendant 1 minute</strong></th></tr>

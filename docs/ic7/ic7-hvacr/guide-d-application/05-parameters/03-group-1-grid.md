@@ -29,8 +29,6 @@ Shows the average line-to-line voltage (RMS).
 </table>
 </div>
 
-![](../_img/p0097-19.png){width=720px}
-
 <span id="page-98"></span>
 
 <div class="pdf-table">
@@ -276,8 +274,6 @@ Shows the total harmonic distortion of the grid currents relative to the fundame
 </table>
 </div>
 
-![](../_img/p0100-19.png){width=701px}
-
 <span id="page-101"></span>
 
 ## Group 1.2 Grid Settings
@@ -421,8 +417,6 @@ The following are the selections for the parameter.
 <tr><td>2</td><td>Automatically derate</td><td>The drive continues operation with derated performance.</td></tr>
 </table>
 </div>
-
-![](../_img/p0102-17.png){width=701px}
 
 <span id="page-103"></span>
 

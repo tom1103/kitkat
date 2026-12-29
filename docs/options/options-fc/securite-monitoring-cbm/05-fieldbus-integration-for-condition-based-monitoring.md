@@ -71,8 +71,6 @@ For alarm and warning numbers for cavitation and sine-wave filters, refer to 6.5
 </table>
 </div>
 
-![](_img/p0039-03.png){width=702px}
-
 <span id="page-40"></span>
 
 ## 5.3 Alarm and Warning Conversion

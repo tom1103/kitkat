@@ -18,19 +18,15 @@
 
 <span id="page-98"></span>
 
-![](_img/p0098-02.png){width=319px}
-
-![](_img/p0098-03.png){width=298px}
-
-![](_img/p0098-04.png){width=574px}
+![](_img/p0098-02.png){width=687px}
 
 ![](_img/p0098-05.png){width=554px}
 
 <span id="page-99"></span>
 
-![](_img/p0099-02.png){width=102px}
+![](_img/p0099-02.png){width=116px}
 
-![](_img/p0099-03.png){width=594px}
+![](_img/p0099-03.png){width=599px}
 
 <span id="page-100"></span>
 
@@ -94,7 +90,7 @@
 
 <span id="page-110"></span>
 
-![](_img/p0110-02.png){width=10px}
+![](_img/p0110-02.png){width=33px}
 
 ![](_img/p0110-03.png){width=682px}
 
@@ -120,17 +116,17 @@
 
 ## Declaration of Conformity – VLT® Refrigeration Drive FC 103 Frequency Converters
 
-![](_img/p0115-03.png){width=603px}
+![](_img/p0115-03.png){width=650px}
 
-![](_img/p0115-04.jpg){width=605px}
+![](_img/p0115-04.jpg){width=650px}
 
 <span id="page-116"></span>
 
 ## Declaration of Conformity – VLT® AQUA Drive FC 202 Frequency Converters
 
-![](_img/p0116-03.png){width=614px}
+![](_img/p0116-03.png){width=652px}
 
-![](_img/p0116-04.png){width=600px}
+![](_img/p0116-04.png){width=652px}
 
 <span id="page-117"></span>
 
@@ -138,7 +134,7 @@
 
 ![](_img/p0117-03.png){width=639px}
 
-![](_img/p0117-04.png){width=583px}
+![](_img/p0117-04.png){width=638px}
 
 <span id="page-118"></span>
 

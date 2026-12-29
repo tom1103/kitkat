@@ -154,8 +154,6 @@ Source, et le paramètre 3-17 Reference 3 Source définissent jusqu’à trois s
 </table>
 </div>
 
-![](../_img/p0071-16.png){width=703px}
-
 <span id="page-72"></span>
 
 <div class="pdf-table">
@@ -188,8 +186,6 @@ Sélectionner l’entrée à utiliser comme 2<sup>e</sup> signal de référence.
 <tr><td>[11]</td><td>Local bus reference</td></tr>
 </table>
 </div>
-
-![](../_img/p0072-06.png){width=364px}
 
 #### 3-17 Reference 3 Source
 

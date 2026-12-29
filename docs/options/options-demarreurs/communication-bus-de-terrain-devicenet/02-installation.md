@@ -24,7 +24,7 @@ Install the DeviceNet Module using the following procedure:
 
 3. Push in the top and bottom retaining clips to secure the module to the starter.
 
-![](_img/p0001-20.png){width=72px}
+![](_img/p0001-20.png){width=77px}
 
 Remove the module using the following procedure:
 

@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=159px}
-
 ### Manuel d’utilisation Safe Torque Off Variateurs de fréquence VLT<sup>®</sup>
 
 ![](_img/p0001-03.png){width=794px}

@@ -541,8 +541,6 @@ The I/O and Relay Option contains 1 analog reference voltage output.
 
 <span id="page-87"></span>
 
-iC7 Series Air-cooled System Modules > Design Guide > Control Unit
-
 **Table 41: Analog Reference Voltage Output Values**
 
 <div class="pdf-table">
@@ -643,9 +641,7 @@ IMPORTANT: It is recommended to install Option Extender OC7F2 in the 2nd slot on
 
 2. Slide the lower edge of the board to the mounting plate fixing point.
 
-![](_img/p0089-13.png){width=342px}
-
-![](_img/p0089-14.png){width=438px}
+![](_img/p0089-13.png){width=504px}
 
 **Figure 75: Installing a Board to the Modular Control Unit Mounting Plate**
 

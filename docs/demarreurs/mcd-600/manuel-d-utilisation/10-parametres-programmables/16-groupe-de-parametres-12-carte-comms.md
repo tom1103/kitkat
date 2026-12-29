@@ -37,12 +37,6 @@
 
 <span id="page-116"></span>
 
-![](../_img/p0116-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 **Tableau 184: 12-4 – Timeout Modbus**
 
 <div class="pdf-table">
@@ -124,12 +118,6 @@
 
 <span id="page-117"></span>
 
-![](../_img/p0117-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Plage</strong></th><th><strong>Fonction</strong></th></tr>
@@ -210,12 +198,6 @@
 </div>
 
 <span id="page-118"></span>
-
-![](../_img/p0118-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
 
 |**Plage**|**Fonction**<br>**R E M A R Q U E**|
 |---|---|

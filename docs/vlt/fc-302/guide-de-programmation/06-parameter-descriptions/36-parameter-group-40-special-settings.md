@@ -411,8 +411,6 @@ View the actual CBM value for this alarm.
 </table>
 </div>
 
-![](../_img/p0713-19.png){width=720px}
-
 <span id="page-714"></span>
 
 View the CBM threshold for this alarm.

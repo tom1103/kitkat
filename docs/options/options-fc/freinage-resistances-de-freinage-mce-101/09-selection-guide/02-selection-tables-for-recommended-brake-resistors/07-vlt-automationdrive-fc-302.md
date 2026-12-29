@@ -38,8 +38,6 @@
 </table>
 </div>
 
-![](../../_img/p0087-10.png){width=720px}
-
 <span id="page-88"></span>
 
 <div class="pdf-table">
@@ -177,8 +175,6 @@
 <tr><td>PK75</td><td>0.75 (1.0)</td><td>558</td><td>678</td><td>620/100 or 620/200</td><td>14 or 27</td><td>175U1001 or 175U0982</td></tr>
 </table>
 </div>
-
-![](../../_img/p0090-06.png){width=701px}
 
 <span id="page-91"></span>
 

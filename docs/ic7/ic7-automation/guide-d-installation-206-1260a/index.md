@@ -16,8 +16,6 @@
 
 Installation Guide /  Installationshandbuch  /  Guide d’installation  /  Guida di installazione  /  Guia de instalação  /  Guía de instalación  /  安装指南  /  Instrukcja instalacji  /  Instalační příručka  /  Telepítési útmutató  /  Ghid de instalare  /  Οδηγός εγκατάστασης  /       ركل ال         دل  / Ръководство за инсталиране  /  Vodič za ugradnju  /  Inštalačná príručka  /  Namestitveni priročnik  /  Priručnik za instalaciju  / Інструкція з монтажу
 
-![](_img/p0001-01.png){width=137px}
-
 iC7-Automation Frequency Converters FA09–FA12/FK09–FK12/FB09–FB12 (206–1260 A)
 
 ![](_img/p0001-03.png){width=99px}

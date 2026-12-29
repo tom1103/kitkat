@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=159px}
-
 ### Manuel de configuration VLT<sup>®</sup> HVAC Drive FC 102 1,1-90 kW
 
 ![](_img/p0001-03.png){width=794px}

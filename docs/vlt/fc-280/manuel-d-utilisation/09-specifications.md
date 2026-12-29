@@ -492,15 +492,11 @@ Danfoss recommande d'utiliser les fusibles et les disjoncteurs mentionnés dans 
 
 <span id="page-75"></span>
 
-![](_img/p0075-03.png){width=104px}
-
-![](_img/p0075-04.png){width=101px}
+![](_img/p0075-03.png){width=109px}
 
 **Illustration 9.2 Standard avec plaque de connexion à la terre**
 
-![](_img/p0075-06.png){width=102px}
-
-![](_img/p0075-07.png){width=99px}
+![](_img/p0075-06.png){width=108px}
 
 ![](_img/p0075-08.png){width=334px}
 

@@ -8,21 +8,19 @@
 
 #### 8-08  Readout Filtering
 
-![](_img/p0031-05.png){width=321px}
+![](_img/p0031-05.png){width=326px}
 
 ![](_img/p0031-06.png){width=321px}
 
 #### 8-13  Configurable Status Word STW
 
-![](_img/p0031-08.png){width=321px}
+![](_img/p0031-08.png){width=326px}
 
 <span id="page-32"></span>
 
 ![](_img/p0032-03.png){width=658px}
 
 <span id="page-33"></span>
-
-#### Programming Guide
 
 |**8-4**|**9  BTM Error Log**||**8-53  Start Select**||
 |---|---|---|---|---|

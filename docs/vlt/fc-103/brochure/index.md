@@ -102,7 +102,7 @@ The drive reduces the number of external components, required integrates easily 
 
 Starting with the first VLT® Drive – the VLT® 5 from 1968 – every drive series from Danfoss has proven the  reliability of VLT® drives.
 
-![](_img/p0004-10.png){width=744px}
+![](_img/p0004-10.png){width=746px}
 
 <span id="page-5"></span>
 
@@ -252,7 +252,7 @@ The VLT® Refrigeration FC 103 drive offers a setup wizard,  using common refrig
 
 The wizard menu also supports the commissioning engineers if they encounter any problems. The menu will help the engineer troubleshoot and offer ‘quick fixes’ to get the drive up and running if there is a problem.
 
-![](_img/p0008-17.png){width=406px}
+![](_img/p0008-17.png){width=412px}
 
 <span id="page-9"></span>
 
@@ -520,7 +520,7 @@ There is often insufficient lubrication when compressors are started or operated
 
 However, in theory the situation is different with variable speed operation: long ramp times mean slow acceleration, resulting in extended operation in the critical region.
 
-![](_img/p0017-07.png){width=399px}
+![](_img/p0017-07.png){width=404px}
 
 Fast start ramp for compressors: just one of the many intelligent functions of the FC 103 VLT® Refrigeration Drive FC 103.
 

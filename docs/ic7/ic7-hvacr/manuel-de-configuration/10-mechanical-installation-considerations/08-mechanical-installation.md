@@ -99,8 +99,6 @@ The drive can be mounted in different directions, depending on the frame. Mounti
 
 <span id="page-151"></span>
 
-iC7-HVACR Frequency Converters > Design Guide > Mechanical Installation Considerations
-
 **Table 66: Mounting Orientations and Effects on Performance for IP20/UL Open Type Drives (FA02–FA12)**
 
 <div class="pdf-table">

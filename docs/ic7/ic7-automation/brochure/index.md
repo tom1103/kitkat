@@ -278,7 +278,7 @@ Plusieurs variantes iC7-Automation sont disponibles, afin de s’adapter à un l
 
 - Variateurs en armoire – optimisés pour un encombrement minimal et la facilité d’utilisation et d’entretien
 
-![](_img/p0008-07.png){width=429px}
+![](_img/p0008-07.png){width=451px}
 
 |**iC7-Automation**|**Variateurs de fréquence**|**Modules systèmes à r**|**efroidissementpar air**|**Variateurs en armoire**|
 |---|---|---|---|---|
@@ -296,7 +296,7 @@ En combinant une technologie de variateur optimisée avec des moteurs haut rende
 
 Le concept mise sur une efficacité élevée, la flexibilité et une complexité système réduite pour aider les clients à optimiser l’installation, la mise en service, la maintenance et le fonctionnement.
 
-![](_img/p0009-06.png){width=394px}
+![](_img/p0009-06.png){width=451px}
 
 ### Optimisation des coûts en quatre points
 
@@ -496,7 +496,7 @@ et les salles protégées :
 
 Vous bénéficiez d’une densité de puissance élevée grâce à une meilleure gestion de la chaleur par la technologie des caloducs et des radiateurs haute performance. Des conduits d’air fermés permettent un montage flexible, tandis que le refroidissement par canal arrière favorise l’évacuation de la chaleur vers les alentours sans équipement de refroidissement supplémentaire. Retirez facilement les ventilateurs pour le nettoyage et l’entretien.
 
-![](_img/p0014-16.png){width=647px}
+![](_img/p0014-16.png){width=678px}
 
 <span id="page-15"></span>
 
@@ -558,11 +558,7 @@ La fonctionnalité PROFINET S2 est intégrée au variateur, ce qui signifie qu�
 
 Prend en charge ces protocoles de communication sans matériel supplémentaire
 
-![](_img/p0015-31.png){width=77px}
-
-![](_img/p0015-32.png){width=100px}
-
-![](_img/p0015-33.png){width=117px}
+![](_img/p0015-31.png){width=687px}
 
 <span id="page-16"></span>
 
@@ -836,7 +832,7 @@ Pour plus d’informations sur les emplacements d’option d’extension fonctio
 
 <span id="page-21"></span>
 
-![](_img/p0021-02.png){width=682px}
+![](_img/p0021-02.png){width=687px}
 
 ### Dimensions et poids
 
@@ -1054,7 +1050,7 @@ Avec l’unité d’intégration, l’accès est extrêmement facile : il suffit
 
 L’excellence thermique vous permet de réduire vos coûts d’exploitation grâce au canal de refroidissement IP54 unique et séparé et à une
 
-![](_img/p0024-21.png){width=383px}
+![](_img/p0024-21.png){width=449px}
 
 <span id="page-25"></span>
 
@@ -1084,9 +1080,7 @@ L’investissement est moindre, car vous n’achetez que les options de commande
 
 - Port Ethernet intégré
 
-![](_img/p0025-15.png){width=211px}
-
-![](_img/p0025-16.png){width=139px}
+![](_img/p0025-15.png){width=450px}
 
 - STO SIL3 à double canal intégré de série
 
@@ -1104,11 +1098,9 @@ L’investissement est moindre, car vous n’achetez que les options de commande
 
 ## Caractéristiques et avantages
 
-![](_img/p0026-03.png){width=143px}
+![](_img/p0026-03.png){width=185px}
 
 ![](_img/p0026-04.png){width=57px}
-
-![](_img/p0026-05.png){width=77px}
 
 ![](_img/p0026-06.png){width=70px}
 
@@ -1180,8 +1172,6 @@ L’investissement est moindre, car vous n’achetez que les options de commande
 
 <span id="page-28"></span>
 
-## Module onduleur
-
 ![](_img/p0028-03.png){width=681px}
 
 ### Module onduleur
@@ -1242,8 +1232,6 @@ Le module onduleur est destiné à réguler la vitesse du moteur en fonction du 
 
 <span id="page-29"></span>
 
-## Module onduleur
-
 #### 400 V CA, 465-650 V CC
 
 ||||**Courant CA**||||**Puissanc**<br>**moteur**|**e typique**<br>**400 V CA**|**Courant CC**|**Châssis**|
@@ -1275,8 +1263,6 @@ Le module onduleur est destiné à réguler la vitesse du moteur en fonction du 
 |**iC7-60SAIN05-4870**|4 972|4 870|5 357|4 050|6 075|6 885|2 700|2 200|5 478|**6xIM/IR11**|
 
 <span id="page-30"></span>
-
-## Module onduleur
 
 #### 460 V CA, 650-740 V CC
 
@@ -1310,8 +1296,6 @@ Le module onduleur est destiné à réguler la vitesse du moteur en fonction du 
 
 <span id="page-31"></span>
 
-## Module onduleur
-
 #### 500 V CA, 650-740 V CC
 
 ||||**Courant CA**||||**Puissanc**<br>**moteur**|**e typique**<br>**500 V CA**|**Courant CC**|**Châssis**|
@@ -1343,8 +1327,6 @@ Le module onduleur est destiné à réguler la vitesse du moteur en fonction du 
 |**iC7-60SAIN05-4870**|4 625|4 530|4 983|3 760|5 640|6 392|3 100|2 600|5 033|**6xIM/IR11**|
 
 <span id="page-32"></span>
-
-## Module onduleur
 
 #### 525 V CA, 640-900 V CC
 
@@ -1381,8 +1363,6 @@ Le module onduleur est destiné à réguler la vitesse du moteur en fonction du 
 
 <span id="page-33"></span>
 
-## Module onduleur
-
 #### 575 V CA, 640-900 V CC
 
 ||||**Courant CA**||||**Puissanc**<br>**moteur**|**e typique**<br>**575 V CA**|**Courant CC**|**Châssis**|
@@ -1417,8 +1397,6 @@ Le module onduleur est destiné à réguler la vitesse du moteur en fonction du 
 |**iC7-60SAIN07-4720**|4 819|4 720|5 192|3 920|5 880|6 664|5 000|4 100|5 046|**8xIM/IR11**|
 
 <span id="page-34"></span>
-
-## Module onduleur
 
 #### 690 V CA, 690-1 100 V CC
 
@@ -1458,8 +1436,6 @@ Le module onduleur est destiné à réguler la vitesse du moteur en fonction du 
 ![](_img/p0035-01.jpg){width=738px}
 
 <span id="page-36"></span>
-
-## Modules AFE
 
 ![](_img/p0036-03.png){width=681px}
 
@@ -1527,8 +1503,6 @@ en charge les solutions de refroidissement par canal arrière
 
 <span id="page-37"></span>
 
-## Modules AFE
-
 #### AFE 400 V CA, 465-650 V CC
 
 |||**Valeurs nominales CA**|||**Valeurs nominales CC**|||**Châssis**|**LCL**|
@@ -1559,8 +1533,6 @@ en charge les solutions de refroidissement par canal arrière
 
 <span id="page-38"></span>
 
-## Modules AFE
-
 #### AFE 480 V CA, 650-740 V CC
 
 |||**Valeurs nominales CA**|||**Valeurs nominales CC**|||**Châssis**|**LCL**|
@@ -1590,8 +1562,6 @@ en charge les solutions de refroidissement par canal arrière
 |**iC7-60SA3A05-4900E00**|3 650|4 482|4 390|3 640|5 124|3 577|2 966|**6xAM/AR11**|**6xLCL11**|
 
 <span id="page-39"></span>
-
-## Modules AFE
 
 #### AFE 525 V CA, 640-900 V CC
 
@@ -1628,8 +1598,6 @@ en charge les solutions de refroidissement par canal arrière
 
 <span id="page-40"></span>
 
-## Modules AFE
-
 #### AFE 600 V CA, 640-980 V CC
 
 |||**Valeurs nominales CA**|||**Valeurs nominales CC**|||**Châssis**|**LCL**|
@@ -1665,8 +1633,6 @@ en charge les solutions de refroidissement par canal arrière
 
 <span id="page-41"></span>
 
-## Modules AFE
-
 #### AFE 690 V CA, 690-1 100 V CC
 
 |||**Valeurs nominales CA**|||**Valeurs nominales CC**|||**Châssis**|**LCL**|
@@ -1701,8 +1667,6 @@ en charge les solutions de refroidissement par canal arrière
 |**iC7-60SA3A07-4240A**|5 068|4 329|4 240|3 403|4 949|4 966|3 986|**8xAM/AR11**|**8xLCL11**|
 
 <span id="page-42"></span>
-
-## Modules Redresseurs Non-régénératifs (NFE)
 
 ![](_img/p0042-03.png){width=681px}
 
@@ -1752,8 +1716,6 @@ L’unité NFE est une alimentation unidirectionnelle pour les modules onduleurs
 
 <span id="page-43"></span>
 
-## Modules Redresseurs Non-régénératifs (NFE)
-
 ##### Modules NFE 380-440 V CA, 400 V CA
 
 |||**Valeurs nominales CA**|||**Valeurs nominales CC**|||**Châssis**|
@@ -1795,8 +1757,6 @@ L’unité NFE est une alimentation unidirectionnelle pour les modules onduleurs
 |**iC7-60SA3N05-6260**|5 205|6 391|6 260|5 200|7 314|4 642|3 856|**6xNR11**|
 
 <span id="page-44"></span>
-
-## Modules Redresseurs Non-régénératifs (NFE)
 
 ##### Modules NFE 480-500 V CA, 500 V CA
 
@@ -1840,8 +1800,6 @@ L’unité NFE est une alimentation unidirectionnelle pour les modules onduleurs
 |**iC7-60SA3N07-5750**|5 229|5 870|5 750|4 750|6 718|4 664|3 853|**6xNR11**|
 
 <span id="page-45"></span>
-
-## Modules Redresseurs Non-régénératifs (NFE)
 
 ##### Modules NFE 550-600 V CA, 600 V CA
 
@@ -2153,11 +2111,9 @@ Cette modularité vous procure non seulement plus de flexibilité, mais aussi un
 
 L’investissement est moindre, car vous n’achetez que les options de commande nécessaires, en économisant sur les fonctionnalités superflues. Le variateur peut réduire encore davantage vos frais en remplaçant un contrôleur/ système PLC bas de gamme, grâce à l’architecture de commande basée sur la norme CEI 61131.
 
-![](_img/p0053-22.png){width=118px}
+![](_img/p0053-22.png){width=687px}
 
 Mécanique de la plaque de montage de commande
-
-![](_img/p0053-24.png){width=364px}
 
 <span id="page-54"></span>
 
@@ -2616,8 +2572,6 @@ Aperçu des codes de modèle : variateurs en armoire iC7-Automation Pour plus d�
 <span id="page-63"></span>
 
 <span id="page-64"></span>
-
-![](_img/p0064-01.png){width=131px}
 
 ![](_img/p0064-02.jpg){width=737px}
 

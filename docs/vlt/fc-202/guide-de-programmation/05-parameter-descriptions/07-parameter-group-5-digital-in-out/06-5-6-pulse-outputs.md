@@ -42,8 +42,6 @@ Parameters for configuring the scaling and output functions of pulse outputs. Th
 </table>
 </div>
 
-![](../../_img/p0180-05.png){width=362px}
-
 ## 5-62 Pulse Output Max Freq #27
 
 <div class="pdf-table">

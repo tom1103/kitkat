@@ -38,7 +38,7 @@ Elements causing power loss in the system are shown in Figure 2.
 
 <span id="page-16"></span>
 
-![](_img/p0016-02.png){width=637px}
+![](_img/p0016-02.png){width=660px}
 
 **Figure 2: iC7-HVACR Bypass System Design**
 

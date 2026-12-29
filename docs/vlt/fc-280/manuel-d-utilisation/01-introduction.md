@@ -103,7 +103,7 @@ Le variateur de fréquence VLT<sup>®</sup> Midi Drive FC 280 prend en charge la
 
 ## 1.5 Homologations et certifications
 
-![](_img/p0010-04.png){width=20px}
+![](_img/p0010-04.png){width=54px}
 
 Pour la conformité à l'Accord européen relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN), se reporter au chapitre Installation conforme à l'ADN dans le manuel de configuration du VLT<sup>®</sup> Midi Drive FC 280.
 

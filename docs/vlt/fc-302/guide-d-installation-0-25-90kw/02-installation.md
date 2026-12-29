@@ -216,7 +216,7 @@ Der Schutz vor Motorüberlastung ist standardmäßig nicht aktiv. Wird die ETR-F
 
 <span id="page-15"></span>
 
-![](_img/p0015-02.png){width=521px}
+![](_img/p0015-02.png){width=653px}
 
 ![](_img/p0015-03.png){width=8px}
 

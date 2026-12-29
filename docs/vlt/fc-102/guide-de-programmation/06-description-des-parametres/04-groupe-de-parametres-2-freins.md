@@ -45,8 +45,6 @@ Pour le courant, saisir une valeur en % du courant nominal du moteur IM,N. Voir 
 </table>
 </div>
 
-![](../_img/p0119-18.png){width=720px}
-
 <span id="page-120"></span>
 
 <div class="pdf-table">
@@ -155,8 +153,6 @@ Régler la valeur de la résistance de freinage en Ω. Cette valeur est utilisé
 </table>
 </div>
 
-![](../_img/p0121-10.png){width=720px}
-
 <span id="page-122"></span>
 
 <div class="pdf-table">
@@ -262,8 +258,6 @@ Pour éliminer un avertissement résultant de [0] Inactif ou [1] Avertissement, 
 <tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
 </table>
 </div>
-
-![](../_img/p0124-13.png){width=701px}
 
 <span id="page-125"></span>
 

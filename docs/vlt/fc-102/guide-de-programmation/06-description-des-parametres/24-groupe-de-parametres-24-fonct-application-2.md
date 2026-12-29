@@ -221,8 +221,6 @@ Par défaut, le mode incendie est configuré pour un contrôle en boucle ouverte
 </table>
 </div>
 
-![](../_img/p0545-02.png){width=720px}
-
 <span id="page-546"></span>
 
 #### 24-03 Réf. min. mode incendie
@@ -325,8 +323,6 @@ En fonctionnement en boucle fermée en mode incendie, un retour est demandé au 
 <tr><td>[15]</td><td>Entrée ANA X48/2</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0547-06.png){width=720px}
 
 <span id="page-548"></span>
 
@@ -543,8 +539,6 @@ Une impulsion digitale déclenche le fonctionnement en mode incendie avec arrêt
 </table>
 </div>
 
-![](../_img/p0552-14.png){width=701px}
-
 <span id="page-553"></span>
 
 **REMARQUE**
@@ -660,8 +654,6 @@ Définir action à effectuer si courant moteur excède la lim. calculée comme u
 <tr><td>[1]</td><td>Avertissement</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0554-17.png){width=701px}
 
 <span id="page-555"></span>
 

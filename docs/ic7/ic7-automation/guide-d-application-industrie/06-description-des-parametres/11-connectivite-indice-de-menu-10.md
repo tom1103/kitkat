@@ -362,8 +362,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../_img/p0333-13.png){width=702px}
-
 <span id="page-334"></span>
 
 <div class="pdf-table">
@@ -460,8 +458,6 @@ Active l’avertissement de diagnostic. Si cette option est désactivée, l’ap
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0335-07.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -592,8 +588,6 @@ Sélectionner l’interface pour OPC UA.
 <tr><td><strong>Type de données :</strong></td><td>USINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0337-10.png){width=362px}
 
 Voici les sélections pour le paramètre.
 

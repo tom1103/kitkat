@@ -54,8 +54,6 @@ Select the action during ON time. See parameter 13-52 SL Controller Action for d
 </table>
 </div>
 
-![](../_img/p0486-15.png){width=702px}
-
 <span id="page-487"></span>
 
 <div class="pdf-table">
@@ -101,8 +99,6 @@ Select the action during ON time. See parameter 13-52 SL Controller Action for d
 </table>
 </div>
 
-![](../_img/p0487-02.png){width=702px}
-
 <span id="page-488"></span>
 
 <div class="pdf-table">
@@ -129,8 +125,6 @@ Select the action during ON time. See parameter 13-52 SL Controller Action for d
 <tr><td>[102]</td><td>Reset flow actual volume counter</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0488-02.png){width=362px}
 
 ### 23-02 OFF Time
 
@@ -203,8 +197,6 @@ Select the action during OFF time. See parameter 13-52 SL Controller Action for 
 </table>
 </div>
 
-![](../_img/p0489-02.png){width=702px}
-
 <span id="page-490"></span>
 
 <div class="pdf-table">
@@ -232,8 +224,6 @@ Select the action during OFF time. See parameter 13-52 SL Controller Action for 
 <tr><td>[102]</td><td>Reset flow actual colume counter</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0490-02.png){width=362px}
 
 ### 23-04 Occurrence
 
@@ -410,8 +400,6 @@ Array with 20 elements shown below the parameter number in the display. Press [O
 </table>
 </div>
 
-![](../_img/p0494-09.png){width=702px}
-
 <span id="page-495"></span>
 
 <div class="pdf-table">
@@ -527,8 +515,6 @@ Set the date and time for the next maintenance occurrence if the preventive main
 </table>
 </div>
 
-![](../_img/p0496-15.png){width=701px}
-
 <span id="page-497"></span>
 
 <div class="pdf-table">
@@ -620,8 +606,6 @@ Select the type of period for logging consumption: [0] Hour of day, [1] Day of w
 <tr><td>[7]</td><td>Last 5 weeks</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0499-02.png){width=362px}
 
 ### 23-51 Period Start
 
@@ -875,8 +859,6 @@ Select [1] Do reset to reset all values in the energy log counters shown in para
 </table>
 </div>
 
-![](../_img/p0503-12.png){width=362px}
-
 ### 23-67 Reset Timed Bin Data
 
 <div class="pdf-table">
@@ -1026,8 +1008,6 @@ For more precise emission values in local regions, contact the regional environm
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0505-23.png){width=701px}
 
 <span id="page-506"></span>
 

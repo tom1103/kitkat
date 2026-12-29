@@ -30,13 +30,9 @@
 </table>
 </div>
 
-![](_img/p0036-04.png){width=701px}
-
 <span id="page-37"></span>
 
 <span id="page-38"></span>
-
-![](_img/p0038-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

@@ -51,8 +51,6 @@ Select the source of the control word: 1 of 2 serial interfaces or 4 installed o
 </table>
 </div>
 
-![](../_img/p0212-12.png){width=362px}
-
 ### 8-03 Control Word Timeout Time
 
 <div class="pdf-table">
@@ -61,8 +59,6 @@ Select the source of the control word: 1 of 2 serial interfaces or 4 installed o
 <tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>-1</td></tr>
 </table>
 </div>
-
-![](../_img/p0212-15.png){width=701px}
 
 <span id="page-213"></span>
 
@@ -157,8 +153,6 @@ This parameter is active only when [0] Hold set-up has been selected in paramete
 </table>
 </div>
 
-![](../_img/p0214-13.png){width=362px}
-
 This parameter has no function for DeviceNet.
 
 <div class="pdf-table">
@@ -170,8 +164,6 @@ This parameter has no function for DeviceNet.
 </table>
 </div>
 
-![](../_img/p0214-16.png){width=362px}
-
 ### 8-08 Readout Filtering
 
 <div class="pdf-table">
@@ -180,8 +172,6 @@ This parameter has no function for DeviceNet.
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>â€“</td></tr>
 </table>
 </div>
-
-![](../_img/p0214-19.png){width=701px}
 
 <span id="page-215"></span>
 
@@ -207,8 +197,6 @@ Use this function if the speed feedback value readouts on the fieldbus fluctuate
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0215-05.png){width=362px}
 
 Select the communication character set to be supported.
 
@@ -244,8 +232,6 @@ Select the interpretation of the control and status words corresponding to the i
 </table>
 </div>
 
-![](../_img/p0215-13.png){width=702px}
-
 <span id="page-216"></span>
 
 <div class="pdf-table">
@@ -256,8 +242,6 @@ Select the interpretation of the control and status words corresponding to the i
 <tr><td>[24]</td><td>VIK-NAMUR</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0216-02.png){width=362px}
 
 ### 8â€“13 Configurable Status Word STW
 
@@ -461,8 +445,6 @@ This is an array parameter with 16 elements, 1 element for each bit in range 0â€
 </table>
 </div>
 
-![](../_img/p0220-05.png){width=701px}
-
 <span id="page-221"></span>
 
 <div class="pdf-table">
@@ -508,8 +490,6 @@ This is an array parameter with 16 elements, 1 element for each bit in range 0â€
 </table>
 </div>
 
-![](../_img/p0221-02.png){width=702px}
-
 <span id="page-222"></span>
 
 <div class="pdf-table">
@@ -553,8 +533,6 @@ This is an array parameter with 16 elements, 1 element for each bit in range 0â€
 <tr><td>[10166]</td><td>ATEX ETR freq limit alarm</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0222-02.png){width=701px}
 
 <span id="page-223"></span>
 
@@ -665,8 +643,6 @@ Enter the address for the drive (standard) port. Valid range: Depends on the sel
 </table>
 </div>
 
-![](../_img/p0224-05.png){width=362px}
-
 ### 8-33 Parity/Stop Bits
 
 <div class="pdf-table">
@@ -760,8 +736,6 @@ This parameter shows the firmware revision as follows:
 </table>
 </div>
 
-![](../_img/p0225-17.png){width=702px}
-
 <span id="page-226"></span>
 
 <div class="pdf-table">
@@ -807,8 +781,6 @@ Enables use of freely configurable telegrams or standard telegrams for the FC po
 </table>
 </div>
 
-![](../_img/p0226-07.png){width=362px}
-
 ### 8-42 PCD Write Configuration
 
 <div class="pdf-table">
@@ -830,8 +802,6 @@ Select the parameters to be assigned to the telegrams of the PCD. The number of 
 <tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0226-13.png){width=701px}
 
 <span id="page-227"></span>
 
@@ -896,8 +866,6 @@ Select the parameters to be assigned to the PCDs of the telegrams. The number of
 <tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](../_img/p0227-09.png){width=701px}
 
 <span id="page-228"></span>
 
@@ -1164,8 +1132,6 @@ Choose whether the device should send the "I-Am" service message only at power-u
 </table>
 </div>
 
-![](../_img/p0232-03.png){width=362px}
-
 ### 8-75 Initialization Password
 
 <div class="pdf-table">
@@ -1229,8 +1195,6 @@ This parameter shows the number of valid telegrams addressed to the follower sen
 <tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0232-21.png){width=701px}
 
 <span id="page-233"></span>
 

@@ -120,8 +120,6 @@ To set relay output, see parameter group 5.26.1 General Digital Outputs. For mor
 
 **Default Value:** NA **Parameter Type:** Range (0 — 65535) **Parameter Number:** 4909 **Unit:** - **Data Type:** WORD **Access Type:** Read Only
 
-![](_img/p0071-14.png){width=720px}
-
 <span id="page-72"></span>
 
 **Table 52: Digital Output Mapping for Relay Option OC7R0**

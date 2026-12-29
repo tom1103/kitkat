@@ -86,8 +86,6 @@ Shows the actual motor voltage in % of the nominal motor voltage.
 </table>
 </div>
 
-![](../../_img/p0150-20.png){width=701px}
-
 <span id="page-151"></span>
 
 ## P 4.1.11 Motor Torque

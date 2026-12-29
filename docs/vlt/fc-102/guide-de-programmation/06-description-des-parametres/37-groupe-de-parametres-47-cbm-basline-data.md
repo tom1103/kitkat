@@ -25,8 +25,6 @@ Ce paramètre affiche un horodatage indiquant quand la capture de la référence
 </table>
 </div>
 
-![](../_img/p0693-16.png){width=720px}
-
 <span id="page-694"></span>
 
 <div class="pdf-table">
@@ -792,8 +790,6 @@ Le paramètre indique les minutes actives de capture des valeurs surveillées po
 </table>
 </div>
 
-![](../_img/p0704-17.png){width=701px}
-
 <span id="page-705"></span>
 
 Ce paramètre indique la valeur maximale des relevés du capteur 2 pour la référence précédente.
@@ -930,8 +926,6 @@ Ce paramètre indique la valeur maximale des relevés du capteur 3 pour la réf�
 <tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>-2</td></tr>
 </table>
 </div>
-
-![](../_img/p0706-18.png){width=701px}
 
 <span id="page-707"></span>
 

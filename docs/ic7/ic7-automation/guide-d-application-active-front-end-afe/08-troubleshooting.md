@@ -26,8 +26,6 @@ The rest of the table shows a display name, brief description, possible causes f
 
 <span id="page-163"></span>
 
-![](_img/p0163-02.png){width=92px}
-
 ## 8.3 Events Summary for Active Front End
 
 <div class="pdf-table">
@@ -52,8 +50,6 @@ The rest of the table shows a display name, brief description, possible causes f
 
 <span id="page-164"></span>
 
-![](_img/p0164-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Group</strong></th><th><strong>Number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th><th><strong>Possible causes</strong></th><th><strong>Mitigation Actions</strong></th></tr>
@@ -72,8 +68,6 @@ The rest of the table shows a display name, brief description, possible causes f
 </div>
 
 <span id="page-165"></span>
-
-![](_img/p0165-02.png){width=92px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -94,8 +88,6 @@ The rest of the table shows a display name, brief description, possible causes f
 
 <span id="page-166"></span>
 
-![](_img/p0166-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Group</strong></th><th><strong>Number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th><th><strong>Possible causes</strong></th><th><strong>Mitigation Actions</strong></th></tr>
@@ -114,8 +106,6 @@ The rest of the table shows a display name, brief description, possible causes f
 </div>
 
 <span id="page-167"></span>
-
-![](_img/p0167-02.png){width=92px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -136,8 +126,6 @@ The rest of the table shows a display name, brief description, possible causes f
 
 <span id="page-168"></span>
 
-![](_img/p0168-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Group</strong></th><th><strong>Number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th><th><strong>Possible causes</strong></th><th><strong>Mitigation Actions</strong></th></tr>
@@ -157,8 +145,6 @@ The rest of the table shows a display name, brief description, possible causes f
 
 <span id="page-169"></span>
 
-![](_img/p0169-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Group</strong></th><th><strong>Number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th><th><strong>Possible causes</strong></th><th><strong>Mitigation Actions</strong></th></tr>
@@ -177,8 +163,6 @@ The rest of the table shows a display name, brief description, possible causes f
 </div>
 
 <span id="page-170"></span>
-
-![](_img/p0170-02.png){width=92px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -201,8 +185,6 @@ The rest of the table shows a display name, brief description, possible causes f
 
 <span id="page-171"></span>
 
-![](_img/p0171-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Group</strong></th><th><strong>Number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th><th><strong>Possible causes</strong></th><th><strong>Mitigation Actions</strong></th></tr>
@@ -224,8 +206,6 @@ The rest of the table shows a display name, brief description, possible causes f
 
 <span id="page-172"></span>
 
-![](_img/p0172-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Group</strong></th><th><strong>Number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th><th><strong>Possible causes</strong></th><th><strong>Mitigation Actions</strong></th></tr>
@@ -242,8 +222,6 @@ The rest of the table shows a display name, brief description, possible causes f
 </div>
 
 <span id="page-173"></span>
-
-![](_img/p0173-02.png){width=92px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -264,8 +242,6 @@ The rest of the table shows a display name, brief description, possible causes f
 
 <span id="page-174"></span>
 
-![](_img/p0174-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Group</strong></th><th><strong>Number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th><th><strong>Possible causes</strong></th><th><strong>Mitigation Actions</strong></th></tr>
@@ -284,8 +260,6 @@ The rest of the table shows a display name, brief description, possible causes f
 
 <span id="page-175"></span>
 
-![](_img/p0175-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Group</strong></th><th><strong>Number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th><th><strong>Possible causes</strong></th><th><strong>Mitigation Actions</strong></th></tr>
@@ -301,8 +275,6 @@ The rest of the table shows a display name, brief description, possible causes f
 </div>
 
 <span id="page-176"></span>
-
-![](_img/p0176-02.png){width=92px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -321,8 +293,6 @@ The rest of the table shows a display name, brief description, possible causes f
 </div>
 
 <span id="page-177"></span>
-
-![](_img/p0177-02.png){width=92px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -343,8 +313,6 @@ The rest of the table shows a display name, brief description, possible causes f
 
 <span id="page-178"></span>
 
-![](_img/p0178-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Group</strong></th><th><strong>Number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th><th><strong>Possible causes</strong></th><th><strong>Mitigation Actions</strong></th></tr>
@@ -364,8 +332,6 @@ The rest of the table shows a display name, brief description, possible causes f
 </div>
 
 <span id="page-179"></span>
-
-![](_img/p0179-02.png){width=92px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -391,10 +357,6 @@ The rest of the table shows a display name, brief description, possible causes f
 
 <span id="page-180"></span>
 
-![](_img/p0180-01.png){width=92px}
-
-## Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Group</strong></th><th><strong>Number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th><th><strong>Possible causes</strong></th><th><strong>Mitigation Actions</strong></th></tr>
@@ -412,8 +374,6 @@ The rest of the table shows a display name, brief description, possible causes f
 <span id="page-181"></span>
 
 <span id="page-182"></span>
-
-![](_img/p0182-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

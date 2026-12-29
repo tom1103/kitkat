@@ -164,15 +164,13 @@ Prolongez la durée de vie des équipements électroniques et réduisez signific
 
 ![](_img/p0003-06.png){width=133px}
 
-![](_img/p0003-07.png){width=133px}
+![](_img/p0003-07.png){width=163px}
 
 3] La longueur de câblage varie en fonction de la taille du produit
 
 **Indicateur halo** Fonctionnement normal = blanc Avertissement = orange Défaut = rouge
 
 <span id="page-4"></span>
-
-![](_img/p0004-00.png){width=131px}
 
 ### Spécifications clés (suite)
 
@@ -216,4 +214,4 @@ Prolongez la durée de vie des équipements électroniques et réduisez signific
 
 **AM533835213194fr-000201**|© Copyright Danfoss Drives|2026.04
 
-![](_img/p0004-05.png){width=669px}
+![](_img/p0004-05.png){width=686px}

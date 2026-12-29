@@ -102,8 +102,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../_img/p0105-09.png){width=720px}
-
 <span id="page-106"></span>
 
 <div class="pdf-table">

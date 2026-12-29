@@ -126,8 +126,6 @@ Nom de domaine du réseau rattaché. Peut être automatiquement attribué si le 
 </table>
 </div>
 
-![](../_img/p0275-18.png){width=720px}
-
 <span id="page-276"></span>
 
 **REMARQUE**
@@ -327,8 +325,6 @@ Ce paramètre est en lecture seule. Il indique la liaison avec le maître.
 </table>
 </div>
 
-![](../_img/p0278-12.png){width=701px}
-
 <span id="page-279"></span>
 
 <div class="pdf-table">
@@ -381,8 +377,6 @@ Ce paramètre est en lecture seule. Il indique la liaison avec le maître.
 <tr><td>[1399]</td><td>Alert status word</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0279-04.png){width=720px}
 
 <span id="page-280"></span>
 
@@ -786,8 +780,6 @@ Ce paramètre est en lecture seule. Indique le nombre de messages Modbus pour le
 <tr><td>Process :</td><td>1 process</td><td>Indice de conversion :</td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0286-12.png){width=701px}
 
 <span id="page-287"></span>
 

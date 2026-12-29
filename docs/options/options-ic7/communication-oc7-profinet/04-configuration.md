@@ -189,8 +189,6 @@ The speed reference is scaled as a normalized relative value in percent (N2). Th
 
 <span id="page-39"></span>
 
-iC7-Automation PROFINET > Operating Guide > Configuration
-
 **Table 25: Reference Handling Parameters**
 
 <div class="pdf-table">

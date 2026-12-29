@@ -58,9 +58,7 @@ Pour configurer les attributs de manière permanente dans le module PROFINET, ut
 
 8. Pour configurer un nom de dispositif, cliquer sur Configure (configurer) puis sélectionner Device Name (nom du dispositif).
 
-![](_img/p0014-04.png){width=294px}
-
-![](_img/p0014-05.png){width=8px}
+![](_img/p0014-04.png){width=308px}
 
 **Illustration 5.4 Configuration d'un nom de dispositif**
 

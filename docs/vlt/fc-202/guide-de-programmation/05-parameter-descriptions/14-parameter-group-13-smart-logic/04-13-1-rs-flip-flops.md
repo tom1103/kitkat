@@ -305,8 +305,6 @@ Select the boolean (true or false) input to deactivate smart logic control. The 
 </table>
 </div>
 
-![](../../_img/p0302-02.png){width=701px}
-
 <span id="page-303"></span>
 
 <div class="pdf-table">

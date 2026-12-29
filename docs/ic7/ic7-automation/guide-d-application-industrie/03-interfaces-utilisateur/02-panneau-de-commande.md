@@ -158,8 +158,6 @@ La ligne d’état du panneau de commande indique l’état du variateur. Les te
 </table>
 </div>
 
-![](../_img/p0039-04.png){width=702px}
-
 <span id="page-40"></span>
 
 **Tableau 9: Textes d’état du variateur - (suite)**

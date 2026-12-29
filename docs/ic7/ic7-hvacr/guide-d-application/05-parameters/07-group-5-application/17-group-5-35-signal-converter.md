@@ -389,8 +389,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0255-04.png){width=720px}
-
 <span id="page-256"></span>
 
 <div class="pdf-table">

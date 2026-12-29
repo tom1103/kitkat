@@ -28,9 +28,7 @@ Borne 27 = Arrêt 5-12 E.digit.born.27 [6] Arrêt NF
 
 5-12 E.digit.born.27 = Arrêt NF
 
-![](_img/p0139-18.png){width=268px}
-
-![](_img/p0139-19.png){width=270px}
+![](_img/p0139-18.png){width=285px}
 
 **Illustration 7.2 Borne 37 : Disponible avec la fonction d'absence sûre du couple uniquement.**
 

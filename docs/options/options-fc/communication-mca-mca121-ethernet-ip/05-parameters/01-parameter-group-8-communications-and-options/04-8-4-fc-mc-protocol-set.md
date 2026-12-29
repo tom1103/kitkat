@@ -85,8 +85,6 @@ NOTE: This parameter is only available in VLT® AutomationDrive FC 301/FC 302.
 </table>
 </div>
 
-![](../../_img/p0065-02.png){width=720px}
-
 <span id="page-66"></span>
 
 <div class="pdf-table">
@@ -174,8 +172,6 @@ NOTE: This parameter is only available in VLT® AutomationDrive FC 301/FC 302.
 <tr><td>[1635]</td><td>Inverter thermal</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0067-02.png){width=720px}
 
 <span id="page-68"></span>
 
@@ -286,8 +282,6 @@ NOTE: This parameter is only available in VLT® AutomationDrive FC 301/FC 302.
 </table>
 </div>
 
-![](../../_img/p0070-02.png){width=701px}
-
 <span id="page-71"></span>
 
 <div class="pdf-table">
@@ -326,8 +320,6 @@ NOTE: This parameter is only available in VLT® AutomationDrive FC 301/FC 302.
 <tr><td>[3421]</td><td>PCD 1 read from MCO</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0071-02.png){width=720px}
 
 <span id="page-72"></span>
 
@@ -486,8 +478,6 @@ NOTE: This parameter cannot be adjusted while the motor is running.
 <tr><td>[5]</td><td>Err. par. out of range</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0074-10.png){width=701px}
 
 <span id="page-75"></span>
 

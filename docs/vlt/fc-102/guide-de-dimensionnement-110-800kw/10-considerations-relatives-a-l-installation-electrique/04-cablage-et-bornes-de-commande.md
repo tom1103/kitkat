@@ -40,7 +40,7 @@ Les connexions sont faites aux options concernées de la carte de commande. Voir
 
 L’Illustration 10.6 présente les connecteurs de variateur amovibles. Les fonctions des bornes et leurs réglages par défaut sont résumés du Tableau 10.5 au Tableau 10.7.
 
-![](../_img/p0164-10.png){width=280px}
+![](../_img/p0164-10.png){width=285px}
 
 ![](../_img/p0164-11.png){width=8px}
 

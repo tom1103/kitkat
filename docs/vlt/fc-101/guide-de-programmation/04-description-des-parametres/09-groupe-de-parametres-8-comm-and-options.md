@@ -152,8 +152,6 @@ Sélectionner la vitesse de transmission du port RS485. La valeur par défaut fa
 </table>
 </div>
 
-![](../_img/p0114-12.png){width=703px}
-
 <span id="page-115"></span>
 
 <div class="pdf-table">
@@ -273,8 +271,6 @@ Différents paramètres peuvent être attribués aux PCD 3–10 des PPO (le nomb
 </table>
 </div>
 
-![](../_img/p0116-08.png){width=703px}
-
 <span id="page-117"></span>
 
 <div class="pdf-table">
@@ -323,8 +319,6 @@ Différents paramètres peuvent être attribués aux PCD 3–10 des PPO (le nomb
 </table>
 </div>
 
-![](../_img/p0117-05.png){width=703px}
-
 <span id="page-118"></span>
 
 <div class="pdf-table">
@@ -369,8 +363,6 @@ Différents paramètres peuvent être attribués aux PCD 3–10 des PPO (le nomb
 </table>
 </div>
 
-![](../_img/p0118-02.png){width=703px}
-
 <span id="page-119"></span>
 
 <div class="pdf-table">
@@ -407,7 +399,7 @@ Paramètres de configuration de la fusion digitale/bus du mot de contrôle.
 </table>
 </div>
 
-![](../_img/p0119-09.png){width=193px}
+![](../_img/p0119-09.png){width=700px}
 
 **REMARQUE**
 
@@ -434,8 +426,6 @@ Sélectionner la commande de la fonction roue libre via les bornes (entrées dig
 <tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
 </table>
 </div>
-
-![](../_img/p0119-16.png){width=193px}
 
 **REMARQUE**
 
@@ -465,7 +455,7 @@ Sélectionner la commande de la fonction d’arrêt rapide via les bornes (entr�
 </table>
 </div>
 
-![](../_img/p0120-05.png){width=193px}
+![](../_img/p0120-05.png){width=586px}
 
 **REMARQUE**
 
@@ -506,8 +496,6 @@ Sélectionner la commande de la fonction au démarrage du variateur via les born
 <tr><td>[1]</td><td>Bus</td><td>Activer une commande de démarrage via le port de communication série.</td></tr>
 </table>
 </div>
-
-![](../_img/p0120-16.png){width=705px}
 
 <span id="page-121"></span>
 
@@ -568,7 +556,7 @@ Sélectionner la commande de sélection de process du variateur via les bornes (
 </table>
 </div>
 
-![](../_img/p0122-03.png){width=193px}
+![](../_img/p0122-03.png){width=586px}
 
 **REMARQUE**
 
@@ -765,8 +753,6 @@ Ce paramètre indique le nombre d’erreurs de temporisation du suiveur.
 <tr><td><strong>Type de données :</strong></td><td>Uint8</td><td><strong>Changement pendant l’exploitation :</strong></td><td>Vrai</td></tr>
 </table>
 </div>
-
-![](../_img/p0124-18.png){width=703px}
 
 <span id="page-125"></span>
 

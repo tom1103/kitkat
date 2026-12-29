@@ -249,8 +249,6 @@ User parameter providing output from Logic to Fieldbus. The value is not retaine
 </table>
 </div>
 
-![](../../_img/p0275-20.png){width=720px}
-
 <span id="page-276"></span>
 
 #### P 5.40.2.21 Logic Process Output 2

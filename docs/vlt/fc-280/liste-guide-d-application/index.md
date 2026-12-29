@@ -14,9 +14,7 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-00.png){width=47px}
-
-![](_img/p0001-01.png){width=76px}
+![](_img/p0001-00.png){width=191px}
 
 _GA = Guide d’Application BO = Boucle Ouverte BF = Boucle Fermée_
 

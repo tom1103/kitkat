@@ -149,8 +149,6 @@ All digital inputs can be programmed to these functions:
 </table>
 </div>
 
-![](../../_img/p0145-03.png){width=702px}
-
 <span id="page-146"></span>
 
 <div class="pdf-table">
@@ -216,8 +214,6 @@ All digital inputs can be programmed to these functions:
 <tr><td>[32]</td><td>Pulse input</td><td>Select this option when using a pulse sequence as either reference or feedback. Scaling is done in parameter group 5-5* Pulse Input.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0147-07.png){width=702px}
 
 <span id="page-148"></span>
 
@@ -386,8 +382,6 @@ Select the function from the available digital input range. All functions are de
 </table>
 </div>
 
-![](../../_img/p0152-02.png){width=702px}
-
 <span id="page-153"></span>
 
 <div class="pdf-table">
@@ -433,8 +427,6 @@ Select the function from the available digital input range. All functions are de
 </table>
 </div>
 
-![](../../_img/p0153-02.png){width=701px}
-
 <span id="page-154"></span>
 
 <div class="pdf-table">
@@ -444,8 +436,6 @@ Select the function from the available digital input range. All functions are de
 <tr><td>[196]</td><td>Reset emcy mode</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0154-02.png){width=362px}
 
 ## 5-11 Terminal 19 Digital Input
 
@@ -505,8 +495,6 @@ Select the function from the available digital input range. All functions are de
 </table>
 </div>
 
-![](../../_img/p0154-13.png){width=702px}
-
 <span id="page-155"></span>
 
 <div class="pdf-table">
@@ -552,8 +540,6 @@ Select the function from the available digital input range. All functions are de
 </table>
 </div>
 
-![](../../_img/p0155-02.png){width=701px}
-
 <span id="page-156"></span>
 
 <div class="pdf-table">
@@ -590,8 +576,6 @@ Select the function from the available digital input range. All functions are de
 <tr><td>[196]</td><td>Reset emcy mode</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0156-02.png){width=362px}
 
 ## 5-14 Terminal 32 Digital Input
 
@@ -718,8 +702,6 @@ A dangerous failure related to STO issues _alarm 72, Dangerous Failure_ .
 </table>
 </div>
 
-![](../../_img/p0158-08.png){width=701px}
-
 <span id="page-159"></span>
 
 Select the function from the available digital input range. All functions are described in <u>Table 23, Table 25, Table 27, and Table 29.</u>
@@ -766,8 +748,6 @@ Select the function from the available digital input range. All functions are de
 </table>
 </div>
 
-![](../../_img/p0159-03.png){width=701px}
-
 <span id="page-160"></span>
 
 <div class="pdf-table">
@@ -812,8 +792,6 @@ Select the function from the available digital input range. All functions are de
 <tr><td>[193]</td><td>Emergency setup bit 0</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0160-02.png){width=701px}
 
 <span id="page-161"></span>
 
@@ -895,8 +873,6 @@ The options for this parameter are the same as those listed for parameter 5-20 T
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../../_img/p0161-18.png){width=701px}
 
 <span id="page-162"></span>
 

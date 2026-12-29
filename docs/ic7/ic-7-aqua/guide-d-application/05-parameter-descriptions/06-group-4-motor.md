@@ -759,8 +759,6 @@ Set the motor saturated q-axis inductance. Overwritten by AMA.
 </table>
 </div>
 
-![](../_img/p0127-19.png){width=720px}
-
 <span id="page-128"></span>
 
 #### P 4.2.4.8 Lq Saturation Point
@@ -1281,8 +1279,6 @@ Select the input for the motor temperature sensor.
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0134-18.png){width=701px}
 
 <span id="page-135"></span>
 

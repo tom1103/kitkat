@@ -20,8 +20,6 @@ Shows the digital input I/O word. Each bit represents the status of a digital in
 </table>
 </div>
 
-![](../_img/p0321-22.png){width=720px}
-
 <span id="page-322"></span>
 
 **Table 45: I/O Digital Input Status Bits**
@@ -249,8 +247,6 @@ Select the trigger mode for the digital pulse input.
 </table>
 </div>
 
-![](../_img/p0324-20.png){width=701px}
-
 <span id="page-325"></span>
 
 <div class="pdf-table">
@@ -404,8 +400,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0326-18.png){width=701px}
-
 <span id="page-327"></span>
 
 #### P 9.4.3.7 T14 Pulse Min. Frequency
@@ -478,8 +472,6 @@ The following are the selections for the parameter.
 <tr><td>1</td><td>Inverted</td><td>The signal is logically inverted.</td></tr>
 </table>
 </div>
-
-![](../_img/p0327-18.png){width=720px}
 
 <span id="page-328"></span>
 
@@ -645,8 +637,6 @@ Select the mode for the terminal.
 </table>
 </div>
 
-![](../_img/p0329-19.png){width=720px}
-
 <span id="page-330"></span>
 
 <div class="pdf-table">
@@ -725,8 +715,6 @@ Select the reaction time for the debounce filter.
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0330-17.png){width=701px}
 
 <span id="page-331"></span>
 
@@ -951,8 +939,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0333-18.png){width=720px}
-
 <span id="page-334"></span>
 
 #### P 9.4.6.7 T17 Pulse Min. Frequency
@@ -1107,8 +1093,6 @@ Set the frequency representing 0% of the signal.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0335-18.png){width=720px}
 
 <span id="page-336"></span>
 
@@ -1424,8 +1408,6 @@ Select which type of temperature sensor is connected to the terminal.
 </table>
 </div>
 
-![](../_img/p0339-20.png){width=720px}
-
 <span id="page-340"></span>
 
 <div class="pdf-table">
@@ -1485,8 +1467,6 @@ Set the calibration offset for temperature input 34.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0340-11.png){width=701px}
 
 <span id="page-341"></span>
 

@@ -126,8 +126,6 @@ Shows the value of the speed reference before feeding it to the speed controller
 </table>
 </div>
 
-![](../../_img/p0227-20.png){width=720px}
-
 <span id="page-228"></span>
 
 ## P 5.8.1.11 Control Panel Speed Reference
@@ -265,8 +263,6 @@ Set the integration time of the speed controller.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0229-21.png){width=720px}
 
 <span id="page-230"></span>
 
@@ -424,8 +420,6 @@ Set the torque level below which the speed controller proportional gain is fully
 <tr><td><strong>Parameter Number:</strong></td><td>4077</td><td><strong>Unit:</strong></td><td>%</td></tr>
 </table>
 </div>
-
-![](../../_img/p0231-20.png){width=720px}
 
 <span id="page-232"></span>
 
@@ -1011,8 +1005,6 @@ Enable freeze initialization. If enabled, freeze reference is initialized to the
 </table>
 </div>
 
-![](../../_img/p0239-20.png){width=720px}
-
 <span id="page-240"></span>
 
 <div class="pdf-table">
@@ -1292,8 +1284,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0243-20.png){width=720px}
-
 <span id="page-244"></span>
 
 ## P 5.8.6.3.2 Ramp 2 Accel. Time
@@ -1539,8 +1529,6 @@ Set the ramp acceleration decrease time for S-ramp.
 </table>
 </div>
 
-![](../../_img/p0246-21.png){width=701px}
-
 <span id="page-247"></span>
 
 <div class="pdf-table">
@@ -1702,8 +1690,6 @@ Actual ramp time calculated in the anti-sway functionality.
 
 <span id="page-249"></span>
 
-iC7 Series Motion > Application Guide > Parameters
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><td><strong>Default Value:</strong></td><td>NA</td><td><strong>Parameter Type:</strong></td><td>Range (\* — \*)</td></tr>
@@ -1857,8 +1843,6 @@ Set the bypass hysteresis speed band, high limit.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0250-19.png){width=701px}
 
 <span id="page-251"></span>
 

@@ -21,9 +21,7 @@ Un dispositif externe est aussi contrôlé par le bit 11 du mot de contrôle et 
 
 Pour des raisons de sécurité, le variateur de fréquence arrête le moteur si le câble EtherCAT est rompu, le maître affiche une panne système ou le PLC est en mode d'arrêt.
 
-![](_img/p0042-12.png){width=218px}
-
-![](_img/p0042-13.png){width=79px}
+![](_img/p0042-12.png){width=300px}
 
 <span id="page-43"></span>
 

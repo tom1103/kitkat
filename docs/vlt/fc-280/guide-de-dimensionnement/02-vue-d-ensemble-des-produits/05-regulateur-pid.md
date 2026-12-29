@@ -70,10 +70,6 @@ Le Tableau 2.8 suppose que tous les autres paramètres et commutateurs conserven
 
 <span id="page-32"></span>
 
-## Vue d'ensemble des produits
-
-## VLT<sup>®</sup> Midi Drive FC 280
-
 |Activation de la commande de vitesse|Paramétre 1-00 Configu-<br>ration Mode|[1] Boucle fermée vit.|
 |---|---|---|
 |Sélection du principe de contrôle du moteur|Paramétre 1-01 Motor<br>Control Principle|[1] VVC<sup>+</sup>|
@@ -172,10 +168,6 @@ Il s'agit d'une commande inverse, ce qui signifie que lorsque la température mo
 
 <span id="page-36"></span>
 
-## Vue d'ensemble des produits
-
-## VLT<sup>®</sup> Midi Drive FC 280
-
 |**Fonction**|**Numéro de**|**Réglage**|
 |---|---|---|
 ||**paramètre**||
@@ -228,7 +220,7 @@ Après avoir configuré les réglages de base comme décrit dans le chapitre 2.5
 
 Pour ajuster les régulateurs PID du variateur de fréquence, Danfoss recommande la méthode de réglage de Ziegler Nichols.
 
-![](../_img/p0038-07.png){width=307px}
+![](../_img/p0038-07.png){width=312px}
 
 **AVIS!**
 

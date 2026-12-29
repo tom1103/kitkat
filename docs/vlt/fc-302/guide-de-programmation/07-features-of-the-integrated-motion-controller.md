@@ -221,8 +221,6 @@ _1) Different from [0] FC Profile. Options for bits 0–2, and 12–15 in parame
 
 <span id="page-805"></span>
 
-VLT® AutomationDrive FC 301/FC 302 > Programming Guide > Features of the Integrated Motion Controller
-
 **Table 92: Status Word -** (continued)
 
 <div class="pdf-table">

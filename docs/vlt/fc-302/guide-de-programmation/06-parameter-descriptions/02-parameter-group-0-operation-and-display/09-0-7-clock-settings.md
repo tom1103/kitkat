@@ -10,8 +10,6 @@
 </table>
 </div>
 
-![](../../_img/p0070-15.png){width=701px}
-
 <span id="page-71"></span>
 
 Sets the date and time of the internal clock. The format to be used is set in parameter 0-71 Date Format and parameter 0-72 Time Format. When using the VLT® Real-time Clock MCB 117 option, the time is synchronized at 15:00 every day.
@@ -88,8 +86,6 @@ Select how to handle daylight saving time/summer time. For manual setting of DST
 <tr><td>[2]</td><td>Manual</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0071-17.png){width=720px}
 
 <span id="page-72"></span>
 

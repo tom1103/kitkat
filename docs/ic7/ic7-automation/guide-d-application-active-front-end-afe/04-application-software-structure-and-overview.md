@@ -33,10 +33,6 @@ The following table provides information about the parameter groups.
 
 <span id="page-50"></span>
 
-![](_img/p0050-01.png){width=92px}
-
-#### Application Guide
-
 |Parameter Group<br>1<sup>st</sup>level|Parameter Group<br>2<sup>nd</sup>level|Parameter Group<br>1<sup>st</sup>level|Parameter Group<br>2<sup>nd</sup>level|Parameter Group<br>1<sup>st</sup>level|Parameter Group<br>2<sup>nd</sup>level|
 |---|---|---|---|---|---|
 |1. Monitoring|1.1 Basic<br>Monitoring|2. Parameters|2.1 Basic<br>Parameters|3. Maintenance &<br>Service|3.1 Software<br>Information|
@@ -55,5 +51,3 @@ The following table provides information about the parameter groups.
 ||* System specific<br>option board<br>monitoring|||||
 
 <span id="page-51"></span>
-
-![](_img/p0051-02.png){width=92px}

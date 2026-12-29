@@ -30,8 +30,6 @@ Indique la puissance moyenne dissipée dans la résistance de freinage, calculé
 </table>
 </div>
 
-![](../_img/p0105-21.png){width=701px}
-
 <span id="page-106"></span>
 
 #### P 3.1.3 Condensateur AHF connecté
@@ -45,8 +43,6 @@ Indique si le condensateur du filtre harmonique avancé (AHF) est connecté.
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
 </table>
 </div>
-
-![](../_img/p0106-05.png){width=362px}
 
 Voici les sélections pour le paramètre.
 

@@ -24,8 +24,6 @@ Utiliser ce paramètre pour saisir la temporisation du freinage en roue libre ap
 </table>
 </div>
 
-![](../../_img/p0175-17.png){width=720px}
-
 <span id="page-176"></span>
 
 #### P 5.11.3 Activation courant frein

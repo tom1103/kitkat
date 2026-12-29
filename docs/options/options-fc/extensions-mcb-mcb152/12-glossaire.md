@@ -1,4 +1,6 @@
-# Glossaire – VLT® Safety Option MCB 152
+# Glossaire
+
+<span id="page-73"></span>
 
 |**A**<br>**Avertissement**|Utilisé en dehors du contexte de consignes de sécurité, le terme « avertisse-<br>ment » signale un problème potentiel qui a été détecté par une fonction de<br>surveillance. Un avertissement n’est pas une erreur et ne cause pas de tran-<br>sition de l’état d’exploitation.|
 |---|---|

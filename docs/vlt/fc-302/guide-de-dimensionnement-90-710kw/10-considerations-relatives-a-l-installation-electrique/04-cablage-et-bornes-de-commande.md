@@ -51,7 +51,7 @@ Les connexions sont faites aux options concernées de la carte de commande. Voir
 
 **Illustration 10.5 Passage des câbles de la carte de commande pour E1h. Passage identique pour les boîtiers E2h et D1h-D8h.**
 
-![](../_img/p0153-05.png){width=280px}
+![](../_img/p0153-05.png){width=285px}
 
 ![](../_img/p0153-06.png){width=8px}
 

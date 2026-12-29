@@ -143,8 +143,6 @@ Frames FK03–FK12 and FB03–FB12 may be delivered with internal fuses and a di
 </table>
 </div>
 
-![](../_img/p0060-07.png){width=701px}
-
 <span id="page-61"></span>
 
 **Table 35: Recommended Maximum Fuses for UL Open Type Frames FA02–FA12 Installed in Cabinets (Voltage Range 3 x 380–480 V) -** (continued)

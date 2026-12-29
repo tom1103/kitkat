@@ -8,9 +8,7 @@
 
 <span id="page-66"></span>
 
-![](_img/p0066-01.png){width=683px}
-
-![](_img/p0066-02.png){width=378px}
+![](_img/p0066-01.png){width=689px}
 
 <span id="page-67"></span>
 
@@ -30,11 +28,9 @@
 
 <span id="page-70"></span>
 
-![](_img/p0070-01.png){width=9px}
+![](_img/p0070-01.png){width=650px}
 
 ### FA11/FA12
-
-![](_img/p0070-03.png){width=644px}
 
 <span id="page-71"></span>
 
@@ -42,15 +38,13 @@
 
 <span id="page-72"></span>
 
-![](_img/p0072-01.png){width=491px}
-
-![](_img/p0072-02.png){width=120px}
+![](_img/p0072-01.png){width=618px}
 
 ![](_img/p0072-03.png){width=9px}
 
 <span id="page-73"></span>
 
-![](_img/p0073-02.png){width=390px}
+![](_img/p0073-02.png){width=403px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -79,11 +73,9 @@
 
 <span id="page-76"></span>
 
-![](_img/p0076-01.png){width=547px}
+![](_img/p0076-01.png){width=650px}
 
 ## FK09–FK12, FB09–FB12
-
-![](_img/p0076-03.png){width=644px}
 
 <span id="page-77"></span>
 
@@ -137,9 +129,9 @@
 
 <span id="page-89"></span>
 
-![](_img/p0089-02.png){width=606px}
+![](_img/p0089-02.png){width=626px}
 
-![](_img/p0089-03.png){width=596px}
+![](_img/p0089-03.png){width=626px}
 
 <span id="page-90"></span>
 

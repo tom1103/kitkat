@@ -89,7 +89,7 @@ The EAC logo must be both on the product label and on the packaging label. All p
 
 ### 3.1.6 UkrSEPRO
 
-![](_img/p0015-02.png){width=49px}
+![](_img/p0015-02.png){width=56px}
 
 ##### 089
 

@@ -26,8 +26,6 @@ The iC7 Series offers the following 2 different control panel options. Refer to 
 
 <span id="page-25"></span>
 
-![](_img/p0025-02.png){width=92px}
-
 Control Panel 2.8 0PX20 has the following features:
 
 - 2.8” monochromatic user interface with a display resolution of 240 x 160 pixels.
@@ -54,8 +52,6 @@ Figure 12: Control Panel elements.
 
 <span id="page-26"></span>
 
-![](_img/p0026-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Legend</strong></th><th><strong>Name of Element</strong></th><th><strong>Description</strong></th></tr>
@@ -70,10 +66,6 @@ Figure 12: Control Panel elements.
 </div>
 
 <span id="page-27"></span>
-
-![](_img/p0027-01.png){width=92px}
-
-### Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -114,8 +106,6 @@ Figure 13: Control Panel display on startup.
 When the converter is started, it takes 25–30 s for the converter to be in ready state and for the control panel display to change to the Home screen (default).
 
 <span id="page-28"></span>
-
-![](_img/p0028-02.png){width=92px}
 
 #### 3.2.3.2 Understanding Readout Screens
 
@@ -159,17 +149,13 @@ This chapter outlines an example procedure for changing or customizing the conte
 
 1. To start the screen content editing mode, press [OK] for a minimum of 5 seconds. The screen changes as shown in the following image.
 
-![](_img/p0028-13.png){width=604px}
+![](_img/p0028-13.png){width=610px}
 
 Figure 15: Typical Readout Screen
 
 2. Remove an existing readout by pressing the up-arrow button on the control panel and navigating to the Remove readout button (-) on the UI and pressing it.
 
 <span id="page-29"></span>
-
-![](_img/p0029-01.png){width=92px}
-
-### Application Guide
 
 ![](_img/p0029-03.png){width=258px}
 
@@ -208,10 +194,6 @@ When in Readout Screen 1 or Readout Screen 2, it is possible to adjust the backl
 To adjust the display backlight and contrast settings, press the [Info] button and any of the arrow buttons of the control panel. The settings are shown on the screen:
 
 <span id="page-30"></span>
-
-![](_img/p0030-01.png){width=92px}
-
-### Application Guide
 
 ![](_img/p0030-03.png){width=218px}
 
@@ -252,10 +234,6 @@ To navigate through and within the different parameter groups, use the navigatio
 - To navigate to a higher level in the parameter/parameter group screens press the Back button, and to navigate to a lower level press the OK button.
 
 <span id="page-31"></span>
-
-![](_img/p0031-01.png){width=92px}
-
-### Application Guide
 
 ![](_img/p0031-03.png){width=219px}
 
@@ -298,8 +276,6 @@ The example parameter in this procedure is **P2.1.1 Grid Nominal Frequency** .
 2. To go to the values before or after the decimals, use the left and right arrow buttons. A black highlight on the digit indicates the location where the cursor is active.
 
 <span id="page-32"></span>
-
-![](_img/p0032-02.png){width=92px}
 
 3. To increase or decrease the value, press the up and down arrow buttons. 4. Confirm the changes by pressing [OK].
 
@@ -345,8 +321,6 @@ The following table lists shortcuts in navigating in the control panel.
 </div>
 
 <span id="page-33"></span>
-
-![](_img/p0033-02.png){width=92px}
 
 ## 3.3 MyDrive® Insight
 
@@ -394,9 +368,7 @@ As a prerequisite, ensure that MyDrive® Insight is installed on the device (PC 
 
 <span id="page-34"></span>
 
-![](_img/p0034-02.png){width=92px}
-
-![](_img/p0034-03.png){width=568px}
+![](_img/p0034-03.png){width=580px}
 
 Figure 26: Connection between PC and power converter.
 
@@ -412,8 +384,6 @@ Figure 27: Confirm connection in MyDrive® Insight.
 
 <span id="page-35"></span>
 
-![](_img/p0035-02.png){width=92px}
-
 ![](_img/p0035-03.png){width=641px}
 
 ![](_img/p0035-04.png){width=248px}
@@ -423,10 +393,6 @@ Figure 27: Confirm connection in MyDrive® Insight.
 4. Select the required interaction for the converter. In this example, the Device Info (About this device) screen is shown.
 
 <span id="page-36"></span>
-
-![](_img/p0036-01.png){width=92px}
-
-### Application Guide
 
 ![](_img/p0036-03.png){width=640px}
 
@@ -452,10 +418,6 @@ The following is an overview of the Parameters (Live) screen in MyDrive® Insigh
 
 <span id="page-37"></span>
 
-![](_img/p0037-01.png){width=92px}
-
-### Application Guide
-
 ![](_img/p0037-03.png){width=640px}
 
 Figure 31: Parameters in the Live view in MyDrive® Insight.
@@ -477,7 +439,7 @@ Figure 31: Parameters in the Live view in MyDrive® Insight.
 
 In the following figure, navigating to parameter subgroup 2.2.2 DC-Link Voltage Reference is shown as an example.
 
-![](_img/p0037-08.png){width=643px}
+![](_img/p0037-08.png){width=648px}
 
 Figure 32: Parameter group navigation in MyDrive® Insight.
 
@@ -486,8 +448,6 @@ Figure 32: Parameter group navigation in MyDrive® Insight.
 2. Click the parameter subgroup (2).
 
 <span id="page-38"></span>
-
-![](_img/p0038-02.png){width=92px}
 
 3. Repeat step 2, until the right level of parameter subgroup (3) is reached to find the specific parameters (4).
 
@@ -510,8 +470,6 @@ When in a specific parameter group, all parameters related to the parameter grou
 In the following picture, parameter group 4 Motor is shown as an example.
 
 <span id="page-39"></span>
-
-![](_img/p0039-02.png){width=92px}
 
 ![](_img/p0039-03.png){width=650px}
 
@@ -544,9 +502,7 @@ To operate the converter using PC control, click the Control Panel button in MyD
 
 <span id="page-40"></span>
 
-![](_img/p0040-02.png){width=92px}
-
-![](_img/p0040-03.png){width=594px}
+![](_img/p0040-03.png){width=639px}
 
 Figure 35: Operating the converter with MyDrive® Insight.
 
@@ -572,11 +528,7 @@ The datalogger in MyDrive® Insight enables the monitoring of signals and relate
 
 <span id="page-41"></span>
 
-![](_img/p0041-01.png){width=92px}
-
-### Application Guide
-
-![](_img/p0041-03.png){width=36px}
+![](_img/p0041-03.png){width=203px}
 
 Figure 36: Navigation to the Datalogger in MyDrive® Insight.
 
@@ -612,8 +564,6 @@ To configure the datalogger, the following are the 2 main steps:
 
 <span id="page-42"></span>
 
-![](_img/p0042-02.png){width=92px}
-
 ## Procedure:
 
 ## 1. Open Datalogger.
@@ -639,10 +589,6 @@ Figure 38: Datalogger settings.
 </div>
 
 <span id="page-43"></span>
-
-![](_img/p0043-01.png){width=92px}
-
-### Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -672,10 +618,6 @@ Figure 38: Datalogger settings.
 
 <span id="page-44"></span>
 
-![](_img/p0044-01.png){width=92px}
-
-### Application Guide
-
 After the signal selection and the datalogger settings, the datalogger is ready to record the logs. To view a recorded datalog file, click either one of the icons shown in the figure. The file can be selected from the Captures tab or from the selected file system.
 
 ![](_img/p0044-04.png){width=624px}
@@ -688,7 +630,7 @@ The Backup feature in MyDrive® Insight allows to store the parameter settings o
 
 To use the microSD card as a storage device, the microSD card must be inserted in the slot on the interface module located behind the control panel, as shown in the following image.
 
-![](_img/p0044-09.png){width=50px}
+![](_img/p0044-09.png){width=332px}
 
 Figure 40: MicroSD card slot.
 
@@ -711,8 +653,6 @@ Following are the types of microSD card supported by the interface module, which
 **NOTICE**
 
 <span id="page-45"></span>
-
-![](_img/p0045-02.png){width=92px}
 
 SDHC cards are recommended, as they are delivered preformatted to FAT32.
 
@@ -744,8 +684,6 @@ Figure 41: Backup icon.
 
 <span id="page-46"></span>
 
-![](_img/p0046-02.png){width=92px}
-
 ![](_img/p0046-03.png){width=163px}
 
 Figure 42: Backup file.
@@ -764,8 +702,6 @@ Figure 43: Restore data icon.
 
 <span id="page-47"></span>
 
-![](_img/p0047-02.png){width=92px}
-
 ![](_img/p0047-03.png){width=330px}
 
 Figure 44: Source of data to be restored.
@@ -782,8 +718,6 @@ Figure 45: Backup file selection.
 
 <span id="page-48"></span>
 
-![](_img/p0048-02.png){width=92px}
-
 It is possible to exclude Ethernet port settings when restoring data.
 
 ![](_img/p0048-04.png){width=292px}
@@ -799,5 +733,3 @@ Figure 47: Restore confirmation.
  On successful restore of data, a message is showed.
 
 <span id="page-49"></span>
-
-![](_img/p0049-02.png){width=92px}

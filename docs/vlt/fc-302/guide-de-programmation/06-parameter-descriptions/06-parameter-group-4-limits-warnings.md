@@ -174,8 +174,6 @@ Select an analog input for scaling the settings in parameter 4-16 Torque Limit M
 </table>
 </div>
 
-![](../_img/p0178-18.png){width=701px}
-
 <span id="page-179"></span>
 
 <div class="pdf-table">
@@ -293,8 +291,6 @@ Select the input that scales the value in parameter 4-82 Power Limit Motor Mode 
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0180-13.png){width=701px}
 
 <span id="page-181"></span>
 

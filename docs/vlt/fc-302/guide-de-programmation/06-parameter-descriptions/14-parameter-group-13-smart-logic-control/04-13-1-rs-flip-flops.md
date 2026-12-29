@@ -86,8 +86,6 @@ The 2 operators can be selected from a long list. As a special case, the same di
 </table>
 </div>
 
-![](../../_img/p0433-05.png){width=720px}
-
 <span id="page-434"></span>
 
 <div class="pdf-table">
@@ -204,8 +202,6 @@ The 2 operators can be selected from a long list. As a special case, the same di
 </table>
 </div>
 
-![](../../_img/p0436-02.png){width=701px}
-
 <span id="page-437"></span>
 
 |**Option**|**Name**|**Description**|
@@ -255,8 +251,6 @@ The 2 operators can be selected from a long list. As a special case, the same di
 <tr><td>[24]</td><td>Comparator 2</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0437-03.png){width=720px}
 
 <span id="page-438"></span>
 
@@ -367,8 +361,6 @@ NOTE: This option is only available with software version 48.2X and newer. Homin
 <tr><td>[242]</td><td>SL digital output C</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0440-02.png){width=701px}
 
 <span id="page-441"></span>
 

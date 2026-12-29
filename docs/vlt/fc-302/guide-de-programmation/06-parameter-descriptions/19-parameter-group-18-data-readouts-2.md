@@ -655,8 +655,6 @@ View the actual switching frequency value. The value may differ from the value s
 </table>
 </div>
 
-![](../_img/p0593-19.png){width=720px}
-
 <span id="page-594"></span>
 
 <div class="pdf-table">
@@ -872,8 +870,6 @@ View the DC voltage measurement from the rectifier module.
 <tr><td>[1]</td><td>Inrush2</td></tr>
 </table>
 </div>
-
-![](../_img/p0596-14.png){width=701px}
 
 <span id="page-597"></span>
 

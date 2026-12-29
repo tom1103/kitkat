@@ -39,10 +39,6 @@
 
 <span id="page-68"></span>
 
-![](_img/p0068-02.png){width=68px}
-
-### Spécifications
-
 ## 10.4 Autres spécifications
 
 ### 10.4.1 Dimensions des câbles de connecteur
@@ -92,12 +88,6 @@ Les données caractéristiques de sécurité sont valides pour toutes les foncti
 
 <span id="page-69"></span>
 
-![](_img/p0069-01.png){width=68px}
-
-### Guide d'installation
-
-### Spécifications
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Nom de la norme</strong></th><th><strong>Numéro/description</strong></th></tr>
@@ -138,5 +128,3 @@ Les données figurant dans le Tableau 28 sont uniquement valides pour le VLT® S
 </div>
 
 <span id="page-70"></span>
-
-![](_img/p0070-03.png){width=68px}

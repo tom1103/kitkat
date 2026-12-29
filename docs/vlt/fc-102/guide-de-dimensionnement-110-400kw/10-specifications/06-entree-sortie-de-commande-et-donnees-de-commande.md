@@ -37,7 +37,7 @@ Les entrées analogiques sont isolées galvaniquement de la tension d’alimenta
 
 <span id="page-115"></span>
 
-![](../_img/p0115-03.png){width=302px}
+![](../_img/p0115-03.png){width=307px}
 
 **Illustration 10.1 Isolation PELV**
 

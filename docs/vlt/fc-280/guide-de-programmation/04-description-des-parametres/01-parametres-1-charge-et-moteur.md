@@ -8,8 +8,6 @@
 
 <span id="page-38"></span>
 
-## Description des paramètres
-
 ![](../_img/p0038-03.png){width=658px}
 
 <span id="page-39"></span>

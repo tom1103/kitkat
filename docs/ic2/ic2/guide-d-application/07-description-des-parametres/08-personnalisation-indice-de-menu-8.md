@@ -73,8 +73,6 @@ Voici les sélections disponibles pour le paramètre.
 </table>
 </div>
 
-![](../_img/p0198-04.png){width=701px}
-
 <span id="page-199"></span>
 
 <div class="pdf-table">
@@ -244,8 +242,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../_img/p0201-13.png){width=720px}
-
 <span id="page-202"></span>
 
 <div class="pdf-table">
@@ -298,8 +294,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../_img/p0202-07.png){width=701px}
-
 <span id="page-203"></span>
 
 <div class="pdf-table">
@@ -341,8 +335,6 @@ Voici les sélections pour le paramètre.
 <tr><td>71</td><td>Temporisation 4</td><td>Utiliser le résultat de la temporisation 4 dans la règle logique.</td></tr>
 </table>
 </div>
-
-![](../_img/p0203-02.png){width=720px}
 
 <span id="page-204"></span>
 
@@ -507,8 +499,6 @@ Sélectionner la première entrée booléenne (TRUE ou FALSE) pour la règle log
 </table>
 </div>
 
-![](../_img/p0206-18.png){width=701px}
-
 <span id="page-207"></span>
 
 ##### Voici les sélections pour le paramètre.
@@ -551,8 +541,6 @@ Sélectionner la première entrée booléenne (TRUE ou FALSE) pour la règle log
 <tr><td>50</td><td>Comparator 4</td><td>Utiliser le résultat du comparateur 4 dans la règle logique.</td></tr>
 </table>
 </div>
-
-![](../_img/p0207-03.png){width=720px}
 
 <span id="page-208"></span>
 
@@ -649,8 +637,6 @@ Sélectionner la deuxième entrée booléenne (TRUE ou FALSE) pour la règle log
 </table>
 </div>
 
-![](../_img/p0209-04.png){width=720px}
-
 <span id="page-210"></span>
 
 <div class="pdf-table">
@@ -740,8 +726,6 @@ Sélectionner la troisième entrée booléenne (TRUE ou FALSE) pour la règle lo
 <tr><td>21</td><td>Défaut (alarme verrouillée)</td><td>Un défaut alarme verrouillée est actif.</td></tr>
 </table>
 </div>
-
-![](../_img/p0211-05.png){width=720px}
 
 <span id="page-212"></span>
 
@@ -887,8 +871,6 @@ Voici les sélections pour le paramètre.
 <tr><td>17</td><td>Réf. prédéf. 7</td><td>Sélectionne la référence prédéfinie 7.</td></tr>
 </table>
 </div>
-
-![](../_img/p0214-07.png){width=701px}
 
 <span id="page-215"></span>
 

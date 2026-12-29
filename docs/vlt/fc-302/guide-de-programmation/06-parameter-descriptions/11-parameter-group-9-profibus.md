@@ -50,8 +50,6 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 </table>
 </div>
 
-![](../_img/p0347-16.png){width=720px}
-
 <span id="page-348"></span>
 
 <div class="pdf-table">
@@ -129,8 +127,6 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 </table>
 </div>
 
-![](../_img/p0349-02.png){width=720px}
-
 <span id="page-350"></span>
 
 |**Option**|**Name**|**Description**|
@@ -181,8 +177,6 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 </table>
 </div>
 
-![](../_img/p0350-08.png){width=701px}
-
 <span id="page-351"></span>
 
 <div class="pdf-table">
@@ -225,8 +219,6 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 <tr><td>[1650]</td><td>External reference</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0351-02.png){width=720px}
 
 <span id="page-352"></span>
 
@@ -306,8 +298,6 @@ Select the parameters to be assigned to PCD 3–10 of the telegrams. The number 
 <tr><td>[1846]</td><td>X49 digital output [bin]</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0353-02.png){width=720px}
 
 <span id="page-354"></span>
 
@@ -422,8 +412,6 @@ This parameter contains a list of signals available for selection in parameter 9
 </table>
 </div>
 
-![](../_img/p0355-09.png){width=720px}
-
 <span id="page-356"></span>
 
 <div class="pdf-table">
@@ -511,8 +499,6 @@ This parameter contains a list of signals available for selection in parameter 9
 <tr><td>[1612]</td><td>Motor voltage</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0357-02.png){width=720px}
 
 <span id="page-358"></span>
 
@@ -632,8 +618,6 @@ This parameter contains a list of signals available for selection in parameter 9
 </table>
 </div>
 
-![](../_img/p0360-02.png){width=701px}
-
 <span id="page-361"></span>
 
 <div class="pdf-table">
@@ -671,8 +655,6 @@ This parameter contains a list of signals available for selection in parameter 9
 <tr><td>[3311]</td><td>Sync factor slave</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0361-02.png){width=720px}
 
 <span id="page-362"></span>
 
@@ -1096,8 +1078,6 @@ NOTE: Resets the VLT® PROFIBUS DP-V1 MCA 101 option only.
 </table>
 </div>
 
-![](../_img/p0368-13.png){width=701px}
-
 <span id="page-369"></span>
 
 <div class="pdf-table">
@@ -1177,8 +1157,6 @@ This parameter shows a list of all the defined drive parameters available for PR
 <tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](../_img/p0369-20.png){width=720px}
 
 <span id="page-370"></span>
 

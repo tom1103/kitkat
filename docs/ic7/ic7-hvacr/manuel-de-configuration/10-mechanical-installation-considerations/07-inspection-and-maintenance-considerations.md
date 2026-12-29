@@ -34,8 +34,6 @@ In general, Danfoss recommends the following inspections and maintenance actions
 
 <span id="page-146"></span>
 
-iC7-HVACR Frequency Converters > Design Guide > Mechanical Installation Considerations
-
 - Checking the condition and operational status of all cooling fans. With the power off, the fan axis should feel tight, and when spinning the fan with a finger, the rotation should be almost silent and not have abnormal rotation resistance. When in RUN mode, fan vibration, excessive or strange noise is a sign of the bearings wearing, and the fan must be replaced.
 
 Example: DrivePro® Preventive Maintenance schedule for drives >30 kW at 400 V and above in normal operating conditions

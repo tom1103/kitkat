@@ -40,8 +40,6 @@ Au bout d’un an d’exploitation, le variateur affiche un message indiquant qu
 
 <span id="page-55"></span>
 
-![](_img/p0055-03.png){width=68px}
-
 ## 9.2 Réparations et dépannage
 
 ## A V E R T I S S E M E N T
@@ -90,8 +88,6 @@ Si l’option de sécurité retirée est installée dans un autre variateur, le 
 
 <span id="page-56"></span>
 
-![](_img/p0056-03.png){width=68px}
-
 ### 9.2.2 Remplacement de l’option de sécurité (FC 302 uniquement)
 
 ## A V E R T I S S E M E N T
@@ -135,8 +131,6 @@ Si l’option de sécurité est remplacée par un modèle différent d’option 
 Après avoir sélectionné l’un des ensembles de paramètres, régler ce dernier sur l’option de sécurité. Au cours de ce processus, l’option de sécurité enregistre une somme de contrôle avec l’ensemble de paramètres, ce qui permet d’identifier les paramètres d’option de sécurité en double. Les messages du LCP guident la procédure de transfert des paramètres.
 
 <span id="page-57"></span>
-
-![](_img/p0057-03.png){width=68px}
 
 #### 9.2.3.1 Transfert de paramètres
 
@@ -200,10 +194,6 @@ Le VLT® Safety OptionMCB 152 fait la distinction entre les types d’erreurs su
 
 <span id="page-58"></span>
 
-![](_img/p0058-02.png){width=68px}
-
-### Guide d'installation
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Type d’erreur</strong></th><th><strong>Description</strong></th><th><strong>Effet sur le système</strong></th><th><strong>Condition de réinitialisation</strong></th></tr>
@@ -229,10 +219,6 @@ Le VLT® Safety OptionMCB 152 fait la distinction entre les types d’erreurs su
 
 <span id="page-59"></span>
 
-![](_img/p0059-02.png){width=68px}
-
-### Guide d'installation
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>N° d’er-reur</strong></th><th><strong>Descrip-tion</strong></th><th></th><th></th><th colspan="3"><strong>Indications LED</strong></th></tr>
@@ -254,12 +240,6 @@ Le VLT® Safety OptionMCB 152 fait la distinction entre les types d’erreurs su
 </div>
 
 <span id="page-60"></span>
-
-![](_img/p0060-01.png){width=68px}
-
-### Guide d'installation
-
-### Maintenance, diagnostic et dépannage
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -283,10 +263,6 @@ Le VLT® Safety OptionMCB 152 fait la distinction entre les types d’erreurs su
 </div>
 
 <span id="page-61"></span>
-
-![](_img/p0061-02.png){width=68px}
-
-### Guide d'installation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -312,12 +288,6 @@ Le VLT® Safety OptionMCB 152 fait la distinction entre les types d’erreurs su
 
 <span id="page-62"></span>
 
-![](_img/p0062-01.png){width=68px}
-
-### Guide d'installation
-
-### Maintenance, diagnostic et dépannage
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>N° d’er-reur</strong></th><th><strong>Descrip-tion</strong></th><th></th><th></th><th colspan="3"><strong>Indications LED</strong></th></tr>
@@ -341,10 +311,6 @@ Le VLT® Safety OptionMCB 152 fait la distinction entre les types d’erreurs su
 
 <span id="page-63"></span>
 
-![](_img/p0063-02.png){width=68px}
-
-### Guide d'installation
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>N° d’er-reur</strong></th><th><strong>Descrip-tion</strong></th><th></th><th></th><th colspan="4"><strong>Indications LED</strong></th></tr>
@@ -364,10 +330,6 @@ Le VLT® Safety OptionMCB 152 fait la distinction entre les types d’erreurs su
 </div>
 
 <span id="page-64"></span>
-
-![](_img/p0064-02.png){width=68px}
-
-### Guide d'installation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -415,10 +377,6 @@ Les paramètres compris entre le paramètre 0-23 Affich. ligne 2 grand et le par
 
 <span id="page-65"></span>
 
-![](_img/p0065-02.png){width=68px}
-
-### Guide d'installation
-
 ### 9.4.1 Messages d’état du LCP
 
 Cette section décrit les messages d’état du LCP associés au VLT® Safety OptionMCB 152. L’ensemble de messages diffère en fonction de l’activation ou non d’un bus de terrain de sécurité. Les messages, qui sont affichés quel que soit l’état du bus de terrain de sécurité, sont indiqués dans le Tableau 23.Les messages, qui sont uniquement affichés lorsque le bus de terrain de sécurité est désactivé, sont indiqués dans le Tableau 24.
@@ -439,10 +397,6 @@ Cette section décrit les messages d’état du LCP associés au VLT® Safety Op
 
 <span id="page-66"></span>
 
-![](_img/p0066-02.png){width=68px}
-
-### Guide d'installation
-
 **Tableau 24: Messages du LCP, Bus de terrain de sécurité désactivé**
 
 ![](_img/p0066-05.png){width=663px}
@@ -452,5 +406,3 @@ Cette section décrit les messages d’état du LCP associés au VLT® Safety Op
 Lorsque l’option de sécurité indique une erreur ou un avertissement, le LCP affiche l’avertissement Safe Option Failure [W252] si l’avertissement n’est pas remplacé par une alarme prioritaire. Comme solution possible, vérifier la connexion entre la borne S12 de l’option de sécurité et la borne 37 de la carte de commande.
 
 <span id="page-67"></span>
-
-![](_img/p0067-03.png){width=68px}

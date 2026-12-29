@@ -4,8 +4,6 @@
 
 <span id="page-111"></span>
 
-## Guide de programmation
-
 ![](../_img/p0111-03.png){width=321px}
 
 <span id="page-112"></span>

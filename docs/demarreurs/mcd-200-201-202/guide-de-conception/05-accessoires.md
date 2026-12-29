@@ -30,9 +30,7 @@ Référence de commande : 175G9004
 
 Les accessoires sont intégrés aux démarreurs MCD 200 au moyen d’un module enfichable, comme illustré ci-dessous.
 
-![](_img/p0021-17.png){width=259px}
-
-![](_img/p0021-18.png){width=283px}
+![](_img/p0021-17.png){width=306px}
 
 <u>L’alimentation de commande et</u>
 
@@ -102,5 +100,3 @@ Le logiciel PC pour MCD de Danfoss peut être utilisé avec les MCD 201, MCD 202
 En outre, chaque démarreur progressif MCD 200 connecté au réseau doit être muni d’un module Modbus (175G9000) ou d’un clavier afficheur à distance (175G9004). Voir le Manuel d’utilisation du logiciel PC pour des détails complémentaires.
 
 <span id="page-23"></span>
-
-## Manuel de configuration MCD 200

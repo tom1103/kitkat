@@ -83,8 +83,6 @@ Shows a status indication for the encoder connected to channel 1.
 </table>
 </div>
 
-![](../_img/p0056-16.png){width=701px}
-
 <span id="page-57"></span>
 
 <div class="pdf-table">
@@ -283,8 +281,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0059-18.png){width=720px}
-
 <span id="page-60"></span>
 
 <div class="pdf-table">
@@ -351,8 +347,6 @@ The following are the selections for the parameter.
 <tr><td>1</td><td>Linear</td><td>Linear encoder.</td></tr>
 </table>
 </div>
-
-![](../_img/p0060-12.png){width=701px}
 
 <span id="page-61"></span>
 
@@ -427,8 +421,6 @@ The following are the selections for the parameter.
 <tr><td>1</td><td>Linear</td><td>Linear encoder.</td></tr>
 </table>
 </div>
-
-![](../_img/p0061-16.png){width=720px}
 
 <span id="page-62"></span>
 
@@ -512,8 +504,6 @@ Moving average filter for the incremental output modes. Increase for smoother sp
 <tr><td><strong>Parameter Number:</strong></td><td>4097</td><td><strong>Unit:</strong></td><td>ms</td></tr>
 </table>
 </div>
-
-![](../_img/p0062-21.png){width=701px}
 
 <span id="page-63"></span>
 
@@ -642,8 +632,6 @@ The following are the selections for the parameter.
 <tr><td>28</td><td>192 kHz</td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0064-07.png){width=701px}
 
 <span id="page-65"></span>
 
@@ -808,8 +796,6 @@ Set the measurement range for the linear encoder.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0066-20.png){width=701px}
 
 <span id="page-67"></span>
 

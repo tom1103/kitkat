@@ -64,8 +64,6 @@ Define the password for access to the Quick Menu via the [ _Quick Menu_ ] key. I
 </table>
 </div>
 
-![](../../_img/p0069-13.png){width=720px}
-
 <span id="page-70"></span>
 
 If parameter 0-61 Access to Main Menu w/o Password is set to [0] Full access, this parameter is ignored.

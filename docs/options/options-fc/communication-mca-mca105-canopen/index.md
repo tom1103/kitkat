@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=159px}
-
 ### Installation Guide VLT<sup>®</sup> CANopen MCA 105 VLT<sup>®</sup> AutomationDrive FC 301/302
 
 ![](_img/p0001-03.png){width=794px}

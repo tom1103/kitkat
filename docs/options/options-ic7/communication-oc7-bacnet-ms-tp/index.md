@@ -14,15 +14,11 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=139px}
-
 ### iC7 Series BACnet MS/TP
 
 BACnet MSTP OS7BN
 
-![](_img/p0001-04.png){width=99px}
-
-![](_img/p0001-05.png){width=41px}
+![](_img/p0001-05.png){width=158px}
 
 <span id="page-2"></span>
 

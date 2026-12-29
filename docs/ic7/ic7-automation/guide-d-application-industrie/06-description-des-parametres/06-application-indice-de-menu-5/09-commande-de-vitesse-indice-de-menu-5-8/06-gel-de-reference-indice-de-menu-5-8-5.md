@@ -61,8 +61,6 @@ Configurer le temps de rampe pour augmenter/diminuer la référence lorsque le g
 
 <span id="page-198"></span>
 
-### Description des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><td><strong>Valeur par défaut :</strong></td><td>10</td><td><strong>Type de paramètre :</strong></td><td>Plage (0 à 1000)</td></tr>
@@ -106,8 +104,6 @@ Active l’initialisation du gel de référence. Si cette option est activée, l
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../../_img/p0198-12.png){width=362px}
 
 Voici les sélections pour le paramètre.
 

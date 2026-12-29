@@ -362,11 +362,7 @@ Le contrôleur logique avancé (SLC) est une séquence d’actions définies par
 
 La condition d’un événement peut être un état particulier ou le fait qu’une sortie provenant d’une règle logique ou d’un opérande comparateur devienne VRAI. Cela entraîne une action associée comme indiqué sur l’Illustration 5.3.
 
-![](_img/p0024-09.png){width=301px}
-
-![](_img/p0024-10.png){width=122px}
-
-![](_img/p0024-11.png){width=58px}
+![](_img/p0024-09.png){width=308px}
 
 [0] est rempli (atteint la valeur VRAI), l’action [0] est exécutée. Après l’exécution de la 1<sup>re</sup> action, les conditions de l’événement suivant sont évaluées. Si l’événement est évalué comme étant vrai, l’action correspondante est alors exécutée. Un seul événement est évalué à chaque fois. Si un événement est évalué comme étant FAUX, rien ne se passe dans le SLC pendant l’intervalle de balayage en cours et aucun autre événement n’est évalué. Lorsque le SLC démarre, il évalue uniquement l’événement [0] à chaque intervalle de balayage. Ce n’est que lorsque l’événement [0] est évalué comme étant vrai que le SLC exécute l’action [0] et commence l’évaluation de l’événement suivant. Il est possible de programmer de 1 à 20 événements et actions.
 
@@ -508,7 +504,7 @@ Pour s'assurer qu'il y a un maintien dans le moteur et vérifier qu'il est mont�
 
 Lorsque le couple atteint la valeur définie au paramétre 2-26 Réf. couple, le frein se déclenche. La valeur réglée au paramétre 2-25 Tps déclchment frein détermine le retard avant que la charge ne soit déclenchée. Pour réagir aussi rapidement que possible sur l'étape de charge qui suit le déclenchement du frein, le régulateur PID de vitesse peut être amplifié pour augmenter le gain proportionnel.
 
-![](_img/p0028-05.png){width=637px}
+![](_img/p0028-05.png){width=643px}
 
 **Illustration 5.8 Séquence de déclenchement du frein pour la commande de frein mécanique pour levage**
 
@@ -624,9 +620,9 @@ Une gaine de canal de ventilation arrière fait passer de l’air de refroidisse
 
 **Illustration 5.12 Configuration de circulation d'air standard pour E1h/E2h (gauche) et E3h/E4h (droite)**
 
-![](_img/p0032-07.png){width=163px}
+![](_img/p0032-07.png){width=169px}
 
-![](_img/p0032-08.png){width=275px}
+![](_img/p0032-08.png){width=289px}
 
 **Illustration 5.13 Configuration de circulation d'air par l'arrière en option pour E1h/E2h (gauche) et E3h/E4h (droite)**
 

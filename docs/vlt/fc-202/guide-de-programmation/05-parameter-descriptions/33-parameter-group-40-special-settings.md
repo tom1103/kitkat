@@ -520,8 +520,6 @@ This parameter shows the IP address found on the DHCPv6 server.
 </table>
 </div>
 
-![](../_img/p0636-17.png){width=362px}
-
 Select the profile to publish data on the selected IoT protocol.
 
 <div class="pdf-table">
@@ -581,8 +579,6 @@ Use this parameter for setting the protocol used for network port access control
 <tr><td>[1]</td><td>Enable EAP-TLS</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0637-12.png){width=362px}
 
 ### 40-99 Protocol Status Word
 

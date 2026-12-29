@@ -49,8 +49,6 @@ L’état de la pression est basé sur des niveaux de seuil individuels qui sont
 </table>
 </div>
 
-![](../_img/p0594-11.png){width=701px}
-
 <span id="page-595"></span>
 
 <div class="pdf-table">
@@ -219,8 +217,6 @@ Les capteurs de pression peuvent être configurés pour l’affichage. La foncti
 </table>
 </div>
 
-![](../_img/p0597-15.png){width=720px}
-
 <span id="page-598"></span>
 
 Il s’agit d’un paramètre de tableau avec quatre éléments, un pour chaque capteur.
@@ -285,8 +281,6 @@ Utiliser le paramètre pour sélectionner le signal d’entrée pour les entrée
 <tr><td>[8]</td><td>Entrée ANA X30/12</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0598-16.png){width=701px}
 
 <span id="page-599"></span>
 
@@ -460,8 +454,6 @@ Il s’agit du SPF réel en Wh pour déplacer 1 m<sup>3</sup> d’air. Cette val
 <tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0601-17.png){width=720px}
 
 <span id="page-602"></span>
 
@@ -713,8 +705,6 @@ Affichage de la date de réinitialisation de l’accumulation d’énergie. La d
 <tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>74</td></tr>
 </table>
 </div>
-
-![](../_img/p0605-13.png){width=720px}
 
 <span id="page-606"></span>
 

@@ -326,8 +326,6 @@ NOTE: A valid model code can only be created by using the product configurators,
 
 <span id="page-27"></span>
 
-iC7 Series Air-cooled System Modules > Design Guide > Overview of the iC7 Series Air-cooled System Modules
-
 **Table 8: Options for the System Modules -** (continued)
 
 <div class="pdf-table">

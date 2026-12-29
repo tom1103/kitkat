@@ -92,8 +92,6 @@ Indicates if a valve fault has been detected.
 </table>
 </div>
 
-![](../../_img/p0274-19.png){width=701px}
-
 <span id="page-275"></span>
 
 <div class="pdf-table">

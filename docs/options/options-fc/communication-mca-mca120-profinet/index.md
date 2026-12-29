@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=139px}
-
 ### VLT® PROFINET MCA 120
 
 VLT® FC Series FC 102, FC 103, FC 202, FC 301/FC 302, FCD 302

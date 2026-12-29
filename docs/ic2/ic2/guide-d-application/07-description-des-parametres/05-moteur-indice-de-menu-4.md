@@ -490,8 +490,6 @@ Saisir la magnétisation minimale autorisée pour le mode d’optimisation autom
 </table>
 </div>
 
-![](../_img/p0127-19.png){width=720px}
-
 <span id="page-128"></span>
 
 <div class="pdf-table">

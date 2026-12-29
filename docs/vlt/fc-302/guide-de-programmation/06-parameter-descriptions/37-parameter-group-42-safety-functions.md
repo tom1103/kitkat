@@ -102,8 +102,6 @@ Encoder or proximity switch resolution of the encoder connected to the MCB 150 T
 </table>
 </div>
 
-![](../_img/p0717-13.png){width=720px}
-
 <span id="page-718"></span>
 
 NOTE: Only use this parameter when the drive is gear-mounted.
@@ -179,8 +177,6 @@ Enter the maximum allowed difference between the speed measured by the encoder a
 <tr><td><strong>Setup:</strong></td><td>1 setup</td><td><strong>Conversion index:</strong></td><td>74</td></tr>
 </table>
 </div>
-
-![](../_img/p0718-15.png){width=701px}
 
 <span id="page-719"></span>
 
@@ -554,8 +550,6 @@ Speed at which the fail-safe reaction gets activated. This should be the value o
 <tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](../_img/p0723-19.png){width=720px}
 
 <span id="page-724"></span>
 

@@ -101,8 +101,6 @@ _1) Voltage range is selected in parameter_ 2.2.1.1 Unit Voltage Class _, and sh
 </table>
 </div>
 
-![](../_img/p0043-10.png){width=720px}
-
 <span id="page-44"></span>
 
 **Table 9: Current and Power Rating 380–414 V AC – Voltage Class: Low (Ptyp in kW at 400 V) -** (continued)
@@ -155,8 +153,6 @@ _1) The product code consists of the product type, mains voltage, and current ra
 </table>
 </div>
 
-![](../_img/p0044-07.png){width=701px}
-
 <span id="page-45"></span>
 
 **Table 10: Current and Power Rating 415–440 V AC – Voltage Class: Medium (Ptyp in kW at 415 V) -** (continued)
@@ -208,8 +204,6 @@ _1) The product code consists of the product type, mains voltage, and current ra
 <tr><td>3N04-106A</td><td>90.0</td><td>96</td><td>106</td><td>75</td><td>73.9</td><td>81</td><td>122</td><td>60</td><td>Fx07</td></tr>
 </table>
 </div>
-
-![](../_img/p0045-07.png){width=720px}
 
 <span id="page-46"></span>
 

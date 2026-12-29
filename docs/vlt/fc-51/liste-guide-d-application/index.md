@@ -14,9 +14,7 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-00.png){width=80px}
-
-![](_img/p0001-01.png){width=96px}
+![](_img/p0001-00.png){width=200px}
 
 _GA = Guide d’Application BO = Boucle Ouverte_
 

@@ -385,8 +385,6 @@ Set the monitoring delay trigger time for alarm.
 </table>
 </div>
 
-![](../_img/p0705-19.png){width=701px}
-
 <span id="page-706"></span>
 
 ##### Data type: TimeOfDay Change during operation: False

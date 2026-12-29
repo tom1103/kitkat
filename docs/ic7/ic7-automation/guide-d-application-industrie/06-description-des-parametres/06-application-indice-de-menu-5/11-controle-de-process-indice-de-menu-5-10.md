@@ -50,8 +50,6 @@ Indique si le process contrôlé fonctionne sur la référence actuelle.
 </table>
 </div>
 
-![](../../_img/p0224-21.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -171,8 +169,6 @@ Indique si le contrôleur de process est actif ou non.
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture seule</td></tr>
 </table>
 </div>
-
-![](../../_img/p0226-05.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -523,8 +519,6 @@ Configurer la valeur de la référence prédéfinie.
 
 <span id="page-232"></span>
 
-#### Description des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><td><strong>Type de données :</strong></td><td>REAL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
@@ -860,8 +854,6 @@ Réinitialise la partie I du contrôleur du PID. La sélection revient automatiq
 </table>
 </div>
 
-![](../../_img/p0236-08.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -883,8 +875,6 @@ Activer l’anti-saturation qui arrête la régulation d’une erreur lorsque la
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0236-14.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -934,8 +924,6 @@ Inverse la sortie du contrôleur du PID.
 </table>
 </div>
 
-![](../../_img/p0237-09.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -972,8 +960,6 @@ Configurer la valeur de mise à l’échelle de l'anticipation avancée qui corr
 </div>
 
 <span id="page-238"></span>
-
-#### Description des paramètres
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -1056,8 +1042,6 @@ Inverse la réaction du contrôleur d'anticipation avancée.
 </table>
 </div>
 
-![](../../_img/p0239-04.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -1081,8 +1065,6 @@ Active le processus de réglage automatique du contrôleur de process. Nécessit
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0239-11.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -1117,8 +1099,6 @@ Sélectionne la constante de temps « tau » de votre système. Elle doit être 
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0239-20.png){width=701px}
 
 <span id="page-240"></span>
 

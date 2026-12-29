@@ -22,8 +22,6 @@ Set speed reference 1 for jog.
 </table>
 </div>
 
-![](../../_img/p0263-19.png){width=720px}
-
 <span id="page-264"></span>
 
 <div class="pdf-table">

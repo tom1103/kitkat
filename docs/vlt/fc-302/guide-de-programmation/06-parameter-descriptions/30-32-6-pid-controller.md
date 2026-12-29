@@ -96,8 +96,6 @@ Acceleration Feed-forward is multiplied with the 2nd derivative of the setpoint 
 </table>
 </div>
 
-![](../_img/p0646-19.png){width=701px}
-
 <span id="page-647"></span>
 
 This parameter defines the maximum error allowed between the actual position and the calculated command position. If the actual error exceeds the value set in this parameter, the position control fault alarm is triggered.
@@ -173,8 +171,6 @@ Sample time of the profile generator. Increasing the time speeds up the executio
 <tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
 </table>
 </div>
-
-![](../_img/p0647-16.png){width=720px}
 
 <span id="page-648"></span>
 

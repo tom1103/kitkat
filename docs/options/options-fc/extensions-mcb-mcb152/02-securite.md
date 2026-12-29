@@ -56,8 +56,6 @@ Dans la norme EN ISO 12100, l’évaluation du risque est définie comme un proc
 
 <span id="page-14"></span>
 
-![](_img/p0014-03.png){width=68px}
-
 ## 2.5 Précautions de sécurité
 
 ## A V E R T I S S E M E N T
@@ -113,10 +111,6 @@ Le non-respect du temps d’attente spécifié après la mise hors tension avant
 
 <span id="page-15"></span>
 
-![](_img/p0015-02.png){width=68px}
-
-### Guide d'installation
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Tension [V]</strong></th><th colspan="6"><strong>Temps d’attente minimum (minutes)</strong></th></tr>
@@ -162,8 +156,6 @@ L’opérateur ou l’installateur électrique a pour responsabilité de veiller
 
 <span id="page-16"></span>
 
-![](_img/p0016-03.png){width=68px}
-
 ## 2.6 Évaluation des risques
 
 ## R E M A R Q U E
@@ -195,5 +187,3 @@ S’assurer que le niveau de performance requis PLr, déterminé lors de l’év
 En cas de recours à une autre méthode de validation du niveau de performance, utiliser les valeurs de sécurité caractéristiques spécifiées.
 
 <span id="page-17"></span>
-
-![](_img/p0017-03.png){width=68px}

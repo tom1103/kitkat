@@ -107,8 +107,6 @@ Sélectionner la première entrée booléenne (VRAI ou FAUX) pour la règle logi
 </table>
 </div>
 
-![](../../_img/p0319-02.png){width=720px}
-
 <span id="page-320"></span>
 
 <div class="pdf-table">
@@ -147,8 +145,6 @@ Sélectionner la première entrée booléenne (VRAI ou FAUX) pour la règle logi
 <tr><td>[233]</td><td>Logic Rule 7</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0320-02.png){width=701px}
 
 <span id="page-321"></span>
 
@@ -254,8 +250,6 @@ Sélectionner la deuxième entrée booléenne (vrai ou faux) pour la règle logi
 </table>
 </div>
 
-![](../../_img/p0322-04.png){width=701px}
-
 <span id="page-323"></span>
 
 <div class="pdf-table">
@@ -296,8 +290,6 @@ Sélectionner la deuxième entrée booléenne (vrai ou faux) pour la règle logi
 </table>
 </div>
 
-![](../../_img/p0323-02.png){width=720px}
-
 <span id="page-324"></span>
 
 <div class="pdf-table">
@@ -336,8 +328,6 @@ Sélectionner la deuxième entrée booléenne (vrai ou faux) pour la règle logi
 <tr><td>[228]</td><td>Comparator 6</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0324-02.png){width=701px}
 
 <span id="page-325"></span>
 
@@ -399,8 +389,6 @@ Sélectionner le deuxième opérateur logique à utiliser sur l’entrée boolé
 <tr><td>[3]</td><td>ET NON</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0325-13.png){width=720px}
 
 <span id="page-326"></span>
 
@@ -496,8 +484,6 @@ Sélectionner la troisième entrée booléenne (vrai ou faux) pour la règle log
 </table>
 </div>
 
-![](../../_img/p0327-02.png){width=720px}
-
 <span id="page-328"></span>
 
 <div class="pdf-table">
@@ -536,8 +522,6 @@ Sélectionner la troisième entrée booléenne (vrai ou faux) pour la règle log
 <tr><td>[143]</td><td>ATEX ETR freq. alarm</td><td>Disponible si le paramètre 1-90 Protect. thermique mot. est réglé sur [20] ATEX ETR ou [21] Advanced ETR. Si l’avertissement 165 ATEX ETR freq.lim.warning est actif, la sortie est 1.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0328-02.png){width=701px}
 
 <span id="page-329"></span>
 

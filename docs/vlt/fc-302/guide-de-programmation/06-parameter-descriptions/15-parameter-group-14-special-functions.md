@@ -53,8 +53,6 @@ NOTE: To avoid a trip, the drive can adjust the switching frequency automaticall
 </table>
 </div>
 
-![](../_img/p0491-14.png){width=720px}
-
 <span id="page-492"></span>
 
 <div class="pdf-table">
@@ -165,8 +163,6 @@ Use this parameter in VVC+ and U/f mode only. When running with low ratio betwee
 </table>
 </div>
 
-![](../_img/p0493-09.png){width=720px}
-
 <span id="page-494"></span>
 
 ## 6.15.2 14-1* Mains On/Off
@@ -209,8 +205,6 @@ Parameter 14-10 Mains Failure is typically used where short mains interruptions 
 </table>
 </div>
 
-![](../_img/p0494-16.png){width=701px}
-
 <span id="page-495"></span>
 
 |**Option**|**Name**|**Description**||
@@ -237,8 +231,6 @@ The DC level during [4] Kinetic backup equals parameter 14-11 Mains Fault Voltag
 
 - If the speed is above the reference. This is relevant if the mains comes back at a lower level than before, for example parameter 14-11 Mains Fault Voltage Level x 1.35 x 1.02. This does not fulfill the criterion in point 1, and the drive tries to
 
-![](../_img/p0495-05.png){width=720px}
-
 <span id="page-496"></span>
 
 <div class="pdf-table">
@@ -253,9 +245,7 @@ The DC level during [4] Kinetic backup equals parameter 14-11 Mains Fault Voltag
 
 <span id="page-497"></span>
 
-![](../_img/p0497-01.png){width=161px}
-
-![](../_img/p0497-02.png){width=362px}
+![](../_img/p0497-01.png){width=708px}
 
 **Figure 89: Kinetic Back-up Trip w/Recovery, Mains Returns Above Parameter** 14-15 Kin. Back-up Trip Recovery Level
 
@@ -301,8 +291,6 @@ NOTE: This option is not available with IMC. The purpose of this function is to 
 
 NOTE: This option is not available with IMC. The purpose of this function is to handle mains drop in low inertia applications, where the drive must continue running to make a ride-through by reducing the speed until the grid returns to full voltage. During the voltage drop, the speed ramps down using parameter 3-81 Quick Stop Ramp Time until voltage returns. After that, normal ramp up is used. The DC link is not regulated
 
-![](../_img/p0498-09.png){width=701px}
-
 <span id="page-499"></span>
 
 <div class="pdf-table">
@@ -347,8 +335,6 @@ Operation under severe mains imbalance conditions reduces the lifetime of the mo
 <tr><td>[1]</td><td>Warning</td><td>A warning is issued upon a mains phase imbalance.</td></tr>
 </table>
 </div>
-
-![](../_img/p0499-11.png){width=720px}
 
 <span id="page-500"></span>
 
@@ -455,8 +441,6 @@ NOTE: The motor may start without warning. If the specified number of automatic 
 
 - [2] Automatic reset x 2 [3] Automatic reset x 3 [4] Automatic reset x 4 [5] Automatic reset x 5 [6] Automatic reset x 6 [7] Automatic reset x 7 [8] Automatic reset x 8 [9] Automatic reset x 9 [10] Automatic reset x 10 [11] Automatic reset x 15 [12] Automatic reset x 20
 
-![](../_img/p0501-12.png){width=720px}
-
 <span id="page-502"></span>
 
 <div class="pdf-table">
@@ -535,8 +519,6 @@ Select [2] Initialisation to reset all parameter values to default settings, exc
 <tr><td>[6]</td><td>Clear param. log</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0503-09.png){width=720px}
 
 <span id="page-504"></span>
 
@@ -662,8 +644,6 @@ Controls the current limit control low-pass filter. This makes it possible to re
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-4</td></tr>
 </table>
 </div>
-
-![](../_img/p0505-15.png){width=720px}
 
 <span id="page-506"></span>
 
@@ -1010,8 +990,6 @@ Select the minimum speed of the main fan.
 </table>
 </div>
 
-![](../_img/p0511-08.png){width=720px}
-
 <span id="page-512"></span>
 
 |**Data type:**<br>Select the drive action|Uint8<br>if a fan fault is detected.|**Change during operation:**|True|
@@ -1149,8 +1127,6 @@ If either heat sink or control card temperature exceeds a factory-programmed tem
 <tr><td>[1]</td><td>Derate</td><td>If the critical temperature is exceeded, the output current is reduced until the allowable temperature has been reached.</td></tr>
 </table>
 </div>
-
-![](../_img/p0515-11.png){width=720px}
 
 <span id="page-516"></span>
 

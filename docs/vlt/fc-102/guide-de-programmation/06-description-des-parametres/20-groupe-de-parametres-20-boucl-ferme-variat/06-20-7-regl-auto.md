@@ -131,8 +131,6 @@ Saisir le niveau de retour minimum autorisé en unités utilisateur, tel que dé
 </table>
 </div>
 
-![](../../_img/p0464-13.png){width=701px}
-
 <span id="page-465"></span>
 
 <div class="pdf-table">

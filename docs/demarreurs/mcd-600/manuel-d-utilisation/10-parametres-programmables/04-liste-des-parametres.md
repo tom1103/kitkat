@@ -23,12 +23,6 @@
 
 <span id="page-78"></span>
 
-![](../_img/p0078-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Numéro du groupe de paramètres</strong></th><th><strong>Nom du groupe de paramètres</strong></th><th><strong>Réglage par défaut</strong></th></tr>
@@ -68,10 +62,6 @@
 </div>
 
 <span id="page-79"></span>
-
-![](../_img/p0079-02.png){width=68px}
-
-## Manuel d’utilisation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -113,12 +103,6 @@
 
 <span id="page-80"></span>
 
-![](../_img/p0080-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Numéro du groupe de paramètres</strong></th><th><strong>Nom du groupe de paramètres</strong></th><th><strong>Réglage par défaut</strong></th></tr>
@@ -158,10 +142,6 @@
 </div>
 
 <span id="page-81"></span>
-
-![](../_img/p0081-02.png){width=68px}
-
-## Manuel d’utilisation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -203,12 +183,6 @@
 
 <span id="page-82"></span>
 
-![](../_img/p0082-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Numéro du groupe de paramètres</strong></th><th><strong>Nom du groupe de paramètres</strong></th><th><strong>Réglage par défaut</strong></th></tr>
@@ -248,10 +222,6 @@
 </div>
 
 <span id="page-83"></span>
-
-![](../_img/p0083-02.png){width=68px}
-
-## Manuel d’utilisation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -293,12 +263,6 @@
 
 <span id="page-84"></span>
 
-![](../_img/p0084-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Numéro du groupe de paramètres</strong></th><th><strong>Nom du groupe de paramètres</strong></th><th><strong>Réglage par défaut</strong></th></tr>
@@ -338,12 +302,6 @@
 </div>
 
 <span id="page-85"></span>
-
-![](../_img/p0085-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

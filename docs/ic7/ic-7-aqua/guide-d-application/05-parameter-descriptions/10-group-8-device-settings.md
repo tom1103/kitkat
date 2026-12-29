@@ -17,8 +17,6 @@ Shows the current system time and date.
 </table>
 </div>
 
-![](../_img/p0297-22.png){width=720px}
-
 <span id="page-298"></span>
 
 <div class="pdf-table">
@@ -376,8 +374,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0304-08.png){width=701px}
-
 <span id="page-305"></span>
 
 <div class="pdf-table">
@@ -416,8 +412,6 @@ The following are the selections for the parameter.
 <tr><td>5362</td><td>MPC Status</td><td>Shows the status of the Multi Pump Controller.</td></tr>
 </table>
 </div>
-
-![](../_img/p0305-02.png){width=720px}
 
 <span id="page-306"></span>
 
@@ -472,8 +466,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0306-07.png){width=701px}
-
 <span id="page-307"></span>
 
 <div class="pdf-table">
@@ -527,8 +519,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0307-07.png){width=720px}
-
 <span id="page-308"></span>
 
 <div class="pdf-table">
@@ -567,8 +557,6 @@ The following are the selections for the parameter.
 <tr><td>5892</td><td>Asset Name</td><td>Define a name for this specific asset. If this is empty, the application name is used.</td></tr>
 </table>
 </div>
-
-![](../_img/p0308-02.png){width=701px}
 
 <span id="page-309"></span>
 
@@ -623,8 +611,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0309-07.png){width=720px}
-
 <span id="page-310"></span>
 
 <div class="pdf-table">
@@ -677,8 +663,6 @@ The following are the selections for the parameter.
 <tr><td>9000</td><td>Motor Current</td><td>Shows the actual motor current.</td></tr>
 </table>
 </div>
-
-![](../_img/p0310-07.png){width=701px}
 
 <span id="page-311"></span>
 
@@ -771,8 +755,6 @@ The following are the selections for the parameter.
 <tr><td>9044</td><td>DC-link Voltage</td><td>Shows the actual DC-link voltage.</td></tr>
 </table>
 </div>
-
-![](../_img/p0312-08.png){width=701px}
 
 <span id="page-313"></span>
 
@@ -957,8 +939,6 @@ Select the parameter for status value 2.4.
 </table>
 </div>
 
-![](../_img/p0316-05.png){width=701px}
-
 <span id="page-317"></span>
 
 <div class="pdf-table">
@@ -998,8 +978,6 @@ Select the parameter for status value 2.4.
 <tr><td>5889</td><td>Asset Location</td><td>Specify the location of the drive to help identify it.</td></tr>
 </table>
 </div>
-
-![](../_img/p0317-03.png){width=720px}
 
 <span id="page-318"></span>
 
@@ -1099,8 +1077,6 @@ Select the time mode. Auto enables NTP.
 <tr><td><strong>Parameter Number:</strong></td><td>6232</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0319-06.png){width=720px}
 
 <span id="page-320"></span>
 

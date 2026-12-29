@@ -272,8 +272,6 @@ Affichage de la valeur du signal appliqué à la borne X42/7 sur la carte d’E/
 </table>
 </div>
 
-![](../_img/p0431-17.png){width=720px}
-
 <span id="page-432"></span>
 
 Affichage de la valeur du signal appliqué à la borne X42/9 sur la carte d’E/S analogiques. La valeur indiquée dépend du choix fait au paramètre 26-50 Sortie borne X42/9.
@@ -469,8 +467,6 @@ Les paramètres de ce groupe de paramètres indiquent les entrées de référenc
 <tr><td>Type de données :</td><td>Int32</td><td>Changement pendant l’exploitation :</td><td>Faux</td></tr>
 </table>
 </div>
-
-![](../_img/p0434-18.png){width=701px}
 
 <span id="page-435"></span>
 

@@ -14,9 +14,7 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-00.png){width=91px}
-
-![](_img/p0001-01.png){width=125px}
+![](_img/p0001-00.png){width=214px}
 
 ![](_img/p0001-02.png){width=160px}
 

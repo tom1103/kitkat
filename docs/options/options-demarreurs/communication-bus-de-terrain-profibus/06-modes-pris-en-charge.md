@@ -13,5 +13,3 @@ En mode sync., les ordres donnés au démarreur progressif ne sont pas traités 
 Si le maître envoie un ordre d'effacement global, le dispositif envoie un ordre d'arrêt rapide au démarreur progressif.
 
 <span id="page-18"></span>
-
-![](_img/p0018-02.png){width=68px}

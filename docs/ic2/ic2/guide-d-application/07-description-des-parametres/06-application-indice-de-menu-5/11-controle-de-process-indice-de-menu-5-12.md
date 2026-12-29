@@ -95,8 +95,6 @@ Voici les sélections pour le paramètre :
 </table>
 </div>
 
-![](../../_img/p0177-16.png){width=720px}
-
 <span id="page-178"></span>
 
 ### P 5.12.4.2 Source retour 2

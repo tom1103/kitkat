@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=139px}
-
 ### Brake Resistor MCE 101
 
 iC2-Micro, iC7-Automation Frequency Converters, and VLT® Frequency Converters FC 102, FC 202, FC 301, FC 302, FC 360, FCD 302

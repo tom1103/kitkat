@@ -138,8 +138,6 @@ By default, emergency mode is configured for open-loop control where only the mo
 </table>
 </div>
 
-![](../_img/p0509-04.png){width=702px}
-
 <span id="page-510"></span>
 
 <div class="pdf-table">
@@ -433,8 +431,6 @@ This parameter determines the circumstances that activate the drive bypass funct
 <tr><td><strong>Setup:</strong></td><td>2 setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0515-12.png){width=701px}
 
 <span id="page-516"></span>
 

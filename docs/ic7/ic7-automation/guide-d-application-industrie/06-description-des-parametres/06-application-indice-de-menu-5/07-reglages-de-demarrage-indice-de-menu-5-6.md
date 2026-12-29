@@ -26,7 +26,7 @@ L’illustration suivante montre un exemple de vitesse nulle avec démarrage CC 
 
 <span id="page-174"></span>
 
-![](../../_img/p0174-04.png){width=451px}
+![](../../_img/p0174-04.png){width=456px}
 
 **Illustration 62: Démarrage du moteur synchrone à partir de la vitesse nulle avec démarrage CC**
 
@@ -34,7 +34,7 @@ Comme alternative à la détection d’angle du rotor pour un moteur synchrone, 
 
 Le démarrage du moteur synchrone à partir de la vitesse nulle avec démarrage CC et stationnement est représenté sur l’illustration suivante.
 
-![](../../_img/p0174-08.png){width=440px}
+![](../../_img/p0174-08.png){width=451px}
 
 **Illustration 63: Démarrage du moteur synchrone à partir de la vitesse nulle avec démarrage CC et stationnement**
 
@@ -70,8 +70,6 @@ Permet un démarrage à la volée. Le variateur détecte sa vitesse actuelle au 
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0175-06.png){width=362px}
 
 Voici les sélections pour le paramètre.
 

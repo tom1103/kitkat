@@ -600,8 +600,6 @@ Il est possible de programmer le variateur pour passer en mode veille et arrête
 
 <span id="page-35"></span>
 
-## Caractéristiques du produit
-
 ![](_img/p0035-02.png){width=644px}
 
 ![](_img/p0035-03.png){width=58px}
@@ -622,7 +620,7 @@ En ajoutant des variateurs aux pompes d'eau de condenseur, il n'est pas nécessa
 
 L'utilisation d'un variateur au lieu d'une soupape d'étranglement économise l'énergie qui aurait été absorbée par la soupape. Cette modification peut entraîner des économies de 15-20 % ou plus. Le rognage de la roue de la pompe est irréversible. Si les conditions changent et si un débit plus élevé est nécessaire, la roue doit être remplacée.
 
-![](_img/p0036-08.png){width=642px}
+![](_img/p0036-08.png){width=648px}
 
 **Illustration 5.19 Variateur utilisé avec une pompe de condenseur**
 
@@ -882,9 +880,9 @@ Une gaine de canal de ventilation arrière fait passer de l’air de refroidisse
 
 **Illustration 5.27 Configuration de circulation d'air standard pour E1h/E2h (gauche) et E3h/E4h (droite)**
 
-![](_img/p0045-07.png){width=163px}
+![](_img/p0045-07.png){width=186px}
 
-![](_img/p0045-08.png){width=275px}
+![](_img/p0045-08.png){width=289px}
 
 **Illustration 5.28 Configuration de circulation d'air par l'arrière en option pour E1h/E2h (gauche) et E3h/E4h (droite)**
 

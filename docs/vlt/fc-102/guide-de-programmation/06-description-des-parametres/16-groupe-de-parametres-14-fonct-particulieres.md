@@ -113,8 +113,6 @@ Régler la fréquence à laquelle le type de modulation passe de SFAVM à 60 AVM
 </table>
 </div>
 
-![](../_img/p0359-07.png){width=720px}
-
 <span id="page-360"></span>
 
 #### 14-05 PWM Generation
@@ -171,8 +169,6 @@ Le paramètre 14-10 Panne secteur est généralement utilisé lors d’interrupt
 <tr><td>[0]</td><td>Pas de fonction</td><td>Le variateur ne compense pas une interruption du réseau. La tension sur le bus CC chute rapidement et le contrôle moteur est</td></tr>
 </table>
 </div>
-
-![](../_img/p0360-17.png){width=701px}
 
 <span id="page-361"></span>
 
@@ -238,7 +234,7 @@ Si le réseau est rétabli alors que la sauvegarde cinétique est à une vitesse
 
 ##### Nom
 
-![](../_img/p0364-03.png){width=362px}
+![](../_img/p0364-03.png){width=584px}
 
 **Illustration 71: Sauvegarde cinétique, arrêt avec récupération, rampe lente, réseau rétabli au-dessous du** paramètre 14-15 Kin. Back-up Trip Recovery Level
 
@@ -269,8 +265,6 @@ Si la rampe est plus rapide que la rampe de décélération de l’application, 
 Kinetic back-up, coast
 
 L’objectif de cette fonction est d’éviter les arrêts dus à un défaut réseau ( _Alarme 36_ ), par exemple lorsque le réseau est faible ou peut être perturbé par le démarrage direct d’autres moteurs. Lorsque le variateur détecte un défaut réseau, il décélère le
-
-![](../_img/p0364-13.png){width=701px}
 
 <span id="page-365"></span>
 
@@ -316,8 +310,6 @@ Un fonctionnement dans des conditions de déséquilibre important réduit la dur
 <tr><td>[1]</td><td>Avertissement</td><td>Un avertissement est émis en cas de déséquilibre de phase réseau.</td></tr>
 </table>
 </div>
-
-![](../_img/p0365-11.png){width=720px}
 
 <span id="page-366"></span>
 
@@ -434,8 +426,6 @@ Le moteur est susceptible de démarrer sans préavis. Si le nombre spécifié de
 </table>
 </div>
 
-![](../_img/p0367-17.png){width=720px}
-
 <span id="page-368"></span>
 
 <div class="pdf-table">
@@ -525,8 +515,6 @@ Sélectionner [2] Restaura° régl.usine pour remettre toutes les valeurs des pa
 </div>
 
 [6] Clear param. log
-
-![](../_img/p0369-11.png){width=720px}
 
 <span id="page-370"></span>
 
@@ -702,8 +690,6 @@ Saisir la fréquence minimale à laquelle l’optimisation automatique de l’é
 <tr><td>Type de données :</td><td>Uint16</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
 </table>
 </div>
-
-![](../_img/p0372-20.png){width=701px}
 
 <span id="page-373"></span>
 

@@ -218,7 +218,7 @@ Assicurarsi che gli elementi forniti e le informazioni sull'etichetta corrispond
 
 ![](_img/p0031-03.png){width=297px}
 
-![](_img/p0031-04.png){width=109px}
+![](_img/p0031-04.png){width=162px}
 
 - 1 Codice 2 Codice articolo e numero seriale 3 Potenza nominale 4 Tensione, frequenza e corrente di ingresso/uscita 5 Grado di protezione contenitore 6 Dimensioni meccaniche 7 Codice 2D 8 Etichetta del prodotto con tempo di scarica
 

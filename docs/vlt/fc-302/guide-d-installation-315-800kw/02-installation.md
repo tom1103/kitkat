@@ -216,7 +216,7 @@ Der Schutz vor Motorüberlastung ist standardmäßig nicht aktiv. Wird die ETR-F
 
 ![](_img/p0015-03.png){width=297px}
 
-![](_img/p0015-04.png){width=109px}
+![](_img/p0015-04.png){width=162px}
 
 - 1 Typencode 2 Teilenummer und Seriennummer 3 Nennleistung 4 Eingangs-/Ausgangsspannung, Frequenz und Strom 5 Schutzart 6 Gehäusegröße 7 2D-Code: 8 Produktetikett mit Entladezeit
 

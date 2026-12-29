@@ -169,8 +169,6 @@ Select the variables to be logged.
 </table>
 </div>
 
-![](../_img/p0369-10.png){width=702px}
-
 <span id="page-370"></span>
 
 <div class="pdf-table">
@@ -216,8 +214,6 @@ Select the variables to be logged.
 </table>
 </div>
 
-![](../_img/p0370-02.png){width=702px}
-
 <span id="page-371"></span>
 
 <div class="pdf-table">
@@ -245,8 +241,6 @@ Select the variables to be logged.
 <tr><td>[3110]</td><td>Bypass status word</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0371-02.png){width=362px}
 
 #### 15-11 Logging Interval
 
@@ -280,8 +274,6 @@ Select the trigger event. When the trigger event occurs, a window is applied to 
 <tr><td>[2]</td><td>Running</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0371-10.png){width=701px}
 
 <span id="page-372"></span>
 
@@ -327,8 +319,6 @@ Select the trigger event. When the trigger event occurs, a window is applied to 
 <tr><td>[61]</td><td>Logic rule 5</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0372-02.png){width=701px}
 
 <span id="page-373"></span>
 
@@ -382,8 +372,6 @@ See Service log. By enabling this parameter, a text message is shown in the driv
 </table>
 </div>
 
-![](../_img/p0373-10.png){width=362px}
-
 #### 15-17 Service Log Trigger Alarm
 
 <div class="pdf-table">
@@ -405,8 +393,6 @@ Enter alarm number that triggers the Service Log write to flash. By default Serv
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0373-16.png){width=701px}
 
 <span id="page-374"></span>
 
@@ -452,8 +438,6 @@ The service log can be used for troubleshooting. The SLC operands trigger the se
 <tr><td>[97]</td><td>RS flipflop 3</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0374-03.png){width=701px}
 
 <span id="page-375"></span>
 
@@ -690,8 +674,6 @@ View the event type of the logged events.
 </table>
 </div>
 
-![](../_img/p0379-06.png){width=532px}
-
 ### 15-21 Historic Log: Value
 
 <div class="pdf-table">
@@ -782,8 +764,6 @@ Parameters in this group are array parameters where up to 10 fault logs can be v
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0380-22.png){width=701px}
 
 <span id="page-381"></span>
 
@@ -946,8 +926,6 @@ View an extra description of an error. This parameter is mostly used in combinat
 </table>
 </div>
 
-![](../_img/p0383-02.png){width=362px}
-
 ### 15-38 Alarm Log: Speed
 
 <div class="pdf-table">
@@ -984,8 +962,6 @@ View the drive type. The readout is identical to the drive power field of the ty
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0383-13.png){width=701px}
 
 <span id="page-384"></span>
 
@@ -1152,8 +1128,6 @@ Shows the special configuration file names.
 </table>
 </div>
 
-![](../_img/p0385-20.png){width=701px}
-
 <span id="page-386"></span>
 
 <div class="pdf-table">
@@ -1237,8 +1211,6 @@ View the installed option serial number.
 </table>
 </div>
 
-![](../_img/p0386-21.png){width=701px}
-
 <span id="page-387"></span>
 
 <div class="pdf-table">
@@ -1318,8 +1290,6 @@ View the type code string for the option installed in slot C and a translation o
 <tr><td><strong>Data type:</strong></td><td>VisStr[20]</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](../_img/p0387-19.png){width=701px}
 
 <span id="page-388"></span>
 

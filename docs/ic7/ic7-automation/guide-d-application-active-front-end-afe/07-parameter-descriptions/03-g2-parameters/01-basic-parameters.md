@@ -43,8 +43,6 @@ AFE can also utilize grid voltage feedback for the line filter (LCL) energizatio
 
 <span id="page-96"></span>
 
-![](../../_img/p0096-02.png){width=92px}
-
 ![](../../_img/p0096-03.png){width=472px}
 
 Figure 49. AFE with filter voltage feedback and grid voltage feedback measured by Voltage Measurement option.
@@ -77,10 +75,6 @@ Select the unit voltage class to optimize the performance of the converter. Each
 </div>
 
 <span id="page-97"></span>
-
-![](../../_img/p0097-01.png){width=92px}
-
-## Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

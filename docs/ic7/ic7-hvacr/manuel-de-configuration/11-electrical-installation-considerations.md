@@ -72,7 +72,7 @@ As the currents have different frequencies, it is not useful to measure an effec
 
 <span id="page-164"></span>
 
-![](_img/p0164-02.png){width=406px}
+![](_img/p0164-02.png){width=511px}
 
 **Figure 100: Example of FFT Measurement**
 

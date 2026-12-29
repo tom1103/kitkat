@@ -42,7 +42,7 @@ Pour configurer le dispositif à l'aide du serveur Web embarqué :
 
 4. Lancer un navigateur sur l'ordinateur et saisir l'adresse du dispositif suivie de /ipconfig. L'adresse par défaut d'un nouveau module Ethernet/IP est 192.168.1.2.
 
-![](_img/p0012-25.png){width=285px}
+![](_img/p0012-25.png){width=305px}
 
 **Illustration 5.1 Saisie des réglages réseau**
 

@@ -36,8 +36,6 @@ Saisir la taille d’incrément nécessaire pour augmenter/diminuer, sous forme 
 </table>
 </div>
 
-![](../../_img/p0184-14.png){width=701px}
-
 <span id="page-185"></span>
 
 ### P 5.13.2.2 Restauration de puissance

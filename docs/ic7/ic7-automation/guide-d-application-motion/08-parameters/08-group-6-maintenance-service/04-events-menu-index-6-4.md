@@ -24,8 +24,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0349-22.png){width=720px}
-
 <span id="page-350"></span>
 
 <div class="pdf-table">
@@ -149,7 +147,5 @@ Set the time interval from when an event happens to when it is automatically res
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0351-20.png){width=720px}
 
 <span id="page-352"></span>

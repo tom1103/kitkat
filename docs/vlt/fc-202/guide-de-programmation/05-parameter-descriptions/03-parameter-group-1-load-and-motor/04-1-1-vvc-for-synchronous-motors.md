@@ -49,8 +49,6 @@ The time constant is used above 10% rated speed. Obtain quick control through a 
 </table>
 </div>
 
-![](../../_img/p0083-16.png){width=701px}
-
 <span id="page-84"></span>
 
 Reduces the influence of high frequency ripple and system resonance in the calculation of supply voltage. Without this filter, the ripples in the currents can distort the calculated voltage and affect the stability of the system.

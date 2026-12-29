@@ -535,8 +535,6 @@
 
 <span id="page-35"></span>
 
-#### Guide de programmation
-
 ![](../_img/p0035-03.png){width=658px}
 
 <span id="page-36"></span>

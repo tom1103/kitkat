@@ -9,8 +9,6 @@
 </table>
 </div>
 
-![](../../_img/p0096-12.png){width=701px}
-
 <span id="page-97"></span>
 
 <div class="pdf-table">
@@ -64,8 +62,6 @@ Set the required frequency for normal magnetizing current. If the frequency is s
 <tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](../../_img/p0097-16.png){width=701px}
 
 <span id="page-98"></span>
 

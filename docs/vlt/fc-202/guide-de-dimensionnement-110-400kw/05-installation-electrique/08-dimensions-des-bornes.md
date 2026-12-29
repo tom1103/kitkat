@@ -78,8 +78,6 @@
 
 <span id="page-49"></span>
 
-### Manuel d’utilisation
-
 ![](../_img/p0049-03.png){width=649px}
 
 **Illustration 5.17 Dimensions des bornes D5h avec option freinage (vue frontale)**
@@ -184,9 +182,7 @@
 
 <span id="page-63"></span>
 
-![](../_img/p0063-00.png){width=644px}
-
-![](../_img/p0063-01.png){width=649px}
+![](../_img/p0063-00.png){width=654px}
 
 **5 5**
 

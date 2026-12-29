@@ -316,8 +316,6 @@ Paramètres de configuration de la mise à l’échelle et des limites de sortie
 </table>
 </div>
 
-![](../_img/p0105-16.png){width=703px}
-
 <span id="page-106"></span>
 
 Régler la borne 45 comme une sortie analogique ou digitale.
@@ -330,8 +328,6 @@ Régler la borne 45 comme une sortie analogique ou digitale.
 <tr><td>[2]</td><td>Digital Output</td></tr>
 </table>
 </div>
-
-![](../_img/p0106-03.png){width=364px}
 
 #### 6-71 Terminal 45 Analog Output
 
@@ -360,8 +356,6 @@ Sélectionner la fonction de la borne 45 comme sortie de courant analogique. Voi
 </table>
 </div>
 
-![](../_img/p0106-08.png){width=364px}
-
 #### 6-72 Terminal 45 Digital Output
 
 <div class="pdf-table">
@@ -386,8 +380,6 @@ Sélectionner la fonction de la borne 45 comme sortie de courant digitale. Voir 
 <tr><td>[6]</td><td>Running/no warning</td></tr>
 </table>
 </div>
-
-![](../_img/p0106-13.png){width=703px}
 
 <span id="page-107"></span>
 
@@ -517,7 +509,7 @@ Paramètres de configuration des limites pour la sortie analogique/digitale à l
 </table>
 </div>
 
-![](../_img/p0109-07.png){width=366px}
+![](../_img/p0109-07.png){width=701px}
 
 Régler la borne 45 comme une sortie analogique ou digitale.
 
@@ -529,8 +521,6 @@ Régler la borne 45 comme une sortie analogique ou digitale.
 <tr><td>[2]</td><td>Digital output</td></tr>
 </table>
 </div>
-
-![](../_img/p0109-10.png){width=364px}
 
 #### 6-91 Terminal 42 Analog Output
 
@@ -610,8 +600,6 @@ Sélectionner la fonction de la borne 42 comme sortie de courant digitale. Voir 
 <tr><td>[45]</td><td>Bus control</td></tr>
 </table>
 </div>
-
-![](../_img/p0110-05.png){width=703px}
 
 <span id="page-111"></span>
 

@@ -11,12 +11,6 @@
 
 <span id="page-87"></span>
 
-![](../_img/p0087-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Option</strong></th><th><strong>Fonction</strong></th></tr>
@@ -66,8 +60,6 @@
 </div>
 
 <span id="page-88"></span>
-
-![](../_img/p0088-03.png){width=68px}
 
 **Tableau 42: 2-6 – Temps dégommage**
 
@@ -132,10 +124,6 @@
 </div>
 
 <span id="page-89"></span>
-
-![](../_img/p0089-02.png){width=68px}
-
-## Paramètres programmables
 
 **Tableau 48: 2-12 – Gain progress.**
 

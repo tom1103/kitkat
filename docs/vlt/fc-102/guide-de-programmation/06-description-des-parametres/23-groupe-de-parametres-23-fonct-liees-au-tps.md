@@ -101,8 +101,6 @@ Définir l’action pendant le temps d’activation. Voir le paramètre 13-52 Ac
 </table>
 </div>
 
-![](../_img/p0520-03.png){width=701px}
-
 <span id="page-521"></span>
 
 <div class="pdf-table">
@@ -156,8 +154,6 @@ Le variateur ne comporte pas de sauvegarde de la fonction horloge. Le réglage d
 </table>
 </div>
 
-![](../_img/p0521-09.png){width=720px}
-
 <span id="page-522"></span>
 
 Sélectionner l’action au cours de la période d’inactivité. Voir le paramètre 13-52 Action contr. logique avancé pour obtenir une description des options.
@@ -202,8 +198,6 @@ Sélectionner l’action au cours de la période d’inactivité. Voir le param�
 <tr><td>[42]</td><td>Déf. sort. dig. E haut</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0522-03.png){width=701px}
 
 <span id="page-523"></span>
 
@@ -261,8 +255,6 @@ Sélectionner les jours auxquels s’applique l’action temporisée. Spécifier
 <tr><td>[6]</td><td>Jeudi</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0523-09.png){width=720px}
 
 <span id="page-524"></span>
 
@@ -466,8 +458,6 @@ Tableau comportant 20 éléments, affichés sous le numéro de paramètre de l�
 <tr><td>[24]</td><td>Texte maintenance 4</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0528-06.png){width=701px}
 
 <span id="page-529"></span>
 

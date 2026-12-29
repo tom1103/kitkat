@@ -254,7 +254,7 @@ Sur l’interface RS 485 des bornes 68 (P+) et 69 (N-), le variateur peut être 
 
 ## 3 phases
 
-![](_img/p0042-02.png){width=708px}
+![](_img/p0042-02.png){width=794px}
 
 ## Monophasé
 
@@ -266,15 +266,13 @@ n IP20/Châssis n IP21/Type 1
 
 n IP55/Type 12 n IP66/NEMA 4X
 
-![](_img/p0042-08.png){width=447px}
-
-![](_img/p0042-09.png){width=24px}
+![](_img/p0042-08.png){width=472px}
 
 ![](_img/p0042-10.png){width=138px}
 
 <span id="page-43"></span>
 
-![](_img/p0043-00.png){width=11px}
+![](_img/p0043-00.png){width=13px}
 
 ## Données électriques – Boîtiers A, B, et C
 
@@ -383,8 +381,6 @@ n IP55/Type 12 n IP66/NEMA 4X
 
 <span id="page-45"></span>
 
-## [T4] 3 x 380-480 V CA – surcharge normale
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th colspan="9"><strong>Surcharge normale (110 % 1 min/10 min)</strong></th><th colspan="4"><strong>Dimensions du boîtier</strong></th></tr>
@@ -451,8 +447,6 @@ n IP55/Type 12 n IP66/NEMA 4X
 
 <span id="page-46"></span>
 
-## [T6] 3 x 525-600 V CA – surcharge normale
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th colspan="7"><strong>Surcharge normale (110 % 1 min/10 min)</strong></th><th colspan="4"><strong>Dimensions du boîtier</strong></th></tr>
@@ -510,8 +504,6 @@ n IP55/Type 12 n IP66/NEMA 4X
 </div>
 
 <span id="page-47"></span>
-
-## [T7] 3 x 525-690 V CA – surcharge normale
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -701,7 +693,7 @@ C3 IP20
 
 <span id="page-51"></span>
 
-![](_img/p0051-00.png){width=11px}
+![](_img/p0051-00.png){width=15px}
 
 ## Données électriques – Boîtiers D, E et F
 
@@ -740,8 +732,6 @@ C3 IP20
 </div>
 
 <span id="page-52"></span>
-
-## [T4] 3 x 380-480 V CA – surcharge normale
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -798,8 +788,6 @@ C3 IP20
 </div>
 
 <span id="page-53"></span>
-
-## [T7] 3 x 525-690 V CA – surcharge normale
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -929,7 +917,7 @@ D3h/D4h
 
 E1h
 
-![](_img/p0055-12.png){width=366px}
+![](_img/p0055-12.png){width=428px}
 
 F
 
@@ -980,8 +968,6 @@ F
 </div>
 
 <span id="page-57"></span>
-
-## [T7] 6 x 525-690 V CA – surcharge normale
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -1238,29 +1224,21 @@ N’oubliez pas que toutes les combinaisons ne sont pas possibles. Vous obtiendr
 
 **[1] Application** (caractère 4-6) **[6] Tropicalisation PCB – CEI 721-3-3** (caractère 13) 202 VLT® AQUA Drive FC 202 C PCB tropicalisée, classe 3C3 **[2] Option de filtre harmonique** (caractère 7). R PCB tropicalisé classe 3C3 et renforcé T Aucun **[7] Plinthe** (caractère 14) P Filtrepassif, THDi=5 %, 50 Hz 1 100 mm de haut H Filtrepassif, THDi=8 %, 50 Hz 2 200 mm de haut L Filtrepassif, THDi=5 %, 60 Hz 3 400 mm de haut U Filtre passif, THDi=8 %, 60 Hz 4 Industrie de la marine **[3] Tension secteur** (caractères 8) **[8] Freinage et sécurité** (caractère 15) 4 380-480 V X Sans IGBT de freinage 7 525-690 V (UL 525-600 V) B IGBT de freinage **[4] Normes et standards** (caractère 9) T Safe Torque Off (absence sûre du couple) I CEI U IGBT de freinage + Safe Torque Off U UL **[9] Entrée secteur** (caractère 16-17) **[5] Puissance** (caractères 10-12) MX Aucun 110 110 kW / 150 Hp M1 Sectionneur fusible 132 132 kW / 200 HpM2 Sectionneur non fusible 160 160 kW / 250 HpM3 Disjoncteur (MCCB) 200 200 kW / 300 HpM4 Le contacteur 250 250 kW / 350 HpMA Sectionneur fusible + contacteur 315 315 kW / 450 Hp MB Sectionneur non fusible + contacteur 355 355 kW / 500 Hp MC Réactance CA + sectionneur fusible 400 400 kW / 550 HpMD Réactance CA + sectionneur fusible + contacteur 450 450 kW / 600 Hp500 500 kW / 650 HpME Réactance CA + sectionneur non fusible 560 560 kW / 750 HpMF Réactance CA + disjoncteur (MCCB) 630 630 kW / 900 HpMG Réactance CA + contacteur 710 710 kW / 1000 HpMH Réactance CA + sectionneur non fusible + contacteur 800 800 kW / 1200 Hp
 
-![](_img/p0064-03.png){width=341px}
+![](_img/p0064-03.png){width=347px}
 
 **[10] Filtre de sortie** (caractère 18) X Aucun P dU/dt S Sinus C Mode commun 1 Mode commun + dU/dt 2 Mode commun + sinus
-
-![](_img/p0064-05.png){width=53px}
 
 **[11] Réservé** (caractère 19) X Aucun
 
 **[12] Arrivée des câbles** (caractère 20) X Bas T Haut L Secteur en haut, moteur en bas M Secteur en bas, moteur en haut
 
-![](_img/p0064-08.png){width=53px}
-
 **[13] Alimentation auxiliaire** (caractère 21) 1 230 V CA externe 2 230 V CA interne 4 230 V CA interne + 24 V CC interne 5 230 V CA externe + 24 V CC interne 6 120 V CA externe 7 120 V CA interne 8 120 V CA interne + 24 V CC interne 9 120 V CA externe + 24 V CC interne **[14] Refroidissement par canal arrière** (caractère 22)
 
 X Entrée basse, sortie haute 1 Entrée arrière, sortie arrière C Entrée arrière, sortie haute P Entrée basse, sortie arrière N Aucun
 
-![](_img/p0064-11.png){width=53px}
-
 **[15] Option fonction auxiliaire** (caractère 23-24)
 
 AX Pas d’options auxiliaires A1 Prise CA + éclairage d’armoire A2 Bornes d’E/S étendues A3 Réchauffage d’armoire A4 Commande réchauffage moteur A5 Contrôleur d’isolement AA Prise CA + éclairage d’armoire + bornes d’E/S étendues AB Prise CA + éclairage d’armoire  + réchauffage d’armoire CA Prise CA + éclairage d’armoire  + commande réchauffage moteur AD Prise CA + éclairage d’armoire + contrôleur d’isolement
-
-![](_img/p0064-14.png){width=53px}
 
 <span id="page-65"></span>
 

@@ -124,8 +124,6 @@ Select the event that triggers the user-defined action and message.
 </table>
 </div>
 
-![](../../_img/p0341-12.png){width=702px}
-
 <span id="page-342"></span>
 
 <div class="pdf-table">
@@ -171,8 +169,6 @@ Select the event that triggers the user-defined action and message.
 </table>
 </div>
 
-![](../../_img/p0342-02.png){width=701px}
-
 <span id="page-343"></span>
 
 ### 13-91 Alert Action
@@ -209,8 +205,6 @@ Select the action that the drive performs when the event defined in parameter 13
 <tr><td>[14]</td><td>Trip lock</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0343-06.png){width=362px}
 
 ### 13-92 Alert Text
 

@@ -14,7 +14,7 @@ Lever toujours le variateur par les anneaux de levage prévus à cet effet. Util
 
 ![](_img/p0152-11.png){width=107px}
 
-![](_img/p0152-12.png){width=99px}
+![](_img/p0152-12.png){width=104px}
 
 #### RISQUE DE BLESSURES OU DE DÉCÈS
 

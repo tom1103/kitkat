@@ -96,8 +96,6 @@ Select the interpretation of the control and status words corresponding to the i
 </table>
 </div>
 
-![](../../_img/p0048-03.png){width=701px}
-
 <span id="page-49"></span>
 
 <div class="pdf-table">
@@ -126,8 +124,6 @@ Select the interpretation of the control and status words corresponding to the i
 <tr><td>[66]</td><td>Comparator 6</td><td>See parameter group 13-1* Comparators. If comparator 6 is evaluated as true, the output goes high. Otherwise, it is low.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0049-02.png){width=720px}
 
 <span id="page-50"></span>
 
@@ -182,8 +178,6 @@ Select the interpretation of the control and status words corresponding to the i
 <tr><td>[197]</td><td>Fire mode/Emcy mode was active</td><td>The drive has been operating in fire mode/emergency mode.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0051-02.png){width=720px}
 
 <span id="page-52"></span>
 
@@ -352,8 +346,6 @@ This is an array parameter with 16 elements, 1 element for each bit in range 0â€
 </table>
 </div>
 
-![](../../_img/p0057-04.png){width=720px}
-
 <span id="page-58"></span>
 
 <div class="pdf-table">
@@ -432,8 +424,6 @@ This is an array parameter with 16 elements, 1 element for each bit in range 0â€
 <tr><td>[10078]</td><td>Tracking error alarm</td><td>NOTE: This option is only available in VLTÂ® AutomationDrive FC 301/FC 302.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0059-02.png){width=720px}
 
 <span id="page-60"></span>
 

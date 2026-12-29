@@ -483,9 +483,7 @@ U<sup>2</sup> où Ssc = Zalimentation<sup>et Séqu =U×Iéqu</sup>
 
 - La distorsion de tension des harmoniques entraîne des perturbations sur les autres charges et augmentent leurs pertes.
 
-![](_img/p0060-15.png){width=104px}
-
-![](_img/p0060-17.png){width=298px}
+![](_img/p0060-15.png){width=303px}
 
 **Illustration 5.6 Effets négatifs des harmoniques**
 

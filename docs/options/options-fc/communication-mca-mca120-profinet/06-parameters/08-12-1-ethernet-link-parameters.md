@@ -117,8 +117,6 @@ Forces the duplex for each port to full or half duplex. If parameter 12-12 Auto 
 </table>
 </div>
 
-![](../_img/p0089-18.png){width=720px}
-
 <span id="page-90"></span>
 
 MAC addresses of currently active supervisors.

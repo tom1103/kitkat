@@ -60,12 +60,6 @@ La fonction « Contrôle 2 ph. » permet au démarreur progressif de contrôler 
 
 <span id="page-63"></span>
 
-![](_img/p0063-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Fonctionnement
-
 La fonction « Contrôle 2 ph. » ne prend pas en charge le démarrage ou l’arrêt progressif par contrôle progressif. En contrôle biphasé, le démarreur progressif utilise le démarrage progressif par courant constant et l’arrêt progressif par rampe de tension programmée. Si la fonction « Contrôle 2 ph. » est activée, les paramètres 2-3 et 2-4 doivent être réglés de manière appropriée.
 
 ## R E M A R Q U E
@@ -114,8 +108,6 @@ Un circuit de déclenchement externe (tel qu’un commutateur d’alarme basse p
 
 <span id="page-64"></span>
 
-![](_img/p0064-03.png){width=68px}
-
 ## 9.7 Méthodes de commande habituelles
 
 Les exigences d’une application diffèrent d’une installation à l’autre, mais les méthodes répertoriées ci-dessous constituent souvent un bon point de départ pour des applications courantes.
@@ -151,12 +143,6 @@ Les exigences d’une application diffèrent d’une installation à l’autre, 
 </div>
 
 <span id="page-65"></span>
-
-![](_img/p0065-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Fonctionnement
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -195,8 +181,6 @@ Le démarrage par rampe de courant peut être utilisé pour les applications où
 
 <span id="page-66"></span>
 
-![](_img/p0066-03.png){width=68px}
-
 - La charge peut varier entre les démarrages (par exemple un convoyeur qui peut démarrer chargé ou déchargé). Régler le paramètre 2-3 Courant initial sur un niveau permettant de démarrer le moteur avec une charge faible. Ensuite, régler le paramètre 2-4 Limite de courant à un niveau permettant de démarrer le moteur avec une charge lourde.
 
 - La charge se met en mouvement facilement, mais le temps de démarrage doit être prolongé (par exemple, une pompe centrifuge sur laquelle la pression des canalisations doit monter lentement).
@@ -224,12 +208,6 @@ Le dégommage peut contribuer au démarrage des charges qui nécessitent un coup
 **Illustration 31: Exemple de dégommage utilisé avec un courant constant**
 
 <span id="page-67"></span>
-
-![](_img/p0067-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Fonctionnement
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -274,12 +252,6 @@ La valeur combinée ne doit pas dépasser la valeur nominale du démarreur progr
 - 3 Tps rampe démar. (paramètre 2- 2) 6 Courant moteur 2
 
 <span id="page-68"></span>
-
-![](_img/p0068-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Fonctionnement
 
 ### 9.8.5 Contrôle progressif pour le démarrage
 
@@ -327,8 +299,6 @@ La charge peut continuer à fonctionner une fois la rampe d’arrêt terminée.
 
 <span id="page-69"></span>
 
-![](_img/p0069-03.png){width=68px}
-
 ![](_img/p0069-04.png){width=324px}
 
 **Illustration 34: Exemple de TVR**
@@ -356,12 +326,6 @@ En cas de remplacement d’un moteur raccordé à un démarreur progressif progr
 **Illustration 35: Exemple d’arrêt par contrôle progressif (paramètre 2-11 Profil arrêt prog)**
 
 <span id="page-70"></span>
-
-![](_img/p0070-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Fonctionnement
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -410,10 +374,6 @@ Le freinage provoque un échauffement plus rapide du moteur que la vitesse calcu
 
 <span id="page-71"></span>
 
-![](_img/p0071-02.png){width=68px}
-
-### Fonctionnement
-
 ![](_img/p0071-04.png){width=324px}
 
 **Illustration 36: Exemple de durée de freinage**
@@ -454,8 +414,6 @@ Réglage des paramètres :
 
 <span id="page-72"></span>
 
-![](_img/p0072-03.png){width=68px}
-
 ![](_img/p0072-04.png){width=381px}
 
 **Illustration 37: Exemple de câblage pour freinage progressif**
@@ -478,10 +436,6 @@ Le nettoyage de la pompe démarre le moteur en marche arrière, puis en marche a
 Le nettoyage de la pompe est contrôlé par l’entrée de démarrage/arrêt (START, COM+). Régler une entrée programmable sur « Nettoyage pompe » (voir le paramètre 7-1 Fonction entrée A pour plus de détails). S’assurer que l’entrée est fermée lorsque le signal de démarrage est appliqué.
 
 <span id="page-73"></span>
-
-![](_img/p0073-02.png){width=68px}
-
-### Manuel d’utilisation
 
 ![](_img/p0073-04.png){width=411px}
 
@@ -508,8 +462,6 @@ Le premier démarrage après le changement de direction se fera à courant const
 Si une protection de la séquence de phases est requise, installer le contacteur inverseur du côté de la sortie (moteur) du démarreur progressif.
 
 <span id="page-74"></span>
-
-![](_img/p0074-03.png){width=68px}
 
 ![](_img/p0074-04.png){width=381px}
 
@@ -538,10 +490,6 @@ Le couple maximal disponible en jogging vers l’avant correspond à environ 50-
 Le paramètre 2-8 Couple impuls. et le paramètre 3-10 Couple impuls.-2 commandent le couple de jogging maximal disponible appliqué au moteur par le démarreur progressif.
 
 <span id="page-75"></span>
-
-![](_img/p0075-02.png){width=68px}
-
-### Fonctionnement
 
 ## R E M A R Q U E
 
@@ -576,12 +524,6 @@ Lorsqu’il est raccordé en triangle intérieur, le démarreur progressif ne d�
 
 <span id="page-76"></span>
 
-![](_img/p0076-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Fonctionnement
-
 ## R E M A R Q U E
 
 Si le démarreur progressif ne détecte pas correctement le raccordement du moteur, utiliser le paramètre 20-6 Raccordement mot.
@@ -599,5 +541,3 @@ Pour utiliser les réglages secondaires du moteur, régler une entrée programma
 Le démarreur progressif utilise les réglages secondaires du moteur pour contrôler le démarrage lorsque celui-ci est commandé via une entrée programmable (voir le paramètre 7-1 Fonction entrée A et le paramètre 7-5 Fonction entrée B).
 
 <span id="page-77"></span>
-
-![](_img/p0077-03.png){width=68px}

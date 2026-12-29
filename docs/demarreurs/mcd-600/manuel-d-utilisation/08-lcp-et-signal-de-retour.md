@@ -30,10 +30,6 @@ Le LCP à distance peut être utilisé pour commander le démarreur progressif s
 
 <span id="page-59"></span>
 
-![](_img/p0059-02.png){width=68px}
-
-### LCP et signal de retour
-
 ## R E M A R Q U E
 
 Le LCP peut être raccordé ou retiré en toute sécurité lorsque le démarreur progressif fonctionne. Il n’est pas nécessaire de supprimer la tension réseau ou de commande.
@@ -76,8 +72,6 @@ Si le paramètre 1-1 Source commande est réglé sur Clavier distant, la suppres
 
 <span id="page-60"></span>
 
-![](_img/p0060-03.png){width=68px}
-
 ## 8.3 Réglage du contraste de l’affichage
 
 ## R E M A R Q U E
@@ -114,17 +108,11 @@ Si tous les voyants sont éteints, le démarreur progressif ne reçoit pas de te
 
 Lors de la mise sous tension, l’écran d’informations relatives au démarreur progressif donne des informations sur le calibre, les versions logicielles et le numéro de série du démarreur progressif.
 
-![](_img/p0060-18.png){width=84px}
+![](_img/p0060-18.png){width=217px}
 
 **Illustration 27: Écran d’accueil**
 
 <span id="page-61"></span>
-
-![](_img/p0061-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### LCP et signal de retour
 
 - 1 Versions du logiciel : Interface utilisateur, contrôle du moteur, LCP à distance (la version du logiciel du LCP à distance n’est affichée que lorsqu’un LCP à distance est connecté)
 
@@ -177,5 +165,3 @@ Si un LCP à distance est raccordé, appuyer sur [Graph] pour modifier les donn�
 - les données de l’entrée analogique de la carte avancée (si installée).
 
 <span id="page-62"></span>
-
-![](_img/p0062-03.png){width=68px}

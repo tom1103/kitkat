@@ -118,8 +118,6 @@ Les variateurs VLT<sup>®</sup> décrits dans ce manuel sont disponibles sous fo
 
 <span id="page-14"></span>
 
-#### Vue d'ensemble des produits
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Taille de boîtier</strong></th><th><strong>E1h</strong></th><th><strong>E2h</strong></th><th><strong>E3h</strong></th><th><strong>E4h</strong></th></tr>
@@ -213,8 +211,6 @@ Les variateurs VLT<sup>®</sup> décrits dans ce manuel sont disponibles sous fo
 - 4) Avec répartition de la charge et bornes régénératrices en option.
 
 <span id="page-16"></span>
-
-#### Vue d'ensemble des produits
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

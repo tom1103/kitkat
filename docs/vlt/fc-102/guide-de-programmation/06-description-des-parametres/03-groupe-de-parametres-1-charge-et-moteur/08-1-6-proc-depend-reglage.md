@@ -61,8 +61,6 @@ Saisir la valeur en % pour compenser la tension en fonction de la charge quand l
 </table>
 </div>
 
-![](../../_img/p0104-14.png){width=701px}
-
 <span id="page-105"></span>
 
 **REMARQUE**

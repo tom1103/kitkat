@@ -124,8 +124,6 @@ Shows the actual value of feedback 2.
 </table>
 </div>
 
-![](../../_img/p0191-20.png){width=720px}
-
 <span id="page-192"></span>
 
 ### P 5.10.1.8 Feedback 3 Value
@@ -367,8 +365,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0194-18.png){width=701px}
-
 <span id="page-195"></span>
 
 <div class="pdf-table">
@@ -573,8 +569,6 @@ Select the digital input used as bit 0 addressing the preset reference.
 </table>
 </div>
 
-![](../../_img/p0197-17.png){width=720px}
-
 <span id="page-198"></span>
 
 <div class="pdf-table">
@@ -738,8 +732,6 @@ Set the fieldbus reference scale equal to 100% reference.
 </table>
 </div>
 
-![](../../_img/p0199-21.png){width=720px}
-
 <span id="page-200"></span>
 
 <div class="pdf-table">
@@ -803,8 +795,6 @@ The following are the selections for the parameter.
 <tr><td>5</td><td>Converted Signal 3</td><td>Readout from Signal Converter 3.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0200-11.png){width=701px}
 
 <span id="page-201"></span>
 
@@ -1116,8 +1106,6 @@ Set the reference point where the auto tuning is executed. Values are entered in
 </table>
 </div>
 
-![](../../_img/p0204-19.png){width=701px}
-
 <span id="page-205"></span>
 
 ### P 5.10.7.3 Closed Loop Type
@@ -1195,8 +1183,6 @@ Set the analog input terminal for the relative humidity measurement.
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0205-20.png){width=720px}
 
 <span id="page-206"></span>
 

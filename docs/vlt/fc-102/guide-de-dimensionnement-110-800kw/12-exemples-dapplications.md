@@ -163,11 +163,7 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 L'Illustration 12.4 montre un exemple avec le contrôleur de cascade de base intégré, une pompe à vitesse variable (principale) et deux pompes à vitesse fixe, un transmetteur 4-20 mA et un verrouillage de sécurité du système.
 
-![](_img/p0208-05.png){width=643px}
-
-![](_img/p0208-06.png){width=55px}
-
-![](_img/p0208-07.png){width=55px}
+![](_img/p0208-05.png){width=649px}
 
 **Illustration 12.4 Schéma de câblage du contrôleur de cascade**
 

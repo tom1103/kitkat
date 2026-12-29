@@ -37,8 +37,6 @@
 </table>
 </div>
 
-![](_img/p0275-04.png){width=720px}
-
 <span id="page-276"></span>
 
 <div class="pdf-table">
@@ -252,8 +250,6 @@
 <tr><td></td><td></td><td>5.5.3.20</td><td>Activer potentiomètre</td><td>45</td><td>enum</td></tr>
 </table>
 </div>
-
-![](_img/p0280-02.png){width=701px}
 
 <span id="page-281"></span>
 
@@ -500,8 +496,6 @@
 </table>
 </div>
 
-![](_img/p0286-02.png){width=701px}
-
 <span id="page-287"></span>
 
 <div class="pdf-table">
@@ -591,8 +585,6 @@
 
 <span id="page-289"></span>
 
-Variateurs de fréquence iC2-Micro > Guide d’application > Annexe
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Indice du groupe</strong></th><th><strong>Nom du groupe</strong></th><th><strong>Indice de para-mètre</strong></th><th><strong>Nom du paramètre</strong></th><th><strong>Numéro de para-mètre</strong></th><th><strong>Type</strong></th></tr>
@@ -607,8 +599,6 @@ Variateurs de fréquence iC2-Micro > Guide d’application > Annexe
 </div>
 
 <span id="page-290"></span>
-
-![](_img/p0290-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

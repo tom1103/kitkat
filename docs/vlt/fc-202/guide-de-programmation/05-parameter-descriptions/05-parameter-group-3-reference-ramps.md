@@ -430,8 +430,6 @@ Enter the quick–stop ramp-down time, that is the deceleration time from the sy
 </table>
 </div>
 
-![](../_img/p0130-11.png){width=701px}
-
 <span id="page-131"></span>
 
 <div class="pdf-table">

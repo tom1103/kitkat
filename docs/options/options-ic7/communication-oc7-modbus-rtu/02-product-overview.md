@@ -407,8 +407,6 @@ Response
 
 <span id="page-19"></span>
 
-iC7 Series Modbus RTU > Operating Guide > Product Overview
-
 The coil status in the response telegram is packed as 1 coil per bit of the data field. Status is indicated as: 1 = ON; 0 = OFF. The lsb of the 1st data byte contains the coil addressed in the query. The other coils follow toward the high-order end of this byte, and from low order to high order in subsequent bytes.
 
 If the returned coil quantity is not a multiple of 8, the remaining bits in the final data byte are padded with values 0 (toward the highorder end of the byte). The byte count field specifies the number of complete bytes of data.

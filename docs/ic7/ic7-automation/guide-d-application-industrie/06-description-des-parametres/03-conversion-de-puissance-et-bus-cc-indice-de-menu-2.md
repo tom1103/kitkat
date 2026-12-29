@@ -65,8 +65,6 @@ Indique le courant RMS de la phase U.
 </table>
 </div>
 
-![](../_img/p0091-20.png){width=701px}
-
 <span id="page-92"></span>
 
 <div class="pdf-table">
@@ -406,8 +404,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../_img/p0096-17.png){width=702px}
-
 <span id="page-97"></span>
 
 #### P 2.2.1.16 Temporisation limite de puissance mode moteur
@@ -482,8 +478,6 @@ Configurer la vitesse minimale du ventilateur de refroidissement interne.
 </table>
 </div>
 
-![](../_img/p0097-20.png){width=701px}
-
 <span id="page-98"></span>
 
 <div class="pdf-table">
@@ -548,8 +542,6 @@ Sélectionner le mode d’exploitation du ventilateur principal.
 </table>
 </div>
 
-![](../_img/p0098-16.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -560,8 +552,6 @@ Voici les sélections pour le paramètre.
 <tr><td>2</td><td>Fonctionnement du refroidisseur</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0098-19.png){width=702px}
 
 <span id="page-99"></span>
 
@@ -580,8 +570,6 @@ Active la fonctionnalité de réessai (sous-tension) après un défaut.
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0099-07.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -604,8 +592,6 @@ Sélectionner le niveau de déclassement en cas de dépassement des limites opé
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0099-13.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -638,8 +624,6 @@ Voici les sélections pour le paramètre.
 <tr><td>1</td><td>Défaut</td><td>Le variateur émet un défaut s’il détecte une ondulation excessive de la tension du bus CC.</td></tr>
 </table>
 </div>
-
-![](../_img/p0099-21.png){width=702px}
 
 <span id="page-100"></span>
 
@@ -745,8 +729,6 @@ Active le contrôleur à perte constante. Cette fonction permet de maintenir une
 </table>
 </div>
 
-![](../_img/p0101-09.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -771,8 +753,6 @@ Active le contrôleur de surtension du bus CC. Il est recommandé de désactiver
 </table>
 </div>
 
-![](../_img/p0101-16.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -786,8 +766,6 @@ Voici les sélections pour le paramètre.
 ### P 2.3.2.2 Contrôle de surtension Kp
 
 <span id="page-102"></span>
-
-#### Description des paramètres
 
 Configurer la mise à l’échelle du gain proportionnel du contrôle de surtension.
 
@@ -1014,8 +992,6 @@ Permet à l’indice de modulation de dépasser 1.0.
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0105-08.png){width=362px}
 
 Voici les sélections pour le paramètre.
 

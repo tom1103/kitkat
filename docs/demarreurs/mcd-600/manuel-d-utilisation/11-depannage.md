@@ -66,8 +66,6 @@ Les problèmes concernant le moteur, l’environnement ou l’installation peuve
 
 <span id="page-123"></span>
 
-![](_img/p0123-03.png){width=68px}
-
 - Un déséquilibre sur la tension secteur d’entrée.
 
 - Un problème avec les enroulements du moteur.
@@ -154,8 +152,6 @@ Un défaut de temps de démarrage excessif peut survenir dans les conditions sui
 
 <span id="page-124"></span>
 
-![](_img/p0124-03.png){width=68px}
-
 ### 11.2.10 Déf. allum. Px (où X est la phase 1, 2 ou 3)
 
 ### Cause
@@ -231,8 +227,6 @@ Ce déclenchement n’est pas ajustable. La fréquence du secteur se trouve hors
 - Vérifier le paramètre 6-15 Fréquence.
 
 <span id="page-125"></span>
-
-![](_img/p0125-03.png){width=68px}
 
 ### 11.2.15 Défaut de terre
 
@@ -316,8 +310,6 @@ Le capteur de pression raccordé à la carte avancée a activé la protection co
 
 <span id="page-126"></span>
 
-![](_img/p0126-03.png){width=68px}
-
 - Paramètre 32-2 Tempo dém h press.
 
    - Paramètre 32-3 Tempo rép h press.
@@ -400,10 +392,6 @@ Ce déclenchement n’est pas ajustable. Pendant les vérifications de prédéma
 
 <span id="page-127"></span>
 
-![](_img/p0127-02.png){width=68px}
-
-### Manuel d’utilisation
-
 descendu sous la barre des 10 % du courant de pleine charge programmé du moteur pendant plus de 1 seconde. Cette chute de courant indique que la phase entrante ou le raccordement au moteur a été perdu(e).
 
 ### Dépannage
@@ -483,8 +471,6 @@ Le capteur de pression raccordé à la carte à puce a activé la protection con
 - Vérifier les paramètres suivants :
 
 <span id="page-128"></span>
-
-![](_img/p0128-03.png){width=68px}
 
 - Paramètre 30-1 Type capt press.
 
@@ -568,8 +554,6 @@ Le moteur a atteint sa capacité thermique maximale. Les situations suivantes pe
 
 <span id="page-129"></span>
 
-![](_img/p0129-02.png){width=68px}
-
 ### Dépannage
 
 ## R E M A R Q U E
@@ -646,8 +630,6 @@ La surintensité a dépassé le niveau défini au paramètre 5-5 Surintensité p
 
 <span id="page-130"></span>
 
-![](_img/p0130-03.png){width=68px}
-
 ### 11.2.36 Puissance excess.
 
 ### Cause
@@ -719,8 +701,6 @@ La séquence de phases sur les bornes secteur du démarreur progressif (L1, L2, 
    - Paramètre 6-16 Ordre des phases.
 
 <span id="page-131"></span>
-
-![](_img/p0131-03.png){width=68px}
 
 ### 11.2.40 Perte réseau
 
@@ -795,8 +775,6 @@ La température des thyristors, calculée par le modèle thermique, est trop él
 - Il n’y a pas de paramètres associés à ce message de déclenchement.
 
 <span id="page-132"></span>
-
-![](_img/p0132-03.png){width=68px}
 
 ### 11.2.46 Communication démarreur
 
@@ -878,8 +856,6 @@ Le moteur a subi une forte baisse de puissance, due à une perte de charge. Cela
 
 <span id="page-133"></span>
 
-![](_img/p0133-03.png){width=68px}
-
 ### 11.2.52 Sous-tension
 
 ### Cause
@@ -951,10 +927,6 @@ Voir le Tableau 215 lorsque le démarreur progressif ne fonctionne pas comme pr�
 
 <span id="page-134"></span>
 
-![](_img/p0134-01.png){width=68px}
-
-### Manuel d’utilisation
-
 ### Dépannage
 
 <div class="pdf-table">
@@ -970,10 +942,6 @@ Voir le Tableau 215 lorsque le démarreur progressif ne fonctionne pas comme pr�
 </div>
 
 <span id="page-135"></span>
-
-![](_img/p0135-01.png){width=68px}
-
-### Manuel d’utilisation
 
 ### Dépannage
 
@@ -994,5 +962,3 @@ Voir le Tableau 215 lorsque le démarreur progressif ne fonctionne pas comme pr�
 </div>
 
 <span id="page-136"></span>
-
-![](_img/p0136-03.png){width=68px}

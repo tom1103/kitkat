@@ -54,10 +54,6 @@ Si les entrées digitales 7, 8 ou 9 doivent être activées à l'aide d'une alim
 
 <span id="page-156"></span>
 
-#### Options et accessoires
-
-#### Manuel de configuration
-
 |Entrée digitale - Borne X30/1-4||
 |---|---|
 |Nombre d'entrées digitales|3|
@@ -173,11 +169,7 @@ L'option codeur ne prend pas en charge les variateurs de fréquence FC 302 fabri
 
 <span id="page-158"></span>
 
-#### Manuel de configuration
-
-![](_img/p0158-02.png){width=307px}
-
-![](_img/p0158-03.png){width=132px}
+![](_img/p0158-02.png){width=312px}
 
 ![](_img/p0158-04.png){width=305px}
 
@@ -195,7 +187,7 @@ L'option codeur ne prend pas en charge les variateurs de fréquence FC 302 fabri
 
 **Longueur max. de câble 150 m.**
 
-![](_img/p0158-12.png){width=383px}
+![](_img/p0158-12.png){width=386px}
 
 L'option résolveur MCB 103 sert d'interface entre le signal de retour du moteur du résolveur et le VLT<sup>®</sup> AutomationDrive. Les résolveurs sont généralement utilisés comme dispositif de retour de moteur pour les moteurs synchrones à aimant permanent sans balais.
 
@@ -208,8 +200,6 @@ L'option résolveur MCB 103 sert d'interface entre le signal de retour du moteur
 Sélection de paramètres : 17-5* Interface résolveur.
 
 L'option de résolveur MCB 103 gère plusieurs types de résolveurs.
-
-![](_img/p0158-19.png){width=138px}
 
 **Illustration 11.4 Codeur SinCos Hiperface**
 
@@ -316,9 +306,7 @@ L'option de relais MCB 105 inclut 3 contacts SPDT et doit être installée dans 
 
 <span id="page-161"></span>
 
-![](_img/p0161-03.png){width=227px}
-
-![](_img/p0161-04.png){width=63px}
+![](_img/p0161-03.png){width=312px}
 
 ![](_img/p0161-05.png){width=311px}
 
@@ -979,9 +967,7 @@ IP20/IP4X top/TYPE 1 est une protection optionnelle disponible pour les appareil
 
 La protection IP4X peut s'appliquer à toutes les variantes IP20 FC 30X standards.
 
-![](_img/p0174-09.png){width=254px}
-
-![](_img/p0174-10.png){width=285px}
+![](_img/p0174-09.png){width=310px}
 
 ![](_img/p0174-11.png){width=305px}
 
@@ -1013,8 +999,6 @@ Orifices pour presse-étoupes :
 
 <span id="page-175"></span>
 
-#### Options et accessoires
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Type de protection</strong></th><th><strong>Hauteur A [mm]</strong></th><th><strong>Largeur B [mm]</strong></th><th><strong>Profondeur C* [mm]</strong></th></tr>
@@ -1035,9 +1019,7 @@ Orifices pour presse-étoupes :
 
 **Illustration 11.25 Protection de type B3**
 
-![](_img/p0175-07.png){width=285px}
-
-![](_img/p0175-08.png){width=285px}
+![](_img/p0175-07.png){width=314px}
 
 **Illustration 11.26 Protections de types B4, C3, C4**
 
@@ -1116,7 +1098,7 @@ Mesurer la distance A ou B et positionner le support supérieur mais ne pas le s
 
 **Étape 3**
 
-![](_img/p0177-11.png){width=161px}
+![](_img/p0177-11.png){width=311px}
 
 **Étape 2**
 

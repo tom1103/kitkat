@@ -144,8 +144,6 @@ Select the input used to activate emergency mode.
 </table>
 </div>
 
-![](../../_img/p0254-16.png){width=701px}
-
 <span id="page-255"></span>
 
 <div class="pdf-table">
@@ -306,8 +304,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0256-18.png){width=701px}
-
 <span id="page-257"></span>
 
 ### P 5.37.2.14 Ref. Loss Response Fixed Speed Reference
@@ -384,8 +380,6 @@ Set the minimum value of the reference. It defines the lower point for the scali
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0257-19.png){width=720px}
 
 <span id="page-258"></span>
 
@@ -705,8 +699,6 @@ Set the maximum value used for the normalization of emergency mode process contr
 </table>
 </div>
 
-![](../../_img/p0261-21.png){width=720px}
-
 <span id="page-262"></span>
 
 <div class="pdf-table">
@@ -863,8 +855,6 @@ Select the digital input used as bit 0 addressing the preset reference.
 </table>
 </div>
 
-![](../../_img/p0263-20.png){width=720px}
-
 <span id="page-264"></span>
 
 <div class="pdf-table">
@@ -1014,8 +1004,6 @@ P 5.37.5.8 Feedback 2 Minimum Scaling
 <tr><td><strong>Parameter Number:</strong></td><td>6878</td><td><strong>Unit:</strong></td><td>CustomProcessUnit</td></tr>
 </table>
 </div>
-
-![](../../_img/p0265-14.png){width=720px}
 
 <span id="page-266"></span>
 

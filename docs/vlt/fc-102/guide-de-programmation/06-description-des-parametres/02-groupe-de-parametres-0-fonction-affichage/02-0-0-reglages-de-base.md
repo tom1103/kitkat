@@ -30,8 +30,6 @@ Définit la langue qui sera utilisée pour l’affichage. Le variateur est fourn
 </table>
 </div>
 
-![](../../_img/p0049-15.png){width=720px}
-
 <span id="page-50"></span>
 
 <div class="pdf-table">
@@ -83,8 +81,6 @@ Les informations affichées à l’écran dépendent des réglages du paramètre
 <tr><td>[1]*</td><td>Hz</td><td>Sélectionner pour afficher les variables de vitesse du moteur et les paramètres utilisant la fréquence de sortie (Hz).</td></tr>
 </table>
 </div>
-
-![](../../_img/p0050-09.png){width=701px}
 
 <span id="page-51"></span>
 

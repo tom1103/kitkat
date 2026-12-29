@@ -48,8 +48,6 @@ Shows the L2-L3 line voltage (RMS).
 </table>
 </div>
 
-![](../../_img/p0328-22.png){width=701px}
-
 <span id="page-329"></span>
 
 <div class="pdf-table">
@@ -132,8 +130,6 @@ Shows the nominal current of the unit.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
 </table>
 </div>
-
-![](../../_img/p0329-20.png){width=720px}
 
 <span id="page-330"></span>
 
@@ -454,8 +450,6 @@ Shows the actual motor shaft power in % of the nominal motor shaft power.
 <tr><td><strong>Parameter Number:</strong></td><td>1707</td><td><strong>Unit:</strong></td><td>%</td></tr>
 </table>
 </div>
-
-![](../../_img/p0333-21.png){width=720px}
 
 <span id="page-334"></span>
 
@@ -907,8 +901,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0340-08.png){width=701px}
-
 <span id="page-341"></span>
 
 <div class="pdf-table">
@@ -1202,8 +1194,6 @@ Shows the speed reference.
 </table>
 </div>
 
-![](../../_img/p0344-21.png){width=701px}
-
 <span id="page-345"></span>
 
 ### P 5.8.1.8 Speed Reference Before Ramp
@@ -1346,8 +1336,6 @@ Shows the actual motor torque.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read Only</td></tr>
 </table>
 </div>
-
-![](../../_img/p0346-19.png){width=701px}
 
 <span id="page-347"></span>
 

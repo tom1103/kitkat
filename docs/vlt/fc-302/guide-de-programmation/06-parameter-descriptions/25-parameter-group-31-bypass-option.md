@@ -56,8 +56,6 @@ Setting the time delay to pass from the drive experiences an alarm that stops it
 </table>
 </div>
 
-![](../_img/p0636-18.png){width=701px}
-
 <span id="page-637"></span>
 
 <div class="pdf-table">

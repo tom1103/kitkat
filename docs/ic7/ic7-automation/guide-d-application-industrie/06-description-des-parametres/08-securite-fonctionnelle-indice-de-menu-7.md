@@ -48,8 +48,6 @@ Sélectionner l’entrée pour acquitter une panne d’E/S de sécurité.
 </table>
 </div>
 
-![](../_img/p0282-21.png){width=701px}
-
 <span id="page-283"></span>
 
 ## 6.8.4 Safe Torque Off (STO)

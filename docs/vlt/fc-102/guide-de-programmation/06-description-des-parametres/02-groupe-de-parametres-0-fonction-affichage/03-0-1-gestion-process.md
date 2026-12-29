@@ -147,8 +147,6 @@ Afficher une liste de tous les process liés les uns aux autres à l’aide du p
 </table>
 </div>
 
-![](../../_img/p0055-13.png){width=720px}
-
 <span id="page-56"></span>
 
 <div class="pdf-table">

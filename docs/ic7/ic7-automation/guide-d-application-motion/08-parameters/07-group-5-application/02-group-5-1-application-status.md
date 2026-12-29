@@ -156,8 +156,6 @@ Shows the warning status word 1.
 </table>
 </div>
 
-![](../../_img/p0181-11.png){width=720px}
-
 <span id="page-182"></span>
 
 <div class="pdf-table">

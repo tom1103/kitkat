@@ -38,12 +38,6 @@
 
 <span id="page-119"></span>
 
-![](../_img/p0119-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 ![](../_img/p0119-04.png){width=664px}
 
 **Tableau 206: 20-5 – Tempo affichage**
@@ -88,10 +82,6 @@
 Le paramètre 20-7 Bipasse externe s’applique uniquement aux modèles MCD6-0590C – MCD6-1134C. La modification des réglages de ce paramètre n’a aucun effet sur les autres modèles.
 
 <span id="page-120"></span>
-
-![](../_img/p0120-02.png){width=68px}
-
-## Manuel d’utilisation
 
 **Tableau 209: 20-7 – Bipasse externe**
 

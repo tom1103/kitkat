@@ -16,7 +16,7 @@
 
 ## *130R1215*
 
-![](_img/p0001-03.png){width=66px}
+![](_img/p0001-03.png){width=504px}
 
 ##### M00330
 
@@ -87,7 +87,7 @@ _2) plaque de connexion à la terre incluse._
 |3.3 Raccordement au réseau<br>l Raccorder les fils de terre à la born<br>l Connecter le moteur aux bornes U|et au moteur<br>e PE.<br>, V et W.|**bv011.10**|
 |l Raccorder l'alimentation secteur a<br>(monophasée) et serrer.|ux bornes L1/L, L2 et L3/N (triphasée) ou L1/L et L3/Ne30||
 
-![](_img/p0001-29.png){width=106px}
+![](_img/p0001-29.png){width=163px}
 
 - Pour connaître le couple de serrage maximum requis, voir à l’arrière de la protection borniers.
 

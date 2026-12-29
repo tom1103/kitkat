@@ -90,8 +90,6 @@ Sélectionner la caractéristique de couple nécessaire. VT et AEO permettant de
 </table>
 </div>
 
-![](../../_img/p0082-04.png){width=701px}
-
 <span id="page-83"></span>
 
 <div class="pdf-table">

@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=139px}
-
 ### VLT® EtherNet/IP MCA 121
 
 VLT® HVAC Drive FC 102, VLT® Refrigeration Drive FC 103, VLT® AQUA Drive FC 202, VLT® AutomationDrive FC 301/FC 302, VLT® Decentral Drive FCD 302

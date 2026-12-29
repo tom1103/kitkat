@@ -4,7 +4,7 @@ Le panneau de commande local amovible (LCP) des variateurs Danfoss est doté d�
 
 <span id="page-31"></span>
 
-![](_img/p0031-00.png){width=513px}
+![](_img/p0031-00.png){width=794px}
 
 VLT® AutomationDrive FC 302 Protections IP55/IP66
 

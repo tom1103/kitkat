@@ -80,9 +80,7 @@
 
 <span id="page-99"></span>
 
-![](_img/p0099-02.png){width=570px}
-
-![](_img/p0099-03.png){width=174px}
+![](_img/p0099-02.png){width=575px}
 
 ![](_img/p0099-04.png){width=220px}
 
@@ -92,13 +90,11 @@
 
 <span id="page-101"></span>
 
-![](_img/p0101-01.png){width=113px}
+![](_img/p0101-01.png){width=127px}
 
 ![](_img/p0101-02.png){width=8px}
 
-![](_img/p0101-03.png){width=472px}
-
-![](_img/p0101-04.png){width=311px}
+![](_img/p0101-03.png){width=631px}
 
 ![](_img/p0101-05.png){width=635px}
 
@@ -122,7 +118,7 @@
 
 ## 6.1
 
-![](_img/p0102-06.png){width=644px}
+![](_img/p0102-06.png){width=650px}
 
 <span id="page-103"></span>
 
@@ -130,9 +126,7 @@
 
 <span id="page-104"></span>
 
-![](_img/p0104-01.png){width=170px}
-
-![](_img/p0104-02.png){width=358px}
+![](_img/p0104-01.png){width=363px}
 
 ![](_img/p0104-03.png){width=115px}
 
@@ -148,7 +142,7 @@
 
 ![](_img/p0107-01.png){width=169px}
 
-![](_img/p0107-03.png){width=22px}
+![](_img/p0107-03.png){width=32px}
 
 ![](_img/p0107-04.png){width=262px}
 
@@ -162,13 +156,11 @@
 
 <span id="page-109"></span>
 
-![](_img/p0109-01.png){width=638px}
-
-![](_img/p0109-02.png){width=492px}
+![](_img/p0109-01.png){width=650px}
 
 <span id="page-110"></span>
 
-![](_img/p0110-01.png){width=603px}
+![](_img/p0110-01.png){width=664px}
 
 ![](_img/p0110-02.png){width=8px}
 
@@ -178,7 +170,7 @@
 
 ![](_img/p0111-01.png){width=644px}
 
-![](_img/p0111-02.png){width=644px}
+![](_img/p0111-02.png){width=650px}
 
 <span id="page-112"></span>
 
@@ -206,19 +198,15 @@
 
 <span id="page-117"></span>
 
-![](_img/p0117-01.png){width=8px}
+![](_img/p0117-01.png){width=650px}
 
 ## D8h
-
-![](_img/p0117-03.png){width=644px}
-
-![](_img/p0117-04.png){width=311px}
 
 <span id="page-118"></span>
 
 ![](_img/p0118-01.png){width=9px}
 
-![](_img/p0118-02.png){width=10px}
+![](_img/p0118-02.png){width=33px}
 
 ![](_img/p0118-03.png){width=642px}
 
@@ -226,9 +214,9 @@
 
 ## Declaration of Conformity – VLT® HVAC Drive FC 102 Frequency Converters
 
-![](_img/p0119-03.png){width=627px}
+![](_img/p0119-03.png){width=652px}
 
-![](_img/p0119-04.jpg){width=632px}
+![](_img/p0119-04.jpg){width=652px}
 
 <span id="page-120"></span>
 
@@ -236,17 +224,17 @@
 
 e30bm416.12
 
-![](_img/p0120-03.png){width=603px}
+![](_img/p0120-03.png){width=650px}
 
-![](_img/p0120-04.jpg){width=605px}
+![](_img/p0120-04.jpg){width=650px}
 
 <span id="page-121"></span>
 
 ## Declaration of Conformity – VLT® AQUA Drive FC 202 Frequency Converters
 
-![](_img/p0121-03.png){width=614px}
+![](_img/p0121-03.png){width=652px}
 
-![](_img/p0121-04.png){width=600px}
+![](_img/p0121-04.png){width=652px}
 
 <span id="page-122"></span>
 

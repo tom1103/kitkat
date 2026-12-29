@@ -53,8 +53,6 @@ For operation in stressful conditions, Danfoss offers the DrivePro® Preventive 
 
 <span id="page-95"></span>
 
-iC7 Series Air-cooled System Modules > Design Guide > Maintenance
-
 **Table 44: Maintenance Schedule for Air-cooled Drives -** (continued)
 
 |**Component**|**Inspection**<br>**interval**<sup>(1)</sup>|**Service**<br>**schedule**<sup>(2)</sup>|**Preventive maintenance actions**|
@@ -143,9 +141,7 @@ The real-time clock (RTC) battery can be used to provide a reliable power source
 
 2. Disconnect the fan supply cables from the fan power supply.
 
-![](_img/p0097-04.png){width=600px}
-
-![](_img/p0097-05.png){width=484px}
+![](_img/p0097-04.png){width=642px}
 
 **Figure 85: Fan Supply Terminals**
 

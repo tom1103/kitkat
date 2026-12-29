@@ -29,8 +29,6 @@ La série de produits iC7 est conforme aux normes et directives en vigueur. Pour
 </table>
 </div>
 
-![](_img/p0017-09.png){width=702px}
-
 <span id="page-18"></span>
 
 **Tableau 3: Directives UE applicables aux variateurs - (suite)**

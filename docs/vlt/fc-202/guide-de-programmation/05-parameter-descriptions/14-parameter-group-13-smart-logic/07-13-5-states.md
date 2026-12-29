@@ -81,8 +81,6 @@
 </table>
 </div>
 
-![](../../_img/p0318-02.png){width=702px}
-
 <span id="page-319"></span>
 
 <div class="pdf-table">
@@ -403,8 +401,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 <tr><td>[245]</td><td>SL digital output F</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0326-02.png){width=362px}
 
 #### 13-54 SL Controller 2 Action
 
@@ -792,8 +788,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 </table>
 </div>
 
-![](../../_img/p0334-03.png){width=702px}
-
 <span id="page-335"></span>
 
 <div class="pdf-table">
@@ -969,8 +963,6 @@ Select the action corresponding to the SLC event. Actions are executed when the 
 <tr><td>[61]</td><td>Reset counter B</td><td>Resets counter B to 0.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0338-02.png){width=701px}
 
 <span id="page-339"></span>
 

@@ -907,8 +907,6 @@ Pour les filtres non inclus dans le tableau <u>Tableau 108, contacter Danfoss.</
 </table>
 </div>
 
-![](_img/p0194-10.png){width=703px}
-
 <span id="page-195"></span>
 
 **Tableau 109: Tableau de sélection des kits de mise à niveau IP21/UL type 1 - (suite)**
@@ -1136,8 +1134,6 @@ Les pièces qu’il peut être nécessaire de remplacer pendant la durée de vie
 <span id="page-201"></span>
 
 <span id="page-202"></span>
-
-![](_img/p0202-00.png){width=136px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

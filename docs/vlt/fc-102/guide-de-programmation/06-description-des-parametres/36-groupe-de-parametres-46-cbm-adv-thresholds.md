@@ -370,8 +370,6 @@ Régler la valeur de seuil qui définit une alarme basse pour la surveillance de
 </table>
 </div>
 
-![](../_img/p0689-14.png){width=720px}
-
 <span id="page-690"></span>
 
 <div class="pdf-table">

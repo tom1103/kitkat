@@ -38,12 +38,6 @@
 
 <span id="page-115"></span>
 
-![](../_img/p0115-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 **Tableau 178: 11-5 – Mode arrêt pompe**
 
 <div class="pdf-table">

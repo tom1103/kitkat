@@ -77,7 +77,7 @@ Lorsque des variateurs de fréquence sont utilisés avec des filtres sinus pour 
 
 Le variateur de fréquence permet d'utiliser tous les types de moteurs asynchrones triphasés standard. Les moteurs de petite taille sont généralement montés en étoile (230/400 V, Y). Les moteurs de grande taille sont normalement montés en triangle (400/690 V, Δ). Se référer à la plaque signalétique du moteur pour le mode de raccordement et la tension corrects.
 
-![](../_img/p0136-05.png){width=383px}
+![](../_img/p0136-05.png){width=386px}
 
 **Illustration 9.30 Raccordement du moteur pour les protections A1, A2 et A3**
 

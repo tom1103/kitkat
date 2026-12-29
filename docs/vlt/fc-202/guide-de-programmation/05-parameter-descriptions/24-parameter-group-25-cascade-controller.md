@@ -244,8 +244,6 @@ This parameter ensures that when a no-flow situation occurs, the fixed-speed pum
 </table>
 </div>
 
-![](../_img/p0525-03.png){width=362px}
-
 ### 25-27 Stage Function
 
 <div class="pdf-table">
@@ -265,8 +263,6 @@ If the stage function is set to [0] Disabled, parameter 25-28 Stage Function Tim
 <tr><td>[1]</td><td>Enabled</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0525-08.png){width=362px}
 
 ### 25-28 Stage Function Time
 
@@ -300,8 +296,6 @@ The destage function ensures that the lowest numbers of pumps are running to sav
 </table>
 </div>
 
-![](../_img/p0525-16.png){width=362px}
-
 ### 25-30 Destage Function Time
 
 <div class="pdf-table">
@@ -311,8 +305,6 @@ The destage function ensures that the lowest numbers of pumps are running to sav
 <tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0525-19.png){width=701px}
 
 <span id="page-526"></span>
 
@@ -744,8 +736,6 @@ Readout of the value for relay ON time. The cascade controller has separate coun
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0535-08.png){width=362px}
 
 Resets all elements in parameter 25-85 Relay ON Time counters.
 

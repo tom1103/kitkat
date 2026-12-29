@@ -753,8 +753,6 @@ _1) Optional IP21/UL Type 1 kit available._
 </table>
 </div>
 
-![](_img/p0201-08.png){width=720px}
-
 <span id="page-202"></span>
 
 **Table 119: Selection Table for Sine-wave Filter OF7S1 for iC7-HVACR Frames, Fx09–Fx12 -** (continued)
@@ -857,8 +855,6 @@ For filters not included in table <u>Table 118, contact Danfoss.</u>
 <tr><td>In-bottom/out-top cooling kit, FA10</td><td>FA10</td><td>176F4039</td></tr>
 </table>
 </div>
-
-![](_img/p0203-06.png){width=720px}
 
 <span id="page-204"></span>
 
@@ -1027,8 +1023,6 @@ Parts that may need to be replaced during the lifetime of the drive are availabl
 <span id="page-209"></span>
 
 <span id="page-210"></span>
-
-![](_img/p0210-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

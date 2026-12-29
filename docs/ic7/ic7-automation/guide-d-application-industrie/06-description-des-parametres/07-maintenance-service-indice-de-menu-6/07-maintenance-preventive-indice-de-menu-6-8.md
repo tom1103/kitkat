@@ -6,8 +6,6 @@ Lors de la configuration des paramètres à l’aide du panneau de commande ou d
 
 <span id="page-279"></span>
 
-#### Description des paramètres
-
 ![](../../_img/p0279-02.png){width=682px}
 
 **Illustration 78: Paramètres de maintenance préventive dans MyDrive Insight**

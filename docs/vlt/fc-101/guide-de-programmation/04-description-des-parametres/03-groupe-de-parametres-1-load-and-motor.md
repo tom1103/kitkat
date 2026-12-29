@@ -57,8 +57,6 @@ Sélectionner le mode U/f ou VVC+ comme principe de contrôle du moteur.
 </table>
 </div>
 
-![](../_img/p0047-07.png){width=703px}
-
 <span id="page-48"></span>
 
 Sélectionner la caractéristique de couple. VT et AEO permettant de faire des économies d’énergie.

@@ -10,13 +10,9 @@ With encoder termination enabled, a single wire break is detected for differenti
 
 When interconnecting several drives with a TTL encoder signal, for example, as a common master for synchronization, the termination can be disabled as shown in Figure 5 to avoid overloading the encoder output.
 
-![](../_img/p0018-02.png){width=56px}
+![](../_img/p0018-02.png){width=241px}
 
-![](../_img/p0018-03.png){width=56px}
-
-![](../_img/p0018-04.png){width=236px}
-
-![](../_img/p0018-05.png){width=56px}
+![](../_img/p0018-05.png){width=62px}
 
 ![](../_img/p0018-06.png){width=8px}
 

@@ -10,8 +10,6 @@
 </table>
 </div>
 
-![](../../_img/p0346-19.png){width=701px}
-
 <span id="page-347"></span>
 
 Enter the jog speed. Activate this fixed jog speed via the serial port or fieldbus option.

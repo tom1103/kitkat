@@ -46,7 +46,7 @@ The VLT® Software Customizer is an advanced tool that requires an activation ke
 
 <span id="page-176"></span>
 
-![](_img/p0176-01.png){width=613px}
+![](_img/p0176-01.png){width=627px}
 
 **Figure 207: Dialog Box for Entering the Activation Key**
 
@@ -154,7 +154,7 @@ At import, the picture resizes to fit the LCP. If the entire picture is not visi
 
 <span id="page-180"></span>
 
-![](_img/p0180-01.jpg){width=682px}
+![](_img/p0180-01.jpg){width=689px}
 
 **Figure 213: SplashScreen with Original Threshold Value**
 
@@ -284,7 +284,7 @@ The name is for the specific LanguageChanger project and is shown on the dashboa
 
 To easily find parameter names or texts to be translated, click the _Search filter_ button.
 
-![](_img/p0187-06.png){width=308px}
+![](_img/p0187-06.png){width=323px}
 
 **Figure 230: Search Filter**
 
@@ -428,8 +428,6 @@ Parameters are validated during import of a CSIV file. Incompatible parameters c
 
 <span id="page-193"></span>
 
-VLT® Motion Control Tool MCT 10 > Operating Guide > VLT® Software Customizer
-
 ![](_img/p0193-01.png){width=682px}
 
 **Figure 242: Example of Incompatible Parameter**
@@ -474,7 +472,7 @@ After clicking _OK_ , the new setting is shown in the project.
 
 The settings are individual for each feature. If a feature has a file in the project, this setting is irrelevant and therefore grayed out.
 
-![](_img/p0194-09.png){width=621px}
+![](_img/p0194-09.png){width=637px}
 
 **Figure 246: Example of Grayed-out Setting**
 
@@ -487,8 +485,6 @@ NOTE: To make backup of files in the file system, use the Drive File System and 
 1. Select _Remove_ from the given feature menu in the project.
 
 <span id="page-195"></span>
-
-VLT® Motion Control Tool MCT 10 > Operating Guide > VLT® Software Customizer
 
 ![](_img/p0195-01.png){width=638px}
 

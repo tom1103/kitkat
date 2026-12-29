@@ -283,8 +283,6 @@ NOTE: If more selections are marked as default, it indicates that the warning ch
 </table>
 </div>
 
-![](../_img/p0816-03.png){width=701px}
-
 <span id="page-817"></span>
 
 <div class="pdf-table">
@@ -335,8 +333,6 @@ NOTE: If more selections are marked as default, it indicates that the warning ch
 </table>
 </div>
 
-![](../_img/p0818-03.png){width=701px}
-
 <span id="page-819"></span>
 
 <div class="pdf-table">
@@ -363,8 +359,6 @@ NOTE: If more selections are marked as default, it indicates that the warning ch
 <tr><td>250</td><td>New spare part</td><td>–</td><td>–</td><td>X</td><td>–</td><td>Ignored</td><td>Ignored</td><td>Trip lock</td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0819-03.png){width=720px}
 
 <span id="page-820"></span>
 
@@ -489,8 +483,6 @@ A trip lock is an action when an alarm occurs, which could damage the drive or c
 </table>
 </div>
 
-![](../_img/p0823-14.png){width=720px}
-
 <span id="page-824"></span>
 
 **Table 95: Description of Alarm Word -** (continued)
@@ -571,8 +563,6 @@ A trip lock is an action when an alarm occurs, which could damage the drive or c
 <tr><td>29</td><td>20000000</td><td>536870912</td><td>Output freq. lim. (W62)</td><td>BackEMF too high</td><td>Load</td></tr>
 </table>
 </div>
-
-![](../_img/p0825-03.png){width=720px}
 
 <span id="page-826"></span>
 

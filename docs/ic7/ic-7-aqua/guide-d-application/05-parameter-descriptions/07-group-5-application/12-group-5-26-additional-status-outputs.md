@@ -239,8 +239,6 @@ Set the filter time for the scaling of analog signal 2.
 </table>
 </div>
 
-![](../../_img/p0210-16.png){width=701px}
-
 <span id="page-211"></span>
 
 <div class="pdf-table">
@@ -316,8 +314,6 @@ Set the maximum value used for the scaling of analog signal 3.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0211-17.png){width=720px}
 
 <span id="page-212"></span>
 

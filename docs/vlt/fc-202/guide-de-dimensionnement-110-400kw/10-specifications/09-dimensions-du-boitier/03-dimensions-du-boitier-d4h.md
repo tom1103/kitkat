@@ -10,7 +10,7 @@
 
 <span id="page-133"></span>
 
-![](../../_img/p0133-01.png){width=720px}
+![](../../_img/p0133-01.png){width=723px}
 
 ## Illustration 10.17 Vue arrière du boîtier D4h
 

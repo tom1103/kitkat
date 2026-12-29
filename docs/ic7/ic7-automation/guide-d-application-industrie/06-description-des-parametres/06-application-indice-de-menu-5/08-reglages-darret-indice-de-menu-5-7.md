@@ -117,8 +117,6 @@ Configurer le courant de freinage CC en % du courant nominal du moteur.
 </table>
 </div>
 
-![](../../_img/p0179-20.png){width=701px}
-
 <span id="page-180"></span>
 
 <div class="pdf-table">
@@ -231,8 +229,6 @@ Active le freinage CA.
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0181-07.png){width=362px}
 
 Voici les sélections pour le paramètre.
 

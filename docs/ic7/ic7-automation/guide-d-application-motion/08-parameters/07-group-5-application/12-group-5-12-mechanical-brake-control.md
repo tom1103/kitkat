@@ -196,8 +196,6 @@ Select the direction of the applied torque during priming before releasing the b
 </table>
 </div>
 
-![](../../_img/p0268-22.png){width=701px}
-
 <span id="page-269"></span>
 
 <div class="pdf-table">

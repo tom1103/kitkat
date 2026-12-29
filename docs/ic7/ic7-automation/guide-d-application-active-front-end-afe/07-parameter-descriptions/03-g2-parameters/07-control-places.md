@@ -4,8 +4,6 @@ The AFE application features four different control places for determining how b
 
 <span id="page-110"></span>
 
-![](../../_img/p0110-02.png){width=92px}
-
 ## Selection:
 
 There are two methods for selecting which control place is active, or in other words in command of the converter. The first is a simple parameter selection, while the second is a set of signals that can be used to force or request for a specific control place to be in command.
@@ -25,8 +23,6 @@ Figure 50: Control place selection chain diagram.
 The second option for control place selection is to use control place forcing signals, which overrides the selection made with the parameter, and can be used to swap between different control places, for example via external push buttons or switches. The forcing signals for Fieldbus and I/O control can be mapped to digital inputs or fieldbus, and the Local control forcing is activated with the REM/LOC button of the control panel.
 
 <span id="page-111"></span>
-
-![](../../_img/p0111-02.png){width=92px}
 
 The priority order for the forceable control places is configured with parameter **No. 4732** . The priority order affects the final control place selection if two or more control places are forced on simultaneously. For example: if Fieldbus is selected for highest priority with Index-0, and I/O for the next highest priority with index-1, and both control places are forced on simultaneously, fieldbus is selected as the active control place. After Fieldbus forcing is removed, the control place falls to I/O because it has higher priority than the parameter selection.
 
@@ -68,10 +64,6 @@ Select the active control place.
 ## P2.7.1.3 Force I/O Control Input Select an input terminal for forcing the control place to I/O.
 
 <span id="page-112"></span>
-
-![](../../_img/p0112-01.png){width=92px}
-
-## Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -118,8 +110,6 @@ Select the active control place.
 
 <span id="page-113"></span>
 
-![](../../_img/p0113-02.png){width=92px}
-
 ## P2.7.1.7 Control Place Forcing Priority No. 4732
 
 Set the control place priority when using control place forcing inputs. The parameter is an array where the priority is specified in decreasing order of the array members (Index 0–2). Therefore, in case multiple control places are requested simultaneously, the selection made with Index 0 prevails on the selection made with Index 1, and so on. If a control place is not assigned any priority, its forcing signal is disabled.
@@ -149,8 +139,6 @@ Local control, also known as panel control, can be selected by the **Control Pla
 </div>
 
 <span id="page-114"></span>
-
-![](../../_img/p0114-02.png){width=92px}
 
 ## P2.7.2.2 Continue Operation in Local Control No. 108
 
@@ -200,8 +188,6 @@ Set the input source for stopping the unit when the active control place is I/O 
 
 <span id="page-115"></span>
 
-![](../../_img/p0115-02.png){width=92px}
-
 ## P2.7.3.3 I/O Reset Input No. 203
 
 Select the input source for the reset command for when the converter operates in I/O control.
@@ -230,8 +216,6 @@ Select the input source for the reset command for when the converter operates in
 </div>
 
 <span id="page-116"></span>
-
-![](../../_img/p0116-02.png){width=92px}
 
 ## P2.7.3.5 Continue Operation in I/O Control No. 5111
 
@@ -272,5 +256,3 @@ Select whether the start request is retained when the converter is running and t
 </div>
 
 <span id="page-117"></span>
-
-![](../../_img/p0117-02.png){width=92px}

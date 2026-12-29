@@ -844,8 +844,6 @@ The following status signals are available for monitoring superimposed movement 
 
 <span id="page-81"></span>
 
-iC7 Series Motion > Application Guide > Position Control and Motion Features
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Status signal (output)</strong></th><th><strong>Function</strong></th></tr>

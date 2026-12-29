@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=159px}
-
 ### Manuel d'utilisation Ethernet/IP Module
 
 **VLT**<sup>®</sup> **Compact Starter MCD 201/MCD 202 • VLT**<sup>®</sup> **Soft Starter MCD 500**

@@ -91,8 +91,6 @@ _1) This unit is defined in parameters_ 26-00 Terminal X42/1 Mode _,_ 26-01 Term
 </table>
 </div>
 
-![](_img/p0019-07.png){width=720px}
-
 <span id="page-20"></span>
 
 **Table 7: AO Objects -** (continued)

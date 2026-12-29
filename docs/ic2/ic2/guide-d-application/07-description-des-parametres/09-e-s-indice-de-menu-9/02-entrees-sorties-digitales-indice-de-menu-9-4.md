@@ -69,8 +69,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0219-02.png){width=720px}
-
 <span id="page-220"></span>
 
 <div class="pdf-table">
@@ -87,8 +85,6 @@ Voici les sélections pour le paramètre.
 <tr><td>29</td><td>Ralentis.</td><td>Réduire la valeur de référence en % (relative) définie au P 5.5.3.13 Gel delta progressif haut/bas. Voir Tableau 65.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0220-02.png){width=701px}
 
 <span id="page-221"></span>
 
@@ -218,8 +214,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0224-02.png){width=701px}
-
 <span id="page-225"></span>
 
 <div class="pdf-table">
@@ -298,8 +292,6 @@ Voici les sélections pour le paramètre.
 <tr><td>51</td><td>Verrouillage externe</td><td>Cette fonction permet d’attribuer un défaut externe au variateur de fréquence. Ce défaut est traité comme un défaut généré en interne.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0227-02.png){width=720px}
 
 <span id="page-228"></span>
 
@@ -380,8 +372,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0230-02.png){width=701px}
-
 <span id="page-231"></span>
 
 <div class="pdf-table">
@@ -445,8 +435,6 @@ Voici les sélections pour le paramètre.
 <tr><td>14</td><td>Jogging</td><td>À utiliser pour activer la vitesse de jogging. Voir P 5.9.2 Réf. jogging 1.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0232-02.png){width=701px}
 
 <span id="page-233"></span>
 
@@ -545,8 +533,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0235-13.png){width=720px}
-
 <span id="page-236"></span>
 
 <div class="pdf-table">
@@ -603,8 +589,6 @@ Voici les sélections pour le paramètre.
 <tr><td>62</td><td>Comparator 2</td><td>Utiliser le résultat du comparateur 2 dans la règle logique.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0237-02.png){width=720px}
 
 <span id="page-238"></span>
 
@@ -752,8 +736,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0241-02.png){width=720px}
-
 <span id="page-242"></span>
 
 <div class="pdf-table">
@@ -833,8 +815,6 @@ Saisir la fréquence basse correspondant à la vitesse de l’arbre moteur min. 
 <tr><td><strong>Type de données :</strong></td><td>uint32</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0243-13.png){width=720px}
 
 <span id="page-244"></span>
 
@@ -957,8 +937,6 @@ Voici les sélections pour le paramètre.
 <tr><td>106</td><td>Puissance</td></tr>
 </table>
 </div>
-
-![](../../_img/p0245-14.png){width=720px}
 
 <span id="page-246"></span>
 

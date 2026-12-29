@@ -48,11 +48,7 @@ Pour connaître en détail les conditions ambiantes spécifiées, se reporter au
 
 <span id="page-17"></span>
 
-![](_img/p0017-03.png){width=308px}
-
-![](_img/p0017-04.png){width=188px}
-
-![](_img/p0017-05.png){width=296px}
+![](_img/p0017-03.png){width=314px}
 
 ![](_img/p0017-06.png){width=313px}
 

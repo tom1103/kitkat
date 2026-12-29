@@ -12,8 +12,6 @@
 
 <span id="page-75"></span>
 
-## Guide de programmation
-
 ![](../_img/p0075-03.png){width=658px}
 
 <span id="page-76"></span>

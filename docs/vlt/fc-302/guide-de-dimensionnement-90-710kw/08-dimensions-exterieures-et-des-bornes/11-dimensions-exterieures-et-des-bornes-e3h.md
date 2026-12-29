@@ -2,9 +2,7 @@
 
 ## 8.11.1 Dimensions extérieures E3h
 
-![](../_img/p0127-04.png){width=252px}
-
-![](../_img/p0127-05.png){width=515px}
+![](../_img/p0127-04.png){width=520px}
 
 **8 8**
 
@@ -16,7 +14,7 @@
 
 <span id="page-129"></span>
 
-![](../_img/p0129-03.png){width=649px}
+![](../_img/p0129-03.png){width=654px}
 
 **8 8**
 

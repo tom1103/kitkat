@@ -90,8 +90,6 @@ NOTE: If separate encoders are used (FC 302 only), adjust the ramp-related param
 </table>
 </div>
 
-![](../_img/p0294-05.png){width=701px}
-
 <span id="page-295"></span>
 
 <div class="pdf-table">
@@ -516,8 +514,6 @@ Enter a limit for the differentiator gain. If there is no limit, the differentia
 </table>
 </div>
 
-![](../_img/p0302-18.png){width=701px}
-
 <span id="page-303"></span>
 
 <div class="pdf-table">
@@ -586,8 +582,6 @@ Enter a negative limit for the process PID controller output.
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0303-18.png){width=720px}
 
 <span id="page-304"></span>
 
@@ -857,8 +851,6 @@ The damping gain works on the speed error, similar to the proportional gain. How
 </table>
 </div>
 
-![](../_img/p0307-18.png){width=720px}
-
 <span id="page-308"></span>
 
 This parameter sets the low time constant, which determines the high-frequency cutoff of the bandpass filter used by the damping gain in parameter 7-77 Speed PID Damping Gain.
@@ -906,8 +898,6 @@ Select the feedback source for the position PI controller.
 <tr><td>[9]</td><td>Frequency input 33</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0308-11.png){width=701px}
 
 <span id="page-309"></span>
 

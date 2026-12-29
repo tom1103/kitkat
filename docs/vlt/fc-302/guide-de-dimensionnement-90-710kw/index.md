@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=159px}
-
 ### Manuel de configuration VLT® AutomationDrive FC 302 90-710 kW, tailles des boîtiers D et E
 
 <span id="page-2"></span>

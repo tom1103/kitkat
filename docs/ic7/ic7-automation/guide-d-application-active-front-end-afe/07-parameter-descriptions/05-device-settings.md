@@ -34,8 +34,6 @@ The parameters in this group are for selecting 1–5 signals for monitoring in t
 
 <span id="page-141"></span>
 
-![](../_img/p0141-02.png){width=92px}
-
 ### 7.5.2.1 Readout Screen 1 P5.2.1.1 Readout Field 1.1 No. 300
 
 Select the parameter for readout field (screen 1 field 1).
@@ -83,8 +81,6 @@ Select the parameter for readout field (screen 2 field 1). Same selection as Fie
 Select the parameter for readout field (screen 2 field 3). Same selection as Field 1.1 ( **No. 300** ).
 
 <span id="page-142"></span>
-
-![](../_img/p0142-02.png){width=92px}
 
 ## P5.2.2.4 Readout Field 2.4 No. 313
 

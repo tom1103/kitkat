@@ -71,7 +71,7 @@ Cycle d'utilisation = tb/T
 
 tb = temps de freinage en secondes. T = temps de cycle en secondes.
 
-![](../_img/p0046-24.png){width=122px}
+![](../_img/p0046-24.png){width=189px}
 
 ## où
 
@@ -103,7 +103,7 @@ Le seuil peut être réglé au paramétre 2-14 Brake voltage reduce, avec la gam
 
 Danfoss recommande de calculer la résistance de freinage Rrec à l'aide de la formule suivante. La résistance de freinage recommandée garantit que le variateur de fréquence peut freiner au couple de freinage le plus élevé (Mfr(%)) de 160 %.
 
-![](../_img/p0047-11.png){width=196px}
+![](../_img/p0047-11.png){width=296px}
 
 ηmoteur est généralement égal à 0,80 (≤ 7,5 kW (10 HP)) ; 0,85 (11–22 kW (15–30 hp)) ηVLT est généralement égal à 0,97.
 
@@ -127,7 +127,7 @@ Le frein permet également d'afficher la puissance instantanée et la puissance 
 
 Pour FC 280, Rrec au couple de freinage de 160 % s'écrit :
 
-![](../_img/p0047-23.png){width=147px}
+![](../_img/p0047-23.png){width=300px}
 
 1) Pour les variateurs de fréquence ≤ 7,5 kW (10 HP) à la sortie d'arbre
 

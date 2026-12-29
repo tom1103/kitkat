@@ -18,8 +18,6 @@
 </table>
 </div>
 
-![](../_img/p0637-14.png){width=720px}
-
 <span id="page-638"></span>
 
 <div class="pdf-table">
@@ -224,8 +222,6 @@ All target positions are made in user units and are converted to quad-counts int
 <tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0640-13.png){width=701px}
 
 <span id="page-641"></span>
 

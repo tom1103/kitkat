@@ -36,8 +36,6 @@ Ne pas modifier les valeurs par défaut des paramètres avancés ( _groupe de pa
 
 <span id="page-10"></span>
 
-![](_img/p0010-02.png){width=68px}
-
 ## 4.5 Mode standard
 
 ### 4.5.1 Registres d'ordre et de configuration (lecture/écriture)
@@ -69,8 +67,6 @@ Pour les modèles MCD6-0063B et plus petits (ID de modèle de démarreur progres
 
 <span id="page-11"></span>
 
-![](_img/p0011-02.png){width=68px}
-
 **Tableau 3: Description des registres de lecture**
 
 <div class="pdf-table">
@@ -95,8 +91,6 @@ Pour les modèles MCD6-0063B et plus petits (ID de modèle de démarreur progres
 
 <span id="page-12"></span>
 
-![](_img/p0012-02.png){width=68px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Registre</strong></th><th><strong>Description</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
@@ -117,8 +111,6 @@ Pour les modèles MCD6-0063B et plus petits (ID de modèle de démarreur progres
 </div>
 
 <span id="page-13"></span>
-
-![](_img/p0013-02.png){width=68px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -149,8 +141,6 @@ Pour les modèles MCD6-0063B et plus petits (ID de modèle de démarreur progres
 </div>
 
 <span id="page-14"></span>
-
-![](_img/p0014-02.png){width=68px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -190,8 +180,6 @@ Le mode antérieur signale des informations d'état en lecture seule dans les re
 
 <span id="page-15"></span>
 
-![](_img/p0015-02.png){width=68px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Registre</strong></th><th><strong>Description</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
@@ -219,8 +207,6 @@ Le mode antérieur signale des informations d'état en lecture seule dans les re
 
 <span id="page-16"></span>
 
-![](_img/p0016-02.png){width=68px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Registre</strong></th><th><strong>Description</strong></th><th><strong>Bits</strong></th><th><strong>Détails</strong></th></tr>
@@ -242,8 +228,6 @@ Le mode antérieur signale des informations d'état en lecture seule dans les re
 </div>
 
 <span id="page-17"></span>
-
-![](_img/p0017-02.png){width=68px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -275,8 +259,6 @@ Le mode antérieur signale des informations d'état en lecture seule dans les re
 </div>
 
 <span id="page-18"></span>
-
-![](_img/p0018-02.png){width=68px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -326,8 +308,6 @@ La lecture du registre 40603 (Valeur de paramètre modifié) réinitialise les r
 
 <span id="page-19"></span>
 
-![](_img/p0019-02.png){width=68px}
-
 **Tableau 8: Télécharger le paramètre du démarreur progressif – Lire le paramètre 5 (paramètre 1-5 Locked Rotor Current (Courant de rotor verrouillé)), 600 %**
 
 <div class="pdf-table">
@@ -363,8 +343,6 @@ La lecture du registre 40603 (Valeur de paramètre modifié) réinitialise les r
 Cette fonction peut uniquement être utilisée pour charger des paramètres consécutifs. Le champ Register (Registre) indique le nombre de paramètres à charger et le numéro du registre du 1er paramètre.
 
 <span id="page-20"></span>
-
-![](_img/p0020-02.png){width=68px}
 
 ## 4.8 Codes d'arrêt
 
@@ -405,8 +383,6 @@ Cette fonction peut uniquement être utilisée pour charger des paramètres cons
 
 <span id="page-21"></span>
 
-![](_img/p0021-02.png){width=68px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Code</strong></th><th><strong>Description</strong></th></tr>
@@ -440,8 +416,6 @@ Cette fonction peut uniquement être utilisée pour charger des paramètres cons
 
 <span id="page-22"></span>
 
-![](_img/p0022-02.png){width=68px}
-
 ## 4.9 Codes d'erreur Modbus
 
 <div class="pdf-table">
@@ -456,5 +430,3 @@ Cette fonction peut uniquement être utilisée pour charger des paramètres cons
 </div>
 
 <span id="page-23"></span>
-
-![](_img/p0023-02.png){width=68px}

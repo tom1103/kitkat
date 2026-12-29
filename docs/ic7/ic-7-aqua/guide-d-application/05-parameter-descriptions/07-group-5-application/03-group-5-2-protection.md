@@ -294,8 +294,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0145-19.png){width=720px}
-
 <span id="page-146"></span>
 
 ## Group 5.2.3.3 Temp. 2 Protection
@@ -539,8 +537,6 @@ Select the response for exceeding the limit.
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0148-19.png){width=701px}
 
 <span id="page-149"></span>
 
@@ -833,8 +829,6 @@ Set the torque limit in regenerative mode (quadrants 2 and 4) in % of nominal mo
 </table>
 </div>
 
-![](../../_img/p0152-21.png){width=701px}
-
 <span id="page-153"></span>
 
 <div class="pdf-table">
@@ -914,8 +908,6 @@ Set the delay the drive is allowed to be in regenerative torque limit before a r
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0153-17.png){width=720px}
 
 <span id="page-154"></span>
 

@@ -125,8 +125,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0280-13.png){width=701px}
-
 <span id="page-281"></span>
 
 <div class="pdf-table">
@@ -701,8 +699,6 @@ Shows the configured name for the monitor.
 </table>
 </div>
 
-![](../_img/p0289-20.png){width=720px}
-
 <span id="page-290"></span>
 
 <div class="pdf-table">
@@ -916,8 +912,6 @@ Enable or disable the over warning threshold.
 <tr><td><strong>Parameter Number:</strong></td><td>29020</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0292-20.png){width=701px}
 
 <span id="page-293"></span>
 
@@ -1169,8 +1163,6 @@ Window size is the length of the window of samples that is observed to determine
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0295-21.png){width=720px}
 
 <span id="page-296"></span>
 

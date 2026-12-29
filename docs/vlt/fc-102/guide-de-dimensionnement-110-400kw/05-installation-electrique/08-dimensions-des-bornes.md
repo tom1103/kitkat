@@ -180,9 +180,7 @@
 
 <span id="page-65"></span>
 
-![](../_img/p0065-00.png){width=644px}
-
-![](../_img/p0065-01.png){width=649px}
+![](../_img/p0065-00.png){width=654px}
 
 ![](../_img/p0065-02.png){width=58px}
 

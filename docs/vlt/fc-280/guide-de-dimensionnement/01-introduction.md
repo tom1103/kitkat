@@ -139,9 +139,7 @@ Tension nominale du moteur (données de la plaque signalétique).
 
 #### Couple de décrochage
 
-![](_img/p0008-21.png){width=294px}
-
-![](_img/p0008-22.png){width=268px}
+![](_img/p0008-21.png){width=300px}
 
 **Illustration 1.1 Couple de décrochage**
 
@@ -299,7 +297,7 @@ Le facteur de puissance indique dans quelle mesure le variateur de fréquence im
 
 Plus le facteur de puissance est bas, plus l'IRMS est élevé pour la même performance en kW.
 
-![](_img/p0009-46.png){width=159px}
+![](_img/p0009-46.png){width=293px}
 
 En outre, un facteur de puissance élevé indique que les différentes harmoniques de courant sont faibles. Les bobines CC intégrées (T2/T4) et le CFP (S2) génèrent un facteur de puissance élevé, ce qui minimise la charge imposée à l'alimentation secteur.
 

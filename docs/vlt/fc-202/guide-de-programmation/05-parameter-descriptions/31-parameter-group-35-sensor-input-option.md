@@ -22,8 +22,6 @@ Select the unit to be used with temperature input X48/4 settings and readouts.
 </table>
 </div>
 
-![](../_img/p0598-17.png){width=362px}
-
 ### 35-01 Term. X48/4 Input Type
 
 <div class="pdf-table">
@@ -112,8 +110,6 @@ Select the unit to be used with temperature input X48/10 settings and readouts.
 </table>
 </div>
 
-![](../_img/p0599-13.png){width=701px}
-
 <span id="page-600"></span>
 
 ### 35-05 Term. X48/10 Input Type
@@ -148,8 +144,6 @@ View the temperature sensor type detected at input X48/10.
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0600-07.png){width=362px}
 
 Set the alarm function.
 

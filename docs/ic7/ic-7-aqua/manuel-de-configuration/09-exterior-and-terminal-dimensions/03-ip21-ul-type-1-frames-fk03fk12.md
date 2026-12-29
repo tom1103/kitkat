@@ -68,8 +68,6 @@
 
 <span id="page-111"></span>
 
-iC7-Aqua Frequency Converters > Design Guide > Exterior and Terminal Dimensions
-
 ![](../_img/p0111-01.png){width=682px}
 
 **Figure 41: FK10a Dimensions with Optional Pedestal**

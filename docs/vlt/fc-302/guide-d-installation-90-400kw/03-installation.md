@@ -218,7 +218,7 @@ Vérifier que les éléments fournis et les informations figurant sur l’étiqu
 
 ![](_img/p0023-02.png){width=285px}
 
-![](_img/p0023-03.png){width=65px}
+![](_img/p0023-03.png){width=166px}
 
 ![](_img/p0023-04.png){width=8px}
 

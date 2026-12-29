@@ -22,9 +22,7 @@ Eine Schnellinstallationsanleitung und ein Sicherheitshandbuch sind im Lieferumf
 
 Stellen Sie sicher, dass die gelieferten Teile und die Angaben auf dem Typenschild mit der Auftragsbestätigung übereinstimmen. Das Typenschild befindet sich oben auf dem Frequenzumrichter.
 
-![](_img/p0007-15.png){width=387px}
-
-![](_img/p0007-16.png){width=415px}
+![](_img/p0007-15.png){width=431px}
 
 ![](_img/p0007-17.png){width=8px}
 

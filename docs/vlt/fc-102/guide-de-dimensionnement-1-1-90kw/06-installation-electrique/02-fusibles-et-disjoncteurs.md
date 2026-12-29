@@ -180,10 +180,6 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 
 <span id="page-113"></span>
 
-## Installation électrique
-
-## Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th></th><th colspan="3"><strong>Taille de fusible max. recommandée</strong></th><th></th></tr>
@@ -311,8 +307,6 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 
 <span id="page-116"></span>
 
-## Installation électrique
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th></th><th colspan="3"><strong>Taille de fusible max. recommandée</strong></th><th></th></tr>
@@ -362,10 +356,6 @@ L'utilisation des fusibles ci-dessous convient sur un circuit capable de fournir
 </div>
 
 <span id="page-117"></span>
-
-## Installation électrique
-
-## Manuel de configuration
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

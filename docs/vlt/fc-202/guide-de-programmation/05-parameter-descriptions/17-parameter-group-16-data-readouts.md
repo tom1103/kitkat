@@ -24,8 +24,6 @@ View the control word sent to the drive via the serial communication port in hex
 </table>
 </div>
 
-![](../_img/p0389-21.png){width=701px}
-
 <span id="page-390"></span>
 
 View the present reference value applied on impulse or analog basis in the unit resulting from the configuration selected in parameter 1-00 Configuration Mode (Hz, Nm, or RPM).
@@ -101,8 +99,6 @@ Shows motor power in kW. The value shown is calculated based on the actual motor
 <tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0390-20.png){width=701px}
 
 <span id="page-391"></span>
 
@@ -426,8 +422,6 @@ View whether the logging buffer is full (see parameter group 15-1* Data Log Sett
 </table>
 </div>
 
-![](../_img/p0395-08.png){width=532px}
-
 ### 16-42 Service Log Counter
 
 <div class="pdf-table">
@@ -462,8 +456,6 @@ View the mode of time-based actions.
 </table>
 </div>
 
-![](../_img/p0395-16.png){width=532px}
-
 ### 16-44 Speed Error [RPM]
 
 <div class="pdf-table">
@@ -473,8 +465,6 @@ View the mode of time-based actions.
 <tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0395-19.png){width=701px}
 
 <span id="page-396"></span>
 
@@ -620,8 +610,6 @@ View the value of feedback 2, see parameter group 20-0* Feedback. The value is l
 </table>
 </div>
 
-![](../_img/p0397-19.png){width=701px}
-
 <span id="page-398"></span>
 
 View the value of feedback 3, see parameter group 20-0* Feedback. The value is limited by the settings in parameter 20-13 Minimum Reference/Feedb. and parameter 20-14 Maximum Reference/Feedb. Units are as set in parameter 20-12 Reference/Feedback Unit.
@@ -709,8 +697,6 @@ View the setting of input terminal 53.
 </table>
 </div>
 
-![](../_img/p0399-07.png){width=532px}
-
 ### 16-62 Analog Input 53
 
 <div class="pdf-table">
@@ -732,8 +718,6 @@ View the actual value at input 53.
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0399-13.png){width=701px}
 
 <span id="page-400"></span>
 
@@ -817,8 +801,6 @@ View the actual value of the frequency applied at terminal 33 as an impulse inpu
 </table>
 </div>
 
-![](../_img/p0400-19.png){width=701px}
-
 <span id="page-401"></span>
 
 View the actual value of pulses applied to terminal 27 in digital output mode.
@@ -883,8 +865,6 @@ View the present value of counter B. Counters are useful as comparator operands,
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
 </table>
 </div>
-
-![](../_img/p0401-18.png){width=701px}
 
 <span id="page-402"></span>
 
@@ -968,8 +948,6 @@ View the 2-byte control word (CTW) received from the bus-master. Interpretation 
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0402-21.png){width=701px}
 
 <span id="page-403"></span>
 
@@ -1121,8 +1099,6 @@ Returns the extended warning word sent via the serial communication port in hex 
 <tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0404-20.png){width=701px}
 
 <span id="page-405"></span>
 

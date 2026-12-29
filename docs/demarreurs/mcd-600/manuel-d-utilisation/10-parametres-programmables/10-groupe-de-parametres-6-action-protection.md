@@ -33,12 +33,6 @@
 
 <span id="page-99"></span>
 
-![](../_img/p0099-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th colspan="2"><strong>Option</strong></th><th><strong>Fonction</strong></th></tr>
@@ -93,12 +87,6 @@
 </div>
 
 <span id="page-100"></span>
-
-![](../_img/p0100-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -157,12 +145,6 @@
 
 <span id="page-101"></span>
 
-![](../_img/p0101-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th colspan="2"><strong>Option</strong></th><th><strong>Fonction</strong></th></tr>
@@ -218,12 +200,6 @@
 </div>
 
 <span id="page-102"></span>
-
-![](../_img/p0102-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -282,12 +258,6 @@
 
 <span id="page-103"></span>
 
-![](../_img/p0103-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th colspan="2"><strong>Option</strong></th><th><strong>Fonction</strong></th></tr>
@@ -343,12 +313,6 @@
 </div>
 
 <span id="page-104"></span>
-
-![](../_img/p0104-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

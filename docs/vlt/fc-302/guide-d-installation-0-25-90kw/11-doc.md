@@ -218,9 +218,7 @@ l Із метою дотримання вимог щодо ізоляції PELV
 
 <span id="page-84"></span>
 
-![](_img/p0084-02.png){width=520px}
-
-![](_img/p0084-03.png){width=143px}
+![](_img/p0084-02.png){width=659px}
 
 ![](_img/p0084-04.png){width=8px}
 

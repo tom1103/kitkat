@@ -115,8 +115,6 @@ Select the parameter for the left field in the status line.
 </table>
 </div>
 
-![](../_img/p0362-22.png){width=701px}
-
 <span id="page-363"></span>
 
 |**Data Type:**|UDINT|**Access Type:**<br>Read/Write|
@@ -153,8 +151,6 @@ Select the parameter for the left field in the status line.
 |741|Position Demanded|Shows the demanded position (output of the profile generator).|
 |736|Target Position|Shows the target position in position units.|
 |350|Master Position|Shows the actual position of the master in position units.|
-
-![](../_img/p0363-02.png){width=720px}
 
 <span id="page-364"></span>
 
@@ -203,8 +199,6 @@ The following are the selections for the parameter.
 <tr><td>9009</td><td>Motor Torque</td><td>Shows the actual motor torque.</td></tr>
 </table>
 </div>
-
-![](../_img/p0364-07.png){width=701px}
 
 <span id="page-365"></span>
 
@@ -291,8 +285,6 @@ The following are the selections for the parameter.
 <tr><td>6153</td><td>Control Panel Speed Reference</td><td>Shows the value of the speed reference given from the control panel.</td></tr>
 </table>
 </div>
-
-![](../_img/p0366-07.png){width=701px}
 
 <span id="page-367"></span>
 
@@ -513,8 +505,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0371-07.png){width=720px}
-
 <span id="page-372"></span>
 
 <div class="pdf-table">
@@ -604,8 +594,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0373-07.png){width=720px}
-
 <span id="page-374"></span>
 
 <div class="pdf-table">
@@ -654,8 +642,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0374-07.png){width=701px}
-
 <span id="page-375"></span>
 
 <div class="pdf-table">
@@ -693,8 +679,6 @@ The following are the selections for the parameter.
 <tr><td>896</td><td>Touch Probe Distance</td><td>Shows the distance between the events at source B and source A. The value is updated at the event of source B.</td></tr>
 </table>
 </div>
-
-![](../_img/p0375-02.png){width=720px}
 
 <span id="page-376"></span>
 
@@ -747,8 +731,6 @@ The following are the selections for the parameter.
 <tr><td>9007</td><td>Feedback Speed</td><td>Shows the feedback speed.</td></tr>
 </table>
 </div>
-
-![](../_img/p0376-08.png){width=701px}
 
 <span id="page-377"></span>
 
@@ -835,8 +817,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0378-05.png){width=701px}
-
 <span id="page-379"></span>
 
 <div class="pdf-table">
@@ -885,8 +865,6 @@ The following are the selections for the parameter.
 <tr><td>9008</td><td>Motor Shaft Power</td><td>Shows the actual power at the motor shaft.</td></tr>
 </table>
 </div>
-
-![](../_img/p0379-07.png){width=720px}
 
 <span id="page-380"></span>
 

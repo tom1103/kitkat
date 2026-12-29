@@ -48,8 +48,6 @@ How to use:
 
 <span id="page-138"></span>
 
-![](../_img/p0138-02.png){width=92px}
-
 5. If required, give a Fault Reset command to acknowledge the simulated event. 6. If required, reboot the converter to acknowledge “Trip Locked” events.
 
 ## P3.2.3.3 Event Simulation No. 1401
@@ -109,8 +107,6 @@ Shows the total number of short-circuit faults.
 
 <span id="page-139"></span>
 
-![](../_img/p0139-02.png){width=92px}
-
 Shows the number of starts of the converter.
 
 ## P3.3.9 Active Running Hours No. 2009
@@ -158,8 +154,6 @@ Set the maximum number of failed login attempts before lockout.
 Enter the system use notification message that is displayed on the login screen.
 
 <span id="page-140"></span>
-
-![](../_img/p0140-02.png){width=92px}
 
 ### 7.4.5.2 Troubleshooting
 

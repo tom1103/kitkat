@@ -12,8 +12,6 @@ User parameter providing user configurability for Logic. The value is retained a
 
 <span id="page-136"></span>
 
-![](../../_img/p0136-02.png){width=92px}
-
 ## P2.10.3 Logic User Parameter 3 No. 382
 
 User parameter providing user configurability for Logic. The value is retained across power cycles.
@@ -69,5 +67,3 @@ User parameter providing output from Logic to Fieldbus. The value is not retaine
 User parameter providing output from Logic to Fieldbus. The value is not retained across power cycles.
 
 <span id="page-137"></span>
-
-![](../../_img/p0137-02.png){width=92px}

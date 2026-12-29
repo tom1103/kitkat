@@ -72,8 +72,6 @@ Le contrôle de la rotation du moteur peut être effectué à l'aide du par. 1-2
 
 <span id="page-145"></span>
 
-### Installation électrique Manuel de configuration
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Types de protection</strong></th><th><strong>Puissance [kW]</strong></th><th><strong>Tension [V]</strong></th><th><strong>1 câble [m]</strong></th><th><strong>2 câbles [m]</strong></th><th><strong>3 câbles [m]</strong></th><th><strong>4 câbles [m]</strong></th></tr>

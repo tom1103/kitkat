@@ -121,8 +121,6 @@ Select the interpretation of the control and status words corresponding to the i
 </table>
 </div>
 
-![](../_img/p0054-02.png){width=701px}
-
 <span id="page-55"></span>
 
 <div class="pdf-table">
@@ -146,8 +144,6 @@ Select the interpretation of the control and status words corresponding to the i
 <tr><td>[121]</td><td>Cavitation</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0055-02.png){width=720px}
 
 <span id="page-56"></span>
 
@@ -174,8 +170,6 @@ Select the interpretation of the control and status words corresponding to the i
 <tr><td>[254]</td><td>Testing fire mode/emcy mode</td><td>Fire mode/emergency mode was activated in a special test mode where the drive stops on all alarms.</td></tr>
 </table>
 </div>
-
-![](../_img/p0056-02.png){width=701px}
 
 <span id="page-57"></span>
 
@@ -242,8 +236,6 @@ This is an array parameter with 16 elements, 1 element for each bit in range 0â€
 <tr><td>[31]</td><td>Activate CAM table</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.7X or newer.<br>Signal for activating a new CAM table while running with bumpless transfer.</td></tr>
 </table>
 </div>
-
-![](../_img/p0059-02.png){width=720px}
 
 <span id="page-60"></span>
 

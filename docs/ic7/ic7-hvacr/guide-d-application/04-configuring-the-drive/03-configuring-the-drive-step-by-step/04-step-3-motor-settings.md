@@ -28,8 +28,6 @@ The parameters specified in the motor configuration cannot be adjusted when the 
 
 <span id="page-51"></span>
 
-iC7 Series HVACR > Application Guide > Configuring the Drive
-
 NOTE: Changing the product label data causes a reset of the advanced motor data to default values, and the loss of AMA results.
 
 2. Perform Automatic Motor Adaptation (AMA).

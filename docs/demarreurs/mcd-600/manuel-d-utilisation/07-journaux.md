@@ -45,5 +45,3 @@ Le démarreur progressif peut générer un QR code qui permet à un smartphone d
 Pour lire le QR code, installer l’application de prise en charge de démarreur progressif. Contacter le fournisseur local pour de plus amples informations.
 
 <span id="page-58"></span>
-
-![](_img/p0058-03.png){width=68px}

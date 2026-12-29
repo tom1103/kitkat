@@ -303,8 +303,6 @@ Speed reference value is transmitted to the drive in a relative value in %. The 
 
 ![](../_img/p0133-00.png){width=682px}
 
-![](../_img/p0133-01.png){width=684px}
-
 *Figure 117: Actual Output Frequency (MAV)*
 
 *Figure 118: Reference and MAV*

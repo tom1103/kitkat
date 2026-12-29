@@ -195,6 +195,4 @@ Indique la référence de vitesse logique.
 </table>
 </div>
 
-![](../../../_img/p0186-17.png){width=701px}
-
 <span id="page-187"></span>

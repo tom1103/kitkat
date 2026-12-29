@@ -140,7 +140,7 @@ Le kit de connexion à la terre du bus assure la fixation mécanique et le blind
 
 ![](_img/p0015-14.png){width=7px}
 
-![](_img/p0015-15.png){width=203px}
+![](_img/p0015-15.png){width=268px}
 
 **Illustration 3.3 Montage horizontal correct (côté gauche vers le bas)**
 

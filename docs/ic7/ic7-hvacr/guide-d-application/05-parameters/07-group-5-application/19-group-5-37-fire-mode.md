@@ -516,8 +516,6 @@ Set the value of the preset reference.
 </table>
 </div>
 
-![](../../_img/p0266-20.png){width=701px}
-
 <span id="page-267"></span>
 
 ### P 5.37.3.15 Preset Speed 7
@@ -743,8 +741,6 @@ Set the value of the preset reference.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0269-16.png){width=720px}
 
 <span id="page-270"></span>
 
@@ -984,8 +980,6 @@ The following are the selections for the parameter.
 <tr><td><strong>Data Type:</strong></td><td>REAL</td><td><strong>Access Type:</strong></td><td>Read/Conditional Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0272-11.png){width=701px}
 
 <span id="page-273"></span>
 

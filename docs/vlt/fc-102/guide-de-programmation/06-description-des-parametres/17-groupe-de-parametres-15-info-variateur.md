@@ -875,8 +875,6 @@ Afficher le type de variateur. L’affichage est identique au champ de puissance
 </table>
 </div>
 
-![](../_img/p0400-17.png){width=701px}
-
 <span id="page-401"></span>
 
 Afficher la partie de puissance. L’affichage est identique au champ de puissance du variateur pour la définition du code de type, caractères 7 à 10.

@@ -118,7 +118,7 @@ Cette section décrit le câblage du variateur de fréquence.
 
 <span id="page-20"></span>
 
-![](_img/p0020-03.png){width=39px}
+![](_img/p0020-03.png){width=60px}
 
 ![](_img/p0020-04.png){width=649px}
 
@@ -170,9 +170,7 @@ Cette section décrit le câblage du variateur de fréquence.
 
 5. Serrer les bornes en respectant les informations fournies dans le chapitre 9.7 Couples de serrage des raccords.
 
-![](_img/p0021-25.png){width=292px}
-
-![](_img/p0021-27.png){width=141px}
+![](_img/p0021-25.png){width=298px}
 
 **Illustration 4.5 Raccordement du moteur**
 
@@ -218,9 +216,7 @@ Le raccordement du secteur et du moteur, et la mise à la terre des variateurs d
 
 L'Illustration 4.9 montre les connecteurs amovibles du variateur de fréquence. Les fonctions des bornes et leurs réglages par défaut sont résumés dans le Tableau 4.1 et le Tableau 4.2.
 
-![](_img/p0023-06.png){width=221px}
-
-![](_img/p0023-07.png){width=175px}
+![](_img/p0023-06.png){width=311px}
 
 **Illustration 4.9 Emplacement des bornes de commande**
 

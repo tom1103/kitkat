@@ -20,9 +20,7 @@
 
 <span id="page-10"></span>
 
-![](_img/p0010-01.png){width=571px}
-
-![](_img/p0010-03.png){width=264px}
+![](_img/p0010-01.png){width=687px}
 
 <span id="page-11"></span>
 

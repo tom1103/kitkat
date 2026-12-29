@@ -63,8 +63,6 @@ The results of parameter 13-40 Logic Rule Boolean 1, parameter 13-41 Logic Rule 
 </table>
 </div>
 
-![](../../_img/p0442-02.png){width=701px}
-
 <span id="page-443"></span>
 
 <div class="pdf-table">
@@ -225,8 +223,6 @@ Select the 1st logical operator to use on the boolean inputs from parameter 13-4
 </table>
 </div>
 
-![](../../_img/p0446-08.png){width=701px}
-
 <span id="page-447"></span>
 
 <div class="pdf-table">
@@ -310,8 +306,6 @@ Select the 1st logical operator to use on the boolean inputs from parameter 13-4
 </table>
 </div>
 
-![](../../_img/p0448-02.png){width=701px}
-
 <span id="page-449"></span>
 
 <div class="pdf-table">
@@ -341,8 +335,6 @@ Select the 1st logical operator to use on the boolean inputs from parameter 13-4
 <tr><td>[225]</td><td>Position limit</td><td>NOTE: This option is only available with software version 48.2X or newer.<br>The position is outside the limits set in parameter 3-06 Minimum Position and parameter 3-07 Maximum Position.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0449-02.png){width=720px}
 
 <span id="page-450"></span>
 
@@ -450,8 +442,6 @@ Select the 2nd logical operator to be used on the boolean input calculated in:
 </table>
 </div>
 
-![](../../_img/p0451-04.png){width=720px}
-
 <span id="page-452"></span>
 
 <div class="pdf-table">
@@ -535,8 +525,6 @@ Select the 2nd logical operator to be used on the boolean input calculated in:
 </table>
 </div>
 
-![](../../_img/p0453-02.png){width=720px}
-
 <span id="page-454"></span>
 
 <div class="pdf-table">
@@ -563,8 +551,6 @@ Select the 2nd logical operator to be used on the boolean input calculated in:
 <tr><td>[235]</td><td>Logic rule 9</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0454-02.png){width=701px}
 
 <span id="page-455"></span>
 

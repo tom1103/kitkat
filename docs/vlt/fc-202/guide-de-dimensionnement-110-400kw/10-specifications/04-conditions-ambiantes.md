@@ -20,8 +20,6 @@
 
 <span id="page-114"></span>
 
-## VLT<sup>®</sup> AQUA Drive FC 202
-
 Altitude max. au-dessus du niveau de la mer avec déclassement 3 000 m (9 842 pi) 1) Pour plus d’information sur le déclassement, voir le manuel de configuration. Normes CEM, Émission EN 61800-3 Normes CEM, Immunité EN 61800-3 Classe de rendement énergétique<sup>1)</sup> IE2
 
 1) Déterminée d’après la norme EN 50598-2 à :

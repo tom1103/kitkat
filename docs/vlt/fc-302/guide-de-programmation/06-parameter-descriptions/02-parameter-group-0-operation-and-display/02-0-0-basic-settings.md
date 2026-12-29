@@ -33,8 +33,6 @@ Defines the language to be used in the display. All languages are available in t
 </table>
 </div>
 
-![](../../_img/p0045-14.png){width=720px}
-
 <span id="page-46"></span>
 
 <div class="pdf-table">

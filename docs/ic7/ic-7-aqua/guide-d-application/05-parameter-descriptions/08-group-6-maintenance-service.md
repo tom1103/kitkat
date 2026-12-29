@@ -229,8 +229,6 @@ Shows the total operating time for the power unit. The counter only increments i
 </table>
 </div>
 
-![](../_img/p0279-20.png){width=720px}
-
 <span id="page-280"></span>
 
 <div class="pdf-table">
@@ -714,8 +712,6 @@ Select an operation to perform on the baseline (edge-triggered).
 </table>
 </div>
 
-![](../_img/p0287-20.png){width=720px}
-
 <span id="page-288"></span>
 
 <div class="pdf-table">
@@ -778,8 +774,6 @@ Select the duration for which baseline data will be collected.
 <tr><td><strong>Parameter Number:</strong></td><td>29016</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0288-11.png){width=701px}
 
 <span id="page-289"></span>
 
@@ -854,8 +848,6 @@ Configure the number of segments to split the reference value range into for bas
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../_img/p0289-15.png){width=720px}
 
 <span id="page-290"></span>
 
@@ -1272,8 +1264,6 @@ Set the time period during which all login attempts are blocked after an excessi
 <tr><td><strong>Parameter Number:</strong></td><td>5901</td><td><strong>Unit:</strong></td><td>min</td></tr>
 </table>
 </div>
-
-![](../_img/p0294-22.png){width=701px}
 
 <span id="page-295"></span>
 

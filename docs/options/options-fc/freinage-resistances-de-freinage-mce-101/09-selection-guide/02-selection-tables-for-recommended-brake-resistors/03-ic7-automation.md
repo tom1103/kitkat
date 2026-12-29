@@ -70,8 +70,6 @@ _1) Depending on setup._
 </table>
 </div>
 
-![](../../_img/p0064-07.png){width=701px}
-
 <span id="page-65"></span>
 
 **Table 19: Code Numbers for Brake Resistors, iC7-60, 380–500 V AC, Vertical Braking, Brake Resistor Set A2 -** (continued)

@@ -413,8 +413,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../_img/p0098-17.png){width=701px}
-
 <span id="page-99"></span>
 
 #### P 1.3.10 Grid Spike Response

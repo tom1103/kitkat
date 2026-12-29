@@ -4,9 +4,7 @@ offre un accès IP54 aux données du variateur sans influencer le fonctionnement
 
 <span id="page-37"></span>
 
-![](_img/p0037-00.png){width=255px}
-
-![](_img/p0037-01.png){width=664px}
+![](_img/p0037-00.png){width=723px}
 
 <span id="page-38"></span>
 
@@ -464,13 +462,11 @@ Le variateur de fréquence est protégé contre les défauts de mise à la terre
 
 ![](_img/p0047-10.png){width=30px}
 
-![](_img/p0047-11.png){width=72px}
+![](_img/p0047-11.png){width=116px}
 
 ![](_img/p0047-12.png){width=26px}
 
 ![](_img/p0047-13.png){width=28px}
-
-![](_img/p0047-14.png){width=34px}
 
 ![](_img/p0047-15.png){width=54px}
 
@@ -502,7 +498,7 @@ Le variateur de fréquence est protégé contre les défauts de mise à la terre
 
 <span id="page-49"></span>
 
-![](_img/p0049-00.png){width=11px}
+![](_img/p0049-00.png){width=13px}
 
 ## Données électriques – Boîtiers A, B, et C
 
@@ -935,7 +931,7 @@ D3h/D4h
 
 E1h
 
-![](_img/p0056-13.png){width=366px}
+![](_img/p0056-13.png){width=428px}
 
 F
 
@@ -1324,8 +1320,6 @@ Code de type de commande pour boîtiers de variateur en armoire
 
 X Bas
 
-![](_img/p0064-07.png){width=53px}
-
 T Haut L Secteur en haut, moteur en bas
 
 M Secteur en bas, moteur en haut
@@ -1334,8 +1328,6 @@ M Secteur en bas, moteur en haut
 
 |1<br>230 V CA externe<br>2<br>230 V CA interne|
 |---|
-
-![](_img/p0064-12.png){width=53px}
 
 - 4 230 V CA interne + 24 V CC interne 5 230 V CA externe + 24 V CC interne
 
@@ -1346,8 +1338,6 @@ M Secteur en bas, moteur en haut
 **[14] Refroidissement par canal arrière** (caractère 22)
 
 X Entrée basse, sortie haute 1 Entrée arrière, sortie arrière C Entrée arrière, sortie haute D Entrée basse, sortie arrière
-
-![](_img/p0064-18.png){width=53px}
 
 N Aucun
 
@@ -1772,7 +1762,7 @@ Kit pour montage du panneau LCP en façade d’armoire **Référence du boîtier
 
 Kit de montage externe du LCP **Référence :** 134B5223 – Kit avec câble de 3 m : 134B5224 – Kit avec câble de 5 m* 134B5225 – Kit avec câble de 10 m* * La livraison exclut le LCP 103.
 
-![](_img/p0070-07.png){width=147px}
+![](_img/p0070-07.png){width=331px}
 
 Kit de montage externe du LCP
 

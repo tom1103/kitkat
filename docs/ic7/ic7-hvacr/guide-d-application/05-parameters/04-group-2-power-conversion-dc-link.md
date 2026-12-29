@@ -46,8 +46,6 @@ Shows the actual DC-link voltage.
 </table>
 </div>
 
-![](../_img/p0103-19.png){width=720px}
-
 <span id="page-104"></span>
 
 <div class="pdf-table">
@@ -265,8 +263,6 @@ Select the supply mode.
 <tr><td><strong>Parameter Number:</strong></td><td>1328</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0106-15.png){width=701px}
 
 <span id="page-107"></span>
 
@@ -643,8 +639,6 @@ The following are the selections for the parameter.
 <tr><td>10</td><td>Fault</td><td>The drive issues a fault and coasts the motor.</td></tr>
 </table>
 </div>
-
-![](../_img/p0111-17.png){width=720px}
 
 <span id="page-112"></span>
 

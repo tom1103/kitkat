@@ -32,8 +32,6 @@
 </table>
 </div>
 
-![](../_img/p0055-13.png){width=702px}
-
 <span id="page-56"></span>
 
 **Tableau 16: Sortie du moteur (U, V, W) - (suite)**

@@ -250,7 +250,7 @@ Raccourcir au maximum le câble de mise à la terre. La section de câble minima
 
 <span id="page-160"></span>
 
-![](_img/p0160-01.png){width=291px}
+![](_img/p0160-01.png){width=296px}
 
 PE
 

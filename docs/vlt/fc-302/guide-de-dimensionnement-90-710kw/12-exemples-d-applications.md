@@ -189,9 +189,7 @@ Le sens de rotation du codeur, identifié en regardant l'extrémité de l'arbre,
 
 <span id="page-197"></span>
 
-![](_img/p0197-02.png){width=286px}
-
-![](_img/p0197-04.png){width=174px}
+![](_img/p0197-02.png){width=291px}
 
 **Illustration 12.7 Configuration de câblage pour le codeur**
 
@@ -213,7 +211,7 @@ Pour programmer l'arrêt et la limite de couple, raccorder aux bornes suivantes 
 
 - Sortie de relais [0] (Relais 1) (Paramétre 5-40 Fonction relais [32] Ctrl frein mécanique).
 
-![](_img/p0197-15.png){width=373px}
+![](_img/p0197-15.png){width=376px}
 
 **Illustration 12.8 Configuration de câblage pour limite de couple et d'arrêt**
 

@@ -75,8 +75,6 @@
 </table>
 </div>
 
-![](../_img/p0106-03.png){width=701px}
-
 <span id="page-107"></span>
 
 <div class="pdf-table">
@@ -142,8 +140,6 @@
 <tr><td>175U3242</td><td>19 (41.9)</td><td>20</td><td>N</td><td>917CM15</td><td>917CM15</td><td>10.7.7 Figure 7 - 917CM15</td></tr>
 </table>
 </div>
-
-![](../_img/p0108-03.png){width=701px}
 
 <span id="page-109"></span>
 

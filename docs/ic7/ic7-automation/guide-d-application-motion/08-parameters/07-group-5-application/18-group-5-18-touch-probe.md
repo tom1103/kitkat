@@ -113,8 +113,6 @@ Shows the number of detected touch probe 1 events since the counter was reset.
 </table>
 </div>
 
-![](../../_img/p0301-20.png){width=720px}
-
 <span id="page-302"></span>
 
 <div class="pdf-table">
@@ -331,8 +329,6 @@ Select a digital output to signal that an event is detected for touch probe 2.
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0304-20.png){width=701px}
 
 <span id="page-305"></span>
 
@@ -690,7 +686,5 @@ The following are the selections for the parameter.
 <tr><td>2</td><td>Touch Probe 2</td><td>Use Touch Probe 2 as the source.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0309-18.png){width=720px}
 
 <span id="page-310"></span>

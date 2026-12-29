@@ -47,8 +47,6 @@ Sélectionner l’unité à utiliser avec le paramètre 18-50 Affichage ss capt.
 </table>
 </div>
 
-![](../../_img/p0461-15.png){width=720px}
-
 <span id="page-462"></span>
 
 <div class="pdf-table">

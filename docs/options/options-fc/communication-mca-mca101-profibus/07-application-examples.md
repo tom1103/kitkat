@@ -192,7 +192,7 @@ In this example, PPO type 6 is placed in the input/output address, see Illustrat
 
 This network sends a start command (047C hex) and a reference (2000 hex) of 50% to the frequency converter.
 
-![](_img/p0054-04.png){width=307px}
+![](_img/p0054-04.png){width=334px}
 
 This network activates relay 02.
 

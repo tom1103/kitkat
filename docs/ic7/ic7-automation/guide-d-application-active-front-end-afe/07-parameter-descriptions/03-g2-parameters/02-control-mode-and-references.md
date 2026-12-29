@@ -6,8 +6,6 @@ This group contains parameters for configuring the control mode and references f
 
 <span id="page-98"></span>
 
-![](../../_img/p0098-02.png){width=92px}
-
 Set the reactive current reference in % of grid nominal current.
 
 ## 7.3.2.2 DC-Link Voltage Reference

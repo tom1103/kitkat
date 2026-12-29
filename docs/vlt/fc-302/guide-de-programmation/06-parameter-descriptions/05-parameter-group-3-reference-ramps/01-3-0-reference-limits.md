@@ -36,8 +36,6 @@ Select the unit to be used in process PID control references and feedbacks. Para
 
 - **Option Name Description** [0] None [1] % [2] RPM [3] Hz [4] Nm [5] PPM [10] l/min [12] Pulse/s [20] l/s [21] l/min [22] l/h [23] m<sup>3</sup> /s [24] m<sup>3</sup> /min [25] m<sup>3</sup> /h [30] kg/s [31] kg/min [32] kg/h [33] t/min [34] t/h [40] m/s [41] m/min [45] m
 
-![](../../_img/p0140-06.png){width=701px}
-
 <span id="page-141"></span>
 
 <div class="pdf-table">
@@ -208,8 +206,6 @@ The drive considers the positioning completed and sends the on target signal whe
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-3</td></tr>
 </table>
 </div>
-
-![](../../_img/p0143-18.png){width=720px}
 
 <span id="page-144"></span>
 

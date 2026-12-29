@@ -42,8 +42,6 @@ Le démarrage autotransformateur permet un meilleur contrôle que la méthode é
 
 <span id="page-24"></span>
 
-## Manuel de configuration MCD 200
-
 Les limites du démarrage autotransformateur sont notamment :
 
 1. Des transitoires de couple occasionnés par la commutation entre tensions.
@@ -97,8 +95,6 @@ Ensembles de puissance : les démarreurs progressifs peuvent commander une, deux
 Les contrôleurs biphasés ne commandent que deux phases. Ils fournissent un démarrage progressif et une réduction de courant. Il faut veiller à ce que les algorithmes de commande des contrôleurs biphasés équilibrent la forme d’onde de sortie afin qu’elle soit symétrique. Les contrôleurs biphasés de base soumettent le moteur à une forme d’onde de sortie asymétrique qui crée un champ CC dans le moteur. Ce champ CC stationnaire augmente le courant de
 
 <span id="page-25"></span>
-
-## Manuel de configuration MCD 200
 
 démarrage requis et la surchauffe du moteur. Certains contrôleurs non équilibrés ne doivent pas être appliqués à des charges à inertie élevée ou dans des situations avec des fréquences de démarrage élevées. Les contrôleurs triphasés commandent toutes les phases et sont les plus adaptés aux très gros moteurs.
 
@@ -161,8 +157,6 @@ Pour sélectionner le modèle MCD 200 correct :
 - du courant nominal du moteur qui peut être connecté au démarreur en fonction des paramètres
 
 <span id="page-26"></span>
-
-## Manuel de configuration MCD 200
 
 |**Application**<br>**Générale et eau**|**Cycle de service**|
 |---|---|
@@ -230,8 +224,6 @@ Les démarreurs progressifs MCD 200 présentent des avantages pour quasiment tou
 
 <span id="page-27"></span>
 
-## Manuel de configuration MCD 200
-
 |**Application**|**Avantages**|**Application**<br>|**Avantages**<br>|
 |---|---|---|---|
 |Pompes|**•**<br>Choc hydraulique minimisé<br>dans les canalisations lors du<br>démarrage et de l’arrêt.<br>**•**<br>Courant de démarrage réduit.<br>**•**<br>Contrainte mécanique minimisée<br>sur l’arbre du moteur.<br>**•**<br>La protection contre la rotation de<br>phase empêche les dommages<br>dus à la rotation inverse<br>des pompes.|Compresseurs<br>|**•**<br>Le choc mécanique réduit allonge<br>la durée de vie du compresseur,<br>des accouplements et du moteur.<br>**•**<br>Le courant de démarrage limité<br>permet aux gros compresseurs<br>d’être démarrés lorsque la<br>puissance maximale est limitée.<br>**•**<br>La protection contre la<br>rotation de phase empêche le<br>fonctionnementensensinverse.<br>|
@@ -242,8 +234,6 @@ Les démarreurs progressifs MCD 200 présentent des avantages pour quasiment tou
 |Remonte-pentes|**•**<br>L’accélération sans à-coups<br>augmente le confort du skieur<br>et empêche les barres en<br>T d’osciller, etc.<br>**•**<br>Le courant de démarrage<br>réduit permet le démarrage<br>de gros moteurs avec une<br>faible alimentation.<br>**•**<br>Accélération souple et<br>progressive que le remonte-pente<br>soit légèrement ou lourdement<br>chargé.<br>**•**<br>La protection contre la<br>rotation de phase empêche le<br>fonctionnement en sens inverse.|s<br>u<br>r<br>l<br>a<br>d<br>’<br>e<br>n<br>d<br>o<br>m<br>m<br>a<br>g<br>e<br>r<br>|s<br>o<br>r<br>t<br>i<br>e<br>d<br>u<br>d<br>é<br>m<br>a<br>r<br>r<br>e<br>u<br>r<br>r<br>i<br>s<br>q<br>u<br>e<br>c<br>e<br>d<br>e<br>r<br>n<br>i<br>e<br>r<br>.|
 
 <span id="page-28"></span>
-
-![](_img/p0028-00.png){width=140px}
 
 ![](_img/p0028-01.png){width=209px}
 

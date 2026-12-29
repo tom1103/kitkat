@@ -66,8 +66,6 @@ Les options [1] Référence % à [31] Compteur B sont des variables qui sont com
 
 - [22] Entrée ANA X30/11 [23] Entrée ANA X30/12 [24] Sensorless flow [25] Sensorless pressure [29] Number of pump running [30] Compteur A [31] Compteur B [34] Entrée ANA X48/2 [35] Temp input X48/4 [36] Temp input X48/7 [37] Temp input X48/10 [40] Entrée ANA X42/1 [41] Entrée ANA X42/3 [42] Entrée ANA X42/5 [43] Entrée ANA X49/1 [44] Entrée ANA X49/3 [45] Entrée ANA X49/5
 
-![](../../_img/p0302-02.png){width=701px}
-
 <span id="page-303"></span>
 
 <div class="pdf-table">
@@ -180,8 +178,6 @@ Les options [1] Référence % à [31] Compteur B sont des variables qui sont com
 <tr><td>[183]</td><td>Variateur arrêté</td><td>Une commande d’arrêt (jogging, arrêt, arrêt rapide, roue libre) est émise. Elle ne provient pas du SLC lui-même.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0305-02.png){width=720px}
 
 <span id="page-306"></span>
 

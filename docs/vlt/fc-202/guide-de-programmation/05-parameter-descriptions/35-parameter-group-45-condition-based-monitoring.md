@@ -89,8 +89,6 @@ The parameter shows the status of the monitor function, also when it is pending 
 </table>
 </div>
 
-![](../_img/p0648-02.png){width=702px}
-
 <span id="page-649"></span>
 
 <div class="pdf-table">
@@ -177,8 +175,6 @@ This parameter shows at which date and time the monitoring function was stopped.
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0650-05.png){width=362px}
 
 Set the readout setting.
 
@@ -469,8 +465,6 @@ This parameter shows the current status of baseline capturing. The baseline must
 </table>
 </div>
 
-![](../_img/p0654-13.png){width=701px}
-
 <span id="page-655"></span>
 
 <div class="pdf-table">
@@ -523,8 +517,6 @@ The parameter shows the status of the baseline result, that is, showing the reas
 </table>
 </div>
 
-![](../_img/p0655-08.png){width=532px}
-
 ### 45-24 Duration
 
 <div class="pdf-table">
@@ -562,8 +554,6 @@ Select a suitable duration for baseline computation. If a value is not selected,
 <tr><td>[52]</td><td>6 months</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0656-02.png){width=362px}
 
 ### 45-25 Online Speed Band
 
@@ -988,8 +978,6 @@ The parameters in this parameter group support the generation of the CBM thresho
 </table>
 </div>
 
-![](../_img/p0662-12.png){width=702px}
-
 <span id="page-663"></span>
 
 <div class="pdf-table">
@@ -1051,8 +1039,6 @@ Select an analog input source for receiving sensor signals. Scaling of analog in
 <tr><td>[5]</td><td>Analog Input X42/1</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0663-11.png){width=701px}
 
 <span id="page-664"></span>
 
@@ -1186,8 +1172,6 @@ Use this parameter to activate the resonance region supply imbalance control. En
 <tr><td><strong>Default value:</strong></td><td>0%</td><td><strong>Parameter type:</strong></td><td>Readout</td></tr>
 </table>
 </div>
-
-![](../_img/p0665-13.png){width=701px}
 
 <span id="page-666"></span>
 
@@ -1334,8 +1318,6 @@ This parameter shows the actual sensor 1 monitor value in % at motor output spee
 <tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0667-20.png){width=701px}
 
 <span id="page-668"></span>
 

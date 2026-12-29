@@ -266,10 +266,6 @@ Dans un système de ventilation, la température doit pouvoir être maintenue à
 
 <span id="page-46"></span>
 
-## Présentation de VLT® HVAC D...
-
-## Manuel de configuration
-
 ![](../_img/p0046-03.png){width=307px}
 
 ![](../_img/p0046-04.png){width=292px}

@@ -28,8 +28,6 @@ Make sure that the items supplied and the information on the product label corre
 
 - 1 Model code (2D code shows the full model code) 2 Code number, serial number, manufacture date (YYWW) 3 Power rating 4 Input and output voltage, frequency, current
 
-![](_img/p0003-17.png){width=720px}
-
 <span id="page-4"></span>
 
 - 5 Frame designation 6 Compliance code used on certificate 7 2D code 8 Control board designation

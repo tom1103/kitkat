@@ -65,8 +65,6 @@ Sélectionner l’entrée booléenne (vrai ou faux) pour activer le contrôleur 
 </table>
 </div>
 
-![](../../_img/p0294-02.png){width=701px}
-
 <span id="page-295"></span>
 
 <div class="pdf-table">
@@ -193,8 +191,6 @@ Sélectionner l’entrée booléenne (vrai ou faux) pour désactiver le contrôl
 </table>
 </div>
 
-![](../../_img/p0297-02.png){width=720px}
-
 <span id="page-298"></span>
 
 <div class="pdf-table">
@@ -237,8 +233,6 @@ Sélectionner l’entrée booléenne (vrai ou faux) pour désactiver le contrôl
 </table>
 </div>
 
-![](../../_img/p0298-02.png){width=701px}
-
 <span id="page-299"></span>
 
 <div class="pdf-table">
@@ -277,8 +271,6 @@ Sélectionner l’entrée booléenne (vrai ou faux) pour désactiver le contrôl
 <tr><td>[230]</td><td>Comparator 8</td><td>Utiliser le résultat du comparateur 8 dans la règle logique.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0299-02.png){width=720px}
 
 <span id="page-300"></span>
 

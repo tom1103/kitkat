@@ -67,8 +67,6 @@ Select a digital output to signal that the superimposed movement is incomplete d
 </table>
 </div>
 
-![](../../_img/p0310-19.png){width=701px}
-
 <span id="page-311"></span>
 
 ### P 5.19.1.5 Superimposed Aborted Output

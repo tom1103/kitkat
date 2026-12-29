@@ -199,8 +199,6 @@ This parameter enables selection of the extended PID controller to be autotuned 
 </table>
 </div>
 
-![](../_img/p0444-05.png){width=362px}
-
 Select the unit for the reference and feedback.
 
 <div class="pdf-table">
@@ -223,8 +221,6 @@ Select the unit for the reference and feedback.
 <tr><td>[32]</td><td>kg/h</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0444-08.png){width=701px}
 
 <span id="page-445"></span>
 
@@ -326,8 +322,6 @@ This parameter defines which input on the drive should be treated as the source 
 </table>
 </div>
 
-![](../_img/p0446-13.png){width=701px}
-
 <span id="page-447"></span>
 
 <div class="pdf-table">
@@ -382,8 +376,6 @@ This parameter defines which input on the drive should be treated as the source 
 <tr><td>[101]</td><td>Bus feedback 2</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0447-05.png){width=702px}
 
 <span id="page-448"></span>
 
@@ -457,8 +449,6 @@ Readout of the output value for the closed-loop 1 controller.
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0448-17.png){width=701px}
 
 <span id="page-449"></span>
 
@@ -552,8 +542,6 @@ Enter the on-reference bandwidth. When the PID control error (the difference bet
 </table>
 </div>
 
-![](../_img/p0450-08.png){width=362px}
-
 Select the unit for the reference and feedback.
 
 <div class="pdf-table">
@@ -582,8 +570,6 @@ Select the unit for the reference and feedback.
 <tr><td>[60]</td><td>°C</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0450-11.png){width=702px}
 
 <span id="page-451"></span>
 
@@ -685,8 +671,6 @@ This parameter defines which input on the drive should be treated as the source 
 <tr><td>[33]</td><td>PCD bus reference</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0452-10.png){width=702px}
 
 <span id="page-453"></span>
 
@@ -894,13 +878,9 @@ Enter the on-reference bandwidth. When the PID control error (the difference bet
 </table>
 </div>
 
-![](../_img/p0456-04.png){width=362px}
-
 Select the unit for the reference and feedback.
 
 - **Option Name Description** [0]* None [1] % [5] PPM [10] 1/min [11] RPM [12] Pulse/s [20] l/s [21] l/min [22] l/h [23] m<sup>3</sup> /s [24] m<sup>3</sup> /min [25] m<sup>3</sup> /h [30] kg/s [31] kg/min [32] kg/h [33] t/min [34] t/h [40] m/s [41] m/min [45] m [60] °C [70] mbar [71] bar [72] Pa [73] kPa [74] m WG [75] mm Hg [80] kW [120] GPM
-
-![](../_img/p0456-07.png){width=702px}
 
 <span id="page-457"></span>
 
@@ -1000,8 +980,6 @@ This parameter defines which input on the drive should be treated as the source 
 </table>
 </div>
 
-![](../_img/p0458-07.png){width=362px}
-
 ### 21-54 Ext. 3 Feedback Source
 
 <div class="pdf-table">
@@ -1010,8 +988,6 @@ This parameter defines which input on the drive should be treated as the source 
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0458-10.png){width=701px}
 
 <span id="page-459"></span>
 
@@ -1169,8 +1145,6 @@ The differentiator does not react to a constant error. It only provides a gain w
 <tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0461-07.png){width=191px}
 
 ### 21-66 Ext. 3 On Reference Bandwidth
 

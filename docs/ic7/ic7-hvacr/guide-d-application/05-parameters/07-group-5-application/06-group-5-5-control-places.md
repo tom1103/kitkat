@@ -42,8 +42,6 @@ Shows the control place that is currently controlling the drive.
 </table>
 </div>
 
-![](../../_img/p0153-20.png){width=720px}
-
 <span id="page-154"></span>
 
 <div class="pdf-table">
@@ -272,8 +270,6 @@ Select the action of the stop button in the control panel. Selecting 'Stop, Hold
 </table>
 </div>
 
-![](../../_img/p0156-18.png){width=701px}
-
 <span id="page-157"></span>
 
 <div class="pdf-table">
@@ -416,8 +412,6 @@ The following are the selections for the parameter.
 </table>
 </div>
 
-![](../../_img/p0158-16.png){width=701px}
-
 <span id="page-159"></span>
 
 <div class="pdf-table">
@@ -492,8 +486,6 @@ Select the digital input for the inverted stop command. The command is inverted 
 </table>
 </div>
 
-![](../../_img/p0159-17.png){width=720px}
-
 <span id="page-160"></span>
 
 ### P 5.5.5.4 Coast Inverse Input
@@ -565,8 +557,6 @@ Select the speed reference sources for when the drive operates in I/O control. S
 <tr><td><strong>Parameter Number:</strong></td><td>1913</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0160-18.png){width=701px}
 
 <span id="page-161"></span>
 
@@ -640,8 +630,6 @@ Select the inputs for starting in the forward direction when operating in combin
 <tr><td><strong>Data Type:</strong></td><td>UINT</td><td><strong>Access Type:</strong></td><td>Read/Write</td></tr>
 </table>
 </div>
-
-![](../../_img/p0161-15.png){width=720px}
 
 <span id="page-162"></span>
 
@@ -723,8 +711,6 @@ Select the inputs for stopping when operating in combined control. False means t
 <tr><td><strong>Parameter Number:</strong></td><td>4723</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0162-20.png){width=701px}
 
 <span id="page-163"></span>
 

@@ -175,13 +175,7 @@ Réalisez jusqu’à 50 % d’économies d’énergie en réduisant de 20 % la v
 
 **8 % THDi**
 
-![](_img/p0007-17.png){width=159px}
-
-![](_img/p0007-18.png){width=156px}
-
-![](_img/p0007-19.png){width=182px}
-
-![](_img/p0007-20.png){width=182px}
+![](_img/p0007-17.jpg){width=682px}
 
 <span id="page-8"></span>
 
@@ -251,9 +245,7 @@ n Modbus RTU et Protocole FC sont intégrés en standard
 
 La fonction Safe Torque Off (STO) est un composant du système de contrôle de la sécurité qui empêche le variateur de générer de l’énergie pouvant entraîner la rotation du moteur. La sécurité est ainsi assurée dans les situations d’urgence. La fonction STO à deux canaux du VLT® Midi Drive a été conçue et certifiée conformément aux exigences des normes :
 
-![](_img/p0009-11.png){width=518px}
-
-![](_img/p0009-12.png){width=157px}
+![](_img/p0009-11.png){width=679px}
 
 ### Adaptabilité
 
@@ -433,13 +425,11 @@ D’autres options et la charge client peuvent accroître les pertes de 30 W max
 
 ![](_img/p0013-10.png){width=61px}
 
-![](_img/p0013-11.png){width=680px}
-
-![](_img/p0013-12.png){width=223px}
+![](_img/p0013-11.png){width=692px}
 
 **N’oubliez pas que toutes les combinaisons ne sont pas possibles. Obtenez de l’aide pour configurer votre variateur de fréquence avec le configurateur [en ligne disponible sur : driveconfig.danfoss.com](http://driveconfig.danfoss.com)**
 
-![](_img/p0013-14.png){width=431px}
+![](_img/p0013-14.png){width=474px}
 
 ###### Dimensions et poids
 

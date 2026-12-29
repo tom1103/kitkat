@@ -86,8 +86,6 @@ Set the output frequency transferred to output terminal 29 when the terminal is 
 </table>
 </div>
 
-![](../../_img/p0184-19.png){width=701px}
-
 <span id="page-185"></span>
 
 Set the output frequency transferred to output terminal X30/6 when the terminal is configured as [45] Bus ctrl. in parameter 5-66 Terminal X30/6 Pulse Output Variable.

@@ -4,7 +4,7 @@
 
 The application software provides the possibility to configure a DC start before entering normal motor control, for purposes of motor pre-heating, pre-magnetization, DC holding, or a start delay.
 
-![](../../_img/p0168-10.png){width=445px}
+![](../../_img/p0168-10.png){width=450px}
 
 ![](../../_img/p0168-11.png){width=6px}
 

@@ -300,13 +300,13 @@ The EMC level requirements for the drive depend on the installation environment.
 
 <span id="page-57"></span>
 
-![](_img/p0057-01.png){width=638px}
+![](_img/p0057-01.png){width=643px}
 
 **Figure 43: EMC Protection Level 3**
 
 3. Move the cable lug of the grounding wire with the screw onto the insulator and tighten the screw (maximum 0.5 Nm, 4.4 in-lb).
 
-![](_img/p0057-04.png){width=638px}
+![](_img/p0057-04.png){width=643px}
 
 **Figure 44: EMC Protection Level 4**
 
@@ -344,9 +344,7 @@ Adequate fuse protection for the drive configuration must be provided on the lin
 
 <span id="page-59"></span>
 
-![](_img/p0059-01.png){width=307px}
-
-![](_img/p0059-02.png){width=30px}
+![](_img/p0059-01.png){width=314px}
 
 **Figure 45: DC Connections of Single AFE Power Units**
 
@@ -518,18 +516,14 @@ To ensure robust communication, a good grounding strategy is needed. Below is a 
 
 ### 6.14.4 AuxBus Terminals of the LCL Filter and the Integration Unit
 
-![](_img/p0066-02.png){width=682px}
+![](_img/p0066-02.png){width=702px}
 
 **Figure 57: AuxBus Terminals of the LCL Filter**
-
-![](_img/p0066-04.png){width=696px}
-
-![](_img/p0066-05.png){width=682px}
 
 **Figure 58: AuxBus Terminals of the Integration Unit**
 
 1 AuxBus out (X85)
 
-![](_img/p0066-08.png){width=356px}
+![](_img/p0066-08.png){width=656px}
 
 <span id="page-67"></span>

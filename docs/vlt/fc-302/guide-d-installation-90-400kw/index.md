@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=139px}
-
 VLT® Frequency Converters, 90–400 kW D1h–D8h (FC 102/FC 103/FC 202/FC 302)
 
 ![](_img/p0001-03.png){width=99px}

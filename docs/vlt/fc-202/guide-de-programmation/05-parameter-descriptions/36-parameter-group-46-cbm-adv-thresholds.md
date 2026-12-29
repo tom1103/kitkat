@@ -137,8 +137,6 @@ Set the time in seconds to define the duration during which the warning S2 is no
 </table>
 </div>
 
-![](../_img/p0670-14.png){width=701px}
-
 <span id="page-671"></span>
 
 Set the time in seconds to define the duration during which the warning S1 is not triggered. When the value, which is monitored, exceeds or falls below the warning S1 threshold for more than the time specified in the parameter, a warning S1 is triggered.
@@ -241,8 +239,6 @@ Set the threshold value which defines a high warning S1 for stator monitoring. W
 </table>
 </div>
 
-![](../_img/p0672-09.png){width=191px}
-
 ### 46-24 Resonance Load
 
 <div class="pdf-table">
@@ -277,8 +273,6 @@ Set the threshold value which defines a high alarm for load envelope monitoring.
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>-2</td></tr>
 </table>
 </div>
-
-![](../_img/p0672-19.png){width=701px}
 
 <span id="page-673"></span>
 

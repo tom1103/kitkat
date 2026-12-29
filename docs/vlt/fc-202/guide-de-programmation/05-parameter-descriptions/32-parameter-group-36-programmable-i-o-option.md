@@ -14,13 +14,9 @@
 </table>
 </div>
 
-![](../_img/p0604-05.png){width=362px}
-
 Select the output mode of analog terminal X49/1.
 
 **Option Name Description** [0] Current [1]* Voltage [2] PT1000 [°C] [3] PT1000 [°F] [4] Ni 1000 [°C] [5] Ni 1000 [°F]
-
-![](../_img/p0604-08.png){width=362px}
 
 ## 36-01 Term. X49/3 Mode
 
@@ -31,8 +27,6 @@ Select the output mode of analog terminal X49/1.
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0604-11.png){width=362px}
 
 Select the output mode of analog terminal X49/3.
 
@@ -60,8 +54,6 @@ Select the output mode of analog terminal X49/3.
 </table>
 </div>
 
-![](../_img/p0605-03.png){width=362px}
-
 Select the output mode of analog terminal X49/5.
 
 <div class="pdf-table">
@@ -76,8 +68,6 @@ Select the output mode of analog terminal X49/5.
 </table>
 </div>
 
-![](../_img/p0605-06.png){width=362px}
-
 ## 36-03 Term. X49/7 Mode
 
 <div class="pdf-table">
@@ -87,8 +77,6 @@ Select the output mode of analog terminal X49/5.
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0605-09.png){width=362px}
 
 Select the output mode of analog terminal X49/7.
 
@@ -103,8 +91,6 @@ Select the output mode of analog terminal X49/7.
 </table>
 </div>
 
-![](../_img/p0605-12.png){width=362px}
-
 ## 36-04 Term. X49/9 Mode
 
 <div class="pdf-table">
@@ -114,8 +100,6 @@ Select the output mode of analog terminal X49/7.
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0605-15.png){width=362px}
 
 Select the output mode of analog terminal X49/9.
 
@@ -130,8 +114,6 @@ Select the output mode of analog terminal X49/9.
 </table>
 </div>
 
-![](../_img/p0605-18.png){width=701px}
-
 <span id="page-606"></span>
 
 ## 36-05 Term. X49/11 Mode
@@ -143,8 +125,6 @@ Select the output mode of analog terminal X49/9.
 <tr><td><strong>Data type:</strong></td><td>Uint8</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0606-03.png){width=362px}
 
 Select the output mode of analog terminal X49/11.
 
@@ -351,8 +331,6 @@ Enter the reference or feedback value (in RPM, Hz, bar, and so on) corresponding
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0608-19.png){width=701px}
 
 <span id="page-609"></span>
 
@@ -893,8 +871,6 @@ Select the functionality of terminal X49/9.
 </table>
 </div>
 
-![](../_img/p0620-02.png){width=701px}
-
 <span id="page-621"></span>
 
 <div class="pdf-table">
@@ -939,8 +915,6 @@ Select the functionality of terminal X49/9.
 <tr><td>[173]</td><td>10Wh counter pulse</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0621-02.png){width=701px}
 
 <span id="page-622"></span>
 
@@ -987,8 +961,6 @@ Select the functionality of terminal X49/9.
 </table>
 </div>
 
-![](../_img/p0622-02.png){width=701px}
-
 <span id="page-623"></span>
 
 <div class="pdf-table">
@@ -999,8 +971,6 @@ Select the functionality of terminal X49/9.
 <tr><td>[254]</td><td>Testing emcy mode</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0623-02.png){width=362px}
 
 ## 36-52 Terminal X49/9 Min. Scale
 
@@ -1062,8 +1032,6 @@ To know more about how this parameter works, see parameter 6-52 Terminal 42 Outp
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>0</td></tr>
 </table>
 </div>
-
-![](../_img/p0623-25.png){width=701px}
 
 <span id="page-624"></span>
 
@@ -1212,8 +1180,6 @@ Select the functionality of terminal X49/11.
 </table>
 </div>
 
-![](../_img/p0626-02.png){width=701px}
-
 <span id="page-627"></span>
 
 <div class="pdf-table">
@@ -1259,8 +1225,6 @@ Select the functionality of terminal X49/11.
 </table>
 </div>
 
-![](../_img/p0627-02.png){width=701px}
-
 <span id="page-628"></span>
 
 <div class="pdf-table">
@@ -1295,8 +1259,6 @@ Select the functionality of terminal X49/11.
 <tr><td>[254]</td><td>Testing emcy mode</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0628-02.png){width=362px}
 
 ### 36-62 Terminal X49/11 Min. Scale
 

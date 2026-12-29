@@ -14,8 +14,6 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-01.png){width=137px}
-
 ### Variateurs de fréquence iC7Automation
 
 1,3-1 260 A

@@ -24,8 +24,6 @@ Ce paramètre ne peut pas être réglé lorsque le moteur est en marche.
 </table>
 </div>
 
-![](../../_img/p0071-15.png){width=720px}
-
 <span id="page-72"></span>
 
 <div class="pdf-table">

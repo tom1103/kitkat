@@ -334,11 +334,7 @@ IP addresses of currently active supervisors.
 </table>
 </div>
 
-![](../_img/p0058-07.png){width=701px}
-
 <span id="page-59"></span>
-
-VLT® Modbus TCP MCA 122 > Programming Guide > Parameter Descriptions
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -413,8 +409,6 @@ VLT® Modbus TCP MCA 122 > Programming Guide > Parameter Descriptions
 </table>
 </div>
 
-![](../_img/p0060-02.png){width=701px}
-
 <span id="page-61"></span>
 
 <div class="pdf-table">
@@ -454,8 +448,6 @@ VLT® Modbus TCP MCA 122 > Programming Guide > Parameter Descriptions
 </table>
 </div>
 
-![](../_img/p0061-02.png){width=720px}
-
 <span id="page-62"></span>
 
 <div class="pdf-table">
@@ -494,8 +486,6 @@ VLT® Modbus TCP MCA 122 > Programming Guide > Parameter Descriptions
 <tr><td>[1679]</td><td>Analog out X45/3 [mA]</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0062-02.png){width=701px}
 
 <span id="page-63"></span>
 
@@ -978,8 +968,6 @@ If cable diagnostics is enabled in parameter 12-90 Cable Diagnostic, the built-i
 </table>
 </div>
 
-![](../_img/p0070-15.png){width=701px}
-
 <span id="page-71"></span>
 
 The built-in switch is capable of protecting the switch system from receiving too many broadcast packages, which can use up network resources. The value indicates a percentage of the total bandwidth that is allowed for broadcast messages. Example: OFF means that the filter is disabled - all broadcast messages are passed through. The value 0% means that no broadcast messages are passed through. A value of 10% means that 10% of the total bandwidth is allowed for broadcast messages. If the amount of broadcast messages exceeds the 10% threshold, they are blocked.
@@ -1106,8 +1094,6 @@ This parameter is read-only. Advanced interface counters from a built-in switch 
 This parameter is read-only. Advanced interface counters from a built-in switch can be used for low-level troubleshooting. The parameter shows a sum of port 1 + port 2.
 
 <span id="page-73"></span>
-
-VLT® Modbus TCP MCA 122 > Programming Guide > Parameter Descriptions
 
 **Table 25: Parameter Indices**
 

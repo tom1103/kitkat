@@ -23,8 +23,6 @@ Utiliser ce paramètre pour afficher le mot de défaut 2 en code hexadécimal.
 </table>
 </div>
 
-![](../../_img/p0140-18.png){width=701px}
-
 <span id="page-141"></span>
 
 <div class="pdf-table">
@@ -244,8 +242,6 @@ Utiliser ce paramètre pour afficher le mot de contrôle (CTW) à deux octets re
 <tr><td><strong>Numéro de paramètre :</strong></td><td>1685</td><td><strong>Unité :</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0143-19.png){width=720px}
 
 <span id="page-144"></span>
 

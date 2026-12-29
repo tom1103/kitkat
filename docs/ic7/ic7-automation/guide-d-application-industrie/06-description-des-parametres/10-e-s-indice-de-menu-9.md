@@ -21,11 +21,7 @@ Affiche le mot d'état des entrées digitales. Chaque bit correspond à l’éta
 </table>
 </div>
 
-![](../_img/p0305-20.png){width=701px}
-
 <span id="page-306"></span>
-
-##### Description des paramètres
 
 |**Type de données :**|WORD|**Type d’accès :**|Lecture seule|
 |---|---|---|---|
@@ -81,8 +77,6 @@ Configurer la logique de fonctionnement de toutes les entrées digitales.
 </table>
 </div>
 
-![](../_img/p0307-10.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -109,8 +103,6 @@ Sélectionner le mode de la borne.
 
 <span id="page-308"></span>
 
-##### Description des paramètres
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Numéro de sélection</strong></th><th><strong>Nom de la sélection</strong></th><th><strong>Description de la sélection</strong></th></tr>
@@ -133,8 +125,6 @@ Permet de choisir si le signal de la borne est inversé.
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0308-06.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -287,8 +277,6 @@ Permet de choisir si le signal de la borne est inversé.
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0310-11.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -578,8 +566,6 @@ Configurer la fréquence représentant 0 % du signal.
 </table>
 </div>
 
-![](../_img/p0314-16.png){width=701px}
-
 <span id="page-315"></span>
 
 <div class="pdf-table">
@@ -780,8 +766,6 @@ Configurer la fréquence représentant 0 % du signal.
 </table>
 </div>
 
-![](../_img/p0317-16.png){width=701px}
-
 <span id="page-318"></span>
 
 <div class="pdf-table">
@@ -841,8 +825,6 @@ Permet de choisir si le signal de la borne est inversé.
 </table>
 </div>
 
-![](../_img/p0318-14.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -852,8 +834,6 @@ Voici les sélections pour le paramètre.
 <tr><td>1</td><td>Inversé</td><td>Le signal est inversé logiquement.</td></tr>
 </table>
 </div>
-
-![](../_img/p0318-17.png){width=701px}
 
 <span id="page-319"></span>
 
@@ -1000,8 +980,6 @@ Permet de choisir si le signal de la borne est inversé.
 </table>
 </div>
 
-![](../_img/p0321-03.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -1133,8 +1111,6 @@ Le sens de rotation du codeur peut être inversé pour correspondre au sens de r
 </table>
 </div>
 
-![](../_img/p0322-18.png){width=701px}
-
 <span id="page-323"></span>
 
 <div class="pdf-table">
@@ -1167,8 +1143,6 @@ Sélectionner le mode de la borne.
 </table>
 </div>
 
-![](../_img/p0323-08.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -1190,8 +1164,6 @@ Sélectionner le type de borne. Si la tension est sélectionnée, l’unité est
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0323-14.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -1270,8 +1242,6 @@ Sélectionner le type de borne. Si la tension est sélectionnée, l’unité est
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0324-14.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -1386,8 +1356,6 @@ Sélectionner le type de borne. Si la tension est sélectionnée, l’unité est
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0326-07.png){width=362px}
 
 Voici les sélections pour le paramètre.
 

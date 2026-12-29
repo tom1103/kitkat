@@ -105,8 +105,6 @@ _3) Absolute power loss at 100% rated output frequency, and 100% of rated curren
 </table>
 </div>
 
-![](../_img/p0073-09.png){width=720px}
-
 <span id="page-74"></span>
 
 **Table 50: Power Loss by Unit, Ultra Low-Harmonic Frequency Converters -** (continued)
@@ -167,8 +165,6 @@ Follow local regulations on the working environment and the protection of person
 <tr><td>FK07</td><td>280 (165)</td><td>–</td><td>50</td><td>64</td><td>71</td></tr>
 </table>
 </div>
-
-![](../_img/p0074-14.png){width=701px}
 
 <span id="page-75"></span>
 

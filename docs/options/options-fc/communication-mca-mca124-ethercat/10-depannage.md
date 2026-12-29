@@ -14,9 +14,7 @@ Tableau 10.1 Indication de la LED d'état
 
 Tableau 10.2 Led de liaison/act.
 
-![](_img/p0045-11.png){width=18px}
-
-![](_img/p0045-12.png){width=6px}
+![](_img/p0045-11.png){width=103px}
 
 Illustration 10.2
 
@@ -175,8 +173,6 @@ Tableau 10.10 [2] Digital et bus
 Si [3] Digital ou bus est sélectionné, l'activation d'un seul signal active la fonction.
 
 <span id="page-48"></span>
-
-#### Dépannage
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

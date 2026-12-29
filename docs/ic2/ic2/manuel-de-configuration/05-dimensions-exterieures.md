@@ -4,9 +4,7 @@
 
 ![](_img/p0057-04.png){width=303px}
 
-![](_img/p0057-05.png){width=195px}
-
-![](_img/p0057-06.png){width=13px}
+![](_img/p0057-05.png){width=274px}
 
 **Illustration 27: Tailles et dimensions du boîtier de protection IP20/type ouvert**
 

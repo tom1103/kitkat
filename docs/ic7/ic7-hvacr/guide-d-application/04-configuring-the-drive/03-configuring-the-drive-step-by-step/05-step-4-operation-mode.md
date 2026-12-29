@@ -314,8 +314,6 @@ To set up the drive for process control according to the preceding illustration,
 
 <span id="page-61"></span>
 
-iC7 Series HVACR > Application Guide > Configuring the Drive
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Index</strong></th><th><strong>Parameter name</strong></th><th><strong>Example setting</strong></th><th><strong>Parameter num-ber</strong></th></tr>

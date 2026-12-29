@@ -14,8 +14,6 @@ Pour la compatibilité CEM et les filtres, voir 8.10.1 <u>Niveaux de conformité
 </table>
 </div>
 
-![](../_img/p0079-14.png){width=702px}
-
 <span id="page-80"></span>
 
 **Tableau 50: Longueurs de câble - (suite)**

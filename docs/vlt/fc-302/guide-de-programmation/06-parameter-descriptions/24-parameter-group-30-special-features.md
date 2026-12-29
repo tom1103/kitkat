@@ -204,8 +204,6 @@ Enter the maximum allowed wobble ratio.
 </table>
 </div>
 
-![](../_img/p0630-17.png){width=701px}
-
 <span id="page-631"></span>
 
 Enter the minimum allowed wobble ratio.

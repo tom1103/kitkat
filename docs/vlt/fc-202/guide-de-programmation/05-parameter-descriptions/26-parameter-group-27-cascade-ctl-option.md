@@ -550,8 +550,6 @@ Parameters in this group are used for configuring the staging transition.
 </table>
 </div>
 
-![](../_img/p0561-16.png){width=701px}
-
 <span id="page-562"></span>
 
 When this parameter is enabled, the staging and destaging thresholds are auto tuned during operation. The settings are optimized to prevent the pressure from overshooting or undershooting when staging and destaging pumps.
@@ -563,8 +561,6 @@ When this parameter is enabled, the staging and destaging thresholds are auto tu
 <tr><td>[1]</td><td>Enabled</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0562-03.png){width=362px}
 
 ### 27-41 Ramp Down Delay
 
@@ -763,8 +759,6 @@ Enter the time between alternations. Disable the alternation by entering the val
 </table>
 </div>
 
-![](../_img/p0565-17.png){width=701px}
-
 <span id="page-566"></span>
 
 Shows the time remaining before an interval-based alternation occurs. Parameter 27-52 Alternation Time Interval defines the time interval.
@@ -788,8 +782,6 @@ Enable alternating pumps at a specific time of day. The time is set in parameter
 <tr><td>[1]</td><td>Enabled</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0566-06.png){width=362px}
 
 ### 27-55 Alternation Predefined Time
 
@@ -847,8 +839,6 @@ The parameters in this group are for configuring digital inputs. The parameters 
 </table>
 </div>
 
-![](../_img/p0567-07.png){width=362px}
-
 Select the function for this digital input.
 
 <div class="pdf-table">
@@ -873,8 +863,6 @@ Select the function for this digital input.
 <tr><td>[19]</td><td>Freeze reference</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0567-10.png){width=702px}
 
 <span id="page-568"></span>
 
@@ -921,8 +909,6 @@ Select the function for this digital input.
 </table>
 </div>
 
-![](../_img/p0568-02.png){width=701px}
-
 <span id="page-569"></span>
 
 <div class="pdf-table">
@@ -947,8 +933,6 @@ Select the function for this digital input.
 <tr><td>[196]</td><td>Reset emcy mode</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0569-02.png){width=362px}
 
 ### 27-61 Terminal X66/3 Digital Input
 
@@ -1065,8 +1049,6 @@ In any case, the standard relays (Relay 1 and relay 2), and the relays in the VL
 </table>
 </div>
 
-![](../_img/p0570-18.png){width=702px}
-
 <span id="page-571"></span>
 
 <div class="pdf-table">
@@ -1111,8 +1093,6 @@ In any case, the standard relays (Relay 1 and relay 2), and the relays in the VL
 <tr><td>[44]</td><td>Pump 5 to drive 5</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0571-02.png){width=701px}
 
 <span id="page-572"></span>
 

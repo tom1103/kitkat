@@ -247,8 +247,6 @@ Select mode of operation according to CANopen DS402. This parameter is only acti
 </table>
 </div>
 
-![](../../_img/p0082-06.png){width=701px}
-
 <span id="page-83"></span>
 
 <div class="pdf-table">

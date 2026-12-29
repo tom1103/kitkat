@@ -26,8 +26,6 @@ The pulse input parameters are used to define an appropriate window for the impu
 </table>
 </div>
 
-![](../../_img/p0257-14.png){width=720px}
-
 <span id="page-258"></span>
 
 Enter the low frequency limit corresponding to the low motor shaft speed (that is low reference value) in parameter 5-52 Term. 29 Low Ref./Feedb. Value. Refer to Figure 69.
@@ -89,8 +87,6 @@ Enter the pulse filter time constant. The pulse filter dampens oscillations of t
 <tr><td><strong>Data type:</strong></td><td>Uint32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../../_img/p0258-16.png){width=701px}
 
 <span id="page-259"></span>
 

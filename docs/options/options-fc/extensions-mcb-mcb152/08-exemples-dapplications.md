@@ -20,8 +20,6 @@ Cette section contient des exemples de raccordement de l’entrée digitale de s
 
 <span id="page-52"></span>
 
-![](_img/p0052-03.png){width=68px}
-
 Raccordement d’un module de sortie digitale
 
 ![](_img/p0052-05.png){width=308px}
@@ -52,10 +50,6 @@ Lorsqu’un interrupteur d’arrêt d’urgence à une voie est utilisé, prévo
 
 <span id="page-53"></span>
 
-![](_img/p0053-02.png){width=68px}
-
-### Guide d'installation
-
 #### Variateurs multiples connectés en guirlande
 
 ![](_img/p0053-05.png){width=300px}
@@ -65,5 +59,3 @@ Lorsqu’un interrupteur d’arrêt d’urgence à une voie est utilisé, prévo
 Il est possible de connecter jusqu’à trois variateurs en guirlande. La longueur de câble totale ne doit pas dépasser 30 m (98,4 pi).
 
 <span id="page-54"></span>
-
-![](_img/p0054-03.png){width=68px}

@@ -97,8 +97,6 @@ Select options to define the function of the relays. The selection of each mecha
 </table>
 </div>
 
-![](../../_img/p0172-02.png){width=702px}
-
 <span id="page-173"></span>
 
 <div class="pdf-table">
@@ -214,8 +212,6 @@ Enter the delay of the relay cut-in time. Select 1 of 2 internal mechanical rela
 <tr><td><strong>Data type:</strong></td><td>Uint16</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../../_img/p0176-10.png){width=701px}
 
 <span id="page-177"></span>
 

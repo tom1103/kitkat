@@ -34,5 +34,3 @@ Des publications et des manuels supplémentaires sont disponibles su[r www.danfo
 ![](_img/p0010-18.png){width=662px}
 
 <span id="page-11"></span>
-
-![](_img/p0011-03.png){width=68px}

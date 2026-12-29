@@ -92,8 +92,6 @@ Shows the torque limit in motoring mode in % of nominal motor torque.
 </table>
 </div>
 
-![](../../_img/p0256-18.png){width=701px}
-
 <span id="page-257"></span>
 
 ### P 5.9.1.4 Torque Limit Regenerative
@@ -255,8 +253,6 @@ Set the window size towards the positive speed direction.
 </table>
 </div>
 
-![](../../_img/p0258-19.png){width=701px}
-
 <span id="page-259"></span>
 
 ### P 5.9.2.8 Upper Window Limit
@@ -407,8 +403,6 @@ Select the input terminal or a predefined fixed value for the torque reference.
 <tr><td><strong>Parameter Number:</strong></td><td>4534</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0260-19.png){width=701px}
 
 <span id="page-261"></span>
 

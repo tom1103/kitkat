@@ -30,8 +30,6 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 <span id="page-81"></span>
 
-##### Manuel d’utilisation
-
 ![](_img/p0081-03.png){width=313px}
 
 **Tableau 8.4 Configuration de câblage pour la référence de vitesse analogique (Courant)**
@@ -56,7 +54,7 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 <span id="page-82"></span>
 
-![](_img/p0082-03.png){width=649px}
+![](_img/p0082-03.png){width=654px}
 
 **Tableau 8.7 Configurations de câblage pour marche/arrêt avec inversion et quatre vitesses prédéfinies**
 
@@ -107,11 +105,7 @@ Les exemples de cette partie servent de référence rapide pour les applications
 
 L’Illustration 8.4 montre un exemple avec le contrôleur de cascade de base intégré, une pompe à vitesse variable (principale) et deux pompes à vitesse fixe, un transmetteur 4-20 mA et un verrouillage de sécurité du système.
 
-![](_img/p0085-05.png){width=643px}
-
-![](_img/p0085-06.png){width=55px}
-
-![](_img/p0085-07.png){width=55px}
+![](_img/p0085-05.png){width=649px}
 
 **Illustration 8.4 Schéma de câblage du contrôleur de cascade**
 
@@ -123,17 +117,13 @@ L’Illustration 8.4 montre un exemple avec le contrôleur de cascade de base in
 
 - 8.12 Configuration de câblage pour une pompe à vitesse fixe/variable
 
-![](_img/p0086-06.png){width=123px}
-
-![](_img/p0086-07.png){width=54px}
-
-![](_img/p0086-08.png){width=54px}
+![](_img/p0086-06.png){width=292px}
 
 **Illustration 8.5 Schéma de câblage de la pompe à vitesse variable/fixe**
 
 ## 8.13 Configuration de câblage pour une alternance de pompe principale
 
-![](_img/p0086-11.png){width=307px}
+![](_img/p0086-11.png){width=313px}
 
 **Illustration 8.6 Schéma de câblage d’alternance de la pompe principale**
 

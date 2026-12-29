@@ -13,12 +13,6 @@ Les paramètres de ce groupe contrôlent le fonctionnement de la configuration s
 
 <span id="page-90"></span>
 
-![](../_img/p0090-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 **Tableau 56: 3-2 – kW moteur-2**
 
 <div class="pdf-table">
@@ -88,12 +82,6 @@ Les paramètres de ce groupe contrôlent le fonctionnement de la configuration s
 </div>
 
 <span id="page-91"></span>
-
-![](../_img/p0091-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -165,10 +153,6 @@ Les paramètres de ce groupe contrôlent le fonctionnement de la configuration s
 </div>
 
 <span id="page-92"></span>
-
-![](../_img/p0092-02.png){width=68px}
-
-## Paramètres programmables
 
 **Tableau 69: 3-15 – Multi-pompe-2**
 

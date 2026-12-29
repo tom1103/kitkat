@@ -60,8 +60,6 @@ Enables use of freely configurable telegrams or standard telegrams for the FC po
 </table>
 </div>
 
-![](../../_img/p0331-05.png){width=720px}
-
 <span id="page-332"></span>
 
 <div class="pdf-table">
@@ -97,8 +95,6 @@ Enables use of freely configurable telegrams or standard telegrams for the FC po
 <tr><td>[558]</td><td>Term. 33 high ref./feedb. value</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0332-02.png){width=701px}
 
 <span id="page-333"></span>
 
@@ -142,8 +138,6 @@ Enables use of freely configurable telegrams or standard telegrams for the FC po
 <tr><td>[1605]</td><td>Main actual value [%]</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0333-02.png){width=720px}
 
 <span id="page-334"></span>
 
@@ -233,8 +227,6 @@ Enables use of freely configurable telegrams or standard telegrams for the FC po
 </table>
 </div>
 
-![](../../_img/p0335-02.png){width=720px}
-
 <span id="page-336"></span>
 
 <div class="pdf-table">
@@ -263,8 +255,6 @@ Enables use of freely configurable telegrams or standard telegrams for the FC po
 <tr><td>[1797]</td><td>Number of CAM cycles</td><td>NOTE: This option is only available in FC 302 with IMC software version 48.96 or newer.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0336-02.png){width=701px}
 
 <span id="page-337"></span>
 
@@ -299,8 +289,6 @@ Enables use of freely configurable telegrams or standard telegrams for the FC po
 <tr><td>[1864]</td><td>Power based speed limit</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0337-02.png){width=720px}
 
 <span id="page-338"></span>
 
@@ -339,8 +327,6 @@ Enables use of freely configurable telegrams or standard telegrams for the FC po
 <tr><td>[3428]</td><td>PCD 8 read from MCO</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0338-02.png){width=701px}
 
 <span id="page-339"></span>
 
@@ -484,8 +470,6 @@ NOTE: This parameter cannot be adjusted while the motor is running.
 <tr><td>[3]</td><td>Transaction timeout</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0341-05.png){width=720px}
 
 <span id="page-342"></span>
 

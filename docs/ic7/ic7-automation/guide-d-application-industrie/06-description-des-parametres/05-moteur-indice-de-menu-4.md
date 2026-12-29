@@ -557,11 +557,7 @@ Configurer la réactance de fuite du rotor du moteur. Remplacé par AMA.
 </table>
 </div>
 
-![](../_img/p0117-21.png){width=701px}
-
 <span id="page-118"></span>
-
-##### Description des paramètres
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -719,8 +715,6 @@ Active le boost du courant de démarrage, ce qui permet temporairement un couran
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0120-06.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -881,8 +875,6 @@ Configurer le point de tension 1 de la courbe U/f.
 </table>
 </div>
 
-![](../_img/p0122-25.png){width=701px}
-
 <span id="page-123"></span>
 
 #### P 4.3.2.3 Point de tension 2
@@ -957,8 +949,6 @@ Configurer le point de fréquence 1 de la courbe U/f.
 </table>
 </div>
 
-![](../_img/p0123-19.png){width=701px}
-
 <span id="page-124"></span>
 
 #### P 4.3.2.9 Point de fréquence 2
@@ -1023,8 +1013,6 @@ Active l’estimation Rs en cours de fonctionnement, pour compenser les changeme
 </table>
 </div>
 
-![](../_img/p0124-18.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -1034,8 +1022,6 @@ Voici les sélections pour le paramètre.
 <tr><td>1</td><td>Activée</td><td>Active cette fonction.</td></tr>
 </table>
 </div>
-
-![](../_img/p0124-21.png){width=702px}
 
 <span id="page-125"></span>
 
@@ -1223,8 +1209,6 @@ Active la fonction de correction du glissement du codeur pour les moteurs à aim
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0127-12.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -1443,8 +1427,6 @@ Permet de détecter une phase moteur manquante au démarrage.
 </table>
 </div>
 
-![](../_img/p0130-14.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -1466,8 +1448,6 @@ Sélectionner la réponse en cas d’absence de phase moteur.
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../_img/p0130-20.png){width=701px}
 
 <span id="page-131"></span>
 
@@ -1534,8 +1514,6 @@ Voici les sélections pour le paramètre.
 Sélectionner une entrée pour le retour de thermistance du moteur.
 
 <span id="page-132"></span>
-
-##### Description des paramètres
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

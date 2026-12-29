@@ -18,7 +18,7 @@ To open the plug-in, select _Drive control_ in the structure in the left window.
 
 A temporary page opens for accepting risks and configuring important parameters.
 
-![](../../_img/p0163-06.jpg){width=608px}
+![](../../_img/p0163-06.jpg){width=614px}
 
 **Figure 179: Risks to Accept**
 

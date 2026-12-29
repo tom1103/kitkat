@@ -26,8 +26,6 @@ This parameter shows a timestamp of when the actual baseline capturing was start
 </table>
 </div>
 
-![](../_img/p0767-19.png){width=720px}
-
 <span id="page-768"></span>
 
 This parameter shows a timestamp of when the actual baseline capturing was stopped.

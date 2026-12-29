@@ -10,8 +10,6 @@
 
 **8 8**
 
-## Dimensions extérieures et d...
-
 ![](../_img/p0078-03.png){width=649px}
 
 <span id="page-79"></span>

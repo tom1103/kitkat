@@ -36,8 +36,6 @@ VLT®Safety Option MCB 152 VLT® AutomationDrive FC 302 and VLT® Decentral Driv
 
 <span id="page-9"></span>
 
-![](_img/p0009-03.png){width=68px}
-
 ## Sommaire
 
 ```{toctree}

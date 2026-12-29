@@ -106,7 +106,7 @@ Le VLT® AQUA Drive Danfoss possède une fonction de décolmatage par défaut, c
 
 <span id="page-8"></span>
 
-![](_img/p0008-00.png){width=630px}
+![](_img/p0008-00.png){width=659px}
 
 Le VLT® AQUA Drive vous permet jusqu’à 15 % d’économie d’énergie sur votre investissement annuel dans la configuration du variateur, en plus des économies réalisées en installant simplement des variateurs pour ajuster les vitesses de pompes aux charges variables de votre installation de traitement de l’eau.
 
@@ -354,7 +354,7 @@ Une modification à venir de la norme IEEE-519 inclura probablement des exigence
 
 Les économies réalisées sur les coûts d’installation et le rendement de la solution hors pair de Danfoss pour l’atténuation des harmoniques sont supérieurs à l’efficacité énergétique améliorée obtenue en investissant dans des moteurs IE3 plutôt que dans des moteurs IE2.
 
-![](_img/p0017-02.png){width=679px}
+![](_img/p0017-02.png){width=685px}
 
 **Filtre**
 
@@ -396,11 +396,9 @@ Danfoss offre des solutions d’atténuation des harmoniques qui respectent les 
 
 **Danfoss a développé un large éventail de solutions d’atténuation qui peuvent aider à restaurer des réseaux faibles, à augmenter la capacité du réseau, à satisfaire les demandes de rénovation compacte ou à sécuriser les environnements sensibles.**
 
-![](_img/p0018-18.png){width=461px}
+![](_img/p0018-18.png){width=466px}
 
 Les variateurs à charge harmonique faible VLT® règlent en continu les conditions du réseau et de charge sans affecter le moteur raccordé. Les variateurs associent la performance et la fiabilité renommées des variateurs VLT® standard avec un filtre actif avancé. On obtient alors une solution conviviale et puissante de moteur qui permet l’atténuation des harmoniques la plus élevée possible avec un taux de distorsion harmonique de courant (THDi) de 5 % maximum.
-
-![](_img/p0018-20.png){width=94px}
 
 <span id="page-19"></span>
 
@@ -470,8 +468,6 @@ Par rapport au variateur de fréquence, les différentes solutions comportent di
 
 <span id="page-21"></span>
 
-![](_img/p0021-00.png){width=794px}
-
 ### Impédance du système
 
 ![](_img/p0021-02.png){width=472px}
@@ -498,7 +494,7 @@ Le coût de fonctionnement est principalement déterminé par le rendement globa
 
 ![](_img/p0022-01.png){width=415px}
 
-![](_img/p0022-02.png){width=666px}
+![](_img/p0022-02.jpg){width=794px}
 
 **VSP** : pompe à vitesse variable (VLT®) **FSP** : pompe à vitesse fixe
 
@@ -608,7 +604,7 @@ Indiquez d’abord quel type de configuration moteur est utilisé dans l’appli
 
 - **Maître-suiveur** : permet de commander jusqu’à 8 variateurs et pompes pour garantir un fonctionnement régulier de l’ensemble du système de pompage.
 
-![](_img/p0025-07.png){width=212px}
+![](_img/p0025-07.png){width=448px}
 
 ![](_img/p0025-08.png){width=212px}
 
@@ -621,8 +617,6 @@ Le guide continue ensuite avec les fonctions dédiées de l’eau et des pompes 
 - **Décolmatage** : élimine les bouchons des roues en inversant le sens du débit par cycles. Cela peut être utilisé comme mesure proactive pour éviter d’endommager la pompe
 
 - **Remplissage tuyau** : permet d’éviter les coups de bélier par un remplissage régulier des tuyaux
-
-![](_img/p0025-14.png){width=212px}
 
 ![](_img/p0025-15.png){width=211px}
 
@@ -712,9 +706,7 @@ Notre conception compacte et une gestion efficace de la chaleur permettent de r�
 
 <span id="page-28"></span>
 
-![](_img/p0028-00.png){width=17px}
-
-![](_img/p0028-01.png){width=412px}
+![](_img/p0028-00.png){width=794px}
 
 ### Simplicité modulaire – Boîtiers A, B et C
 

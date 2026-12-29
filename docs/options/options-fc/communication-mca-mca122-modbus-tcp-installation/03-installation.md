@@ -135,11 +135,7 @@ Recommended design rules
 
 <span id="page-15"></span>
 
-![](_img/p0015-01.png){width=145px}
-
-![](_img/p0015-02.png){width=9px}
-
-![](_img/p0015-03.png){width=566px}
+![](_img/p0015-01.png){width=571px}
 
 **Figure 5: Recommended Design Rules**
 
@@ -233,9 +229,7 @@ For grounding procedure, refer to 3.3.1 <u>Grounding.</u>
 
 3. Fix the cable shield to the metal base plate using the springs.
 
-![](_img/p0019-06.png){width=131px}
-
-![](_img/p0019-07.png){width=161px}
+![](_img/p0019-06.png){width=284px}
 
 **Figure 11: Wiring of Enclosure Sizes A4, A5, B1–B4, and C1–C4**
 

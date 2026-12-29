@@ -108,7 +108,7 @@ The optional 24 V DC back-up power supply keeps the fieldbus communication on, w
 
 ![](_img/p0002-17.png){width=461px}
 
-![](_img/p0002-18.png){width=435px}
+![](_img/p0002-18.png){width=459px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

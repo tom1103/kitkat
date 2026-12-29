@@ -137,8 +137,6 @@ L'information affichée sur le LCP peut être personnalisée pour les applicatio
 
 <span id="page-32"></span>
 
-##### Mise en service
-
 ![](_img/p0032-03.png){width=313px}
 
 **Tableau 5.4 Légende de l'Illustration 5.1, Voyants (LED)**
@@ -286,8 +284,6 @@ moteur de base et l'application des paramètres.
 Le SmartStart configure le variateur de fréquence en 3 phases, chacune étant composée de plusieurs étapes (voir le Tableau 5.6).
 
 <span id="page-34"></span>
-
-##### Mise en service
 
 ![](_img/p0034-03.png){width=313px}
 

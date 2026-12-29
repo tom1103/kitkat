@@ -24,9 +24,9 @@ Lever toujours le variateur par les anneaux de levage prévus à cet effet. Util
 
 - **Angle de la partie supérieure du variateur au câble de levage : 60** ° **ou plus.**
 
-![](_img/p0152-17.png){width=118px}
+![](_img/p0152-17.png){width=124px}
 
-![](_img/p0152-18.png){width=111px}
+![](_img/p0152-18.png){width=117px}
 
 **Illustration 9.1 Méthode de levage recommandée**
 

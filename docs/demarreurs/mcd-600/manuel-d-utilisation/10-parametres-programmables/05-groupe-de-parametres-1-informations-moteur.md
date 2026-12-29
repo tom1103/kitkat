@@ -18,12 +18,6 @@
 
 <span id="page-86"></span>
 
-![](../_img/p0086-01.png){width=68px}
-
-## Manuel d’utilisation
-
-## Paramètres programmables
-
 **Tableau 31: 1-2 – I nom. moteur**
 
 <div class="pdf-table">

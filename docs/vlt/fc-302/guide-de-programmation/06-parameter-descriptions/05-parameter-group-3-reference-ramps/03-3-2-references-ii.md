@@ -37,8 +37,6 @@ The value 2147483647 = Latch Only. With Latch Only actual position of touch sens
 </table>
 </div>
 
-![](../../_img/p0152-16.png){width=701px}
-
 <span id="page-153"></span>
 
 <div class="pdf-table">

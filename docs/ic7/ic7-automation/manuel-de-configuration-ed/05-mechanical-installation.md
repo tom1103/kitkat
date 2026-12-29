@@ -262,7 +262,7 @@ The cabinet heater is delivered inside the inverter cabinet section with the wir
 
 <span id="page-41"></span>
 
-![](_img/p0041-01.png){width=532px}
+![](_img/p0041-01.png){width=624px}
 
 ![](_img/p0041-02.png){width=8px}
 

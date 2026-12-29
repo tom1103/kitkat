@@ -98,8 +98,6 @@ Select the trigger for the start function.
 </table>
 </div>
 
-![](../_img/p0063-14.png){width=720px}
-
 <span id="page-64"></span>
 
 <div class="pdf-table">

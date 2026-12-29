@@ -40,8 +40,6 @@ Fully Qualified Domain Name. Consists of a host name label and at least 1 higher
 </table>
 </div>
 
-![](../_img/p0408-26.png){width=701px}
-
 <span id="page-409"></span>
 
 ### 8.12.2.2 Group 10.2.2 Ethernet Interface X0
@@ -189,8 +187,6 @@ Enable or disable Ethernet port X0. Disabling Ethernet ports in a product is a b
 <tr><td><strong>Parameter Number:</strong></td><td>7053</td><td><strong>Unit:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0410-26.png){width=701px}
 
 <span id="page-411"></span>
 
@@ -533,8 +529,6 @@ The following are the selections for the parameter.
 <tr><td>1</td><td>Enabled</td><td>Enables the function.</td></tr>
 </table>
 </div>
-
-![](../_img/p0416-14.png){width=701px}
 
 <span id="page-417"></span>
 

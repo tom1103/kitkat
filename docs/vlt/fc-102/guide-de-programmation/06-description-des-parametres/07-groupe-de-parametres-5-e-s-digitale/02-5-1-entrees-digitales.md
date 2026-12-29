@@ -319,8 +319,6 @@ Sélectionner la fonction dans la plage d’entrées digitales disponibles. Tout
 </table>
 </div>
 
-![](../../_img/p0158-07.png){width=701px}
-
 <span id="page-159"></span>
 
 <div class="pdf-table">
@@ -428,8 +426,6 @@ Sélectionner la fonction dans la gamme d’entrées digitales disponibles et pa
 <tr><td>[2]</td><td>Lâchage</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0160-12.png){width=701px}
 
 <span id="page-161"></span>
 
@@ -675,8 +671,6 @@ Toutes les fonctions sont décrites dans le <u>Tableau 22, le Tableau 24, le Tab
 </table>
 </div>
 
-![](../../_img/p0165-06.png){width=720px}
-
 <span id="page-166"></span>
 
 <div class="pdf-table">
@@ -731,8 +725,6 @@ Les options de ce paramètre sont les mêmes que celles du paramètre 5-20 E.dig
 <tr><td>Process :</td><td>Tous les process</td><td>Indice de conversion :</td><td>–</td></tr>
 </table>
 </div>
-
-![](../../_img/p0166-07.png){width=701px}
 
 <span id="page-167"></span>
 

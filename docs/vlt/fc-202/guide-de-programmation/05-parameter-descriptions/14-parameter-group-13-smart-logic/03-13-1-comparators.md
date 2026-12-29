@@ -184,8 +184,6 @@ Options [1] Reference % to [31] Counter B are variables, which are compared base
 </table>
 </div>
 
-![](../../_img/p0293-02.png){width=701px}
-
 <span id="page-294"></span>
 
 <div class="pdf-table">

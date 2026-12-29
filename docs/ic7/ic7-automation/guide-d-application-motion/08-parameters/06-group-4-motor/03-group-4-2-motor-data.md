@@ -450,8 +450,6 @@ Set the point (in % of nominal motor current) at which the Ld inductance saturat
 </table>
 </div>
 
-![](../../_img/p0160-22.png){width=701px}
-
 <span id="page-161"></span>
 
 ### P 4.2.4.6 q-axis Inductance Lq

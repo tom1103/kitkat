@@ -105,8 +105,6 @@ Wait for the capacitors to discharge fully. Refer to the label on the drive for 
 
 <span id="page-18"></span>
 
-![](_img/p0018-01.png){width=701px}
-
 IMPORTANT: The interface boards are not interchangeable between drives. Reinstall the interface board in the same drive it was removed from.
 
 ![](_img/p0018-03.png){width=638px}

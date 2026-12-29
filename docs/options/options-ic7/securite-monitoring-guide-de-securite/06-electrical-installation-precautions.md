@@ -32,8 +32,6 @@ Leakage currents exceed 3.5 mA. Failure to connect drive properly to protective 
 
 <span id="page-6"></span>
 
-**Installation Safety**
-
 **WARNING**
 
 ### OVERHEATED CABLES HAZARD

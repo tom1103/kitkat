@@ -56,9 +56,7 @@ L'illustration suivante représente le mode de fonctionnement des sources de com
 
 <span id="page-152"></span>
 
-![](../../_img/p0152-02.png){width=657px}
-
-![](../../_img/p0152-03.png){width=8px}
+![](../../_img/p0152-02.png){width=689px}
 
 **Illustration 60: Sources de commande**
 
@@ -166,8 +164,6 @@ Voici les sélections pour le paramètre.
 </table>
 </div>
 
-![](../../_img/p0153-16.png){width=702px}
-
 <span id="page-154"></span>
 
 ### P 5.5.2.7 Réinitialisation indépendante de la source de commande
@@ -181,8 +177,6 @@ Permet de réinitialiser les défauts à partir de toutes les sources de command
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0154-05.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -248,8 +242,6 @@ Sélectionner si le bouton d’arrêt du panneau de commande arrête systématiq
 </table>
 </div>
 
-![](../../_img/p0155-03.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -294,8 +286,6 @@ Active l’état de fonctionnement lors du passage en commande locale.
 <tr><td><strong>Type de données :</strong></td><td>BOOL</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0155-14.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -496,8 +486,6 @@ Sélectionner les sources de référence du couple en cas de fonctionnement du v
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0159-04.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -725,8 +713,6 @@ Sélectionner les sources de référence de vitesse à utiliser pour le fonction
 </table>
 </div>
 
-![](../../_img/p0162-08.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -794,8 +780,6 @@ Sélectionner les sources de référence de couple lorsque le variateur fonction
 </table>
 </div>
 
-![](../../_img/p0163-09.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -857,8 +841,6 @@ Sélectionner les sources de référence de contrôle de process pour lesquelles
 </table>
 </div>
 
-![](../../_img/p0164-07.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -884,8 +866,6 @@ Sélectionner le mode de création de la référence de contrôle de process à 
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0164-13.png){width=701px}
 
 <span id="page-165"></span>
 
@@ -931,8 +911,6 @@ Sélectionner la logique de combinaison pour la commande de démarrage du contr�
 </table>
 </div>
 
-![](../../_img/p0165-12.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -974,8 +952,6 @@ Sélectionner la logique de combinaison pour la commande de marche arrière du c
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0166-08.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -1057,8 +1033,6 @@ Sélectionner la logique de combinaison pour la commande roue libre inversée du
 </table>
 </div>
 
-![](../../_img/p0167-09.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -1105,8 +1079,6 @@ Sélectionner la logique de combinaison pour la commande d’inversion du contr�
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0168-06.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -1171,8 +1143,6 @@ Active les bits de mot de contrôle non dépendants de la source de contrôle en
 </table>
 </div>
 
-![](../../_img/p0169-06.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -1196,8 +1166,6 @@ Sélectionner les sources de référence de vitesse pour le fonctionnement du va
 <tr><td><strong>Type de données :</strong></td><td>UINT</td><td><strong>Type d’accès :</strong></td><td>Lecture/écriture</td></tr>
 </table>
 </div>
-
-![](../../_img/p0169-13.png){width=362px}
 
 Voici les sélections pour le paramètre.
 
@@ -1268,8 +1236,6 @@ Sélectionner les sources de référence de couple pour le fonctionnement du var
 </table>
 </div>
 
-![](../../_img/p0170-12.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -1279,8 +1245,6 @@ Voici les sélections pour le paramètre.
 <tr><td>2</td><td>Référence du bus de terrain</td><td>Utiliser la référence du bus de terrain.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0170-15.png){width=702px}
 
 <span id="page-171"></span>
 
@@ -1334,8 +1298,6 @@ Sélectionner les sources de référence du contrôle de process lorsque le vari
 </table>
 </div>
 
-![](../../_img/p0171-11.png){width=362px}
-
 Voici les sélections pour le paramètre.
 
 <div class="pdf-table">
@@ -1347,8 +1309,6 @@ Voici les sélections pour le paramètre.
 <tr><td>4</td><td>Entrée référence 2</td><td>Utiliser la référence de la référence E/S 2.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0171-14.png){width=702px}
 
 <span id="page-172"></span>
 

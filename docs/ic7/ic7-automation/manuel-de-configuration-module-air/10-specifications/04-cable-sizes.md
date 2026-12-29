@@ -141,8 +141,6 @@ _1) Model codes starting with iC7-60SA3A05 or iC7-60SA3H05_
 </table>
 </div>
 
-![](../_img/p0154-08.png){width=701px}
-
 <span id="page-155"></span>
 
 **Table 48: Motor Cable Size Recommendations for Inverter Modules, 380–500 V -** (continued)
@@ -332,8 +330,6 @@ _1) The bolt hole spacing is 35 mm. Because of the limited space, LCAN350-12-X n
 </table>
 </div>
 
-![](../_img/p0158-07.png){width=701px}
-
 <span id="page-159"></span>
 
 **Table 53: Motor Cable Size Recommendations for Inverter Modules with Integration Units, UL 460 V -** (continued)
@@ -381,8 +377,6 @@ _1) The bolt hole spacing is 35 mm. Because of the limited space, LCAN350-12-X n
 <tr><td>iC7-60SA3N07-5750</td><td>6 x NR11</td><td>5870</td><td>24x 500 MCM</td><td>LCAX500-12-6</td></tr>
 </table>
 </div>
-
-![](../_img/p0159-06.png){width=720px}
 
 <span id="page-160"></span>
 
@@ -552,8 +546,6 @@ _1) Model codes starting with iC7-60SA3A07 or iC7-60SA3H07_
 <tr><td>iC7-60SA3x07-2380</td><td>5xAM11</td><td>2430</td><td>10x(3 x 150 + 70)</td><td>15x(3 x 120 + 41)</td></tr>
 </table>
 </div>
-
-![](../_img/p0163-07.png){width=720px}
 
 <span id="page-164"></span>
 

@@ -246,7 +246,7 @@ The iC7 drive is built as a modular, configurable drive, which can be complement
 
 In OPC UA, the main device is represented under the DeviceSet as shown in <u>Figure 21.</u>
 
-![](_img/p0026-08.png){width=682px}
+![](_img/p0026-08.png){width=689px}
 
 **Figure 21: Example of DeviceSet**
 

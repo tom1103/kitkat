@@ -135,8 +135,6 @@ Select the output mode of analog terminal X49/9.
 </table>
 </div>
 
-![](../_img/p0684-10.png){width=701px}
-
 <span id="page-685"></span>
 
 ### 36-05 Term. X49/11 Mode
@@ -343,8 +341,6 @@ Enter the reference or feedback value (in RPM, Hz, bar, and so on) corresponding
 </table>
 </div>
 
-![](../_img/p0687-18.png){width=720px}
-
 <span id="page-688"></span>
 
 **Data type:** Uint16 **Change during operation:** True
@@ -412,8 +408,6 @@ Enter the current (mA) corresponding to the high reference value set in paramete
 <tr><td><strong>Data type:</strong></td><td>Int32</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0688-19.png){width=701px}
 
 <span id="page-689"></span>
 
@@ -756,8 +750,6 @@ NOTE: The following parameter is only available in FC 302:
 </table>
 </div>
 
-![](../_img/p0695-25.png){width=720px}
-
 <span id="page-696"></span>
 
 |**Data type:**|Uint8|**Change during operation:**<br>True|
@@ -837,8 +829,6 @@ NOTE: The following parameter is only available in FC 302:
 </table>
 </div>
 
-![](../_img/p0697-03.png){width=720px}
-
 <span id="page-698"></span>
 
 <div class="pdf-table">
@@ -882,8 +872,6 @@ NOTE: The following parameter is only available in FC 302:
 </table>
 </div>
 
-![](../_img/p0698-02.png){width=701px}
-
 <span id="page-699"></span>
 
 <div class="pdf-table">
@@ -923,8 +911,6 @@ NOTE: The following parameter is only available in FC 302:
 <tr><td>[195]</td><td>RS Flipflop 3</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0699-02.png){width=720px}
 
 <span id="page-700"></span>
 
@@ -1127,8 +1113,6 @@ Select the functionality of terminal X49/11.
 </table>
 </div>
 
-![](../_img/p0703-02.png){width=720px}
-
 <span id="page-704"></span>
 
 <div class="pdf-table">
@@ -1172,8 +1156,6 @@ Select the functionality of terminal X49/11.
 </table>
 </div>
 
-![](../_img/p0704-02.png){width=701px}
-
 <span id="page-705"></span>
 
 <div class="pdf-table">
@@ -1213,8 +1195,6 @@ Select the functionality of terminal X49/11.
 <tr><td>[191]</td><td>Safe Opt. Reset req.</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0705-02.png){width=720px}
 
 <span id="page-706"></span>
 

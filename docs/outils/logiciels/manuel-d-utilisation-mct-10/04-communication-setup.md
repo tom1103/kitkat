@@ -360,7 +360,7 @@ Select a device from the _Discovered Drives_ list to;
 
 ### 4.7.3 PROFINET DCP Scan
 
-![](_img/p0032-02.jpg){width=671px}
+![](_img/p0032-02.jpg){width=685px}
 
 **Figure 19: PROFINET DCP View**
 
@@ -419,8 +419,6 @@ NOTE: It can take up to 30 s from starting or stopping the winking, until the op
 2. Select _Start winking_ or _Stop winking_ .
 
 <span id="page-35"></span>
-
-VLT® Motion Control Tool MCT 10 > Operating Guide > Communication Setup
 
 ![](_img/p0035-01.png){width=638px}
 

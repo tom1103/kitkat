@@ -62,11 +62,7 @@ Si le LCP à distance est installé, la touche [CMD/Menu] permet d’accéder di
 
 <span id="page-34"></span>
 
-![](_img/p0034-02.png){width=68px}
-
-### Manuel d’utilisation
-
-   - **c.** Faire défiler jusqu’à Informations moteur, appuyer deux fois sur la touche [Menu/Store] et modifier le paramètre 1-2 I nom. moteur.
+- **c.** Faire défiler jusqu’à Informations moteur, appuyer deux fois sur la touche [Menu/Store] et modifier le paramètre 1-2 I nom. moteur.
 
    - **d.** Régler le paramètre 1-2 I nom. moteur pour qu’il corresponde au courant de pleine charge du moteur (FLC). **e.** Appuyer sur la touche [Menu/Store] pour enregistrer le réglage.
 
@@ -99,10 +95,6 @@ Les câbles vers les entrées de commande doivent être séparés du câblage de
 **Illustration 7: Bornes d’entrée**
 
 <span id="page-35"></span>
-
-![](_img/p0035-02.png){width=68px}
-
-### Manuel d’utilisation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -154,10 +146,6 @@ Si le reset s’ouvre alors que le démarreur progressif est en marche, ce derni
 
 <span id="page-36"></span>
 
-![](_img/p0036-02.png){width=68px}
-
-### Installation
-
 ## R E M A R Q U E
 
 L’entrée de reset peut être configurée pour être normalement ouverte ou normalement fermée. Effectuer la sélection au paramètre 7-9 Logiq. reset/actif.
@@ -186,8 +174,6 @@ Le VLT® Soft Starter MCD 600 dispose d’une sortie analogique qui peut être r
 
 <span id="page-37"></span>
 
-![](_img/p0037-03.png){width=68px}
-
 ### 5.5.3 Sortie de contacteur principal
 
 La sortie de contacteur principal (13, 14) se ferme lorsque le démarreur progressif reçoit une commande de démarrage et reste fermé pendant que le démarreur progressif commande le moteur (jusqu’à ce que le moteur s’arrête en roue libre ou jusqu’à la fin d’un arrêt progressif). La sortie de contacteur principal s’ouvre également si le démarreur progressif s’arrête.
@@ -214,8 +200,6 @@ Certaines bobines de contacteurs électroniques ne conviennent pas à la commuta
 
 <span id="page-38"></span>
 
-![](_img/p0038-03.png){width=68px}
-
 ### 5.5.4 Sortie de contacteur de bipasse
 
 La sortie de contacteur de bipasse (03, 04) se ferme lorsque le démarrage progressif est terminé (lorsque le courant de démarrage chute en dessous de 120 % du courant de pleine charge programmé du moteur) et reste fermée jusqu’au début d’un arrêt (arrêt progressif ou arrêt en roue libre).
@@ -238,9 +222,7 @@ Le fonctionnement des sorties programmables est commandé par les paramètres 8-
 
 ### 5.6.1 Bornes de tension de commande
 
-![](_img/p0038-15.png){width=284px}
-
-![](_img/p0038-16.png){width=365px}
+![](_img/p0038-15.png){width=629px}
 
 **Illustration 12: Bornes de tension de commande**
 
@@ -253,10 +235,6 @@ Connecter l’alimentation de commande en fonction de la tension d’alimentatio
 - MCD6-xxxxB-xx-CV1 (24 V CA/CC) : A8, A9.
 
 <span id="page-39"></span>
-
-![](_img/p0039-02.png){width=68px}
-
-### Manuel d’utilisation
 
 Équiper l’alimentation du circuit de commande (A7, A8, A9) d’une protection contre les surcourants du circuit de dérivation ou d’une protection supplémentaire contre les surcourants, conformément aux réglementations électriques applicables sur le lieu d’installation.
 
@@ -296,10 +274,6 @@ Lors du raccordement des terminaisons électriques, nettoyer soigneusement la su
 
 <span id="page-40"></span>
 
-![](_img/p0040-02.png){width=68px}
-
-### Manuel d’utilisation
-
 **Tableau 21: Terminaisons électriques, modèles MCD6-0020B à MCD6-0129B**
 
 ![](_img/p0040-05.png){width=663px}
@@ -319,8 +293,6 @@ Sélectionner un connecteur en fonction de la taille du fil, du matériel et des
 Pour les modèles MCD6-0144B à MCD6-0579B, un connecteur à compression est recommandé. L’outil de sertissage recommandé est le TBM8-750.
 
 <span id="page-41"></span>
-
-![](_img/p0041-03.png){width=68px}
 
 ## R E M A R Q U E
 
@@ -379,10 +351,6 @@ Lorsque le démarreur progressif est câblé avec une configuration en triangle 
 
 <span id="page-42"></span>
 
-![](_img/p0042-02.png){width=68px}
-
-### Installation
-
 ## R E M A R Q U E
 
 Les modèles MCD6-0160C~MCD6-0448C ne conviennent pas à une installation avec un contacteur de bipasse externe.
@@ -413,10 +381,6 @@ Les modèles MCD6-0590C~MCD6-1134C disposent de bornes de bipasse dédiées qui 
 
 <span id="page-43"></span>
 
-![](_img/p0043-02.png){width=68px}
-
-### Manuel d’utilisation
-
 Le contacteur de bipasse doit être raccordé aux bornes de bipasse et commandé par la sortie de contacteur de bipasse (bornes 03, 04) du démarreur progressif.
 
 ![](_img/p0043-05.png){width=460px}
@@ -432,12 +396,6 @@ Le contacteur de bipasse doit être raccordé aux bornes de bipasse et commandé
 **Illustration 15: Câblage d’une installation en triangle intérieur**
 
 <span id="page-44"></span>
-
-![](_img/p0044-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Installation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -475,10 +433,6 @@ Le VLT® Soft Starter MCD 600 est installé avec un contacteur principal (caract
 
 <span id="page-45"></span>
 
-![](_img/p0045-02.png){width=68px}
-
-### Manuel d’utilisation
-
 Le contacteur principal est commandé par la sortie de contacteur principal (13, 14).
 
 ![](_img/p0045-05.png){width=456px}
@@ -486,12 +440,6 @@ Le contacteur principal est commandé par la sortie de contacteur principal (13,
 **Illustration 17: Exemple d’installation avec bipasse interne**
 
 <span id="page-46"></span>
-
-![](_img/p0046-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Installation
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -509,10 +457,6 @@ Le démarreur progressif est installé avec un contacteur principal (caractéris
 
 <span id="page-47"></span>
 
-![](_img/p0047-02.png){width=68px}
-
-### Manuel d’utilisation
-
 Utiliser la sortie de contacteur principal (13, 14) pour commander le contacteur principal. Utiliser la sortie de contacteur de bipasse (03, 04) pour commander le bipasse externe.
 
 ![](_img/p0047-05.png){width=607px}
@@ -520,10 +464,6 @@ Utiliser la sortie de contacteur principal (13, 14) pour commander le contacteur
 **Illustration 18: Exemple d’installation en bipasse externe**
 
 <span id="page-48"></span>
-
-![](_img/p0048-02.png){width=68px}
-
-### Manuel d’utilisation
 
 |1|Alimentation triphasée|F1|Fusibles ou disjoncteur|
 |---|---|---|---|
@@ -566,12 +506,6 @@ Toujours régler le paramètre 1-2 I nom. moteur pour qu’il corresponde au cou
 
 <span id="page-49"></span>
 
-![](_img/p0049-01.png){width=68px}
-
-### Manuel d’utilisation
-
-### Installation
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Application</strong></th><th><strong>Mode démar-rage</strong></th><th><strong>Tps rampe démar. [s]</strong></th><th><strong>Cou-rant in-itial [%]</strong></th><th><strong>Limite de cou-rant [%]</strong></th><th><strong>Profil dém prog</strong></th><th><strong>Mode d’arrêt</strong></th><th><strong>Temps d’arrêt [s]</strong></th><th><strong>Profil ar-rêt prog</strong></th></tr>
@@ -587,5 +521,3 @@ Toujours régler le paramètre 1-2 I nom. moteur pour qu’il corresponde au cou
 Les réglages du profil de démarrage et d’arrêt progressifs s’appliquent uniquement lors de l’utilisation du contrôle progressif. Les réglages sont ignorés pour tous les autres modes de démarrage et d’arrêt.
 
 <span id="page-50"></span>
-
-![](_img/p0050-03.png){width=68px}

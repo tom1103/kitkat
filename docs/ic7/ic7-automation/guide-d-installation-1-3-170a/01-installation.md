@@ -22,9 +22,7 @@ A quick installation guide and a safety guide are provided with the drive. Befor
 
 Make sure that the items supplied and the information on the product label correspond to the order confirmation. The product label is placed on the top of the drive.
 
-![](_img/p0003-15.png){width=387px}
-
-![](_img/p0003-16.png){width=415px}
+![](_img/p0003-15.png){width=431px}
 
 ![](_img/p0003-17.png){width=8px}
 

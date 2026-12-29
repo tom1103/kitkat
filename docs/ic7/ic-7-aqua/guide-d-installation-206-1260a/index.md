@@ -14,13 +14,11 @@
 
 <span id="page-1"></span>
 
-![](_img/p0001-00.png){width=137px}
-
 iC7-Aqua and HVACR Frequency Converters FA09–FA12/FB09–FB12/FK09–FK12 (206–1260 A)
 
 **Installation Guide** / **Installationshandbuch** / **Guide d’installation** / **Guida di installazione** / **Guia de Instalação** / **Guía de instalación** /  安装指南  / **Instrukcja instalacji** / **Instalační příručka** / **Telepítési útmutató** / **Ghid de instalare** / **Οδηγός εγκατάστασης** / ركل ال         دل
 
-![](_img/p0001-03.png){width=693px}
+![](_img/p0001-03.png){width=708px}
 
 <span id="page-2"></span>
 

@@ -154,9 +154,7 @@ Les sections 6.4 Profil de contrôle DS 402 et 6.5 Profil de contrôle FC Danfos
 
 - 6.4.1 Mot de contrôle selon le profil DSP 402 (par. 8-10 = profil DSP 402)
 
-![](_img/p0017-22.png){width=51px}
-
-![](_img/p0017-23.png){width=262px}
+![](_img/p0017-22.png){width=268px}
 
 Bit no.: 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 0
 

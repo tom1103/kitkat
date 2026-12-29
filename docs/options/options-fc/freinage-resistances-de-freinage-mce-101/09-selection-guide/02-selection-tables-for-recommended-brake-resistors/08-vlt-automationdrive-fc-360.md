@@ -32,8 +32,6 @@
 </table>
 </div>
 
-![](../../_img/p0095-07.png){width=720px}
-
 <span id="page-96"></span>
 
 ## 9.2.8.2 Code Numbers for Brake Resistors, FC 360, T4, Vertical Braking 40% Duty Cycle

@@ -38,12 +38,8 @@ The control panel user guide provides detailed specifications and operations to 
 
 <span id="page-8"></span>
 
-![](_img/p0008-02.png){width=92px}
-
 ## 1.4 Safety Symbols
 
 ![](_img/p0008-04.png){width=626px}
 
 <span id="page-9"></span>
-
-![](_img/p0009-02.png){width=92px}

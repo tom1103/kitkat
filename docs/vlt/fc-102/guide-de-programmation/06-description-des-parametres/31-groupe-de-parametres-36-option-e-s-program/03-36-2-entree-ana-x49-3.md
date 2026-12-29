@@ -10,8 +10,6 @@
 </table>
 </div>
 
-![](../../_img/p0620-16.png){width=701px}
-
 <span id="page-621"></span>
 
 Saisir la tension correspondant à la valeur de réf. basse définie au paramètre 36-24 Val. ret./Réf.bas.born. X49/3.

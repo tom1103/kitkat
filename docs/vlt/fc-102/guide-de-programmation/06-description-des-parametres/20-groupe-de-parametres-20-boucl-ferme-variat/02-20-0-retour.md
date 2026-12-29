@@ -33,8 +33,6 @@ Il est possible d’utiliser jusqu’à trois signaux de retour différents pour
 </table>
 </div>
 
-![](../../_img/p0439-11.png){width=720px}
-
 <span id="page-440"></span>
 
 <div class="pdf-table">
@@ -112,8 +110,6 @@ Ce paramètre détermine l’unité utilisée pour cette source du retour avant 
 </table>
 </div>
 
-![](../../_img/p0441-06.png){width=720px}
-
 <span id="page-442"></span>
 
 <div class="pdf-table">
@@ -157,8 +153,6 @@ Ce paramètre détermine l’unité utilisée pour cette source du retour avant 
 <tr><td>[132]</td><td>lb/h</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0442-02.png){width=701px}
 
 <span id="page-443"></span>
 
@@ -212,8 +206,6 @@ Il est possible d’utiliser jusqu’à trois signaux de retour différents pour
 <tr><td>[17]</td><td>Entrée ANA X49/3</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0443-08.png){width=720px}
 
 <span id="page-444"></span>
 
@@ -299,8 +291,6 @@ Ce paramètre détermine l’unité utilisée pour cette source du retour avant 
 </table>
 </div>
 
-![](../../_img/p0445-08.png){width=720px}
-
 <span id="page-446"></span>
 
 <div class="pdf-table">
@@ -344,8 +334,6 @@ Ce paramètre détermine l’unité utilisée pour cette source du retour avant 
 <tr><td>[173]</td><td>pi WG</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0446-02.png){width=701px}
 
 <span id="page-447"></span>
 
@@ -399,8 +387,6 @@ Il est possible d’utiliser jusqu’à trois signaux de retour différents pour
 <tr><td>[101]</td><td>Retour du bus 2</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0447-08.png){width=720px}
 
 <span id="page-448"></span>
 
@@ -478,8 +464,6 @@ Ce paramètre détermine l’unité utilisée pour cette source du retour avant 
 </table>
 </div>
 
-![](../../_img/p0449-08.png){width=720px}
-
 <span id="page-450"></span>
 
 <div class="pdf-table">
@@ -523,8 +507,6 @@ Ce paramètre détermine l’unité utilisée pour cette source du retour avant 
 <tr><td>[173]</td><td>pi WG</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0450-02.png){width=701px}
 
 <span id="page-451"></span>
 
@@ -579,8 +561,6 @@ Ce paramètre détermine l’unité utilisée pour les références et le retour
 <tr><td>[74]</td><td>m WG</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0451-06.png){width=720px}
 
 <span id="page-452"></span>
 

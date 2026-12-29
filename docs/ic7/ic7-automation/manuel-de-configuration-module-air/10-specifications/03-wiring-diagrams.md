@@ -76,8 +76,6 @@
 
 <span id="page-147"></span>
 
-iC7 Series Air-cooled System Modules > Design Guide > Specifications
-
 - 1 DC fuses 2 Inverter module 3 dU/dt Filter 4 Common-mode Filter
 
 - 5 Motor

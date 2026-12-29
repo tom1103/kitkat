@@ -126,8 +126,6 @@ This step is applicable for creating a project with drives that are not physical
 
 <span id="page-203"></span>
 
-VLT® Motion Control Tool MCT 10 > Operating Guide > Tool Calling Interface (TCI)
-
 ![](_img/p0203-01.png){width=638px}
 
 *Figure 257: Set Drive Manually*

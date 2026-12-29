@@ -176,8 +176,6 @@ The current rating tables show the ratings of the enclosed drives at relevant vo
 </table>
 </div>
 
-![](../_img/p0170-07.png){width=701px}
-
 <span id="page-171"></span>
 
 **Table 58: Current Ratings for Regenerative AFE, 500 V AC -** (continued)
@@ -233,8 +231,6 @@ The current rating tables show the ratings of the enclosed drives at relevant vo
 <tr><td>iC7-60EA3A07-416A</td><td>375</td><td>425</td><td>587</td><td>367</td><td>416</td><td>290</td><td>345</td><td>400</td><td>315</td></tr>
 </table>
 </div>
-
-![](../_img/p0171-09.png){width=720px}
 
 <span id="page-172"></span>
 
@@ -336,8 +332,6 @@ The current rating tables show the ratings of the enclosed drives at relevant vo
 </table>
 </div>
 
-![](../_img/p0173-07.png){width=720px}
-
 <span id="page-174"></span>
 
 **Table 63: Current Ratings for Low-harmonic AFE, 500 V AC -** (continued)
@@ -393,8 +387,6 @@ The current rating tables show the ratings of the enclosed drives at relevant vo
 <tr><td>iC7-60EA3H07-416A</td><td>375</td><td>425</td><td>587</td><td>367</td><td>416</td><td>290</td><td>345</td><td>400</td><td>315</td></tr>
 </table>
 </div>
-
-![](../_img/p0174-09.png){width=701px}
 
 <span id="page-175"></span>
 

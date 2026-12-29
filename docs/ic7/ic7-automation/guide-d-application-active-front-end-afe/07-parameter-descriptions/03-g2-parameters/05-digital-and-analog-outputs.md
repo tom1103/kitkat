@@ -13,10 +13,6 @@ This group is a collection of all the digital output sink selection parameters. 
 
 <span id="page-101"></span>
 
-![](../../_img/p0101-01.png){width=92px}
-
-## Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -62,8 +58,6 @@ Set the DC-link Voltage Supervision Limit for monitoring the DC-link Voltage wit
 ## P2.5.1.13 Local Control Active Output No. 5178
 
 <span id="page-102"></span>
-
-![](../../_img/p0102-02.png){width=92px}
 
 Select an output terminal indicating that the converter is in local control.
 
@@ -130,8 +124,6 @@ This group is a collection of all the analog output terminal selection parameter
 </div>
 
 <span id="page-103"></span>
-
-![](../../_img/p0103-02.png){width=92px}
 
 ## P2.5.2.1 Output Current Output No. 2453
 

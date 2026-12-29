@@ -6,7 +6,7 @@
 
 **Tableau 13.1 Type de code string**
 
-![](_img/p0211-07.png){width=311px}
+![](_img/p0211-07.png){width=317px}
 
 **Tableau 13.2 Exemple de type de code de commande d’un variateur**
 

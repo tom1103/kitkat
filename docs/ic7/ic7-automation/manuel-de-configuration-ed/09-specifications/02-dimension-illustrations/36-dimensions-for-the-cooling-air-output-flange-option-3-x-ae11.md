@@ -4,7 +4,7 @@
 
 ![](../../_img/p0128-03.png){width=8px}
 
-![](../../_img/p0128-04.png){width=328px}
+![](../../_img/p0128-04.png){width=376px}
 
 ![](../../_img/p0128-05.png){width=272px}
 

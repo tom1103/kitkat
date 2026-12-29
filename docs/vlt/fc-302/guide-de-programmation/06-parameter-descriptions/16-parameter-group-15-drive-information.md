@@ -47,8 +47,6 @@ Register the power consumption of the motor as an average value over 1 hour. Res
 </table>
 </div>
 
-![](../_img/p0520-22.png){width=701px}
-
 <span id="page-521"></span>
 
 <div class="pdf-table">
@@ -165,8 +163,6 @@ Select the variables to be logged.
 </table>
 </div>
 
-![](../_img/p0522-07.png){width=701px}
-
 <span id="page-523"></span>
 
 <div class="pdf-table">
@@ -248,8 +244,6 @@ Select the variables to be logged.
 </table>
 </div>
 
-![](../_img/p0524-02.png){width=701px}
-
 <span id="page-525"></span>
 
 <div class="pdf-table">
@@ -309,8 +303,6 @@ Select the trigger event. When the trigger event occurs, a window is applied to 
 <tr><td>[13]</td><td>Out of feedb. range</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0525-09.png){width=720px}
 
 <span id="page-526"></span>
 
@@ -432,8 +424,6 @@ The service log can be used for troubleshooting. The SLC operands trigger the se
 <tr><td>[23]</td><td>Comparator 1</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0527-15.png){width=720px}
 
 <span id="page-528"></span>
 
@@ -708,8 +698,6 @@ View the event type of the logged events.
 </table>
 </div>
 
-![](../_img/p0532-18.png){width=701px}
-
 <span id="page-533"></span>
 
 <div class="pdf-table">
@@ -760,8 +748,6 @@ View the time at which the logged event occurred. Time is measured in ms since d
 <tr><td><strong>Data type:</strong></td><td>TimeOfDay</td><td><strong>Change during operation:</strong></td><td>True</td></tr>
 </table>
 </div>
-
-![](../_img/p0533-11.png){width=720px}
 
 <span id="page-534"></span>
 
@@ -840,8 +826,6 @@ Array parameter; Date & Time 0–9: This parameter shows when the logged event o
 </table>
 </div>
 
-![](../_img/p0534-21.png){width=701px}
-
 <span id="page-535"></span>
 
 <div class="pdf-table">
@@ -919,8 +903,6 @@ View the combined SW version (or package version) consisting of power SW and con
 <tr><td><strong>Data type:</strong></td><td>VisStr[40]</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](../_img/p0535-22.png){width=720px}
 
 <span id="page-536"></span>
 
@@ -1073,8 +1055,6 @@ This read-only parameter group contains information about the hardware and softw
 <tr><td><strong>Data type:</strong></td><td>VisStr[30]</td><td><strong>Change during operation:</strong></td><td>False</td></tr>
 </table>
 </div>
-
-![](../_img/p0537-20.png){width=720px}
 
 <span id="page-538"></span>
 
@@ -1372,8 +1352,6 @@ View a list of the parameters that have been changed from their default setting.
 <tr><td>[4]</td><td>Testmonitor</td></tr>
 </table>
 </div>
-
-![](../_img/p0541-15.png){width=720px}
 
 <span id="page-542"></span>
 

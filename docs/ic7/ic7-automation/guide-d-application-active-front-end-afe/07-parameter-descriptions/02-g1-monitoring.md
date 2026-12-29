@@ -28,8 +28,6 @@ Shows the status of the Application Status Word 1. The meaning of the bits is de
 
 <span id="page-82"></span>
 
-![](../_img/p0082-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Bit No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -66,8 +64,6 @@ Shows the status of the Application Status Word 2. The meaning of the bits is de
 
 <span id="page-83"></span>
 
-![](../_img/p0083-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Bit No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -102,10 +98,6 @@ Shows the fault status word 1. The meaning of the bits is described in the follo
 
 <span id="page-84"></span>
 
-![](../_img/p0084-01.png){width=92px}
-
-### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Bit No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -138,10 +130,6 @@ Shows the Fault Status Word 2. The meaning of the bits is described in the follo
 
 <span id="page-85"></span>
 
-![](../_img/p0085-01.png){width=92px}
-
-### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Bit No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -172,10 +160,6 @@ Shows the Fault Status Word 2. The meaning of the bits is described in the follo
 
 <span id="page-86"></span>
 
-![](../_img/p0086-01.png){width=92px}
-
-### Application Guide
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Bit No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -201,8 +185,6 @@ Shows the Fault Status Word 2. The meaning of the bits is described in the follo
 Shows the Warning Status Word 2. The meaning of the bits is described in the following table.
 
 <span id="page-87"></span>
-
-![](../_img/p0087-02.png){width=92px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -245,8 +227,6 @@ Shows the current state of Grid Control Status Word. The meaning of the bits is 
 
 <span id="page-88"></span>
 
-![](../_img/p0088-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Bit No.</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -284,10 +264,6 @@ Shows the current state of Grid Control Ready Status Word. The meaning of the bi
 </div>
 
 <span id="page-89"></span>
-
-![](../_img/p0089-01.png){width=92px}
-
-### Application Guide
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -341,8 +317,6 @@ Shows the active current limit in positive direction in % of the grid nominal cu
 Shows the active power limit in negative direction in % of the grid nominal power. See parameter **No. 2947** for sign convention to be used for positive power direction.
 
 <span id="page-90"></span>
-
-![](../_img/p0090-02.png){width=92px}
 
 ## P1.3.5 Pos. Active Power Limit (Actl.) No. 2881
 
@@ -412,8 +386,6 @@ Shows the status of the local control place forcing request (made from control p
 
 <span id="page-91"></span>
 
-![](../_img/p0091-02.png){width=92px}
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th><strong>Number</strong></th><th><strong>Name</strong></th><th><strong>Description</strong></th></tr>
@@ -476,10 +448,6 @@ Shows grid active power.
 
 <span id="page-92"></span>
 
-![](../_img/p0092-01.png){width=92px}
-
-### Application Guide
-
 **P1.7.10 Grid Reactive Power % No. 9052** Shows grid reactive power in % of grid nominal power.
 
 **P1.7.11 L1-L2 Line Voltage (RMS) No. 9048** Shows the L3-L1 line voltage (RMS). **P1.7.12 L2-L3 Line Voltage (RMS) No. 9049** Shows the L3-L1 line voltage (RMS).
@@ -523,8 +491,6 @@ Shows the temperature measured for the temperature protection.
 ## P1.10.1.4 Protection 4 Temp. No. 5203
 
 <span id="page-93"></span>
-
-![](../_img/p0093-02.png){width=92px}
 
 Shows the temperature measured for the temperature protection.
 
@@ -583,8 +549,6 @@ Bit mask that represents which of the power units are active.
 **P1.12.2 Internal Fan Speed No. 2926**
 
 <span id="page-94"></span>
-
-![](../_img/p0094-02.png){width=92px}
 
 Shows the speed of the internal cooling fan.
 

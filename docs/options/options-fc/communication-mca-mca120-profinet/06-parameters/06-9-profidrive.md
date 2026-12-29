@@ -112,8 +112,6 @@ This parameter contains a list of signals available for selection in parameter 9
 </table>
 </div>
 
-![](../_img/p0067-02.png){width=720px}
-
 <span id="page-68"></span>
 
 <div class="pdf-table">
@@ -176,8 +174,6 @@ This parameter contains a list of signals available for selection in parameter 9
 </table>
 </div>
 
-![](../_img/p0069-02.png){width=720px}
-
 <span id="page-70"></span>
 
 <div class="pdf-table">
@@ -216,8 +212,6 @@ This parameter contains a list of signals available for selection in parameter 9
 </table>
 </div>
 
-![](../_img/p0070-02.png){width=701px}
-
 <span id="page-71"></span>
 
 <div class="pdf-table">
@@ -252,8 +246,6 @@ This parameter contains a list of signals available for selection in parameter 9
 <tr><td>[1679]</td><td>Analog out X45/3 [mA]</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0071-02.png){width=720px}
 
 <span id="page-72"></span>
 
@@ -333,8 +325,6 @@ This parameter contains a list of signals available for selection in parameter 9
 <tr><td>[1840]</td><td>Analog input X49/1</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0074-02.png){width=701px}
 
 <span id="page-75"></span>
 
@@ -416,8 +406,6 @@ This parameter contains a list of signals available for selection in parameter 9
 </table>
 </div>
 
-![](../_img/p0077-02.png){width=720px}
-
 <span id="page-78"></span>
 
 <div class="pdf-table">
@@ -475,8 +463,6 @@ This parameter contains a list of signals available for selection in parameter 9
 <tr><td>[3654]</td><td>Terminal X49/9 bus control</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0079-02.png){width=720px}
 
 <span id="page-80"></span>
 
@@ -676,8 +662,6 @@ Select the setup to be programmed during operation.
 <tr><td><strong>Setup:</strong></td><td>All setups</td><td><strong>Conversion index:</strong></td><td>–</td></tr>
 </table>
 </div>
-
-![](../_img/p0083-14.png){width=720px}
 
 <span id="page-84"></span>
 

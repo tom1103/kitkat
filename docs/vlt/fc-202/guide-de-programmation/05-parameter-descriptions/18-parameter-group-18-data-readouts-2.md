@@ -268,8 +268,6 @@ Readout of the value of the signal applied to terminal X42/9 on the analog I/O c
 </table>
 </div>
 
-![](../_img/p0410-19.png){width=701px}
-
 <span id="page-411"></span>
 
 Readout of the value of the signal applied to terminal X42/11 on the analog I/O card. The value shown reflects the selection in parameter 26-60 Terminal X42/11 Output.
@@ -496,8 +494,6 @@ This parameter contains an array of up to 20 warnings that are currently active.
 </table>
 </div>
 
-![](../_img/p0413-22.png){width=701px}
-
 <span id="page-414"></span>
 
 <div class="pdf-table">
@@ -600,8 +596,6 @@ This parameter shows the mains line-to-line voltage.
 </table>
 </div>
 
-![](../_img/p0415-06.png){width=532px}
-
 ### 18-71 Mains Frequency
 
 <div class="pdf-table">
@@ -668,8 +662,6 @@ l 2 = running
 </table>
 </div>
 
-![](../_img/p0416-03.png){width=532px}
-
 ### 18-75 Rectifier DC Volt
 
 <div class="pdf-table">
@@ -695,8 +687,6 @@ Shows the DC voltage measured on the rectifier module.
 View the mains line-to-line measurements. The values are RMS.
 
 - **Index Name** [0] Inrush1 average [1] Inrush2 average [4] Inrush1 L1 [5] Inrush2 L1 [8] Inrush1 L2 [9] Inrush2 L2 [12?] Inrush1 L3 [13?] Inrush2 L3
-
-![](../_img/p0416-11.png){width=362px}
 
 ### 18-77 Mains Frequency 2
 
@@ -740,7 +730,7 @@ View the mains frequency measurement.
 
 View the maximum measured imbalance for the 3 mains line-to-line measurements.
 
-![](../_img/p0417-04.png){width=532px}
+![](../_img/p0417-04.png){width=698px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">
@@ -751,8 +741,6 @@ View the maximum measured imbalance for the 3 mains line-to-line measurements.
 <tr><td>[3]</td><td>Inrush4</td></tr>
 </table>
 </div>
-
-![](../_img/p0417-06.png){width=532px}
 
 ### 18-79 Rectifier DC Volt. 2
 
@@ -765,8 +753,6 @@ View the maximum measured imbalance for the 3 mains line-to-line measurements.
 </div>
 
 View the DC voltage measurement from the rectifier module.
-
-![](../_img/p0417-10.png){width=532px}
 
 <div class="pdf-table">
 <table class="docutils pdf-grid">

@@ -12,8 +12,6 @@
 </table>
 </div>
 
-![](../_img/p0252-11.png){width=362px}
-
 View the active CAN protocol.
 
 <div class="pdf-table">
@@ -22,8 +20,6 @@ View the active CAN protocol.
 <tr><td>[1]*</td><td>DeviceNet</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0252-14.png){width=362px}
 
 ### 10-01 Baud Rate Select
 
@@ -171,8 +167,6 @@ Select the process write data for I/O Assembly Instances 101/151. Elements [2] a
 </table>
 </div>
 
-![](../_img/p0254-05.png){width=702px}
-
 <span id="page-255"></span>
 
 <div class="pdf-table">
@@ -228,8 +222,6 @@ Select the process read data for I/O Assembly Instances 101/151. Elements [2] an
 </table>
 </div>
 
-![](../_img/p0255-05.png){width=701px}
-
 <span id="page-256"></span>
 
 <div class="pdf-table">
@@ -274,8 +266,6 @@ Select the process read data for I/O Assembly Instances 101/151. Elements [2] an
 <tr><td>[1648]</td><td>Speed ref. after ramp [RPM]</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0256-02.png){width=701px}
 
 <span id="page-257"></span>
 
@@ -322,8 +312,6 @@ Select the process read data for I/O Assembly Instances 101/151. Elements [2] an
 </table>
 </div>
 
-![](../_img/p0257-02.png){width=702px}
-
 <span id="page-258"></span>
 
 <div class="pdf-table">
@@ -369,8 +357,6 @@ Select the process read data for I/O Assembly Instances 101/151. Elements [2] an
 </table>
 </div>
 
-![](../_img/p0258-02.png){width=702px}
-
 <span id="page-259"></span>
 
 <div class="pdf-table">
@@ -400,8 +386,6 @@ Select the process read data for I/O Assembly Instances 101/151. Elements [2] an
 <tr><td>[4911]</td><td>Baseline status</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0259-03.png){width=362px}
 
 ### 10-13 Warning Parameter
 

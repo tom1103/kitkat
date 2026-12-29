@@ -11,8 +11,6 @@
 </table>
 </div>
 
-![](../_img/p0260-19.png){width=701px}
-
 <span id="page-261"></span>
 
 <div class="pdf-table">
@@ -192,8 +190,6 @@ Sélectionner les données d’écriture de process pour les instances d’assem
 <tr><td>[1680]</td><td>Mot ctrl.1 bus</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0263-03.png){width=720px}
 
 <span id="page-264"></span>
 
@@ -513,8 +509,6 @@ Configure le masque de filtrage pour le mot d’état. En cas de fonctionnement 
 </table>
 </div>
 
-![](../_img/p0269-17.png){width=720px}
-
 <span id="page-270"></span>
 
 <div class="pdf-table">
@@ -639,8 +633,6 @@ Utiliser ce paramètre pour afficher le code produit DeviceNet réel.
 <tr><td>Type de données :</td><td>Uint32</td><td>Changement pendant l’exploitation :</td><td>Vrai</td></tr>
 </table>
 </div>
-
-![](../_img/p0271-14.png){width=720px}
 
 <span id="page-272"></span>
 

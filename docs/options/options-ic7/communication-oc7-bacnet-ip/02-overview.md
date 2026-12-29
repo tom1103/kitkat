@@ -479,8 +479,6 @@ In a remote network, 1 or more devices can be configured as FDs. Each FD registe
 </table>
 </div>
 
-![](_img/p0022-10.png){width=701px}
-
 <span id="page-23"></span>
 
 **Table 18: Network Port Objects for Foreign Devices -** (continued)

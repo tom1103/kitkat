@@ -43,8 +43,6 @@ Sélectionner des options pour définir la fonction des relais. Standard : Relai
 </table>
 </div>
 
-![](../../_img/p0179-02.png){width=720px}
-
 <span id="page-180"></span>
 
 <div class="pdf-table">
@@ -68,8 +66,6 @@ Sélectionner des options pour définir la fonction des relais. Standard : Relai
 <tr><td>[46]</td><td>Ctrl bus, 1 si tempo.</td><td>Contrôle la sortie via le bus. L’état de la sortie est défini au paramètre 5-90 Ctrl bus sortie dig.&amp;relais. En cas de temporisation du bus, l’état de la sortie est réglé sur haut (Actif).</td></tr>
 </table>
 </div>
-
-![](../../_img/p0180-02.png){width=701px}
 
 <span id="page-181"></span>
 
@@ -98,8 +94,6 @@ Sélectionner des options pour définir la fonction des relais. Standard : Relai
 </table>
 </div>
 
-![](../../_img/p0181-02.png){width=720px}
-
 <span id="page-182"></span>
 
 <div class="pdf-table">
@@ -122,8 +116,6 @@ Sélectionner des options pour définir la fonction des relais. Standard : Relai
 <tr><td>[154]</td><td>ATEX ETR freq. warning</td><td>Sélectionnable si le paramètre 1-90 Protect. thermique mot. est réglé sur [20] ATEX ETR ou [21] Advanced ETR. Si l’avertissement 165 ATEX ETR freq.lim.warning est actif, la sortie est 1.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0182-02.png){width=701px}
 
 <span id="page-183"></span>
 
@@ -154,8 +146,6 @@ Sélectionner des options pour définir la fonction des relais. Standard : Relai
 <tr><td>[196]</td><td>Mode incendie</td><td>Le variateur fonctionne en mode incendie. Voir le groupe de paramètres 24-0* Mode incendie.</td></tr>
 </table>
 </div>
-
-![](../../_img/p0183-02.png){width=720px}
 
 <span id="page-184"></span>
 

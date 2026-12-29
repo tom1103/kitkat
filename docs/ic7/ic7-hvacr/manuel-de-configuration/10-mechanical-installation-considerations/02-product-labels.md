@@ -40,8 +40,6 @@ When reinstalling the cover for frames FA09–FA12, make sure that the product l
 
    - MFG specifies the manufacturing year and week followed by assembly site ID.
 
-![](../_img/p0131-11.png){width=720px}
-
 <span id="page-132"></span>
 
 - 3 Product data
@@ -109,8 +107,6 @@ Each functional extension has a product label that includes essential informatio
 **Figure 64: Example of a Product Label on a Functional Extension**
 
 - 1 Product name of the functional extension 2 Code number identifying the option 3 Serial number 4 2D code containing code number, serial number, production year and week, and product name
-
-![](../_img/p0133-09.png){width=720px}
 
 <span id="page-134"></span>
 

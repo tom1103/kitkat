@@ -41,8 +41,6 @@ The results of parameter 13-40 Logic Rule Boolean 1, parameter 13-41 Logic Rule 
 </table>
 </div>
 
-![](../../_img/p0305-09.png){width=702px}
-
 <span id="page-306"></span>
 
 <div class="pdf-table">
@@ -471,8 +469,6 @@ Select the 2nd logical operator to be used on the boolean input calculated in:
 </table>
 </div>
 
-![](../../_img/p0314-02.png){width=701px}
-
 <span id="page-315"></span>
 
 <div class="pdf-table">
@@ -556,8 +552,6 @@ Select the 2nd logical operator to be used on the boolean input calculated in:
 <tr><td>[236]</td><td>SL time-out 8</td><td></td></tr>
 </table>
 </div>
-
-![](../../_img/p0316-02.png){width=702px}
 
 <span id="page-317"></span>
 

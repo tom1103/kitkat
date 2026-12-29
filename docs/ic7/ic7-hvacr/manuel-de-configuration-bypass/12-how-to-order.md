@@ -45,8 +45,6 @@ The configuration of the iC7-HVACR Bypass is reflected in the model code, which 
 </table>
 </div>
 
-![](_img/p0076-16.png){width=701px}
-
 <span id="page-77"></span>
 
 ### 12.2.2 Power Hardware Features (+Axxx)
@@ -152,8 +150,6 @@ If a selection is not made when ordering a drive, the standard selection (shown 
 <span id="page-79"></span>
 
 <span id="page-80"></span>
-
-![](_img/p0080-00.png){width=131px}
 
 **Danfoss A/S** Ulsnaes 1 DK-6300 Graasten drives.danfoss.com
 

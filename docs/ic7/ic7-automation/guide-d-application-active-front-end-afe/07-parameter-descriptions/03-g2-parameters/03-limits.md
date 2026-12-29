@@ -10,8 +10,6 @@ This group contains parameters for configuring different limits for the converte
 
 <span id="page-99"></span>
 
-![](../../_img/p0099-02.png){width=92px}
-
 Set the active current limit in positive direction in % of the grid nominal current.
 
 ## 7.3.3.2 Grid Power Limit

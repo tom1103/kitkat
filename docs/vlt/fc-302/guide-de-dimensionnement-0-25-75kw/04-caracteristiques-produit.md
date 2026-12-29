@@ -330,7 +330,7 @@ Le contrôle du frein mécanique de levage prend en charge les fonctions suivant
 
 <span id="page-47"></span>
 
-![](_img/p0047-03.png){width=637px}
+![](_img/p0047-03.png){width=643px}
 
 **Illustration 4.3 Séquence de déclenchement du frein pour la commande de frein mécanique pour levage. Cette commande de frein est disponible en FLUX avec signal de retour du moteur uniquement, pour les moteurs PM non saillants et asynchrones.**
 

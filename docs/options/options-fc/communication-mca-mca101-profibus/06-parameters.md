@@ -181,8 +181,6 @@ Not all product series support all parameters, just as the parameter settings ma
 
 <span id="page-44"></span>
 
-#### VLT<sup>®</sup> PROFIBUS DP MCA 101
-
 <div class="pdf-table">
 <table class="docutils pdf-grid">
 <tr><th colspan="2"><strong>9-23 Parameters for Signals</strong><br>Array [1000]<br>Read only<br><strong>Option:</strong></th><th><strong>Function:</strong></th></tr>

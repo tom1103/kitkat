@@ -54,8 +54,6 @@
 
 <span id="page-123"></span>
 
-iC7-HVACR Frequency Converters > Design Guide > Exterior and Terminal Dimensions
-
 ![](../_img/p0123-01.png){width=682px}
 
 **Figure 54: FB09c Dimensions with Optional Pedestal**
@@ -69,8 +67,6 @@ iC7-HVACR Frequency Converters > Design Guide > Exterior and Terminal Dimensions
 **Figure 55: FB10a Dimensions**
 
 <span id="page-125"></span>
-
-iC7-HVACR Frequency Converters > Design Guide > Exterior and Terminal Dimensions
 
 ![](../_img/p0125-01.png){width=682px}
 

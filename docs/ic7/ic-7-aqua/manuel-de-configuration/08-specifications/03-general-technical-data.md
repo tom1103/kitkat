@@ -172,8 +172,6 @@ Control inputs and outputs are PELV galvanically isolated from supply voltage an
 
 <span id="page-51"></span>
 
-iC7-Aqua Frequency Converters > Design Guide > Specifications
-
 **Table 19: Analog Input -** (continued)
 
 <div class="pdf-table">

@@ -123,8 +123,6 @@ Select the action during ON time. See parameter 13-52 SL Controller Action for d
 </table>
 </div>
 
-![](../_img/p0602-02.png){width=701px}
-
 <span id="page-603"></span>
 
 <div class="pdf-table">
@@ -278,8 +276,6 @@ Select which days the timed action applies to. Specify working/non-working days 
 <tr><td>[3]</td><td>Monday</td><td></td></tr>
 </table>
 </div>
-
-![](../_img/p0605-09.png){width=720px}
 
 <span id="page-606"></span>
 
@@ -491,8 +487,6 @@ Select the time base to be associated with the preventive maintenance event.
 <tr><td>[1]</td><td>Running hours</td><td>The number of hours the motor has run. Running hours are not reset at power-on. Specify the maintenance time interval in parameter 23-13 Maintenance Interval.</td></tr>
 </table>
 </div>
-
-![](../_img/p0610-09.png){width=701px}
 
 <span id="page-611"></span>
 

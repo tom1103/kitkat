@@ -50,8 +50,6 @@ Le démarreur progressif contient des tensions dangereuses lorsqu’il est reli�
 
 <span id="page-12"></span>
 
-![](_img/p0012-03.png){width=68px}
-
 ## A V E R T I S S E M E N T
 
 #### MISE À LA TERRE CORRECTE
@@ -100,10 +98,6 @@ Le moteur peut redémarrer une fois les problème à l’origine de l’arrêt r
 
 <span id="page-13"></span>
 
-![](_img/p0013-02.png){width=68px}
-
-### Manuel d’utilisation
-
 ## A V E R T I S S E M E N T
 
 #### SÉCURITÉ DU PERSONNEL
@@ -131,5 +125,3 @@ Le démarreur progressif n’est pas un dispositif de sécurité et ne permet pa
 Les exemples et les schémas sont inclus dans ce manuel uniquement à des fins d'illustration. Les informations contenues dans le présent manuel peuvent être modifiées à tout moment et sans préavis. Aucune responsabilité ne pourra être acceptée pour les dommages directs, indirects ou consécutifs, dérivés de l'utilisation ou de l'application de cet équipement.
 
 <span id="page-14"></span>
-
-![](_img/p0014-03.png){width=68px}

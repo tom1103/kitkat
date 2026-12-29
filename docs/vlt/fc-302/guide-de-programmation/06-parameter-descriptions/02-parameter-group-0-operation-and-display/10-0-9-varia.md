@@ -96,8 +96,6 @@ The factory setting is 5 failed attempts before cool-down is activated. If the c
 </table>
 </div>
 
-![](../../_img/p0075-21.png){width=720px}
-
 <span id="page-76"></span>
 
 <div class="pdf-table">
